@@ -1,0 +1,511 @@
+{
+  "chapter": "wrist-hand",
+  "built": "2026-11-29",
+  "config": "library/wrist-hand/3d/atlas-addon.json",
+  "source": {
+    "repository": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "commit": "bb293be456f6d2245191f37752d14ec76894740d",
+    "zipSha256": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736",
+    "blendSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+    "license": "CC BY-SA 4.0 (Z-Anatomy; derived from BodyParts3D, CC BY-SA 2.1 JP)"
+  },
+  "exporter": {
+    "upstream": "https://github.com/vixotic/Vanatome/blob/8185b3fa46a1dbefdd907390918c57954fd9b816/tools/anatomy/blender/export_batch.py",
+    "sha256": "bee6407e659a3da8b1abe66ef14914295f729d891533201f2eee2fb96ca09783",
+    "license": "MIT (Vanatome contributors); vendored unchanged"
+  },
+  "blenderVersion": "5.2.0 LTS",
+  "glbSha256": "047a2d8075bb5a353fb346588835333366ffcc37c6edfdc63aa0dbb03efa04c7",
+  "glbBytes": 1412228,
+  "objectCount": 36,
+  "meshes": {
+    "abductor-pollicis-longus-muscles-abductor-pollicis-longus-left": {
+      "source": "Abductor pollicis longus.l",
+      "minMetres": [
+        0.2349,
+        0.8389,
+        -0.0326
+      ],
+      "maxMetres": [
+        0.299,
+        1.0267,
+        0.0312
+      ]
+    },
+    "abductor-pollicis-longus-muscles-abductor-pollicis-longus-right": {
+      "source": "Abductor pollicis longus.r",
+      "minMetres": [
+        -0.299,
+        0.8389,
+        -0.0326
+      ],
+      "maxMetres": [
+        -0.2349,
+        1.0267,
+        0.0312
+      ]
+    },
+    "extensor-carpi-radialis-brevis-muscles-extensor-carpi-radialis-brevis-left": {
+      "source": "Extensor carpi radialis brevis.l",
+      "minMetres": [
+        0.2359,
+        0.8257,
+        -0.0531
+      ],
+      "maxMetres": [
+        0.2817,
+        1.1384,
+        0.0148
+      ]
+    },
+    "extensor-carpi-radialis-brevis-muscles-extensor-carpi-radialis-brevis-right": {
+      "source": "Extensor carpi radialis brevis.r",
+      "minMetres": [
+        -0.2817,
+        0.8257,
+        -0.0531
+      ],
+      "maxMetres": [
+        -0.2359,
+        1.1384,
+        0.0148
+      ]
+    },
+    "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-left": {
+      "source": "Extensor carpi radialis longus.l",
+      "minMetres": [
+        0.2273,
+        0.829,
+        -0.0502
+      ],
+      "maxMetres": [
+        0.287,
+        1.1619,
+        0.0201
+      ]
+    },
+    "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-right": {
+      "source": "Extensor carpi radialis longus.r",
+      "minMetres": [
+        -0.287,
+        0.829,
+        -0.0502
+      ],
+      "maxMetres": [
+        -0.2273,
+        1.1619,
+        0.0201
+      ]
+    },
+    "extensor-carpi-ulnaris-muscles-humeral-head-of-extensor-carpi-ulnaris-left": {
+      "source": "Humeral head of extensor carpi ulnaris.l",
+      "minMetres": [
+        0.2258,
+        0.8415,
+        -0.0596
+      ],
+      "maxMetres": [
+        0.245,
+        1.1304,
+        0.0178
+      ]
+    },
+    "extensor-carpi-ulnaris-muscles-humeral-head-of-extensor-carpi-ulnaris-right": {
+      "source": "Humeral head of extensor carpi ulnaris.r",
+      "minMetres": [
+        -0.245,
+        0.8415,
+        -0.0596
+      ],
+      "maxMetres": [
+        -0.2258,
+        1.1304,
+        0.0178
+      ]
+    },
+    "extensor-carpi-ulnaris-muscles-ulnar-head-of-extensor-carpi-ulnaris-left": {
+      "source": "Ulnar head of extensor carpi ulnaris.l",
+      "minMetres": [
+        0.2203,
+        0.8293,
+        -0.0322
+      ],
+      "maxMetres": [
+        0.2434,
+        1.0343,
+        0.0248
+      ]
+    },
+    "extensor-carpi-ulnaris-muscles-ulnar-head-of-extensor-carpi-ulnaris-right": {
+      "source": "Ulnar head of extensor carpi ulnaris.r",
+      "minMetres": [
+        -0.2434,
+        0.8293,
+        -0.0322
+      ],
+      "maxMetres": [
+        -0.2203,
+        1.0343,
+        0.0248
+      ]
+    },
+    "extensor-digiti-minimi-muscles-extensor-digiti-minimi-left": {
+      "source": "Extensor digiti minimi.l",
+      "minMetres": [
+        0.2344,
+        0.7725,
+        -0.0494
+      ],
+      "maxMetres": [
+        0.2512,
+        1.1084,
+        0.0431
+      ]
+    },
+    "extensor-digiti-minimi-muscles-extensor-digiti-minimi-right": {
+      "source": "Extensor digiti minimi.r",
+      "minMetres": [
+        -0.2512,
+        0.7725,
+        -0.0494
+      ],
+      "maxMetres": [
+        -0.2344,
+        1.1084,
+        0.0431
+      ]
+    },
+    "extensor-digitorum-muscles-extensor-digitorum-left": {
+      "source": "Extensor digitorum.l",
+      "minMetres": [
+        0.2297,
+        0.7244,
+        -0.0582
+      ],
+      "maxMetres": [
+        0.3151,
+        1.119,
+        0.0627
+      ]
+    },
+    "extensor-digitorum-muscles-extensor-digitorum-right": {
+      "source": "Extensor digitorum.r",
+      "minMetres": [
+        -0.3151,
+        0.7244,
+        -0.0582
+      ],
+      "maxMetres": [
+        -0.2297,
+        1.119,
+        0.0627
+      ]
+    },
+    "extensor-indicis-muscles-extensor-indicis-left": {
+      "source": "Extensor indicis.l",
+      "minMetres": [
+        0.237,
+        0.7149,
+        -0.0067
+      ],
+      "maxMetres": [
+        0.3178,
+        0.9209,
+        0.0744
+      ]
+    },
+    "extensor-indicis-muscles-extensor-indicis-right": {
+      "source": "Extensor indicis.r",
+      "minMetres": [
+        -0.3178,
+        0.7149,
+        -0.0067
+      ],
+      "maxMetres": [
+        -0.237,
+        0.9209,
+        0.0744
+      ]
+    },
+    "extensor-pollicis-brevis-muscles-extensor-pollicis-brevis-left": {
+      "source": "Extensor pollicis brevis.l",
+      "minMetres": [
+        0.2426,
+        0.8074,
+        -0.011
+      ],
+      "maxMetres": [
+        0.3217,
+        0.9478,
+        0.0476
+      ]
+    },
+    "extensor-pollicis-brevis-muscles-extensor-pollicis-brevis-right": {
+      "source": "Extensor pollicis brevis.r",
+      "minMetres": [
+        -0.3217,
+        0.8074,
+        -0.011
+      ],
+      "maxMetres": [
+        -0.2426,
+        0.9478,
+        0.0476
+      ]
+    },
+    "extensor-pollicis-longus-muscles-extensor-pollicis-longus-left": {
+      "source": "Extensor pollicis longus.l",
+      "minMetres": [
+        0.2318,
+        0.7812,
+        -0.0268
+      ],
+      "maxMetres": [
+        0.33,
+        0.9903,
+        0.0638
+      ]
+    },
+    "extensor-pollicis-longus-muscles-extensor-pollicis-longus-right": {
+      "source": "Extensor pollicis longus.r",
+      "minMetres": [
+        -0.33,
+        0.7812,
+        -0.0268
+      ],
+      "maxMetres": [
+        -0.2318,
+        0.9903,
+        0.0638
+      ]
+    },
+    "flexor-carpi-radialis-muscles-flexor-carpi-radialis-left": {
+      "source": "Flexor carpi radialis.l",
+      "minMetres": [
+        0.1904,
+        0.8305,
+        -0.0316
+      ],
+      "maxMetres": [
+        0.281,
+        1.1163,
+        0.0361
+      ]
+    },
+    "flexor-carpi-radialis-muscles-flexor-carpi-radialis-right": {
+      "source": "Flexor carpi radialis.r",
+      "minMetres": [
+        -0.281,
+        0.8305,
+        -0.0316
+      ],
+      "maxMetres": [
+        -0.1904,
+        1.1163,
+        0.0361
+      ]
+    },
+    "flexor-carpi-ulnaris-muscles-humeral-head-of-flexor-carpi-ulnaris-left": {
+      "source": "Humeral head of flexor carpi ulnaris.l",
+      "minMetres": [
+        0.1836,
+        0.8315,
+        -0.0418
+      ],
+      "maxMetres": [
+        0.2546,
+        1.107,
+        0.0363
+      ]
+    },
+    "flexor-carpi-ulnaris-muscles-humeral-head-of-flexor-carpi-ulnaris-right": {
+      "source": "Humeral head of flexor carpi ulnaris.r",
+      "minMetres": [
+        -0.2546,
+        0.8315,
+        -0.0418
+      ],
+      "maxMetres": [
+        -0.1836,
+        1.107,
+        0.0363
+      ]
+    },
+    "flexor-carpi-ulnaris-muscles-ulnar-head-of-flexor-carpi-ulnaris-left": {
+      "source": "Ulnar head of flexor carpi ulnaris.l",
+      "minMetres": [
+        0.1954,
+        0.8818,
+        -0.0559
+      ],
+      "maxMetres": [
+        0.2371,
+        1.1019,
+        0.0149
+      ]
+    },
+    "flexor-carpi-ulnaris-muscles-ulnar-head-of-flexor-carpi-ulnaris-right": {
+      "source": "Ulnar head of flexor carpi ulnaris.r",
+      "minMetres": [
+        -0.2371,
+        0.8818,
+        -0.0559
+      ],
+      "maxMetres": [
+        -0.1954,
+        1.1019,
+        0.0149
+      ]
+    },
+    "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-left": {
+      "source": "Flexor digitorum profundus.l",
+      "minMetres": [
+        0.2105,
+        0.7115,
+        -0.034
+      ],
+      "maxMetres": [
+        0.317,
+        1.0765,
+        0.0882
+      ]
+    },
+    "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-right": {
+      "source": "Flexor digitorum profundus.r",
+      "minMetres": [
+        -0.317,
+        0.7115,
+        -0.034
+      ],
+      "maxMetres": [
+        -0.2105,
+        1.0765,
+        0.0882
+      ]
+    },
+    "flexor-digitorum-superficialis-muscles-humero-ulnar-head-of-flexor-digitorum-superficialis-left": {
+      "source": "Humero-ulnar head of flexor digitorum superficialis.l",
+      "minMetres": [
+        0.184,
+        0.7221,
+        -0.0351
+      ],
+      "maxMetres": [
+        0.316,
+        1.1118,
+        0.0686
+      ]
+    },
+    "flexor-digitorum-superficialis-muscles-humero-ulnar-head-of-flexor-digitorum-superficialis-right": {
+      "source": "Humero-ulnar head of flexor digitorum superficialis.r",
+      "minMetres": [
+        -0.316,
+        0.7221,
+        -0.0351
+      ],
+      "maxMetres": [
+        -0.184,
+        1.1118,
+        0.0686
+      ]
+    },
+    "flexor-digitorum-superficialis-muscles-radial-head-of-flexor-digitorum-superficialis-left": {
+      "source": "Radial head of flexor digitorum superficialis.l",
+      "minMetres": [
+        0.2332,
+        0.8642,
+        -0.0209
+      ],
+      "maxMetres": [
+        0.2623,
+        1.0491,
+        0.0328
+      ]
+    },
+    "flexor-digitorum-superficialis-muscles-radial-head-of-flexor-digitorum-superficialis-right": {
+      "source": "Radial head of flexor digitorum superficialis.r",
+      "minMetres": [
+        -0.2623,
+        0.8642,
+        -0.0209
+      ],
+      "maxMetres": [
+        -0.2332,
+        1.0491,
+        0.0328
+      ]
+    },
+    "flexor-pollicis-longus-muscles-flexor-pollicis-longus-left": {
+      "source": "Flexor pollicis longus.l",
+      "minMetres": [
+        0.2463,
+        0.7836,
+        -0.0144
+      ],
+      "maxMetres": [
+        0.3244,
+        1.0218,
+        0.0664
+      ]
+    },
+    "flexor-pollicis-longus-muscles-flexor-pollicis-longus-right": {
+      "source": "Flexor pollicis longus.r",
+      "minMetres": [
+        -0.3244,
+        0.7836,
+        -0.0144
+      ],
+      "maxMetres": [
+        -0.2463,
+        1.0218,
+        0.0664
+      ]
+    },
+    "palmaris-longus-muscles-palmaris-longus-muscle-left": {
+      "source": "Palmaris longus muscle.l",
+      "minMetres": [
+        0.185,
+        0.7813,
+        -0.0308
+      ],
+      "maxMetres": [
+        0.3002,
+        1.1126,
+        0.0496
+      ]
+    },
+    "palmaris-longus-muscles-palmaris-longus-muscle-right": {
+      "source": "Palmaris longus muscle.r",
+      "minMetres": [
+        -0.3002,
+        0.7813,
+        -0.0308
+      ],
+      "maxMetres": [
+        -0.185,
+        1.1126,
+        0.0496
+      ]
+    }
+  },
+  "mappingNotes": [
+    {
+      "structure": "flexor-carpi-ulnaris-muscles",
+      "showAs": "Flexor carpi ulnaris (humeral head, ulnar head)",
+      "zAnatomyName": "Humeral head of flexor carpi ulnaris / Ulnar head of flexor carpi ulnaris",
+      "why": "Z-Anatomy models the two heads as separate meshes; both are in one group and are opened from the text links."
+    },
+    {
+      "structure": "extensor-carpi-ulnaris-muscles",
+      "showAs": "Extensor carpi ulnaris (humeral head, ulnar head)",
+      "zAnatomyName": "Humeral head of extensor carpi ulnaris / Ulnar head of extensor carpi ulnaris",
+      "why": "Two meshes in the source, as above."
+    },
+    {
+      "structure": "flexor-digitorum-superficialis-muscles",
+      "showAs": "Flexor digitorum superficialis (humero-ulnar head, radial head)",
+      "zAnatomyName": "Humero-ulnar head of flexor digitorum superficialis / Radial head of flexor digitorum superficialis",
+      "why": "Two meshes in the source, as above."
+    }
+  ]
+}

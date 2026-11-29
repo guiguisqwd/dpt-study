@@ -626,6 +626,13 @@
      ]
     },
     {
+     "type": "paragraph",
+     "text": {
+      "en": "In the 3D model, two of these muscles appear as two meshes each: the humeral head of flexor carpi ulnaris and the ulnar head of flexor carpi ulnaris, and the humero-ulnar head of flexor digitorum superficialis and the radial head of flexor digitorum superficialis. The links in this paragraph open each of them.",
+      "zh": "在 3D 模型里，这组肌肉有两块各分成两块网格：尺侧腕屈肌肱头（humeral head of flexor carpi ulnaris）和尺侧腕屈肌尺头（ulnar head of flexor carpi ulnaris）；指浅屈肌肱尺头（humero-ulnar head of flexor digitorum superficialis）和指浅屈肌桡头（radial head of flexor digitorum superficialis）。本段里的链接分别打开它们。"
+     }
+    },
+    {
      "type": "sources",
      "ids": [
       "m-tma-anterior-forearm",
@@ -667,6 +674,13 @@
       "extensor-digiti-minimi",
       "extensor-carpi-ulnaris"
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In the 3D model, extensor carpi ulnaris appears as two meshes, the humeral head of extensor carpi ulnaris and the ulnar head of extensor carpi ulnaris. The links in this paragraph open each of them.",
+      "zh": "在 3D 模型里，尺侧腕伸肌分成两块网格：尺侧腕伸肌肱头（humeral head of extensor carpi ulnaris）和尺侧腕伸肌尺头（ulnar head of extensor carpi ulnaris）。本段里的链接分别打开它们。"
+     }
     },
     {
      "type": "paragraph",
@@ -3119,11 +3133,8 @@
     "en": "Median nerve (C6, C7)",
     "zh": "正中神经（C6、C7）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "flexor-carpi-radialis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-04"
    ],
@@ -3163,11 +3174,8 @@
     "en": "Median nerve (C7, C8)",
     "zh": "正中神经（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "palmaris-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-04"
    ],
@@ -3207,8 +3215,8 @@
    },
    "modelTermId": null,
    "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
+    "en": "The 3D model shows this muscle as two separate meshes, the humeral head and the ulnar head; the links in the paragraph below the muscle cards open each head.",
+    "zh": "3D 模型把这块肌分成肱头和尺头两块网格；肌肉卡片下方那一段里的链接分别打开两个头。"
    },
    "diagramIds": [
     "fig-04"
@@ -3250,8 +3258,8 @@
    },
    "modelTermId": null,
    "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
+    "en": "The 3D model shows this muscle as two separate meshes, the humero-ulnar head and the radial head; the links in the paragraph below the muscle cards open each head.",
+    "zh": "3D 模型把这块肌分成肱尺头和桡头两块网格；肌肉卡片下方那一段里的链接分别打开两个头。"
    },
    "diagramIds": [
     "fig-05"
@@ -3292,11 +3300,8 @@
     "en": "Lateral half (index and middle fingers): anterior interosseous branch of the median nerve (C8, T1). Medial half (ring and little fingers): ulnar nerve (C8, T1)",
     "zh": "外侧半（示指、中指）：正中神经的骨间前神经（C8、T1）。内侧半（环指、小指）：尺神经（C8、T1）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "flexor-digitorum-profundus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-05"
    ],
@@ -3337,11 +3342,8 @@
     "en": "Anterior interosseous branch of the median nerve (C7, C8)",
     "zh": "正中神经的骨间前神经（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "flexor-pollicis-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-05"
    ],
@@ -3381,11 +3383,8 @@
     "en": "Radial nerve, by a branch given off before the nerve divides (C6, C7; one description gives C5–C8)",
     "zh": "桡神经，在桡神经分成深浅两支之前发出的肌支（C6、C7；有资料写 C5–C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "extensor-carpi-radialis-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -3425,11 +3424,8 @@
     "en": "Deep branch of the radial nerve (C7, C8)",
     "zh": "桡神经深支（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "extensor-carpi-radialis-brevis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -3468,11 +3464,8 @@
     "en": "Posterior interosseous nerve, the continuation of the deep branch of the radial nerve (C7, C8)",
     "zh": "骨间后神经，即桡神经深支的延续（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "extensor-digitorum",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -3513,11 +3506,8 @@
     "en": "Posterior interosseous nerve (C7, C8)",
     "zh": "骨间后神经（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "extensor-digiti-minimi",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -3557,8 +3547,8 @@
    },
    "modelTermId": null,
    "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
+    "en": "The 3D model shows this muscle as two separate meshes, the humeral head and the ulnar head; the links in the paragraph below the muscle cards open each head.",
+    "zh": "3D 模型把这块肌分成肱头和尺头两块网格；肌肉卡片下方那一段里的链接分别打开两个头。"
    },
    "diagramIds": [
     "fig-06"
@@ -3598,11 +3588,8 @@
     "en": "Posterior interosseous nerve (C7, C8)",
     "zh": "骨间后神经（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "abductor-pollicis-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -3643,11 +3630,8 @@
     "en": "Posterior interosseous nerve (C7, C8)",
     "zh": "骨间后神经（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "extensor-pollicis-brevis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -3687,11 +3671,8 @@
     "en": "Posterior interosseous nerve (C7, C8)",
     "zh": "骨间后神经（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "extensor-pollicis-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -3732,11 +3713,8 @@
     "en": "Posterior interosseous nerve (C7, C8)",
     "zh": "骨间后神经（C7、C8）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model has no forearm muscles; adding them needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有前臂肌；补上它们需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "extensor-indicis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -7946,6 +7924,30 @@
   {
    "en": "transverse head",
    "term": "adductor-pollicis-transverse-head"
+  },
+  {
+   "en": "humeral head of flexor carpi ulnaris",
+   "term": "flexor-carpi-ulnaris-humeral-head"
+  },
+  {
+   "en": "ulnar head of flexor carpi ulnaris",
+   "term": "flexor-carpi-ulnaris-ulnar-head"
+  },
+  {
+   "en": "humero-ulnar head of flexor digitorum superficialis",
+   "term": "flexor-digitorum-superficialis-humero-ulnar-head"
+  },
+  {
+   "en": "radial head of flexor digitorum superficialis",
+   "term": "flexor-digitorum-superficialis-radial-head"
+  },
+  {
+   "en": "humeral head of extensor carpi ulnaris",
+   "term": "extensor-carpi-ulnaris-humeral-head"
+  },
+  {
+   "en": "ulnar head of extensor carpi ulnaris",
+   "term": "extensor-carpi-ulnaris-ulnar-head"
   },
   {
    "en": "first metacarpal",

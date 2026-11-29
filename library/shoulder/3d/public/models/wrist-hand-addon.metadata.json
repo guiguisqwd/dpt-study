@@ -1,0 +1,775 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "vanatome-human",
+  "atlasVersion": "1.4.0",
+  "buildId": "994e6cc8ffbb212e",
+  "bundleId": "wrist-hand-addon",
+  "nodeCount": 36,
+  "structures": [
+    {
+      "id": "abductor-pollicis-longus-muscles",
+      "name": "Abductor pollicis longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.4299,
+        -0.0049
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "abductor-pollicis-longus-muscles-abductor-pollicis-longus-left",
+      "name": "Abductor pollicis longus.l",
+      "kind": "part",
+      "parentId": "abductor-pollicis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.8687,
+        0.4299,
+        -0.0049
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "abductor-pollicis-longus-muscles-abductor-pollicis-longus-right",
+      "name": "Abductor pollicis longus.r",
+      "kind": "part",
+      "parentId": "abductor-pollicis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.8687,
+        0.4299,
+        -0.0049
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-radialis-brevis-muscles",
+      "name": "Extensor carpi radialis brevis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.7743,
+        -0.134
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-carpi-radialis-brevis-muscles-extensor-carpi-radialis-brevis-left",
+      "name": "Extensor carpi radialis brevis.l",
+      "kind": "part",
+      "parentId": "extensor-carpi-radialis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.8116,
+        0.7743,
+        -0.134
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-radialis-brevis-muscles-extensor-carpi-radialis-brevis-right",
+      "name": "Extensor carpi radialis brevis.r",
+      "kind": "part",
+      "parentId": "extensor-carpi-radialis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.8116,
+        0.7743,
+        -0.134
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-radialis-longus-muscles",
+      "name": "Extensor carpi radialis longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.8683,
+        -0.1055
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-left",
+      "name": "Extensor carpi radialis longus.l",
+      "kind": "part",
+      "parentId": "extensor-carpi-radialis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.8,
+        0.8683,
+        -0.1055
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-right",
+      "name": "Extensor carpi radialis longus.r",
+      "kind": "part",
+      "parentId": "extensor-carpi-radialis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.8,
+        0.8683,
+        -0.1055
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-ulnaris-muscles",
+      "name": "Extensor carpi ulnaris",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.7592,
+        -0.1218
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-carpi-ulnaris-muscles-humeral-head-of-extensor-carpi-ulnaris-left",
+      "name": "Humeral head of extensor carpi ulnaris.l",
+      "kind": "part",
+      "parentId": "extensor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.6478,
+        0.8018,
+        -0.1464
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-ulnaris-muscles-humeral-head-of-extensor-carpi-ulnaris-right",
+      "name": "Humeral head of extensor carpi ulnaris.r",
+      "kind": "part",
+      "parentId": "extensor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.6478,
+        0.8019,
+        -0.1464
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-ulnaris-muscles-ulnar-head-of-extensor-carpi-ulnaris-left",
+      "name": "Ulnar head of extensor carpi ulnaris.l",
+      "kind": "part",
+      "parentId": "extensor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.6229,
+        0.4225,
+        -0.0259
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-carpi-ulnaris-muscles-ulnar-head-of-extensor-carpi-ulnaris-right",
+      "name": "Ulnar head of extensor carpi ulnaris.r",
+      "kind": "part",
+      "parentId": "extensor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.6229,
+        0.4225,
+        -0.0259
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-digiti-minimi-muscles",
+      "name": "Extensor digiti minimi",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.4828,
+        -0.0222
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-digiti-minimi-muscles-extensor-digiti-minimi-left",
+      "name": "Extensor digiti minimi.l",
+      "kind": "part",
+      "parentId": "extensor-digiti-minimi-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.6997,
+        0.4828,
+        -0.0222
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-digiti-minimi-muscles-extensor-digiti-minimi-right",
+      "name": "Extensor digiti minimi.r",
+      "kind": "part",
+      "parentId": "extensor-digiti-minimi-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.6997,
+        0.4828,
+        -0.0222
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-digitorum-muscles",
+      "name": "Extensor digitorum",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.3517,
+        0.0156
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-digitorum-muscles-extensor-digitorum-left",
+      "name": "Extensor digitorum.l",
+      "kind": "part",
+      "parentId": "extensor-digitorum-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.9068,
+        0.3517,
+        0.0156
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-digitorum-muscles-extensor-digitorum-right",
+      "name": "Extensor digitorum.r",
+      "kind": "part",
+      "parentId": "extensor-digitorum-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.9068,
+        0.3517,
+        0.0156
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-indicis-muscles",
+      "name": "Extensor indicis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        -0.3747,
+        0.2368
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-indicis-muscles-extensor-indicis-left",
+      "name": "Extensor indicis.l",
+      "kind": "part",
+      "parentId": "extensor-indicis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.9418,
+        -0.3747,
+        0.2368
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-indicis-muscles-extensor-indicis-right",
+      "name": "Extensor indicis.r",
+      "kind": "part",
+      "parentId": "extensor-indicis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.9418,
+        -0.3747,
+        0.2368
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-pollicis-brevis-muscles",
+      "name": "Extensor pollicis brevis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.0431,
+        0.1281
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-pollicis-brevis-muscles-extensor-pollicis-brevis-left",
+      "name": "Extensor pollicis brevis.l",
+      "kind": "part",
+      "parentId": "extensor-pollicis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.975,
+        0.0431,
+        0.1281
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-pollicis-brevis-muscles-extensor-pollicis-brevis-right",
+      "name": "Extensor pollicis brevis.r",
+      "kind": "part",
+      "parentId": "extensor-pollicis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.975,
+        0.0431,
+        0.1281
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-pollicis-longus-muscles",
+      "name": "Extensor pollicis longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.1003,
+        0.1297
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "extensor-pollicis-longus-muscles-extensor-pollicis-longus-left",
+      "name": "Extensor pollicis longus.l",
+      "kind": "part",
+      "parentId": "extensor-pollicis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.9663,
+        0.1003,
+        0.1297
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "extensor-pollicis-longus-muscles-extensor-pollicis-longus-right",
+      "name": "Extensor pollicis longus.r",
+      "kind": "part",
+      "parentId": "extensor-pollicis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.9663,
+        0.1003,
+        0.1297
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-carpi-radialis-muscles",
+      "name": "Flexor carpi radialis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.7137,
+        0.0158
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "flexor-carpi-radialis-muscles-flexor-carpi-radialis-left",
+      "name": "Flexor carpi radialis.l",
+      "kind": "part",
+      "parentId": "flexor-carpi-radialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.6501,
+        0.7137,
+        0.0158
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-carpi-radialis-muscles-flexor-carpi-radialis-right",
+      "name": "Flexor carpi radialis.r",
+      "kind": "part",
+      "parentId": "flexor-carpi-radialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.6501,
+        0.7137,
+        0.0158
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-carpi-ulnaris-muscles",
+      "name": "Flexor carpi ulnaris",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.6845,
+        -0.0689
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "flexor-carpi-ulnaris-muscles-humeral-head-of-flexor-carpi-ulnaris-left",
+      "name": "Humeral head of flexor carpi ulnaris.l",
+      "kind": "part",
+      "parentId": "flexor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.5336,
+        0.6845,
+        -0.0195
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-carpi-ulnaris-muscles-humeral-head-of-flexor-carpi-ulnaris-right",
+      "name": "Humeral head of flexor carpi ulnaris.r",
+      "kind": "part",
+      "parentId": "flexor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.5336,
+        0.6845,
+        -0.0195
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-carpi-ulnaris-muscles-ulnar-head-of-flexor-carpi-ulnaris-left",
+      "name": "Ulnar head of flexor carpi ulnaris.l",
+      "kind": "part",
+      "parentId": "flexor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.5139,
+        0.8429,
+        -0.1438
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-carpi-ulnaris-muscles-ulnar-head-of-flexor-carpi-ulnaris-right",
+      "name": "Ulnar head of flexor carpi ulnaris.r",
+      "kind": "part",
+      "parentId": "flexor-carpi-ulnaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.5139,
+        0.8429,
+        -0.1438
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-digitorum-profundus-muscles",
+      "name": "Flexor digitorum profundus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.158,
+        0.1898
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-left",
+      "name": "Flexor digitorum profundus.l",
+      "kind": "part",
+      "parentId": "flexor-digitorum-profundus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.8462,
+        0.158,
+        0.1898
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-right",
+      "name": "Flexor digitorum profundus.r",
+      "kind": "part",
+      "parentId": "flexor-digitorum-profundus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.8462,
+        0.158,
+        0.1898
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-digitorum-superficialis-muscles",
+      "name": "Flexor digitorum superficialis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.3188,
+        0.1172
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "flexor-digitorum-superficialis-muscles-humero-ulnar-head-of-flexor-digitorum-superficialis-left",
+      "name": "Humero-ulnar head of flexor digitorum superficialis.l",
+      "kind": "part",
+      "parentId": "flexor-digitorum-superficialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.7499,
+        0.3188,
+        0.1172
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-digitorum-superficialis-muscles-humero-ulnar-head-of-flexor-digitorum-superficialis-right",
+      "name": "Humero-ulnar head of flexor digitorum superficialis.r",
+      "kind": "part",
+      "parentId": "flexor-digitorum-superficialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.7499,
+        0.3188,
+        0.1172
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-digitorum-superficialis-muscles-radial-head-of-flexor-digitorum-superficialis-left",
+      "name": "Radial head of flexor digitorum superficialis.l",
+      "kind": "part",
+      "parentId": "flexor-digitorum-superficialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.7342,
+        0.5966,
+        0.0414
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-digitorum-superficialis-muscles-radial-head-of-flexor-digitorum-superficialis-right",
+      "name": "Radial head of flexor digitorum superficialis.r",
+      "kind": "part",
+      "parentId": "flexor-digitorum-superficialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.7342,
+        0.5966,
+        0.0414
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-pollicis-longus-muscles",
+      "name": "Flexor pollicis longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.2189,
+        0.1821
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "flexor-pollicis-longus-muscles-flexor-pollicis-longus-left",
+      "name": "Flexor pollicis longus.l",
+      "kind": "part",
+      "parentId": "flexor-pollicis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.9974,
+        0.2189,
+        0.1821
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "flexor-pollicis-longus-muscles-flexor-pollicis-longus-right",
+      "name": "Flexor pollicis longus.r",
+      "kind": "part",
+      "parentId": "flexor-pollicis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.9974,
+        0.2189,
+        0.1821
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "palmaris-longus-muscles",
+      "name": "Palmaris longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.5286,
+        0.0658
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "palmaris-longus-muscles-palmaris-longus-muscle-left",
+      "name": "Palmaris longus muscle.l",
+      "kind": "part",
+      "parentId": "palmaris-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.698,
+        0.5286,
+        0.0658
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "palmaris-longus-muscles-palmaris-longus-muscle-right",
+      "name": "Palmaris longus muscle.r",
+      "kind": "part",
+      "parentId": "palmaris-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.698,
+        0.5286,
+        0.0658
+      ],
+      "objectCount": 1
+    }
+  ]
+}
