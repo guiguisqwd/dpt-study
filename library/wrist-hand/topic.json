@@ -1,0 +1,1586 @@
+{
+  "schemaVersion": 1,
+  "id": "wrist-hand",
+  "title": {
+    "en": "Wrist and hand",
+    "zh": "腕与手"
+  },
+  "summary": {
+    "en": "The wrist and hand: the carpal bones, the joints from the distal radioulnar joint to the fingertips, the forearm muscles that cross the wrist and the intrinsic muscles of the hand, the median, ulnar and radial nerves, grip, clinical anatomy and review.",
+    "zh": "腕与手：腕骨、从桡尺远侧关节到指尖的关节、跨过腕的前臂肌和手内在肌、正中神经、尺神经和桡神经，以及抓握、临床解剖与复习。"
+  },
+  "region": {
+    "en": "Wrist and hand",
+    "zh": "腕与手部"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "scaphoid",
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "radius",
+        "name": {
+          "en": "Radius",
+          "zh": "桡骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-radius-right",
+          "left": "appendicular-skeleton-radius-left"
+        }
+      },
+      {
+        "id": "ulna",
+        "name": {
+          "en": "Ulna",
+          "zh": "尺骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-ulna-right",
+          "left": "appendicular-skeleton-ulna-left"
+        }
+      },
+      {
+        "id": "scaphoid",
+        "name": {
+          "en": "Scaphoid bone",
+          "zh": "手舟骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-scaphoid-bone-right",
+          "left": "appendicular-skeleton-scaphoid-bone-left"
+        }
+      },
+      {
+        "id": "lunate",
+        "name": {
+          "en": "Lunate bone",
+          "zh": "月骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-lunate-bone-right",
+          "left": "appendicular-skeleton-lunate-bone-left"
+        }
+      },
+      {
+        "id": "triquetrum",
+        "name": {
+          "en": "Triquetrum bone",
+          "zh": "三角骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-triquetrum-bone-right",
+          "left": "appendicular-skeleton-triquetrum-bone-left"
+        }
+      },
+      {
+        "id": "pisiform",
+        "name": {
+          "en": "Pisiform bone",
+          "zh": "豌豆骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-pisiform-bone-right",
+          "left": "appendicular-skeleton-pisiform-bone-left"
+        }
+      },
+      {
+        "id": "trapezium",
+        "name": {
+          "en": "Trapezium bone",
+          "zh": "大多角骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-trapezium-bone-right",
+          "left": "appendicular-skeleton-trapezium-bone-left"
+        }
+      },
+      {
+        "id": "trapezoid",
+        "name": {
+          "en": "Trapezoid bone",
+          "zh": "小多角骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-trapezoid-bone-right",
+          "left": "appendicular-skeleton-trapezoid-bone-left"
+        }
+      },
+      {
+        "id": "capitate",
+        "name": {
+          "en": "Capitate bone",
+          "zh": "头状骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-capitate-bone-right",
+          "left": "appendicular-skeleton-capitate-bone-left"
+        }
+      },
+      {
+        "id": "hamate",
+        "name": {
+          "en": "Hamate bone",
+          "zh": "钩骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-hamate-bone-right",
+          "left": "appendicular-skeleton-hamate-bone-left"
+        }
+      },
+      {
+        "id": "first-metacarpal",
+        "name": {
+          "en": "First metacarpal bone",
+          "zh": "第 1 掌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-first-metacarpal-bone-right",
+          "left": "appendicular-skeleton-first-metacarpal-bone-left"
+        }
+      },
+      {
+        "id": "second-metacarpal",
+        "name": {
+          "en": "Second metacarpal bone",
+          "zh": "第 2 掌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-second-metacarpal-bone-right",
+          "left": "appendicular-skeleton-second-metacarpal-bone-left"
+        }
+      },
+      {
+        "id": "third-metacarpal",
+        "name": {
+          "en": "Third metacarpal bone",
+          "zh": "第 3 掌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-third-metacarpal-bone-right",
+          "left": "appendicular-skeleton-third-metacarpal-bone-left"
+        }
+      },
+      {
+        "id": "fourth-metacarpal",
+        "name": {
+          "en": "Fourth metacarpal bone",
+          "zh": "第 4 掌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-fourth-metacarpal-bone-right",
+          "left": "appendicular-skeleton-fourth-metacarpal-bone-left"
+        }
+      },
+      {
+        "id": "fifth-metacarpal",
+        "name": {
+          "en": "Fifth metacarpal bone",
+          "zh": "第 5 掌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-fifth-metacarpal-bone-right",
+          "left": "appendicular-skeleton-fifth-metacarpal-bone-left"
+        }
+      },
+      {
+        "id": "abductor-pollicis-brevis",
+        "name": {
+          "en": "Abductor pollicis brevis",
+          "zh": "拇短展肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-abductor-pollicis-brevis-right",
+          "left": "hand-muscles-abductor-pollicis-brevis-left"
+        }
+      },
+      {
+        "id": "flexor-pollicis-brevis-superficial-head",
+        "name": {
+          "en": "Superficial head of flexor pollicis brevis",
+          "zh": "拇短屈肌浅头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-superficial-head-of-flexor-pollicis-brevis-right",
+          "left": "hand-muscles-superficial-head-of-flexor-pollicis-brevis-left"
+        }
+      },
+      {
+        "id": "flexor-pollicis-brevis-deep-head",
+        "name": {
+          "en": "Deep head of flexor pollicis brevis",
+          "zh": "拇短屈肌深头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-deep-head-of-flexor-pollicis-brevis-right",
+          "left": "hand-muscles-deep-head-of-flexor-pollicis-brevis-left"
+        }
+      },
+      {
+        "id": "opponens-pollicis",
+        "name": {
+          "en": "Opponens pollicis",
+          "zh": "拇对掌肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-opponens-pollicis-muscle-right",
+          "left": "hand-muscles-opponens-pollicis-muscle-left"
+        }
+      },
+      {
+        "id": "adductor-pollicis-oblique-head",
+        "name": {
+          "en": "Oblique head of adductor pollicis",
+          "zh": "拇收肌斜头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-oblique-head-of-adductor-pollicis-right",
+          "left": "hand-muscles-oblique-head-of-adductor-pollicis-left"
+        }
+      },
+      {
+        "id": "adductor-pollicis-transverse-head",
+        "name": {
+          "en": "Transverse head of adductor pollicis",
+          "zh": "拇收肌横头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-transverse-head-of-adductor-pollicis-right",
+          "left": "hand-muscles-transverse-head-of-adductor-pollicis-left"
+        }
+      },
+      {
+        "id": "abductor-digiti-minimi-of-hand",
+        "name": {
+          "en": "Abductor digiti minimi of hand",
+          "zh": "小指展肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-abductor-digiti-minimi-of-hand-right",
+          "left": "hand-muscles-abductor-digiti-minimi-of-hand-left"
+        }
+      },
+      {
+        "id": "flexor-digiti-minimi-of-hand",
+        "name": {
+          "en": "Flexor digiti minimi of hand",
+          "zh": "小指短屈肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-flexor-digiti-minimi-of-hand-right",
+          "left": "hand-muscles-flexor-digiti-minimi-of-hand-left"
+        }
+      },
+      {
+        "id": "opponens-digiti-minimi-of-hand",
+        "name": {
+          "en": "Opponens digiti minimi of hand",
+          "zh": "小指对掌肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-opponens-digiti-minimi-muscle-of-hand-right",
+          "left": "hand-muscles-opponens-digiti-minimi-muscle-of-hand-left"
+        }
+      },
+      {
+        "id": "lumbrical-muscles-of-hand",
+        "name": {
+          "en": "Lumbrical muscles of hand",
+          "zh": "蚓状肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-lumbrical-muscles-of-hand-right",
+          "left": "hand-muscles-lumbrical-muscles-of-hand-left"
+        }
+      },
+      {
+        "id": "palmar-interossei-muscles",
+        "name": {
+          "en": "Palmar interossei muscles",
+          "zh": "骨间掌侧肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-palmar-interossei-muscles-right",
+          "left": "hand-muscles-palmar-interossei-muscles-left"
+        }
+      },
+      {
+        "id": "dorsal-interossei-muscles-of-hand",
+        "name": {
+          "en": "Dorsal interossei muscles of hand",
+          "zh": "骨间背侧肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "hand-muscles-dorsal-interossei-muscles-of-hand-right",
+          "left": "hand-muscles-dorsal-interossei-muscles-of-hand-left"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "flexor-carpi-radialis",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor carpi radialis",
+        "zh": "桡侧腕屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "palmaris-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Palmaris longus",
+        "zh": "掌长肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-carpi-ulnaris",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor carpi ulnaris",
+        "zh": "尺侧腕屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-digitorum-superficialis",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor digitorum superficialis",
+        "zh": "指浅屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "superficialis"
+      ]
+    },
+    {
+      "id": "flexor-digitorum-profundus",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor digitorum profundus",
+        "zh": "指深屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "profundus"
+      ]
+    },
+    {
+      "id": "flexor-pollicis-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor pollicis longus",
+        "zh": "拇长屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-carpi-radialis-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor carpi radialis longus",
+        "zh": "桡侧腕长伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "radial extensors",
+        "radial wrist extensors"
+      ]
+    },
+    {
+      "id": "extensor-carpi-radialis-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor carpi radialis brevis",
+        "zh": "桡侧腕短伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "radial extensors",
+        "radial wrist extensors"
+      ]
+    },
+    {
+      "id": "extensor-digitorum",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor digitorum",
+        "zh": "指伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-digiti-minimi",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor digiti minimi",
+        "zh": "小指伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-carpi-ulnaris",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor carpi ulnaris",
+        "zh": "尺侧腕伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "abductor-pollicis-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Abductor pollicis longus",
+        "zh": "拇长展肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-pollicis-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor pollicis brevis",
+        "zh": "拇短伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-pollicis-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor pollicis longus",
+        "zh": "拇长伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-indicis",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor indicis",
+        "zh": "示指伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "abductor-pollicis-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Abductor pollicis brevis",
+        "zh": "拇短展肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "abductor-pollicis-brevis"
+    },
+    {
+      "id": "flexor-pollicis-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor pollicis brevis",
+        "zh": "拇短屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "opponens-pollicis",
+      "kind": "muscle",
+      "name": {
+        "en": "Opponens pollicis",
+        "zh": "拇对掌肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "opponens-pollicis"
+    },
+    {
+      "id": "adductor-pollicis",
+      "kind": "muscle",
+      "name": {
+        "en": "Adductor pollicis",
+        "zh": "拇收肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "abductor-digiti-minimi",
+      "kind": "muscle",
+      "name": {
+        "en": "Abductor digiti minimi",
+        "zh": "小指展肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": "abductor-digiti-minimi-of-hand"
+    },
+    {
+      "id": "flexor-digiti-minimi-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor digiti minimi brevis",
+        "zh": "小指短屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "flexor-digiti-minimi-of-hand"
+    },
+    {
+      "id": "opponens-digiti-minimi",
+      "kind": "muscle",
+      "name": {
+        "en": "Opponens digiti minimi",
+        "zh": "小指对掌肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "opponens-digiti-minimi-of-hand"
+    },
+    {
+      "id": "lumbricals",
+      "kind": "muscle",
+      "name": {
+        "en": "Lumbricals",
+        "zh": "蚓状肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "lumbrical-muscles-of-hand",
+      "aliases": [
+        "lumbrical"
+      ]
+    },
+    {
+      "id": "palmar-interossei",
+      "kind": "muscle",
+      "name": {
+        "en": "Palmar interossei",
+        "zh": "骨间掌侧肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "palmar-interossei-muscles",
+      "aliases": [
+        "palmar interosseous",
+        "interossei"
+      ]
+    },
+    {
+      "id": "dorsal-interossei",
+      "kind": "muscle",
+      "name": {
+        "en": "Dorsal interossei",
+        "zh": "骨间背侧肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "dorsal-interossei-muscles-of-hand",
+      "aliases": [
+        "dorsal interosseous",
+        "interossei"
+      ]
+    },
+    {
+      "id": "median-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Median nerve",
+        "zh": "正中神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ulnar-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Ulnar nerve",
+        "zh": "尺神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Radial nerve",
+        "zh": "桡神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "brachial-plexus",
+      "kind": "nerve",
+      "name": {
+        "en": "Brachial plexus",
+        "zh": "臂丛"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-interosseous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Anterior interosseous nerve",
+        "zh": "骨间前神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-interosseous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Posterior interosseous nerve",
+        "zh": "骨间后神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "recurrent-branch-of-median-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Recurrent branch of the median nerve",
+        "zh": "正中神经返支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "palmar-cutaneous-branch-of-median-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Palmar cutaneous branch of the median nerve",
+        "zh": "正中神经掌皮支"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "deep-branch-of-ulnar-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Deep branch of the ulnar nerve",
+        "zh": "尺神经深支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superficial-branch-of-ulnar-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Superficial branch of the ulnar nerve",
+        "zh": "尺神经浅支"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "deep-branch-of-radial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Deep branch of the radial nerve",
+        "zh": "桡神经深支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superficial-branch-of-radial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Superficial branch of the radial nerve",
+        "zh": "桡神经浅支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radius",
+      "kind": "bone",
+      "name": {
+        "en": "Radius",
+        "zh": "桡骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": "radius"
+    },
+    {
+      "id": "ulna",
+      "kind": "bone",
+      "name": {
+        "en": "Ulna",
+        "zh": "尺骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "ulna"
+    },
+    {
+      "id": "scaphoid",
+      "kind": "bone",
+      "name": {
+        "en": "Scaphoid",
+        "zh": "手舟骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scaphoid"
+    },
+    {
+      "id": "lunate",
+      "kind": "bone",
+      "name": {
+        "en": "Lunate",
+        "zh": "月骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "lunate"
+    },
+    {
+      "id": "triquetrum",
+      "kind": "bone",
+      "name": {
+        "en": "Triquetrum",
+        "zh": "三角骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "triquetrum"
+    },
+    {
+      "id": "pisiform",
+      "kind": "bone",
+      "name": {
+        "en": "Pisiform",
+        "zh": "豌豆骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "pisiform"
+    },
+    {
+      "id": "trapezium",
+      "kind": "bone",
+      "name": {
+        "en": "Trapezium",
+        "zh": "大多角骨"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "trapezium"
+    },
+    {
+      "id": "trapezoid",
+      "kind": "bone",
+      "name": {
+        "en": "Trapezoid",
+        "zh": "小多角骨"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "trapezoid"
+    },
+    {
+      "id": "capitate",
+      "kind": "bone",
+      "name": {
+        "en": "Capitate",
+        "zh": "头状骨"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "capitate"
+    },
+    {
+      "id": "hamate",
+      "kind": "bone",
+      "name": {
+        "en": "Hamate",
+        "zh": "钩骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "hamate"
+    },
+    {
+      "id": "metacarpals",
+      "kind": "bone",
+      "name": {
+        "en": "Metacarpals",
+        "zh": "掌骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "metacarpal"
+      ]
+    },
+    {
+      "id": "phalanges",
+      "kind": "bone",
+      "name": {
+        "en": "Phalanges",
+        "zh": "指骨"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "phalanx"
+      ]
+    },
+    {
+      "id": "radial-styloid-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Radial styloid process",
+        "zh": "桡骨茎突"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "radius"
+    },
+    {
+      "id": "dorsal-tubercle-of-radius",
+      "kind": "landmark",
+      "name": {
+        "en": "Dorsal tubercle of the radius",
+        "zh": "桡骨背结节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "radius"
+    },
+    {
+      "id": "ulnar-notch-of-radius",
+      "kind": "landmark",
+      "name": {
+        "en": "Ulnar notch of the radius",
+        "zh": "桡骨尺切迹"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "radius"
+    },
+    {
+      "id": "head-of-ulna",
+      "kind": "landmark",
+      "name": {
+        "en": "Head of the ulna",
+        "zh": "尺骨头"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "ulna"
+    },
+    {
+      "id": "ulnar-styloid-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Ulnar styloid process",
+        "zh": "尺骨茎突"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "ulna"
+    },
+    {
+      "id": "tubercle-of-scaphoid",
+      "kind": "landmark",
+      "name": {
+        "en": "Tubercle of the scaphoid",
+        "zh": "手舟骨结节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "scaphoid"
+    },
+    {
+      "id": "tubercle-of-trapezium",
+      "kind": "landmark",
+      "name": {
+        "en": "Tubercle of the trapezium",
+        "zh": "大多角骨结节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "trapezium"
+    },
+    {
+      "id": "hook-of-hamate",
+      "kind": "landmark",
+      "name": {
+        "en": "Hook of the hamate",
+        "zh": "钩骨钩"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": "hamate"
+    },
+    {
+      "id": "base-of-first-metacarpal",
+      "kind": "landmark",
+      "name": {
+        "en": "Base of the first metacarpal",
+        "zh": "第 1 掌骨底"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "first-metacarpal"
+    },
+    {
+      "id": "metacarpal-heads",
+      "kind": "landmark",
+      "name": {
+        "en": "Metacarpal heads",
+        "zh": "掌骨头"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anatomical-snuffbox",
+      "kind": "landmark",
+      "name": {
+        "en": "Anatomical snuffbox",
+        "zh": "解剖学鼻烟窝"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-retinaculum",
+      "kind": "landmark",
+      "name": {
+        "en": "Flexor retinaculum",
+        "zh": "屈肌支持带"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-retinaculum",
+      "kind": "landmark",
+      "name": {
+        "en": "Extensor retinaculum",
+        "zh": "伸肌支持带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "carpal-tunnel",
+      "kind": "landmark",
+      "name": {
+        "en": "Carpal tunnel",
+        "zh": "腕管"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ulnar-canal",
+      "kind": "landmark",
+      "name": {
+        "en": "Ulnar canal",
+        "zh": "腕尺管"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "triangular-fibrocartilage-complex",
+      "kind": "landmark",
+      "name": {
+        "en": "Triangular fibrocartilage complex",
+        "zh": "三角纤维软骨复合体"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "TFCC"
+      ]
+    },
+    {
+      "id": "palmar-aponeurosis",
+      "kind": "landmark",
+      "name": {
+        "en": "Palmar aponeurosis",
+        "zh": "掌腱膜"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-expansion",
+      "kind": "landmark",
+      "name": {
+        "en": "Extensor expansion",
+        "zh": "指背腱膜"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "thenar-eminence",
+      "kind": "landmark",
+      "name": {
+        "en": "Thenar eminence",
+        "zh": "大鱼际"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "hypothenar-eminence",
+      "kind": "landmark",
+      "name": {
+        "en": "Hypothenar eminence",
+        "zh": "小鱼际"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "distal-radioulnar-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Distal radioulnar joint",
+        "zh": "桡尺远侧关节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radiocarpal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Radiocarpal joint",
+        "zh": "桡腕关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "midcarpal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Midcarpal joint",
+        "zh": "腕中关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "carpometacarpal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Carpometacarpal joint",
+        "zh": "腕掌关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "metacarpophalangeal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Metacarpophalangeal joint",
+        "zh": "掌指关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "interphalangeal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Interphalangeal joint",
+        "zh": "指间关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lu9",
+      "kind": "acupoint",
+      "name": {
+        "en": "Taiyuan",
+        "zh": "太渊"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "li4",
+      "kind": "acupoint",
+      "name": {
+        "en": "Hegu",
+        "zh": "合谷"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "li5",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yangxi",
+        "zh": "阳溪"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ht7",
+      "kind": "acupoint",
+      "name": {
+        "en": "Shenmen",
+        "zh": "神门"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "si3",
+      "kind": "acupoint",
+      "name": {
+        "en": "Houxi",
+        "zh": "后溪"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pc6",
+      "kind": "acupoint",
+      "name": {
+        "en": "Neiguan",
+        "zh": "内关"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pc7",
+      "kind": "acupoint",
+      "name": {
+        "en": "Daling",
+        "zh": "大陵"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pc8",
+      "kind": "acupoint",
+      "name": {
+        "en": "Laogong",
+        "zh": "劳宫"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "te4",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yangchi",
+        "zh": "阳池"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "te5",
+      "kind": "acupoint",
+      "name": {
+        "en": "Waiguan",
+        "zh": "外关"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    }
+  ]
+}

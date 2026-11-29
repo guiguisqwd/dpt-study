@@ -1,0 +1,392 @@
+{
+  "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07).",
+  "terms": {
+    "Flexor carpi radialis": [
+      "/ˈflɛksər ˈkɑrpaɪ ˌreɪdiˈeɪlɪs/",
+      "FLEK-sur KAR-py ray-dee-AY-lis",
+      "https://www.merriam-webster.com/medical/carpus"
+    ],
+    "Palmaris longus": [
+      "/pælˈmɛrɪs ˈlɔŋɡəs/",
+      "pal-MAIR-is LONG-gus",
+      "https://www.merriam-webster.com/medical/palmaris"
+    ],
+    "Flexor carpi ulnaris": [
+      "/ˈflɛksər ˈkɑrpaɪ ʌlˈnɛrɪs/",
+      "FLEK-sur KAR-py ul-NAIR-is",
+      "https://www.merriam-webster.com/medical/carpus"
+    ],
+    "Flexor digitorum superficialis": [
+      "/ˈflɛksər ˌdɪdʒɪˈtɔrəm ˌsupərˌfɪʃiˈeɪlɪs/",
+      "FLEK-sur dij-ih-TOR-um soo-pur-fish-ee-AY-lis",
+      "https://www.merriam-webster.com/medical/digitorum"
+    ],
+    "Flexor digitorum profundus": [
+      "/ˈflɛksər ˌdɪdʒɪˈtɔrəm proʊˈfʌndəs/",
+      "FLEK-sur dij-ih-TOR-um proh-FUN-dus",
+      "https://www.merriam-webster.com/medical/digitorum"
+    ],
+    "Flexor pollicis longus": [
+      "/ˈflɛksər ˈpɑlɪsɪs ˈlɔŋɡəs/",
+      "FLEK-sur POL-ih-sis LONG-gus",
+      "https://www.merriam-webster.com/medical/pollex"
+    ],
+    "Extensor carpi radialis longus": [
+      "/ɪkˈstɛnsər ˈkɑrpaɪ ˌreɪdiˈeɪlɪs ˈlɔŋɡəs/",
+      "ik-STEN-sur KAR-py ray-dee-AY-lis LONG-gus",
+      "https://www.merriam-webster.com/medical/carpus"
+    ],
+    "Extensor carpi radialis brevis": [
+      "/ɪkˈstɛnsər ˈkɑrpaɪ ˌreɪdiˈeɪlɪs ˈbrɛvɪs/",
+      "ik-STEN-sur KAR-py ray-dee-AY-lis BREV-is",
+      "https://www.merriam-webster.com/medical/carpus"
+    ],
+    "Extensor digitorum": [
+      "/ɪkˈstɛnsər ˌdɪdʒɪˈtɔrəm/",
+      "ik-STEN-sur dij-ih-TOR-um",
+      "https://www.merriam-webster.com/medical/digitorum"
+    ],
+    "Extensor digiti minimi": [
+      "/ɪkˈstɛnsər ˈdɪdʒɪtaɪ ˈmɪnɪmaɪ/",
+      "ik-STEN-sur DIJ-ih-ty MIN-ih-my",
+      "https://www.merriam-webster.com/medical/digitus"
+    ],
+    "Extensor carpi ulnaris": [
+      "/ɪkˈstɛnsər ˈkɑrpaɪ ʌlˈnɛrɪs/",
+      "ik-STEN-sur KAR-py ul-NAIR-is",
+      "https://www.merriam-webster.com/medical/carpus"
+    ],
+    "Abductor pollicis longus": [
+      "/æbˈdʌktər ˈpɑlɪsɪs ˈlɔŋɡəs/",
+      "ab-DUK-tur POL-ih-sis LONG-gus",
+      "https://www.merriam-webster.com/medical/abductor"
+    ],
+    "Extensor pollicis brevis": [
+      "/ɪkˈstɛnsər ˈpɑlɪsɪs ˈbrɛvɪs/",
+      "ik-STEN-sur POL-ih-sis BREV-is",
+      "https://www.merriam-webster.com/medical/pollex"
+    ],
+    "Extensor pollicis longus": [
+      "/ɪkˈstɛnsər ˈpɑlɪsɪs ˈlɔŋɡəs/",
+      "ik-STEN-sur POL-ih-sis LONG-gus",
+      "https://www.merriam-webster.com/medical/pollex"
+    ],
+    "Extensor indicis": [
+      "/ɪkˈstɛnsər ˈɪndɪsɪs/",
+      "ik-STEN-sur IN-dih-sis",
+      "https://www.merriam-webster.com/medical/index"
+    ],
+    "Abductor pollicis brevis": [
+      "/æbˈdʌktər ˈpɑlɪsɪs ˈbrɛvɪs/",
+      "ab-DUK-tur POL-ih-sis BREV-is",
+      "https://www.merriam-webster.com/medical/abductor"
+    ],
+    "Flexor pollicis brevis": [
+      "/ˈflɛksər ˈpɑlɪsɪs ˈbrɛvɪs/",
+      "FLEK-sur POL-ih-sis BREV-is",
+      "https://www.merriam-webster.com/medical/pollex"
+    ],
+    "Opponens pollicis": [
+      "/əˈpoʊnɛnz ˈpɑlɪsɪs/",
+      "uh-POH-nenz POL-ih-sis",
+      "https://www.merriam-webster.com/medical/opponens"
+    ],
+    "Adductor pollicis": [
+      "/əˈdʌktər ˈpɑlɪsɪs/",
+      "uh-DUK-tur POL-ih-sis",
+      "https://www.merriam-webster.com/medical/adductor"
+    ],
+    "Abductor digiti minimi": [
+      "/æbˈdʌktər ˈdɪdʒɪtaɪ ˈmɪnɪmaɪ/",
+      "ab-DUK-tur DIJ-ih-ty MIN-ih-my",
+      "https://www.merriam-webster.com/medical/abductor"
+    ],
+    "Flexor digiti minimi brevis": [
+      "/ˈflɛksər ˈdɪdʒɪtaɪ ˈmɪnɪmaɪ ˈbrɛvɪs/",
+      "FLEK-sur DIJ-ih-ty MIN-ih-my BREV-is",
+      "https://www.merriam-webster.com/medical/digitus"
+    ],
+    "Opponens digiti minimi": [
+      "/əˈpoʊnɛnz ˈdɪdʒɪtaɪ ˈmɪnɪmaɪ/",
+      "uh-POH-nenz DIJ-ih-ty MIN-ih-my",
+      "https://www.merriam-webster.com/medical/opponens"
+    ],
+    "Lumbricals": [
+      "/ˈlʌmbrɪkəlz/",
+      "LUM-brih-kulz",
+      "https://www.merriam-webster.com/medical/lumbrical"
+    ],
+    "Palmar interossei": [
+      "/ˈpɑlmər ˌɪntərˈɑsiaɪ/",
+      "PAHL-mur in-tur-OS-ee-eye",
+      "https://www.merriam-webster.com/medical/interosseus"
+    ],
+    "Dorsal interossei": [
+      "/ˈdɔrsəl ˌɪntərˈɑsiaɪ/",
+      "DOR-sul in-tur-OS-ee-eye",
+      "https://www.merriam-webster.com/medical/interosseus"
+    ],
+    "Median nerve": [
+      "/ˈmidiən nɜrv/",
+      "MEE-dee-un NURV",
+      "https://www.merriam-webster.com/medical/median"
+    ],
+    "Ulnar nerve": [
+      "/ˈʌlnər nɜrv/",
+      "UL-nur NURV",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Radial nerve": [
+      "/ˈreɪdiəl nɜrv/",
+      "RAY-dee-ul NURV",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Brachial plexus": [
+      "/ˈbreɪkiəl ˈplɛksəs/",
+      "BRAY-kee-ul PLEK-sus",
+      "https://www.merriam-webster.com/medical/brachial"
+    ],
+    "Anterior interosseous nerve": [
+      "/ænˈtɪriər ˌɪntərˈɑsiəs nɜrv/",
+      "an-TEER-ee-ur in-tur-OS-ee-us NURV",
+      "https://www.merriam-webster.com/medical/interosseous"
+    ],
+    "Posterior interosseous nerve": [
+      "/pɑˈstɪriər ˌɪntərˈɑsiəs nɜrv/",
+      "pah-STEER-ee-ur in-tur-OS-ee-us NURV",
+      "https://www.merriam-webster.com/medical/interosseous"
+    ],
+    "Recurrent branch of the median nerve": [
+      "/rɪˈkɜrənt bræntʃ əv ðə ˈmidiən nɜrv/",
+      "rih-KUR-unt BRANCH uv thuh MEE-dee-un NURV",
+      "https://www.merriam-webster.com/medical/recurrent"
+    ],
+    "Palmar cutaneous branch of the median nerve": [
+      "/ˈpɑlmər kjuˈteɪniəs bræntʃ əv ðə ˈmidiən nɜrv/",
+      "PAHL-mur kyoo-TAY-nee-us BRANCH uv thuh MEE-dee-un NURV",
+      "https://www.merriam-webster.com/medical/cutaneous"
+    ],
+    "Deep branch of the ulnar nerve": [
+      "/dip bræntʃ əv ðə ˈʌlnər nɜrv/",
+      "DEEP BRANCH uv thuh UL-nur NURV",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Superficial branch of the ulnar nerve": [
+      "/ˌsupərˈfɪʃəl bræntʃ əv ðə ˈʌlnər nɜrv/",
+      "soo-pur-FISH-ul BRANCH uv thuh UL-nur NURV",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Deep branch of the radial nerve": [
+      "/dip bræntʃ əv ðə ˈreɪdiəl nɜrv/",
+      "DEEP BRANCH uv thuh RAY-dee-ul NURV",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Superficial branch of the radial nerve": [
+      "/ˌsupərˈfɪʃəl bræntʃ əv ðə ˈreɪdiəl nɜrv/",
+      "soo-pur-FISH-ul BRANCH uv thuh RAY-dee-ul NURV",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Radius": [
+      "/ˈreɪdiəs/",
+      "RAY-dee-us",
+      "https://www.merriam-webster.com/medical/radius"
+    ],
+    "Ulna": [
+      "/ˈʌlnə/",
+      "UL-nuh",
+      "https://www.merriam-webster.com/medical/ulna"
+    ],
+    "Scaphoid": [
+      "/ˈskæfɔɪd/",
+      "SKAF-oyd",
+      "https://www.merriam-webster.com/medical/scaphoid"
+    ],
+    "Lunate": [
+      "/ˈluneɪt/",
+      "LOO-nayt",
+      "https://www.merriam-webster.com/medical/lunate"
+    ],
+    "Triquetrum": [
+      "/traɪˈkwitrəm/",
+      "try-KWEE-trum",
+      "https://www.merriam-webster.com/medical/triquetrum"
+    ],
+    "Pisiform": [
+      "/ˈpaɪsɪfɔrm/",
+      "PY-sih-form",
+      "https://www.merriam-webster.com/medical/pisiform"
+    ],
+    "Trapezium": [
+      "/trəˈpiziəm/",
+      "truh-PEE-zee-um",
+      "https://www.merriam-webster.com/medical/trapezium"
+    ],
+    "Trapezoid": [
+      "/ˈtræpəzɔɪd/",
+      "TRAP-uh-zoyd",
+      "https://www.merriam-webster.com/medical/trapezoid"
+    ],
+    "Capitate": [
+      "/ˈkæpɪteɪt/",
+      "KAP-ih-tayt",
+      "https://www.merriam-webster.com/medical/capitate"
+    ],
+    "Hamate": [
+      "/ˈheɪmeɪt/",
+      "HAY-mayt",
+      "https://www.merriam-webster.com/medical/hamate"
+    ],
+    "Metacarpals": [
+      "/ˌmɛtəˈkɑrpəlz/",
+      "met-uh-KAR-pulz",
+      "https://www.merriam-webster.com/medical/metacarpal"
+    ],
+    "Phalanges": [
+      "/fəˈlændʒiz/",
+      "fuh-LAN-jeez",
+      "https://www.merriam-webster.com/medical/phalanx"
+    ],
+    "Radial styloid process": [
+      "/ˈreɪdiəl ˈstaɪlɔɪd ˈprɑsɛs/",
+      "RAY-dee-ul STY-loyd PRAH-ses",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Dorsal tubercle of the radius": [
+      "/ˈdɔrsəl ˈtubərkəl əv ðə ˈreɪdiəs/",
+      "DOR-sul TOO-bur-kul uv thuh RAY-dee-us",
+      "https://www.merriam-webster.com/medical/tubercle"
+    ],
+    "Ulnar notch of the radius": [
+      "/ˈʌlnər nɑtʃ əv ðə ˈreɪdiəs/",
+      "UL-nur NAHCH uv thuh RAY-dee-us",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Head of the ulna": [
+      "/hɛd əv ðə ˈʌlnə/",
+      "HED uv thuh UL-nuh",
+      "https://www.merriam-webster.com/medical/ulna"
+    ],
+    "Ulnar styloid process": [
+      "/ˈʌlnər ˈstaɪlɔɪd ˈprɑsɛs/",
+      "UL-nur STY-loyd PRAH-ses",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Tubercle of the scaphoid": [
+      "/ˈtubərkəl əv ðə ˈskæfɔɪd/",
+      "TOO-bur-kul uv thuh SKAF-oyd",
+      "https://www.merriam-webster.com/medical/tubercle"
+    ],
+    "Tubercle of the trapezium": [
+      "/ˈtubərkəl əv ðə trəˈpiziəm/",
+      "TOO-bur-kul uv thuh truh-PEE-zee-um",
+      "https://www.merriam-webster.com/medical/tubercle"
+    ],
+    "Hook of the hamate": [
+      "/hʊk əv ðə ˈheɪmeɪt/",
+      "HUUK uv thuh HAY-mayt",
+      "https://www.merriam-webster.com/medical/hamate"
+    ],
+    "Base of the first metacarpal": [
+      "/beɪs əv ðə fɜrst ˌmɛtəˈkɑrpəl/",
+      "BAYS uv thuh FURST met-uh-KAR-pul",
+      "https://www.merriam-webster.com/medical/metacarpal"
+    ],
+    "Metacarpal heads": [
+      "/ˌmɛtəˈkɑrpəl hɛdz/",
+      "met-uh-KAR-pul HEDZ",
+      "https://www.merriam-webster.com/medical/metacarpal"
+    ],
+    "Anatomical snuffbox": [
+      "/ˌænəˈtɑmɪkəl ˈsnʌfˌbɑks/",
+      "an-uh-TAH-mih-kul SNUF-boks",
+      "https://www.merriam-webster.com/dictionary/snuffbox"
+    ],
+    "Flexor retinaculum": [
+      "/ˈflɛksər ˌrɛtɪˈnækjələm/",
+      "FLEK-sur ret-ih-NAK-yuh-lum",
+      "https://www.merriam-webster.com/medical/retinaculum"
+    ],
+    "Extensor retinaculum": [
+      "/ɪkˈstɛnsər ˌrɛtɪˈnækjələm/",
+      "ik-STEN-sur ret-ih-NAK-yuh-lum",
+      "https://www.merriam-webster.com/medical/retinaculum"
+    ],
+    "Carpal tunnel": [
+      "/ˈkɑrpəl ˈtʌnəl/",
+      "KAR-pul TUN-ul",
+      "https://www.merriam-webster.com/medical/carpal"
+    ],
+    "Ulnar canal": [
+      "/ˈʌlnər kəˈnæl/",
+      "UL-nur kuh-NAL",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Triangular fibrocartilage complex": [
+      "/traɪˈæŋɡjələr ˌfaɪbroʊˈkɑrtəlɪdʒ ˈkɑmplɛks/",
+      "try-ANG-gyuh-lur fy-broh-KAR-tuh-lij KAHM-pleks",
+      "https://www.merriam-webster.com/medical/fibrocartilage"
+    ],
+    "Palmar aponeurosis": [
+      "/ˈpɑlmər ˌæpoʊnʊˈroʊsɪs/",
+      "PAHL-mur ap-oh-nuu-ROH-sis",
+      "https://www.merriam-webster.com/medical/aponeurosis"
+    ],
+    "Extensor expansion": [
+      "/ɪkˈstɛnsər ɪkˈspænʃən/",
+      "ik-STEN-sur ik-SPAN-shun",
+      "https://www.merriam-webster.com/dictionary/expansion"
+    ],
+    "Thenar eminence": [
+      "/ˈθinɑr ˈɛmɪnəns/",
+      "THEE-nar EM-ih-nuns",
+      "https://www.merriam-webster.com/medical/thenar"
+    ],
+    "Hypothenar eminence": [
+      "/haɪˈpɑθənɑr ˈɛmɪnəns/",
+      "hy-PAH-thuh-nar EM-ih-nuns",
+      "https://www.merriam-webster.com/medical/hypothenar"
+    ],
+    "Distal radioulnar joint": [
+      "/ˈdɪstəl ˌreɪdioʊˈʌlnər dʒɔɪnt/",
+      "DIS-tul ray-dee-oh-UL-nur JOYNT",
+      "https://www.merriam-webster.com/medical/radioulnar"
+    ],
+    "Radiocarpal joint": [
+      "/ˌreɪdioʊˈkɑrpəl dʒɔɪnt/",
+      "ray-dee-oh-KAR-pul JOYNT",
+      "https://www.merriam-webster.com/medical/radiocarpal"
+    ],
+    "Midcarpal joint": [
+      "/ˌmɪdˈkɑrpəl dʒɔɪnt/",
+      "mid-KAR-pul JOYNT",
+      "https://www.merriam-webster.com/medical/midcarpal"
+    ],
+    "Carpometacarpal joint": [
+      "/ˌkɑrpoʊˌmɛtəˈkɑrpəl dʒɔɪnt/",
+      "kar-poh-met-uh-KAR-pul JOYNT",
+      "https://www.merriam-webster.com/medical/carpometacarpal"
+    ],
+    "Metacarpophalangeal joint": [
+      "/ˌmɛtəˌkɑrpoʊfəˈlændʒiəl dʒɔɪnt/",
+      "met-uh-kar-poh-fuh-LAN-jee-ul JOYNT",
+      "https://www.merriam-webster.com/medical/metacarpophalangeal"
+    ],
+    "Interphalangeal joint": [
+      "/ˌɪntərfəˈlændʒiəl dʒɔɪnt/",
+      "in-tur-fuh-LAN-jee-ul JOYNT",
+      "https://www.merriam-webster.com/medical/interphalangeal"
+    ]
+  },
+  "pinyin": {
+    "Taiyuan": "Tàiyuān",
+    "Hegu": "Hégǔ",
+    "Yangxi": "Yángxī",
+    "Shenmen": "Shénmén",
+    "Houxi": "Hòuxī",
+    "Neiguan": "Nèiguān",
+    "Daling": "Dàlíng",
+    "Laogong": "Láogōng",
+    "Yangchi": "Yángchí",
+    "Waiguan": "Wàiguān"
+  }
+}
