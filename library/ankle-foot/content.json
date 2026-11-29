@@ -479,8 +479,8 @@
     {
      "type": "paragraph",
      "text": {
-      "en": "Gastrocnemius and soleus together are called the triceps surae and share one tendon, the calcaneal (Achilles) tendon. Gastrocnemius has two heads that arise from the femur, so it crosses the knee as well as the ankle and loses force when the knee is bent. Soleus lies deep to it, arises from the tibia and fibula only, and works the same whatever the knee is doing.",
-      "zh": "腓肠肌和比目鱼肌合称小腿三头肌，共用一条肌腱，即跟腱。腓肠肌有两个头，起自股骨，所以既跨膝关节又跨踝关节，屈膝时力量减弱。比目鱼肌在它的深面，只起自胫骨和腓骨，无论膝关节处于什么位置，作用都一样。"
+      "en": "Gastrocnemius and soleus together are called the triceps surae and share one tendon, the calcaneal (Achilles) tendon. Gastrocnemius has a medial head and a lateral head that arise from the femur, so it crosses the knee as well as the ankle and loses force when the knee is bent. Soleus lies deep to it, arises from the tibia and fibula only, and works the same whatever the knee is doing.",
+      "zh": "腓肠肌和比目鱼肌合称小腿三头肌，共用一条肌腱，即跟腱。腓肠肌有内侧头和外侧头，起自股骨，所以既跨膝关节又跨踝关节，屈膝时力量减弱。比目鱼肌在它的深面，只起自胫骨和腓骨，无论膝关节处于什么位置，作用都一样。"
      }
     },
     {
@@ -1347,7 +1347,7 @@
         "zh": "踇短屈肌"
        },
        {
-        "en": "Medial plantar nerve (S1, S2); one description says the lateral head is supplied by the lateral plantar nerve",
+        "en": "Medial plantar nerve (S1, S2); one description says the lateral belly is supplied by the lateral plantar nerve",
         "zh": "足底内侧神经（S1、S2）；也有资料说外侧头由足底外侧神经支配"
        }
       ],
@@ -2695,11 +2695,8 @@
     "en": "Deep fibular nerve (L4, L5; one description gives L5, S1)",
     "zh": "腓深神经（L4、L5；也有资料写 L5、S1）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "tibialis-anterior",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2739,11 +2736,8 @@
     "en": "Deep fibular nerve (L5; a group table gives L5, S1)",
     "zh": "腓深神经（L5；肌群表写 L5、S1）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "extensor-hallucis-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2783,11 +2777,8 @@
     "en": "Deep fibular nerve (L5, S1)",
     "zh": "腓深神经（L5、S1）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "extensor-digitorum-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2826,11 +2817,8 @@
     "en": "Deep fibular nerve (L5, S1)",
     "zh": "腓深神经（L5、S1）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "fibularis-tertius",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2868,11 +2856,8 @@
     "en": "Superficial fibular nerve (L5, S1)",
     "zh": "腓浅神经（L5、S1）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "fibularis-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03",
     "fig-06"
@@ -2913,11 +2898,8 @@
     "en": "Superficial fibular nerve (L5, S1)",
     "zh": "腓浅神经（L5、S1）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "fibularis-brevis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2958,8 +2940,8 @@
    },
    "modelTermId": null,
    "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
+    "en": "The 3D model shows this muscle as two separate meshes, the medial head and the lateral head; the links in the text open each head.",
+    "zh": "3D 模型把这块肌分成内侧头和外侧头两块网格；正文里的链接分别打开内侧头和外侧头。"
    },
    "diagramIds": [
     "fig-04"
@@ -2999,11 +2981,8 @@
     "en": "Tibial nerve (S1, S2)",
     "zh": "胫神经（S1、S2）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "soleus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-04"
    ],
@@ -3042,11 +3021,8 @@
     "en": "Tibial nerve (S1, S2)",
     "zh": "胫神经（S1、S2）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "plantaris",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-04"
    ],
@@ -3084,11 +3060,8 @@
     "en": "Tibial nerve (L4, L5)",
     "zh": "胫神经（L4、L5）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "tibialis-posterior",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-05",
     "fig-06"
@@ -3130,11 +3103,8 @@
     "en": "Tibial nerve (L5–S2; one description gives S1, S2)",
     "zh": "胫神经（L5–S2；也有资料写 S1、S2）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "flexor-digitorum-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-05",
     "fig-06"
@@ -3175,11 +3145,8 @@
     "en": "Tibial nerve (S2, S3; other descriptions give L4–S3)",
     "zh": "胫神经（S2、S3；也有资料写 L4–S3）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "flexor-hallucis-longus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-05",
     "fig-06"
@@ -3220,11 +3187,8 @@
     "en": "Medial plantar nerve (S1–S3)",
     "zh": "足底内侧神经（S1–S3）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "abductor-hallucis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -3264,11 +3228,8 @@
     "en": "Medial plantar nerve (S1–S3)",
     "zh": "足底内侧神经（S1–S3）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "flexor-digitorum-brevis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -3309,8 +3270,8 @@
    },
    "modelTermId": null,
    "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
+    "en": "The 3D model names this muscle \"Abductor digiti minimi of foot\" to tell it from the hand muscle; the links on its name in the text open it.",
+    "zh": "3D 模型把这块肌叫作 “Abductor digiti minimi of foot”，以便和手部同名肌区分；正文里肌名上的链接可以打开它。"
    },
    "diagramIds": [
     "fig-06"
@@ -3350,11 +3311,8 @@
     "en": "Lateral plantar nerve (S1–S3)",
     "zh": "足底外侧神经（S1–S3）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "quadratus-plantae",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -3382,21 +3340,21 @@
     "zh": "经内侧和外侧籽骨止于踇趾近节趾骨底两侧"
    },
    "course": {
-    "en": "The flexor hallucis brevis originates from the plantar surfaces of the cuboid and lateral cuneiform, passes forward beneath the first metatarsal as two bellies on either side of the flexor hallucis longus tendon, and inserts onto both sides of the base of the proximal phalanx of the great toe through tendons that contain the two sesamoid bones. It is innervated by the medial plantar nerve (S1, S2) and contributes to flexion of the great toe at the metatarsophalangeal joint.",
-    "zh": "踇短屈肌起自骰骨和外侧楔骨的跖面，分成两个肌腹，在第 1 跖骨下方、踇长屈肌腱两侧向前走行，经内含两块籽骨的肌腱止于踇趾近节趾骨底两侧。它由足底内侧神经支配（S1、S2），参与在跖趾关节屈踇趾。"
+    "en": "The flexor hallucis brevis originates from the plantar surfaces of the cuboid and lateral cuneiform, passes forward beneath the first metatarsal as a medial belly and a lateral belly on either side of the flexor hallucis longus tendon, and inserts onto both sides of the base of the proximal phalanx of the great toe through tendons that contain the two sesamoid bones. It is innervated by the medial plantar nerve (S1, S2) and contributes to flexion of the great toe at the metatarsophalangeal joint.",
+    "zh": "踇短屈肌起自骰骨和外侧楔骨的跖面，分成内侧、外侧两个肌腹，在第 1 跖骨下方、踇长屈肌腱两侧向前走行，经内含两块籽骨的肌腱止于踇趾近节趾骨底两侧。它由足底内侧神经支配（S1、S2），参与在跖趾关节屈踇趾。"
    },
    "actions": {
     "en": "It flexes the great toe at the metatarsophalangeal joint and supports the longitudinal arch. Its sesamoid bones lift the tendons away from the joint axis and glide under the first metatarsal head as the great toe extends in push-off.",
     "zh": "它在跖趾关节屈踇趾，并支持纵弓。它的籽骨把肌腱垫离关节轴；蹬离时踇趾背伸，籽骨在第 1 跖骨头下方滑动。"
    },
    "innervation": {
-    "en": "Medial plantar nerve (S1, S2); one description says the lateral head is supplied by the lateral plantar nerve",
+    "en": "Medial plantar nerve (S1, S2); one description says the lateral belly is supplied by the lateral plantar nerve",
     "zh": "足底内侧神经（S1、S2）；也有资料说外侧头由足底外侧神经支配"
    },
    "modelTermId": null,
    "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
+    "en": "The 3D model shows this muscle as two separate meshes, a medial and a lateral one; the links in the text open each of them.",
+    "zh": "3D 模型把这块肌分成内侧、外侧两块网格；正文里的链接分别打开这两块。"
    },
    "diagramIds": [
     "fig-06"
@@ -3437,11 +3395,8 @@
     "en": "Lateral terminal branch of the deep fibular nerve (L5, S1; a table gives S1, S2)",
     "zh": "腓深神经的外侧终支（L5、S1；也有表格写 S1、S2）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "This muscle is not in the bundled 3D model. A leg and foot add-on model is proposed and waits for approval, so there is no 3D link yet.",
-    "zh": "自带 3D 模型里没有这块肌肉。小腿和足的附加模型已提出、等待确认，目前没有 3D 链接。"
-   },
+   "modelTermId": "extensor-digitorum-brevis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -6311,6 +6266,26 @@
   {
    "en": "Calcaneus",
    "term": "calcaneus"
+  },
+  {
+   "en": "medial head",
+   "term": "gastrocnemius-medial-head"
+  },
+  {
+   "en": "lateral head",
+   "term": "gastrocnemius-lateral-head"
+  },
+  {
+   "en": "medial belly",
+   "term": "flexor-hallucis-brevis-medial-head"
+  },
+  {
+   "en": "lateral belly",
+   "term": "flexor-hallucis-brevis-lateral-head"
+  },
+  {
+   "en": "Abductor digiti minimi",
+   "term": "abductor-digiti-minimi-of-foot"
   }
  ]
 }
