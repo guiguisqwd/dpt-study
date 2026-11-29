@@ -117,6 +117,102 @@
         }
       },
       {
+        "id": "splenius-capitis",
+        "name": {
+          "en": "Splenius capitis",
+          "zh": "头夹肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "splenius-capitis-muscles-splenius-capitis-muscle-right",
+          "left": "splenius-capitis-muscles-splenius-capitis-muscle-left"
+        }
+      },
+      {
+        "id": "splenius-cervicis",
+        "name": {
+          "en": "Splenius cervicis",
+          "zh": "颈夹肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "splenius-cervicis-muscles-splenius-cervicis-muscle-right",
+          "left": "splenius-cervicis-muscles-splenius-cervicis-muscle-left"
+        }
+      },
+      {
+        "id": "semispinalis-capitis",
+        "name": {
+          "en": "Semispinalis capitis",
+          "zh": "头半棘肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "semispinalis-capitis-muscles-semispinalis-capitis-muscle-right",
+          "left": "semispinalis-capitis-muscles-semispinalis-capitis-muscle-left"
+        }
+      },
+      {
+        "id": "semispinalis-cervicis",
+        "name": {
+          "en": "Semispinalis cervicis",
+          "zh": "颈半棘肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-right",
+          "left": "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-left"
+        }
+      },
+      {
+        "id": "rectus-capitis-posterior-major",
+        "name": {
+          "en": "Rectus capitis posterior major",
+          "zh": "头后大直肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-right",
+          "left": "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-left"
+        }
+      },
+      {
+        "id": "rectus-capitis-posterior-minor",
+        "name": {
+          "en": "Rectus capitis posterior minor",
+          "zh": "头后小直肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-right",
+          "left": "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-left"
+        }
+      },
+      {
+        "id": "obliquus-capitis-superior",
+        "name": {
+          "en": "Obliquus capitis superior",
+          "zh": "头上斜肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-right",
+          "left": "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-left"
+        }
+      },
+      {
+        "id": "obliquus-capitis-inferior",
+        "name": {
+          "en": "Obliquus capitis inferior",
+          "zh": "头下斜肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-right",
+          "left": "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-left"
+        }
+      },
+      {
         "id": "atlas-c1",
         "name": {
           "en": "Atlas (C1)",
@@ -210,6 +306,18 @@
         "structures": {
           "right": "skeleton-first-rib-right",
           "left": "skeleton-first-rib-left"
+        }
+      },
+      {
+        "id": "occipital-bone",
+        "name": {
+          "en": "Occipital bone",
+          "zh": "枕骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "cervical-occipital-bone",
+          "left": "cervical-occipital-bone"
         }
       }
     ]
