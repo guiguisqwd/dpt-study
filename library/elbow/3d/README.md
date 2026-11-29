@@ -5,21 +5,22 @@
 现状（2026-11-29）：
 
 - 网页借用肩部章节的 3D 程序（`library/shoulder/3d/`，`?topic=elbow&term=humerus`）。结构映射写在 `../topic.json` 的 `viewer` 里。
-- 自带模型里已有、已经接上的 3 个词条：肱骨、尺骨、桡骨。21 个骨性标志都能打开所在的整块骨，但没有单独的标记点，正文里已写明（AN-41）。
-- 9 块肌肉现在都**不能**在 3D 中打开（`modelTermId` 为空，卡片上写明原因）：
-  - 肱二头肌、肱肌、喙肱肌、肱三头肌：网格在肩部章节的附加模型里，目前只有肩部章节可以用它的 ID。
-  - 肘肌、肱桡肌、旋前圆肌、旋后肌、旋前方肌：仓库里任何模型都没有。
+- 骨：肱骨、尺骨、桡骨来自自带模型。21 个骨性标志都能打开所在的整块骨，但没有单独的标记点，正文里已写明（AN-41）。
+- 肌肉：9 块肌肉都能在 3D 中打开，共 13 个词条。
+  - 肘部附加模型（本章导出，清单 `atlas-addon.json`）：肘肌、肱桡肌、旋前圆肌浅头和深头、旋后肌、旋前方肌。5 块肌肉，左右共 12 个网格，约 400 KB。
+  - 肩部附加模型（共用，不重复导出）：肱二头肌长头和短头、肱肌、喙肱肌、肱三头肌长头、外侧头、内侧头。`../topic.json` 的 `viewer.sharedAddons: ["shoulder"]` 让本章一起载入肩部附加模型。
+- 分头的肌肉（肱二头肌、肱三头肌、旋前圆肌）在模型里每个头是单独的一块，没有“整块肌肉”的词条。肌肉卡片上写明这一点，从起点一行里各个头的名称打开（`content.json` 的 `modelLinks`），做法和髋关节章节一样。
+- Z-Anatomy 把旋前圆肌的两个头叫 superficial head 和 deep head，对应正文的肱骨头（humeral head）和尺骨头（ulnar head），见清单的 `mappingNotes`。
 
-## 等 gui 同意的事（AN-43）
+## 重新导出
 
-1. 要不要给本章导出一个肘部附加模型。提议清单在本目录的 `atlas-addon.proposed.json`，共 5 组肌肉：肘肌、肱桡肌、旋前圆肌（浅头、深头）、旋后肌、旋前方肌。清单里的源网格名已对照 Z-Anatomy 源文件核对过，都存在。文件名带 `.proposed`，构建和 CI 不会把它当成已启用的附加模型。
-2. 上臂 4 块肌肉（肱二头肌、肱肌、喙肱肌、肱三头肌）怎么接：让本章直接用肩部附加模型里已有的网格（不新增模型文件，但要改共用的 3D 程序，让一章能读另一章的附加模型），还是在肘部附加模型里再导出一份（多约 4 组网格，文件变大）。建议前者。
+```sh
+python3 site/build/atlas/build-addon.py elbow --blender-python <能 import bpy 的 Python>
+python3 site/build/atlas/check-addon.py elbow
+```
 
-同意以后要做的：
+清单里的 14 条位置检查（和肱骨、尺骨、桡骨的相对位置，左右各查一遍）全部通过。导出后在 3D 页面里逐个打开看过位置和左右，记录见 `../制作记录.md`。
 
-1. 把 `atlas-addon.proposed.json` 改名为 `atlas-addon.json`。
-2. 运行 `python3 site/build/atlas/build-addon.py elbow --blender-python <能 import bpy 的 Python>`，再运行 `python3 site/build/atlas/check-addon.py elbow`。
-3. 在 `../topic.json` 的 `viewer.terms` 里加上这些肌肉，把 `content.json` 里对应肌肉的 `modelTermId` 接上，去掉 `modelUnavailableReason`。
-4. 在 3D 页面里逐个打开检查位置和左右。
+## 没有做的
 
-神经和血管在 Z-Anatomy 源文件里是曲线，不是网格，这次不提议导出；配图里的神经走行已经取自这些曲线。
+神经和血管在 Z-Anatomy 源文件里是曲线，不是网格，没有导出；配图里的神经走行已经取自这些曲线。

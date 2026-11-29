@@ -2364,7 +2364,7 @@
         "zh": "肱二头肌"
       },
       "origin": {
-        "en": "Long head: supraglenoid tubercle of the scapula; its tendon runs inside the capsule of the shoulder joint and then in the intertubercular groove. Short head: apex of the coracoid process of the scapula",
+        "en": "Long head of biceps brachii: supraglenoid tubercle of the scapula; its tendon runs inside the capsule of the shoulder joint and then in the intertubercular groove. Short head of biceps brachii: apex of the coracoid process of the scapula",
         "zh": "长头：肩胛骨盂上结节，肌腱先在肩关节囊内走行，再进入结节间沟。短头：肩胛骨喙突尖"
       },
       "insertion": {
@@ -2385,8 +2385,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "This muscle is in the shoulder chapter's 3D add-on model, which only the shoulder chapter may use; opening it from this chapter needs the owner's approval (see the chapter record).",
-        "zh": "这块肌肉在肩部章节的 3D 附加模型里，按现行规定只有肩部章节能用；要从本章打开需要先经用户同意（见本章制作记录）。"
+        "en": "The 3D model shows the two heads as separate parts; open the long head or the short head from the links in the origin line.",
+        "zh": "3D 模型把两个头分开显示；请从起点一行里“长头”“短头”的链接打开。"
       },
       "diagramIds": [
         "fig-03"
@@ -2428,11 +2428,8 @@
         "en": "Musculocutaneous nerve (C5–C6); a small lateral part is supplied by the radial nerve (C7)",
         "zh": "肌皮神经（C5–C6）；外侧一小部分由桡神经（C7）支配"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "This muscle is in the shoulder chapter's 3D add-on model, which only the shoulder chapter may use; opening it from this chapter needs the owner's approval (see the chapter record).",
-        "zh": "这块肌肉在肩部章节的 3D 附加模型里，按现行规定只有肩部章节能用；要从本章打开需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "brachialis",
+      "modelUnavailableReason": null,
       "diagramIds": [
         "fig-04"
       ],
@@ -2473,11 +2470,8 @@
         "en": "Musculocutaneous nerve (C5–C7; one summary gives C5–C6); the nerve pierces the muscle",
         "zh": "肌皮神经（C5–C7，有资料写 C5–C6）；神经穿过肌腹"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "This muscle is in the shoulder chapter's 3D add-on model, which only the shoulder chapter may use; opening it from this chapter needs the owner's approval (see the chapter record).",
-        "zh": "这块肌肉在肩部章节的 3D 附加模型里，按现行规定只有肩部章节能用；要从本章打开需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "coracobrachialis",
+      "modelUnavailableReason": null,
       "diagramIds": [
         "fig-03"
       ],
@@ -2498,7 +2492,7 @@
         "zh": "肱三头肌"
       },
       "origin": {
-        "en": "Long head: infraglenoid tubercle of the scapula. Lateral head: posterior surface of the humerus above the radial groove. Medial head: posterior surface of the humerus below the radial groove, and both intermuscular septa",
+        "en": "Long head of triceps brachii: infraglenoid tubercle of the scapula. Lateral head of triceps brachii: posterior surface of the humerus above the radial groove. Medial head of triceps brachii: posterior surface of the humerus below the radial groove, and both intermuscular septa",
         "zh": "长头：肩胛骨盂下结节。外侧头：桡神经沟以上的肱骨后面。内侧头：桡神经沟以下的肱骨后面，以及两侧肌间隔"
       },
       "insertion": {
@@ -2519,8 +2513,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "This muscle is in the shoulder chapter's 3D add-on model, which only the shoulder chapter may use; opening it from this chapter needs the owner's approval (see the chapter record).",
-        "zh": "这块肌肉在肩部章节的 3D 附加模型里，按现行规定只有肩部章节能用；要从本章打开需要先经用户同意（见本章制作记录）。"
+        "en": "The 3D model shows the three heads as separate parts; open each head from the links in the origin line.",
+        "zh": "3D 模型把三个头分开显示；请从起点一行里各头的链接打开。"
       },
       "diagramIds": [
         "fig-05"
@@ -2562,11 +2556,8 @@
         "en": "Radial nerve (C6–C8; one description gives C7–C8), by a branch that runs through the medial head of triceps",
         "zh": "桡神经（C6–C8，有资料写 C7–C8），分支穿经肱三头肌内侧头到达"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "anconeus",
+      "modelUnavailableReason": null,
       "diagramIds": [
         "fig-05"
       ],
@@ -2607,11 +2598,8 @@
         "en": "Radial nerve (C5–C6; one description gives C5–C7); it is the only elbow flexor supplied by the radial nerve",
         "zh": "桡神经（C5–C6，有资料写 C5–C7）；它是唯一由桡神经支配的屈肘肌"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "brachioradialis",
+      "modelUnavailableReason": null,
       "diagramIds": [
         "fig-04"
       ],
@@ -2633,7 +2621,7 @@
         "zh": "旋前圆肌"
       },
       "origin": {
-        "en": "Humeral head: medial epicondyle through the common flexor tendon and the medial supracondylar ridge just above it. Ulnar head: medial side of the coronoid process of the ulna",
+        "en": "Humeral head of pronator teres: medial epicondyle through the common flexor tendon and the medial supracondylar ridge just above it. Ulnar head of pronator teres: medial side of the coronoid process of the ulna",
         "zh": "肱头：经屈肌总腱起自内上髁，并起自其上方的内侧髁上嵴。尺头：尺骨冠突内侧"
       },
       "insertion": {
@@ -2654,8 +2642,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+        "en": "The 3D model shows the two heads as separate parts; open the humeral head or the ulnar head from the links in the origin line.",
+        "zh": "3D 模型把两个头分开显示；请从起点一行里“肱头”“尺头”的链接打开。"
       },
       "diagramIds": [
         "fig-06"
@@ -2697,11 +2685,8 @@
         "en": "Deep branch of the radial nerve / posterior interosseous nerve; the segments are given as C7–C8, C6–C7 or C5–C6 in different descriptions",
         "zh": "桡神经深支／骨间后神经；节段在不同资料中分别写作 C7–C8、C6–C7 或 C5–C6"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "supinator",
+      "modelUnavailableReason": null,
       "diagramIds": [
         "fig-06"
       ],
@@ -2742,11 +2727,8 @@
         "en": "Anterior interosseous nerve, a branch of the median nerve (C7–C8)",
         "zh": "骨间前神经，正中神经的分支（C7–C8）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "pronator-quadratus",
+      "modelUnavailableReason": null,
       "diagramIds": [
         "fig-06"
       ],
@@ -5864,7 +5846,44 @@
       "zh": "脊神经节段表示神经，椎骨节段表示骨骼。神经名后面的“C5–C6”指向它发出纤维的脊髓节段，不是第 5、第 6 颈椎。"
     }
   },
-  "modelLinks": [],
+  "modelLinks": [
+    {
+      "en": "Long head of biceps brachii",
+      "term": "biceps-brachii-long-head"
+    },
+    {
+      "en": "Short head of biceps brachii",
+      "term": "biceps-brachii-short-head"
+    },
+    {
+      "en": "Long head of triceps brachii",
+      "term": "triceps-brachii-long-head"
+    },
+    {
+      "en": "Lateral head of triceps brachii",
+      "term": "triceps-brachii-lateral-head"
+    },
+    {
+      "en": "Medial head of triceps brachii",
+      "term": "triceps-brachii-medial-head"
+    },
+    {
+      "en": "long head of triceps",
+      "term": "triceps-brachii-long-head"
+    },
+    {
+      "en": "medial head of triceps",
+      "term": "triceps-brachii-medial-head"
+    },
+    {
+      "en": "Humeral head of pronator teres",
+      "term": "pronator-teres-superficial-head"
+    },
+    {
+      "en": "Ulnar head of pronator teres",
+      "term": "pronator-teres-deep-head"
+    }
+  ],
   "qa": {
     "reviewedBy": "",
     "reviewedOn": "",
