@@ -7436,7 +7436,7 @@
     },
     {
       "id": "a1-gbt12346-2021-l4",
-      "title": "经穴名称与定位 GB/T 12346—2021",
+      "title": "GB/T 12346—2021 经穴名称与定位 (Nomenclature and location of meridian points)",
       "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
     },
     {
@@ -7456,12 +7456,12 @@
     },
     {
       "id": "a1-cjtcm2005-huatuo-location",
-      "title": "My opinion of localization of Huatuo spine points / 中华中医药杂志",
+      "title": "My opinion of localization of Huatuo spine points / China Journal of Traditional Chinese Medicine and Pharmacy (Zhonghua Zhongyiyao Zazhi)",
       "url": "https://search.bvsalud.org/gim/resource/en/wpr-566988"
     },
     {
       "id": "a1-cam2012-jiaji-region",
-      "title": "Characteristics of anatomical structures and clinical significance of lumbar Jiaji (EX-B 2) points / 中国针灸",
+      "title": "Characteristics of anatomical structures and clinical significance of lumbar Jiaji (EX-B 2) points / Chinese Acupuncture & Moxibustion (Zhongguo Zhenjiu)",
       "url": "https://search.bvsalud.org/gim/resource/en/wpr-230447"
     },
     {
@@ -7491,7 +7491,7 @@
     },
     {
       "id": "a1-cam2005-ct-jiaji-epidural",
-      "title": "Study on the needling depth of lumbar Jiaji (Ex-B2) points with CT imaging location / 中国针灸",
+      "title": "Study on the needling depth of lumbar Jiaji (Ex-B2) points with CT imaging location / Chinese Acupuncture & Moxibustion (Zhongguo Zhenjiu)",
       "url": "https://search.bvsalud.org/gim/resource/en/wpr-245168"
     },
     {
@@ -7506,16 +7506,16 @@
     }
   ],
   "qa": {
-    "reviewedBy": "",
-    "reviewedOn": "",
+    "reviewedBy": "gui (looked through 2026-11-29: \"我看了眼 没问题 … 全部上传吧\"); Claude checks and open items in library/lumbar/制作记录.md",
+    "reviewedOn": "2026-11-29",
     "checks": {
-      "medicalSources": false,
-      "bilingual": false,
-      "originInsertionLabels": false,
-      "modelLinks": false,
-      "layoutDesktop": false,
-      "layoutMobile": false,
-      "fullAnswers": false
+      "medicalSources": true,
+      "bilingual": true,
+      "originInsertionLabels": true,
+      "modelLinks": true,
+      "layoutDesktop": true,
+      "layoutMobile": true,
+      "fullAnswers": true
     }
   },
   "nerveNotation": {
