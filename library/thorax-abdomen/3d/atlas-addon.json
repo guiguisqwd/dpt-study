@@ -1,0 +1,434 @@
+{
+  "_note": {
+    "en": "Thorax-abdomen 3D add-on: 8 muscles of this chapter that the bundled demo model lacks (gui agreed 2026-11-29, AN-43: \"都做\"). Built by site/build/atlas/build-addon.py from the pinned Z-Anatomy source; checked by check-addon.py (CI). Ids come from the exporter (group id + source mesh name). The position checks below were written after measuring the exported meshes. The source has no separate puborectalis mesh, so puborectalis stays a model gap.",
+    "zh": "胸壁、腹壁与盆底的 3D 附加模型：本章里自带演示模型没有的 8 块肌肉（gui 2026-11-29 同意，AN-43：“都做”）。由 site/build/atlas/build-addon.py 从固定的 Z-Anatomy 源文件导出，check-addon.py 检查（CI 也跑）。ID 由导出脚本生成（组 id + 源网格名）。下面的位置检查是导出后按实测范围写的。源文件里没有单独的耻骨直肠肌网格，所以耻骨直肠肌仍是模型缺项。"
+  },
+  "output": {
+    "glb": "public/models/z-anatomy-1.4.0-thorax-abdomen-addon.glb",
+    "metadata": "public/models/thorax-abdomen-addon.metadata.json",
+    "provenance": "public/models/thorax-abdomen-addon.provenance.json"
+  },
+  "batch": {
+    "description": "Trunk wall muscles missing from the bundled z-anatomy-1.4.0 demo model.",
+    "groups": [
+      {
+        "id": "diaphragm",
+        "name": "Diaphragm",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Diaphragm"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "external-intercostal-muscles",
+        "name": "External Intercostals",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "External intercostal muscles.l",
+          "External intercostal muscles.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "internal-intercostal-muscles",
+        "name": "Internal Intercostals",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Internal intercostal muscles.l",
+          "Internal intercostal muscles.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "innermost-intercostal-muscles",
+        "name": "Innermost Intercostals",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Innermost intercostal muscles.l",
+          "Innermost intercostal muscles.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "transversus-thoracis-muscles",
+        "name": "Transversus Thoracis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Transversus thoracis muscle.l",
+          "Transversus thoracis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "pubococcygeus-muscles",
+        "name": "Pubococcygeus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Pubococcygeus muscle.l",
+          "Pubococcygeus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "iliococcygeus-muscles",
+        "name": "Iliococcygeus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Iliococcygeus muscle.l",
+          "Iliococcygeus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "coccygeus-muscles",
+        "name": "Coccygeus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Coccygeus muscle.l",
+          "Coccygeus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      }
+    ]
+  },
+  "checks": [
+    {
+      "structure": "diaphragm",
+      "rule": "topAbove",
+      "bone": "Xiphoid process",
+      "why": "the dome rises above its sternal origin on the xiphoid process"
+    },
+    {
+      "structure": "diaphragm",
+      "rule": "topBelow",
+      "bone": "Body of sternum",
+      "why": "the dome stays below the upper part of the body of the sternum"
+    },
+    {
+      "structure": "diaphragm",
+      "rule": "bottomBelow",
+      "bone": "Vertebra L1",
+      "why": "the crura descend onto the upper lumbar vertebral bodies"
+    },
+    {
+      "structure": "diaphragm",
+      "rule": "bottomAbove",
+      "bone": "Vertebra L3",
+      "why": "the crura end at L1–L3, not below L3"
+    },
+    {
+      "structure": "diaphragm",
+      "rule": "overlaps",
+      "bone": "Twelfth rib{side}",
+      "why": "the costal part arises from the lower six ribs and costal cartilages",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "diaphragm",
+      "rule": "overlaps",
+      "bone": "Xiphoid process",
+      "why": "the sternal part arises from the back of the xiphoid process",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "external-intercostal-muscles-external-intercostal-muscles-{side}",
+      "rule": "topBelow",
+      "bone": "First rib{side}",
+      "why": "the highest intercostal space lies below the first rib"
+    },
+    {
+      "structure": "external-intercostal-muscles-external-intercostal-muscles-{side}",
+      "rule": "topAbove",
+      "bone": "Fourth rib{side}",
+      "why": "fills the upper intercostal spaces"
+    },
+    {
+      "structure": "external-intercostal-muscles-external-intercostal-muscles-{side}",
+      "rule": "bottomBelow",
+      "bone": "Ninth rib{side}",
+      "why": "fills the lower intercostal spaces"
+    },
+    {
+      "structure": "external-intercostal-muscles-external-intercostal-muscles-{side}",
+      "rule": "bottomAbove",
+      "bone": "Twelfth rib{side}",
+      "why": "the lowest (11th) space ends above the lower edge of the 12th rib"
+    },
+    {
+      "structure": "external-intercostal-muscles-external-intercostal-muscles-{side}",
+      "rule": "overlaps",
+      "bone": "Eleventh rib{side}",
+      "why": "attaches to the ribs bounding each space",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "internal-intercostal-muscles-internal-intercostal-muscles-{side}",
+      "rule": "topBelow",
+      "bone": "First rib{side}",
+      "why": "the highest intercostal space lies below the first rib"
+    },
+    {
+      "structure": "internal-intercostal-muscles-internal-intercostal-muscles-{side}",
+      "rule": "topAbove",
+      "bone": "Fourth rib{side}",
+      "why": "fills the upper intercostal spaces"
+    },
+    {
+      "structure": "internal-intercostal-muscles-internal-intercostal-muscles-{side}",
+      "rule": "bottomBelow",
+      "bone": "Ninth rib{side}",
+      "why": "fills the lower intercostal spaces"
+    },
+    {
+      "structure": "internal-intercostal-muscles-internal-intercostal-muscles-{side}",
+      "rule": "bottomAbove",
+      "bone": "Twelfth rib{side}",
+      "why": "the lowest (11th) space ends above the lower edge of the 12th rib"
+    },
+    {
+      "structure": "internal-intercostal-muscles-internal-intercostal-muscles-{side}",
+      "rule": "overlaps",
+      "bone": "Eleventh rib{side}",
+      "why": "attaches to the ribs bounding each space",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "innermost-intercostal-muscles-innermost-intercostal-muscles-{side}",
+      "rule": "topBelow",
+      "bone": "First rib{side}",
+      "why": "the highest intercostal space lies below the first rib"
+    },
+    {
+      "structure": "innermost-intercostal-muscles-innermost-intercostal-muscles-{side}",
+      "rule": "topAbove",
+      "bone": "Fourth rib{side}",
+      "why": "fills the upper intercostal spaces"
+    },
+    {
+      "structure": "innermost-intercostal-muscles-innermost-intercostal-muscles-{side}",
+      "rule": "bottomBelow",
+      "bone": "Ninth rib{side}",
+      "why": "fills the lower intercostal spaces"
+    },
+    {
+      "structure": "innermost-intercostal-muscles-innermost-intercostal-muscles-{side}",
+      "rule": "bottomAbove",
+      "bone": "Twelfth rib{side}",
+      "why": "the lowest (11th) space ends above the lower edge of the 12th rib"
+    },
+    {
+      "structure": "innermost-intercostal-muscles-innermost-intercostal-muscles-{side}",
+      "rule": "overlaps",
+      "bone": "Eleventh rib{side}",
+      "why": "attaches to the ribs bounding each space",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "external-intercostal-muscles-external-intercostal-muscles-{side}",
+      "rule": "topAbove",
+      "bone": "Second rib{side}",
+      "why": "starts in the first intercostal space"
+    },
+    {
+      "structure": "internal-intercostal-muscles-internal-intercostal-muscles-{side}",
+      "rule": "overlaps",
+      "bone": "Body of sternum",
+      "why": "reaches the sternum in front, where the external layer is replaced by a membrane",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "transversus-thoracis-muscles-transversus-thoracis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Body of sternum",
+      "why": "arises from the back of the lower body of the sternum",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "transversus-thoracis-muscles-transversus-thoracis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Xiphoid process",
+      "why": "arises from the back of the xiphoid process",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "transversus-thoracis-muscles-transversus-thoracis-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Manubrium of sternum",
+      "why": "its highest slip reaches the second costal cartilage, below the manubrium"
+    },
+    {
+      "structure": "transversus-thoracis-muscles-transversus-thoracis-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Sixth rib{side}",
+      "why": "slips fan up to costal cartilages 2–6"
+    },
+    {
+      "structure": "pubococcygeus-muscles-pubococcygeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the back of the body of the pubis",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "pubococcygeus-muscles-pubococcygeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Coccyx",
+      "why": "runs back to the anococcygeal body and coccyx",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "pubococcygeus-muscles-pubococcygeus-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Sacrum",
+      "why": "lies in the pelvic outlet, below the sacrum"
+    },
+    {
+      "structure": "pubococcygeus-muscles-pubococcygeus-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Hip bone{side}",
+      "why": "the pelvic floor lies above the ischial tuberosity"
+    },
+    {
+      "structure": "iliococcygeus-muscles-iliococcygeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the tendinous arch over obturator internus and the ischial spine",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "iliococcygeus-muscles-iliococcygeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Coccyx",
+      "why": "inserts on the coccyx and anococcygeal body",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "iliococcygeus-muscles-iliococcygeus-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Hip bone{side}",
+      "why": "the pelvic floor lies above the ischial tuberosity"
+    },
+    {
+      "structure": "coccygeus-muscles-coccygeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the ischial spine",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "coccygeus-muscles-coccygeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Sacrum",
+      "why": "inserts on the lateral border of the lower sacrum",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "coccygeus-muscles-coccygeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Coccyx",
+      "why": "inserts on the lateral border of the coccyx",
+      "tolerance": 0.005
+    }
+  ],
+  "mappingNotes": [
+    {
+      "structure": "diaphragm",
+      "showAs": "Diaphragm",
+      "zAnatomyName": "Diaphragm",
+      "why": "One unpaired mesh for the whole diaphragm, so there is no left or right structure. Measured 2026-11-29: top of the dome 1.262 m, about 2 cm above the tip of the xiphoid process; lowest point of the crura 1.042 m, between the lower borders of L2 and L3."
+    },
+    {
+      "structure": "external-intercostal-muscles",
+      "showAs": "External intercostals",
+      "zAnatomyName": "External intercostal muscles",
+      "why": "One mesh per side for all eleven spaces; a single space cannot be selected. The same holds for the internal and innermost intercostals."
+    },
+    {
+      "structure": "pubococcygeus-muscles",
+      "showAs": "Pubococcygeus",
+      "zAnatomyName": "Pubococcygeus muscle",
+      "why": "The Z-Anatomy source has pubococcygeus, iliococcygeus and coccygeus meshes but no separate puborectalis mesh, so puborectalis is not exported and stays a model gap in the chapter."
+    }
+  ]
+}
