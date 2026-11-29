@@ -1,0 +1,1003 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "External occipital protuberance",
+    "zh": "枕外隆凸"
+   },
+   {
+    "en": "Posterior arch of the atlas (C1)",
+    "zh": "寰椎后弓（C1）"
+   },
+   {
+    "en": "Spinous process of the axis (C2)",
+    "zh": "枢椎棘突（C2）"
+   },
+   {
+    "en": "Articular processes (facet joints)",
+    "zh": "关节突（关节突关节）"
+   },
+   {
+    "en": "Short spinous processes of C3–C6",
+    "zh": "C3–C6 的短棘突"
+   },
+   {
+    "en": "Spinous process of C7 (vertebra prominens)",
+    "zh": "第 7 颈椎棘突（隆椎）"
+   },
+   {
+    "en": "First thoracic vertebra",
+    "zh": "第 1 胸椎"
+   },
+   {
+    "en": "Mastoid process",
+    "zh": "乳突"
+   },
+   {
+    "en": "Anterior arch of the atlas (C1)",
+    "zh": "寰椎前弓（C1）"
+   },
+   {
+    "en": "Body of the axis (C2)",
+    "zh": "枢椎椎体（C2）"
+   },
+   {
+    "en": "Hyoid bone, level of C3",
+    "zh": "舌骨，平 C3"
+   },
+   {
+    "en": "Intervertebral disc",
+    "zh": "椎间盘"
+   },
+   {
+    "en": "Intervertebral foramen (spinal nerve)",
+    "zh": "椎间孔（脊神经）"
+   },
+   {
+    "en": "Thyroid cartilage, level of C4–C5",
+    "zh": "甲状软骨，平 C4–C5"
+   },
+   {
+    "en": "Cricoid cartilage, level of C6",
+    "zh": "环状软骨，平 C6"
+   },
+   {
+    "en": "First rib",
+    "zh": "第 1 肋"
+   },
+   {
+    "en": "Clavicle",
+    "zh": "锁骨"
+   },
+   {
+    "en": "Upper cervical spine: occiput, C1, C2",
+    "zh": "上颈段：枕骨、C1、C2"
+   },
+   {
+    "en": "Lower cervical spine: C3 to C7",
+    "zh": "下颈段：C3 到 C7"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Body",
+    "zh": "椎体"
+   },
+   {
+    "en": "Uncinate process",
+    "zh": "钩突"
+   },
+   {
+    "en": "Transverse foramen",
+    "zh": "横突孔"
+   },
+   {
+    "en": "Superior articular facet",
+    "zh": "上关节面"
+   },
+   {
+    "en": "Bifid spinous process",
+    "zh": "分叉的棘突"
+   },
+   {
+    "en": "Anterior tubercle",
+    "zh": "前结节"
+   },
+   {
+    "en": "Groove for the spinal nerve",
+    "zh": "脊神经沟"
+   },
+   {
+    "en": "Posterior tubercle",
+    "zh": "后结节"
+   },
+   {
+    "en": "Vertebral foramen (spinal cord)",
+    "zh": "椎孔（脊髓）"
+   },
+   {
+    "en": "Lamina",
+    "zh": "椎弓板"
+   },
+   {
+    "en": "Anterior arch and anterior tubercle",
+    "zh": "前弓和前结节"
+   },
+   {
+    "en": "Lateral mass, superior facet",
+    "zh": "侧块，上关节面"
+   },
+   {
+    "en": "Dens of the axis (dashed)",
+    "zh": "枢椎齿突（虚线）"
+   },
+   {
+    "en": "Transverse ligament of the atlas",
+    "zh": "寰椎横韧带"
+   },
+   {
+    "en": "Transverse process and foramen",
+    "zh": "横突和横突孔"
+   },
+   {
+    "en": "Groove for the vertebral artery",
+    "zh": "椎动脉沟"
+   },
+   {
+    "en": "Posterior arch and posterior tubercle",
+    "zh": "后弓和后结节"
+   },
+   {
+    "en": "Dens",
+    "zh": "齿突"
+   },
+   {
+    "en": "Transverse process",
+    "zh": "横突"
+   },
+   {
+    "en": "Vertebral foramen",
+    "zh": "椎孔"
+   },
+   {
+    "en": "Large bifid spinous process",
+    "zh": "粗大分叉的棘突"
+   }
+  ]
+ },
+ "03": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Tectorial membrane (to the clivus)",
+    "zh": "覆膜（到枕骨斜坡）"
+   },
+   {
+    "en": "Apical ligament of the dens",
+    "zh": "齿突尖韧带"
+   },
+   {
+    "en": "Anterior atlanto-occipital membrane",
+    "zh": "寰枕前膜"
+   },
+   {
+    "en": "Anterior arch of the atlas",
+    "zh": "寰椎前弓"
+   },
+   {
+    "en": "Dens (median atlanto-axial joint in front)",
+    "zh": "齿突（前方是寰枢正中关节）"
+   },
+   {
+    "en": "Transverse ligament of the atlas (cut), with its upper and lower bands",
+    "zh": "寰椎横韧带（断面）及其上、下纵束"
+   },
+   {
+    "en": "Anterior longitudinal ligament",
+    "zh": "前纵韧带"
+   },
+   {
+    "en": "Body of the axis",
+    "zh": "枢椎椎体"
+   },
+   {
+    "en": "Disc between C2 and C3 (the first disc)",
+    "zh": "C2 与 C3 之间的椎间盘（第一个椎间盘）"
+   },
+   {
+    "en": "Occipital bone",
+    "zh": "枕骨"
+   },
+   {
+    "en": "Posterior atlanto-occipital membrane",
+    "zh": "寰枕后膜"
+   },
+   {
+    "en": "Posterior arch of the atlas",
+    "zh": "寰椎后弓"
+   },
+   {
+    "en": "Ligamentum flavum",
+    "zh": "黄韧带"
+   },
+   {
+    "en": "Nuchal ligament",
+    "zh": "项韧带"
+   },
+   {
+    "en": "Spinous process of the axis",
+    "zh": "枢椎棘突"
+   },
+   {
+    "en": "Spinal cord",
+    "zh": "脊髓"
+   },
+   {
+    "en": "Posterior longitudinal ligament",
+    "zh": "后纵韧带"
+   },
+   {
+    "en": "Occipital condyle",
+    "zh": "枕髁"
+   },
+   {
+    "en": "Alar ligament",
+    "zh": "翼状韧带"
+   },
+   {
+    "en": "Lateral mass of the atlas",
+    "zh": "寰椎侧块"
+   },
+   {
+    "en": "Lateral atlanto-axial joint",
+    "zh": "寰枢外侧关节"
+   },
+   {
+    "en": "Atlanto-occipital joint",
+    "zh": "寰枕关节"
+   },
+   {
+    "en": "Apical ligament",
+    "zh": "齿突尖韧带"
+   },
+   {
+    "en": "Transverse ligament",
+    "zh": "寰椎横韧带"
+   },
+   {
+    "en": "Dens (in front of the ligament)",
+    "zh": "齿突（在韧带前方）"
+   }
+  ]
+ },
+ "04": {
+  "oi": [
+   {
+    "muscleId": "sternocleidomastoid",
+    "originEn": "manubrium of the sternum (sternal head) and medial third of the clavicle (clavicular head)",
+    "originZh": "胸骨柄（胸骨头）和锁骨内侧三分之一（锁骨头）",
+    "insertionEn": "mastoid process and lateral part of the superior nuchal line",
+    "insertionZh": "乳突和上项线外侧部"
+   },
+   {
+    "muscleId": "scalenus-anterior",
+    "originEn": "anterior tubercles of the transverse processes of C3–C6",
+    "originZh": "C3–C6 横突前结节",
+    "insertionEn": "scalene tubercle of the first rib",
+    "insertionZh": "第 1 肋斜角肌结节"
+   },
+   {
+    "muscleId": "scalenus-medius",
+    "originEn": "posterior tubercles of the transverse processes of C2–C7",
+    "originZh": "C2–C7 横突后结节",
+    "insertionEn": "first rib behind the groove for the subclavian artery",
+    "insertionZh": "第 1 肋，锁骨下动脉沟后方"
+   },
+   {
+    "muscleId": "scalenus-posterior",
+    "originEn": "posterior tubercles of the transverse processes of C5–C7",
+    "originZh": "C5–C7 横突后结节",
+    "insertionEn": "outer surface of the second rib",
+    "insertionZh": "第 2 肋外面"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Mastoid process and superior nuchal line",
+    "zh": "乳突和上项线"
+   },
+   {
+    "en": "Clavicular head",
+    "zh": "锁骨头"
+   },
+   {
+    "en": "Sternal head",
+    "zh": "胸骨头"
+   },
+   {
+    "en": "Manubrium of the sternum",
+    "zh": "胸骨柄"
+   },
+   {
+    "en": "Anterior triangle in front",
+    "zh": "前方是颈前三角"
+   },
+   {
+    "en": "Posterior triangle behind",
+    "zh": "后方是颈后三角"
+   },
+   {
+    "en": "Scalenus anterior",
+    "zh": "前斜角肌"
+   },
+   {
+    "en": "Scalenus medius",
+    "zh": "中斜角肌"
+   },
+   {
+    "en": "Scalenus posterior",
+    "zh": "后斜角肌"
+   },
+   {
+    "en": "First rib",
+    "zh": "第 1 肋"
+   },
+   {
+    "en": "Second rib",
+    "zh": "第 2 肋"
+   },
+   {
+    "en": "Right side: muscles",
+    "zh": "图左侧（身体右侧）：肌肉"
+   },
+   {
+    "en": "Left side: attachments",
+    "zh": "图右侧（身体左侧）：只画附着区"
+   },
+   {
+    "en": "Transverse processes of C2–C7",
+    "zh": "C2–C7 横突"
+   }
+  ]
+ },
+ "05": {
+  "oi": [
+   {
+    "muscleId": "longus-colli",
+    "originEn": "bodies of C5–T3 and transverse processes of C3–C5",
+    "originZh": "C5–T3 椎体和 C3–C5 横突",
+    "insertionEn": "anterior tubercle of the atlas, bodies of C2–C4 and transverse processes of C5–C6",
+    "insertionZh": "寰椎前结节、C2–C4 椎体和 C5–C6 横突"
+   },
+   {
+    "muscleId": "longus-capitis",
+    "originEn": "anterior tubercles of the transverse processes of C3–C6",
+    "originZh": "C3–C6 横突前结节",
+    "insertionEn": "basilar part of the occipital bone",
+    "insertionZh": "枕骨基底部"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Rectus capitis lateralis",
+    "zh": "头外侧直肌"
+   },
+   {
+    "en": "Rectus capitis anterior",
+    "zh": "头前直肌"
+   },
+   {
+    "en": "Longus colli: superior oblique part",
+    "zh": "颈长肌：上斜部"
+   },
+   {
+    "en": "Longus colli: vertical part",
+    "zh": "颈长肌：垂直部"
+   },
+   {
+    "en": "Longus colli: inferior oblique part",
+    "zh": "颈长肌：下斜部"
+   },
+   {
+    "en": "Body of T3",
+    "zh": "T3 椎体"
+   },
+   {
+    "en": "Basilar part of the occipital bone",
+    "zh": "枕骨基底部"
+   },
+   {
+    "en": "Anterior tubercle of the atlas",
+    "zh": "寰椎前结节"
+   },
+   {
+    "en": "Longus capitis",
+    "zh": "头长肌"
+   },
+   {
+    "en": "Transverse processes of C3–C6",
+    "zh": "C3–C6 横突"
+   },
+   {
+    "en": "First rib",
+    "zh": "第 1 肋"
+   }
+  ]
+ },
+ "06": {
+  "oi": [
+   {
+    "muscleId": "splenius-capitis",
+    "originEn": "lower half of the nuchal ligament and spinous processes of C7–T3",
+    "originZh": "项韧带下半和 C7–T3 棘突",
+    "insertionEn": "mastoid process and occipital bone below the superior nuchal line",
+    "insertionZh": "乳突和上项线下方的枕骨"
+   },
+   {
+    "muscleId": "splenius-cervicis",
+    "originEn": "spinous processes of T3–T6",
+    "originZh": "T3–T6 棘突",
+    "insertionEn": "transverse processes of C1–C3",
+    "insertionZh": "C1–C3 横突"
+   },
+   {
+    "muscleId": "semispinalis-capitis",
+    "originEn": "articular processes of C4–C7 and transverse processes of T1–T6",
+    "originZh": "C4–C7 关节突和 T1–T6 横突",
+    "insertionEn": "occipital bone between the superior and inferior nuchal lines",
+    "insertionZh": "枕骨上、下项线之间"
+   },
+   {
+    "muscleId": "semispinalis-cervicis",
+    "originEn": "transverse processes of T1–T6",
+    "originZh": "T1–T6 横突",
+    "insertionEn": "spinous processes of C2–C5",
+    "insertionZh": "C2–C5 棘突"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Mastoid process",
+    "zh": "乳突"
+   },
+   {
+    "en": "Splenius capitis",
+    "zh": "头夹肌"
+   },
+   {
+    "en": "Transverse processes of C1–C3",
+    "zh": "C1–C3 横突"
+   },
+   {
+    "en": "Splenius cervicis",
+    "zh": "颈夹肌"
+   },
+   {
+    "en": "Spinous process of C7",
+    "zh": "第 7 颈椎棘突"
+   },
+   {
+    "en": "Spinous processes of T3–T6",
+    "zh": "T3–T6 棘突"
+   },
+   {
+    "en": "Superior nuchal line",
+    "zh": "上项线"
+   },
+   {
+    "en": "Semispinalis capitis",
+    "zh": "头半棘肌"
+   },
+   {
+    "en": "Spinous processes of C2–C5",
+    "zh": "C2–C5 棘突"
+   },
+   {
+    "en": "Semispinalis cervicis",
+    "zh": "颈半棘肌"
+   },
+   {
+    "en": "Lower part of semispinalis capitis (drawn by hand)",
+    "zh": "头半棘肌下部（手绘补全）"
+   },
+   {
+    "en": "Transverse processes of T1–T6",
+    "zh": "T1–T6 横突"
+   }
+  ]
+ },
+ "07": {
+  "oi": [
+   {
+    "muscleId": "rectus-capitis-posterior-major",
+    "originEn": "spinous process of the axis",
+    "originZh": "枢椎棘突",
+    "insertionEn": "lateral part of the inferior nuchal line",
+    "insertionZh": "下项线外侧部"
+   },
+   {
+    "muscleId": "rectus-capitis-posterior-minor",
+    "originEn": "posterior tubercle of the atlas",
+    "originZh": "寰椎后结节",
+    "insertionEn": "medial part of the inferior nuchal line",
+    "insertionZh": "下项线内侧部"
+   },
+   {
+    "muscleId": "obliquus-capitis-superior",
+    "originEn": "transverse process of the atlas",
+    "originZh": "寰椎横突",
+    "insertionEn": "occipital bone between the nuchal lines",
+    "insertionZh": "枕骨上、下项线之间"
+   },
+   {
+    "muscleId": "obliquus-capitis-inferior",
+    "originEn": "spinous process of the axis",
+    "originZh": "枢椎棘突",
+    "insertionEn": "transverse process of the atlas",
+    "insertionZh": "寰椎横突"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Greater occipital nerve (C2)",
+    "zh": "枕大神经（C2）"
+   },
+   {
+    "en": "Suboccipital triangle",
+    "zh": "枕下三角"
+   },
+   {
+    "en": "Vertebral artery on the posterior arch",
+    "zh": "寰椎后弓上的椎动脉"
+   },
+   {
+    "en": "Suboccipital nerve (C1)",
+    "zh": "枕下神经（C1）"
+   },
+   {
+    "en": "Transverse process of the atlas",
+    "zh": "寰椎横突"
+   },
+   {
+    "en": "Spinous process of the axis",
+    "zh": "枢椎棘突"
+   },
+   {
+    "en": "Third cervical vertebra",
+    "zh": "第 3 颈椎"
+   },
+   {
+    "en": "Superior nuchal line",
+    "zh": "上项线"
+   },
+   {
+    "en": "Inferior nuchal line",
+    "zh": "下项线"
+   },
+   {
+    "en": "Rectus capitis posterior minor",
+    "zh": "头后小直肌"
+   },
+   {
+    "en": "Rectus capitis posterior major",
+    "zh": "头后大直肌"
+   },
+   {
+    "en": "Obliquus capitis superior",
+    "zh": "头上斜肌"
+   },
+   {
+    "en": "Obliquus capitis inferior",
+    "zh": "头下斜肌"
+   },
+   {
+    "en": "Posterior tubercle of the atlas",
+    "zh": "寰椎后结节"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Spinal cord",
+    "zh": "脊髓"
+   },
+   {
+    "en": "Disc level C5–C6",
+    "zh": "C5–C6 椎间盘平面"
+   },
+   {
+    "en": "holds the C6 nerve",
+    "zh": "是 C6 神经"
+   },
+   {
+    "en": "Anterior root (motor)",
+    "zh": "前根（运动）"
+   },
+   {
+    "en": "Vertebral artery in the transverse foramen",
+    "zh": "横突孔内的椎动脉"
+   },
+   {
+    "en": "Anterior ramus (joins a plexus)",
+    "zh": "前支（组成颈丛或臂丛）"
+   },
+   {
+    "en": "Posterior root and its ganglion (sensory)",
+    "zh": "后根及其神经节（感觉）"
+   },
+   {
+    "en": "Posterior ramus (to the back)",
+    "zh": "后支（到颈后部）"
+   },
+   {
+    "en": "Spinal nerve in the foramen",
+    "zh": "椎间孔内的脊神经"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Lesser occipital nerve (C2)",
+    "zh": "枕小神经（C2）"
+   },
+   {
+    "en": "Accessory nerve (CN XI)",
+    "zh": "副神经（CN XI）"
+   },
+   {
+    "en": "Nerve point of the neck",
+    "zh": "颈部神经点"
+   },
+   {
+    "en": "Trapezius",
+    "zh": "斜方肌"
+   },
+   {
+    "en": "Supraclavicular nerves (C3–C4)",
+    "zh": "锁骨上神经（C3–C4）"
+   },
+   {
+    "en": "Clavicle",
+    "zh": "锁骨"
+   },
+   {
+    "en": "Great auricular nerve (C2–C3)",
+    "zh": "耳大神经（C2–C3）"
+   },
+   {
+    "en": "Sternocleidomastoid (shown transparent)",
+    "zh": "胸锁乳突肌（画成半透明）"
+   },
+   {
+    "en": "Transverse cervical nerve (C2–C3)",
+    "zh": "颈横神经（C2–C3）"
+   },
+   {
+    "en": "Phrenic nerve (C3–C5) on the anterior scalene",
+    "zh": "膈神经（C3–C5），在前斜角肌前面"
+   },
+   {
+    "en": "Anterior scalene",
+    "zh": "前斜角肌"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Skin supplied by the greater occipital nerve",
+    "zh": "枕大神经分布的皮肤"
+   },
+   {
+    "en": "Skin supplied by the lesser occipital nerve",
+    "zh": "枕小神经分布的皮肤"
+   },
+   {
+    "en": "External occipital protuberance",
+    "zh": "枕外隆凸"
+   },
+   {
+    "en": "Posterior arch of the atlas (C1)",
+    "zh": "寰椎后弓（C1）"
+   },
+   {
+    "en": "Spinous process of the axis (C2)",
+    "zh": "枢椎棘突（C2）"
+   },
+   {
+    "en": "Greater occipital nerve on the scalp",
+    "zh": "头皮上的枕大神经"
+   },
+   {
+    "en": "Occipital artery",
+    "zh": "枕动脉"
+   },
+   {
+    "en": "Lesser occipital nerve (anterior ramus of C2)",
+    "zh": "枕小神经（C2 前支）"
+   },
+   {
+    "en": "Point where the nerve pierces semispinalis capitis",
+    "zh": "枕大神经穿出头半棘肌处"
+   },
+   {
+    "en": "Semispinalis capitis (shown transparent)",
+    "zh": "头半棘肌（画成半透明）"
+   },
+   {
+    "en": "Suboccipital nerve (posterior ramus of C1)",
+    "zh": "枕下神经（C1 后支）"
+   },
+   {
+    "en": "Greater occipital nerve (posterior ramus of C2)",
+    "zh": "枕大神经（C2 后支）"
+   },
+   {
+    "en": "Obliquus capitis inferior",
+    "zh": "头下斜肌"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Middle scalene (behind)",
+    "zh": "中斜角肌（后界）"
+   },
+   {
+    "en": "Roots and trunks of the brachial plexus",
+    "zh": "臂丛的根和干"
+   },
+   {
+    "en": "Anterior scalene (in front)",
+    "zh": "前斜角肌（前界）"
+   },
+   {
+    "en": "Subclavian artery (through the triangle)",
+    "zh": "锁骨下动脉（穿过间隙）"
+   },
+   {
+    "en": "Subclavian vein (in front of the anterior scalene)",
+    "zh": "锁骨下静脉（在前斜角肌前方）"
+   },
+   {
+    "en": "Vertebral artery",
+    "zh": "椎动脉"
+   },
+   {
+    "en": "First rib (below)",
+    "zh": "第 1 肋（下界）"
+   },
+   {
+    "en": "Clavicle (outline)",
+    "zh": "锁骨（轮廓）"
+   },
+   {
+    "en": "Phrenic nerve on the anterior scalene",
+    "zh": "前斜角肌前面的膈神经"
+   },
+   {
+    "en": "V4: inside the skull",
+    "zh": "V4：颅内段"
+   },
+   {
+    "en": "V3: loop around the atlas",
+    "zh": "V3：绕寰椎的弯曲"
+   },
+   {
+    "en": "V2: foramina of C6 to C2",
+    "zh": "V2：C6 到 C2 横突孔"
+   },
+   {
+    "en": "V1: below the C6 foramen",
+    "zh": "V1：C6 横突孔以下"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Occipital condyle rolls in the cup of the atlas",
+    "zh": "枕髁在寰椎的凹面里滚动"
+   },
+   {
+    "en": "Dens: the pivot",
+    "zh": "齿突：旋转轴"
+   },
+   {
+    "en": "Atlas, turned with the head",
+    "zh": "寰椎，随头一起旋转"
+   },
+   {
+    "en": "Axis, fixed below",
+    "zh": "枢椎，在下方不动"
+   },
+   {
+    "en": "Facet joint plane",
+    "zh": "关节突关节面"
+   },
+   {
+    "en": "Disc",
+    "zh": "椎间盘"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Mastoid process: behind the upper joint",
+    "zh": "乳突：在上方关节的后方"
+   },
+   {
+    "en": "Atlanto-occipital joint (centre of the nod)",
+    "zh": "寰枕关节（点头的中心）"
+   },
+   {
+    "en": "Sternocleidomastoid",
+    "zh": "胸锁乳突肌"
+   },
+   {
+    "en": "Centre of movement in the mid-neck",
+    "zh": "颈中段的运动中心"
+   },
+   {
+    "en": "Sternum and clavicle",
+    "zh": "胸骨和锁骨"
+   },
+   {
+    "en": "Longus capitis: in front of the upper joints",
+    "zh": "头长肌：在上方关节的前方"
+   },
+   {
+    "en": "Longus colli: on the front of the vertebrae",
+    "zh": "颈长肌：贴在椎体前面"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Skin: Lateral arm",
+    "zh": "皮肤：上臂外侧"
+   },
+   {
+    "en": "Movement: Shoulder abduction (deltoid)",
+    "zh": "动作：肩外展（三角肌）"
+   },
+   {
+    "en": "Biceps reflex (C5–C6)",
+    "zh": "肱二头肌反射（C5–C6）"
+   },
+   {
+    "en": "Skin: Lateral forearm and thumb",
+    "zh": "皮肤：前臂外侧和拇指"
+   },
+   {
+    "en": "Movement: Elbow flexion and wrist extension",
+    "zh": "动作：屈肘和伸腕"
+   },
+   {
+    "en": "Brachioradialis reflex (C5–C6)",
+    "zh": "肱桡肌反射（C5–C6）"
+   },
+   {
+    "en": "Skin: Middle finger",
+    "zh": "皮肤：中指"
+   },
+   {
+    "en": "Movement: Elbow extension (triceps)",
+    "zh": "动作：伸肘（肱三头肌）"
+   },
+   {
+    "en": "Triceps reflex (C7–C8)",
+    "zh": "肱三头肌反射（C7–C8）"
+   },
+   {
+    "en": "Skin: Ulnar side of the hand and little finger",
+    "zh": "皮肤：手的尺侧和小指"
+   },
+   {
+    "en": "Movement: Finger flexion",
+    "zh": "动作：屈指"
+   },
+   {
+    "en": "No reflex",
+    "zh": "无反射"
+   },
+   {
+    "en": "Skin: Medial forearm",
+    "zh": "皮肤：前臂内侧"
+   },
+   {
+    "en": "Movement: Finger abduction",
+    "zh": "动作：手指外展"
+   },
+   {
+    "en": "Uncinate process: front wall",
+    "zh": "钩突：前壁"
+   },
+   {
+    "en": "Spinal nerve in the foramen",
+    "zh": "椎间孔内的脊神经"
+   },
+   {
+    "en": "Facet joint: back wall",
+    "zh": "关节突关节：后壁"
+   },
+   {
+    "en": "Vertebral artery",
+    "zh": "椎动脉"
+   },
+   {
+    "en": "Bone spur on the uncinate process",
+    "zh": "钩突的骨赘"
+   },
+   {
+    "en": "Disc pushed back and to the side",
+    "zh": "向后外侧突出的椎间盘"
+   },
+   {
+    "en": "Bone spur on the facet joint",
+    "zh": "关节突关节的骨赘"
+   },
+   {
+    "en": "Spinal cord",
+    "zh": "脊髓"
+   }
+  ]
+ },
+ "15": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "External occipital protuberance",
+    "zh": "枕外隆凸"
+   },
+   {
+    "en": "Mastoid process",
+    "zh": "乳突"
+   },
+   {
+    "en": "Sternocleidomastoid",
+    "zh": "胸锁乳突肌"
+   },
+   {
+    "en": "Upper trapezius (lateral border)",
+    "zh": "斜方肌上部（外缘）"
+   },
+   {
+    "en": "Spinous process of the axis (C2)",
+    "zh": "枢椎棘突（C2）"
+   },
+   {
+    "en": "Spinous process of C7",
+    "zh": "第 7 颈椎棘突"
+   },
+   {
+    "en": "Upper border of the thyroid cartilage",
+    "zh": "甲状软骨上缘"
+   },
+   {
+    "en": "Anterior border of the sternocleidomastoid: carotid pulse",
+    "zh": "胸锁乳突肌前缘：颈总动脉搏动处"
+   },
+   {
+    "en": "Upper trapezius",
+    "zh": "斜方肌上部"
+   }
+  ]
+ }
+}

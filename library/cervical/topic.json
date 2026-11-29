@@ -1,0 +1,1319 @@
+{
+  "schemaVersion": 1,
+  "id": "cervical",
+  "title": {
+    "en": "Neck and cervical spine",
+    "zh": "颈部与颈椎"
+  },
+  "summary": {
+    "en": "The neck and cervical spine: the seven vertebrae and their joints, the sternocleidomastoid, scalene, prevertebral, posterior and suboccipital muscles, the cervical plexus and occipital nerves, neck movement, clinical anatomy and review.",
+    "zh": "颈部与颈椎：七块颈椎及其关节，胸锁乳突肌、斜角肌、椎前肌、颈后肌和枕下肌，颈丛和枕神经，以及颈部运动、临床解剖与复习。"
+  },
+  "region": {
+    "en": "Neck",
+    "zh": "颈部"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "sternocleidomastoid",
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "sternocleidomastoid",
+        "name": {
+          "en": "Sternocleidomastoid",
+          "zh": "胸锁乳突肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-sternocleidomastoid-muscle-right",
+          "left": "neck-muscles-sternocleidomastoid-muscle-left"
+        }
+      },
+      {
+        "id": "scalenus-anterior",
+        "name": {
+          "en": "Scalenus anterior",
+          "zh": "前斜角肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-scalenus-anterior-muscle-right",
+          "left": "neck-muscles-scalenus-anterior-muscle-left"
+        }
+      },
+      {
+        "id": "scalenus-medius",
+        "name": {
+          "en": "Scalenus medius",
+          "zh": "中斜角肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-scalenus-medius-muscle-right",
+          "left": "neck-muscles-scalenus-medius-muscle-left"
+        }
+      },
+      {
+        "id": "scalenus-posterior",
+        "name": {
+          "en": "Scalenus posterior",
+          "zh": "后斜角肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-scalenus-posterior-muscle-right",
+          "left": "neck-muscles-scalenus-posterior-muscle-left"
+        }
+      },
+      {
+        "id": "longus-colli",
+        "name": {
+          "en": "Longus colli",
+          "zh": "颈长肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-longus-colli-muscle-right",
+          "left": "neck-muscles-longus-colli-muscle-left"
+        }
+      },
+      {
+        "id": "longus-capitis",
+        "name": {
+          "en": "Longus capitis",
+          "zh": "头长肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-longus-capitis-muscle-right",
+          "left": "neck-muscles-longus-capitis-muscle-left"
+        }
+      },
+      {
+        "id": "rectus-anterior-capitis",
+        "name": {
+          "en": "Rectus anterior capitis",
+          "zh": "头前直肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-rectus-anterior-capitis-muscle-right",
+          "left": "neck-muscles-rectus-anterior-capitis-muscle-left"
+        }
+      },
+      {
+        "id": "rectus-lateralis-capitis",
+        "name": {
+          "en": "Rectus lateralis capitis",
+          "zh": "头外侧直肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-rectus-lateralis-capitis-muscle-right",
+          "left": "neck-muscles-rectus-lateralis-capitis-muscle-left"
+        }
+      },
+      {
+        "id": "atlas-c1",
+        "name": {
+          "en": "Atlas (C1)",
+          "zh": "寰椎（C1）"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-atlas-c1",
+          "left": "skeleton-atlas-c1"
+        }
+      },
+      {
+        "id": "axis-c2",
+        "name": {
+          "en": "Axis (C2)",
+          "zh": "枢椎（C2）"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-axis-c2",
+          "left": "skeleton-axis-c2"
+        }
+      },
+      {
+        "id": "vertebra-c3",
+        "name": {
+          "en": "Vertebra C3",
+          "zh": "第 3 颈椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-c3",
+          "left": "skeleton-vertebra-c3"
+        }
+      },
+      {
+        "id": "vertebra-c4",
+        "name": {
+          "en": "Vertebra C4",
+          "zh": "第 4 颈椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-c4",
+          "left": "skeleton-vertebra-c4"
+        }
+      },
+      {
+        "id": "vertebra-c5",
+        "name": {
+          "en": "Vertebra C5",
+          "zh": "第 5 颈椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-c5",
+          "left": "skeleton-vertebra-c5"
+        }
+      },
+      {
+        "id": "vertebra-c6",
+        "name": {
+          "en": "Vertebra C6",
+          "zh": "第 6 颈椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-c6",
+          "left": "skeleton-vertebra-c6"
+        }
+      },
+      {
+        "id": "vertebra-c7",
+        "name": {
+          "en": "Vertebra C7",
+          "zh": "第 7 颈椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-c7",
+          "left": "skeleton-vertebra-c7"
+        }
+      },
+      {
+        "id": "first-rib",
+        "name": {
+          "en": "First rib",
+          "zh": "第 1 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-first-rib-right",
+          "left": "skeleton-first-rib-left"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "sternocleidomastoid",
+      "kind": "muscle",
+      "name": {
+        "en": "Sternocleidomastoid",
+        "zh": "胸锁乳突肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "sternocleidomastoid"
+    },
+    {
+      "id": "scalenus-anterior",
+      "kind": "muscle",
+      "name": {
+        "en": "Scalenus anterior",
+        "zh": "前斜角肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "scalenus-anterior",
+      "aliases": [
+        "anterior scalene"
+      ]
+    },
+    {
+      "id": "scalenus-medius",
+      "kind": "muscle",
+      "name": {
+        "en": "Scalenus medius",
+        "zh": "中斜角肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": "scalenus-medius",
+      "aliases": [
+        "middle scalene"
+      ]
+    },
+    {
+      "id": "scalenus-posterior",
+      "kind": "muscle",
+      "name": {
+        "en": "Scalenus posterior",
+        "zh": "后斜角肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "scalenus-posterior",
+      "aliases": [
+        "posterior scalene"
+      ]
+    },
+    {
+      "id": "longus-colli",
+      "kind": "muscle",
+      "name": {
+        "en": "Longus colli",
+        "zh": "颈长肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "longus-colli",
+      "aliases": [
+        "deep neck flexor"
+      ]
+    },
+    {
+      "id": "longus-capitis",
+      "kind": "muscle",
+      "name": {
+        "en": "Longus capitis",
+        "zh": "头长肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "longus-capitis",
+      "aliases": [
+        "deep neck flexor"
+      ]
+    },
+    {
+      "id": "splenius-capitis",
+      "kind": "muscle",
+      "name": {
+        "en": "Splenius capitis",
+        "zh": "头夹肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "splenius"
+      ]
+    },
+    {
+      "id": "splenius-cervicis",
+      "kind": "muscle",
+      "name": {
+        "en": "Splenius cervicis",
+        "zh": "颈夹肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "splenius capitis and cervicis",
+        "splenius"
+      ]
+    },
+    {
+      "id": "semispinalis-capitis",
+      "kind": "muscle",
+      "name": {
+        "en": "Semispinalis capitis",
+        "zh": "头半棘肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "semispinalis"
+      ]
+    },
+    {
+      "id": "semispinalis-cervicis",
+      "kind": "muscle",
+      "name": {
+        "en": "Semispinalis cervicis",
+        "zh": "颈半棘肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "semispinalis capitis and cervicis",
+        "semispinalis"
+      ]
+    },
+    {
+      "id": "rectus-capitis-posterior-major",
+      "kind": "muscle",
+      "name": {
+        "en": "Rectus capitis posterior major",
+        "zh": "头后大直肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "rectus capitis posterior major and minor",
+        "suboccipital muscles"
+      ]
+    },
+    {
+      "id": "rectus-capitis-posterior-minor",
+      "kind": "muscle",
+      "name": {
+        "en": "Rectus capitis posterior minor",
+        "zh": "头后小直肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "rectus capitis posterior major and minor"
+      ]
+    },
+    {
+      "id": "obliquus-capitis-superior",
+      "kind": "muscle",
+      "name": {
+        "en": "Obliquus capitis superior",
+        "zh": "头上斜肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "obliquus capitis superior and inferior"
+      ]
+    },
+    {
+      "id": "obliquus-capitis-inferior",
+      "kind": "muscle",
+      "name": {
+        "en": "Obliquus capitis inferior",
+        "zh": "头下斜肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "obliquus capitis superior and inferior"
+      ]
+    },
+    {
+      "id": "uncinate-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Uncinate process",
+        "zh": "钩突"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "vertebra-c5"
+    },
+    {
+      "id": "transverse-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Transverse foramen",
+        "zh": "横突孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "vertebra-c5"
+    },
+    {
+      "id": "anterior-tubercle-of-transverse-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior tubercle of the transverse process",
+        "zh": "横突前结节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "vertebra-c5"
+    },
+    {
+      "id": "posterior-tubercle-of-transverse-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior tubercle of the transverse process",
+        "zh": "横突后结节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "vertebra-c5"
+    },
+    {
+      "id": "articular-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Articular process",
+        "zh": "关节突"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "vertebra-c5"
+    },
+    {
+      "id": "intervertebral-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Intervertebral foramen",
+        "zh": "椎间孔"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-arch-of-atlas",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior arch of the atlas",
+        "zh": "寰椎前弓"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "atlas-c1"
+    },
+    {
+      "id": "posterior-arch-of-atlas",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior arch of the atlas",
+        "zh": "寰椎后弓"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": "atlas-c1"
+    },
+    {
+      "id": "lateral-mass-of-atlas",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral mass of the atlas",
+        "zh": "寰椎侧块"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "atlas-c1"
+    },
+    {
+      "id": "transverse-process-of-atlas",
+      "kind": "landmark",
+      "name": {
+        "en": "Transverse process of the atlas",
+        "zh": "寰椎横突"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "atlas-c1"
+    },
+    {
+      "id": "groove-for-vertebral-artery",
+      "kind": "landmark",
+      "name": {
+        "en": "Groove for the vertebral artery",
+        "zh": "椎动脉沟"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "atlas-c1"
+    },
+    {
+      "id": "dens",
+      "kind": "landmark",
+      "name": {
+        "en": "Dens",
+        "zh": "齿突"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "axis-c2"
+    },
+    {
+      "id": "spinous-process-of-axis",
+      "kind": "landmark",
+      "name": {
+        "en": "Spinous process of the axis",
+        "zh": "枢椎棘突"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "axis-c2"
+    },
+    {
+      "id": "spinous-process-of-c7",
+      "kind": "landmark",
+      "name": {
+        "en": "Spinous process of C7",
+        "zh": "第 7 颈椎棘突"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "vertebra-c7"
+    },
+    {
+      "id": "occipital-condyle",
+      "kind": "landmark",
+      "name": {
+        "en": "Occipital condyle",
+        "zh": "枕髁"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "external-occipital-protuberance",
+      "kind": "landmark",
+      "name": {
+        "en": "External occipital protuberance",
+        "zh": "枕外隆凸"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-nuchal-line",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior nuchal line",
+        "zh": "上项线"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "inferior-nuchal-line",
+      "kind": "landmark",
+      "name": {
+        "en": "Inferior nuchal line",
+        "zh": "下项线"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "mastoid-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Mastoid process",
+        "zh": "乳突"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "scalene-tubercle",
+      "kind": "landmark",
+      "name": {
+        "en": "Scalene tubercle",
+        "zh": "斜角肌结节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "first-rib"
+    },
+    {
+      "id": "atlas",
+      "kind": "bone",
+      "name": {
+        "en": "Atlas",
+        "zh": "寰椎"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "atlas-c1"
+    },
+    {
+      "id": "axis",
+      "kind": "bone",
+      "name": {
+        "en": "Axis",
+        "zh": "枢椎"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "axis-c2"
+    },
+    {
+      "id": "vertebra-prominens",
+      "kind": "bone",
+      "name": {
+        "en": "Vertebra prominens",
+        "zh": "隆椎"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "vertebra-c7"
+    },
+    {
+      "id": "occipital-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Occipital bone",
+        "zh": "枕骨"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "first-rib",
+      "kind": "bone",
+      "name": {
+        "en": "First rib",
+        "zh": "第 1 肋"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "first-rib"
+    },
+    {
+      "id": "atlanto-occipital-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Atlanto-occipital joint",
+        "zh": "寰枕关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "atlanto-axial-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Atlanto-axial joint",
+        "zh": "寰枢关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "facet-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Facet joint",
+        "zh": "关节突关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "uncovertebral-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Uncovertebral joint",
+        "zh": "钩椎关节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "intervertebral-disc",
+      "kind": "joint",
+      "name": {
+        "en": "Intervertebral disc",
+        "zh": "椎间盘"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "disc"
+      ]
+    },
+    {
+      "id": "transverse-ligament-of-atlas",
+      "kind": "joint",
+      "name": {
+        "en": "Transverse ligament of the atlas",
+        "zh": "寰椎横韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "transverse ligament"
+      ]
+    },
+    {
+      "id": "alar-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Alar ligament",
+        "zh": "翼状韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "nuchal-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Nuchal ligament",
+        "zh": "项韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-longitudinal-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Anterior longitudinal ligament",
+        "zh": "前纵韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-longitudinal-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Posterior longitudinal ligament",
+        "zh": "后纵韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ligamentum-flavum",
+      "kind": "joint",
+      "name": {
+        "en": "Ligamentum flavum",
+        "zh": "黄韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tectorial-membrane",
+      "kind": "joint",
+      "name": {
+        "en": "Tectorial membrane",
+        "zh": "覆膜"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-atlanto-occipital-membrane",
+      "kind": "joint",
+      "name": {
+        "en": "Posterior atlanto-occipital membrane",
+        "zh": "寰枕后膜"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "interscalene-triangle",
+      "kind": "joint",
+      "name": {
+        "en": "Interscalene triangle",
+        "zh": "斜角肌间隙"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "suboccipital-triangle",
+      "kind": "joint",
+      "name": {
+        "en": "Suboccipital triangle",
+        "zh": "枕下三角"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-ramus",
+      "kind": "nerve",
+      "name": {
+        "en": "Anterior ramus",
+        "zh": "前支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "anterior rami"
+      ]
+    },
+    {
+      "id": "posterior-ramus",
+      "kind": "nerve",
+      "name": {
+        "en": "Posterior ramus",
+        "zh": "后支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "posterior rami"
+      ]
+    },
+    {
+      "id": "cervical-plexus",
+      "kind": "nerve",
+      "name": {
+        "en": "Cervical plexus",
+        "zh": "颈丛"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lesser-occipital-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Lesser occipital nerve",
+        "zh": "枕小神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "lesser occipital"
+      ]
+    },
+    {
+      "id": "great-auricular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Great auricular nerve",
+        "zh": "耳大神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "great auricular"
+      ]
+    },
+    {
+      "id": "transverse-cervical-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Transverse cervical nerve",
+        "zh": "颈横神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "supraclavicular-nerves",
+      "kind": "nerve",
+      "name": {
+        "en": "Supraclavicular nerves",
+        "zh": "锁骨上神经"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ansa-cervicalis",
+      "kind": "nerve",
+      "name": {
+        "en": "Ansa cervicalis",
+        "zh": "颈袢"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "phrenic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Phrenic nerve",
+        "zh": "膈神经"
+      },
+      "chapters": [
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "accessory-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Accessory nerve",
+        "zh": "副神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "suboccipital-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Suboccipital nerve",
+        "zh": "枕下神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "greater-occipital-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Greater occipital nerve",
+        "zh": "枕大神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "brachial-plexus",
+      "kind": "nerve",
+      "name": {
+        "en": "Brachial plexus",
+        "zh": "臂丛"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gb20",
+      "kind": "acupoint",
+      "name": {
+        "en": "Fengchi",
+        "zh": "风池"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "gb20"
+      ]
+    },
+    {
+      "id": "gv16",
+      "kind": "acupoint",
+      "name": {
+        "en": "Fengfu",
+        "zh": "风府"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "gv16"
+      ]
+    },
+    {
+      "id": "gv15",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yamen",
+        "zh": "哑门"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "gv15"
+      ]
+    },
+    {
+      "id": "bl10",
+      "kind": "acupoint",
+      "name": {
+        "en": "Tianzhu",
+        "zh": "天柱"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl10"
+      ]
+    },
+    {
+      "id": "gb12",
+      "kind": "acupoint",
+      "name": {
+        "en": "Wangu",
+        "zh": "完骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "gb12"
+      ]
+    },
+    {
+      "id": "gv14",
+      "kind": "acupoint",
+      "name": {
+        "en": "Dazhui",
+        "zh": "大椎"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "gv14"
+      ]
+    },
+    {
+      "id": "li18",
+      "kind": "acupoint",
+      "name": {
+        "en": "Futu",
+        "zh": "扶突"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "li18"
+      ]
+    },
+    {
+      "id": "st9",
+      "kind": "acupoint",
+      "name": {
+        "en": "Renying",
+        "zh": "人迎"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "st9"
+      ]
+    }
+  ]
+}
