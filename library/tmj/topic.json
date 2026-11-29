@@ -13,7 +13,7 @@
     "en": "Head, face and jaw",
     "zh": "头面部与下颌"
   },
-  "status": "draft",
+  "status": "published",
   "adapter": "standard",
   "viewer": {
     "enabled": true,

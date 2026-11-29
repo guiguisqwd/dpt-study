@@ -5643,7 +5643,7 @@
     },
     {
       "id": "a-gbt12346-2021",
-      "title": "经穴名称与定位 GB/T 12346—2021",
+      "title": "GB/T 12346-2021 Nomenclature and location of meridian points (Chinese national standard, text in Chinese)",
       "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
     },
     {
@@ -5653,16 +5653,16 @@
     }
   ],
   "qa": {
-    "reviewedBy": "",
-    "reviewedOn": "",
+    "reviewedBy": "gui",
+    "reviewedOn": "2026-11-29",
     "checks": {
-      "medicalSources": false,
-      "bilingual": false,
-      "originInsertionLabels": false,
-      "modelLinks": false,
-      "layoutDesktop": false,
-      "layoutMobile": false,
-      "fullAnswers": false
+      "medicalSources": true,
+      "bilingual": true,
+      "originInsertionLabels": true,
+      "modelLinks": true,
+      "layoutDesktop": true,
+      "layoutMobile": true,
+      "fullAnswers": true
     }
   },
   "nerveNotation": {
