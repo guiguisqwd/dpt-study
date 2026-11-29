@@ -1,0 +1,1457 @@
+{
+  "schemaVersion": 1,
+  "id": "ankle-foot",
+  "title": {
+    "en": "Leg, ankle and foot",
+    "zh": "小腿、踝与足"
+  },
+  "summary": {
+    "en": "The leg, ankle and foot: the tibia, fibula and bones of the foot, the ankle and subtalar joints and their ligaments, the compartments of the leg and the muscles of the sole, the tibial and fibular nerves, arches and gait, clinical anatomy and review.",
+    "zh": "小腿、踝与足：胫骨、腓骨和足骨，踝关节、距下关节及其韧带，小腿骨筋膜鞘和足底肌，胫神经和腓神经，足弓与步态，以及临床解剖与复习。"
+  },
+  "region": {
+    "en": "Leg, ankle and foot",
+    "zh": "小腿、踝与足"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "talus",
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "tibia",
+        "name": {
+          "en": "Tibia",
+          "zh": "胫骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-tibia-right",
+          "left": "appendicular-skeleton-tibia-left"
+        }
+      },
+      {
+        "id": "fibula",
+        "name": {
+          "en": "Fibula",
+          "zh": "腓骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-fibula-right",
+          "left": "appendicular-skeleton-fibula-left"
+        }
+      },
+      {
+        "id": "talus",
+        "name": {
+          "en": "Talus",
+          "zh": "距骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-talus-right",
+          "left": "appendicular-skeleton-talus-left"
+        }
+      },
+      {
+        "id": "calcaneus",
+        "name": {
+          "en": "Calcaneus",
+          "zh": "跟骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-calcaneus-right",
+          "left": "appendicular-skeleton-calcaneus-left"
+        }
+      },
+      {
+        "id": "navicular",
+        "name": {
+          "en": "Navicular bone",
+          "zh": "足舟骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-navicular-bone-right",
+          "left": "appendicular-skeleton-navicular-bone-left"
+        }
+      },
+      {
+        "id": "cuboid",
+        "name": {
+          "en": "Cuboid bone",
+          "zh": "骰骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-cuboid-bone-right",
+          "left": "appendicular-skeleton-cuboid-bone-left"
+        }
+      },
+      {
+        "id": "medial-cuneiform",
+        "name": {
+          "en": "Medial cuneiform bone",
+          "zh": "内侧楔骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-medial-cuneiform-bone-right",
+          "left": "appendicular-skeleton-medial-cuneiform-bone-left"
+        }
+      },
+      {
+        "id": "intermediate-cuneiform",
+        "name": {
+          "en": "Intermediate cuneiform bone",
+          "zh": "中间楔骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-intermediate-cuneiform-bone-right",
+          "left": "appendicular-skeleton-intermediate-cuneiform-bone-left"
+        }
+      },
+      {
+        "id": "lateral-cuneiform",
+        "name": {
+          "en": "Lateral cuneiform bone",
+          "zh": "外侧楔骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-lateral-cuneiform-bone-right",
+          "left": "appendicular-skeleton-lateral-cuneiform-bone-left"
+        }
+      },
+      {
+        "id": "first-metatarsal",
+        "name": {
+          "en": "First metatarsal bone",
+          "zh": "第 1 跖骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-first-metatarsal-bone-right",
+          "left": "appendicular-skeleton-first-metatarsal-bone-left"
+        }
+      },
+      {
+        "id": "second-metatarsal",
+        "name": {
+          "en": "Second metatarsal bone",
+          "zh": "第 2 跖骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-second-metatarsal-bone-right",
+          "left": "appendicular-skeleton-second-metatarsal-bone-left"
+        }
+      },
+      {
+        "id": "fifth-metatarsal",
+        "name": {
+          "en": "Fifth metatarsal bone",
+          "zh": "第 5 跖骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-fifth-metatarsal-bone-right",
+          "left": "appendicular-skeleton-fifth-metatarsal-bone-left"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "tibialis-anterior",
+      "kind": "muscle",
+      "name": {
+        "en": "Tibialis anterior",
+        "zh": "胫骨前肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-hallucis-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor hallucis longus",
+        "zh": "踇长伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-digitorum-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor digitorum longus",
+        "zh": "趾长伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "fibularis-tertius",
+      "kind": "muscle",
+      "name": {
+        "en": "Fibularis tertius",
+        "zh": "第三腓骨肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "fibularis-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Fibularis longus",
+        "zh": "腓骨长肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "fibularis-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Fibularis brevis",
+        "zh": "腓骨短肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gastrocnemius",
+      "kind": "muscle",
+      "name": {
+        "en": "Gastrocnemius",
+        "zh": "腓肠肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "soleus",
+      "kind": "muscle",
+      "name": {
+        "en": "Soleus",
+        "zh": "比目鱼肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "plantaris",
+      "kind": "muscle",
+      "name": {
+        "en": "Plantaris",
+        "zh": "跖肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tibialis-posterior",
+      "kind": "muscle",
+      "name": {
+        "en": "Tibialis posterior",
+        "zh": "胫骨后肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-digitorum-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor digitorum longus",
+        "zh": "趾长屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-hallucis-longus",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor hallucis longus",
+        "zh": "踇长屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "abductor-hallucis",
+      "kind": "muscle",
+      "name": {
+        "en": "Abductor hallucis",
+        "zh": "踇展肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-digitorum-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor digitorum brevis",
+        "zh": "趾短屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "abductor-digiti-minimi",
+      "kind": "muscle",
+      "name": {
+        "en": "Abductor digiti minimi",
+        "zh": "小趾展肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "quadratus-plantae",
+      "kind": "muscle",
+      "name": {
+        "en": "Quadratus plantae",
+        "zh": "足底方肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-hallucis-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor hallucis brevis",
+        "zh": "踇短屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-digitorum-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor digitorum brevis",
+        "zh": "趾短伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "extensor-hallucis-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Extensor hallucis brevis",
+        "zh": "踇短伸肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lumbricals-of-foot",
+      "kind": "muscle",
+      "name": {
+        "en": "Lumbricals of the foot",
+        "zh": "足蚓状肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "Lumbricals"
+      ]
+    },
+    {
+      "id": "adductor-hallucis",
+      "kind": "muscle",
+      "name": {
+        "en": "Adductor hallucis",
+        "zh": "踇收肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-digiti-minimi-brevis",
+      "kind": "muscle",
+      "name": {
+        "en": "Flexor digiti minimi brevis",
+        "zh": "小趾短屈肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "plantar-interossei",
+      "kind": "muscle",
+      "name": {
+        "en": "Plantar interossei",
+        "zh": "骨间足底肌"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "dorsal-interossei-of-foot",
+      "kind": "muscle",
+      "name": {
+        "en": "Dorsal interossei of the foot",
+        "zh": "足骨间背侧肌"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "Dorsal interossei"
+      ]
+    },
+    {
+      "id": "tibia",
+      "kind": "bone",
+      "name": {
+        "en": "Tibia",
+        "zh": "胫骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "tibia"
+    },
+    {
+      "id": "fibula",
+      "kind": "bone",
+      "name": {
+        "en": "Fibula",
+        "zh": "腓骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "fibula"
+    },
+    {
+      "id": "talus",
+      "kind": "bone",
+      "name": {
+        "en": "Talus",
+        "zh": "距骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "talus"
+    },
+    {
+      "id": "calcaneus",
+      "kind": "bone",
+      "name": {
+        "en": "Calcaneus",
+        "zh": "跟骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "calcaneus"
+    },
+    {
+      "id": "navicular",
+      "kind": "bone",
+      "name": {
+        "en": "Navicular bone",
+        "zh": "足舟骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "navicular",
+      "aliases": [
+        "Navicular"
+      ]
+    },
+    {
+      "id": "cuboid",
+      "kind": "bone",
+      "name": {
+        "en": "Cuboid bone",
+        "zh": "骰骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": "cuboid",
+      "aliases": [
+        "Cuboid"
+      ]
+    },
+    {
+      "id": "medial-cuneiform",
+      "kind": "bone",
+      "name": {
+        "en": "Medial cuneiform bone",
+        "zh": "内侧楔骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "medial-cuneiform",
+      "aliases": [
+        "Medial cuneiform"
+      ]
+    },
+    {
+      "id": "intermediate-cuneiform",
+      "kind": "bone",
+      "name": {
+        "en": "Intermediate cuneiform bone",
+        "zh": "中间楔骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "intermediate-cuneiform",
+      "aliases": [
+        "Intermediate cuneiform"
+      ]
+    },
+    {
+      "id": "lateral-cuneiform",
+      "kind": "bone",
+      "name": {
+        "en": "Lateral cuneiform bone",
+        "zh": "外侧楔骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "lateral-cuneiform",
+      "aliases": [
+        "Lateral cuneiform"
+      ]
+    },
+    {
+      "id": "first-metatarsal",
+      "kind": "bone",
+      "name": {
+        "en": "First metatarsal bone",
+        "zh": "第 1 跖骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "first-metatarsal",
+      "aliases": [
+        "First metatarsal"
+      ]
+    },
+    {
+      "id": "second-metatarsal",
+      "kind": "bone",
+      "name": {
+        "en": "Second metatarsal bone",
+        "zh": "第 2 跖骨"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "second-metatarsal",
+      "aliases": [
+        "Second metatarsal"
+      ]
+    },
+    {
+      "id": "fifth-metatarsal",
+      "kind": "bone",
+      "name": {
+        "en": "Fifth metatarsal bone",
+        "zh": "第 5 跖骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": "fifth-metatarsal",
+      "aliases": [
+        "Fifth metatarsal"
+      ]
+    },
+    {
+      "id": "phalanges-of-foot",
+      "kind": "bone",
+      "name": {
+        "en": "Phalanges of the foot",
+        "zh": "趾骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "phalanges"
+      ]
+    },
+    {
+      "id": "medial-malleolus",
+      "kind": "landmark",
+      "name": {
+        "en": "Medial malleolus",
+        "zh": "内踝"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "tibia"
+    },
+    {
+      "id": "lateral-malleolus",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral malleolus",
+        "zh": "外踝"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "fibula"
+    },
+    {
+      "id": "head-of-fibula",
+      "kind": "landmark",
+      "name": {
+        "en": "Head of the fibula",
+        "zh": "腓骨头"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "fibula"
+    },
+    {
+      "id": "neck-of-fibula",
+      "kind": "landmark",
+      "name": {
+        "en": "Neck of the fibula",
+        "zh": "腓骨颈"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "fibula"
+    },
+    {
+      "id": "soleal-line",
+      "kind": "landmark",
+      "name": {
+        "en": "Soleal line",
+        "zh": "比目鱼肌线"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "tibia"
+    },
+    {
+      "id": "trochlea-of-talus",
+      "kind": "landmark",
+      "name": {
+        "en": "Trochlea of the talus",
+        "zh": "距骨滑车"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "talus"
+    },
+    {
+      "id": "head-of-talus",
+      "kind": "landmark",
+      "name": {
+        "en": "Head of the talus",
+        "zh": "距骨头"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "talus"
+    },
+    {
+      "id": "sustentaculum-tali",
+      "kind": "landmark",
+      "name": {
+        "en": "Sustentaculum tali",
+        "zh": "载距突"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "calcaneus"
+    },
+    {
+      "id": "calcaneal-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Calcaneal tuberosity",
+        "zh": "跟骨结节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "calcaneus"
+    },
+    {
+      "id": "sinus-tarsi",
+      "kind": "landmark",
+      "name": {
+        "en": "Sinus tarsi",
+        "zh": "跗骨窦"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "calcaneus"
+    },
+    {
+      "id": "navicular-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Navicular tuberosity",
+        "zh": "足舟骨粗隆"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "navicular"
+    },
+    {
+      "id": "tuberosity-of-fifth-metatarsal",
+      "kind": "landmark",
+      "name": {
+        "en": "Tuberosity of the fifth metatarsal",
+        "zh": "第 5 跖骨粗隆"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "fifth-metatarsal"
+    },
+    {
+      "id": "sesamoid-bones",
+      "kind": "landmark",
+      "name": {
+        "en": "Sesamoid bones of the great toe",
+        "zh": "踇趾籽骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "first-metatarsal"
+    },
+    {
+      "id": "ankle-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Ankle joint",
+        "zh": "踝关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "distal-tibiofibular-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Distal tibiofibular joint",
+        "zh": "远侧胫腓关节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "syndesmosis"
+      ]
+    },
+    {
+      "id": "subtalar-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Subtalar joint",
+        "zh": "距下关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "transverse-tarsal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Transverse tarsal joint",
+        "zh": "跗横关节"
+      },
+      "chapters": [
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tarsometatarsal-joints",
+      "kind": "joint",
+      "name": {
+        "en": "Tarsometatarsal joints",
+        "zh": "跗跖关节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "tarsometatarsal"
+      ]
+    },
+    {
+      "id": "metatarsophalangeal-joints",
+      "kind": "joint",
+      "name": {
+        "en": "Metatarsophalangeal joints",
+        "zh": "跖趾关节"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "metatarsophalangeal"
+      ]
+    },
+    {
+      "id": "anterior-talofibular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Anterior talofibular ligament",
+        "zh": "距腓前韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "calcaneofibular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Calcaneofibular ligament",
+        "zh": "跟腓韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-talofibular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Posterior talofibular ligament",
+        "zh": "距腓后韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "deltoid-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Deltoid ligament",
+        "zh": "三角韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "spring-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Plantar calcaneonavicular ligament",
+        "zh": "跟舟足底韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "spring ligament"
+      ]
+    },
+    {
+      "id": "plantar-aponeurosis",
+      "kind": "joint",
+      "name": {
+        "en": "Plantar aponeurosis",
+        "zh": "足底腱膜"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "calcaneal-tendon",
+      "kind": "joint",
+      "name": {
+        "en": "Calcaneal tendon",
+        "zh": "跟腱"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flexor-retinaculum",
+      "kind": "joint",
+      "name": {
+        "en": "Flexor retinaculum",
+        "zh": "屈肌支持带"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "interosseous-membrane",
+      "kind": "joint",
+      "name": {
+        "en": "Interosseous membrane",
+        "zh": "骨间膜"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sciatic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Sciatic nerve",
+        "zh": "坐骨神经"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tibial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Tibial nerve",
+        "zh": "胫神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "common-fibular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Common fibular nerve",
+        "zh": "腓总神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superficial-fibular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Superficial fibular nerve",
+        "zh": "腓浅神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "deep-fibular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Deep fibular nerve",
+        "zh": "腓深神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sural-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Sural nerve",
+        "zh": "腓肠神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-sural-cutaneous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial sural cutaneous nerve",
+        "zh": "腓肠内侧皮神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-sural-cutaneous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Lateral sural cutaneous nerve",
+        "zh": "腓肠外侧皮神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "saphenous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Saphenous nerve",
+        "zh": "隐神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-plantar-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial plantar nerve",
+        "zh": "足底内侧神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-plantar-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Lateral plantar nerve",
+        "zh": "足底外侧神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-calcaneal-branches",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial calcaneal branches",
+        "zh": "跟内侧支"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "st36",
+      "kind": "acupoint",
+      "name": {
+        "en": "Zusanli",
+        "zh": "足三里"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "ST36"
+      ]
+    },
+    {
+      "id": "gb34",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yanglingquan",
+        "zh": "阳陵泉"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "GB34"
+      ]
+    },
+    {
+      "id": "sp6",
+      "kind": "acupoint",
+      "name": {
+        "en": "Sanyinjiao",
+        "zh": "三阴交"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "SP6"
+      ]
+    },
+    {
+      "id": "bl57",
+      "kind": "acupoint",
+      "name": {
+        "en": "Chengshan",
+        "zh": "承山"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL57"
+      ]
+    },
+    {
+      "id": "st41",
+      "kind": "acupoint",
+      "name": {
+        "en": "Jiexi",
+        "zh": "解溪"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "ST41"
+      ]
+    },
+    {
+      "id": "gb40",
+      "kind": "acupoint",
+      "name": {
+        "en": "Qiuxu",
+        "zh": "丘墟"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "GB40"
+      ]
+    },
+    {
+      "id": "bl60",
+      "kind": "acupoint",
+      "name": {
+        "en": "Kunlun",
+        "zh": "昆仑"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL60"
+      ]
+    },
+    {
+      "id": "ki3",
+      "kind": "acupoint",
+      "name": {
+        "en": "Taixi",
+        "zh": "太溪"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "KI3"
+      ]
+    },
+    {
+      "id": "lr3",
+      "kind": "acupoint",
+      "name": {
+        "en": "Taichong",
+        "zh": "太冲"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LR3"
+      ]
+    },
+    {
+      "id": "ki1",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yongquan",
+        "zh": "涌泉"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "KI1"
+      ]
+    }
+  ]
+}
