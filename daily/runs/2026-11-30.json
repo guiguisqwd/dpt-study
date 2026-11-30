@@ -1,0 +1,248 @@
+{
+ "date": "2026-11-30",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-11-30T02:07:53+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 8,
+      "chapter": "lumbar",
+      "entries": [
+       [
+        "N-1",
+        [
+         "GV5 悬枢 · 督脉",
+         "BL22 三焦俞 · 足太阳膀胱经",
+         "BL51 肓门 · 足太阳膀胱经",
+         "EX-B7 腰眼 · 经外奇穴"
+        ],
+        [
+         "F-1"
+        ]
+       ],
+       [
+        "O-1",
+        [
+         "Iliocostalis lumborum",
+         "Longissimus thoracis",
+         "Multifidus",
+         "Quadratus lumborum"
+        ],
+        [
+         "F-6",
+         "F-7"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-11-30T02:41:46+00:00",
+     "evidence": {
+      "content": "daily/days/2026-11-30/content.json",
+      "figures": "daily/days/2026-11-30/figures.py",
+      "fingerprint": "6408f5d7bd4ab02c"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-11-30T03:13:53+00:00",
+     "evidence": {
+      "svgs": [
+       "01-悬枢三焦俞肓门腰眼-叠加图.svg",
+       "02-四穴深面层次示意.svg",
+       "03-竖脊肌-章节图.svg",
+       "04-多裂肌与回旋肌-章节图.svg",
+       "05-腰方肌与腰大肌-章节图.svg",
+       "06-下背部横断面-章节图.svg",
+       "07-后支分支-章节图.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-11-30T03:13:53+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-11-30T03:13:53+00:00",
+     "evidence": {
+      "date": "2026-11-30",
+      "out": "2026-11-30-第8周-腰部四穴与下背四肌",
+      "chapters": 2,
+      "figure_occurrences": 7,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05",
+       "06",
+       "07"
+      ],
+      "model_links": [
+       "latissimus-dorsi",
+       "scapula"
+      ],
+      "html_bytes": 749625
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-11-30T03:13:59+00:00",
+     "evidence": {
+      "figures": 7,
+      "say_buttons": 27,
+      "mobile_scroll_width": 390,
+      "flashcards": 12,
+      "views": 23
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-11-30T03:14:30+00:00",
+     "evidence": {
+      "viewed": 23,
+      "notes": "Read all 23 screenshots after the review fixes. Top and mobile: title, plan and 10-question count right; English first throughout. Chapter 1: acu cards show GB/T and WHO or labelled translations; EX-B7 card now carries 3.5 vs 3.8 cun and the standards note in both languages; safety fields quote the 1988 textbook needling line as a record and say learning reference only, not clinically calibrated, not depth/direction/path. Figure 01: GV5, BL22 and BL51 dots now sit in the gap below the L1 spinous",
+      "fixed": [
+       "Kidney leader moved off the 12th rib into the kidney outline",
+       "GV5/BL22/BL51 level moved below the L1 spinous process tip",
+       "Figure 02: GV5 fascia layer merged into the supraspinous ligament row; EX-B7 latissimus moved to the posterior-layer row; disclaimer now says not clinically calibrated and not depth, direction or path",
+       "Source note now says figures 03 to 07",
+       "Text fixes from the four-way review (Q9, Q10, QL table cell, EX-B7 location and safety, chapter references)"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-11-30T03:14:30+00:00",
+     "evidence": {
+      "entries": 11,
+      "learned_acupoints": 20,
+      "learned_muscles": 17,
+      "page": "site/public/daily/2026-11-30/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-11-30T03:14:30+00:00",
+     "evidence": {
+      "cards": 45,
+      "acupoints": 32,
+      "muscles": 13,
+      "due_on_2026-11-30": 0
+     }
+    }
+   },
+   "started": "2026-11-30T02:07:53+00:00",
+   "fingerprint": "3dd27f8db781afff"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-11-30T02:07:53+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T02:07:53+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-11-30T02:41:46+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T02:41:47+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T02:41:47+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T02:41:47+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T02:42:03+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T02:42:03+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-11-30T03:13:53+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T03:13:53+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T03:13:53+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T03:13:59+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T03:13:59+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-11-30T03:14:30+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T03:14:30+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-11-30T03:14:30+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 8,
+ "chapter": "lumbar",
+ "out": "2026-11-30-第8周-腰部四穴与下背四肌"
+}

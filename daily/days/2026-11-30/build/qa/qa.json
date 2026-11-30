@@ -1,0 +1,30 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-11-30/build/2026-11-30-第8周-腰部四穴与下背四肌.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-acupoints",
+    "consolidate-back-muscles"
+  ],
+  "figures": 7,
+  "say_buttons": 27,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/chapter-new-acupoints.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/chapter-consolidate-back-muscles.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/figure-05.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/figure-06.png",
+    "/home/claude/dpt-study/daily/days/2026-11-30/build/qa/figure-07.png"
+  ],
+  "flashcards": 12
+}
