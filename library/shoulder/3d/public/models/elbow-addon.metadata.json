@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "vanatome-human",
+  "atlasVersion": "1.4.0",
+  "buildId": "994e6cc8ffbb212e",
+  "bundleId": "elbow-addon",
+  "nodeCount": 12,
+  "structures": [
+    {
+      "id": "anconeus-muscles",
+      "name": "Anconeus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        1.3726,
+        -0.3411
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "anconeus-muscles-anconeus-muscle-left",
+      "name": "Anconeus muscle.l",
+      "kind": "part",
+      "parentId": "anconeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.5752,
+        1.3726,
+        -0.3411
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "anconeus-muscles-anconeus-muscle-right",
+      "name": "Anconeus muscle.r",
+      "kind": "part",
+      "parentId": "anconeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.5752,
+        1.3726,
+        -0.3411
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "brachioradialis-muscles",
+      "name": "Brachioradialis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        1.144,
+        -0.0883
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "brachioradialis-muscles-brachioradialis-muscle-left",
+      "name": "Brachioradialis muscle.l",
+      "kind": "part",
+      "parentId": "brachioradialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.7667,
+        1.144,
+        -0.0883
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "brachioradialis-muscles-brachioradialis-muscle-right",
+      "name": "Brachioradialis muscle.r",
+      "kind": "part",
+      "parentId": "brachioradialis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.7667,
+        1.144,
+        -0.0883
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pronator-quadratus-muscles",
+      "name": "Pronator Quadratus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        0.1803,
+        0.0912
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "pronator-quadratus-muscles-pronator-quadratus-left",
+      "name": "Pronator quadratus.l",
+      "kind": "part",
+      "parentId": "pronator-quadratus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.8018,
+        0.1803,
+        0.0912
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pronator-quadratus-muscles-pronator-quadratus-right",
+      "name": "Pronator quadratus.r",
+      "kind": "part",
+      "parentId": "pronator-quadratus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.8018,
+        0.1803,
+        0.0912
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pronator-teres-muscles",
+      "name": "Pronator Teres",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        1.2447,
+        -0.1188
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "pronator-teres-muscles-deep-head-of-pronator-teres-left",
+      "name": "Deep head of pronator teres.l",
+      "kind": "part",
+      "parentId": "pronator-teres-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.6647,
+        1.1287,
+        -0.1104
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pronator-teres-muscles-deep-head-of-pronator-teres-right",
+      "name": "Deep head of pronator teres.r",
+      "kind": "part",
+      "parentId": "pronator-teres-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.6647,
+        1.1287,
+        -0.1104
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pronator-teres-muscles-superficial-head-of-pronator-teres-left",
+      "name": "Superficial head of pronator teres.l",
+      "kind": "part",
+      "parentId": "pronator-teres-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.6082,
+        1.2447,
+        -0.1188
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pronator-teres-muscles-superficial-head-of-pronator-teres-right",
+      "name": "Superficial head of pronator teres.r",
+      "kind": "part",
+      "parentId": "pronator-teres-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.6082,
+        1.2447,
+        -0.1188
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "supinator-muscles",
+      "name": "Supinator",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        1.2592,
+        -0.2045
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "supinator-muscles-supinator-left",
+      "name": "Supinator.l",
+      "kind": "part",
+      "parentId": "supinator-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        1.722,
+        1.2592,
+        -0.2045
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "supinator-muscles-supinator-right",
+      "name": "Supinator.r",
+      "kind": "part",
+      "parentId": "supinator-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -1.722,
+        1.2592,
+        -0.2045
+      ],
+      "objectCount": 1
+    }
+  ]
+}

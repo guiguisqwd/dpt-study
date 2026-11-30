@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "id": "elbow",
+  "title": {
+    "en": "Elbow and arm",
+    "zh": "肘与上臂"
+  },
+  "summary": {
+    "en": "The elbow and the arm above it: the humerus, ulna and radius, the joint and its ligaments, the muscles that flex, extend and rotate the forearm, the four nerves that cross the elbow, movement, clinical anatomy and review.",
+    "zh": "肘关节与上臂：肱骨、尺骨和桡骨，关节与韧带，屈伸和旋转前臂的肌肉，经过肘部的四条神经，以及运动、临床解剖与复习。"
+  },
+  "region": {
+    "en": "Elbow and arm",
+    "zh": "肘与上臂"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "humerus",
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "humerus",
+        "name": {
+          "en": "Humerus",
+          "zh": "肱骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-humerus-right",
+          "left": "appendicular-skeleton-humerus-left"
+        }
+      },
+      {
+        "id": "ulna",
+        "name": {
+          "en": "Ulna",
+          "zh": "尺骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-ulna-right",
+          "left": "appendicular-skeleton-ulna-left"
+        }
+      },
+      {
+        "id": "radius",
+        "name": {
+          "en": "Radius",
+          "zh": "桡骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-radius-right",
+          "left": "appendicular-skeleton-radius-left"
+        }
+      },
+      {
+        "id": "biceps-brachii-long-head",
+        "name": {
+          "en": "Long head of biceps brachii",
+          "zh": "肱二头肌长头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "biceps-brachii-muscles-long-head-of-biceps-brachii-right",
+          "left": "biceps-brachii-muscles-long-head-of-biceps-brachii-left"
+        }
+      },
+      {
+        "id": "biceps-brachii-short-head",
+        "name": {
+          "en": "Short head of biceps brachii",
+          "zh": "肱二头肌短头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "biceps-brachii-muscles-short-head-of-biceps-brachii-right",
+          "left": "biceps-brachii-muscles-short-head-of-biceps-brachii-left"
+        }
+      },
+      {
+        "id": "brachialis",
+        "name": {
+          "en": "Brachialis",
+          "zh": "肱肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "brachialis-muscles-brachialis-muscle-right",
+          "left": "brachialis-muscles-brachialis-muscle-left"
+        }
+      },
+      {
+        "id": "coracobrachialis",
+        "name": {
+          "en": "Coracobrachialis",
+          "zh": "喙肱肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "coracobrachialis-muscles-coracobrachialis-muscle-right",
+          "left": "coracobrachialis-muscles-coracobrachialis-muscle-left"
+        }
+      },
+      {
+        "id": "triceps-brachii-long-head",
+        "name": {
+          "en": "Long head of triceps brachii",
+          "zh": "肱三头肌长头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "triceps-brachii-muscles-long-head-of-triceps-brachii-right",
+          "left": "triceps-brachii-muscles-long-head-of-triceps-brachii-left"
+        }
+      },
+      {
+        "id": "triceps-brachii-lateral-head",
+        "name": {
+          "en": "Lateral head of triceps brachii",
+          "zh": "肱三头肌外侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "triceps-brachii-muscles-lateral-head-of-triceps-brachii-right",
+          "left": "triceps-brachii-muscles-lateral-head-of-triceps-brachii-left"
+        }
+      },
+      {
+        "id": "triceps-brachii-medial-head",
+        "name": {
+          "en": "Medial head of triceps brachii",
+          "zh": "肱三头肌内侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "triceps-brachii-muscles-medial-head-of-triceps-brachii-right",
+          "left": "triceps-brachii-muscles-medial-head-of-triceps-brachii-left"
+        }
+      },
+      {
+        "id": "anconeus",
+        "name": {
+          "en": "Anconeus",
+          "zh": "肘肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "anconeus-muscles-anconeus-muscle-right",
+          "left": "anconeus-muscles-anconeus-muscle-left"
+        }
+      },
+      {
+        "id": "brachioradialis",
+        "name": {
+          "en": "Brachioradialis",
+          "zh": "肱桡肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "brachioradialis-muscles-brachioradialis-muscle-right",
+          "left": "brachioradialis-muscles-brachioradialis-muscle-left"
+        }
+      },
+      {
+        "id": "pronator-teres-superficial-head",
+        "name": {
+          "en": "Superficial head of pronator teres",
+          "zh": "旋前圆肌浅头（肱头）"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pronator-teres-muscles-superficial-head-of-pronator-teres-right",
+          "left": "pronator-teres-muscles-superficial-head-of-pronator-teres-left"
+        }
+      },
+      {
+        "id": "pronator-teres-deep-head",
+        "name": {
+          "en": "Deep head of pronator teres",
+          "zh": "旋前圆肌深头（尺头）"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pronator-teres-muscles-deep-head-of-pronator-teres-right",
+          "left": "pronator-teres-muscles-deep-head-of-pronator-teres-left"
+        }
+      },
+      {
+        "id": "supinator",
+        "name": {
+          "en": "Supinator",
+          "zh": "旋后肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "supinator-muscles-supinator-right",
+          "left": "supinator-muscles-supinator-left"
+        }
+      },
+      {
+        "id": "pronator-quadratus",
+        "name": {
+          "en": "Pronator quadratus",
+          "zh": "旋前方肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pronator-quadratus-muscles-pronator-quadratus-right",
+          "left": "pronator-quadratus-muscles-pronator-quadratus-left"
+        }
+      }
+    ],
+    "sharedAddons": [
+      "shoulder"
+    ]
+  },
+  "structures": [
+    {
+      "id": "biceps-brachii",
+      "kind": "muscle",
+      "name": {
+        "en": "Biceps brachii",
+        "zh": "肱二头肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "brachialis",
+      "kind": "muscle",
+      "name": {
+        "en": "Brachialis",
+        "zh": "肱肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "brachialis"
+    },
+    {
+      "id": "coracobrachialis",
+      "kind": "muscle",
+      "name": {
+        "en": "Coracobrachialis",
+        "zh": "喙肱肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": "coracobrachialis"
+    },
+    {
+      "id": "triceps-brachii",
+      "kind": "muscle",
+      "name": {
+        "en": "Triceps brachii",
+        "zh": "肱三头肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anconeus",
+      "kind": "muscle",
+      "name": {
+        "en": "Anconeus",
+        "zh": "肘肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": "anconeus"
+    },
+    {
+      "id": "brachioradialis",
+      "kind": "muscle",
+      "name": {
+        "en": "Brachioradialis",
+        "zh": "肱桡肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "brachioradialis"
+    },
+    {
+      "id": "pronator-teres",
+      "kind": "muscle",
+      "name": {
+        "en": "Pronator teres",
+        "zh": "旋前圆肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "supinator",
+      "kind": "muscle",
+      "name": {
+        "en": "Supinator",
+        "zh": "旋后肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "supinator"
+    },
+    {
+      "id": "pronator-quadratus",
+      "kind": "muscle",
+      "name": {
+        "en": "Pronator quadratus",
+        "zh": "旋前方肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "pronator-quadratus"
+    },
+    {
+      "id": "medial-epicondyle",
+      "kind": "landmark",
+      "name": {
+        "en": "Medial epicondyle",
+        "zh": "内上髁"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-epicondyle",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral epicondyle",
+        "zh": "外上髁"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-supracondylar-ridge",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral supracondylar ridge",
+        "zh": "外侧髁上嵴"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-supracondylar-ridge",
+      "kind": "landmark",
+      "name": {
+        "en": "Medial supracondylar ridge",
+        "zh": "内侧髁上嵴"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "trochlea",
+      "kind": "landmark",
+      "name": {
+        "en": "Trochlea of the humerus",
+        "zh": "肱骨滑车"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "trochlea"
+      ]
+    },
+    {
+      "id": "capitulum",
+      "kind": "landmark",
+      "name": {
+        "en": "Capitulum of the humerus",
+        "zh": "肱骨小头"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "capitulum"
+      ]
+    },
+    {
+      "id": "olecranon-fossa",
+      "kind": "landmark",
+      "name": {
+        "en": "Olecranon fossa",
+        "zh": "鹰嘴窝"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "coronoid-fossa",
+      "kind": "landmark",
+      "name": {
+        "en": "Coronoid fossa",
+        "zh": "冠突窝"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radial-fossa",
+      "kind": "landmark",
+      "name": {
+        "en": "Radial fossa",
+        "zh": "桡窝"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radial-groove",
+      "kind": "landmark",
+      "name": {
+        "en": "Radial groove",
+        "zh": "桡神经沟"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "deltoid-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Deltoid tuberosity",
+        "zh": "三角肌粗隆"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "olecranon",
+      "kind": "landmark",
+      "name": {
+        "en": "Olecranon",
+        "zh": "鹰嘴"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "coronoid-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Coronoid process of the ulna",
+        "zh": "尺骨冠突"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "coronoid process"
+      ]
+    },
+    {
+      "id": "trochlear-notch",
+      "kind": "landmark",
+      "name": {
+        "en": "Trochlear notch",
+        "zh": "滑车切迹"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radial-notch",
+      "kind": "landmark",
+      "name": {
+        "en": "Radial notch of the ulna",
+        "zh": "尺骨桡切迹"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "radial notch"
+      ]
+    },
+    {
+      "id": "ulnar-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Ulnar tuberosity",
+        "zh": "尺骨粗隆"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sublime-tubercle",
+      "kind": "landmark",
+      "name": {
+        "en": "Sublime tubercle",
+        "zh": "高耸结节"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "supinator-crest",
+      "kind": "landmark",
+      "name": {
+        "en": "Supinator crest",
+        "zh": "旋后肌嵴"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "head-of-radius",
+      "kind": "landmark",
+      "name": {
+        "en": "Head of the radius",
+        "zh": "桡骨头"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "head of the radius",
+        "radial head"
+      ]
+    },
+    {
+      "id": "neck-of-radius",
+      "kind": "landmark",
+      "name": {
+        "en": "Neck of the radius",
+        "zh": "桡骨颈"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "neck of the radius",
+        "radial neck"
+      ]
+    },
+    {
+      "id": "radial-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Radial tuberosity",
+        "zh": "桡骨粗隆"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "humerus",
+      "kind": "bone",
+      "name": {
+        "en": "Humerus",
+        "zh": "肱骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "humerus"
+    },
+    {
+      "id": "ulna",
+      "kind": "bone",
+      "name": {
+        "en": "Ulna",
+        "zh": "尺骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "ulna"
+    },
+    {
+      "id": "radius",
+      "kind": "bone",
+      "name": {
+        "en": "Radius",
+        "zh": "桡骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "radius"
+    },
+    {
+      "id": "humeroulnar-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Humeroulnar joint",
+        "zh": "肱尺关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "humeroradial-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Humeroradial joint",
+        "zh": "肱桡关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "proximal-radioulnar-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Proximal radioulnar joint",
+        "zh": "桡尺近侧关节"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ulnar-collateral-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Ulnar collateral ligament",
+        "zh": "尺侧副韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radial-collateral-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Radial collateral ligament",
+        "zh": "桡侧副韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-ulnar-collateral-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Lateral ulnar collateral ligament",
+        "zh": "外侧尺侧副韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "annular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Annular ligament",
+        "zh": "环状韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "interosseous-membrane",
+      "kind": "joint",
+      "name": {
+        "en": "Interosseous membrane",
+        "zh": "前臂骨间膜"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "musculocutaneous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Musculocutaneous nerve",
+        "zh": "肌皮神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "median-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Median nerve",
+        "zh": "正中神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ulnar-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Ulnar nerve",
+        "zh": "尺神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "radial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Radial nerve",
+        "zh": "桡神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-interosseous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Posterior interosseous nerve",
+        "zh": "骨间后神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-interosseous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Anterior interosseous nerve",
+        "zh": "骨间前神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-cutaneous-nerve-of-forearm",
+      "kind": "nerve",
+      "name": {
+        "en": "Lateral cutaneous nerve of the forearm",
+        "zh": "前臂外侧皮神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "deep-branch-of-radial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Deep branch of the radial nerve",
+        "zh": "桡神经深支"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lu5",
+      "kind": "acupoint",
+      "name": {
+        "en": "Chize",
+        "zh": "尺泽"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LU5"
+      ]
+    },
+    {
+      "id": "pc3",
+      "kind": "acupoint",
+      "name": {
+        "en": "Quze",
+        "zh": "曲泽"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "PC3"
+      ]
+    },
+    {
+      "id": "ht3",
+      "kind": "acupoint",
+      "name": {
+        "en": "Shaohai",
+        "zh": "少海"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "HT3"
+      ]
+    },
+    {
+      "id": "si8",
+      "kind": "acupoint",
+      "name": {
+        "en": "Xiaohai",
+        "zh": "小海"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "SI8"
+      ]
+    },
+    {
+      "id": "li11",
+      "kind": "acupoint",
+      "name": {
+        "en": "Quchi",
+        "zh": "曲池"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LI11"
+      ]
+    },
+    {
+      "id": "li10",
+      "kind": "acupoint",
+      "name": {
+        "en": "Shousanli",
+        "zh": "手三里"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LI10"
+      ]
+    },
+    {
+      "id": "li12",
+      "kind": "acupoint",
+      "name": {
+        "en": "Zhouliao",
+        "zh": "肘髎"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LI12"
+      ]
+    },
+    {
+      "id": "te10",
+      "kind": "acupoint",
+      "name": {
+        "en": "Tianjing",
+        "zh": "天井"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "TE10"
+      ]
+    }
+  ]
+}

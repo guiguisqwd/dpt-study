@@ -1,0 +1,761 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Femur",
+    "zh": "股骨"
+   },
+   {
+    "en": "Lateral epicondyle of the femur",
+    "zh": "股骨外上髁"
+   },
+   {
+    "en": "Lateral femoral condyle",
+    "zh": "股骨外侧髁"
+   },
+   {
+    "en": "Gerdy's tubercle",
+    "zh": "Gerdy 结节"
+   },
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   },
+   {
+    "en": "Neck of the fibula",
+    "zh": "腓骨颈"
+   },
+   {
+    "en": "Fibula",
+    "zh": "腓骨"
+   },
+   {
+    "en": "Adductor tubercle",
+    "zh": "收肌结节"
+   },
+   {
+    "en": "Medial epicondyle of the femur",
+    "zh": "股骨内上髁"
+   },
+   {
+    "en": "Base of the patella",
+    "zh": "髌底"
+   },
+   {
+    "en": "Patella, over the patellar surface",
+    "zh": "髌骨，深面是股骨髌面"
+   },
+   {
+    "en": "Apex of the patella",
+    "zh": "髌尖"
+   },
+   {
+    "en": "Medial femoral condyle",
+    "zh": "股骨内侧髁"
+   },
+   {
+    "en": "Tibial plateau",
+    "zh": "胫骨平台"
+   },
+   {
+    "en": "Tibial tuberosity",
+    "zh": "胫骨粗隆"
+   },
+   {
+    "en": "Tibia",
+    "zh": "胫骨"
+   },
+   {
+    "en": "Medial supracondylar line",
+    "zh": "内侧髁上线"
+   },
+   {
+    "en": "Soleal line",
+    "zh": "比目鱼肌线"
+   },
+   {
+    "en": "Popliteal surface of the femur",
+    "zh": "股骨腘面"
+   },
+   {
+    "en": "Intercondylar fossa",
+    "zh": "髁间窝"
+   },
+   {
+    "en": "Intercondylar eminence",
+    "zh": "髁间隆起"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Transverse ligament of the knee",
+    "zh": "膝横韧带"
+   },
+   {
+    "en": "Medial meniscus: an open C, fixed to the capsule",
+    "zh": "内侧半月板：开口的 C 形，与关节囊相连"
+   },
+   {
+    "en": "Tibial collateral ligament",
+    "zh": "胫侧副韧带"
+   },
+   {
+    "en": "Medial tibial condyle, joint surface",
+    "zh": "胫骨内侧髁关节面"
+   },
+   {
+    "en": "Posterior cruciate ligament (cut)",
+    "zh": "后交叉韧带（切断）"
+   },
+   {
+    "en": "Tibial tuberosity",
+    "zh": "胫骨粗隆"
+   },
+   {
+    "en": "Anterior cruciate ligament (cut)",
+    "zh": "前交叉韧带（切断）"
+   },
+   {
+    "en": "Lateral meniscus: almost a circle, mobile",
+    "zh": "外侧半月板：接近圆形，能活动"
+   },
+   {
+    "en": "Lateral tibial condyle, joint surface",
+    "zh": "胫骨外侧髁关节面"
+   },
+   {
+    "en": "Fibular collateral ligament",
+    "zh": "腓侧副韧带"
+   },
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   }
+  ]
+ },
+ "03": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Lateral epicondyle of the femur",
+    "zh": "股骨外上髁"
+   },
+   {
+    "en": "Fibular collateral ligament",
+    "zh": "腓侧副韧带"
+   },
+   {
+    "en": "Lateral meniscus",
+    "zh": "外侧半月板"
+   },
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   },
+   {
+    "en": "Medial epicondyle of the femur",
+    "zh": "股骨内上髁"
+   },
+   {
+    "en": "Posterior cruciate ligament",
+    "zh": "后交叉韧带"
+   },
+   {
+    "en": "Anterior cruciate ligament",
+    "zh": "前交叉韧带"
+   },
+   {
+    "en": "Medial meniscus",
+    "zh": "内侧半月板"
+   },
+   {
+    "en": "Tibial collateral ligament",
+    "zh": "胫侧副韧带"
+   },
+   {
+    "en": "Tibial tuberosity",
+    "zh": "胫骨粗隆"
+   },
+   {
+    "en": "Oblique popliteal ligament",
+    "zh": "腘斜韧带"
+   }
+  ]
+ },
+ "04": {
+  "oi": [
+   {
+    "muscleId": "rectus-femoris",
+    "originEn": "anterior inferior iliac spine; groove above the acetabulum",
+    "originZh": "髂前下棘；髋臼上缘的沟",
+    "insertionEn": "base of the patella, then tibial tuberosity",
+    "insertionZh": "髌底，再到胫骨粗隆"
+   },
+   {
+    "muscleId": "vastus-lateralis",
+    "originEn": "greater trochanter; lateral lip of the linea aspera",
+    "originZh": "大转子；股骨粗线外侧唇",
+    "insertionEn": "base and lateral border of the patella",
+    "insertionZh": "髌底和髌骨外侧缘"
+   },
+   {
+    "muscleId": "vastus-medialis",
+    "originEn": "intertrochanteric line; medial lip of the linea aspera",
+    "originZh": "转子间线；股骨粗线内侧唇",
+    "insertionEn": "base and medial border of the patella",
+    "insertionZh": "髌底和髌骨内侧缘"
+   },
+   {
+    "muscleId": "vastus-intermedius",
+    "originEn": "front and lateral side of the femoral shaft",
+    "originZh": "股骨体前面和外侧面",
+    "insertionEn": "base of the patella (deep part of the tendon)",
+    "insertionZh": "髌底（肌腱深层）"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Anterior inferior iliac spine",
+    "zh": "髂前下棘"
+   },
+   {
+    "en": "Quadriceps tendon",
+    "zh": "股四头肌腱"
+   },
+   {
+    "en": "Patella",
+    "zh": "髌骨"
+   },
+   {
+    "en": "Patellar ligament",
+    "zh": "髌韧带"
+   },
+   {
+    "en": "Tibial tuberosity",
+    "zh": "胫骨粗隆"
+   },
+   {
+    "en": "Lowest, oblique fibres of vastus medialis",
+    "zh": "股内侧肌最下部的斜行纤维"
+   }
+  ]
+ },
+ "05": {
+  "oi": [
+   {
+    "muscleId": "biceps-femoris",
+    "originEn": "long head: ischial tuberosity; short head: linea aspera",
+    "originZh": "长头：坐骨结节；短头：股骨粗线",
+    "insertionEn": "head of the fibula",
+    "insertionZh": "腓骨头"
+   },
+   {
+    "muscleId": "semitendinosus",
+    "originEn": "ischial tuberosity",
+    "originZh": "坐骨结节",
+    "insertionEn": "medial proximal tibia, through the pes anserinus",
+    "insertionZh": "经鹅足止于胫骨近端内侧面"
+   },
+   {
+    "muscleId": "semimembranosus",
+    "originEn": "ischial tuberosity",
+    "originZh": "坐骨结节",
+    "insertionEn": "back of the medial tibial condyle",
+    "insertionZh": "胫骨内侧髁后面"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Ischial tuberosity",
+    "zh": "坐骨结节"
+   },
+   {
+    "en": "Pes anserinus (semitendinosus)",
+    "zh": "鹅足（半腱肌）"
+   },
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   },
+   {
+    "en": "Back of the medial tibial condyle",
+    "zh": "胫骨内侧髁后面"
+   },
+   {
+    "en": "Linea aspera",
+    "zh": "股骨粗线"
+   }
+  ]
+ },
+ "06": {
+  "oi": [
+   {
+    "muscleId": "sartorius",
+    "originEn": "anterior superior iliac spine",
+    "originZh": "髂前上棘",
+    "insertionEn": "pes anserinus, front tendon",
+    "insertionZh": "鹅足（最前面的腱）"
+   },
+   {
+    "muscleId": "gracilis",
+    "originEn": "body and inferior ramus of the pubis",
+    "originZh": "耻骨体和耻骨下支",
+    "insertionEn": "pes anserinus, middle tendon",
+    "insertionZh": "鹅足（中间的腱）"
+   },
+   {
+    "muscleId": "semitendinosus",
+    "originEn": "ischial tuberosity",
+    "originZh": "坐骨结节",
+    "insertionEn": "pes anserinus, back tendon",
+    "insertionZh": "鹅足（最后面的腱）"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Pes anserinus on the medial surface of the tibia",
+    "zh": "鹅足：胫骨近端内侧面"
+   },
+   {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   {
+    "en": "Tensor fasciae latae",
+    "zh": "阔筋膜张肌"
+   },
+   {
+    "en": "Iliotibial tract",
+    "zh": "髂胫束"
+   },
+   {
+    "en": "Lateral epicondyle of the femur",
+    "zh": "股骨外上髁"
+   },
+   {
+    "en": "Gerdy's tubercle",
+    "zh": "Gerdy 结节"
+   },
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   }
+  ]
+ },
+ "07": {
+  "oi": [
+   {
+    "muscleId": "gastrocnemius",
+    "originEn": "back of the medial and lateral femoral condyles",
+    "originZh": "股骨内、外侧髁后面",
+    "insertionEn": "calcaneus, through the calcaneal tendon",
+    "insertionZh": "经跟腱止于跟骨"
+   },
+   {
+    "muscleId": "popliteus",
+    "originEn": "lateral femoral condyle; lateral meniscus",
+    "originZh": "股骨外侧髁；外侧半月板",
+    "insertionEn": "back of the tibia above the soleal line",
+    "insertionZh": "胫骨后面比目鱼肌线以上"
+   },
+   {
+    "muscleId": "plantaris",
+    "originEn": "lateral supracondylar line of the femur",
+    "originZh": "股骨外侧髁上线",
+    "insertionEn": "calcaneus, medial to the calcaneal tendon",
+    "insertionZh": "跟骨，跟腱内侧"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Medial head",
+    "zh": "内侧头"
+   },
+   {
+    "en": "Lateral head",
+    "zh": "外侧头"
+   },
+   {
+    "en": "Lateral supracondylar line",
+    "zh": "外侧髁上线"
+   },
+   {
+    "en": "Lateral femoral condyle",
+    "zh": "股骨外侧髁"
+   },
+   {
+    "en": "Tibia above the soleal line",
+    "zh": "比目鱼肌线以上的胫骨后面"
+   },
+   {
+    "en": "Long thin tendon of plantaris",
+    "zh": "跖肌细长的腱"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Quadriceps tendon",
+    "zh": "股四头肌腱"
+   },
+   {
+    "en": "Suprapatellar bursa: opens into the joint",
+    "zh": "髌上囊：与关节腔相通"
+   },
+   {
+    "en": "Skin",
+    "zh": "皮肤"
+   },
+   {
+    "en": "Patella",
+    "zh": "髌骨"
+   },
+   {
+    "en": "Prepatellar bursa",
+    "zh": "髌前囊"
+   },
+   {
+    "en": "Infrapatellar fat pad",
+    "zh": "髌下脂肪垫"
+   },
+   {
+    "en": "Deep infrapatellar bursa",
+    "zh": "髌下深囊"
+   },
+   {
+    "en": "Subcutaneous infrapatellar bursa",
+    "zh": "髌下皮下囊"
+   },
+   {
+    "en": "Patellar ligament",
+    "zh": "髌韧带"
+   },
+   {
+    "en": "Femur",
+    "zh": "股骨"
+   },
+   {
+    "en": "Lateral femoral condyle",
+    "zh": "股骨外侧髁"
+   },
+   {
+    "en": "Semimembranosus bursa (medial side, behind)",
+    "zh": "半膜肌囊（在内侧后方）"
+   },
+   {
+    "en": "Anserine bursa (medial side)",
+    "zh": "鹅足囊（在内侧）"
+   },
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   },
+   {
+    "en": "Tibia",
+    "zh": "胫骨"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Inguinal ligament",
+    "zh": "腹股沟韧带"
+   },
+   {
+    "en": "Branches to the quadriceps",
+    "zh": "到股四头肌的肌支"
+   },
+   {
+    "en": "Infrapatellar branch",
+    "zh": "髌下支"
+   },
+   {
+    "en": "Femoral artery",
+    "zh": "股动脉"
+   },
+   {
+    "en": "Saphenous nerve",
+    "zh": "隐神经"
+   },
+   {
+    "en": "Great saphenous vein",
+    "zh": "大隐静脉"
+   },
+   {
+    "en": "Femoral nerve (L2–L4)",
+    "zh": "股神经（L2–L4）"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Semitendinosus",
+    "zh": "半腱肌"
+   },
+   {
+    "en": "Semimembranosus",
+    "zh": "半膜肌"
+   },
+   {
+    "en": "Popliteal artery: the deepest",
+    "zh": "腘动脉：位置最深"
+   },
+   {
+    "en": "Popliteal vein",
+    "zh": "腘静脉"
+   },
+   {
+    "en": "Medial head of gastrocnemius",
+    "zh": "腓肠肌内侧头"
+   },
+   {
+    "en": "Small saphenous vein",
+    "zh": "小隐静脉"
+   },
+   {
+    "en": "Sciatic nerve (L4–S3)",
+    "zh": "坐骨神经（L4–S3）"
+   },
+   {
+    "en": "Biceps femoris",
+    "zh": "股二头肌"
+   },
+   {
+    "en": "The nerve divides at the top of the fossa",
+    "zh": "神经在腘窝上角分支"
+   },
+   {
+    "en": "Plantaris",
+    "zh": "跖肌"
+   },
+   {
+    "en": "Tibial nerve: midline, the most superficial",
+    "zh": "胫神经：沿正中下行，位置最浅"
+   },
+   {
+    "en": "Common fibular nerve: along biceps femoris",
+    "zh": "腓总神经：沿股二头肌内侧缘"
+   },
+   {
+    "en": "Lateral head of gastrocnemius",
+    "zh": "腓肠肌外侧头"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Common fibular nerve",
+    "zh": "腓总神经"
+   },
+   {
+    "en": "Lateral head of gastrocnemius",
+    "zh": "腓肠肌外侧头"
+   },
+   {
+    "en": "Neck of the fibula: the exposed spot",
+    "zh": "腓骨颈：容易受伤的位置"
+   },
+   {
+    "en": "Fibularis longus",
+    "zh": "腓骨长肌"
+   },
+   {
+    "en": "Sciatic nerve",
+    "zh": "坐骨神经"
+   },
+   {
+    "en": "Biceps femoris",
+    "zh": "股二头肌"
+   },
+   {
+    "en": "Patella",
+    "zh": "髌骨"
+   },
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   },
+   {
+    "en": "Superficial fibular nerve",
+    "zh": "腓浅神经"
+   },
+   {
+    "en": "Deep fibular nerve",
+    "zh": "腓深神经"
+   },
+   {
+    "en": "Tibialis anterior",
+    "zh": "胫骨前肌"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Tibia glides forward",
+    "zh": "胫骨向前滑"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   {
+    "en": "Centre of the patella",
+    "zh": "髌骨中心"
+   },
+   {
+    "en": "Tibial tuberosity",
+    "zh": "胫骨粗隆"
+   },
+   {
+    "en": "Q angle",
+    "zh": "Q 角"
+   },
+   {
+    "en": "Oblique fibres of vastus medialis: inward",
+    "zh": "股内侧肌斜行纤维：向内"
+   },
+   {
+    "en": "Medial patellofemoral ligament: inward",
+    "zh": "髌股内侧韧带：向内"
+   },
+   {
+    "en": "Patellar ligament: downward",
+    "zh": "髌韧带：向下"
+   },
+   {
+    "en": "Groove of the femur (dashed): the lateral lip is higher",
+    "zh": "股骨滑车沟（虚线）：外侧缘较高"
+   },
+   {
+    "en": "Vastus lateralis: upward and outward",
+    "zh": "股外侧肌：向上外"
+   },
+   {
+    "en": "Iliotibial tract and",
+    "zh": "髂胫束和"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Knee flexion",
+    "zh": "屈膝角度"
+   },
+   {
+    "en": "Stance",
+    "zh": "站立期"
+   },
+   {
+    "en": "Swing",
+    "zh": "摆动期"
+   },
+   {
+    "en": "Quadriceps",
+    "zh": "股四头肌"
+   },
+   {
+    "en": "Rectus femoris",
+    "zh": "股直肌"
+   },
+   {
+    "en": "Hamstrings",
+    "zh": "腘绳肌"
+   },
+   {
+    "en": "Calf muscles",
+    "zh": "小腿后群"
+   }
+  ]
+ },
+ "15": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Anterior cruciate ligament",
+    "zh": "前交叉韧带"
+   },
+   {
+    "en": "Posterior cruciate ligament",
+    "zh": "后交叉韧带"
+   },
+   {
+    "en": "Tibial collateral ligament",
+    "zh": "胫侧副韧带"
+   },
+   {
+    "en": "Fibular collateral ligament",
+    "zh": "腓侧副韧带"
+   }
+  ]
+ },
+ "16": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Liangqiu: 2 cun above the patella",
+    "zh": "梁丘：髌底上 2 寸"
+   },
+   {
+    "en": "Dubi: beside the patellar ligament",
+    "zh": "犊鼻：髌韧带外侧凹陷"
+   },
+   {
+    "en": "Yanglingquan: below the fibular head",
+    "zh": "阳陵泉：腓骨头前下方"
+   },
+   {
+    "en": "Zusanli: 3 cun below ST35",
+    "zh": "足三里：犊鼻下 3 寸"
+   },
+   {
+    "en": "Xuehai: on vastus medialis",
+    "zh": "血海：股内侧肌隆起处"
+   },
+   {
+    "en": "Yinlingquan: below the medial condyle",
+    "zh": "阴陵泉：胫骨内侧髁下缘"
+   },
+   {
+    "en": "Ququan: medial end of the crease",
+    "zh": "曲泉：腘横纹内侧端"
+   },
+   {
+    "en": "Yingu: lateral border of",
+    "zh": "阴谷：半腱肌腱"
+   },
+   {
+    "en": "Weiyang: medial border",
+    "zh": "委阳：股二头肌腱"
+   },
+   {
+    "en": "Weizhong: midpoint",
+    "zh": "委中：腘横纹"
+   },
+   {
+    "en": "Popliteal crease (dashed)",
+    "zh": "腘横纹（虚线）"
+   }
+  ]
+ }
+}

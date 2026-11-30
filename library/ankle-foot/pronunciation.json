@@ -1,0 +1,402 @@
+{
+ "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links point to a dictionary entry for the term or its head word (AN-07); they were written from the dictionary URL pattern and have not been opened from the build environment (see 制作记录.md).",
+ "terms": {
+  "Tibialis anterior": [
+   "/ˌtɪbiˈeɪlɪs ænˈtɪriər/",
+   "tib-ee-AY-lis an-TEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/tibialis"
+  ],
+  "Extensor hallucis longus": [
+   "/ɪkˈstɛnsər ˈhæljʊsɪs ˈlɔːŋɡəs/",
+   "ik-STEN-suhr HAL-yuh-sis LONG-guhs",
+   "https://www.merriam-webster.com/medical/extensor"
+  ],
+  "Extensor digitorum longus": [
+   "/ɪkˈstɛnsər ˌdɪdʒɪˈtɔːrəm ˈlɔːŋɡəs/",
+   "ik-STEN-suhr dij-ih-TOR-uhm LONG-guhs",
+   "https://www.merriam-webster.com/medical/extensor"
+  ],
+  "Fibularis tertius": [
+   "/ˌfɪbjəˈlɛrɪs ˈtɜːrʃiəs/",
+   "fib-yuh-LAIR-is TUR-shee-uhs",
+   "https://www.merriam-webster.com/medical/peroneus"
+  ],
+  "Fibularis longus": [
+   "/ˌfɪbjəˈlɛrɪs ˈlɔːŋɡəs/",
+   "fib-yuh-LAIR-is LONG-guhs",
+   "https://www.merriam-webster.com/medical/peroneus"
+  ],
+  "Fibularis brevis": [
+   "/ˌfɪbjəˈlɛrɪs ˈbrɛvɪs/",
+   "fib-yuh-LAIR-is BREV-is",
+   "https://www.merriam-webster.com/medical/peroneus"
+  ],
+  "Gastrocnemius": [
+   "/ˌɡæstrɑːkˈniːmiəs/",
+   "gas-trok-NEE-mee-uhs",
+   "https://www.merriam-webster.com/medical/gastrocnemius"
+  ],
+  "Soleus": [
+   "/ˈsoʊliəs/",
+   "SOH-lee-uhs",
+   "https://www.merriam-webster.com/medical/soleus"
+  ],
+  "Plantaris": [
+   "/plænˈtɛrɪs/",
+   "plan-TAIR-is",
+   "https://www.merriam-webster.com/medical/plantaris"
+  ],
+  "Tibialis posterior": [
+   "/ˌtɪbiˈeɪlɪs pɑːˈstɪriər/",
+   "tib-ee-AY-lis pah-STEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/tibialis"
+  ],
+  "Flexor digitorum longus": [
+   "/ˈflɛksər ˌdɪdʒɪˈtɔːrəm ˈlɔːŋɡəs/",
+   "FLEK-suhr dij-ih-TOR-uhm LONG-guhs",
+   "https://www.merriam-webster.com/medical/flexor"
+  ],
+  "Flexor hallucis longus": [
+   "/ˈflɛksər ˈhæljʊsɪs ˈlɔːŋɡəs/",
+   "FLEK-suhr HAL-yuh-sis LONG-guhs",
+   "https://www.merriam-webster.com/medical/flexor"
+  ],
+  "Abductor hallucis": [
+   "/æbˈdʌktər ˈhæljʊsɪs/",
+   "ab-DUK-tuhr HAL-yuh-sis",
+   "https://www.merriam-webster.com/medical/abductor"
+  ],
+  "Flexor digitorum brevis": [
+   "/ˈflɛksər ˌdɪdʒɪˈtɔːrəm ˈbrɛvɪs/",
+   "FLEK-suhr dij-ih-TOR-uhm BREV-is",
+   "https://www.merriam-webster.com/medical/flexor"
+  ],
+  "Abductor digiti minimi": [
+   "/æbˈdʌktər ˈdɪdʒɪtaɪ ˈmɪnɪmaɪ/",
+   "ab-DUK-tuhr DIJ-ih-ty MIN-ih-my",
+   "https://www.merriam-webster.com/medical/abductor"
+  ],
+  "Quadratus plantae": [
+   "/kwɑːˈdreɪtəs ˈplæntiː/",
+   "kwah-DRAY-tuhs PLAN-tee",
+   "https://www.merriam-webster.com/medical/quadratus"
+  ],
+  "Flexor hallucis brevis": [
+   "/ˈflɛksər ˈhæljʊsɪs ˈbrɛvɪs/",
+   "FLEK-suhr HAL-yuh-sis BREV-is",
+   "https://www.merriam-webster.com/medical/flexor"
+  ],
+  "Extensor digitorum brevis": [
+   "/ɪkˈstɛnsər ˌdɪdʒɪˈtɔːrəm ˈbrɛvɪs/",
+   "ik-STEN-suhr dij-ih-TOR-uhm BREV-is",
+   "https://www.merriam-webster.com/medical/extensor"
+  ],
+  "Extensor hallucis brevis": [
+   "/ɪkˈstɛnsər ˈhæljʊsɪs ˈbrɛvɪs/",
+   "ik-STEN-suhr HAL-yuh-sis BREV-is",
+   "https://www.merriam-webster.com/medical/extensor"
+  ],
+  "Lumbricals of the foot": [
+   "/ˈlʌmbrɪkəlz əv ðə fʊt/",
+   "LUM-brih-kuhlz uhv thuh FUUT",
+   "https://www.merriam-webster.com/medical/lumbrical"
+  ],
+  "Adductor hallucis": [
+   "/əˈdʌktər ˈhæljʊsɪs/",
+   "uh-DUK-tuhr HAL-yuh-sis",
+   "https://www.merriam-webster.com/medical/adductor"
+  ],
+  "Flexor digiti minimi brevis": [
+   "/ˈflɛksər ˈdɪdʒɪtaɪ ˈmɪnɪmaɪ ˈbrɛvɪs/",
+   "FLEK-suhr DIJ-ih-ty MIN-ih-my BREV-is",
+   "https://www.merriam-webster.com/medical/flexor"
+  ],
+  "Plantar interossei": [
+   "/ˈplæntər ˌɪntərˈɑːsiaɪ/",
+   "PLAN-tuhr in-tuhr-OSS-ee-eye",
+   "https://www.merriam-webster.com/medical/interosseous"
+  ],
+  "Dorsal interossei of the foot": [
+   "/ˈdɔːrsəl ˌɪntərˈɑːsiaɪ əv ðə fʊt/",
+   "DOR-suhl in-tuhr-OSS-ee-eye uhv thuh FUUT",
+   "https://www.merriam-webster.com/medical/interosseous"
+  ],
+  "Tibia": [
+   "/ˈtɪbiə/",
+   "TIB-ee-uh",
+   "https://www.merriam-webster.com/medical/tibia"
+  ],
+  "Fibula": [
+   "/ˈfɪbjələ/",
+   "FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Talus": [
+   "/ˈteɪləs/",
+   "TAY-luhs",
+   "https://www.merriam-webster.com/medical/talus"
+  ],
+  "Calcaneus": [
+   "/kælˈkeɪniəs/",
+   "kal-KAY-nee-uhs",
+   "https://www.merriam-webster.com/medical/calcaneus"
+  ],
+  "Navicular bone": [
+   "/nəˈvɪkjələr boʊn/",
+   "nuh-VIK-yuh-luhr BOHN",
+   "https://www.merriam-webster.com/medical/navicular"
+  ],
+  "Cuboid bone": [
+   "/ˈkjuːbɔɪd boʊn/",
+   "KYOO-boyd BOHN",
+   "https://www.merriam-webster.com/medical/cuboid"
+  ],
+  "Medial cuneiform bone": [
+   "/ˈmiːdiəl kjuːˈniːəfɔːrm boʊn/",
+   "MEE-dee-uhl kyoo-NEE-uh-form BOHN",
+   "https://www.merriam-webster.com/medical/cuneiform"
+  ],
+  "Intermediate cuneiform bone": [
+   "/ˌɪntərˈmiːdiət kjuːˈniːəfɔːrm boʊn/",
+   "in-tuhr-MEE-dee-uht kyoo-NEE-uh-form BOHN",
+   "https://www.merriam-webster.com/medical/cuneiform"
+  ],
+  "Lateral cuneiform bone": [
+   "/ˈlætərəl kjuːˈniːəfɔːrm boʊn/",
+   "LAT-uh-ruhl kyoo-NEE-uh-form BOHN",
+   "https://www.merriam-webster.com/medical/cuneiform"
+  ],
+  "First metatarsal bone": [
+   "/fɜːrst ˌmɛtəˈtɑːrsəl boʊn/",
+   "FURST met-uh-TAR-suhl BOHN",
+   "https://www.merriam-webster.com/medical/metatarsal"
+  ],
+  "Second metatarsal bone": [
+   "/ˈsɛkənd ˌmɛtəˈtɑːrsəl boʊn/",
+   "SEK-uhnd met-uh-TAR-suhl BOHN",
+   "https://www.merriam-webster.com/medical/metatarsal"
+  ],
+  "Fifth metatarsal bone": [
+   "/fɪfθ ˌmɛtəˈtɑːrsəl boʊn/",
+   "FIFTH met-uh-TAR-suhl BOHN",
+   "https://www.merriam-webster.com/medical/metatarsal"
+  ],
+  "Phalanges of the foot": [
+   "/fəˈlændʒiːz əv ðə fʊt/",
+   "fuh-LAN-jeez uhv thuh FUUT",
+   "https://www.merriam-webster.com/medical/phalanx"
+  ],
+  "Medial malleolus": [
+   "/ˈmiːdiəl məˈliːələs/",
+   "MEE-dee-uhl muh-LEE-uh-luhs",
+   "https://www.merriam-webster.com/medical/malleolus"
+  ],
+  "Lateral malleolus": [
+   "/ˈlætərəl məˈliːələs/",
+   "LAT-uh-ruhl muh-LEE-uh-luhs",
+   "https://www.merriam-webster.com/medical/malleolus"
+  ],
+  "Head of the fibula": [
+   "/hɛd əv ðə ˈfɪbjələ/",
+   "HED uhv thuh FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Neck of the fibula": [
+   "/nɛk əv ðə ˈfɪbjələ/",
+   "NEK uhv thuh FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Soleal line": [
+   "/ˈsoʊliəl laɪn/",
+   "SOH-lee-uhl LYN",
+   "https://www.merriam-webster.com/medical/soleus"
+  ],
+  "Trochlea of the talus": [
+   "/ˈtrɑːkliə əv ðə ˈteɪləs/",
+   "TROK-lee-uh uhv thuh TAY-luhs",
+   "https://www.merriam-webster.com/medical/trochlea"
+  ],
+  "Head of the talus": [
+   "/hɛd əv ðə ˈteɪləs/",
+   "HED uhv thuh TAY-luhs",
+   "https://www.merriam-webster.com/medical/talus"
+  ],
+  "Sustentaculum tali": [
+   "/ˌsʌstɛnˈtækjələm ˈteɪlaɪ/",
+   "sus-ten-TAK-yuh-luhm TAY-ly",
+   "https://www.merriam-webster.com/medical/sustentaculum"
+  ],
+  "Calcaneal tuberosity": [
+   "/kælˈkeɪniəl ˌtuːbəˈrɑːsəti/",
+   "kal-KAY-nee-uhl too-buh-ROSS-uh-tee",
+   "https://www.merriam-webster.com/medical/calcaneal"
+  ],
+  "Sinus tarsi": [
+   "/ˈsaɪnəs ˈtɑːrsaɪ/",
+   "SY-nuhs TAR-sy",
+   "https://www.merriam-webster.com/medical/sinus"
+  ],
+  "Navicular tuberosity": [
+   "/nəˈvɪkjələr ˌtuːbəˈrɑːsəti/",
+   "nuh-VIK-yuh-luhr too-buh-ROSS-uh-tee",
+   "https://www.merriam-webster.com/medical/navicular"
+  ],
+  "Tuberosity of the fifth metatarsal": [
+   "/ˌtuːbəˈrɑːsəti əv ðə fɪfθ ˌmɛtəˈtɑːrsəl/",
+   "too-buh-ROSS-uh-tee uhv thuh FIFTH met-uh-TAR-suhl",
+   "https://www.merriam-webster.com/medical/tuberosity"
+  ],
+  "Sesamoid bones of the great toe": [
+   "/ˈsɛsəmɔɪd boʊnz əv ðə ɡreɪt toʊ/",
+   "SES-uh-moyd BOHNZ uhv thuh GRAYT TOH",
+   "https://www.merriam-webster.com/medical/sesamoid"
+  ],
+  "Ankle joint": [
+   "/ˈæŋkəl dʒɔɪnt/",
+   "ANG-kuhl JOYNT",
+   "https://www.merriam-webster.com/medical/ankle"
+  ],
+  "Distal tibiofibular joint": [
+   "/ˈdɪstəl ˌtɪbioʊˈfɪbjələr dʒɔɪnt/",
+   "DIS-tuhl tib-ee-oh-FIB-yuh-luhr JOYNT",
+   "https://www.merriam-webster.com/medical/tibiofibular"
+  ],
+  "Subtalar joint": [
+   "/sʌbˈteɪlər dʒɔɪnt/",
+   "sub-TAY-luhr JOYNT",
+   "https://www.merriam-webster.com/medical/subtalar"
+  ],
+  "Transverse tarsal joint": [
+   "/trænzˈvɜːrs ˈtɑːrsəl dʒɔɪnt/",
+   "tranz-VURS TAR-suhl JOYNT",
+   "https://www.merriam-webster.com/medical/tarsal"
+  ],
+  "Tarsometatarsal joints": [
+   "/ˌtɑːrsoʊˌmɛtəˈtɑːrsəl dʒɔɪnts/",
+   "tar-soh-met-uh-TAR-suhl JOYNTS",
+   "https://www.merriam-webster.com/medical/tarsometatarsal"
+  ],
+  "Metatarsophalangeal joints": [
+   "/ˌmɛtəˌtɑːrsoʊfəˈlændʒiəl dʒɔɪnts/",
+   "met-uh-tar-soh-fuh-LAN-jee-uhl JOYNTS",
+   "https://www.merriam-webster.com/medical/metatarsophalangeal"
+  ],
+  "Anterior talofibular ligament": [
+   "/ænˈtɪriər ˌteɪloʊˈfɪbjələr ˈlɪɡəmənt/",
+   "an-TEER-ee-uhr tay-loh-FIB-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/talofibular"
+  ],
+  "Calcaneofibular ligament": [
+   "/kælˌkeɪnioʊˈfɪbjələr ˈlɪɡəmənt/",
+   "kal-kay-nee-oh-FIB-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/calcaneofibular"
+  ],
+  "Posterior talofibular ligament": [
+   "/pɑːˈstɪriər ˌteɪloʊˈfɪbjələr ˈlɪɡəmənt/",
+   "pah-STEER-ee-uhr tay-loh-FIB-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/talofibular"
+  ],
+  "Deltoid ligament": [
+   "/ˈdɛltɔɪd ˈlɪɡəmənt/",
+   "DEL-toyd LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/deltoid"
+  ],
+  "Plantar calcaneonavicular ligament": [
+   "/ˈplæntər kælˌkeɪnioʊnəˈvɪkjələr ˈlɪɡəmənt/",
+   "PLAN-tuhr kal-kay-nee-oh-nuh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/calcaneonavicular"
+  ],
+  "Plantar aponeurosis": [
+   "/ˈplæntər ˌæpoʊnʊˈroʊsɪs/",
+   "PLAN-tuhr ap-oh-nuu-ROH-sis",
+   "https://www.merriam-webster.com/medical/aponeurosis"
+  ],
+  "Calcaneal tendon": [
+   "/kælˈkeɪniəl ˈtɛndən/",
+   "kal-KAY-nee-uhl TEN-duhn",
+   "https://www.merriam-webster.com/medical/calcaneal"
+  ],
+  "Flexor retinaculum": [
+   "/ˈflɛksər ˌrɛtɪˈnækjələm/",
+   "FLEK-suhr ret-ih-NAK-yuh-luhm",
+   "https://www.merriam-webster.com/medical/flexor"
+  ],
+  "Interosseous membrane": [
+   "/ˌɪntərˈɑːsiəs ˈmɛmbreɪn/",
+   "in-tuhr-OSS-ee-uhs MEM-brayn",
+   "https://www.merriam-webster.com/medical/interosseous"
+  ],
+  "Sciatic nerve": [
+   "/saɪˈætɪk nɜːrv/",
+   "sy-AT-ik NURV",
+   "https://www.merriam-webster.com/medical/sciatic"
+  ],
+  "Tibial nerve": [
+   "/ˈtɪbiəl nɜːrv/",
+   "TIB-ee-uhl NURV",
+   "https://www.merriam-webster.com/medical/tibial"
+  ],
+  "Common fibular nerve": [
+   "/ˈkɑːmən ˈfɪbjələr nɜːrv/",
+   "KOM-uhn FIB-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Superficial fibular nerve": [
+   "/ˌsuːpərˈfɪʃəl ˈfɪbjələr nɜːrv/",
+   "soo-puhr-FISH-uhl FIB-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Deep fibular nerve": [
+   "/diːp ˈfɪbjələr nɜːrv/",
+   "DEEP FIB-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Sural nerve": [
+   "/ˈsʊrəl nɜːrv/",
+   "SUUR-uhl NURV",
+   "https://www.merriam-webster.com/medical/sural"
+  ],
+  "Medial sural cutaneous nerve": [
+   "/ˈmiːdiəl ˈsʊrəl kjuːˈteɪniəs nɜːrv/",
+   "MEE-dee-uhl SUUR-uhl kyoo-TAY-nee-uhs NURV",
+   "https://www.merriam-webster.com/medical/sural"
+  ],
+  "Lateral sural cutaneous nerve": [
+   "/ˈlætərəl ˈsʊrəl kjuːˈteɪniəs nɜːrv/",
+   "LAT-uh-ruhl SUUR-uhl kyoo-TAY-nee-uhs NURV",
+   "https://www.merriam-webster.com/medical/sural"
+  ],
+  "Saphenous nerve": [
+   "/səˈfiːnəs nɜːrv/",
+   "suh-FEE-nuhs NURV",
+   "https://www.merriam-webster.com/medical/saphenous"
+  ],
+  "Medial plantar nerve": [
+   "/ˈmiːdiəl ˈplæntər nɜːrv/",
+   "MEE-dee-uhl PLAN-tuhr NURV",
+   "https://www.merriam-webster.com/medical/medial"
+  ],
+  "Lateral plantar nerve": [
+   "/ˈlætərəl ˈplæntər nɜːrv/",
+   "LAT-uh-ruhl PLAN-tuhr NURV",
+   "https://www.merriam-webster.com/medical/lateral"
+  ],
+  "Medial calcaneal branches": [
+   "/ˈmiːdiəl kælˈkeɪniəl ˈbræntʃɪz/",
+   "MEE-dee-uhl kal-KAY-nee-uhl BRAN-chiz",
+   "https://www.merriam-webster.com/medical/calcaneal"
+  ]
+ },
+ "pinyin": {
+  "Zusanli": "Zúsānlǐ",
+  "Yanglingquan": "Yánglíngquán",
+  "Sanyinjiao": "Sānyīnjiāo",
+  "Chengshan": "Chéngshān",
+  "Jiexi": "Jiěxī",
+  "Qiuxu": "Qiūxū",
+  "Kunlun": "Kūnlún",
+  "Taixi": "Tàixī",
+  "Taichong": "Tàichōng",
+  "Yongquan": "Yǒngquán"
+ }
+}

@@ -1,0 +1,230 @@
+{
+  "_note": {
+    "en": "Elbow 3D add-on: the five muscles of the elbow chapter that neither the bundled demo model nor the shoulder add-on has. Built by site/build/atlas/build-addon.py from the pinned Z-Anatomy source; checked by check-addon.py (CI). Ids come from the exporter (group id + source mesh name). Position checks below were written after measuring the exported meshes (provenance file).",
+    "zh": "肘部 3D 附加模型：肘与上臂一章里，自带演示模型和肩部附加模型都没有的 5 块肌肉。由 site/build/atlas/build-addon.py 从固定的 Z-Anatomy 源文件导出，check-addon.py（CI）检查。ID 由导出脚本生成（组 id + 源网格名）。下面的位置检查是量过导出的网格（provenance 文件）之后写的。"
+  },
+  "output": {
+    "glb": "public/models/z-anatomy-1.4.0-elbow-addon.glb",
+    "metadata": "public/models/elbow-addon.metadata.json",
+    "provenance": "public/models/elbow-addon.provenance.json"
+  },
+  "batch": {
+    "description": "Anconeus, brachioradialis, pronator teres, supinator and pronator quadratus, missing from the bundled z-anatomy-1.4.0 demo model and from the shoulder add-on.",
+    "groups": [
+      {
+        "id": "anconeus-muscles",
+        "name": "Anconeus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Anconeus muscle.l",
+          "Anconeus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.72,
+            0.53,
+            0.17,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "brachioradialis-muscles",
+        "name": "Brachioradialis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Brachioradialis muscle.l",
+          "Brachioradialis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.31,
+            0.5,
+            0.71,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "pronator-teres-muscles",
+        "name": "Pronator Teres",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Superficial head of pronator teres.l",
+          "Superficial head of pronator teres.r",
+          "Deep head of pronator teres.l",
+          "Deep head of pronator teres.r"
+        ],
+        "material": {
+          "color": [
+            0.63,
+            0.32,
+            0.48,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "supinator-muscles",
+        "name": "Supinator",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Supinator.l",
+          "Supinator.r"
+        ],
+        "material": {
+          "color": [
+            0.54,
+            0.43,
+            0.23,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "pronator-quadratus-muscles",
+        "name": "Pronator Quadratus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Pronator quadratus.l",
+          "Pronator quadratus.r"
+        ],
+        "material": {
+          "color": [
+            0.82,
+            0.4,
+            0.36,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      }
+    ]
+  },
+  "checks": [
+    {
+      "structure": "anconeus-muscles-anconeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Humerus{side}",
+      "why": "arises from the lateral epicondyle",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "anconeus-muscles-anconeus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Ulna{side}",
+      "why": "inserts on the olecranon and proximal ulna",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "anconeus-muscles-anconeus-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Radius{side}",
+      "why": "a short muscle that stays at the elbow"
+    },
+    {
+      "structure": "brachioradialis-muscles-brachioradialis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Humerus{side}",
+      "why": "arises from the lateral supracondylar ridge",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "brachioradialis-muscles-brachioradialis-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Radius{side}",
+      "why": "starts on the humerus, above the radius"
+    },
+    {
+      "structure": "brachioradialis-muscles-brachioradialis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Radius{side}",
+      "why": "inserts on the distal radius",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "pronator-teres-muscles-superficial-head-of-pronator-teres-{side}",
+      "rule": "overlaps",
+      "bone": "Humerus{side}",
+      "why": "humeral head arises from the medial epicondyle",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "pronator-teres-muscles-superficial-head-of-pronator-teres-{side}",
+      "rule": "overlaps",
+      "bone": "Radius{side}",
+      "why": "inserts on the middle of the radius",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "pronator-teres-muscles-deep-head-of-pronator-teres-{side}",
+      "rule": "overlaps",
+      "bone": "Ulna{side}",
+      "why": "ulnar head arises from the coronoid process",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "supinator-muscles-supinator-{side}",
+      "rule": "overlaps",
+      "bone": "Radius{side}",
+      "why": "wraps the proximal third of the radius",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "supinator-muscles-supinator-{side}",
+      "rule": "overlaps",
+      "bone": "Ulna{side}",
+      "why": "arises from the supinator crest",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "pronator-quadratus-muscles-pronator-quadratus-{side}",
+      "rule": "overlaps",
+      "bone": "Radius{side}",
+      "why": "inserts on the distal radius",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "pronator-quadratus-muscles-pronator-quadratus-{side}",
+      "rule": "overlaps",
+      "bone": "Ulna{side}",
+      "why": "arises from the distal ulna",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "pronator-quadratus-muscles-pronator-quadratus-{side}",
+      "rule": "topBelow",
+      "bone": "Radius{side}",
+      "why": "lies at the wrist end of the forearm, well below the head of the radius",
+      "tolerance": 0.1
+    }
+  ],
+  "mappingNotes": [
+    {
+      "structure": "pronator-teres-muscles",
+      "showAs": "Pronator teres (humeral head, ulnar head)",
+      "zAnatomyName": "Superficial head of pronator teres / Deep head of pronator teres",
+      "why": "Z-Anatomy names the two heads by depth. The superficial head is the humeral head and the deep head is the ulnar head; confirmed by position (the superficial head reaches the humerus, the deep head starts on the ulna)."
+    },
+    {
+      "structure": "*",
+      "showAs": "",
+      "zAnatomyName": "",
+      "why": "Hemispheres: '.l' meshes lie at +x like the base skeleton, so -left/-right ids match. Measured 2026-11-29. Biceps brachii, brachialis, coracobrachialis and triceps brachii are not exported here: the elbow chapter loads them from the shoulder add-on (topic.json viewer.sharedAddons)."
+    }
+  ]
+}

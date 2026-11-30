@@ -1,0 +1,734 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   },
+   {
+    "en": "Neck of the fibula",
+    "zh": "腓骨颈"
+   },
+   {
+    "en": "Fibula",
+    "zh": "腓骨"
+   },
+   {
+    "en": "Lateral malleolus",
+    "zh": "外踝"
+   },
+   {
+    "en": "Anterior border of the tibia",
+    "zh": "胫骨前缘"
+   },
+   {
+    "en": "Tibia",
+    "zh": "胫骨"
+   },
+   {
+    "en": "Interosseous membrane (between the two bones)",
+    "zh": "骨间膜（两骨之间）"
+   },
+   {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   {
+    "en": "Talus",
+    "zh": "距骨"
+   },
+   {
+    "en": "Phalanges",
+    "zh": "趾骨"
+   },
+   {
+    "en": "First metatarsal",
+    "zh": "第 1 跖骨"
+   },
+   {
+    "en": "Medial cuneiform",
+    "zh": "内侧楔骨"
+   },
+   {
+    "en": "Navicular",
+    "zh": "足舟骨"
+   },
+   {
+    "en": "Head of the talus",
+    "zh": "距骨头"
+   },
+   {
+    "en": "Trochlea of the talus",
+    "zh": "距骨滑车"
+   },
+   {
+    "en": "Fifth metatarsal",
+    "zh": "第 5 跖骨"
+   },
+   {
+    "en": "Lateral cuneiform",
+    "zh": "外侧楔骨"
+   },
+   {
+    "en": "Cuboid",
+    "zh": "骰骨"
+   },
+   {
+    "en": "Tuberosity of the fifth metatarsal",
+    "zh": "第 5 跖骨粗隆"
+   },
+   {
+    "en": "Sinus tarsi",
+    "zh": "跗骨窦"
+   },
+   {
+    "en": "Calcaneus",
+    "zh": "跟骨"
+   },
+   {
+    "en": "Navicular tuberosity",
+    "zh": "足舟骨粗隆"
+   },
+   {
+    "en": "Sustentaculum tali",
+    "zh": "载距突"
+   },
+   {
+    "en": "Calcaneal tuberosity",
+    "zh": "跟骨结节"
+   },
+   {
+    "en": "Sesamoid bones",
+    "zh": "籽骨（第 1 跖骨头下方）"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Tibia",
+    "zh": "胫骨"
+   },
+   {
+    "en": "Fibula",
+    "zh": "腓骨"
+   },
+   {
+    "en": "Talus",
+    "zh": "距骨"
+   },
+   {
+    "en": "Lateral malleolus",
+    "zh": "外踝"
+   },
+   {
+    "en": "Calcaneus",
+    "zh": "跟骨"
+   },
+   {
+    "en": "Cuboid",
+    "zh": "骰骨"
+   },
+   {
+    "en": "Anterior talofibular ligament (weakest, torn first)",
+    "zh": "距腓前韧带（最薄弱，最先撕裂）"
+   },
+   {
+    "en": "Calcaneofibular ligament",
+    "zh": "跟腓韧带"
+   },
+   {
+    "en": "Posterior talofibular ligament (strongest)",
+    "zh": "距腓后韧带（最强）"
+   },
+   {
+    "en": "Anterior tibiofibular ligament (syndesmosis)",
+    "zh": "胫腓前韧带（胫腓连结）"
+   },
+   {
+    "en": "Posterior tibiofibular ligament (syndesmosis)",
+    "zh": "胫腓后韧带（胫腓连结）"
+   },
+   {
+    "en": "Navicular",
+    "zh": "足舟骨"
+   },
+   {
+    "en": "Sustentaculum tali",
+    "zh": "载距突"
+   },
+   {
+    "en": "Deltoid ligament: tibionavicular part",
+    "zh": "三角韧带：胫舟部"
+   },
+   {
+    "en": "Deltoid ligament: tibiocalcaneal part",
+    "zh": "三角韧带：胫跟部"
+   },
+   {
+    "en": "Deltoid ligament: posterior tibiotalar part",
+    "zh": "三角韧带：胫距后部"
+   },
+   {
+    "en": "Spring (plantar calcaneonavicular) ligament",
+    "zh": "弹簧韧带（跟舟足底韧带）"
+   },
+   {
+    "en": "Long plantar ligament",
+    "zh": "足底长韧带"
+   }
+  ]
+ },
+ "03": {
+  "oi": [
+   {
+    "muscleId": "tibialis-anterior",
+    "originEn": "lateral condyle and upper lateral surface of the tibia, interosseous membrane",
+    "originZh": "胫骨外侧髁、胫骨外侧面上部和骨间膜",
+    "insertionEn": "medial cuneiform and base of the first metatarsal",
+    "insertionZh": "内侧楔骨和第 1 跖骨底"
+   },
+   {
+    "muscleId": "extensor-hallucis-longus",
+    "originEn": "middle of the anterior surface of the fibula, interosseous membrane",
+    "originZh": "腓骨前面中部和骨间膜",
+    "insertionEn": "base of the distal phalanx of the great toe",
+    "insertionZh": "踇趾远节趾骨底"
+   },
+   {
+    "muscleId": "extensor-digitorum-longus",
+    "originEn": "lateral condyle of the tibia, upper anterior fibula, interosseous membrane",
+    "originZh": "胫骨外侧髁、腓骨前面上部和骨间膜",
+    "insertionEn": "middle and distal phalanges of the lateral four toes",
+    "insertionZh": "外侧四趾的中节和远节趾骨"
+   },
+   {
+    "muscleId": "fibularis-tertius",
+    "originEn": "lower anterior surface of the fibula",
+    "originZh": "腓骨前面下部",
+    "insertionEn": "dorsal base of the fifth metatarsal",
+    "insertionZh": "第 5 跖骨底背面"
+   },
+   {
+    "muscleId": "fibularis-longus",
+    "originEn": "head and upper lateral surface of the fibula",
+    "originZh": "腓骨头和腓骨外侧面上部",
+    "insertionEn": "medial cuneiform and base of the first metatarsal (plantar side)",
+    "insertionZh": "内侧楔骨和第 1 跖骨底（足底面）"
+   },
+   {
+    "muscleId": "fibularis-brevis",
+    "originEn": "lower lateral surface of the fibula",
+    "originZh": "腓骨外侧面下部",
+    "insertionEn": "tuberosity of the fifth metatarsal",
+    "insertionZh": "第 5 跖骨粗隆"
+   },
+   {
+    "muscleId": "extensor-digitorum-brevis",
+    "originEn": "upper surface of the calcaneus",
+    "originZh": "跟骨上面",
+    "insertionEn": "extensor tendons of toes 2–4 and the great toe",
+    "insertionZh": "第 2–4 趾的伸肌腱和踇趾"
+   }
+  ],
+  "labels": []
+ },
+ "04": {
+  "oi": [
+   {
+    "muscleId": "gastrocnemius",
+    "originEn": "medial head: above the medial femoral condyle; lateral head: lateral femoral condyle",
+    "originZh": "内侧头：股骨内侧髁上方；外侧头：股骨外侧髁",
+    "insertionEn": "calcaneal tuberosity, through the calcaneal tendon",
+    "insertionZh": "经跟腱止于跟骨结节"
+   },
+   {
+    "muscleId": "soleus",
+    "originEn": "soleal line and medial border of the tibia, head and upper fibula, tendinous arch",
+    "originZh": "胫骨比目鱼肌线和内侧缘、腓骨头和腓骨上部、腱弓",
+    "insertionEn": "calcaneal tuberosity, through the calcaneal tendon",
+    "insertionZh": "经跟腱止于跟骨结节"
+   },
+   {
+    "muscleId": "plantaris",
+    "originEn": "lateral supracondylar line of the femur",
+    "originZh": "股骨外侧髁上线",
+    "insertionEn": "calcaneus, medial to the calcaneal tendon",
+    "insertionZh": "跟骨，跟腱内侧"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Medial head",
+    "zh": "内侧头"
+   },
+   {
+    "en": "Lateral head",
+    "zh": "外侧头"
+   },
+   {
+    "en": "Soleus (deep, shown faint)",
+    "zh": "比目鱼肌（深面，淡色）"
+   },
+   {
+    "en": "Calcaneal (Achilles) tendon",
+    "zh": "跟腱"
+   },
+   {
+    "en": "Calcaneal tuberosity",
+    "zh": "跟骨结节"
+   },
+   {
+    "en": "Outline of gastrocnemius",
+    "zh": "腓肠肌轮廓"
+   }
+  ]
+ },
+ "05": {
+  "oi": [
+   {
+    "muscleId": "tibialis-posterior",
+    "originEn": "interosseous membrane and the adjoining posterior surfaces of the tibia and fibula",
+    "originZh": "骨间膜及相邻的胫骨、腓骨后面",
+    "insertionEn": "navicular tuberosity and medial cuneiform; slips to metatarsals 2–4",
+    "insertionZh": "足舟骨粗隆和内侧楔骨；分束到第 2–4 跖骨"
+   },
+   {
+    "muscleId": "flexor-digitorum-longus",
+    "originEn": "posterior surface of the tibia below the soleal line",
+    "originZh": "比目鱼肌线以下的胫骨后面",
+    "insertionEn": "bases of the distal phalanges of the lateral four toes",
+    "insertionZh": "外侧四趾的远节趾骨底"
+   },
+   {
+    "muscleId": "flexor-hallucis-longus",
+    "originEn": "lower two-thirds of the posterior surface of the fibula",
+    "originZh": "腓骨后面下三分之二",
+    "insertionEn": "base of the distal phalanx of the great toe",
+    "insertionZh": "踇趾远节趾骨底"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   {
+    "en": "Navicular tuberosity",
+    "zh": "足舟骨粗隆"
+   },
+   {
+    "en": "Posterior tibial artery",
+    "zh": "胫后动脉"
+   },
+   {
+    "en": "Tibial nerve",
+    "zh": "胫神经"
+   }
+  ]
+ },
+ "06": {
+  "oi": [
+   {
+    "muscleId": "abductor-hallucis",
+    "originEn": "medial process of the calcaneal tuberosity",
+    "originZh": "跟骨结节内侧突",
+    "insertionEn": "medial base of the proximal phalanx of the great toe",
+    "insertionZh": "踇趾近节趾骨底内侧"
+   },
+   {
+    "muscleId": "flexor-digitorum-brevis",
+    "originEn": "medial process of the calcaneal tuberosity, plantar aponeurosis",
+    "originZh": "跟骨结节内侧突和足底腱膜",
+    "insertionEn": "middle phalanges of the lateral four toes",
+    "insertionZh": "外侧四趾的中节趾骨"
+   },
+   {
+    "muscleId": "abductor-digiti-minimi",
+    "originEn": "calcaneal tuberosity",
+    "originZh": "跟骨结节",
+    "insertionEn": "lateral base of the proximal phalanx of the little toe",
+    "insertionZh": "小趾近节趾骨底外侧"
+   },
+   {
+    "muscleId": "quadratus-plantae",
+    "originEn": "medial and lateral plantar surface of the calcaneus",
+    "originZh": "跟骨足底面的内、外侧",
+    "insertionEn": "tendons of flexor digitorum longus",
+    "insertionZh": "趾长屈肌腱"
+   },
+   {
+    "muscleId": "flexor-hallucis-brevis",
+    "originEn": "plantar surface of the cuboid and lateral cuneiform",
+    "originZh": "骰骨和外侧楔骨的足底面",
+    "insertionEn": "both sides of the base of the proximal phalanx of the great toe",
+    "insertionZh": "踇趾近节趾骨底两侧"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Lumbricals",
+    "zh": "蚓状肌"
+   },
+   {
+    "en": "Adductor hallucis",
+    "zh": "踇收肌"
+   },
+   {
+    "en": "Flexor digiti minimi brevis",
+    "zh": "小趾短屈肌"
+   },
+   {
+    "en": "Dorsal interossei",
+    "zh": "骨间背侧肌"
+   },
+   {
+    "en": "Plantar interossei",
+    "zh": "骨间足底肌"
+   }
+  ]
+ },
+ "07": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Common fibular nerve",
+    "zh": "腓总神经"
+   },
+   {
+    "en": "Sciatic nerve",
+    "zh": "坐骨神经"
+   },
+   {
+    "en": "Outline of gastrocnemius",
+    "zh": "腓肠肌轮廓"
+   },
+   {
+    "en": "Soleus (faint)",
+    "zh": "比目鱼肌（淡色）"
+   },
+   {
+    "en": "Nerve",
+    "zh": "神经"
+   },
+   {
+    "en": "Posterior tibial artery",
+    "zh": "胫后动脉"
+   },
+   {
+    "en": "Small saphenous vein",
+    "zh": "小隐静脉"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Common fibular nerve (L4–S2)",
+    "zh": "腓总神经（L4–S2）"
+   },
+   {
+    "en": "Neck of the fibula: the nerve lies on bone",
+    "zh": "腓骨颈：神经直接贴着骨面"
+   },
+   {
+    "en": "Fibularis longus (faint)",
+    "zh": "腓骨长肌（淡色）"
+   },
+   {
+    "en": "Deep fibular nerve",
+    "zh": "腓深神经"
+   },
+   {
+    "en": "Superficial fibular nerve",
+    "zh": "腓浅神经"
+   },
+   {
+    "en": "Dorsal cutaneous branches",
+    "zh": "足背皮神经"
+   },
+   {
+    "en": "Anterior tibial artery",
+    "zh": "胫前动脉"
+   },
+   {
+    "en": "First web space",
+    "zh": "第 1 趾蹼"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   {
+    "en": "Flexor retinaculum (roof of the tunnel)",
+    "zh": "屈肌支持带（踝管的顶）"
+   },
+   {
+    "en": "Calcaneus",
+    "zh": "跟骨"
+   },
+   {
+    "en": "Tibialis posterior tendon",
+    "zh": "胫骨后肌腱"
+   },
+   {
+    "en": "Flexor digitorum longus tendon",
+    "zh": "趾长屈肌腱"
+   },
+   {
+    "en": "Posterior tibial artery (with veins)",
+    "zh": "胫后动脉（伴静脉）"
+   },
+   {
+    "en": "Tibial nerve",
+    "zh": "胫神经"
+   },
+   {
+    "en": "Flexor hallucis longus tendon",
+    "zh": "踇长屈肌腱"
+   },
+   {
+    "en": "Medial plantar nerve",
+    "zh": "足底内侧神经"
+   },
+   {
+    "en": "Lateral plantar nerve",
+    "zh": "足底外侧神经"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Saphenous nerve",
+    "zh": "隐神经"
+   },
+   {
+    "en": "Superficial fibular nerve",
+    "zh": "腓浅神经"
+   },
+   {
+    "en": "Deep fibular nerve (first web space)",
+    "zh": "腓深神经（第 1 趾蹼）"
+   },
+   {
+    "en": "Sural communicating branch",
+    "zh": "腓肠交通支"
+   },
+   {
+    "en": "Medial sural cutaneous nerve",
+    "zh": "腓肠内侧皮神经"
+   },
+   {
+    "en": "Sural nerve",
+    "zh": "腓肠神经"
+   },
+   {
+    "en": "Saphenous nerve (femoral nerve)",
+    "zh": "隐神经（股神经）"
+   },
+   {
+    "en": "Lateral sural cutaneous nerve (common fibular nerve; not drawn)",
+    "zh": "腓肠外侧皮神经（腓总神经；图中未画）"
+   },
+   {
+    "en": "Deep fibular nerve",
+    "zh": "腓深神经"
+   },
+   {
+    "en": "Sural nerve (tibial + common fibular)",
+    "zh": "腓肠神经（胫神经 + 腓总神经）"
+   },
+   {
+    "en": "Tibial nerve: medial calcaneal branches, plantar nerves (not drawn)",
+    "zh": "胫神经：跟内侧支、足底神经（图中未画）"
+   },
+   {
+    "en": "Dermatome test points",
+    "zh": "皮节检查点"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Ankle axis (through the two malleoli)",
+    "zh": "踝关节轴（穿过内、外踝）"
+   },
+   {
+    "en": "Subtalar axis (oblique, about 16° medial)",
+    "zh": "距下关节轴（斜行，向内约 16°）"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Head of the talus (keystone)",
+    "zh": "距骨头（弓顶）"
+   },
+   {
+    "en": "Spring ligament",
+    "zh": "弹簧韧带"
+   },
+   {
+    "en": "Plantar aponeurosis",
+    "zh": "足底腱膜"
+   },
+   {
+    "en": "Cuboid (keystone)",
+    "zh": "骰骨（弓顶）"
+   },
+   {
+    "en": "Fifth metatarsal",
+    "zh": "第 5 跖骨"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Eccentric (lengthening under load)",
+    "zh": "离心收缩（受力时被拉长）"
+   },
+   {
+    "en": "Concentric (shortening)",
+    "zh": "向心收缩（缩短）"
+   },
+   {
+    "en": "Pivot (rocker) of this phase",
+    "zh": "这一期的支点"
+   },
+   {
+    "en": "Heel strike",
+    "zh": "足跟着地"
+   },
+   {
+    "en": "Heel rocker",
+    "zh": "足跟支点"
+   },
+   {
+    "en": "Mid-stance",
+    "zh": "支撑中期"
+   },
+   {
+    "en": "Ankle rocker",
+    "zh": "踝支点"
+   },
+   {
+    "en": "Heel-off to toe-off",
+    "zh": "足跟离地到足趾离地"
+   },
+   {
+    "en": "Forefoot rocker",
+    "zh": "前足支点"
+   },
+   {
+    "en": "Swing",
+    "zh": "摆动期"
+   },
+   {
+    "en": "Foot clears the ground",
+    "zh": "足离开地面"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Posterior edge of the distal 6 cm of the fibula",
+    "zh": "腓骨远端 6 cm 的后缘"
+   },
+   {
+    "en": "Tip of the lateral malleolus",
+    "zh": "外踝尖"
+   },
+   {
+    "en": "Base of the fifth metatarsal",
+    "zh": "第 5 跖骨底"
+   },
+   {
+    "en": "Posterior edge of the distal 6 cm of the tibia",
+    "zh": "胫骨远端 6 cm 的后缘"
+   },
+   {
+    "en": "Tip of the medial malleolus",
+    "zh": "内踝尖"
+   },
+   {
+    "en": "Navicular",
+    "zh": "足舟骨"
+   },
+   {
+    "en": "Anterior talofibular ligament: torn first",
+    "zh": "距腓前韧带：最先撕裂"
+   },
+   {
+    "en": "Calcaneofibular ligament: second",
+    "zh": "跟腓韧带：其次"
+   },
+   {
+    "en": "Posterior talofibular ligament: last, rarely",
+    "zh": "距腓后韧带：最后，少见"
+   }
+  ]
+ },
+ "15": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "ST36 Zusanli",
+    "zh": "足三里"
+   },
+   {
+    "en": "GB34 Yanglingquan",
+    "zh": "阳陵泉"
+   },
+   {
+    "en": "SP6 Sanyinjiao",
+    "zh": "三阴交"
+   },
+   {
+    "en": "BL57 Chengshan",
+    "zh": "承山"
+   },
+   {
+    "en": "ST41 Jiexi",
+    "zh": "解溪"
+   },
+   {
+    "en": "GB40 Qiuxu",
+    "zh": "丘墟"
+   },
+   {
+    "en": "BL60 Kunlun",
+    "zh": "昆仑"
+   },
+   {
+    "en": "KI3 Taixi",
+    "zh": "太溪"
+   },
+   {
+    "en": "LR3 Taichong",
+    "zh": "太冲"
+   },
+   {
+    "en": "KI1 Yongquan",
+    "zh": "涌泉"
+   }
+  ]
+ }
+}
