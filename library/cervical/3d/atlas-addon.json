@@ -1,0 +1,408 @@
+{
+  "_note": {
+    "en": "Neck 3D add-on for the cervical chapter: the eight posterior neck muscles and the occipital bone that the bundled demo model lacks. Built by site/build/atlas/build-addon.py from the pinned Z-Anatomy source; checked by check-addon.py (CI). Ids come from the exporter (group id + source mesh name). Z-Anatomy has no mesh named semispinalis capitis; renameSourceObjects gives that name to the mesh it calls 'Spinalis capitis muscle' (see mappingNotes). The provenance file keeps the original names.",
+    "zh": "颈部与颈椎一章的 3D 附加模型：自带演示模型里没有的 8 块颈后肌和枕骨。由 site/build/atlas/build-addon.py 从固定的 Z-Anatomy 源文件导出，check-addon.py 检查（CI 也跑）。ID 由导出脚本生成（组 id + 源网格名）。Z-Anatomy 没有叫头半棘肌的网格；renameSourceObjects 把它叫作“Spinalis capitis muscle”的网格改名为头半棘肌（见 mappingNotes）。provenance 文件保留原名。"
+  },
+  "output": {
+    "glb": "public/models/z-anatomy-1.4.0-cervical-addon.glb",
+    "metadata": "public/models/cervical-addon.metadata.json",
+    "provenance": "public/models/cervical-addon.provenance.json"
+  },
+  "renameSourceObjects": {
+    "_why": "Z-Anatomy has no semispinalis capitis mesh. The mesh it calls 'Spinalis capitis muscle' lies beside the midline from the occipital bone down to about C7 (measured 2026-11-29: y 1.449 to 1.573 m, 0.3 to 4.4 cm from the midline), which is the cervical part of the semispinalis capitis; the spinalis capitis is usually described as blended with it. The four suboccipital meshes are renamed to the Terminologia Anatomica word order (for example 'Rectus posterior major capitis muscle' becomes 'Rectus capitis posterior major muscle'), and 'colli' to 'cervicis', so that ids follow the names used in the chapter.",
+    "Spinalis capitis muscle.l": "Semispinalis capitis muscle.l",
+    "Splenius colli muscle.l": "Splenius cervicis muscle.l",
+    "Semispinalis colli muscle.l": "Semispinalis cervicis muscle.l",
+    "Spinalis capitis muscle.r": "Semispinalis capitis muscle.r",
+    "Splenius colli muscle.r": "Splenius cervicis muscle.r",
+    "Semispinalis colli muscle.r": "Semispinalis cervicis muscle.r",
+    "Rectus posterior major capitis muscle.l": "Rectus capitis posterior major muscle.l",
+    "Rectus posterior major capitis muscle.r": "Rectus capitis posterior major muscle.r",
+    "Rectus posterior minor capitis muscle.l": "Rectus capitis posterior minor muscle.l",
+    "Rectus posterior minor capitis muscle.r": "Rectus capitis posterior minor muscle.r",
+    "Obliquus superior capitis muscle.l": "Obliquus capitis superior muscle.l",
+    "Obliquus superior capitis muscle.r": "Obliquus capitis superior muscle.r",
+    "Obliquus inferior capitis muscle.l": "Obliquus capitis inferior muscle.l",
+    "Obliquus inferior capitis muscle.r": "Obliquus capitis inferior muscle.r"
+  },
+  "batch": {
+    "description": "Posterior neck muscles (splenius, semispinalis, suboccipital) and the occipital bone, missing from the bundled z-anatomy-1.4.0 demo model.",
+    "groups": [
+      {
+        "id": "cervical-occipital-bone",
+        "name": "Occipital Bone",
+        "system": "skeletal",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Occipital bone"
+        ],
+        "material": {
+          "color": [
+            0.86,
+            0.82,
+            0.72,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "splenius-capitis-muscles",
+        "name": "Splenius Capitis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Splenius capitis muscle.l",
+          "Splenius capitis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "splenius-cervicis-muscles",
+        "name": "Splenius Cervicis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Splenius cervicis muscle.l",
+          "Splenius cervicis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "semispinalis-capitis-muscles",
+        "name": "Semispinalis Capitis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Semispinalis capitis muscle.l",
+          "Semispinalis capitis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "semispinalis-cervicis-muscles",
+        "name": "Semispinalis Cervicis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Semispinalis cervicis muscle.l",
+          "Semispinalis cervicis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "rectus-capitis-posterior-major-muscles",
+        "name": "Rectus Capitis Posterior Major",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Rectus capitis posterior major muscle.l",
+          "Rectus capitis posterior major muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "rectus-capitis-posterior-minor-muscles",
+        "name": "Rectus Capitis Posterior Minor",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Rectus capitis posterior minor muscle.l",
+          "Rectus capitis posterior minor muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "obliquus-capitis-superior-muscles",
+        "name": "Obliquus Capitis Superior",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Obliquus capitis superior muscle.l",
+          "Obliquus capitis superior muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "obliquus-capitis-inferior-muscles",
+        "name": "Obliquus Capitis Inferior",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Obliquus capitis inferior muscle.l",
+          "Obliquus capitis inferior muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      }
+    ]
+  },
+  "checks": [
+    {
+      "structure": "splenius-capitis-muscles-splenius-capitis-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "inserts on the mastoid process and the occipital bone, above the atlas"
+    },
+    {
+      "structure": "splenius-capitis-muscles-splenius-capitis-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Vertebra C7",
+      "why": "arises from the nuchal ligament and the spinous processes down to the upper thoracic spine"
+    },
+    {
+      "structure": "splenius-cervicis-muscles-splenius-cervicis-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Atlas (C1)",
+      "why": "inserts on the transverse processes of the upper cervical vertebrae, not on the skull"
+    },
+    {
+      "structure": "splenius-cervicis-muscles-splenius-cervicis-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Vertebra C3",
+      "why": "reaches the upper cervical transverse processes"
+    },
+    {
+      "structure": "splenius-cervicis-muscles-splenius-cervicis-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Vertebra T3",
+      "why": "arises from the spinous processes of about T3 to T6"
+    },
+    {
+      "structure": "semispinalis-capitis-muscles-semispinalis-capitis-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "inserts on the occipital bone between the nuchal lines"
+    },
+    {
+      "structure": "semispinalis-capitis-muscles-semispinalis-capitis-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Vertebra C5",
+      "why": "runs down the back of the neck beside the midline"
+    },
+    {
+      "structure": "semispinalis-capitis-muscles-semispinalis-capitis-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Vertebra T3",
+      "why": "this mesh models only the cervical part; the upper thoracic origin is not modelled"
+    },
+    {
+      "structure": "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Atlas (C1)",
+      "why": "inserts on cervical spinous processes, chiefly the axis, not on the skull"
+    },
+    {
+      "structure": "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Vertebra C5",
+      "why": "reaches the upper cervical spinous processes"
+    },
+    {
+      "structure": "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Vertebra C7",
+      "why": "arises from the upper thoracic transverse processes"
+    },
+    {
+      "structure": "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Axis (C2)",
+      "why": "arises from the spinous process of the axis",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "inserts on the occipital bone"
+    },
+    {
+      "structure": "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Atlas (C1)",
+      "why": "arises from the posterior tubercle of the atlas",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "inserts on the occipital bone"
+    },
+    {
+      "structure": "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Axis (C2)",
+      "why": "does not reach the axis"
+    },
+    {
+      "structure": "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Atlas (C1)",
+      "why": "arises from the transverse process of the atlas",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "inserts on the occipital bone"
+    },
+    {
+      "structure": "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Axis (C2)",
+      "why": "arises from the spinous process of the axis",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Atlas (C1)",
+      "why": "inserts on the transverse process of the atlas",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Atlas (C1)",
+      "why": "does not reach the skull"
+    },
+    {
+      "structure": "cervical-occipital-bone",
+      "rule": "overlaps",
+      "bone": "Atlas (C1)",
+      "why": "the occipital condyles rest on the atlas",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "cervical-occipital-bone",
+      "rule": "bottomAbove",
+      "bone": "Axis (C2)",
+      "why": "the occipital bone lies above the axis"
+    }
+  ],
+  "mappingNotes": [
+    {
+      "structure": "semispinalis-capitis-muscles",
+      "showAs": "Semispinalis capitis",
+      "zAnatomyName": "Spinalis capitis muscle",
+      "why": "Renamed before export (renameSourceObjects). Z-Anatomy has no semispinalis capitis mesh; this one lies beside the midline from the occipital bone to about C7 (measured 2026-11-29: y 1.449 to 1.573 m). The origin from the upper thoracic transverse processes is not modelled, so the text describes more muscle than the model shows."
+    },
+    {
+      "structure": "splenius-cervicis-muscles",
+      "showAs": "Splenius cervicis",
+      "zAnatomyName": "Splenius colli muscle",
+      "why": "Renamed before export so that the id follows the name used in the chapter; colli and cervicis are the same muscle."
+    },
+    {
+      "structure": "semispinalis-cervicis-muscles",
+      "showAs": "Semispinalis cervicis",
+      "zAnatomyName": "Semispinalis colli muscle",
+      "why": "Renamed before export so that the id follows the name used in the chapter; colli and cervicis are the same muscle."
+    },
+    {
+      "structure": "cervical-occipital-bone",
+      "showAs": "Occipital bone",
+      "zAnatomyName": "Occipital bone",
+      "why": "The tmj chapter's head add-on exports the same bone as tmj-occipital-bone. A chapter's viewer loads only its own add-on, so the neck chapter carries its own copy for the occipital condyles, the external occipital protuberance and the nuchal lines."
+    },
+    {
+      "structure": "rectus-capitis-posterior-major-muscles",
+      "showAs": "Rectus capitis posterior major",
+      "zAnatomyName": "Rectus posterior major capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    },
+    {
+      "structure": "rectus-capitis-posterior-minor-muscles",
+      "showAs": "Rectus capitis posterior minor",
+      "zAnatomyName": "Rectus posterior minor capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    },
+    {
+      "structure": "obliquus-capitis-superior-muscles",
+      "showAs": "Obliquus capitis superior",
+      "zAnatomyName": "Obliquus superior capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    },
+    {
+      "structure": "obliquus-capitis-inferior-muscles",
+      "showAs": "Obliquus capitis inferior",
+      "zAnatomyName": "Obliquus inferior capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    }
+  ]
+}
