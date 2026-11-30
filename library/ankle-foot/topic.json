@@ -163,6 +163,258 @@
           "right": "appendicular-skeleton-fifth-metatarsal-bone-right",
           "left": "appendicular-skeleton-fifth-metatarsal-bone-left"
         }
+      },
+      {
+        "id": "tibialis-anterior",
+        "name": {
+          "en": "Tibialis anterior",
+          "zh": "胫骨前肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-right",
+          "left": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-left"
+        }
+      },
+      {
+        "id": "extensor-hallucis-longus",
+        "name": {
+          "en": "Extensor hallucis longus",
+          "zh": "踇长伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-right",
+          "left": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-left"
+        }
+      },
+      {
+        "id": "extensor-digitorum-longus",
+        "name": {
+          "en": "Extensor digitorum longus",
+          "zh": "趾长伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-extensor-digitorum-longus-muscles-extensor-digitorum-longus-right",
+          "left": "leg-extensor-digitorum-longus-muscles-extensor-digitorum-longus-left"
+        }
+      },
+      {
+        "id": "fibularis-tertius",
+        "name": {
+          "en": "Fibularis tertius",
+          "zh": "第三腓骨肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-fibularis-tertius-muscles-fibularis-tertius-muscle-right",
+          "left": "leg-fibularis-tertius-muscles-fibularis-tertius-muscle-left"
+        }
+      },
+      {
+        "id": "fibularis-longus",
+        "name": {
+          "en": "Fibularis longus",
+          "zh": "腓骨长肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-fibularis-longus-muscles-fibularis-longus-muscle-right",
+          "left": "leg-fibularis-longus-muscles-fibularis-longus-muscle-left"
+        }
+      },
+      {
+        "id": "fibularis-brevis",
+        "name": {
+          "en": "Fibularis brevis",
+          "zh": "腓骨短肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-fibularis-brevis-muscles-fibularis-brevis-muscle-right",
+          "left": "leg-fibularis-brevis-muscles-fibularis-brevis-muscle-left"
+        }
+      },
+      {
+        "id": "soleus",
+        "name": {
+          "en": "Soleus",
+          "zh": "比目鱼肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-soleus-muscles-soleus-muscle-right",
+          "left": "leg-soleus-muscles-soleus-muscle-left"
+        }
+      },
+      {
+        "id": "plantaris",
+        "name": {
+          "en": "Plantaris",
+          "zh": "跖肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-plantaris-muscles-plantaris-muscle-right",
+          "left": "leg-plantaris-muscles-plantaris-muscle-left"
+        }
+      },
+      {
+        "id": "tibialis-posterior",
+        "name": {
+          "en": "Tibialis posterior",
+          "zh": "胫骨后肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-right",
+          "left": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-left"
+        }
+      },
+      {
+        "id": "flexor-digitorum-longus",
+        "name": {
+          "en": "Flexor digitorum longus",
+          "zh": "趾长屈肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-flexor-digitorum-longus-muscles-flexor-digitorum-longus-right",
+          "left": "leg-flexor-digitorum-longus-muscles-flexor-digitorum-longus-left"
+        }
+      },
+      {
+        "id": "flexor-hallucis-longus",
+        "name": {
+          "en": "Flexor hallucis longus",
+          "zh": "踇长屈肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-flexor-hallucis-longus-muscles-flexor-hallucis-longus-right",
+          "left": "leg-flexor-hallucis-longus-muscles-flexor-hallucis-longus-left"
+        }
+      },
+      {
+        "id": "abductor-hallucis",
+        "name": {
+          "en": "Abductor hallucis",
+          "zh": "踇展肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "foot-abductor-hallucis-muscles-abductor-hallucis-right",
+          "left": "foot-abductor-hallucis-muscles-abductor-hallucis-left"
+        }
+      },
+      {
+        "id": "flexor-digitorum-brevis",
+        "name": {
+          "en": "Flexor digitorum brevis",
+          "zh": "趾短屈肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "foot-flexor-digitorum-brevis-muscles-flexor-digitorum-brevis-right",
+          "left": "foot-flexor-digitorum-brevis-muscles-flexor-digitorum-brevis-left"
+        }
+      },
+      {
+        "id": "abductor-digiti-minimi-of-foot",
+        "name": {
+          "en": "Abductor digiti minimi of foot",
+          "zh": "小趾展肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "foot-abductor-digiti-minimi-muscles-abductor-digiti-minimi-of-foot-right",
+          "left": "foot-abductor-digiti-minimi-muscles-abductor-digiti-minimi-of-foot-left"
+        }
+      },
+      {
+        "id": "quadratus-plantae",
+        "name": {
+          "en": "Quadratus plantae",
+          "zh": "足底方肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "foot-quadratus-plantae-muscles-quadratus-plantae-muscle-right",
+          "left": "foot-quadratus-plantae-muscles-quadratus-plantae-muscle-left"
+        }
+      },
+      {
+        "id": "extensor-digitorum-brevis",
+        "name": {
+          "en": "Extensor digitorum brevis",
+          "zh": "趾短伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "foot-extensor-digitorum-brevis-muscles-extensor-digitorum-brevis-right",
+          "left": "foot-extensor-digitorum-brevis-muscles-extensor-digitorum-brevis-left"
+        }
+      },
+      {
+        "id": "gastrocnemius-medial-head",
+        "name": {
+          "en": "Medial head of gastrocnemius",
+          "zh": "腓肠肌内侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-right",
+          "left": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-left"
+        }
+      },
+      {
+        "id": "gastrocnemius-lateral-head",
+        "name": {
+          "en": "Lateral head of gastrocnemius",
+          "zh": "腓肠肌外侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-right",
+          "left": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-left"
+        }
+      },
+      {
+        "id": "flexor-hallucis-brevis-medial-head",
+        "name": {
+          "en": "Medial head of flexor hallucis brevis",
+          "zh": "踇短屈肌内侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "foot-flexor-hallucis-brevis-muscles-medial-head-of-flexor-hallucis-brevis-right",
+          "left": "foot-flexor-hallucis-brevis-muscles-medial-head-of-flexor-hallucis-brevis-left"
+        }
+      },
+      {
+        "id": "flexor-hallucis-brevis-lateral-head",
+        "name": {
+          "en": "Lateral head of flexor hallucis brevis",
+          "zh": "踇短屈肌外侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "foot-flexor-hallucis-brevis-muscles-lateral-head-of-flexor-hallucis-brevis-right",
+          "left": "foot-flexor-hallucis-brevis-muscles-lateral-head-of-flexor-hallucis-brevis-left"
+        }
+      },
+      {
+        "id": "calcaneal-tendon",
+        "name": {
+          "en": "Calcaneal tendon",
+          "zh": "跟腱"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "leg-calcaneal-tendons-calcaneal-tendon-right",
+          "left": "leg-calcaneal-tendons-calcaneal-tendon-left"
+        }
       }
     ]
   },
@@ -181,7 +433,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "tibialis-anterior"
     },
     {
       "id": "extensor-hallucis-longus",
@@ -197,7 +449,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-hallucis-longus"
     },
     {
       "id": "extensor-digitorum-longus",
@@ -213,7 +465,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-digitorum-longus"
     },
     {
       "id": "fibularis-tertius",
@@ -228,7 +480,7 @@
         "movement",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "fibularis-tertius"
     },
     {
       "id": "fibularis-longus",
@@ -244,7 +496,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "fibularis-longus"
     },
     {
       "id": "fibularis-brevis",
@@ -259,7 +511,7 @@
         "movement",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "fibularis-brevis"
     },
     {
       "id": "gastrocnemius",
@@ -291,7 +543,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "soleus"
     },
     {
       "id": "plantaris",
@@ -305,7 +557,7 @@
         "innervation",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "plantaris"
     },
     {
       "id": "tibialis-posterior",
@@ -321,7 +573,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "tibialis-posterior"
     },
     {
       "id": "flexor-digitorum-longus",
@@ -337,7 +589,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "flexor-digitorum-longus"
     },
     {
       "id": "flexor-hallucis-longus",
@@ -353,7 +605,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "flexor-hallucis-longus"
     },
     {
       "id": "abductor-hallucis",
@@ -367,7 +619,7 @@
         "innervation",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "abductor-hallucis"
     },
     {
       "id": "flexor-digitorum-brevis",
@@ -382,7 +634,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "flexor-digitorum-brevis"
     },
     {
       "id": "abductor-digiti-minimi",
@@ -408,7 +660,7 @@
         "anatomy",
         "innervation"
       ],
-      "modelTermId": null
+      "modelTermId": "quadratus-plantae"
     },
     {
       "id": "flexor-hallucis-brevis",
@@ -437,7 +689,7 @@
         "movement",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-digitorum-brevis"
     },
     {
       "id": "extensor-hallucis-brevis",
@@ -1099,7 +1351,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "calcaneal-tendon"
     },
     {
       "id": "flexor-retinaculum",

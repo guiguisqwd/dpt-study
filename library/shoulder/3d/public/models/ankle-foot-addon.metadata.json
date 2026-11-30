@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "vanatome-human",
+  "atlasVersion": "1.4.0",
+  "buildId": "994e6cc8ffbb212e",
+  "bundleId": "ankle-foot-addon",
+  "nodeCount": 42,
+  "structures": [
+    {
+      "id": "foot-abductor-digiti-minimi-muscles",
+      "name": "Abductor Digiti Minimi of Foot",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.9708,
+        -0.0339
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "foot-abductor-digiti-minimi-muscles-abductor-digiti-minimi-of-foot-left",
+      "name": "Abductor digiti minimi of foot.l",
+      "kind": "part",
+      "parentId": "foot-abductor-digiti-minimi-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7272,
+        -5.9708,
+        -0.0339
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-abductor-digiti-minimi-muscles-abductor-digiti-minimi-of-foot-right",
+      "name": "Abductor digiti minimi of foot.r",
+      "kind": "part",
+      "parentId": "foot-abductor-digiti-minimi-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7272,
+        -5.9708,
+        -0.0339
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-abductor-hallucis-muscles",
+      "name": "Abductor Hallucis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.9047,
+        0.0847
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "foot-abductor-hallucis-muscles-abductor-hallucis-left",
+      "name": "Abductor hallucis.l",
+      "kind": "part",
+      "parentId": "foot-abductor-hallucis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.4574,
+        -5.9047,
+        0.0847
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-abductor-hallucis-muscles-abductor-hallucis-right",
+      "name": "Abductor hallucis.r",
+      "kind": "part",
+      "parentId": "foot-abductor-hallucis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.4574,
+        -5.9047,
+        0.0847
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-extensor-digitorum-brevis-muscles",
+      "name": "Extensor Digitorum Brevis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.7874,
+        0.2819
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "foot-extensor-digitorum-brevis-muscles-extensor-digitorum-brevis-left",
+      "name": "Extensor digitorum brevis.l",
+      "kind": "part",
+      "parentId": "foot-extensor-digitorum-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7843,
+        -5.7874,
+        0.2819
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-extensor-digitorum-brevis-muscles-extensor-digitorum-brevis-right",
+      "name": "Extensor digitorum brevis.r",
+      "kind": "part",
+      "parentId": "foot-extensor-digitorum-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7843,
+        -5.7874,
+        0.2819
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-flexor-digitorum-brevis-muscles",
+      "name": "Flexor Digitorum Brevis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.9814,
+        0.1787
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "foot-flexor-digitorum-brevis-muscles-flexor-digitorum-brevis-left",
+      "name": "Flexor digitorum brevis.l",
+      "kind": "part",
+      "parentId": "foot-flexor-digitorum-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7302,
+        -5.9814,
+        0.1787
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-flexor-digitorum-brevis-muscles-flexor-digitorum-brevis-right",
+      "name": "Flexor digitorum brevis.r",
+      "kind": "part",
+      "parentId": "foot-flexor-digitorum-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7302,
+        -5.9814,
+        0.1787
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-flexor-hallucis-brevis-muscles",
+      "name": "Flexor Hallucis Brevis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.8919,
+        0.3195
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "foot-flexor-hallucis-brevis-muscles-lateral-head-of-flexor-hallucis-brevis-left",
+      "name": "Lateral head of flexor hallucis brevis.l",
+      "kind": "part",
+      "parentId": "foot-flexor-hallucis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.4932,
+        -5.9031,
+        0.3267
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-flexor-hallucis-brevis-muscles-lateral-head-of-flexor-hallucis-brevis-right",
+      "name": "Lateral head of flexor hallucis brevis.r",
+      "kind": "part",
+      "parentId": "foot-flexor-hallucis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.4932,
+        -5.9031,
+        0.3267
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-flexor-hallucis-brevis-muscles-medial-head-of-flexor-hallucis-brevis-left",
+      "name": "Medial head of flexor hallucis brevis.l",
+      "kind": "part",
+      "parentId": "foot-flexor-hallucis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.4595,
+        -5.8851,
+        0.3195
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-flexor-hallucis-brevis-muscles-medial-head-of-flexor-hallucis-brevis-right",
+      "name": "Medial head of flexor hallucis brevis.r",
+      "kind": "part",
+      "parentId": "foot-flexor-hallucis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.4595,
+        -5.8851,
+        0.3195
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-quadratus-plantae-muscles",
+      "name": "Quadratus Plantae",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.9188,
+        -0.1652
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "foot-quadratus-plantae-muscles-quadratus-plantae-muscle-left",
+      "name": "Quadratus plantae muscle.l",
+      "kind": "part",
+      "parentId": "foot-quadratus-plantae-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.5878,
+        -5.9188,
+        -0.1652
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "foot-quadratus-plantae-muscles-quadratus-plantae-muscle-right",
+      "name": "Quadratus plantae muscle.r",
+      "kind": "part",
+      "parentId": "foot-quadratus-plantae-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.5878,
+        -5.9188,
+        -0.1652
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-calcaneal-tendons",
+      "name": "Calcaneal Tendon",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.1528,
+        -0.55
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-calcaneal-tendons-calcaneal-tendon-left",
+      "name": "Calcaneal tendon.l",
+      "kind": "part",
+      "parentId": "leg-calcaneal-tendons",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.5869,
+        -5.1528,
+        -0.55
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-calcaneal-tendons-calcaneal-tendon-right",
+      "name": "Calcaneal tendon.r",
+      "kind": "part",
+      "parentId": "leg-calcaneal-tendons",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.5869,
+        -5.1528,
+        -0.55
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-extensor-digitorum-longus-muscles",
+      "name": "Extensor Digitorum Longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -4.317,
+        -0.2017
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-extensor-digitorum-longus-muscles-extensor-digitorum-longus-left",
+      "name": "Extensor digitorum longus.l",
+      "kind": "part",
+      "parentId": "leg-extensor-digitorum-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7239,
+        -4.317,
+        -0.2017
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-extensor-digitorum-longus-muscles-extensor-digitorum-longus-right",
+      "name": "Extensor digitorum longus.r",
+      "kind": "part",
+      "parentId": "leg-extensor-digitorum-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7239,
+        -4.317,
+        -0.2017
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-extensor-hallucis-longus-muscles",
+      "name": "Extensor Hallucis Longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -4.9511,
+        0.2054
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-left",
+      "name": "Extensor hallucis longus.l",
+      "kind": "part",
+      "parentId": "leg-extensor-hallucis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.6317,
+        -4.9511,
+        0.2054
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-right",
+      "name": "Extensor hallucis longus.r",
+      "kind": "part",
+      "parentId": "leg-extensor-hallucis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.6317,
+        -4.9511,
+        0.2054
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-fibularis-brevis-muscles",
+      "name": "Fibularis Brevis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -4.9784,
+        -0.267
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-fibularis-brevis-muscles-fibularis-brevis-muscle-left",
+      "name": "Fibularis brevis muscle.l",
+      "kind": "part",
+      "parentId": "leg-fibularis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7363,
+        -4.9784,
+        -0.267
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-fibularis-brevis-muscles-fibularis-brevis-muscle-right",
+      "name": "Fibularis brevis muscle.r",
+      "kind": "part",
+      "parentId": "leg-fibularis-brevis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7363,
+        -4.9784,
+        -0.267
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-fibularis-longus-muscles",
+      "name": "Fibularis Longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -4.571,
+        -0.1324
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-fibularis-longus-muscles-fibularis-longus-muscle-left",
+      "name": "Fibularis longus muscle.l",
+      "kind": "part",
+      "parentId": "leg-fibularis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7399,
+        -4.571,
+        -0.1324
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-fibularis-longus-muscles-fibularis-longus-muscle-right",
+      "name": "Fibularis longus muscle.r",
+      "kind": "part",
+      "parentId": "leg-fibularis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7399,
+        -4.571,
+        -0.1324
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-fibularis-tertius-muscles",
+      "name": "Fibularis Tertius",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -5.4429,
+        -0.0975
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-fibularis-tertius-muscles-fibularis-tertius-muscle-left",
+      "name": "Fibularis tertius muscle.l",
+      "kind": "part",
+      "parentId": "leg-fibularis-tertius-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7376,
+        -5.4429,
+        -0.0975
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-fibularis-tertius-muscles-fibularis-tertius-muscle-right",
+      "name": "Fibularis tertius muscle.r",
+      "kind": "part",
+      "parentId": "leg-fibularis-tertius-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7376,
+        -5.4429,
+        -0.0975
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-flexor-digitorum-longus-muscles",
+      "name": "Flexor Digitorum Longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        -4.8428,
+        0.223
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-flexor-digitorum-longus-muscles-flexor-digitorum-longus-left",
+      "name": "Flexor digitorum longus.l",
+      "kind": "part",
+      "parentId": "leg-flexor-digitorum-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.6719,
+        -4.8428,
+        0.223
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-flexor-digitorum-longus-muscles-flexor-digitorum-longus-right",
+      "name": "Flexor digitorum longus.r",
+      "kind": "part",
+      "parentId": "leg-flexor-digitorum-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.6719,
+        -4.8428,
+        0.223
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-flexor-hallucis-longus-muscles",
+      "name": "Flexor Hallucis Longus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        -4.9286,
+        0.176
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-flexor-hallucis-longus-muscles-flexor-hallucis-longus-left",
+      "name": "Flexor hallucis longus.l",
+      "kind": "part",
+      "parentId": "leg-flexor-hallucis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.6056,
+        -4.9286,
+        0.176
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-flexor-hallucis-longus-muscles-flexor-hallucis-longus-right",
+      "name": "Flexor hallucis longus.r",
+      "kind": "part",
+      "parentId": "leg-flexor-hallucis-longus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.6056,
+        -4.9286,
+        0.176
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-gastrocnemius-muscles",
+      "name": "Gastrocnemius",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -3.6058,
+        -0.4358
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-left",
+      "name": "Lateral head of gastrocnemius.l",
+      "kind": "part",
+      "parentId": "leg-gastrocnemius-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.7532,
+        -3.6161,
+        -0.4721
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-right",
+      "name": "Lateral head of gastrocnemius.r",
+      "kind": "part",
+      "parentId": "leg-gastrocnemius-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.7532,
+        -3.6161,
+        -0.4721
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-left",
+      "name": "Medial head of gastrocnemius.l",
+      "kind": "part",
+      "parentId": "leg-gastrocnemius-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.4227,
+        -3.6058,
+        -0.4276
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-right",
+      "name": "Medial head of gastrocnemius.r",
+      "kind": "part",
+      "parentId": "leg-gastrocnemius-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.4227,
+        -3.6058,
+        -0.4276
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-plantaris-muscles",
+      "name": "Plantaris",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -4.2148,
+        -0.3182
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-plantaris-muscles-plantaris-muscle-left",
+      "name": "Plantaris muscle.l",
+      "kind": "part",
+      "parentId": "leg-plantaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.54,
+        -4.2148,
+        -0.3182
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-plantaris-muscles-plantaris-muscle-right",
+      "name": "Plantaris muscle.r",
+      "kind": "part",
+      "parentId": "leg-plantaris-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.54,
+        -4.2148,
+        -0.3182
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-soleus-muscles",
+      "name": "Soleus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -4.1987,
+        -0.3597
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-soleus-muscles-soleus-muscle-left",
+      "name": "Soleus muscle.l",
+      "kind": "part",
+      "parentId": "leg-soleus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.6038,
+        -4.1987,
+        -0.3597
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-soleus-muscles-soleus-muscle-right",
+      "name": "Soleus muscle.r",
+      "kind": "part",
+      "parentId": "leg-soleus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.6038,
+        -4.1987,
+        -0.3597
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-tibialis-anterior-muscles",
+      "name": "Tibialis Anterior",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -4.5147,
+        0.0115
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-left",
+      "name": "Tibialis anterior muscle.l",
+      "kind": "part",
+      "parentId": "leg-tibialis-anterior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.6096,
+        -4.5147,
+        0.0115
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-right",
+      "name": "Tibialis anterior muscle.r",
+      "kind": "part",
+      "parentId": "leg-tibialis-anterior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.6096,
+        -4.5147,
+        0.0115
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-tibialis-posterior-muscles",
+      "name": "Tibialis Posterior",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        -4.6252,
+        -0.1217
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-left",
+      "name": "Tibialis posterior muscle.l",
+      "kind": "part",
+      "parentId": "leg-tibialis-posterior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.5491,
+        -4.6252,
+        -0.1217
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-right",
+      "name": "Tibialis posterior muscle.r",
+      "kind": "part",
+      "parentId": "leg-tibialis-posterior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.5491,
+        -4.6252,
+        -0.1217
+      ],
+      "objectCount": 1
+    }
+  ]
+}

@@ -6,23 +6,25 @@
 
 - 网页借用肩部章节的 3D 程序（`library/shoulder/3d/`，`?topic=ankle-foot&term=talus`）。结构映射写在 `../topic.json` 的 `viewer` 里。
 - 自带模型里已有、已经接上的 12 块骨：胫骨、腓骨、距骨、跟骨、足舟骨、骰骨、内侧楔骨、中间楔骨、外侧楔骨、第 1 跖骨、第 2 跖骨、第 5 跖骨。
-- 自带模型**没有**小腿和足的任何肌肉。所以本章 18 块肌肉现在都不能在 3D 中打开，肌肉卡片上已写明（AN-41）。韧带、神经和 13 个骨性标志也没有单独的 3D 词条。
+- 自带模型没有小腿和足的任何肌肉，所以本章有自己的附加模型（`atlas-addon.json`，2026-11-29 导出）：18 块肌肉和跟腱，共 19 组、42 块网格（左右各 21 块）。gui 2026-11-29 对 3D 附加模型的问题回答“都做”（AN-43）。
+- 16 块肌肉在肌肉卡片上直接有 “Explore in 3D” 按钮。另外 3 块通过正文里的链接打开：腓肠肌在模型里分成内侧头、外侧头两块网格（正文里的 medial head、lateral head 带链接）；踇短屈肌分成内侧、外侧两块（正文里的 medial belly、lateral belly 带链接）；小趾展肌在模型里的名字是 “Abductor digiti minimi of foot”，正文里的肌名带链接。跟腱是单独的词条。
+- 韧带、神经和 13 个骨性标志没有单独的 3D 词条。
 
-## 等 gui 同意的事（AN-43）
+## 重新导出
 
-要不要给本章导出一个小腿和足的附加模型。提议清单在本目录的 `atlas-addon.proposed.json`，共 19 组：
+```sh
+python3 site/build/atlas/build-addon.py ankle-foot --blender-python <能 import bpy 的 Python>
+python3 site/build/atlas/check-addon.py ankle-foot
+```
 
-- 小腿 12 块肌肉：胫骨前肌、踇长伸肌、趾长伸肌、第三腓骨肌、腓骨长肌、腓骨短肌、腓肠肌（内侧头、外侧头）、比目鱼肌、跖肌、胫骨后肌、趾长屈肌、踇长屈肌。
-- 足 6 块肌肉：踇展肌、趾短屈肌、小趾展肌、足底方肌、踇短屈肌（内侧头、外侧头）、趾短伸肌。
-- 跟腱 1 组。
+输出在 `library/shoulder/3d/public/models/`：`z-anatomy-1.4.0-ankle-foot-addon.glb`（约 1.7 MB）、`ankle-foot-addon.metadata.json`、`ankle-foot-addon.provenance.json`。
 
-清单里的源网格名已对照 Z-Anatomy 源文件核对过，都存在。文件名带 `.proposed`，构建和 CI 不会把它当成已启用的附加模型。
+## 模型和正文不完全一致的地方（实测，详见 `atlas-addon.json` 的 `mappingNotes`）
 
-同意以后要做的：
+- 趾长伸肌的网格在踝上方就结束了，到四趾的肌腱不在这块网格里。
+- 踇长伸肌的肌腱网格停在踇趾近节趾骨上方，没有到远节趾骨。
+- 腓肠肌两个头和比目鱼肌的网格都在小腿中段结束，下面由单独的跟腱网格接到跟骨。
 
-1. 把 `atlas-addon.proposed.json` 改名为 `atlas-addon.json`。
-2. 运行 `python3 site/build/atlas/build-addon.py ankle-foot --blender-python <能 import bpy 的 Python>`，再运行 `python3 site/build/atlas/check-addon.py ankle-foot`。
-3. 在 `../topic.json` 的 `viewer.terms` 里加上这些肌肉，把 18 块肌肉的 `modelTermId` 接上，去掉对应的 `modelUnavailableReason`。
-4. 在 3D 页面里逐个打开检查位置和左右。
+## 没有导出的
 
-没有放进提议的：蚓状肌、骨间肌、踇收肌、小趾短屈肌、踇短伸肌和腘肌在源文件里也有网格，正文只在表格里提到它们，这次不提议导出；神经在源文件里是曲线，不是网格，配图里的神经走行已经取自这些曲线。
+蚓状肌、骨间肌、踇收肌、小趾短屈肌、踇短伸肌和腘肌在源文件里也有网格，正文只在表格里提到它们，这次没有导出；神经在源文件里是曲线，不是网格，配图里的神经走行已经取自这些曲线。
