@@ -1,0 +1,1149 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Distal phalanx",
+    "zh": "远节指骨"
+   },
+   {
+    "en": "Middle phalanx",
+    "zh": "中节指骨"
+   },
+   {
+    "en": "Proximal phalanx",
+    "zh": "近节指骨"
+   },
+   {
+    "en": "Fifth metacarpal",
+    "zh": "第 5 掌骨"
+   },
+   {
+    "en": "Hook of the hamate",
+    "zh": "钩骨钩"
+   },
+   {
+    "en": "Hamate",
+    "zh": "钩骨"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Triquetrum",
+    "zh": "三角骨"
+   },
+   {
+    "en": "Lunate",
+    "zh": "月骨"
+   },
+   {
+    "en": "Ulnar styloid process",
+    "zh": "尺骨茎突"
+   },
+   {
+    "en": "Head of the ulna",
+    "zh": "尺骨头"
+   },
+   {
+    "en": "Ulna",
+    "zh": "尺骨"
+   },
+   {
+    "en": "Metacarpal heads",
+    "zh": "掌骨头"
+   },
+   {
+    "en": "First metacarpal",
+    "zh": "第 1 掌骨"
+   },
+   {
+    "en": "Trapezoid",
+    "zh": "小多角骨"
+   },
+   {
+    "en": "Trapezium",
+    "zh": "大多角骨"
+   },
+   {
+    "en": "Capitate",
+    "zh": "头状骨"
+   },
+   {
+    "en": "Tubercle of the trapezium",
+    "zh": "大多角骨结节"
+   },
+   {
+    "en": "Tubercle of the scaphoid",
+    "zh": "手舟骨结节"
+   },
+   {
+    "en": "Scaphoid",
+    "zh": "手舟骨"
+   },
+   {
+    "en": "Radial styloid process",
+    "zh": "桡骨茎突"
+   },
+   {
+    "en": "Radius",
+    "zh": "桡骨"
+   },
+   {
+    "en": "Thumb: two phalanges",
+    "zh": "拇指：两节指骨"
+   },
+   {
+    "en": "Dorsal tubercle of the radius",
+    "zh": "桡骨背结节"
+   },
+   {
+    "en": "Third metacarpal",
+    "zh": "第 3 掌骨"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Carpometacarpal joints",
+    "zh": "腕掌关节"
+   },
+   {
+    "en": "Midcarpal joint",
+    "zh": "腕中关节"
+   },
+   {
+    "en": "Ulnar collateral ligament",
+    "zh": "尺侧副韧带"
+   },
+   {
+    "en": "Articular disc of the TFCC",
+    "zh": "TFCC 的关节盘"
+   },
+   {
+    "en": "Distal radioulnar joint",
+    "zh": "桡尺远侧关节"
+   },
+   {
+    "en": "First carpometacarpal joint (saddle)",
+    "zh": "第 1 腕掌关节（鞍状）"
+   },
+   {
+    "en": "Scapholunate ligament",
+    "zh": "舟月韧带"
+   },
+   {
+    "en": "Radial collateral ligament",
+    "zh": "桡侧副韧带"
+   },
+   {
+    "en": "Palmar radiocarpal ligament",
+    "zh": "桡腕掌侧韧带"
+   },
+   {
+    "en": "Radiocarpal joint",
+    "zh": "桡腕关节"
+   }
+  ]
+ },
+ "03": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Flexor retinaculum (roof of the tunnel)",
+    "zh": "屈肌支持带（腕管的顶）"
+   },
+   {
+    "en": "Palmar cutaneous branch of the median nerve",
+    "zh": "正中神经掌皮支"
+   },
+   {
+    "en": "Palmaris longus",
+    "zh": "掌长肌腱"
+   },
+   {
+    "en": "Ulnar canal: ulnar artery and ulnar nerve",
+    "zh": "腕尺管：尺动脉和尺神经"
+   },
+   {
+    "en": "Hook of the hamate",
+    "zh": "钩骨钩"
+   },
+   {
+    "en": "Flexor carpi radialis (own compartment)",
+    "zh": "桡侧腕屈肌腱（独立的管）"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Flexor pollicis longus",
+    "zh": "拇长屈肌腱"
+   },
+   {
+    "en": "Flexor digitorum superficialis (4 tendons)",
+    "zh": "指浅屈肌腱（4 条）"
+   },
+   {
+    "en": "Flexor digitorum profundus (4 tendons)",
+    "zh": "指深屈肌腱（4 条）"
+   },
+   {
+    "en": "Trapezium",
+    "zh": "大多角骨"
+   },
+   {
+    "en": "Trapezoid",
+    "zh": "小多角骨"
+   },
+   {
+    "en": "Capitate",
+    "zh": "头状骨"
+   },
+   {
+    "en": "Hamate",
+    "zh": "钩骨"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Extensor retinaculum",
+    "zh": "伸肌支持带"
+   },
+   {
+    "en": "Dorsal tubercle of the radius (between 2 and 3)",
+    "zh": "桡骨背结节（在第 2、3 管之间）"
+   },
+   {
+    "en": "1  Abductor pollicis longus, extensor pollicis brevis",
+    "zh": "1  拇长展肌、拇短伸肌"
+   },
+   {
+    "en": "2  Extensor carpi radialis longus and brevis",
+    "zh": "2  桡侧腕长伸肌、桡侧腕短伸肌"
+   },
+   {
+    "en": "3  Extensor pollicis longus",
+    "zh": "3  拇长伸肌"
+   },
+   {
+    "en": "4  Extensor digitorum, extensor indicis",
+    "zh": "4  指伸肌、示指伸肌"
+   },
+   {
+    "en": "5  Extensor digiti minimi",
+    "zh": "5  小指伸肌"
+   },
+   {
+    "en": "6  Extensor carpi ulnaris",
+    "zh": "6  尺侧腕伸肌"
+   }
+  ]
+ },
+ "04": {
+  "oi": [
+   {
+    "muscleId": "flexor-carpi-radialis",
+    "originEn": "medial epicondyle of the humerus (common flexor tendon)",
+    "originZh": "肱骨内上髁（屈肌总腱）",
+    "insertionEn": "bases of the second and third metacarpals",
+    "insertionZh": "第 2、3 掌骨底"
+   },
+   {
+    "muscleId": "palmaris-longus",
+    "originEn": "medial epicondyle of the humerus (common flexor tendon)",
+    "originZh": "肱骨内上髁（屈肌总腱）",
+    "insertionEn": "flexor retinaculum and palmar aponeurosis",
+    "insertionZh": "屈肌支持带和掌腱膜"
+   },
+   {
+    "muscleId": "flexor-carpi-ulnaris",
+    "originEn": "medial epicondyle; olecranon and posterior border of the ulna",
+    "originZh": "肱骨内上髁；鹰嘴和尺骨后缘",
+    "insertionEn": "pisiform, hook of the hamate and base of the fifth metacarpal",
+    "insertionZh": "豌豆骨、钩骨钩和第 5 掌骨底"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Medial epicondyle of the humerus",
+    "zh": "肱骨内上髁"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Palmar aponeurosis",
+    "zh": "掌腱膜"
+   },
+   {
+    "en": "Radius",
+    "zh": "桡骨"
+   },
+   {
+    "en": "Flexor retinaculum (palmaris longus crosses in front of it)",
+    "zh": "屈肌支持带（掌长肌腱从它前面经过）"
+   },
+   {
+    "en": "Base of the second metacarpal",
+    "zh": "第 2 掌骨底"
+   }
+  ]
+ },
+ "05": {
+  "oi": [
+   {
+    "muscleId": "flexor-digitorum-superficialis",
+    "originEn": "medial epicondyle, coronoid process and anterior border of the radius",
+    "originZh": "肱骨内上髁、尺骨冠突和桡骨前缘",
+    "insertionEn": "bases of the middle phalanges of the four fingers",
+    "insertionZh": "四指中节指骨底"
+   },
+   {
+    "muscleId": "flexor-digitorum-profundus",
+    "originEn": "anterior surface of the ulna and interosseous membrane",
+    "originZh": "尺骨前面和骨间膜",
+    "insertionEn": "bases of the distal phalanges of the four fingers",
+    "insertionZh": "四指远节指骨底"
+   },
+   {
+    "muscleId": "flexor-pollicis-longus",
+    "originEn": "anterior surface of the radius and interosseous membrane",
+    "originZh": "桡骨前面和骨间膜",
+    "insertionEn": "base of the distal phalanx of the thumb",
+    "insertionZh": "拇指远节指骨底"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Humero-ulnar head",
+    "zh": "肱尺头"
+   },
+   {
+    "en": "Radial head",
+    "zh": "桡头"
+   },
+   {
+    "en": "Four tendons pass through the carpal tunnel",
+    "zh": "四条肌腱穿过腕管"
+   },
+   {
+    "en": "Middle phalanges",
+    "zh": "中节指骨"
+   },
+   {
+    "en": "Ulna",
+    "zh": "尺骨"
+   },
+   {
+    "en": "Lumbricals arise from these tendons in the palm",
+    "zh": "蚓状肌在手掌内起自这些肌腱"
+   },
+   {
+    "en": "Distal phalanges",
+    "zh": "远节指骨"
+   },
+   {
+    "en": "Radius",
+    "zh": "桡骨"
+   },
+   {
+    "en": "Flexor pollicis longus tendon in the carpal tunnel",
+    "zh": "腕管内的拇长屈肌腱"
+   },
+   {
+    "en": "Distal phalanx of the thumb",
+    "zh": "拇指远节指骨"
+   }
+  ]
+ },
+ "06": {
+  "oi": [
+   {
+    "muscleId": "extensor-carpi-radialis-longus",
+    "originEn": "lateral supracondylar ridge of the humerus",
+    "originZh": "肱骨外侧髁上嵴",
+    "insertionEn": "base of the second metacarpal",
+    "insertionZh": "第 2 掌骨底"
+   },
+   {
+    "muscleId": "extensor-digiti-minimi",
+    "originEn": "lateral epicondyle (common extensor tendon)",
+    "originZh": "外上髁（伸肌总腱）",
+    "insertionEn": "extensor expansion of the little finger",
+    "insertionZh": "小指指背腱膜"
+   },
+   {
+    "muscleId": "extensor-carpi-radialis-brevis",
+    "originEn": "lateral epicondyle (common extensor tendon)",
+    "originZh": "外上髁（伸肌总腱）",
+    "insertionEn": "base of the third metacarpal",
+    "insertionZh": "第 3 掌骨底"
+   },
+   {
+    "muscleId": "extensor-carpi-ulnaris",
+    "originEn": "lateral epicondyle and posterior border of the ulna",
+    "originZh": "外上髁和尺骨后缘",
+    "insertionEn": "base of the fifth metacarpal",
+    "insertionZh": "第 5 掌骨底"
+   },
+   {
+    "muscleId": "extensor-digitorum",
+    "originEn": "lateral epicondyle (common extensor tendon)",
+    "originZh": "外上髁（伸肌总腱）",
+    "insertionEn": "extensor expansions of the four fingers",
+    "insertionZh": "四指的指背腱膜"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Lateral supracondylar ridge",
+    "zh": "外侧髁上嵴"
+   },
+   {
+    "en": "Radius",
+    "zh": "桡骨"
+   },
+   {
+    "en": "Dorsal tubercle of the radius",
+    "zh": "桡骨背结节"
+   },
+   {
+    "en": "Bases of the second and third metacarpals",
+    "zh": "第 2、3 掌骨底"
+   },
+   {
+    "en": "Lateral epicondyle (common extensor tendon)",
+    "zh": "外上髁（伸肌总腱）"
+   },
+   {
+    "en": "Ulna",
+    "zh": "尺骨"
+   },
+   {
+    "en": "Head of the ulna",
+    "zh": "尺骨头"
+   },
+   {
+    "en": "Base of the fifth metacarpal",
+    "zh": "第 5 掌骨底"
+   }
+  ]
+ },
+ "07": {
+  "oi": [
+   {
+    "muscleId": "abductor-pollicis-longus",
+    "originEn": "posterior radius, ulna and interosseous membrane",
+    "originZh": "桡骨、尺骨后面和骨间膜",
+    "insertionEn": "base of the first metacarpal",
+    "insertionZh": "第 1 掌骨底"
+   },
+   {
+    "muscleId": "extensor-pollicis-brevis",
+    "originEn": "posterior radius and interosseous membrane",
+    "originZh": "桡骨后面和骨间膜",
+    "insertionEn": "base of the proximal phalanx of the thumb",
+    "insertionZh": "拇指近节指骨底"
+   },
+   {
+    "muscleId": "extensor-pollicis-longus",
+    "originEn": "posterior ulna and interosseous membrane",
+    "originZh": "尺骨后面和骨间膜",
+    "insertionEn": "base of the distal phalanx of the thumb",
+    "insertionZh": "拇指远节指骨底"
+   },
+   {
+    "muscleId": "extensor-indicis",
+    "originEn": "posterior ulna and interosseous membrane",
+    "originZh": "尺骨后面和骨间膜",
+    "insertionEn": "extensor expansion of the index finger",
+    "insertionZh": "示指指背腱膜"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Radius",
+    "zh": "桡骨"
+   },
+   {
+    "en": "These three muscles emerge between the wrist and finger extensors",
+    "zh": "这三块肌从腕伸肌与指伸肌之间浅出"
+   },
+   {
+    "en": "Base of the first metacarpal",
+    "zh": "第 1 掌骨底"
+   },
+   {
+    "en": "Ulna",
+    "zh": "尺骨"
+   },
+   {
+    "en": "Interosseous membrane",
+    "zh": "骨间膜"
+   },
+   {
+    "en": "Dorsal tubercle: pulley of extensor pollicis longus",
+    "zh": "桡骨背结节：拇长伸肌腱的滑轮"
+   },
+   {
+    "en": "EPL tendon: ulnar border",
+    "zh": "拇长伸肌腱：尺侧界"
+   },
+   {
+    "en": "EPB and APL tendons:",
+    "zh": "拇短伸肌腱和拇长展肌腱："
+   },
+   {
+    "en": "radial border",
+    "zh": "桡侧界"
+   },
+   {
+    "en": "Scaphoid and trapezium: floor",
+    "zh": "手舟骨和大多角骨：底"
+   },
+   {
+    "en": "Radial styloid process",
+    "zh": "桡骨茎突"
+   },
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "Gold line: superficial branch of the radial nerve",
+    "zh": "金色线：桡神经浅支"
+   }
+  ]
+ },
+ "08": {
+  "oi": [
+   {
+    "muscleId": "abductor-pollicis-brevis",
+    "originEn": "flexor retinaculum, tubercles of the scaphoid and trapezium",
+    "originZh": "屈肌支持带、手舟骨结节和大多角骨结节",
+    "insertionEn": "radial side of the base of the proximal phalanx of the thumb",
+    "insertionZh": "拇指近节指骨底桡侧"
+   },
+   {
+    "muscleId": "flexor-pollicis-brevis",
+    "originEn": "flexor retinaculum and trapezium; deep head from trapezoid and capitate",
+    "originZh": "屈肌支持带和大多角骨；深头起自小多角骨和头状骨",
+    "insertionEn": "base of the proximal phalanx of the thumb",
+    "insertionZh": "拇指近节指骨底"
+   },
+   {
+    "muscleId": "opponens-pollicis",
+    "originEn": "tubercle of the trapezium and flexor retinaculum",
+    "originZh": "大多角骨结节和屈肌支持带",
+    "insertionEn": "radial border of the first metacarpal",
+    "insertionZh": "第 1 掌骨桡侧缘"
+   },
+   {
+    "muscleId": "adductor-pollicis",
+    "originEn": "third metacarpal; capitate and bases of metacarpals 2 and 3",
+    "originZh": "第 3 掌骨；头状骨和第 2、3 掌骨底",
+    "insertionEn": "ulnar side of the base of the proximal phalanx of the thumb",
+    "insertionZh": "拇指近节指骨底尺侧"
+   },
+   {
+    "muscleId": "abductor-digiti-minimi",
+    "originEn": "pisiform and tendon of flexor carpi ulnaris",
+    "originZh": "豌豆骨和尺侧腕屈肌腱",
+    "insertionEn": "ulnar side of the base of the proximal phalanx of the little finger",
+    "insertionZh": "小指近节指骨底尺侧"
+   },
+   {
+    "muscleId": "flexor-digiti-minimi-brevis",
+    "originEn": "hook of the hamate and flexor retinaculum",
+    "originZh": "钩骨钩和屈肌支持带",
+    "insertionEn": "base of the proximal phalanx of the little finger",
+    "insertionZh": "小指近节指骨底"
+   },
+   {
+    "muscleId": "opponens-digiti-minimi",
+    "originEn": "hook of the hamate and flexor retinaculum",
+    "originZh": "钩骨钩和屈肌支持带",
+    "insertionEn": "ulnar border of the fifth metacarpal",
+    "insertionZh": "第 5 掌骨尺侧缘"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Flexor retinaculum",
+    "zh": "屈肌支持带"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Transverse head",
+    "zh": "横头（起自第 3 掌骨）"
+   },
+   {
+    "en": "Oblique head",
+    "zh": "斜头（起自头状骨和掌骨底）"
+   }
+  ]
+ },
+ "09": {
+  "oi": [
+   {
+    "muscleId": "lumbricals",
+    "originEn": "tendons of flexor digitorum profundus in the palm",
+    "originZh": "手掌内的指深屈肌腱",
+    "insertionEn": "radial side of the extensor expansion of each finger",
+    "insertionZh": "各指指背腱膜的桡侧"
+   },
+   {
+    "muscleId": "palmar-interossei",
+    "originEn": "ulnar side of metacarpal 2; radial side of metacarpals 4 and 5",
+    "originZh": "第 2 掌骨尺侧；第 4、5 掌骨桡侧",
+    "insertionEn": "same side of the proximal phalanx and extensor expansion",
+    "insertionZh": "本指同侧的近节指骨底和指背腱膜"
+   },
+   {
+    "muscleId": "dorsal-interossei",
+    "originEn": "facing sides of two neighbouring metacarpals (two heads)",
+    "originZh": "相邻两块掌骨的相对面（两个头）",
+    "insertionEn": "proximal phalanx and extensor expansion of fingers 2, 3 and 4",
+    "insertionZh": "第 2、3、4 指的近节指骨底和指背腱膜"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Flexor digitorum profundus tendons",
+    "zh": "指深屈肌腱"
+   },
+   {
+    "en": "First and second: median nerve",
+    "zh": "第 1、2 蚓状肌：正中神经"
+   },
+   {
+    "en": "Third and fourth: ulnar nerve",
+    "zh": "第 3、4 蚓状肌：尺神经"
+   },
+   {
+    "en": "Axis of the hand: the middle finger",
+    "zh": "手的中轴：中指"
+   },
+   {
+    "en": "Arrows: adduction toward the middle finger",
+    "zh": "箭头：向中指内收"
+   },
+   {
+    "en": "First dorsal interosseous (largest)",
+    "zh": "第 1 骨间背侧肌（最大）"
+   },
+   {
+    "en": "Arrows: abduction away from the middle finger",
+    "zh": "箭头：离开中指外展"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Extensor digitorum tendon",
+    "zh": "指伸肌腱"
+   },
+   {
+    "en": "Sagittal band (holds the tendon over the knuckle)",
+    "zh": "矢状束（把肌腱固定在指节正中）"
+   },
+   {
+    "en": "Central slip to the middle phalanx",
+    "zh": "中央束，止于中节指骨底"
+   },
+   {
+    "en": "Lateral band",
+    "zh": "侧束"
+   },
+   {
+    "en": "Terminal tendon to the distal phalanx",
+    "zh": "终末腱，止于远节指骨底"
+   },
+   {
+    "en": "Interosseous (behind the ligament)",
+    "zh": "骨间肌（在韧带后方）"
+   },
+   {
+    "en": "Lumbrical (in front of the ligament)",
+    "zh": "蚓状肌（起自指深屈肌腱，在韧带前方）"
+   },
+   {
+    "en": "Deep transverse metacarpal ligament (cut end)",
+    "zh": "掌骨深横韧带（断面）"
+   },
+   {
+    "en": "Flexor digitorum superficialis: to the middle phalanx",
+    "zh": "指浅屈肌腱：止于中节指骨底"
+   },
+   {
+    "en": "Flexor digitorum profundus: to the distal phalanx",
+    "zh": "指深屈肌腱：止于远节指骨底"
+   },
+   {
+    "en": "A1 to A5: annular pulleys. A2 and A4 prevent bowstringing",
+    "zh": "A1～A5：环形滑车。A2 和 A4 防止肌腱弓弦样弹起"
+   },
+   {
+    "en": "C1 to C3: cruciate pulleys",
+    "zh": "C1～C3：交叉滑车"
+   },
+   {
+    "en": "Metacarpal",
+    "zh": "掌骨"
+   },
+   {
+    "en": "Proximal phalanx",
+    "zh": "近节指骨"
+   },
+   {
+    "en": "Middle phalanx",
+    "zh": "中节指骨"
+   },
+   {
+    "en": "Distal phalanx",
+    "zh": "远节指骨"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Pronator teres (two heads)",
+    "zh": "旋前圆肌（两个头）"
+   },
+   {
+    "en": "Pronator quadratus",
+    "zh": "旋前方肌"
+   },
+   {
+    "en": "Flexor retinaculum",
+    "zh": "屈肌支持带"
+   },
+   {
+    "en": "Flexor pollicis longus",
+    "zh": "拇长屈肌"
+   },
+   {
+    "en": "Thenar muscles",
+    "zh": "鱼际肌"
+   },
+   {
+    "en": "Dashed: palmar cutaneous branch (outside the tunnel)",
+    "zh": "虚线：掌皮支（在腕管外）"
+   },
+   {
+    "en": "Arm",
+    "zh": "上臂"
+   },
+   {
+    "en": "Elbow",
+    "zh": "肘部"
+   },
+   {
+    "en": "Forearm",
+    "zh": "前臂"
+   },
+   {
+    "en": "Anterior interosseous nerve",
+    "zh": "骨间前神经"
+   },
+   {
+    "en": "Palmar cutaneous branch",
+    "zh": "掌皮支"
+   },
+   {
+    "en": "Carpal tunnel",
+    "zh": "腕管"
+   },
+   {
+    "en": "Recurrent branch",
+    "zh": "返支"
+   },
+   {
+    "en": "Digital branches",
+    "zh": "指神经"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Medial epicondyle (the nerve passes behind it)",
+    "zh": "肱骨内上髁（神经从它后面经过）"
+   },
+   {
+    "en": "Flexor carpi ulnaris",
+    "zh": "尺侧腕屈肌"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Adductor pollicis",
+    "zh": "拇收肌"
+   },
+   {
+    "en": "Hook of the hamate",
+    "zh": "钩骨钩"
+   },
+   {
+    "en": "Dashed: palmar and dorsal skin branches",
+    "zh": "虚线：掌皮支和手背支"
+   },
+   {
+    "en": "Arm",
+    "zh": "上臂"
+   },
+   {
+    "en": "Elbow",
+    "zh": "肘部"
+   },
+   {
+    "en": "Forearm",
+    "zh": "前臂"
+   },
+   {
+    "en": "Two skin branches",
+    "zh": "两条皮支"
+   },
+   {
+    "en": "Ulnar canal",
+    "zh": "腕尺管"
+   },
+   {
+    "en": "Superficial branch",
+    "zh": "浅支"
+   },
+   {
+    "en": "Deep branch",
+    "zh": "深支"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Supinator",
+    "zh": "旋后肌"
+   },
+   {
+    "en": "Extensor carpi radialis longus",
+    "zh": "桡侧腕长伸肌"
+   },
+   {
+    "en": "Anatomical snuffbox",
+    "zh": "解剖学鼻烟窝"
+   },
+   {
+    "en": "Dashed: superficial branch (skin only)",
+    "zh": "虚线：浅支（只管皮肤）"
+   },
+   {
+    "en": "Lateral epicondyle",
+    "zh": "肱骨外上髁"
+   },
+   {
+    "en": "Posterior interosseous nerve",
+    "zh": "骨间后神经"
+   },
+   {
+    "en": "Arm",
+    "zh": "上臂"
+   },
+   {
+    "en": "Before it divides",
+    "zh": "分支之前"
+   },
+   {
+    "en": "Division",
+    "zh": "分叉"
+   },
+   {
+    "en": "Deep branch and posterior interosseous nerve",
+    "zh": "深支与骨间后神经"
+   },
+   {
+    "en": "Superficial branch",
+    "zh": "浅支"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Median nerve: radial three and a half digits",
+    "zh": "正中神经：桡侧三个半手指"
+   },
+   {
+    "en": "Paler area: palmar cutaneous branch of the median nerve",
+    "zh": "浅色区：正中神经掌皮支"
+   },
+   {
+    "en": "Ulnar nerve: ulnar one and a half digits",
+    "zh": "尺神经：尺侧一个半手指"
+   },
+   {
+    "en": "Radial nerve (superficial branch)",
+    "zh": "桡神经（浅支）"
+   },
+   {
+    "en": "Median nerve: nail beds and fingertips",
+    "zh": "正中神经：甲床和指尖"
+   },
+   {
+    "en": "Ulnar nerve (dorsal branch)",
+    "zh": "尺神经（手背支）"
+   },
+   {
+    "en": "C6: thumb",
+    "zh": "C6：拇指"
+   },
+   {
+    "en": "C7: index and middle fingers",
+    "zh": "C7：示指和中指"
+   },
+   {
+    "en": "C8: little finger",
+    "zh": "C8：小指"
+   }
+  ]
+ },
+ "15": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Extension (back of the hand)",
+    "zh": "伸（手背侧）"
+   },
+   {
+    "en": "Flexion (palm)",
+    "zh": "屈（手掌侧）"
+   },
+   {
+    "en": "Radial deviation",
+    "zh": "桡偏"
+   },
+   {
+    "en": "Ulnar deviation",
+    "zh": "尺偏"
+   },
+   {
+    "en": "Flexor carpi radialis",
+    "zh": "桡侧腕屈肌"
+   },
+   {
+    "en": "Flexor carpi ulnaris",
+    "zh": "尺侧腕屈肌"
+   },
+   {
+    "en": "Extensor carpi radialis longus",
+    "zh": "桡侧腕长伸肌"
+   },
+   {
+    "en": "Extensor carpi radialis brevis",
+    "zh": "桡侧腕短伸肌"
+   },
+   {
+    "en": "Extensor carpi ulnaris",
+    "zh": "尺侧腕伸肌"
+   },
+   {
+    "en": "Flexion",
+    "zh": "屈腕"
+   },
+   {
+    "en": "Extension",
+    "zh": "伸腕"
+   }
+  ]
+ },
+ "16": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Radiocarpal joint",
+    "zh": "桡腕关节"
+   },
+   {
+    "en": "Midcarpal joint",
+    "zh": "腕中关节"
+   },
+   {
+    "en": "Third metacarpal",
+    "zh": "第 3 掌骨"
+   },
+   {
+    "en": "Capitate (distal row)",
+    "zh": "头状骨（远侧列）"
+   },
+   {
+    "en": "Lunate",
+    "zh": "月骨"
+   },
+   {
+    "en": "Radius",
+    "zh": "桡骨"
+   },
+   {
+    "en": "Wrist extended: the flexor tendons tighten and the fingers close",
+    "zh": "伸腕：屈肌腱被拉紧，手指合拢"
+   },
+   {
+    "en": "Wrist flexed: the extensor tendons tighten and the fingers open",
+    "zh": "屈腕：伸肌腱被拉紧，手指张开"
+   }
+  ]
+ },
+ "17": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Ulnar nerve: claw of the ring and little fingers",
+    "zh": "尺神经：环指和小指呈爪形"
+   },
+   {
+    "en": "Lost: interossei and the third and fourth lumbricals",
+    "zh": "瘫痪：骨间肌和第 3、4 蚓状肌"
+   },
+   {
+    "en": "Median nerve at the elbow: hand of benediction",
+    "zh": "正中神经（肘部）：祝福手"
+   },
+   {
+    "en": "Lost: long flexors of the index and middle fingers, thenar muscles",
+    "zh": "瘫痪：示指和中指的屈指长肌、鱼际肌"
+   },
+   {
+    "en": "Radial nerve in the arm: wrist drop",
+    "zh": "桡神经（上臂）：垂腕"
+   },
+   {
+    "en": "Lost: every extensor of the wrist and digits",
+    "zh": "瘫痪：腕和手指的全部伸肌"
+   },
+   {
+    "en": "Mallet finger",
+    "zh": "锤状指"
+   },
+   {
+    "en": "Torn terminal tendon: the fingertip droops",
+    "zh": "终末腱撕裂：指尖下垂"
+   },
+   {
+    "en": "Boutonnière deformity",
+    "zh": "纽扣畸形"
+   },
+   {
+    "en": "Torn central slip: PIP flexed, DIP hyperextended",
+    "zh": "中央束撕裂：近侧指间关节屈，远侧指间关节过伸"
+   },
+   {
+    "en": "Swan neck deformity",
+    "zh": "鹅颈畸形"
+   },
+   {
+    "en": "PIP hyperextended, DIP flexed",
+    "zh": "近侧指间关节过伸，远侧指间关节屈"
+   },
+   {
+    "en": "Red cross: site of the tendon tear. MCP = knuckle joint; PIP, DIP = proximal and distal finger joints",
+    "zh": "红叉：肌腱撕裂处。MCP = 掌指关节；PIP、DIP = 近侧、远侧指间关节"
+   }
+  ]
+ },
+ "18": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "HT7 Shenmen",
+    "zh": "HT7 神门"
+   },
+   {
+    "en": "Palmaris longus",
+    "zh": "掌长肌腱"
+   },
+   {
+    "en": "PC6 Neiguan",
+    "zh": "PC6 内关"
+   },
+   {
+    "en": "Flexor carpi ulnaris",
+    "zh": "尺侧腕屈肌腱"
+   },
+   {
+    "en": "PC8 Laogong",
+    "zh": "PC8 劳宫"
+   },
+   {
+    "en": "LU9 Taiyuan",
+    "zh": "LU9 太渊"
+   },
+   {
+    "en": "PC7 Daling",
+    "zh": "PC7 大陵"
+   },
+   {
+    "en": "Flexor carpi radialis",
+    "zh": "桡侧腕屈肌腱"
+   },
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "LI4 Hegu",
+    "zh": "LI4 合谷"
+   },
+   {
+    "en": "LI5 Yangxi",
+    "zh": "LI5 阳溪"
+   },
+   {
+    "en": "Extensor pollicis longus",
+    "zh": "拇长伸肌腱"
+   },
+   {
+    "en": "Extensor pollicis brevis",
+    "zh": "拇短伸肌腱"
+   },
+   {
+    "en": "SI3 Houxi",
+    "zh": "SI3 后溪"
+   },
+   {
+    "en": "TE4 Yangchi",
+    "zh": "TE4 阳池"
+   },
+   {
+    "en": "TE5 Waiguan",
+    "zh": "TE5 外关"
+   },
+   {
+    "en": "Extensor digitorum",
+    "zh": "指伸肌腱"
+   }
+  ]
+ }
+}
