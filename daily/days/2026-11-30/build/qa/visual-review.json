@@ -1,0 +1,38 @@
+{
+ "reviewer": "claude",
+ "verdict": "pass",
+ "viewed": [
+  "top.png",
+  "chapter-new-acupoints-1.png",
+  "chapter-new-acupoints-2.png",
+  "chapter-new-acupoints-3.png",
+  "chapter-new-acupoints-4.png",
+  "chapter-new-acupoints-5.png",
+  "chapter-new-acupoints-6.png",
+  "chapter-consolidate-back-muscles-1.png",
+  "chapter-consolidate-back-muscles-2.png",
+  "chapter-consolidate-back-muscles-3.png",
+  "chapter-consolidate-back-muscles-4.png",
+  "chapter-consolidate-back-muscles-5.png",
+  "chapter-consolidate-back-muscles-6.png",
+  "chapter-consolidate-back-muscles-7.png",
+  "chapter-consolidate-back-muscles-8.png",
+  "mobile-top.png",
+  "figure-01.png",
+  "figure-02.png",
+  "figure-03.png",
+  "figure-04.png",
+  "figure-05.png",
+  "figure-06.png",
+  "figure-07.png"
+ ],
+ "notes": "Read all 23 screenshots after the review fixes. Top and mobile: title, plan and 10-question count right; English first throughout. Chapter 1: acu cards show GB/T and WHO or labelled translations; EX-B7 card now carries 3.5 vs 3.8 cun and the standards note in both languages; safety fields quote the 1988 textbook needling line as a record and say learning reference only, not clinically calibrated, not depth/direction/path. Figure 01: GV5, BL22 and BL51 dots now sit in the gap below the L1 spinous process on one level line; EX-B7 dots at the L4 lower border, 3.5 cun; labels readable, codes on the person's right, leaders end on kidney outline, quadratus lumborum and 12th rib; caption notes EX-B7 falls on the ilium in this model. Figure 02: four stacks match the layers text (GV5 supraspinous ligament with fascia attached on each side; EX-B7 latissimus with the posterior layer, then iliocostalis), two-line disclaimer, no overlap. Chapter 2: table, pitfall, course sentences plus the QL note, figures 03-07 (chapter figures, labels readable), 10 quiz items, 12 flashcards, sources and take-home all render; nothing cut off.",
+ "fixed": [
+  "Kidney leader moved off the 12th rib into the kidney outline",
+  "GV5/BL22/BL51 level moved below the L1 spinous process tip",
+  "Figure 02: GV5 fascia layer merged into the supraspinous ligament row; EX-B7 latissimus moved to the posterior-layer row; disclaimer now says not clinically calibrated and not depth, direction or path",
+  "Source note now says figures 03 to 07",
+  "Text fixes from the four-way review (Q9, Q10, QL table cell, EX-B7 location and safety, chapter references)"
+ ],
+ "page_sha": "ba8caf0f3794e2ac"
+}

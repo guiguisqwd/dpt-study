@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "out": "2026-11-30-第8周-腰部四穴与下背四肌",
+  "chapters": 2,
+  "figure_occurrences": 7,
+  "figures": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07"
+  ],
+  "model_links": [
+    "latissimus-dorsi",
+    "scapula"
+  ],
+  "html_bytes": 749625
+}

@@ -462,6 +462,102 @@
      "right": "linea-alba",
      "left": "linea-alba"
     }
+   },
+   {
+    "id": "external-intercostals",
+    "name": {
+     "en": "External intercostal muscles",
+     "zh": "肋间外肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "external-intercostal-muscles-external-intercostal-muscles-right",
+     "left": "external-intercostal-muscles-external-intercostal-muscles-left"
+    }
+   },
+   {
+    "id": "internal-intercostals",
+    "name": {
+     "en": "Internal intercostal muscles",
+     "zh": "肋间内肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "internal-intercostal-muscles-internal-intercostal-muscles-right",
+     "left": "internal-intercostal-muscles-internal-intercostal-muscles-left"
+    }
+   },
+   {
+    "id": "innermost-intercostals",
+    "name": {
+     "en": "Innermost intercostal muscles",
+     "zh": "肋间最内肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "innermost-intercostal-muscles-innermost-intercostal-muscles-right",
+     "left": "innermost-intercostal-muscles-innermost-intercostal-muscles-left"
+    }
+   },
+   {
+    "id": "transversus-thoracis",
+    "name": {
+     "en": "Transversus thoracis",
+     "zh": "胸横肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "transversus-thoracis-muscles-transversus-thoracis-muscle-right",
+     "left": "transversus-thoracis-muscles-transversus-thoracis-muscle-left"
+    }
+   },
+   {
+    "id": "diaphragm",
+    "name": {
+     "en": "Diaphragm",
+     "zh": "膈"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "diaphragm",
+     "left": "diaphragm"
+    }
+   },
+   {
+    "id": "pubococcygeus",
+    "name": {
+     "en": "Pubococcygeus",
+     "zh": "耻骨尾骨肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "pubococcygeus-muscles-pubococcygeus-muscle-right",
+     "left": "pubococcygeus-muscles-pubococcygeus-muscle-left"
+    }
+   },
+   {
+    "id": "iliococcygeus",
+    "name": {
+     "en": "Iliococcygeus",
+     "zh": "髂骨尾骨肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "iliococcygeus-muscles-iliococcygeus-muscle-right",
+     "left": "iliococcygeus-muscles-iliococcygeus-muscle-left"
+    }
+   },
+   {
+    "id": "coccygeus",
+    "name": {
+     "en": "Coccygeus",
+     "zh": "尾骨肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "coccygeus-muscles-coccygeus-muscle-right",
+     "left": "coccygeus-muscles-coccygeus-muscle-left"
+    }
    }
   ]
  },
@@ -986,7 +1082,7 @@
     "movement",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "external-intercostals"
   },
   {
    "id": "internal-intercostals",
@@ -1001,7 +1097,7 @@
     "movement",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "internal-intercostals"
   },
   {
    "id": "innermost-intercostals",
@@ -1015,7 +1111,7 @@
     "innervation",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "innermost-intercostals"
   },
   {
    "id": "transversus-thoracis",
@@ -1029,7 +1125,7 @@
     "innervation",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "transversus-thoracis"
   },
   {
    "id": "diaphragm",
@@ -1045,7 +1141,7 @@
     "clinical",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "diaphragm"
   },
   {
    "id": "rectus-abdominis",
@@ -1172,7 +1268,7 @@
     "anatomy",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "pubococcygeus"
   },
   {
    "id": "iliococcygeus",
@@ -1185,7 +1281,7 @@
     "anatomy",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "iliococcygeus"
   },
   {
    "id": "coccygeus",
@@ -1200,7 +1296,7 @@
     "clinical",
     "review"
    ],
-   "modelTermId": null
+   "modelTermId": "coccygeus"
   },
   {
    "id": "intercostal-nerves",

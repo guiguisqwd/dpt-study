@@ -1,0 +1,118 @@
+{
+  "_note": {
+    "en": "PROPOSED, not built. Elbow 3D add-on for the elbow chapter: five muscles that no model in the repository has. It needs gui's yes first (AN-43). The file is named atlas-addon.proposed.json so that the build and CI do not treat it as an active add-on; after approval rename it to atlas-addon.json, run site/build/atlas/build-addon.py elbow and correct the source object names against the exporter's report.",
+    "zh": "提议稿，尚未导出。肘与上臂一章的 3D 附加模型：仓库里任何模型都没有的 5 块肌肉。要先经 gui 同意（AN-43）。文件名用 atlas-addon.proposed.json，构建和 CI 不会把它当成已启用的附加模型；同意后改名为 atlas-addon.json，运行 site/build/atlas/build-addon.py elbow，并按导出报告核对源网格名。"
+  },
+  "output": {
+    "glb": "public/models/z-anatomy-1.4.0-elbow-addon.glb",
+    "metadata": "public/models/elbow-addon.metadata.json",
+    "provenance": "public/models/elbow-addon.provenance.json"
+  },
+  "batch": {
+    "description": "Anconeus, brachioradialis, pronator teres, supinator and pronator quadratus, missing from the bundled z-anatomy-1.4.0 demo model and from the shoulder add-on.",
+    "groups": [
+      {
+        "id": "anconeus-muscles",
+        "name": "Anconeus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Anconeus muscle.l",
+          "Anconeus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.72,
+            0.53,
+            0.17,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "brachioradialis-muscles",
+        "name": "Brachioradialis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Brachioradialis muscle.l",
+          "Brachioradialis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.31,
+            0.5,
+            0.71,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "pronator-teres-muscles",
+        "name": "Pronator Teres",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Superficial head of pronator teres.l",
+          "Superficial head of pronator teres.r",
+          "Deep head of pronator teres.l",
+          "Deep head of pronator teres.r"
+        ],
+        "material": {
+          "color": [
+            0.63,
+            0.32,
+            0.48,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "supinator-muscles",
+        "name": "Supinator",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Supinator.l",
+          "Supinator.r"
+        ],
+        "material": {
+          "color": [
+            0.54,
+            0.43,
+            0.23,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "pronator-quadratus-muscles",
+        "name": "Pronator Quadratus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Pronator quadratus.l",
+          "Pronator quadratus.r"
+        ],
+        "material": {
+          "color": [
+            0.82,
+            0.4,
+            0.36,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      }
+    ]
+  }
+}
