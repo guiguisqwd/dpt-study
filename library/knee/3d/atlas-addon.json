@@ -1,0 +1,740 @@
+{
+  "_note": {
+    "en": "Knee 3D add-on for the knee chapter: the 12 muscles of the chapter plus the iliotibial tract, cruciate and collateral ligaments and menisci, exported from the pinned Z-Anatomy source. Group ids carry the knee- prefix so that structure ids do not collide with the hip add-on.",
+    "zh": "膝部一章的 3D 附加模型：本章 12 块肌肉，加上髂胫束、交叉韧带、侧副韧带和半月板，从固定版本的 Z-Anatomy 源文件导出。组 id 都带 knee- 前缀，结构 ID 不会和髋部附加模型重复。"
+  },
+  "output": {
+    "glb": "public/models/z-anatomy-1.4.0-knee-addon.glb",
+    "metadata": "public/models/knee-addon.metadata.json",
+    "provenance": "public/models/knee-addon.provenance.json"
+  },
+  "batch": {
+    "description": "Thigh and knee muscles, iliotibial tract, knee ligaments and menisci for the knee chapter; missing from the bundled z-anatomy-1.4.0 demo model (six of the muscles exist only in the hip chapter add-on, which other chapters do not load).",
+    "groups": [
+      {
+        "id": "knee-rectus-femoris-muscles",
+        "name": "Rectus Femoris",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Rectus femoris muscle.l",
+          "Rectus femoris muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-vastus-lateralis-muscles",
+        "name": "Vastus Lateralis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Vastus lateralis muscle.l",
+          "Vastus lateralis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-vastus-medialis-muscles",
+        "name": "Vastus Medialis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Vastus medialis muscle.l",
+          "Vastus medialis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-vastus-intermedius-muscles",
+        "name": "Vastus Intermedius",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Vastus intermedius muscle.l",
+          "Vastus intermedius muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-biceps-femoris-muscles",
+        "name": "Biceps Femoris",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Long head of biceps femoris.l",
+          "Long head of biceps femoris.r",
+          "Short head of biceps femoris.l",
+          "Short head of biceps femoris.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-semitendinosus-muscles",
+        "name": "Semitendinosus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Semitendinosus muscle.l",
+          "Semitendinosus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-semimembranosus-muscles",
+        "name": "Semimembranosus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Semimembranosus muscle.l",
+          "Semimembranosus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-sartorius-muscles",
+        "name": "Sartorius",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Sartorius muscle.l",
+          "Sartorius muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-gracilis-muscles",
+        "name": "Gracilis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Gracilis muscle.l",
+          "Gracilis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-popliteus-muscles",
+        "name": "Popliteus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Popliteus muscle.l",
+          "Popliteus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-gastrocnemius-muscles",
+        "name": "Gastrocnemius",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Medial head of gastrocnemius.l",
+          "Medial head of gastrocnemius.r",
+          "Lateral head of gastrocnemius.l",
+          "Lateral head of gastrocnemius.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-plantaris-muscles",
+        "name": "Plantaris",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Plantaris muscle.l",
+          "Plantaris muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-iliotibial-tracts",
+        "name": "Iliotibial Tract",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Iliotibial tract.l",
+          "Iliotibial tract.r"
+        ],
+        "material": {
+          "color": [
+            0.8,
+            0.8,
+            0.74,
+            1.0
+          ],
+          "roughness": 0.5
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-cruciate-ligaments",
+        "name": "Cruciate Ligaments",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Anterior cruciate ligament.l",
+          "Anterior cruciate ligament.r",
+          "Posterior cruciate ligament.l",
+          "Posterior cruciate ligament.r"
+        ],
+        "material": {
+          "color": [
+            0.8,
+            0.8,
+            0.74,
+            1.0
+          ],
+          "roughness": 0.5
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-collateral-ligaments",
+        "name": "Collateral Ligaments",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Superficial part of tibial collateral ligament.l",
+          "Superficial part of tibial collateral ligament.r",
+          "Deep part of tibial collateral ligament.l",
+          "Deep part of tibial collateral ligament.r",
+          "Fibular collateral ligament.l",
+          "Fibular collateral ligament.r"
+        ],
+        "material": {
+          "color": [
+            0.8,
+            0.8,
+            0.74,
+            1.0
+          ],
+          "roughness": 0.5
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "knee-menisci",
+        "name": "Menisci",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Medial meniscus.l",
+          "Medial meniscus.r",
+          "Lateral meniscus.l",
+          "Lateral meniscus.r"
+        ],
+        "material": {
+          "color": [
+            0.8,
+            0.8,
+            0.74,
+            1.0
+          ],
+          "roughness": 0.5
+        },
+        "decimate": 0.7
+      }
+    ]
+  },
+  "checks": [
+    {
+      "structure": "knee-rectus-femoris-muscles-rectus-femoris-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the anterior inferior iliac spine",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-rectus-femoris-muscles-rectus-femoris-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Patella{side}",
+      "why": "ends at the base of the patella",
+      "tolerance": 0.02
+    },
+    {
+      "structure": "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Hip bone{side}",
+      "why": "arises from the femur, not the pelvis"
+    },
+    {
+      "structure": "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "lies on the femoral shaft",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Patella{side}",
+      "why": "ends at the patella through the quadriceps tendon",
+      "tolerance": 0.03
+    },
+    {
+      "structure": "knee-vastus-medialis-muscles-vastus-medialis-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Hip bone{side}",
+      "why": "arises from the femur, not the pelvis"
+    },
+    {
+      "structure": "knee-vastus-medialis-muscles-vastus-medialis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "lies on the femoral shaft",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-vastus-medialis-muscles-vastus-medialis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Patella{side}",
+      "why": "ends at the patella through the quadriceps tendon",
+      "tolerance": 0.03
+    },
+    {
+      "structure": "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Hip bone{side}",
+      "why": "arises from the femur, not the pelvis"
+    },
+    {
+      "structure": "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "lies on the femoral shaft",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Patella{side}",
+      "why": "ends at the patella through the quadriceps tendon",
+      "tolerance": 0.03
+    },
+    {
+      "structure": "knee-biceps-femoris-muscles-long-head-of-biceps-femoris-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the ischial tuberosity",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-biceps-femoris-muscles-long-head-of-biceps-femoris-{side}",
+      "rule": "overlaps",
+      "bone": "Fibula{side}",
+      "why": "inserts on the head of the fibula",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-biceps-femoris-muscles-short-head-of-biceps-femoris-{side}",
+      "rule": "topBelow",
+      "bone": "Hip bone{side}",
+      "why": "arises from the linea aspera, below the pelvis"
+    },
+    {
+      "structure": "knee-biceps-femoris-muscles-short-head-of-biceps-femoris-{side}",
+      "rule": "overlaps",
+      "bone": "Fibula{side}",
+      "why": "inserts on the head of the fibula",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-semitendinosus-muscles-semitendinosus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the ischial tuberosity",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-semitendinosus-muscles-semitendinosus-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Femur{side}",
+      "why": "crosses the knee to the tibia"
+    },
+    {
+      "structure": "knee-semitendinosus-muscles-semitendinosus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "inserts on the proximal tibia",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-semimembranosus-muscles-semimembranosus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the ischial tuberosity",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-semimembranosus-muscles-semimembranosus-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Femur{side}",
+      "why": "crosses the knee to the tibia"
+    },
+    {
+      "structure": "knee-semimembranosus-muscles-semimembranosus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "inserts on the proximal tibia",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-sartorius-muscles-sartorius-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the anterior superior iliac spine",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-sartorius-muscles-sartorius-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Femur{side}",
+      "why": "crosses the knee to the tibia"
+    },
+    {
+      "structure": "knee-sartorius-muscles-sartorius-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "inserts on the proximal tibia",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-gracilis-muscles-gracilis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Hip bone{side}",
+      "why": "arises from the pubis",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-gracilis-muscles-gracilis-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Femur{side}",
+      "why": "crosses the knee to the tibia"
+    },
+    {
+      "structure": "knee-gracilis-muscles-gracilis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "inserts on the proximal tibia",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-popliteus-muscles-popliteus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "arises from the lateral femoral condyle",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-popliteus-muscles-popliteus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "inserts on the back of the proximal tibia",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-popliteus-muscles-popliteus-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Tibia{side}",
+      "why": "stays at the proximal tibia"
+    },
+    {
+      "structure": "knee-gastrocnemius-muscles-medial-head-of-gastrocnemius-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "arises from the back of a femoral condyle",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-gastrocnemius-muscles-medial-head-of-gastrocnemius-{side}",
+      "rule": "bottomBelow",
+      "bone": "Femur{side}",
+      "why": "runs down the calf"
+    },
+    {
+      "structure": "knee-gastrocnemius-muscles-lateral-head-of-gastrocnemius-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "arises from the back of a femoral condyle",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-gastrocnemius-muscles-lateral-head-of-gastrocnemius-{side}",
+      "rule": "bottomBelow",
+      "bone": "Femur{side}",
+      "why": "runs down the calf"
+    },
+    {
+      "structure": "knee-plantaris-muscles-plantaris-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "arises from the lateral supracondylar line",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-plantaris-muscles-plantaris-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Femur{side}",
+      "why": "long tendon runs down the calf"
+    },
+    {
+      "structure": "knee-iliotibial-tracts-iliotibial-tract-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "ends on Gerdy's tubercle",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-iliotibial-tracts-iliotibial-tract-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "runs along the lateral thigh",
+      "tolerance": 0.01
+    },
+    {
+      "structure": "knee-cruciate-ligaments-anterior-cruciate-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "attaches in the intercondylar fossa",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-cruciate-ligaments-anterior-cruciate-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "attaches to the intercondylar area",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-cruciate-ligaments-posterior-cruciate-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "attaches in the intercondylar fossa",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-cruciate-ligaments-posterior-cruciate-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "attaches to the intercondylar area",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-collateral-ligaments-superficial-part-of-tibial-collateral-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "from the medial epicondyle",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-collateral-ligaments-superficial-part-of-tibial-collateral-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "to the medial tibia",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-collateral-ligaments-deep-part-of-tibial-collateral-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "from the medial epicondyle",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-collateral-ligaments-deep-part-of-tibial-collateral-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "to the medial tibia",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-collateral-ligaments-fibular-collateral-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "from the lateral epicondyle",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-collateral-ligaments-fibular-collateral-ligament-{side}",
+      "rule": "overlaps",
+      "bone": "Fibula{side}",
+      "why": "to the head of the fibula",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-menisci-medial-meniscus-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "sits on the tibial plateau",
+      "tolerance": 0.003
+    },
+    {
+      "structure": "knee-menisci-medial-meniscus-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "lies under a femoral condyle",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-menisci-medial-meniscus-{side}",
+      "rule": "bottomAbove",
+      "bone": "Tibia{side}",
+      "why": "stays at the plateau"
+    },
+    {
+      "structure": "knee-menisci-lateral-meniscus-{side}",
+      "rule": "overlaps",
+      "bone": "Tibia{side}",
+      "why": "sits on the tibial plateau",
+      "tolerance": 0.003
+    },
+    {
+      "structure": "knee-menisci-lateral-meniscus-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "lies under a femoral condyle",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "knee-menisci-lateral-meniscus-{side}",
+      "rule": "bottomAbove",
+      "bone": "Tibia{side}",
+      "why": "stays at the plateau"
+    }
+  ],
+  "mappingNotes": [
+    {
+      "structure": "knee-biceps-femoris-muscles",
+      "showAs": "Biceps femoris (long head, short head)",
+      "zAnatomyName": "Long head of biceps femoris / Short head of biceps femoris",
+      "why": "Two meshes in one group; the chapter teaches one muscle with two heads."
+    },
+    {
+      "structure": "knee-gastrocnemius-muscles",
+      "showAs": "Gastrocnemius (medial head, lateral head)",
+      "zAnatomyName": "Medial head of gastrocnemius / Lateral head of gastrocnemius",
+      "why": "Two meshes in one group; the chapter teaches one muscle with two heads."
+    },
+    {
+      "structure": "knee-collateral-ligaments",
+      "showAs": "Tibial collateral ligament (superficial and deep parts); fibular collateral ligament",
+      "zAnatomyName": "Superficial part of tibial collateral ligament / Deep part of tibial collateral ligament / Fibular collateral ligament",
+      "why": "Z-Anatomy splits the tibial collateral ligament into two meshes."
+    },
+    {
+      "structure": "knee-*-muscles (rectus femoris, sartorius, gracilis, biceps femoris, semitendinosus, semimembranosus)",
+      "showAs": "same muscles as the hip add-on",
+      "zAnatomyName": "same source meshes",
+      "why": "An add-on is loaded only by its own chapter, so these six are exported again under knee- ids for the knee chapter."
+    }
+  ]
+}

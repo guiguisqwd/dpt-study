@@ -13,7 +13,7 @@
     "en": "Knee and thigh",
     "zh": "膝与大腿"
   },
-  "status": "draft",
+  "status": "published",
   "adapter": "standard",
   "viewer": {
     "enabled": true,
@@ -67,6 +67,258 @@
           "right": "appendicular-skeleton-fibula-right",
           "left": "appendicular-skeleton-fibula-left"
         }
+      },
+      {
+        "id": "rectus-femoris",
+        "name": {
+          "en": "Rectus femoris",
+          "zh": "股直肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-rectus-femoris-muscles-rectus-femoris-muscle-right",
+          "left": "knee-rectus-femoris-muscles-rectus-femoris-muscle-left"
+        }
+      },
+      {
+        "id": "vastus-lateralis",
+        "name": {
+          "en": "Vastus lateralis",
+          "zh": "股外侧肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-right",
+          "left": "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-left"
+        }
+      },
+      {
+        "id": "vastus-medialis",
+        "name": {
+          "en": "Vastus medialis",
+          "zh": "股内侧肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-vastus-medialis-muscles-vastus-medialis-muscle-right",
+          "left": "knee-vastus-medialis-muscles-vastus-medialis-muscle-left"
+        }
+      },
+      {
+        "id": "vastus-intermedius",
+        "name": {
+          "en": "Vastus intermedius",
+          "zh": "股中间肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-right",
+          "left": "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-left"
+        }
+      },
+      {
+        "id": "semitendinosus",
+        "name": {
+          "en": "Semitendinosus",
+          "zh": "半腱肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-semitendinosus-muscles-semitendinosus-muscle-right",
+          "left": "knee-semitendinosus-muscles-semitendinosus-muscle-left"
+        }
+      },
+      {
+        "id": "semimembranosus",
+        "name": {
+          "en": "Semimembranosus",
+          "zh": "半膜肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-semimembranosus-muscles-semimembranosus-muscle-right",
+          "left": "knee-semimembranosus-muscles-semimembranosus-muscle-left"
+        }
+      },
+      {
+        "id": "sartorius",
+        "name": {
+          "en": "Sartorius",
+          "zh": "缝匠肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-sartorius-muscles-sartorius-muscle-right",
+          "left": "knee-sartorius-muscles-sartorius-muscle-left"
+        }
+      },
+      {
+        "id": "gracilis",
+        "name": {
+          "en": "Gracilis",
+          "zh": "股薄肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-gracilis-muscles-gracilis-muscle-right",
+          "left": "knee-gracilis-muscles-gracilis-muscle-left"
+        }
+      },
+      {
+        "id": "popliteus",
+        "name": {
+          "en": "Popliteus",
+          "zh": "腘肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-popliteus-muscles-popliteus-muscle-right",
+          "left": "knee-popliteus-muscles-popliteus-muscle-left"
+        }
+      },
+      {
+        "id": "plantaris",
+        "name": {
+          "en": "Plantaris",
+          "zh": "跖肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-plantaris-muscles-plantaris-muscle-right",
+          "left": "knee-plantaris-muscles-plantaris-muscle-left"
+        }
+      },
+      {
+        "id": "biceps-femoris-long-head",
+        "name": {
+          "en": "Long head of biceps femoris",
+          "zh": "股二头肌长头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-biceps-femoris-muscles-long-head-of-biceps-femoris-right",
+          "left": "knee-biceps-femoris-muscles-long-head-of-biceps-femoris-left"
+        }
+      },
+      {
+        "id": "biceps-femoris-short-head",
+        "name": {
+          "en": "Short head of biceps femoris",
+          "zh": "股二头肌短头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-biceps-femoris-muscles-short-head-of-biceps-femoris-right",
+          "left": "knee-biceps-femoris-muscles-short-head-of-biceps-femoris-left"
+        }
+      },
+      {
+        "id": "gastrocnemius-medial-head",
+        "name": {
+          "en": "Medial head of gastrocnemius",
+          "zh": "腓肠肌内侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-gastrocnemius-muscles-medial-head-of-gastrocnemius-right",
+          "left": "knee-gastrocnemius-muscles-medial-head-of-gastrocnemius-left"
+        }
+      },
+      {
+        "id": "gastrocnemius-lateral-head",
+        "name": {
+          "en": "Lateral head of gastrocnemius",
+          "zh": "腓肠肌外侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-gastrocnemius-muscles-lateral-head-of-gastrocnemius-right",
+          "left": "knee-gastrocnemius-muscles-lateral-head-of-gastrocnemius-left"
+        }
+      },
+      {
+        "id": "iliotibial-tract",
+        "name": {
+          "en": "Iliotibial tract",
+          "zh": "髂胫束"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-iliotibial-tracts-iliotibial-tract-right",
+          "left": "knee-iliotibial-tracts-iliotibial-tract-left"
+        }
+      },
+      {
+        "id": "anterior-cruciate-ligament",
+        "name": {
+          "en": "Anterior cruciate ligament",
+          "zh": "前交叉韧带"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-cruciate-ligaments-anterior-cruciate-ligament-right",
+          "left": "knee-cruciate-ligaments-anterior-cruciate-ligament-left"
+        }
+      },
+      {
+        "id": "posterior-cruciate-ligament",
+        "name": {
+          "en": "Posterior cruciate ligament",
+          "zh": "后交叉韧带"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-cruciate-ligaments-posterior-cruciate-ligament-right",
+          "left": "knee-cruciate-ligaments-posterior-cruciate-ligament-left"
+        }
+      },
+      {
+        "id": "tibial-collateral-ligament-superficial",
+        "name": {
+          "en": "Superficial part of tibial collateral ligament",
+          "zh": "胫侧副韧带浅部"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-collateral-ligaments-superficial-part-of-tibial-collateral-ligament-right",
+          "left": "knee-collateral-ligaments-superficial-part-of-tibial-collateral-ligament-left"
+        }
+      },
+      {
+        "id": "fibular-collateral-ligament",
+        "name": {
+          "en": "Fibular collateral ligament",
+          "zh": "腓侧副韧带"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-collateral-ligaments-fibular-collateral-ligament-right",
+          "left": "knee-collateral-ligaments-fibular-collateral-ligament-left"
+        }
+      },
+      {
+        "id": "medial-meniscus",
+        "name": {
+          "en": "Medial meniscus",
+          "zh": "内侧半月板"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-menisci-medial-meniscus-right",
+          "left": "knee-menisci-medial-meniscus-left"
+        }
+      },
+      {
+        "id": "lateral-meniscus",
+        "name": {
+          "en": "Lateral meniscus",
+          "zh": "外侧半月板"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "knee-menisci-lateral-meniscus-right",
+          "left": "knee-menisci-lateral-meniscus-left"
+        }
       }
     ]
   },
@@ -85,7 +337,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "rectus-femoris"
     },
     {
       "id": "vastus-lateralis",
@@ -101,7 +353,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "vastus-lateralis"
     },
     {
       "id": "vastus-medialis",
@@ -117,7 +369,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "vastus-medialis"
     },
     {
       "id": "vastus-intermedius",
@@ -133,7 +385,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "vastus-intermedius"
     },
     {
       "id": "biceps-femoris",
@@ -165,7 +417,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "semitendinosus"
     },
     {
       "id": "semimembranosus",
@@ -181,7 +433,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "semimembranosus"
     },
     {
       "id": "sartorius",
@@ -197,7 +449,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "sartorius"
     },
     {
       "id": "gracilis",
@@ -213,7 +465,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "gracilis"
     },
     {
       "id": "popliteus",
@@ -229,7 +481,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "popliteus"
     },
     {
       "id": "gastrocnemius",
@@ -260,7 +512,7 @@
         "movement",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "plantaris"
     },
     {
       "id": "femur",
@@ -603,7 +855,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "anterior-cruciate-ligament"
     },
     {
       "id": "posterior-cruciate-ligament",
@@ -618,7 +870,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "posterior-cruciate-ligament"
     },
     {
       "id": "tibial-collateral-ligament",
@@ -633,7 +885,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "tibial-collateral-ligament-superficial"
     },
     {
       "id": "fibular-collateral-ligament",
@@ -648,7 +900,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "fibular-collateral-ligament"
     },
     {
       "id": "medial-meniscus",
@@ -662,7 +914,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "medial-meniscus"
     },
     {
       "id": "lateral-meniscus",
@@ -676,7 +928,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "lateral-meniscus"
     },
     {
       "id": "patellar-ligament",
@@ -732,7 +984,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "iliotibial-tract"
     },
     {
       "id": "pes-anserinus",

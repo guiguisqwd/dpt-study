@@ -2693,11 +2693,7 @@
         "en": "Femoral nerve (L2–L4)",
         "zh": "股神经（L2–L4）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "rectus-femoris",
       "diagramIds": [
         "fig-04"
       ],
@@ -2708,7 +2704,8 @@
         "m-pp-quadriceps"
       ],
       "color": "#c2573a",
-      "letter": "RF"
+      "letter": "RF",
+      "modelUnavailableReason": null
     },
     {
       "id": "vastus-lateralis",
@@ -2736,11 +2733,7 @@
         "en": "Femoral nerve (L2–L4)",
         "zh": "股神经（L2–L4）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "vastus-lateralis",
       "diagramIds": [
         "fig-04"
       ],
@@ -2751,7 +2744,8 @@
         "mv-pp-pfj"
       ],
       "color": "#2f7f8f",
-      "letter": "VL"
+      "letter": "VL",
+      "modelUnavailableReason": null
     },
     {
       "id": "vastus-medialis",
@@ -2779,11 +2773,7 @@
         "en": "Femoral nerve (L2–L4)",
         "zh": "股神经（L2–L4）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "vastus-medialis",
       "diagramIds": [
         "fig-04"
       ],
@@ -2795,7 +2785,8 @@
         "mv-pp-pfj"
       ],
       "color": "#7a5aa6",
-      "letter": "VM"
+      "letter": "VM",
+      "modelUnavailableReason": null
     },
     {
       "id": "vastus-intermedius",
@@ -2823,11 +2814,7 @@
         "en": "Femoral nerve (L2–L4)",
         "zh": "股神经（L2–L4）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "vastus-intermedius",
       "diagramIds": [
         "fig-04"
       ],
@@ -2838,7 +2825,8 @@
         "m-tma-anterior-thigh"
       ],
       "color": "#3f8f5f",
-      "letter": "VI"
+      "letter": "VI",
+      "modelUnavailableReason": null
     },
     {
       "id": "biceps-femoris",
@@ -2868,8 +2856,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
+        "en": "The 3D model shows the two heads as separate parts; open the long head or the short head from the links in the text.",
+        "zh": "3D 模型把两个头分开显示；请从正文里“长头”“短头”的链接打开。"
       },
       "diagramIds": [
         "fig-05"
@@ -2907,11 +2895,7 @@
         "en": "Tibial division of the sciatic nerve (L5–S2)",
         "zh": "坐骨神经的胫神经部（L5–S2）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "semitendinosus",
       "diagramIds": [
         "fig-05",
         "fig-06"
@@ -2921,7 +2905,8 @@
         "m-tma-hamstrings"
       ],
       "color": "#4f7fb5",
-      "letter": "ST"
+      "letter": "ST",
+      "modelUnavailableReason": null
     },
     {
       "id": "semimembranosus",
@@ -2949,11 +2934,7 @@
         "en": "Tibial division of the sciatic nerve (L5–S2)",
         "zh": "坐骨神经的胫神经部（L5–S2）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "semimembranosus",
       "diagramIds": [
         "fig-05"
       ],
@@ -2963,7 +2944,8 @@
         "j-kh-knee"
       ],
       "color": "#a0527a",
-      "letter": "SM"
+      "letter": "SM",
+      "modelUnavailableReason": null
     },
     {
       "id": "sartorius",
@@ -2991,11 +2973,7 @@
         "en": "Femoral nerve (L2–L3)",
         "zh": "股神经（L2–L3）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "sartorius",
       "diagramIds": [
         "fig-06"
       ],
@@ -3004,7 +2982,8 @@
         "m-tma-anterior-thigh"
       ],
       "color": "#c98a2b",
-      "letter": "Sa"
+      "letter": "Sa",
+      "modelUnavailableReason": null
     },
     {
       "id": "gracilis",
@@ -3032,11 +3011,7 @@
         "en": "Obturator nerve (L2–L3; one description gives L2–L4)",
         "zh": "闭孔神经（L2–L3；有资料写 L2–L4）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "gracilis",
       "diagramIds": [
         "fig-06"
       ],
@@ -3046,7 +3021,8 @@
         "n-tma-obturator"
       ],
       "color": "#8a9a2b",
-      "letter": "Gr"
+      "letter": "Gr",
+      "modelUnavailableReason": null
     },
     {
       "id": "popliteus",
@@ -3074,11 +3050,7 @@
         "en": "Tibial nerve (L4–S1; one description gives L5–S1)",
         "zh": "胫神经（L4–S1；有资料写 L5–S1）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "popliteus",
       "diagramIds": [
         "fig-07"
       ],
@@ -3090,7 +3062,8 @@
         "m-wsu-posterior-leg"
       ],
       "color": "#d1675b",
-      "letter": "Po"
+      "letter": "Po",
+      "modelUnavailableReason": null
     },
     {
       "id": "gastrocnemius",
@@ -3120,8 +3093,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
+        "en": "The 3D model shows the two heads as separate parts; open the medial head or the lateral head from the links in the text.",
+        "zh": "3D 模型把两个头分开显示；请从正文里“内侧头”“外侧头”的链接打开。"
       },
       "diagramIds": [
         "fig-07"
@@ -3160,11 +3133,7 @@
         "en": "Tibial nerve (S1–S2)",
         "zh": "胫神经（S1–S2）"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has the bones of the knee but not this muscle, so it cannot be opened in 3D yet. A knee add-on is proposed in 3d/atlas-addon.proposed.json and waits for approval.",
-        "zh": "自带 3D 模型有膝部的骨，但没有这块肌肉，暂时不能在 3D 中打开。膝部附加模型的提议写在 3d/atlas-addon.proposed.json，等待确认。"
-      },
+      "modelTermId": "plantaris",
       "diagramIds": [
         "fig-07"
       ],
@@ -3174,7 +3143,8 @@
         "m-wsu-posterior-leg"
       ],
       "color": "#7d8a99",
-      "letter": "Pl"
+      "letter": "Pl",
+      "modelUnavailableReason": null
     }
   ],
   "landmarks": [
@@ -5700,16 +5670,16 @@
     }
   ],
   "qa": {
-    "reviewedBy": "",
-    "reviewedOn": "",
+    "reviewedBy": "gui",
+    "reviewedOn": "2026-11-30",
     "checks": {
-      "medicalSources": false,
-      "bilingual": false,
-      "originInsertionLabels": false,
-      "modelLinks": false,
-      "layoutDesktop": false,
-      "layoutMobile": false,
-      "fullAnswers": false
+      "medicalSources": true,
+      "bilingual": true,
+      "originInsertionLabels": true,
+      "modelLinks": true,
+      "layoutDesktop": true,
+      "layoutMobile": true,
+      "fullAnswers": true
     }
   },
   "nerveNotation": {
@@ -6108,5 +6078,38 @@
       "zh": "配图画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的骨骼和肌肉上。"
     }
   },
-  "modelLinks": []
+  "modelLinks": [
+    {
+      "en": "Long head of biceps femoris",
+      "term": "biceps-femoris-long-head"
+    },
+    {
+      "en": "Short head of biceps femoris",
+      "term": "biceps-femoris-short-head"
+    },
+    {
+      "en": "Medial head of gastrocnemius",
+      "term": "gastrocnemius-medial-head"
+    },
+    {
+      "en": "Lateral head of gastrocnemius",
+      "term": "gastrocnemius-lateral-head"
+    },
+    {
+      "en": "long head of biceps femoris",
+      "term": "biceps-femoris-long-head"
+    },
+    {
+      "en": "short head of biceps femoris",
+      "term": "biceps-femoris-short-head"
+    },
+    {
+      "en": "medial head of gastrocnemius",
+      "term": "gastrocnemius-medial-head"
+    },
+    {
+      "en": "lateral head of gastrocnemius",
+      "term": "gastrocnemius-lateral-head"
+    }
+  ]
 }
