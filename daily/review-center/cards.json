@@ -1170,5 +1170,277 @@
    ]
   ],
   "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "acu-悬枢",
+  "type": "acu",
+  "learned": "2026-11-30",
+  "title": "悬枢",
+  "sub": "督脉",
+  "meridian": "督脉",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "定位",
+    "在腰部，第1腰椎棘突下凹陷中，后正中线上（GB/T 12346-2021）"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织 → 棘上韧带（两侧有胸腰筋膜后层附着；教材：在腰背筋膜、棘上韧带及棘间韧带中）→ 棘间韧带（第 1、2 腰椎棘突之间）→ 黄韧带 → 椎管（硬膜外隙、硬脊膜；脊髓圆锥或马尾）。教材：腰神经后支内侧支，腰动脉后支，棘间皮下静脉丛"
+   ],
+   [
+    "安全提示",
+    "韧带深面就是椎管。脊髓末端（脊髓圆锥）的平面因人而异，各资料写在第 1 腰椎、第 1/2 腰椎间盘到第 2 腰椎之间，所以这里正对脊髓末端或马尾起始部附近。1988 年版函授教材《针灸学》刺灸一栏记载“直刺 0.5～1 寸，可灸”，只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "正中线上没有肌腹，下面是棘上韧带和棘间韧带；两侧棘突旁沟内是多裂肌"
+   ],
+   [
+    "怎么找",
+    "先定第 12 胸椎棘突（GB/T 12346-2021：直立、两手下垂时，后正中线上两肩胛骨下角连线与两髂嵴最高点连线的中点），往下 1 个棘突就是第 1 腰椎（国标注文）。也可从髂嵴连线上的第 4 腰椎棘突往上数 3 个。穴位在第 1 腰椎棘突下方的凹陷中；下一个棘突下是命门（GV4）（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "acu-三焦俞",
+  "type": "acu",
+  "learned": "2026-11-30",
+  "title": "三焦俞",
+  "sub": "足太阳膀胱经",
+  "meridian": "足太阳膀胱经",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "定位",
+    "在腰部，第1腰椎棘突下，后正中线旁开1.5寸（GB/T 12346-2021）"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织（教材：第 10 胸神经后支外侧皮支末端）→ 胸腰筋膜后层 → 竖脊肌（教材：在最长肌和髂肋肌之间；深层为第 1 腰神经后支外侧支）→ 胸腰筋膜中层 → 更深：腰方肌，其腹侧为肾"
+   ],
+   [
+    "安全提示",
+    "肾一般位于第 12 胸椎到第 3 腰椎平面，右肾常略低，在腰方肌腹侧。一项 203 名成人的 MRI 研究指出三焦俞邻近肾，提醒避免刺得过深。1988 年版函授教材《针灸学》刺灸一栏记载“斜刺 0.5～0.8 寸，宜灸”，只作文献记载，不是操作指导。层次按局部解剖整理，资料没有逐层对应到本穴；只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "竖脊肌：教材写在最长肌和髂肋肌之间；更深为腰方肌"
+   ],
+   [
+    "怎么找",
+    "先定第 1 腰椎棘突（同悬枢），在它下缘的水平，从后正中线向外 1.5 寸，也就是后正中线到肩胛骨内侧缘（3 寸）的一半。悬枢、三焦俞、肓门在同一水平；下一个棘突水平是肾俞（BL23）（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "acu-肓门",
+  "type": "acu",
+  "learned": "2026-11-30",
+  "title": "肓门",
+  "sub": "足太阳膀胱经",
+  "meridian": "足太阳膀胱经",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "定位",
+    "在腰部，第1腰椎棘突下，后正中线旁开3寸（GB/T 12346-2021）。注：本穴与内侧的三焦俞（BL22）、悬枢（GV5）均位于第1腰椎棘突下水平"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织（教材：第 12 胸神经后支外侧支）→ 胸腰筋膜后层、背阔肌（教材）→ 髂肋肌（竖脊肌最外侧一柱；教材：深层为第 1 腰神经后支）→ 胸腰筋膜中层 → 更深：腰方肌，其腹侧为肾"
+   ],
+   [
+    "安全提示",
+    "肾位于腰方肌腹侧，一般在第 12 胸椎到第 3 腰椎平面，右肾常略低；肾后方的毗邻有膈（上极处连同壁胸膜）和第 12 肋。资料给出壁胸膜下缘在脊柱旁约平第 12 胸椎，没有资料说明第 1 腰椎平面旁开 3 寸处是否还有胸膜，所以不能当作没有。1988 年版函授教材《针灸学》刺灸一栏记载“直刺 0.5～1 寸，可灸”，只作文献记载，不是操作指导。层次按局部解剖整理，资料没有逐层对应到本穴；只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "髂肋肌（竖脊肌外侧柱）、背阔肌（教材）；更深为腰方肌"
+   ],
+   [
+    "怎么找",
+    "同一水平：第 1 腰椎棘突下缘。从后正中线向外量 3 寸，也就是后正中线到肩胛骨内侧缘的宽度，相当于三焦俞旁开距离的两倍。下一个棘突水平、同样旁开 3 寸的是志室（BL52）（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "acu-腰眼",
+  "type": "acu",
+  "learned": "2026-11-30",
+  "title": "腰眼",
+  "sub": "经外奇穴",
+  "meridian": "经外奇穴",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "定位",
+    "在腰部，横平第 4 腰椎棘突下缘，后正中线旁开 3.5 寸，当腰部两侧的凹陷处（定位译自 Trials 2020 试验方案；凹陷据教材释名）。1988 年版函授教材《针灸学》作“第4腰椎棘突下旁开3.8寸”。腰眼不在 GB/T 12346-2021 和 WHO 2008 中；GB/T 40997-2021 原文本次未能打开"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织 → 胸腰筋膜后层、背阔肌（教材）→ 髂肋肌（教材）→ 胸腰筋膜中层 → 更深：腰方肌（起于髂嵴和髂腰韧带），其腹侧有髂腹下神经和髂腹股沟神经。教材：第 3 腰神经后支，第 4 腰动、静脉背侧支"
+   ],
+   [
+    "安全提示",
+    "腰方肌腹侧有髂腹下神经、髂腹股沟神经走行。资料列出的腰方肌腹侧器官有结肠、肾和膈，但没有给出各自的平面；肾一般在第 12 胸椎到第 3 腰椎平面，右肾常略低，所以腰眼所在的第 4 腰椎平面通常低于肾。1988 年版函授教材《针灸学》刺灸一栏记载“直刺 0.5～1 寸，可灸”，只作文献记载，不是操作指导。其他资料的深度说法不一。层次按局部解剖整理，资料没有逐层对应到本穴；只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "教材：背阔肌、髂肋肌处；更深为腰方肌"
+   ],
+   [
+    "怎么找",
+    "两髂嵴最高点连线与后正中线的交点定为第 4 腰椎棘突（GB/T 12346-2021 定穴标志）；影像上这条线落在第 4 腰椎下终板到第 5 腰椎上终板之间，所以要再用手数棘突确认。在第 4 腰椎棘突下缘水平，比 3 寸线（后正中线到肩胛骨内侧缘）再向外半寸，找腰部两侧的凹陷。同一水平的正中线上是腰阳关（GV3），旁开 1.5 寸是大肠俞（BL25）（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "mus-Iliocostalis lumborum",
+  "type": "mus",
+  "learned": "2026-11-30",
+  "title": "腰髂肋肌",
+  "sub": "Iliocostalis lumborum",
+  "meridian": "",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "英文名",
+    "Iliocostalis lumborum"
+   ],
+   [
+    "起点 Origin",
+    "Common erector spinae tendon: lateral sacral crest, medial end of the iliac crest and thoracolumbar fascia (also described as the posterior third of the iliac crest and the posterolateral sacrum)｜竖脊肌总腱：骶外侧嵴、髂嵴内侧端和胸腰筋膜（也有资料写作髂嵴后三分之一和骶骨后外侧面）"
+   ],
+   [
+    "止点 Insertion",
+    "Lumbar part: transverse processes of the L1–L4 vertebrae and the adjacent middle layer of the thoracolumbar fascia; thoracic part: angles of the lower ribs, usually ribs 5–12 (sources range from ribs 4–12 to ribs 5–10)｜腰部：第 1–4 腰椎（L1–L4）横突及邻近的胸腰筋膜中层；胸部：下位肋的肋角，通常为第 5–12 肋（各资料从第 4–12 肋到第 5–10 肋不等）"
+   ],
+   [
+    "神经 Nerve",
+    "Lateral branches of the dorsal rami of the thoracic and lumbar spinal nerves; most sources give no segments, and one gives T7–L3｜胸神经和腰神经后支的外侧支；多数资料未给出节段，有一处写 T7–L3"
+   ],
+   [
+    "动作 Action",
+    "Acting on both sides, it pulls the lower ribs and the lumbar transverse processes toward the sacrum and ilium and extends the spine; acting on one side, it bends the trunk to the same side.｜两侧同时收缩时，它把下位肋和腰椎横突拉向骶骨和髂骨，使脊柱后伸；一侧收缩时，使躯干向同侧侧屈。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
+ },
+ {
+  "id": "mus-Longissimus thoracis",
+  "type": "mus",
+  "learned": "2026-11-30",
+  "title": "胸最长肌",
+  "sub": "Longissimus thoracis",
+  "meridian": "",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "英文名",
+    "Longissimus thoracis"
+   ],
+   [
+    "起点 Origin",
+    "Lumbar portion: lumbar intermuscular aponeurosis on the medial end of the iliac crest, its lowest fascicle from the medial part of the sacropelvic surface of the ilium and the posterior sacroiliac ligament; thoracic portion: spinous and transverse processes of the L1–L5 vertebrae and their supraspinous ligaments, median sacral crest, posterior surface of the sacrum and posterior iliac crest｜腰部：附着于髂嵴内侧端的腰肌间腱膜，最下一束起自髂骨骶盆面内侧部和骶髂后韧带；胸部：第 1–5 腰椎（L1–L5）棘突和横突及其棘上韧带、骶正中嵴、骶骨背面和髂嵴后部"
+   ],
+   [
+    "止点 Insertion",
+    "Lumbar portion: accessory and transverse processes of the L1–L5 vertebrae; thoracic portion: transverse processes of the thoracic vertebrae and the lower ribs near their angles (the number of ribs varies between sources, from the lower six to all twelve)｜腰部：第 1–5 腰椎副突和横突；胸部：胸椎横突及下位肋的肋角附近（所止肋数各资料不一，从下 6 肋到全部 12 对肋）"
+   ],
+   [
+    "神经 Nerve",
+    "Dorsal rami of the thoracic and lumbar spinal nerves: intermediate (and lateral) branches in the lumbar region, medial and lateral branches in the thoracic region; most sources give no segments, and one gives T7–L5｜胸神经和腰神经后支：腰段为中间支（及外侧支），胸段为内侧支和外侧支；多数资料未给出节段，有一处写 T7–L5"
+   ],
+   [
+    "动作 Action",
+    "Acting on both sides, it draws the thoracic transverse processes and ribs toward the sacrum and pelvis and is a powerful extensor of the thoracic and lumbar spine; acting on one side, it bends the trunk to the same side.｜两侧同时收缩时，它把胸椎横突和肋骨拉向骶骨和骨盆，是胸椎和腰椎强有力的伸肌；一侧收缩时，使躯干向同侧侧屈。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
+ },
+ {
+  "id": "mus-Multifidus",
+  "type": "mus",
+  "learned": "2026-11-30",
+  "title": "多裂肌",
+  "sub": "Multifidus",
+  "meridian": "",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "英文名",
+    "Multifidus"
+   ],
+   [
+    "起点 Origin",
+    "In the lumbar region: mammillary processes of the lumbar vertebrae, posterior surface of the sacrum, posterior superior iliac spine (PSIS), posterior sacroiliac ligament and erector spinae aponeurosis; Lonnemann et al. also found fascicles from the L3 vertebra and below attaching to the iliac crest and the sacroiliac joint｜腰部：腰椎乳突、骶骨背面、髂后上棘、骶髂后韧带和竖脊肌腱膜；Lonnemann 等还发现第 3 腰椎及以下的肌束附着于髂嵴和骶髂关节"
+   ],
+   [
+    "止点 Insertion",
+    "Lateral surfaces and tips of the lumbar spinous processes, usually two to five levels above the origin; the deepest and shortest fascicles attach to the laminae｜腰椎棘突的外侧面和尖端，通常在起点上方 2–5 个节段；最深、最短的肌束附着于椎弓板"
+   ],
+   [
+    "神经 Nerve",
+    "Medial branches of the dorsal rami of the lumbar spinal nerves (L1–L5); Bogduk et al. described a unisegmental supply, whereas Wu et al. concluded that it is polysegmental｜腰神经（L1–L5）后支的内侧支；Bogduk 等描述为单节段支配，Wu 等则认为是多节段支配"
+   ],
+   [
+    "动作 Action",
+    "Acting on both sides, it extends the lumbar spine; Macintosh et al. suggested that its primary action is posterior sagittal rotation. Acting on one side, it rotates the spine to the opposite side, and some sources add lateral flexion to the same side.｜两侧同时收缩时，它使腰椎伸展；Macintosh 等认为它的主要作用是矢状面上的后向旋转。一侧收缩时，它使脊柱转向对侧，有的资料还加上向同侧侧屈。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
+ },
+ {
+  "id": "mus-Quadratus lumborum",
+  "type": "mus",
+  "learned": "2026-11-30",
+  "title": "腰方肌",
+  "sub": "Quadratus lumborum",
+  "meridian": "",
+  "region": "背部与腰椎 Back and lumbar spine",
+  "fields": [
+   [
+    "英文名",
+    "Quadratus lumborum"
+   ],
+   [
+    "起点 Origin",
+    "Posterior part of the inner lip of the iliac crest and the iliolumbar ligament (some sources add the transverse process of the L5 vertebra)｜髂嵴内唇后部和髂腰韧带（有的资料另列第 5 腰椎横突）"
+   ],
+   [
+    "止点 Insertion",
+    "Inferior border of the medial half of the 12th rib (the extent varies) and the tips of the transverse processes of the L1–L4 vertebrae｜第 12 肋内侧半的下缘（附着范围因人而异）和第 1–4 腰椎横突尖"
+   ],
+   [
+    "神经 Nerve",
+    "Subcostal nerve (T12) and ventral rami of the L1–L4 spinal nerves; one source instead names the 12th thoracic, iliohypogastric and ilioinguinal nerves｜肋下神经（T12）和 L1–L4 脊神经前支；有一处资料则列为第 12 胸神经、髂腹下神经和髂腹股沟神经"
+   ],
+   [
+    "动作 Action",
+    "Acting on one side, it bends the trunk to the same side and, with the trunk fixed, tilts the pelvis laterally; acting on both sides, it is described as extending the lumbar spine. These actions are debated.｜一侧收缩时，它使躯干向同侧侧屈；躯干固定时使骨盆侧倾；两侧同时收缩时，被描述为使腰椎伸展。这些作用有争议。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
  }
 ]
