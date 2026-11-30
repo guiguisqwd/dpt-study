@@ -1,0 +1,400 @@
+{
+  "_note": {
+    "en": "PROPOSED, not built. Leg and foot 3D add-on for the ankle-foot chapter: the 18 chapter muscles and the calcaneal tendon, none of which are in the bundled demo model. It needs gui's yes first (AN-43). The file is named atlas-addon.proposed.json so that the build and CI do not treat it as an active add-on; after approval rename it to atlas-addon.json and run site/build/atlas/build-addon.py ankle-foot. All source object names below were checked against the pinned Z-Anatomy source file on 2026-11-29 and exist as meshes.",
+    "zh": "提议稿，尚未导出。小腿、踝与足一章的 3D 附加模型：本章 18 块肌肉和跟腱，自带演示模型里一块都没有。要先经 gui 同意（AN-43）。文件名用 atlas-addon.proposed.json，构建和 CI 不会把它当成已启用的附加模型；同意后改名为 atlas-addon.json，运行 site/build/atlas/build-addon.py ankle-foot。下面的源网格名已在 2026-11-29 对照固定版本的 Z-Anatomy 源文件核对，都是存在的网格。"
+  },
+  "output": {
+    "glb": "public/models/z-anatomy-1.4.0-ankle-foot-addon.glb",
+    "metadata": "public/models/ankle-foot-addon.metadata.json",
+    "provenance": "public/models/ankle-foot-addon.provenance.json"
+  },
+  "batch": {
+    "description": "Leg and foot muscles and the calcaneal tendon, missing from the bundled z-anatomy-1.4.0 demo model.",
+    "groups": [
+      {
+        "id": "tibialis-anterior-muscles",
+        "name": "Tibialis Anterior",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Tibialis anterior muscle.l",
+          "Tibialis anterior muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "extensor-hallucis-longus-muscles",
+        "name": "Extensor Hallucis Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Extensor hallucis longus.l",
+          "Extensor hallucis longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "extensor-digitorum-longus-muscles",
+        "name": "Extensor Digitorum Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Extensor digitorum longus.l",
+          "Extensor digitorum longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "fibularis-tertius-muscles",
+        "name": "Fibularis Tertius",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Fibularis tertius muscle.l",
+          "Fibularis tertius muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "fibularis-longus-muscles",
+        "name": "Fibularis Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Fibularis longus muscle.l",
+          "Fibularis longus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "fibularis-brevis-muscles",
+        "name": "Fibularis Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Fibularis brevis muscle.l",
+          "Fibularis brevis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "gastrocnemius-muscles",
+        "name": "Gastrocnemius",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Medial head of gastrocnemius.l",
+          "Medial head of gastrocnemius.r",
+          "Lateral head of gastrocnemius.l",
+          "Lateral head of gastrocnemius.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "soleus-muscles",
+        "name": "Soleus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Soleus muscle.l",
+          "Soleus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "plantaris-muscles",
+        "name": "Plantaris",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Plantaris muscle.l",
+          "Plantaris muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "calcaneal-tendons",
+        "name": "Calcaneal Tendon",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Calcaneal tendon.l",
+          "Calcaneal tendon.r"
+        ],
+        "material": {
+          "color": [
+            0.86,
+            0.84,
+            0.78,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "tibialis-posterior-muscles",
+        "name": "Tibialis Posterior",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Tibialis posterior muscle.l",
+          "Tibialis posterior muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "flexor-digitorum-longus-muscles",
+        "name": "Flexor Digitorum Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Flexor digitorum longus.l",
+          "Flexor digitorum longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "flexor-hallucis-longus-muscles",
+        "name": "Flexor Hallucis Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Flexor hallucis longus.l",
+          "Flexor hallucis longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "abductor-hallucis-muscles",
+        "name": "Abductor Hallucis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Abductor hallucis.l",
+          "Abductor hallucis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "flexor-digitorum-brevis-muscles",
+        "name": "Flexor Digitorum Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Flexor digitorum brevis.l",
+          "Flexor digitorum brevis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "abductor-digiti-minimi-foot-muscles",
+        "name": "Abductor Digiti Minimi of Foot",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Abductor digiti minimi of foot.l",
+          "Abductor digiti minimi of foot.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "quadratus-plantae-muscles",
+        "name": "Quadratus Plantae",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Quadratus plantae muscle.l",
+          "Quadratus plantae muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "flexor-hallucis-brevis-muscles",
+        "name": "Flexor Hallucis Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Medial head of flexor hallucis brevis.l",
+          "Medial head of flexor hallucis brevis.r",
+          "Lateral head of flexor hallucis brevis.l",
+          "Lateral head of flexor hallucis brevis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "extensor-digitorum-brevis-muscles",
+        "name": "Extensor Digitorum Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Extensor digitorum brevis.l",
+          "Extensor digitorum brevis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      }
+    ]
+  }
+}

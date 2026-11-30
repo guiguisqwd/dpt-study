@@ -1,7 +1,7 @@
 {
   "_note": {
-    "en": "PROPOSED, not built. Head 3D add-on for the tmj chapter: the skull bones and the muscles the bundled demo model lacks. It needs gui's yes first (AN-43). The file is named atlas-addon.proposed.json so that the build and CI do not treat it as an active add-on; after approval rename it to atlas-addon.json, run site/build/atlas/build-addon.py tmj and correct the source object names against the exporter's report.",
-    "zh": "提议稿，尚未导出。头面部与颞下颌关节一章的 3D 附加模型：自带演示模型里没有的颅骨和肌肉。要先经 gui 同意（AN-43）。文件名用 atlas-addon.proposed.json，构建和 CI 不会把它当成已启用的附加模型；同意后改名为 atlas-addon.json，运行 site/build/atlas/build-addon.py tmj，并按导出报告核对源网格名。"
+    "en": "TMJ 3D add-on: the skull bones around the jaw joint, the four muscles of mastication, occipitofrontalis and the epicranial aponeurosis, which the bundled demo model lacks (gui agreed 2026-11-29, AN-43). Built by site/build/atlas/build-addon.py from the pinned Z-Anatomy source; checked by check-addon.py (CI). Position checks were written after measuring the exported meshes.",
+    "zh": "头面部 3D 附加模型：自带演示模型里没有的颞下颌关节周围颅骨、四块咀嚼肌、枕额肌和帽状腱膜（gui 2026-11-29 同意，AN-43）。由 site/build/atlas/build-addon.py 从固定的 Z-Anatomy 源文件导出，check-addon.py 检查（CI 也跑）。位置检查是导出后按实测范围写的。"
   },
   "output": {
     "glb": "public/models/z-anatomy-1.4.0-tmj-addon.glb",
@@ -333,5 +333,141 @@
         "decimate": 0.7
       }
     ]
-  }
+  },
+  "checks": [
+    {
+      "structure": "masseter-muscles-superficial-part-of-masseter-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "runs from the zygomatic arch down to the angle of the mandible: upper end above the atlas"
+    },
+    {
+      "structure": "masseter-muscles-superficial-part-of-masseter-{side}",
+      "rule": "bottomBelow",
+      "bone": "Atlas (C1)",
+      "why": "runs from the zygomatic arch down to the angle of the mandible: lower end below the top of the neck"
+    },
+    {
+      "structure": "masseter-muscles-deep-part-of-masseter-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "runs from the zygomatic arch down to the ramus: upper end above the atlas"
+    },
+    {
+      "structure": "masseter-muscles-deep-part-of-masseter-{side}",
+      "rule": "bottomBelow",
+      "bone": "Atlas (C1)",
+      "why": "runs from the zygomatic arch down to the ramus: lower end below the top of the neck"
+    },
+    {
+      "structure": "medial-pterygoid-muscles-medial-pterygoid-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "runs from the pterygoid process down to the angle of the mandible: upper end above the atlas"
+    },
+    {
+      "structure": "medial-pterygoid-muscles-medial-pterygoid-muscle-{side}",
+      "rule": "bottomBelow",
+      "bone": "Atlas (C1)",
+      "why": "runs from the pterygoid process down to the angle of the mandible: lower end below the top of the neck"
+    },
+    {
+      "structure": "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Atlas (C1)",
+      "why": "horizontal muscle in the infratemporal fossa, wholly above the atlas"
+    },
+    {
+      "structure": "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "lies at the level of the skull base"
+    },
+    {
+      "structure": "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Atlas (C1)",
+      "why": "horizontal muscle in the infratemporal fossa, wholly above the atlas"
+    },
+    {
+      "structure": "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "lies at the level of the skull base"
+    },
+    {
+      "structure": "temporalis-muscles-temporalis-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "fans over the temporal fossa on the side of the skull"
+    },
+    {
+      "structure": "temporalis-muscles-temporalis-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Atlas (C1)",
+      "why": "ends on the coronoid process, above the atlas"
+    },
+    {
+      "structure": "occipitofrontalis-muscles-frontalis-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Atlas (C1)",
+      "why": "lies on the forehead"
+    },
+    {
+      "structure": "occipitofrontalis-muscles-occipitalis-muscle-{side}",
+      "rule": "bottomAbove",
+      "bone": "Atlas (C1)",
+      "why": "lies on the back of the skull above the nuchal line"
+    },
+    {
+      "structure": "tmj-temporal-bones-temporal-bone-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "part of the skull"
+    },
+    {
+      "structure": "tmj-temporal-bones-temporal-bone-{side}",
+      "rule": "bottomAbove",
+      "bone": "Vertebra C7",
+      "why": "part of the skull"
+    },
+    {
+      "structure": "tmj-zygomatic-bones-zygomatic-bone-{side}",
+      "rule": "bottomAbove",
+      "bone": "Atlas (C1)",
+      "why": "cheek bone, above the atlas"
+    },
+    {
+      "structure": "tmj-maxillae-maxilla-{side}",
+      "rule": "topAbove",
+      "bone": "Atlas (C1)",
+      "why": "upper jaw"
+    }
+  ],
+  "mappingNotes": [
+    {
+      "structure": "masseter-muscles",
+      "showAs": "Superficial part of masseter, Deep part of masseter",
+      "zAnatomyName": "Superficial part of masseter / Deep part of masseter",
+      "why": "Z-Anatomy models the masseter as two meshes per side, so the viewer has two terms; the text links \"superficial part\" and \"deep part\"."
+    },
+    {
+      "structure": "lateral-pterygoid-muscles",
+      "showAs": "Superior head and Inferior head of lateral pterygoid",
+      "zAnatomyName": "Superior head of lateral pterygoid muscle / Inferior head of lateral pterygoid muscle",
+      "why": "Two meshes per side, so two terms; the text links \"superior head\" and \"inferior head\"."
+    },
+    {
+      "structure": "occipitofrontalis-muscles",
+      "showAs": "Frontalis, Occipitalis",
+      "zAnatomyName": "Frontalis muscle / Occipitalis muscle",
+      "why": "Z-Anatomy names the two bellies as separate muscles; the text links \"frontal belly\" and \"occipital belly\". The epicranial aponeurosis is its own group."
+    },
+    {
+      "structure": "tmj-mandible",
+      "showAs": "Mandible",
+      "zAnatomyName": "Mandible",
+      "why": "Unpaired skull bones (mandible, sphenoid, frontal, occipital, hyoid) are single meshes; the same structure serves the right and left side of a term. Measured 2026-11-29: mandible y 1.496–1.579 m, hyoid 1.492–1.511 m, atlas 1.533–1.553 m. Group ids carry the tmj- prefix so that they cannot clash with a later chapter that exports the same bones (QC-09)."
+    }
+  ]
 }

@@ -1,0 +1,1053 @@
+{
+  "schemaVersion": 1,
+  "id": "knee",
+  "title": {
+    "en": "Knee and thigh",
+    "zh": "膝与大腿"
+  },
+  "summary": {
+    "en": "The knee joint with its ligaments and menisci, the thigh and calf muscles that move it, the femoral and sciatic nerve branches, knee mechanics, common conditions and ten acupoints.",
+    "zh": "膝关节及其韧带和半月板、带动它的大腿与小腿肌肉、股神经和坐骨神经的分支、膝关节力学、常见疾患和 10 个穴位。"
+  },
+  "region": {
+    "en": "Knee and thigh",
+    "zh": "膝与大腿"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "femur",
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "femur",
+        "name": {
+          "en": "Femur",
+          "zh": "股骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-femur-right",
+          "left": "appendicular-skeleton-femur-left"
+        }
+      },
+      {
+        "id": "tibia",
+        "name": {
+          "en": "Tibia",
+          "zh": "胫骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-tibia-right",
+          "left": "appendicular-skeleton-tibia-left"
+        }
+      },
+      {
+        "id": "patella",
+        "name": {
+          "en": "Patella",
+          "zh": "髌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-patella-right",
+          "left": "appendicular-skeleton-patella-left"
+        }
+      },
+      {
+        "id": "fibula",
+        "name": {
+          "en": "Fibula",
+          "zh": "腓骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-fibula-right",
+          "left": "appendicular-skeleton-fibula-left"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "rectus-femoris",
+      "kind": "muscle",
+      "name": {
+        "en": "Rectus femoris",
+        "zh": "股直肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vastus-lateralis",
+      "kind": "muscle",
+      "name": {
+        "en": "Vastus lateralis",
+        "zh": "股外侧肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vastus-medialis",
+      "kind": "muscle",
+      "name": {
+        "en": "Vastus medialis",
+        "zh": "股内侧肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vastus-intermedius",
+      "kind": "muscle",
+      "name": {
+        "en": "Vastus intermedius",
+        "zh": "股中间肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "biceps-femoris",
+      "kind": "muscle",
+      "name": {
+        "en": "Biceps femoris",
+        "zh": "股二头肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "semitendinosus",
+      "kind": "muscle",
+      "name": {
+        "en": "Semitendinosus",
+        "zh": "半腱肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "semimembranosus",
+      "kind": "muscle",
+      "name": {
+        "en": "Semimembranosus",
+        "zh": "半膜肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sartorius",
+      "kind": "muscle",
+      "name": {
+        "en": "Sartorius",
+        "zh": "缝匠肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gracilis",
+      "kind": "muscle",
+      "name": {
+        "en": "Gracilis",
+        "zh": "股薄肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "popliteus",
+      "kind": "muscle",
+      "name": {
+        "en": "Popliteus",
+        "zh": "腘肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gastrocnemius",
+      "kind": "muscle",
+      "name": {
+        "en": "Gastrocnemius",
+        "zh": "腓肠肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "plantaris",
+      "kind": "muscle",
+      "name": {
+        "en": "Plantaris",
+        "zh": "跖肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "femur",
+      "kind": "bone",
+      "name": {
+        "en": "Femur",
+        "zh": "股骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "femur"
+    },
+    {
+      "id": "tibia",
+      "kind": "bone",
+      "name": {
+        "en": "Tibia",
+        "zh": "胫骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "tibia"
+    },
+    {
+      "id": "patella",
+      "kind": "bone",
+      "name": {
+        "en": "Patella",
+        "zh": "髌骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "patella"
+    },
+    {
+      "id": "fibula",
+      "kind": "bone",
+      "name": {
+        "en": "Fibula",
+        "zh": "腓骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "fibula"
+    },
+    {
+      "id": "medial-femoral-condyle",
+      "kind": "landmark",
+      "name": {
+        "en": "Medial femoral condyle",
+        "zh": "股骨内侧髁"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-femoral-condyle",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral femoral condyle",
+        "zh": "股骨外侧髁"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-epicondyle-femur",
+      "kind": "landmark",
+      "name": {
+        "en": "Medial epicondyle of the femur",
+        "zh": "股骨内上髁"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-epicondyle-femur",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral epicondyle of the femur",
+        "zh": "股骨外上髁"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "adductor-tubercle",
+      "kind": "landmark",
+      "name": {
+        "en": "Adductor tubercle",
+        "zh": "收肌结节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "intercondylar-fossa",
+      "kind": "landmark",
+      "name": {
+        "en": "Intercondylar fossa",
+        "zh": "髁间窝"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "patellar-surface",
+      "kind": "landmark",
+      "name": {
+        "en": "Patellar surface of the femur",
+        "zh": "股骨髌面"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "popliteal-surface",
+      "kind": "landmark",
+      "name": {
+        "en": "Popliteal surface of the femur",
+        "zh": "股骨腘面"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tibial-plateau",
+      "kind": "landmark",
+      "name": {
+        "en": "Tibial plateau",
+        "zh": "胫骨平台"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "intercondylar-eminence",
+      "kind": "landmark",
+      "name": {
+        "en": "Intercondylar eminence",
+        "zh": "髁间隆起"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tibial-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Tibial tuberosity",
+        "zh": "胫骨粗隆"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gerdys-tubercle",
+      "kind": "landmark",
+      "name": {
+        "en": "Gerdy's tubercle",
+        "zh": "Gerdy 结节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "soleal-line",
+      "kind": "landmark",
+      "name": {
+        "en": "Soleal line",
+        "zh": "比目鱼肌线"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "head-of-fibula",
+      "kind": "landmark",
+      "name": {
+        "en": "Head of the fibula",
+        "zh": "腓骨头"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "neck-of-fibula",
+      "kind": "landmark",
+      "name": {
+        "en": "Neck of the fibula",
+        "zh": "腓骨颈"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "base-of-patella",
+      "kind": "landmark",
+      "name": {
+        "en": "Base of the patella",
+        "zh": "髌底"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "apex-of-patella",
+      "kind": "landmark",
+      "name": {
+        "en": "Apex of the patella",
+        "zh": "髌尖"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tibiofemoral-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Tibiofemoral joint",
+        "zh": "胫股关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "patellofemoral-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Patellofemoral joint",
+        "zh": "髌股关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "proximal-tibiofibular-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Proximal tibiofibular joint",
+        "zh": "近端胫腓关节"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-cruciate-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Anterior cruciate ligament",
+        "zh": "前交叉韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-cruciate-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Posterior cruciate ligament",
+        "zh": "后交叉韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tibial-collateral-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Tibial collateral ligament",
+        "zh": "胫侧副韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "fibular-collateral-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Fibular collateral ligament",
+        "zh": "腓侧副韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-meniscus",
+      "kind": "joint",
+      "name": {
+        "en": "Medial meniscus",
+        "zh": "内侧半月板"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-meniscus",
+      "kind": "joint",
+      "name": {
+        "en": "Lateral meniscus",
+        "zh": "外侧半月板"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "patellar-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Patellar ligament",
+        "zh": "髌韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "quadriceps-tendon",
+      "kind": "joint",
+      "name": {
+        "en": "Quadriceps tendon",
+        "zh": "股四头肌腱"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "oblique-popliteal-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Oblique popliteal ligament",
+        "zh": "腘斜韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "iliotibial-tract",
+      "kind": "joint",
+      "name": {
+        "en": "Iliotibial tract",
+        "zh": "髂胫束"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pes-anserinus",
+      "kind": "joint",
+      "name": {
+        "en": "Pes anserinus",
+        "zh": "鹅足"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "suprapatellar-bursa",
+      "kind": "joint",
+      "name": {
+        "en": "Suprapatellar bursa",
+        "zh": "髌上囊"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "infrapatellar-fat-pad",
+      "kind": "joint",
+      "name": {
+        "en": "Infrapatellar fat pad",
+        "zh": "髌下脂肪垫"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "popliteal-fossa",
+      "kind": "joint",
+      "name": {
+        "en": "Popliteal fossa",
+        "zh": "腘窝"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "femoral-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Femoral nerve",
+        "zh": "股神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "saphenous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Saphenous nerve",
+        "zh": "隐神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sciatic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Sciatic nerve",
+        "zh": "坐骨神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tibial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Tibial nerve",
+        "zh": "胫神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "common-fibular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Common fibular nerve",
+        "zh": "腓总神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superficial-fibular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Superficial fibular nerve",
+        "zh": "腓浅神经"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "deep-fibular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Deep fibular nerve",
+        "zh": "腓深神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "obturator-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Obturator nerve",
+        "zh": "闭孔神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "st34",
+      "kind": "acupoint",
+      "name": {
+        "en": "Liangqiu",
+        "zh": "梁丘"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "ST34"
+      ]
+    },
+    {
+      "id": "st35",
+      "kind": "acupoint",
+      "name": {
+        "en": "Dubi",
+        "zh": "犊鼻"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "ST35"
+      ]
+    },
+    {
+      "id": "st36",
+      "kind": "acupoint",
+      "name": {
+        "en": "Zusanli",
+        "zh": "足三里"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "ST36"
+      ]
+    },
+    {
+      "id": "sp9",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yinlingquan",
+        "zh": "阴陵泉"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "SP9"
+      ]
+    },
+    {
+      "id": "sp10",
+      "kind": "acupoint",
+      "name": {
+        "en": "Xuehai",
+        "zh": "血海"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "SP10"
+      ]
+    },
+    {
+      "id": "gb34",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yanglingquan",
+        "zh": "阳陵泉"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "GB34"
+      ]
+    },
+    {
+      "id": "bl39",
+      "kind": "acupoint",
+      "name": {
+        "en": "Weiyang",
+        "zh": "委阳"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL39"
+      ]
+    },
+    {
+      "id": "bl40",
+      "kind": "acupoint",
+      "name": {
+        "en": "Weizhong",
+        "zh": "委中"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL40"
+      ]
+    },
+    {
+      "id": "lr8",
+      "kind": "acupoint",
+      "name": {
+        "en": "Ququan",
+        "zh": "曲泉"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LR8"
+      ]
+    },
+    {
+      "id": "ki10",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yingu",
+        "zh": "阴谷"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "KI10"
+      ]
+    }
+  ]
+}

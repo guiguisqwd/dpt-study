@@ -1,62 +1,15 @@
 {
- "_note": "AN-07: American English IPA and a respelling with the stressed syllable in capitals. Terms shared with earlier chapters (8) are copied from their pronunciation.json, where they were checked against the linked dictionary page. The 56 terms new to this chapter were written on 2026-11-28 and are NOT yet checked against the linked dictionary page: the dictionary site could not be opened from the authoring environment; multi-word entries link to a search-style page that may not exist. Acupoint names carry tone-marked Hanyu Pinyin.",
+ "_note": "AN-07: American English IPA and a respelling with the stressed syllable in capitals. Terms shared with earlier chapters (8) are copied from their pronunciation.json. The specialist words of the terms new to this chapter were checked on 2026-11-29 against the linked Merriam-Webster page, taking the first-listed pronunciation; twelve entries were corrected then (xiphoid, vertebrae, costovertebral, symphysis, arcuate, levator, thoracis, abdominis, pyramidalis, puborectalis, thoracoabdominal, pudendal). The link of a multi-word term opens the page of its checked specialist word. Everyday words inside a term (rib, joint, nerve, line, body and the like) were not looked up. Still unchecked, listed under 'unchecked': anococcygeal (no dictionary page could be opened), intercostobrachial and iliohypogastric (the page has the entry but prints no pronunciation), sternal (only sternum was checked), and five terms made only of everyday words, whose links were not opened. Acupoint names carry tone-marked Hanyu Pinyin.",
  "unchecked": [
-  "Sternum",
-  "Manubrium",
-  "Xiphoid process",
+  "Anococcygeal ligament",
+  "Intercostobrachial nerve",
+  "Iliohypogastric nerve",
+  "Sternal angle",
   "Ribs",
   "First rib",
-  "Thoracic vertebrae",
-  "Costovertebral joint",
-  "Costotransverse joint",
-  "Sternocostal joint",
-  "Costochondral joint",
-  "Pubic symphysis",
-  "Sacrococcygeal joint",
-  "Jugular notch",
-  "Sternal angle",
-  "Costal cartilage",
-  "Costal margin",
   "Head of the rib",
-  "Tubercle of the rib",
   "Angle of the rib",
-  "Costal groove",
-  "Central tendon",
-  "Linea alba",
-  "Rectus sheath",
-  "Arcuate line",
-  "Inguinal ligament",
-  "Inguinal canal",
-  "Pubic crest",
-  "Ischial spine",
-  "Tendinous arch of levator ani",
-  "Perineal body",
-  "Anococcygeal ligament",
-  "External intercostals",
-  "Internal intercostals",
-  "Innermost intercostals",
-  "Transversus thoracis",
-  "Diaphragm",
-  "Rectus abdominis",
-  "External abdominal oblique",
-  "Internal abdominal oblique",
-  "Pyramidalis",
-  "Levator ani",
-  "Puborectalis",
-  "Pubococcygeus",
-  "Iliococcygeus",
-  "Coccygeus",
-  "Intercostal nerves",
-  "Intercostobrachial nerve",
-  "Thoraco-abdominal nerves",
-  "Subcostal nerve",
-  "Iliohypogastric nerve",
-  "Ilioinguinal nerve",
-  "Phrenic nerve",
-  "Pudendal nerve",
-  "Nerve to levator ani",
-  "Inferior rectal nerve",
-  "Perineal nerve"
+  "Central tendon"
  ],
  "terms": {
   "Sternum": [
@@ -70,9 +23,9 @@
    "https://www.merriam-webster.com/medical/manubrium"
   ],
   "Xiphoid process": [
-   "/ˈzɪfɔɪd ˈprɑsɛs/",
-   "ZIF-oyd PRAH-ses",
-   "https://www.merriam-webster.com/medical/xiphoid%20process"
+   "/ˈzaɪˌfɔɪd ˈprɑsɛs/",
+   "ZY-foyd PRAH-ses",
+   "https://www.merriam-webster.com/medical/xiphoid"
   ],
   "Ribs": [
    "/rɪbz/",
@@ -90,9 +43,9 @@
    "https://www.merriam-webster.com/medical/rib"
   ],
   "Thoracic vertebrae": [
-   "/θəˈræsɪk ˈvɝtəbri/",
-   "thuh-RAS-ik VUR-tuh-bree",
-   "https://www.merriam-webster.com/medical/thoracic%20vertebrae"
+   "/θəˈræsɪk ˈvɝtəˌbreɪ/",
+   "thuh-RAS-ik VUR-tuh-bray",
+   "https://www.merriam-webster.com/medical/vertebra"
   ],
   "Hip bone": [
    "/ˈhɪp ˌboʊn/",
@@ -110,54 +63,54 @@
    "https://www.merriam-webster.com/medical/coccyx"
   ],
   "Costovertebral joint": [
-   "/ˌkɑstoʊˈvɝtəbrəl dʒɔɪnt/",
-   "kahs-toh-VUR-tuh-bruhl joynt",
-   "https://www.merriam-webster.com/medical/costovertebral%20joint"
+   "/ˌkɑstoʊvərˈtibrəl dʒɔɪnt/",
+   "kahs-toh-ver-TEE-bruhl joynt",
+   "https://www.merriam-webster.com/medical/costovertebral"
   ],
   "Costotransverse joint": [
    "/ˌkɑstoʊtrænsˈvɝs dʒɔɪnt/",
    "kahs-toh-trans-VURS joynt",
-   "https://www.merriam-webster.com/medical/costotransverse%20joint"
+   "https://www.merriam-webster.com/medical/costotransverse"
   ],
   "Sternocostal joint": [
    "/ˌstɝnoʊˈkɑstəl dʒɔɪnt/",
    "stur-noh-KAHS-tuhl joynt",
-   "https://www.merriam-webster.com/medical/sternocostal%20joint"
+   "https://www.merriam-webster.com/medical/sternocostal"
   ],
   "Costochondral joint": [
    "/ˌkɑstoʊˈkɑndrəl dʒɔɪnt/",
    "kahs-toh-KAHN-druhl joynt",
-   "https://www.merriam-webster.com/medical/costochondral%20joint"
+   "https://www.merriam-webster.com/medical/costochondral"
   ],
   "Pubic symphysis": [
-   "/ˈpjubɪk ˈsɪmfəsɪs/",
-   "PYOO-bik SIM-fuh-sis",
-   "https://www.merriam-webster.com/medical/pubic%20symphysis"
+   "/ˈpjubɪk ˈsɪmfəsəs/",
+   "PYOO-bik SIM-fuh-suhs",
+   "https://www.merriam-webster.com/medical/symphysis"
   ],
   "Sacrococcygeal joint": [
    "/ˌseɪkroʊkɑkˈsɪdʒiəl dʒɔɪnt/",
    "say-kroh-kahk-SIJ-ee-uhl joynt",
-   "https://www.merriam-webster.com/medical/sacrococcygeal%20joint"
+   "https://www.merriam-webster.com/medical/sacrococcygeal"
   ],
   "Jugular notch": [
    "/ˈdʒʌɡjələr nɑtʃ/",
    "JUG-yuh-ler nahch",
-   "https://www.merriam-webster.com/medical/jugular%20notch"
+   "https://www.merriam-webster.com/medical/jugular"
   ],
   "Sternal angle": [
    "/ˈstɝnəl ˈæŋɡəl/",
    "STUR-nuhl ANG-guhl",
-   "https://www.merriam-webster.com/medical/sternal%20angle"
+   "https://www.merriam-webster.com/medical/sternum"
   ],
   "Costal cartilage": [
    "/ˈkɑstəl ˈkɑrtəlɪdʒ/",
    "KAHS-tuhl KAR-tuh-lij",
-   "https://www.merriam-webster.com/medical/costal%20cartilage"
+   "https://www.merriam-webster.com/medical/costal"
   ],
   "Costal margin": [
    "/ˈkɑstəl ˈmɑrdʒɪn/",
    "KAHS-tuhl MAR-jin",
-   "https://www.merriam-webster.com/medical/costal%20margin"
+   "https://www.merriam-webster.com/medical/costal"
   ],
   "Head of the rib": [
    "/hɛd əv ðə rɪb/",
@@ -167,7 +120,7 @@
   "Tubercle of the rib": [
    "/ˈtubərkəl əv ðə rɪb/",
    "TOO-ber-kuhl uhv thuh rib",
-   "https://www.merriam-webster.com/medical/tubercle%20of%20the%20rib"
+   "https://www.merriam-webster.com/medical/tubercle"
   ],
   "Angle of the rib": [
    "/ˈæŋɡəl əv ðə rɪb/",
@@ -177,7 +130,7 @@
   "Costal groove": [
    "/ˈkɑstəl ɡruv/",
    "KAHS-tuhl groov",
-   "https://www.merriam-webster.com/medical/costal%20groove"
+   "https://www.merriam-webster.com/medical/costal"
   ],
   "Central tendon": [
    "/ˈsɛntrəl ˈtɛndən/",
@@ -192,22 +145,22 @@
   "Rectus sheath": [
    "/ˈrɛktəs ʃiθ/",
    "REK-tuhs sheeth",
-   "https://www.merriam-webster.com/medical/rectus%20sheath"
+   "https://www.merriam-webster.com/medical/sheath"
   ],
   "Arcuate line": [
-   "/ˈɑrkjuət laɪn/",
-   "AR-kyoo-uht lyn",
-   "https://www.merriam-webster.com/medical/arcuate%20line"
+   "/ˈɑrkjəwət laɪn/",
+   "AR-kyuh-wuht lyn",
+   "https://www.merriam-webster.com/medical/arcuate"
   ],
   "Inguinal ligament": [
    "/ˈɪŋɡwənəl ˈlɪɡəmənt/",
    "ING-gwuh-nuhl LIG-uh-muhnt",
-   "https://www.merriam-webster.com/medical/inguinal%20ligament"
+   "https://www.merriam-webster.com/medical/inguinal"
   ],
   "Inguinal canal": [
    "/ˈɪŋɡwənəl kəˈnæl/",
    "ING-gwuh-nuhl kuh-NAL",
-   "https://www.merriam-webster.com/medical/inguinal%20canal"
+   "https://www.merriam-webster.com/medical/inguinal"
   ],
   "Anterior superior iliac spine": [
    "/ænˈtɪriər səˈpɪriər ˈɪliˌæk spaɪn/",
@@ -222,12 +175,12 @@
   "Pubic crest": [
    "/ˈpjubɪk krɛst/",
    "PYOO-bik krest",
-   "https://www.merriam-webster.com/medical/pubic%20crest"
+   "https://www.merriam-webster.com/medical/pubic"
   ],
   "Ischial spine": [
    "/ˈɪskiəl spaɪn/",
    "IS-kee-uhl spyn",
-   "https://www.merriam-webster.com/medical/ischial%20spine"
+   "https://www.merriam-webster.com/medical/ischial"
   ],
   "Ischial tuberosity": [
    "/ˈɪskiəl ˌtubəˈrɑsəti/",
@@ -235,14 +188,14 @@
    "https://www.merriam-webster.com/medical/ischium"
   ],
   "Tendinous arch of levator ani": [
-   "/ˈtɛndənəs ɑrtʃ əv ləˈveɪtər ˈeɪnaɪ/",
-   "TEN-duh-nuhs arch uhv luh-VAY-ter AY-ny",
-   "https://www.merriam-webster.com/medical/tendinous%20arch%20of%20levator%20ani"
+   "/ˈtɛndənəs ɑrtʃ əv lɪˈveɪtər ˈeɪnaɪ/",
+   "TEN-duh-nuhs arch uhv lih-VAY-ter AY-ny",
+   "https://www.merriam-webster.com/medical/tendinous"
   ],
   "Perineal body": [
    "/ˌpɛrəˈniəl ˈbɑdi/",
    "pair-uh-NEE-uhl BAH-dee",
-   "https://www.merriam-webster.com/medical/perineal%20body"
+   "https://www.merriam-webster.com/medical/perineal"
   ],
   "Anococcygeal ligament": [
    "/ˌeɪnoʊkɑkˈsɪdʒiəl ˈlɪɡəmənt/",
@@ -252,21 +205,21 @@
   "External intercostals": [
    "/ɪkˈstɝnəl ˌɪntərˈkɑstəlz/",
    "ik-STUR-nuhl in-ter-KAHS-tuhlz",
-   "https://www.merriam-webster.com/medical/external%20intercostals"
+   "https://www.merriam-webster.com/medical/intercostal"
   ],
   "Internal intercostals": [
    "/ɪnˈtɝnəl ˌɪntərˈkɑstəlz/",
    "in-TUR-nuhl in-ter-KAHS-tuhlz",
-   "https://www.merriam-webster.com/medical/internal%20intercostals"
+   "https://www.merriam-webster.com/medical/intercostal"
   ],
   "Innermost intercostals": [
    "/ˈɪnərmoʊst ˌɪntərˈkɑstəlz/",
    "IN-er-mohst in-ter-KAHS-tuhlz",
-   "https://www.merriam-webster.com/medical/innermost%20intercostals"
+   "https://www.merriam-webster.com/medical/intercostal"
   ],
   "Transversus thoracis": [
-   "/trænsˈvɝsəs θəˈreɪsɪs/",
-   "trans-VUR-suhs thuh-RAY-sis",
+   "/trænsˈvɝsəs θəˈreɪsəs/",
+   "trans-VUR-suhs thuh-RAY-suhs",
    "https://www.merriam-webster.com/medical/transversus%20thoracis"
   ],
   "Diaphragm": [
@@ -275,19 +228,19 @@
    "https://www.merriam-webster.com/medical/diaphragm"
   ],
   "Rectus abdominis": [
-   "/ˈrɛktəs æbˈdɑmənɪs/",
-   "REK-tuhs ab-DAH-muh-nis",
+   "/ˈrɛktəs æbˈdɑmənəs/",
+   "REK-tuhs ab-DAH-muh-nuhs",
    "https://www.merriam-webster.com/medical/rectus%20abdominis"
   ],
   "External abdominal oblique": [
    "/ɪkˈstɝnəl æbˈdɑmənəl oʊˈblik/",
    "ik-STUR-nuhl ab-DAH-muh-nuhl oh-BLEEK",
-   "https://www.merriam-webster.com/medical/external%20abdominal%20oblique"
+   "https://www.merriam-webster.com/medical/oblique"
   ],
   "Internal abdominal oblique": [
    "/ɪnˈtɝnəl æbˈdɑmənəl oʊˈblik/",
    "in-TUR-nuhl ab-DAH-muh-nuhl oh-BLEEK",
-   "https://www.merriam-webster.com/medical/internal%20abdominal%20oblique"
+   "https://www.merriam-webster.com/medical/oblique"
   ],
   "Transversus abdominis": [
    "/trænsˈvɝsəs əbˈdɑmənəs/",
@@ -295,18 +248,18 @@
    "https://www.merriam-webster.com/medical/transversus%20abdominis"
   ],
   "Pyramidalis": [
-   "/pɪˌræməˈdeɪlɪs/",
-   "pih-ram-uh-DAY-lis",
+   "/pəˌræməˈdeɪləs/",
+   "puh-ram-uh-DAY-luhs",
    "https://www.merriam-webster.com/medical/pyramidalis"
   ],
   "Levator ani": [
-   "/ləˈveɪtər ˈeɪnaɪ/",
-   "luh-VAY-ter AY-ny",
+   "/lɪˈveɪtər ˈeɪnaɪ/",
+   "lih-VAY-ter AY-ny",
    "https://www.merriam-webster.com/medical/levator%20ani"
   ],
   "Puborectalis": [
-   "/ˌpjuboʊrɛkˈteɪlɪs/",
-   "pyoo-boh-rek-TAY-lis",
+   "/ˌpjuboʊrɛkˈteɪləs/",
+   "pyoo-boh-rek-TAY-luhs",
    "https://www.merriam-webster.com/medical/puborectalis"
   ],
   "Pubococcygeus": [
@@ -327,57 +280,57 @@
   "Intercostal nerves": [
    "/ˌɪntərˈkɑstəl nɝvz/",
    "in-ter-KAHS-tuhl nurvz",
-   "https://www.merriam-webster.com/medical/intercostal%20nerves"
+   "https://www.merriam-webster.com/medical/intercostal"
   ],
   "Intercostobrachial nerve": [
    "/ˌɪntərˌkɑstoʊˈbreɪkiəl nɝv/",
    "in-ter-kahs-toh-BRAY-kee-uhl nurv",
-   "https://www.merriam-webster.com/medical/intercostobrachial%20nerve"
+   "https://www.merriam-webster.com/medical/intercostobrachial"
   ],
   "Thoraco-abdominal nerves": [
-   "/ˌθɔrəkoʊæbˈdɑmənəl nɝvz/",
-   "thor-uh-koh-ab-DAH-muh-nuhl nurvz",
-   "https://www.merriam-webster.com/medical/thoraco-abdominal%20nerves"
+   "/ˌθoʊrəˌkoʊæbˈdɑmənəl nɝvz/",
+   "thoh-ruh-koh-ab-DAH-muh-nuhl nurvz",
+   "https://www.merriam-webster.com/medical/thoracoabdominal"
   ],
   "Subcostal nerve": [
    "/sʌbˈkɑstəl nɝv/",
    "sub-KAHS-tuhl nurv",
-   "https://www.merriam-webster.com/medical/subcostal%20nerve"
+   "https://www.merriam-webster.com/medical/subcostal"
   ],
   "Iliohypogastric nerve": [
    "/ˌɪlioʊˌhaɪpəˈɡæstrɪk nɝv/",
    "il-ee-oh-hy-puh-GAS-trik nurv",
-   "https://www.merriam-webster.com/medical/iliohypogastric%20nerve"
+   "https://www.merriam-webster.com/medical/iliohypogastric"
   ],
   "Ilioinguinal nerve": [
    "/ˌɪlioʊˈɪŋɡwənəl nɝv/",
    "il-ee-oh-ING-gwuh-nuhl nurv",
-   "https://www.merriam-webster.com/medical/ilioinguinal%20nerve"
+   "https://www.merriam-webster.com/medical/ilioinguinal"
   ],
   "Phrenic nerve": [
    "/ˈfrɛnɪk nɝv/",
    "FREN-ik nurv",
-   "https://www.merriam-webster.com/medical/phrenic%20nerve"
+   "https://www.merriam-webster.com/medical/phrenic"
   ],
   "Pudendal nerve": [
-   "/pjuˈdɛndəl nɝv/",
+   "/pjʊˈdɛndəl nɝv/",
    "pyoo-DEN-duhl nurv",
-   "https://www.merriam-webster.com/medical/pudendal%20nerve"
+   "https://www.merriam-webster.com/medical/pudendal"
   ],
   "Nerve to levator ani": [
-   "/nɝv tu ləˈveɪtər ˈeɪnaɪ/",
-   "nurv too luh-VAY-ter AY-ny",
-   "https://www.merriam-webster.com/medical/nerve%20to%20levator%20ani"
+   "/nɝv tu lɪˈveɪtər ˈeɪnaɪ/",
+   "nurv too lih-VAY-ter AY-ny",
+   "https://www.merriam-webster.com/medical/levator%20ani"
   ],
   "Inferior rectal nerve": [
    "/ɪnˈfɪriər ˈrɛktəl nɝv/",
    "in-FEER-ee-er REK-tuhl nurv",
-   "https://www.merriam-webster.com/medical/inferior%20rectal%20nerve"
+   "https://www.merriam-webster.com/medical/rectal"
   ],
   "Perineal nerve": [
    "/ˌpɛrəˈniəl nɝv/",
    "pair-uh-NEE-uhl nurv",
-   "https://www.merriam-webster.com/medical/perineal%20nerve"
+   "https://www.merriam-webster.com/medical/perineal"
   ]
  },
  "pinyin": {

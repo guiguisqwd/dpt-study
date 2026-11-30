@@ -13,7 +13,7 @@
     "en": "Wrist and hand",
     "zh": "腕与手部"
   },
-  "status": "draft",
+  "status": "published",
   "adapter": "standard",
   "viewer": {
     "enabled": true,
