@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "vanatome-human",
+  "atlasVersion": "1.4.0",
+  "buildId": "994e6cc8ffbb212e",
+  "bundleId": "thorax-abdomen-addon",
+  "nodeCount": 15,
+  "structures": [
+    {
+      "id": "coccygeus-muscles",
+      "name": "Coccygeus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -0.1003,
+        -0.4405
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "coccygeus-muscles-coccygeus-muscle-left",
+      "name": "Coccygeus muscle.l",
+      "kind": "part",
+      "parentId": "coccygeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1722,
+        -0.1003,
+        -0.4405
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "coccygeus-muscles-coccygeus-muscle-right",
+      "name": "Coccygeus muscle.r",
+      "kind": "part",
+      "parentId": "coccygeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1722,
+        -0.1003,
+        -0.4405
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "diaphragm",
+      "name": "Diaphragm",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0029,
+        1.9654,
+        0.1188
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "external-intercostal-muscles",
+      "name": "External Intercostals",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        2.6885,
+        -0.0016
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "external-intercostal-muscles-external-intercostal-muscles-left",
+      "name": "External intercostal muscles.l",
+      "kind": "part",
+      "parentId": "external-intercostal-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.5952,
+        2.6885,
+        -0.0016
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "external-intercostal-muscles-external-intercostal-muscles-right",
+      "name": "External intercostal muscles.r",
+      "kind": "part",
+      "parentId": "external-intercostal-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.5952,
+        2.6885,
+        -0.0016
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "iliococcygeus-muscles",
+      "name": "Iliococcygeus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -0.1793,
+        -0.2276
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "iliococcygeus-muscles-iliococcygeus-muscle-left",
+      "name": "Iliococcygeus muscle.l",
+      "kind": "part",
+      "parentId": "iliococcygeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1608,
+        -0.1793,
+        -0.2276
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "iliococcygeus-muscles-iliococcygeus-muscle-right",
+      "name": "Iliococcygeus muscle.r",
+      "kind": "part",
+      "parentId": "iliococcygeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1608,
+        -0.1793,
+        -0.2276
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "innermost-intercostal-muscles",
+      "name": "Innermost Intercostals",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        2.6252,
+        0.0221
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "innermost-intercostal-muscles-innermost-intercostal-muscles-left",
+      "name": "Innermost intercostal muscles.l",
+      "kind": "part",
+      "parentId": "innermost-intercostal-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.6241,
+        2.6252,
+        0.0221
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "innermost-intercostal-muscles-innermost-intercostal-muscles-right",
+      "name": "Innermost intercostal muscles.r",
+      "kind": "part",
+      "parentId": "innermost-intercostal-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.6241,
+        2.6252,
+        0.0221
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "internal-intercostal-muscles",
+      "name": "Internal Intercostals",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        2.6003,
+        0.0635
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "internal-intercostal-muscles-internal-intercostal-muscles-left",
+      "name": "Internal intercostal muscles.l",
+      "kind": "part",
+      "parentId": "internal-intercostal-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.5335,
+        2.6003,
+        0.0635
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "internal-intercostal-muscles-internal-intercostal-muscles-right",
+      "name": "Internal intercostal muscles.r",
+      "kind": "part",
+      "parentId": "internal-intercostal-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.5335,
+        2.6003,
+        0.0635
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pubococcygeus-muscles",
+      "name": "Pubococcygeus",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        -0.2292,
+        -0.2006
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "pubococcygeus-muscles-pubococcygeus-muscle-left",
+      "name": "Pubococcygeus muscle.l",
+      "kind": "part",
+      "parentId": "pubococcygeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1158,
+        -0.2292,
+        -0.2006
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "pubococcygeus-muscles-pubococcygeus-muscle-right",
+      "name": "Pubococcygeus muscle.r",
+      "kind": "part",
+      "parentId": "pubococcygeus-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1158,
+        -0.2292,
+        -0.2006
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "transversus-thoracis-muscles",
+      "name": "Transversus Thoracis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        2.878,
+        0.5584
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "transversus-thoracis-muscles-transversus-thoracis-muscle-left",
+      "name": "Transversus thoracis muscle.l",
+      "kind": "part",
+      "parentId": "transversus-thoracis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.3182,
+        2.878,
+        0.5584
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "transversus-thoracis-muscles-transversus-thoracis-muscle-right",
+      "name": "Transversus thoracis muscle.r",
+      "kind": "part",
+      "parentId": "transversus-thoracis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.3182,
+        2.878,
+        0.5584
+      ],
+      "objectCount": 1
+    }
+  ]
+}
