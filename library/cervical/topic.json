@@ -13,7 +13,7 @@
     "en": "Neck",
     "zh": "颈部"
   },
-  "status": "draft",
+  "status": "published",
   "adapter": "standard",
   "viewer": {
     "enabled": true,
