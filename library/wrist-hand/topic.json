@@ -343,6 +343,222 @@
           "right": "hand-muscles-dorsal-interossei-muscles-of-hand-right",
           "left": "hand-muscles-dorsal-interossei-muscles-of-hand-left"
         }
+      },
+      {
+        "id": "flexor-carpi-radialis",
+        "name": {
+          "en": "Flexor carpi radialis",
+          "zh": "桡侧腕屈肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "flexor-carpi-radialis-muscles-flexor-carpi-radialis-right",
+          "left": "flexor-carpi-radialis-muscles-flexor-carpi-radialis-left"
+        }
+      },
+      {
+        "id": "palmaris-longus",
+        "name": {
+          "en": "Palmaris longus",
+          "zh": "掌长肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "palmaris-longus-muscles-palmaris-longus-muscle-right",
+          "left": "palmaris-longus-muscles-palmaris-longus-muscle-left"
+        }
+      },
+      {
+        "id": "flexor-digitorum-profundus",
+        "name": {
+          "en": "Flexor digitorum profundus",
+          "zh": "指深屈肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-right",
+          "left": "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-left"
+        }
+      },
+      {
+        "id": "flexor-pollicis-longus",
+        "name": {
+          "en": "Flexor pollicis longus",
+          "zh": "拇长屈肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "flexor-pollicis-longus-muscles-flexor-pollicis-longus-right",
+          "left": "flexor-pollicis-longus-muscles-flexor-pollicis-longus-left"
+        }
+      },
+      {
+        "id": "extensor-carpi-radialis-longus",
+        "name": {
+          "en": "Extensor carpi radialis longus",
+          "zh": "桡侧腕长伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-right",
+          "left": "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-left"
+        }
+      },
+      {
+        "id": "extensor-carpi-radialis-brevis",
+        "name": {
+          "en": "Extensor carpi radialis brevis",
+          "zh": "桡侧腕短伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-carpi-radialis-brevis-muscles-extensor-carpi-radialis-brevis-right",
+          "left": "extensor-carpi-radialis-brevis-muscles-extensor-carpi-radialis-brevis-left"
+        }
+      },
+      {
+        "id": "extensor-digitorum",
+        "name": {
+          "en": "Extensor digitorum",
+          "zh": "指伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-digitorum-muscles-extensor-digitorum-right",
+          "left": "extensor-digitorum-muscles-extensor-digitorum-left"
+        }
+      },
+      {
+        "id": "extensor-digiti-minimi",
+        "name": {
+          "en": "Extensor digiti minimi",
+          "zh": "小指伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-digiti-minimi-muscles-extensor-digiti-minimi-right",
+          "left": "extensor-digiti-minimi-muscles-extensor-digiti-minimi-left"
+        }
+      },
+      {
+        "id": "abductor-pollicis-longus",
+        "name": {
+          "en": "Abductor pollicis longus",
+          "zh": "拇长展肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "abductor-pollicis-longus-muscles-abductor-pollicis-longus-right",
+          "left": "abductor-pollicis-longus-muscles-abductor-pollicis-longus-left"
+        }
+      },
+      {
+        "id": "extensor-pollicis-brevis",
+        "name": {
+          "en": "Extensor pollicis brevis",
+          "zh": "拇短伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-pollicis-brevis-muscles-extensor-pollicis-brevis-right",
+          "left": "extensor-pollicis-brevis-muscles-extensor-pollicis-brevis-left"
+        }
+      },
+      {
+        "id": "extensor-pollicis-longus",
+        "name": {
+          "en": "Extensor pollicis longus",
+          "zh": "拇长伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-pollicis-longus-muscles-extensor-pollicis-longus-right",
+          "left": "extensor-pollicis-longus-muscles-extensor-pollicis-longus-left"
+        }
+      },
+      {
+        "id": "extensor-indicis",
+        "name": {
+          "en": "Extensor indicis",
+          "zh": "示指伸肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-indicis-muscles-extensor-indicis-right",
+          "left": "extensor-indicis-muscles-extensor-indicis-left"
+        }
+      },
+      {
+        "id": "flexor-carpi-ulnaris-humeral-head",
+        "name": {
+          "en": "Humeral head of flexor carpi ulnaris",
+          "zh": "尺侧腕屈肌肱头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "flexor-carpi-ulnaris-muscles-humeral-head-of-flexor-carpi-ulnaris-right",
+          "left": "flexor-carpi-ulnaris-muscles-humeral-head-of-flexor-carpi-ulnaris-left"
+        }
+      },
+      {
+        "id": "flexor-carpi-ulnaris-ulnar-head",
+        "name": {
+          "en": "Ulnar head of flexor carpi ulnaris",
+          "zh": "尺侧腕屈肌尺头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "flexor-carpi-ulnaris-muscles-ulnar-head-of-flexor-carpi-ulnaris-right",
+          "left": "flexor-carpi-ulnaris-muscles-ulnar-head-of-flexor-carpi-ulnaris-left"
+        }
+      },
+      {
+        "id": "flexor-digitorum-superficialis-humero-ulnar-head",
+        "name": {
+          "en": "Humero-ulnar head of flexor digitorum superficialis",
+          "zh": "指浅屈肌肱尺头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "flexor-digitorum-superficialis-muscles-humero-ulnar-head-of-flexor-digitorum-superficialis-right",
+          "left": "flexor-digitorum-superficialis-muscles-humero-ulnar-head-of-flexor-digitorum-superficialis-left"
+        }
+      },
+      {
+        "id": "flexor-digitorum-superficialis-radial-head",
+        "name": {
+          "en": "Radial head of flexor digitorum superficialis",
+          "zh": "指浅屈肌桡头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "flexor-digitorum-superficialis-muscles-radial-head-of-flexor-digitorum-superficialis-right",
+          "left": "flexor-digitorum-superficialis-muscles-radial-head-of-flexor-digitorum-superficialis-left"
+        }
+      },
+      {
+        "id": "extensor-carpi-ulnaris-humeral-head",
+        "name": {
+          "en": "Humeral head of extensor carpi ulnaris",
+          "zh": "尺侧腕伸肌肱头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-carpi-ulnaris-muscles-humeral-head-of-extensor-carpi-ulnaris-right",
+          "left": "extensor-carpi-ulnaris-muscles-humeral-head-of-extensor-carpi-ulnaris-left"
+        }
+      },
+      {
+        "id": "extensor-carpi-ulnaris-ulnar-head",
+        "name": {
+          "en": "Ulnar head of extensor carpi ulnaris",
+          "zh": "尺侧腕伸肌尺头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "extensor-carpi-ulnaris-muscles-ulnar-head-of-extensor-carpi-ulnaris-right",
+          "left": "extensor-carpi-ulnaris-muscles-ulnar-head-of-extensor-carpi-ulnaris-left"
+        }
       }
     ]
   },
@@ -361,7 +577,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "flexor-carpi-radialis"
     },
     {
       "id": "palmaris-longus",
@@ -377,7 +593,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "palmaris-longus"
     },
     {
       "id": "flexor-carpi-ulnaris",
@@ -428,7 +644,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null,
+      "modelTermId": "flexor-digitorum-profundus",
       "aliases": [
         "profundus"
       ]
@@ -447,7 +663,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "flexor-pollicis-longus"
     },
     {
       "id": "extensor-carpi-radialis-longus",
@@ -463,7 +679,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null,
+      "modelTermId": "extensor-carpi-radialis-longus",
       "aliases": [
         "radial extensors",
         "radial wrist extensors"
@@ -482,7 +698,7 @@
         "movement",
         "review"
       ],
-      "modelTermId": null,
+      "modelTermId": "extensor-carpi-radialis-brevis",
       "aliases": [
         "radial extensors",
         "radial wrist extensors"
@@ -502,7 +718,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-digitorum"
     },
     {
       "id": "extensor-digiti-minimi",
@@ -517,7 +733,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-digiti-minimi"
     },
     {
       "id": "extensor-carpi-ulnaris",
@@ -548,7 +764,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "abductor-pollicis-longus"
     },
     {
       "id": "extensor-pollicis-brevis",
@@ -564,7 +780,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-pollicis-brevis"
     },
     {
       "id": "extensor-pollicis-longus",
@@ -580,7 +796,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-pollicis-longus"
     },
     {
       "id": "extensor-indicis",
@@ -595,7 +811,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "extensor-indicis"
     },
     {
       "id": "abductor-pollicis-brevis",
