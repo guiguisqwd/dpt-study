@@ -1,0 +1,238 @@
+{
+  "chapter": "thorax-abdomen",
+  "built": "2026-11-29",
+  "config": "library/thorax-abdomen/3d/atlas-addon.json",
+  "source": {
+    "repository": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "commit": "bb293be456f6d2245191f37752d14ec76894740d",
+    "zipSha256": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736",
+    "blendSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+    "license": "CC BY-SA 4.0 (Z-Anatomy; derived from BodyParts3D, CC BY-SA 2.1 JP)"
+  },
+  "exporter": {
+    "upstream": "https://github.com/vixotic/Vanatome/blob/8185b3fa46a1dbefdd907390918c57954fd9b816/tools/anatomy/blender/export_batch.py",
+    "sha256": "bee6407e659a3da8b1abe66ef14914295f729d891533201f2eee2fb96ca09783",
+    "license": "MIT (Vanatome contributors); vendored unchanged"
+  },
+  "blenderVersion": "5.2.0 LTS",
+  "glbSha256": "a8781c26a36cc07ef637cd9cfb6cb5eb66daecbc2e0cd74fda14832b5de746d0",
+  "glbBytes": 3238224,
+  "objectCount": 15,
+  "meshes": {
+    "coccygeus-muscles-coccygeus-muscle-left": {
+      "source": "Coccygeus muscle.l",
+      "minMetres": [
+        0.0024,
+        0.8366,
+        -0.0774
+      ],
+      "maxMetres": [
+        0.0467,
+        0.8776,
+        -0.0485
+      ]
+    },
+    "coccygeus-muscles-coccygeus-muscle-right": {
+      "source": "Coccygeus muscle.r",
+      "minMetres": [
+        -0.0467,
+        0.8366,
+        -0.0774
+      ],
+      "maxMetres": [
+        -0.0024,
+        0.8776,
+        -0.0485
+      ]
+    },
+    "diaphragm": {
+      "source": "Diaphragm",
+      "minMetres": [
+        -0.1258,
+        1.0423,
+        -0.067
+      ],
+      "maxMetres": [
+        0.125,
+        1.2622,
+        0.1009
+      ]
+    },
+    "external-intercostal-muscles-external-intercostal-muscles-left": {
+      "source": "External intercostal muscles.l",
+      "minMetres": [
+        0.0291,
+        1.0694,
+        -0.0977
+      ],
+      "maxMetres": [
+        0.141,
+        1.4416,
+        0.0972
+      ]
+    },
+    "external-intercostal-muscles-external-intercostal-muscles-right": {
+      "source": "External intercostal muscles.r",
+      "minMetres": [
+        -0.141,
+        1.0694,
+        -0.0977
+      ],
+      "maxMetres": [
+        -0.0291,
+        1.4416,
+        0.0972
+      ]
+    },
+    "iliococcygeus-muscles-iliococcygeus-muscle-left": {
+      "source": "Iliococcygeus muscle.l",
+      "minMetres": [
+        0.0,
+        0.8235,
+        -0.0704
+      ],
+      "maxMetres": [
+        0.0459,
+        0.8682,
+        0.0054
+      ]
+    },
+    "iliococcygeus-muscles-iliococcygeus-muscle-right": {
+      "source": "Iliococcygeus muscle.r",
+      "minMetres": [
+        -0.0459,
+        0.8235,
+        -0.0704
+      ],
+      "maxMetres": [
+        -0.0,
+        0.8682,
+        0.0054
+      ]
+    },
+    "innermost-intercostal-muscles-innermost-intercostal-muscles-left": {
+      "source": "Innermost intercostal muscles.l",
+      "minMetres": [
+        0.0432,
+        1.084,
+        -0.0905
+      ],
+      "maxMetres": [
+        0.1351,
+        1.4089,
+        0.0969
+      ]
+    },
+    "innermost-intercostal-muscles-innermost-intercostal-muscles-right": {
+      "source": "Innermost intercostal muscles.r",
+      "minMetres": [
+        -0.1351,
+        1.084,
+        -0.0905
+      ],
+      "maxMetres": [
+        -0.0432,
+        1.4089,
+        0.0969
+      ]
+    },
+    "internal-intercostal-muscles-internal-intercostal-muscles-left": {
+      "source": "Internal intercostal muscles.l",
+      "minMetres": [
+        0.0134,
+        1.0779,
+        -0.094
+      ],
+      "maxMetres": [
+        0.1391,
+        1.4079,
+        0.1121
+      ]
+    },
+    "internal-intercostal-muscles-internal-intercostal-muscles-right": {
+      "source": "Internal intercostal muscles.r",
+      "minMetres": [
+        -0.1391,
+        1.0779,
+        -0.094
+      ],
+      "maxMetres": [
+        -0.0134,
+        1.4079,
+        0.1121
+      ]
+    },
+    "pubococcygeus-muscles-pubococcygeus-muscle-left": {
+      "source": "Pubococcygeus muscle.l",
+      "minMetres": [
+        -0.0001,
+        0.8145,
+        -0.0754
+      ],
+      "maxMetres": [
+        0.0332,
+        0.8628,
+        0.0181
+      ]
+    },
+    "pubococcygeus-muscles-pubococcygeus-muscle-right": {
+      "source": "Pubococcygeus muscle.r",
+      "minMetres": [
+        -0.0332,
+        0.8145,
+        -0.0754
+      ],
+      "maxMetres": [
+        0.0001,
+        0.8628,
+        0.0181
+      ]
+    },
+    "transversus-thoracis-muscles-transversus-thoracis-muscle-left": {
+      "source": "Transversus thoracis muscle.l",
+      "minMetres": [
+        0.0027,
+        1.2081,
+        0.0545
+      ],
+      "maxMetres": [
+        0.0882,
+        1.3571,
+        0.105
+      ]
+    },
+    "transversus-thoracis-muscles-transversus-thoracis-muscle-right": {
+      "source": "Transversus thoracis muscle.r",
+      "minMetres": [
+        -0.0882,
+        1.2081,
+        0.0545
+      ],
+      "maxMetres": [
+        -0.0027,
+        1.3571,
+        0.105
+      ]
+    }
+  },
+  "mappingNotes": [
+    {
+      "structure": "diaphragm",
+      "showAs": "Diaphragm",
+      "zAnatomyName": "Diaphragm",
+      "why": "One unpaired mesh for the whole diaphragm, so there is no left or right structure. Measured 2026-11-29: top of the dome 1.262 m, about 2 cm above the tip of the xiphoid process; lowest point of the crura 1.042 m, between the lower borders of L2 and L3."
+    },
+    {
+      "structure": "external-intercostal-muscles",
+      "showAs": "External intercostals",
+      "zAnatomyName": "External intercostal muscles",
+      "why": "One mesh per side for all eleven spaces; a single space cannot be selected. The same holds for the internal and innermost intercostals."
+    },
+    {
+      "structure": "pubococcygeus-muscles",
+      "showAs": "Pubococcygeus",
+      "zAnatomyName": "Pubococcygeus muscle",
+      "why": "The Z-Anatomy source has pubococcygeus, iliococcygeus and coccygeus meshes but no separate puborectalis mesh, so puborectalis is not exported and stays a model gap in the chapter."
+    }
+  ]
+}

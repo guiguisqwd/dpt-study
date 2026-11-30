@@ -2,6 +2,78 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-11-30",
+   "day": null,
+   "week": 8,
+   "chapter": "lumbar",
+   "kind": "supplement",
+   "out": "2026-11-30-第8周-腰部四穴与下背四肌",
+   "title": {
+    "zh": "悬枢、三焦俞、肓门、腰眼 · 下背部四块肌肉",
+    "en": "GV5, BL22, BL51, EX-B7 · four muscles of the lower back"
+   },
+   "acupoints": [
+    [
+     "悬枢",
+     "Xuánshū",
+     "GV5"
+    ],
+    [
+     "三焦俞",
+     "Sānjiāoshū",
+     "BL22"
+    ],
+    [
+     "肓门",
+     "Huāngmén",
+     "BL51"
+    ],
+    [
+     "腰眼",
+     "Yāoyǎn",
+     "EX-B7"
+    ]
+   ],
+   "muscles": [
+    [
+     "Iliocostalis lumborum",
+     "腰髂肋肌"
+    ],
+    [
+     "Longissimus thoracis",
+     "胸最长肌"
+    ],
+    [
+     "Multifidus",
+     "多裂肌"
+    ],
+    [
+     "Quadratus lumborum",
+     "腰方肌"
+    ]
+   ],
+   "tags": {
+    "vertical": [
+     "解剖学/背部/腰背部固有肌",
+     "解剖学/腹后壁/腰方肌",
+     "中医针灸对照/经络/督脉",
+     "中医针灸对照/经络/足太阳膀胱经",
+     "中医针灸对照/经外奇穴/背部"
+    ],
+    "horizontal": [
+     "中西医对照/穴位-触发点",
+     "体表定位/骨度分寸",
+     "针刺安全/危险结构",
+     "来源不一致",
+     "看图标注",
+     "记忆法"
+    ]
+   },
+   "figures": 7,
+   "path": "daily/2026-11-30/index.html",
+   "md": "daily/2026-11-30/2026-11-30-第8周-腰部四穴与下背四肌.md"
+  },
+  {
    "date": "2026-10-18",
    "day": null,
    "week": 2,

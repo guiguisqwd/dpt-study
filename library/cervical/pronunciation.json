@@ -1,0 +1,351 @@
+{
+ "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07).",
+ "unchecked": "Dictionary pages could not be opened from the authoring environment, so the links and transcriptions have not been checked against the dictionary audio (see 制作记录.md).",
+ "terms": {
+  "Sternocleidomastoid": [
+   "/ˌstɜːrnoʊˌklaɪdoʊˈmæstɔɪd/",
+   "stur-noh-kly-doh-MAS-toyd",
+   "https://www.merriam-webster.com/medical/sternocleidomastoid"
+  ],
+  "Scalenus anterior": [
+   "/skeɪˈliːnəs ænˈtɪriər/",
+   "skay-LEE-nuhs an-TEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/scalenus"
+  ],
+  "Scalenus medius": [
+   "/skeɪˈliːnəs ˈmiːdiəs/",
+   "skay-LEE-nuhs MEE-dee-uhs",
+   "https://www.merriam-webster.com/medical/scalenus"
+  ],
+  "Scalenus posterior": [
+   "/skeɪˈliːnəs pɑːˈstɪriər/",
+   "skay-LEE-nuhs pah-STEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/scalenus"
+  ],
+  "Longus colli": [
+   "/ˈlɔːŋɡəs ˈkɑːlaɪ/",
+   "LONG-guhs KOL-eye",
+   "https://www.merriam-webster.com/medical/longus%20colli"
+  ],
+  "Longus capitis": [
+   "/ˈlɔːŋɡəs ˈkæpɪtɪs/",
+   "LONG-guhs KAP-ih-tis",
+   "https://www.merriam-webster.com/medical/longus%20capitis"
+  ],
+  "Splenius capitis": [
+   "/ˈspliːniəs ˈkæpɪtɪs/",
+   "SPLEE-nee-uhs KAP-ih-tis",
+   "https://www.merriam-webster.com/medical/splenius%20capitis"
+  ],
+  "Splenius cervicis": [
+   "/ˈspliːniəs ˈsɜːrvɪsɪs/",
+   "SPLEE-nee-uhs SUR-vih-sis",
+   "https://www.merriam-webster.com/medical/splenius%20cervicis"
+  ],
+  "Semispinalis capitis": [
+   "/ˌsɛmispaɪˈneɪlɪs ˈkæpɪtɪs/",
+   "sem-ee-spy-NAY-lis KAP-ih-tis",
+   "https://www.merriam-webster.com/medical/semispinalis"
+  ],
+  "Semispinalis cervicis": [
+   "/ˌsɛmispaɪˈneɪlɪs ˈsɜːrvɪsɪs/",
+   "sem-ee-spy-NAY-lis SUR-vih-sis",
+   "https://www.merriam-webster.com/medical/semispinalis"
+  ],
+  "Rectus capitis posterior major": [
+   "/ˈrɛktəs ˈkæpɪtɪs pɑːˈstɪriər ˈmeɪdʒər/",
+   "REK-tuhs KAP-ih-tis pah-STEER-ee-uhr MAY-juhr",
+   "https://www.merriam-webster.com/medical/rectus%20capitis%20posterior%20major"
+  ],
+  "Rectus capitis posterior minor": [
+   "/ˈrɛktəs ˈkæpɪtɪs pɑːˈstɪriər ˈmaɪnər/",
+   "REK-tuhs KAP-ih-tis pah-STEER-ee-uhr MY-nuhr",
+   "https://www.merriam-webster.com/medical/rectus%20capitis%20posterior%20minor"
+  ],
+  "Obliquus capitis superior": [
+   "/əˈblaɪkwəs ˈkæpɪtɪs suːˈpɪriər/",
+   "uh-BLY-kwuhs KAP-ih-tis soo-PEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/obliquus%20capitis%20superior"
+  ],
+  "Obliquus capitis inferior": [
+   "/əˈblaɪkwəs ˈkæpɪtɪs ɪnˈfɪriər/",
+   "uh-BLY-kwuhs KAP-ih-tis in-FEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/obliquus%20capitis%20inferior"
+  ],
+  "Uncinate process": [
+   "/ˈʌnsɪnət ˈprɑːsɛs/",
+   "UN-sih-nuht PRAH-ses",
+   "https://www.merriam-webster.com/medical/uncinate%20process"
+  ],
+  "Transverse foramen": [
+   "/trænsˈvɜːrs fəˈreɪmən/",
+   "trans-VURS fuh-RAY-muhn",
+   "https://www.merriam-webster.com/medical/foramen"
+  ],
+  "Anterior tubercle of the transverse process": [
+   "/ænˈtɪriər ˈtuːbərkəl əv ðə trænsˈvɜːrs ˈprɑːsɛs/",
+   "an-TEER-ee-uhr TOO-buhr-kuhl uhv thuh trans-VURS PRAH-ses",
+   "https://www.merriam-webster.com/medical/tubercle"
+  ],
+  "Posterior tubercle of the transverse process": [
+   "/pɑːˈstɪriər ˈtuːbərkəl əv ðə trænsˈvɜːrs ˈprɑːsɛs/",
+   "pah-STEER-ee-uhr TOO-buhr-kuhl uhv thuh trans-VURS PRAH-ses",
+   "https://www.merriam-webster.com/medical/tubercle"
+  ],
+  "Articular process": [
+   "/ɑːrˈtɪkjələr ˈprɑːsɛs/",
+   "ar-TIK-yuh-luhr PRAH-ses",
+   "https://www.merriam-webster.com/medical/articular%20process"
+  ],
+  "Intervertebral foramen": [
+   "/ˌɪntərˈvɜːrtəbrəl fəˈreɪmən/",
+   "in-tuhr-VUR-tuh-bruhl fuh-RAY-muhn",
+   "https://www.merriam-webster.com/medical/intervertebral%20foramen"
+  ],
+  "Anterior arch of the atlas": [
+   "/ænˈtɪriər ɑːrtʃ əv ði ˈætləs/",
+   "an-TEER-ee-uhr ARCH uhv thee AT-luhs",
+   "https://www.merriam-webster.com/medical/atlas"
+  ],
+  "Posterior arch of the atlas": [
+   "/pɑːˈstɪriər ɑːrtʃ əv ði ˈætləs/",
+   "pah-STEER-ee-uhr ARCH uhv thee AT-luhs",
+   "https://www.merriam-webster.com/medical/atlas"
+  ],
+  "Lateral mass of the atlas": [
+   "/ˈlætərəl mæs əv ði ˈætləs/",
+   "LAT-uh-ruhl MAS uhv thee AT-luhs",
+   "https://www.merriam-webster.com/medical/atlas"
+  ],
+  "Transverse process of the atlas": [
+   "/trænsˈvɜːrs ˈprɑːsɛs əv ði ˈætləs/",
+   "trans-VURS PRAH-ses uhv thee AT-luhs",
+   "https://www.merriam-webster.com/medical/transverse%20process"
+  ],
+  "Groove for the vertebral artery": [
+   "/ɡruːv fər ðə ˈvɜːrtəbrəl ˈɑːrtəri/",
+   "GROOV fuhr thuh VUR-tuh-bruhl AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/vertebral%20artery"
+  ],
+  "Dens": [
+   "/dɛnz/",
+   "DENZ",
+   "https://www.merriam-webster.com/medical/dens"
+  ],
+  "Spinous process of the axis": [
+   "/ˈspaɪnəs ˈprɑːsɛs əv ði ˈæksɪs/",
+   "SPY-nuhs PRAH-ses uhv thee AK-sis",
+   "https://www.merriam-webster.com/medical/spinous%20process"
+  ],
+  "Spinous process of C7": [
+   "/ˈspaɪnəs ˈprɑːsɛs əv siː ˈsɛvən/",
+   "SPY-nuhs PRAH-ses uhv SEE SEV-uhn",
+   "https://www.merriam-webster.com/medical/spinous%20process"
+  ],
+  "Occipital condyle": [
+   "/ɑːkˈsɪpɪtəl ˈkɑːndaɪl/",
+   "ok-SIP-ih-tuhl KON-dyl",
+   "https://www.merriam-webster.com/medical/occipital%20condyle"
+  ],
+  "External occipital protuberance": [
+   "/ɪkˈstɜːrnəl ɑːkˈsɪpɪtəl proʊˈtuːbərəns/",
+   "ik-STUR-nuhl ok-SIP-ih-tuhl proh-TOO-buh-ruhns",
+   "https://www.merriam-webster.com/medical/external%20occipital%20protuberance"
+  ],
+  "Superior nuchal line": [
+   "/suːˈpɪriər ˈnuːkəl laɪn/",
+   "soo-PEER-ee-uhr NOO-kuhl LYNE",
+   "https://www.merriam-webster.com/medical/nuchal%20line"
+  ],
+  "Inferior nuchal line": [
+   "/ɪnˈfɪriər ˈnuːkəl laɪn/",
+   "in-FEER-ee-uhr NOO-kuhl LYNE",
+   "https://www.merriam-webster.com/medical/nuchal%20line"
+  ],
+  "Mastoid process": [
+   "/ˈmæstɔɪd ˈprɑːsɛs/",
+   "MAS-toyd PRAH-ses",
+   "https://www.merriam-webster.com/medical/mastoid%20process"
+  ],
+  "Scalene tubercle": [
+   "/ˈskeɪliːn ˈtuːbərkəl/",
+   "SKAY-leen TOO-buhr-kuhl",
+   "https://www.merriam-webster.com/medical/scalene%20tubercle"
+  ],
+  "Atlas": [
+   "/ˈætləs/",
+   "AT-luhs",
+   "https://www.merriam-webster.com/medical/atlas"
+  ],
+  "Axis": [
+   "/ˈæksɪs/",
+   "AK-sis",
+   "https://www.merriam-webster.com/medical/axis"
+  ],
+  "Vertebra prominens": [
+   "/ˈvɜːrtəbrə ˈprɑːmɪnɛnz/",
+   "VUR-tuh-bruh PROM-ih-nenz",
+   "https://www.merriam-webster.com/medical/vertebra%20prominens"
+  ],
+  "Occipital bone": [
+   "/ɑːkˈsɪpɪtəl boʊn/",
+   "ok-SIP-ih-tuhl BOHN",
+   "https://www.merriam-webster.com/medical/occipital%20bone"
+  ],
+  "First rib": [
+   "/fɜːrst rɪb/",
+   "FURST RIB",
+   "https://www.merriam-webster.com/medical/rib"
+  ],
+  "Atlanto-occipital joint": [
+   "/ætˌlæntoʊ ɑːkˈsɪpɪtəl dʒɔɪnt/",
+   "at-lan-toh-ok-SIP-ih-tuhl JOYNT",
+   "https://www.merriam-webster.com/medical/atlanto-occipital"
+  ],
+  "Atlanto-axial joint": [
+   "/ætˌlæntoʊ ˈæksiəl dʒɔɪnt/",
+   "at-lan-toh-AK-see-uhl JOYNT",
+   "https://www.merriam-webster.com/medical/atlantoaxial"
+  ],
+  "Facet joint": [
+   "/ˈfæsɪt dʒɔɪnt/",
+   "FAS-it JOYNT",
+   "https://www.merriam-webster.com/medical/facet%20joint"
+  ],
+  "Uncovertebral joint": [
+   "/ˌʌŋkoʊˈvɜːrtəbrəl dʒɔɪnt/",
+   "ung-koh-VUR-tuh-bruhl JOYNT",
+   "https://www.merriam-webster.com/medical/uncovertebral"
+  ],
+  "Intervertebral disc": [
+   "/ˌɪntərˈvɜːrtəbrəl dɪsk/",
+   "in-tuhr-VUR-tuh-bruhl DISK",
+   "https://www.merriam-webster.com/medical/intervertebral%20disk"
+  ],
+  "Transverse ligament of the atlas": [
+   "/trænsˈvɜːrs ˈlɪɡəmənt əv ði ˈætləs/",
+   "trans-VURS LIG-uh-muhnt uhv thee AT-luhs",
+   "https://www.merriam-webster.com/medical/transverse%20ligament"
+  ],
+  "Alar ligament": [
+   "/ˈeɪlər ˈlɪɡəmənt/",
+   "AY-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/alar%20ligament"
+  ],
+  "Nuchal ligament": [
+   "/ˈnuːkəl ˈlɪɡəmənt/",
+   "NOO-kuhl LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/ligamentum%20nuchae"
+  ],
+  "Anterior longitudinal ligament": [
+   "/ænˈtɪriər ˌlɑːndʒɪˈtuːdɪnəl ˈlɪɡəmənt/",
+   "an-TEER-ee-uhr lon-jih-TOO-dih-nuhl LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/anterior%20longitudinal%20ligament"
+  ],
+  "Posterior longitudinal ligament": [
+   "/pɑːˈstɪriər ˌlɑːndʒɪˈtuːdɪnəl ˈlɪɡəmənt/",
+   "pah-STEER-ee-uhr lon-jih-TOO-dih-nuhl LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/posterior%20longitudinal%20ligament"
+  ],
+  "Ligamentum flavum": [
+   "/ˌlɪɡəˈmɛntəm ˈfleɪvəm/",
+   "lig-uh-MEN-tuhm FLAY-vuhm",
+   "https://www.merriam-webster.com/medical/ligamentum%20flavum"
+  ],
+  "Tectorial membrane": [
+   "/tɛkˈtɔːriəl ˈmɛmbreɪn/",
+   "tek-TOR-ee-uhl MEM-brayn",
+   "https://www.merriam-webster.com/medical/tectorial%20membrane"
+  ],
+  "Posterior atlanto-occipital membrane": [
+   "/pɑːˈstɪriər ætˌlæntoʊ ɑːkˈsɪpɪtəl ˈmɛmbreɪn/",
+   "pah-STEER-ee-uhr at-lan-toh-ok-SIP-ih-tuhl MEM-brayn",
+   "https://www.merriam-webster.com/medical/atlanto-occipital"
+  ],
+  "Cervical plexus": [
+   "/ˈsɜːrvɪkəl ˈplɛksəs/",
+   "SUR-vih-kuhl PLEK-suhs",
+   "https://www.merriam-webster.com/medical/cervical%20plexus"
+  ],
+  "Lesser occipital nerve": [
+   "/ˈlɛsər ɑːkˈsɪpɪtəl nɜːrv/",
+   "LES-uhr ok-SIP-ih-tuhl NURV",
+   "https://www.merriam-webster.com/medical/occipital%20nerve"
+  ],
+  "Great auricular nerve": [
+   "/ɡreɪt ɔːˈrɪkjələr nɜːrv/",
+   "GRAYT aw-RIK-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/auricular"
+  ],
+  "Transverse cervical nerve": [
+   "/trænsˈvɜːrs ˈsɜːrvɪkəl nɜːrv/",
+   "trans-VURS SUR-vih-kuhl NURV",
+   "https://www.merriam-webster.com/medical/cervical"
+  ],
+  "Supraclavicular nerves": [
+   "/ˌsuːprəkləˈvɪkjələr nɜːrvz/",
+   "soo-pruh-kluh-VIK-yuh-luhr NURVZ",
+   "https://www.merriam-webster.com/medical/supraclavicular"
+  ],
+  "Ansa cervicalis": [
+   "/ˈænsə ˌsɜːrvɪˈkeɪlɪs/",
+   "AN-suh sur-vih-KAY-lis",
+   "https://www.merriam-webster.com/medical/ansa%20cervicalis"
+  ],
+  "Phrenic nerve": [
+   "/ˈfrɛnɪk nɜːrv/",
+   "FREN-ik NURV",
+   "https://www.merriam-webster.com/medical/phrenic%20nerve"
+  ],
+  "Accessory nerve": [
+   "/ækˈsɛsəri nɜːrv/",
+   "ak-SES-uh-ree NURV",
+   "https://www.merriam-webster.com/medical/accessory%20nerve"
+  ],
+  "Suboccipital nerve": [
+   "/ˌsʌbɑːkˈsɪpɪtəl nɜːrv/",
+   "sub-ok-SIP-ih-tuhl NURV",
+   "https://www.merriam-webster.com/medical/suboccipital"
+  ],
+  "Greater occipital nerve": [
+   "/ˈɡreɪtər ɑːkˈsɪpɪtəl nɜːrv/",
+   "GRAY-tuhr ok-SIP-ih-tuhl NURV",
+   "https://www.merriam-webster.com/medical/occipital%20nerve"
+  ],
+  "Brachial plexus": [
+   "/ˈbreɪkiəl ˈplɛksəs/",
+   "BRAY-kee-uhl PLEK-suhs",
+   "https://www.merriam-webster.com/medical/brachial%20plexus"
+  ],
+  "Anterior ramus": [
+   "/ænˈtɪriər ˈreɪməs/",
+   "an-TEER-ee-uhr RAY-muhs",
+   "https://www.merriam-webster.com/medical/ramus"
+  ],
+  "Posterior ramus": [
+   "/pɑːˈstɪriər ˈreɪməs/",
+   "pah-STEER-ee-uhr RAY-muhs",
+   "https://www.merriam-webster.com/medical/ramus"
+  ],
+  "Interscalene triangle": [
+   "/ˌɪntərˈskeɪliːn ˈtraɪæŋɡəl/",
+   "in-tuhr-SKAY-leen TRY-ang-guhl",
+   "https://www.merriam-webster.com/medical/scalene"
+  ],
+  "Suboccipital triangle": [
+   "/ˌsʌbɑːkˈsɪpɪtəl ˈtraɪæŋɡəl/",
+   "sub-ok-SIP-ih-tuhl TRY-ang-guhl",
+   "https://www.merriam-webster.com/medical/suboccipital"
+  ]
+ },
+ "pinyin": {
+  "Fengchi": "Fēngchí",
+  "Fengfu": "Fēngfǔ",
+  "Yamen": "Yǎmén",
+  "Tianzhu": "Tiānzhù",
+  "Wangu": "Wángǔ",
+  "Dazhui": "Dàzhuī",
+  "Futu": "Fútū",
+  "Renying": "Rényíng"
+ }
+}

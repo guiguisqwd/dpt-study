@@ -2029,7 +2029,7 @@
   {
    "id": "external-intercostals",
    "name": {
-    "en": "External intercostals",
+    "en": "External intercostal muscles",
     "zh": "肋间外肌"
    },
    "origin": {
@@ -2052,11 +2052,8 @@
     "en": "Intercostal nerves (anterior rami of T1–T11)",
     "zh": "肋间神经（T1–T11 前支）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "external-intercostals",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2073,7 +2070,7 @@
   {
    "id": "internal-intercostals",
    "name": {
-    "en": "Internal intercostals",
+    "en": "Internal intercostal muscles",
     "zh": "肋间内肌"
    },
    "origin": {
@@ -2096,11 +2093,8 @@
     "en": "Intercostal nerves (anterior rami of T1–T11)",
     "zh": "肋间神经（T1–T11 前支）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "internal-intercostals",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2117,7 +2111,7 @@
   {
    "id": "innermost-intercostals",
    "name": {
-    "en": "Innermost intercostals",
+    "en": "Innermost intercostal muscles",
     "zh": "肋间最内肌"
    },
    "origin": {
@@ -2140,11 +2134,8 @@
     "en": "Intercostal nerves (anterior rami of T1–T11)",
     "zh": "肋间神经（T1–T11 前支）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "innermost-intercostals",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2184,11 +2175,8 @@
     "en": "Intercostal nerves (anterior rami of T2–T6)",
     "zh": "肋间神经（T2–T6 前支）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "transversus-thoracis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-03"
    ],
@@ -2226,11 +2214,8 @@
     "en": "Motor: phrenic nerve (C3–C5, mainly C4), the only motor supply of each half. Sensory: phrenic nerve for the central part; lower intercostal nerves (given as the 6th–11th, or the lower five or six) for the periphery",
     "zh": "运动：膈神经（C3–C5，以 C4 为主），是每侧膈唯一的运动神经。感觉：中央部由膈神经支配；周边部由下位肋间神经支配（资料写第 6–11 肋间神经，或最下 5–6 对）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "diaphragm",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-04",
     "fig-12"
@@ -2478,8 +2463,8 @@
    },
    "modelTermId": null,
    "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
+    "en": "The 3D model has no separate puborectalis: the Z-Anatomy source it is built from has no mesh for it. Pubococcygeus, iliococcygeus and coccygeus are in the model.",
+    "zh": "3D 模型里没有单独的耻骨直肠肌：模型所用的 Z-Anatomy 源文件没有它的网格。耻骨尾骨肌、髂骨尾骨肌和尾骨肌在模型里有。"
    },
    "diagramIds": [
     "fig-07"
@@ -2520,11 +2505,8 @@
     "en": "Nerve to levator ani (S3–S4) and the inferior rectal and perineal branches of the pudendal nerve (S2–S4)",
     "zh": "肛提肌神经（S3–S4）和阴部神经（S2–S4）的直肠下支、会阴支"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "pubococcygeus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -2565,11 +2547,8 @@
     "en": "Nerve to levator ani (S3–S4; some sources add the inferior rectal nerve)",
     "zh": "肛提肌神经（S3–S4；有资料加上直肠下神经）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "iliococcygeus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -2610,11 +2589,8 @@
     "en": "Anterior rami of S4 and S5",
     "zh": "S4 和 S5 前支"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The 3D model does not include this muscle yet (model gap).",
-    "zh": "3D 模型暂时没有这块肌肉（模型缺项）。"
-   },
+   "modelTermId": "coccygeus",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
