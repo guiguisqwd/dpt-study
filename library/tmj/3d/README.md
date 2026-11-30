@@ -2,27 +2,21 @@
 
 按 `standards/library/steps.md` 的 ST-7，每一章都有自己的 3D 部分。
 
-现状（2026-11-28）：
+现状（2026-11-29）：
 
-- 网页借用肩部章节的 3D 程序（`library/shoulder/3d/`，`?topic=tmj&term=mylohyoid`）。结构映射写在 `../topic.json` 的 `viewer` 里。
-- 自带模型里已有、已经接上的 11 个词条：下颌舌骨肌、颏舌骨肌、茎突舌骨肌、二腹肌前腹、二腹肌后腹、颧大肌、口轮匝肌、眼轮匝肌眶部、眼轮匝肌睑部、颊肌（模型拼作 Bucinator）、颈阔肌。
-- 二腹肌和眼轮匝肌在模型里各分成两块网格，所以各是两个词条，和髋部股二头肌长头、短头的做法一样。肌肉卡片上这两块肌不显示“Explore in 3D”按钮，正文里的 anterior belly、posterior belly、orbital part、palpebral part 带链接。
-- 自带模型**没有**：全部颅骨（下颌骨、颞骨、颧骨、蝶骨、上颌骨、额骨、顶骨、枕骨、鼻骨、舌骨）、四块咀嚼肌（咬肌、颞肌、翼内肌、翼外肌）和枕额肌。所以 21 个骨性标志和这 5 块肌肉现在不能在 3D 中打开，正文里已写明（AN-41）。
+- 网页借用肩部章节的 3D 程序（`library/shoulder/3d/`，`?topic=tmj&term=mandible`）。结构映射写在 `../topic.json` 的 `viewer` 里，共 30 个词条。
+- 自带模型里已有的 11 个词条：下颌舌骨肌、颏舌骨肌、茎突舌骨肌、二腹肌前腹、二腹肌后腹、颧大肌、口轮匝肌、眼轮匝肌眶部、眼轮匝肌睑部、颊肌（模型拼作 Bucinator）、颈阔肌。
+- 本章附加模型（gui 2026-11-29 同意，AN-43）的 19 个词条：
+  - 骨 10 个：下颌骨、颞骨、颧骨、蝶骨、上颌骨、舌骨、额骨、顶骨、枕骨、鼻骨。
+  - 肌肉 9 个：颞肌、翼内肌、咬肌浅部、咬肌深部、翼外肌上头、翼外肌下头、枕额肌额腹（Frontalis）、枕额肌枕腹（Occipitalis）、帽状腱膜。
+- 清单是本目录的 `atlas-addon.json`，产物在 `library/shoulder/3d/public/models/`：`z-anatomy-1.4.0-tmj-addon.glb`（33 块网格，约 2.1 MB）、`tmj-addon.metadata.json`、`tmj-addon.provenance.json`。
+- 重新导出：`python3 site/build/atlas/build-addon.py tmj --blender-python <能 import bpy 的 Python>`，检查是 `python3 site/build/atlas/check-addon.py tmj`。
 
-## 等 gui 同意的事（AN-43，2026-11-29 仍待定）
+模型和正文不完全一样的地方：
 
-要不要给本章导出一个头部附加模型。提议清单在本目录的 `atlas-addon.proposed.json`，共 16 组：
+- **咬肌、翼外肌、枕额肌、二腹肌、眼轮匝肌**在模型里各分成两块网格，所以各是两个词条。肌肉卡片上不显示“Explore in 3D”按钮，改成一句说明；正文里的 superficial part / deep part、superior head / inferior head、frontal belly / occipital belly、anterior belly / posterior belly、orbital part / palpebral part 带链接。
+- **21 个骨性标志**没有单独的标记点，链接打开它所在的整块骨（下颌骨、颞骨或蝶骨）。颧弓由颞骨和颧骨共同构成，链接打开颞骨。
+- 关节盘、韧带和神经没有导出：神经在源文件里是曲线不是网格；关节盘和韧带这次没有问过 gui，没有加。
+- 单块的骨（下颌骨、蝶骨、额骨、枕骨、舌骨）左右共用一块网格。附加模型的组名带 `tmj-` 前缀，以后别的章节再导出同一块骨时 ID 不会重复（QC-09）。
 
-- 骨 10 组：下颌骨、颞骨、颧骨、蝶骨、上颌骨、额骨、顶骨、枕骨、鼻骨、舌骨。
-- 肌肉 6 组：咬肌（浅部、深部）、颞肌、翼内肌、翼外肌（上头、下头）、枕额肌（额腹、枕腹）、帽状腱膜。
-
-清单里的源网格名已对照 Z-Anatomy 源文件核对过，都存在。文件名带 `.proposed`，构建和 CI 不会把它当成已启用的附加模型。
-
-同意以后要做的：
-
-1. 把 `atlas-addon.proposed.json` 改名为 `atlas-addon.json`。
-2. 运行 `python3 site/build/atlas/build-addon.py tmj --blender-python <能 import bpy 的 Python>`，再运行 `python3 site/build/atlas/check-addon.py tmj`。
-3. 在 `../topic.json` 的 `viewer.terms` 里加上这些骨和肌肉，把 5 块肌肉和 21 个骨性标志的 `modelTermId` 接上，去掉对应的 `modelUnavailableReason`。
-4. 在 3D 页面里逐个打开检查位置和左右。
-
-神经（三叉神经、面神经）在 Z-Anatomy 源文件里是曲线，不是网格，这次不提议导出；配图里的神经走行已经取自这些曲线。
+实际打开检查（2026-11-29，本地构建的 3D 页面）：`?topic=tmj&term=mandible`、`temporalis`、`masseter-superficial-part` 三个链接都能打开，颅骨和肌肉显示在正确位置，页面没有脚本报错。其余 27 个词条只做了自动检查（ID 存在、名称对应、左右不反、位置检查），没有逐个点开。

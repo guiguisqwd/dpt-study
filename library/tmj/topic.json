@@ -17,9 +17,129 @@
   "adapter": "standard",
   "viewer": {
     "enabled": true,
-    "defaultTerm": "mylohyoid",
+    "defaultTerm": "mandible",
     "landmarks": [],
     "terms": [
+      {
+        "id": "mandible",
+        "name": {
+          "en": "Mandible",
+          "zh": "下颌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-mandible",
+          "left": "tmj-mandible"
+        }
+      },
+      {
+        "id": "temporal-bone",
+        "name": {
+          "en": "Temporal bone",
+          "zh": "颞骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-temporal-bones-temporal-bone-right",
+          "left": "tmj-temporal-bones-temporal-bone-left"
+        }
+      },
+      {
+        "id": "zygomatic-bone",
+        "name": {
+          "en": "Zygomatic bone",
+          "zh": "颧骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-zygomatic-bones-zygomatic-bone-right",
+          "left": "tmj-zygomatic-bones-zygomatic-bone-left"
+        }
+      },
+      {
+        "id": "sphenoid-bone",
+        "name": {
+          "en": "Sphenoid bone",
+          "zh": "蝶骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-sphenoid-bone",
+          "left": "tmj-sphenoid-bone"
+        }
+      },
+      {
+        "id": "maxilla",
+        "name": {
+          "en": "Maxilla",
+          "zh": "上颌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-maxillae-maxilla-right",
+          "left": "tmj-maxillae-maxilla-left"
+        }
+      },
+      {
+        "id": "hyoid-bone",
+        "name": {
+          "en": "Hyoid bone",
+          "zh": "舌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-hyoid-bone",
+          "left": "tmj-hyoid-bone"
+        }
+      },
+      {
+        "id": "frontal-bone",
+        "name": {
+          "en": "Frontal bone",
+          "zh": "额骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-frontal-bone",
+          "left": "tmj-frontal-bone"
+        }
+      },
+      {
+        "id": "parietal-bone",
+        "name": {
+          "en": "Parietal bone",
+          "zh": "顶骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-parietal-bones-parietal-bone-right",
+          "left": "tmj-parietal-bones-parietal-bone-left"
+        }
+      },
+      {
+        "id": "occipital-bone",
+        "name": {
+          "en": "Occipital bone",
+          "zh": "枕骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-occipital-bone",
+          "left": "tmj-occipital-bone"
+        }
+      },
+      {
+        "id": "nasal-bone",
+        "name": {
+          "en": "Nasal bone",
+          "zh": "鼻骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-nasal-bones-nasal-bone-right",
+          "left": "tmj-nasal-bones-nasal-bone-left"
+        }
+      },
       {
         "id": "mylohyoid",
         "name": {
@@ -151,6 +271,114 @@
           "right": "neck-muscles-platysma-right",
           "left": "neck-muscles-platysma-left"
         }
+      },
+      {
+        "id": "temporalis",
+        "name": {
+          "en": "Temporalis",
+          "zh": "颞肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "temporalis-muscles-temporalis-muscle-right",
+          "left": "temporalis-muscles-temporalis-muscle-left"
+        }
+      },
+      {
+        "id": "medial-pterygoid",
+        "name": {
+          "en": "Medial pterygoid",
+          "zh": "翼内肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "medial-pterygoid-muscles-medial-pterygoid-muscle-right",
+          "left": "medial-pterygoid-muscles-medial-pterygoid-muscle-left"
+        }
+      },
+      {
+        "id": "masseter-superficial-part",
+        "name": {
+          "en": "Superficial part of masseter",
+          "zh": "咬肌浅部"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "masseter-muscles-superficial-part-of-masseter-right",
+          "left": "masseter-muscles-superficial-part-of-masseter-left"
+        }
+      },
+      {
+        "id": "masseter-deep-part",
+        "name": {
+          "en": "Deep part of masseter",
+          "zh": "咬肌深部"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "masseter-muscles-deep-part-of-masseter-right",
+          "left": "masseter-muscles-deep-part-of-masseter-left"
+        }
+      },
+      {
+        "id": "lateral-pterygoid-superior-head",
+        "name": {
+          "en": "Superior head of lateral pterygoid",
+          "zh": "翼外肌上头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-right",
+          "left": "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-left"
+        }
+      },
+      {
+        "id": "lateral-pterygoid-inferior-head",
+        "name": {
+          "en": "Inferior head of lateral pterygoid",
+          "zh": "翼外肌下头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-right",
+          "left": "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-left"
+        }
+      },
+      {
+        "id": "frontalis",
+        "name": {
+          "en": "Frontalis",
+          "zh": "枕额肌额腹"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "occipitofrontalis-muscles-frontalis-muscle-right",
+          "left": "occipitofrontalis-muscles-frontalis-muscle-left"
+        }
+      },
+      {
+        "id": "occipitalis",
+        "name": {
+          "en": "Occipitalis",
+          "zh": "枕额肌枕腹"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "occipitofrontalis-muscles-occipitalis-muscle-right",
+          "left": "occipitofrontalis-muscles-occipitalis-muscle-left"
+        }
+      },
+      {
+        "id": "epicranial-aponeurosis",
+        "name": {
+          "en": "Epicranial aponeurosis",
+          "zh": "帽状腱膜"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "epicranial-aponeurosis-epicranial-aponeurosis-right",
+          "left": "epicranial-aponeurosis-epicranial-aponeurosis-left"
+        }
       }
     ]
   },
@@ -185,7 +413,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "temporalis"
     },
     {
       "id": "medial-pterygoid",
@@ -201,7 +429,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "medial-pterygoid"
     },
     {
       "id": "lateral-pterygoid",
@@ -370,7 +598,7 @@
         "anatomy",
         "movement"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "articular-tubercle",
@@ -385,7 +613,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "postglenoid-tubercle",
@@ -397,7 +625,7 @@
       "chapters": [
         "anatomy"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "zygomatic-arch",
@@ -411,7 +639,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "mastoid-process",
@@ -424,7 +652,7 @@
         "anatomy",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "styloid-process",
@@ -438,7 +666,7 @@
         "innervation",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "condylar-process",
@@ -451,7 +679,7 @@
         "anatomy",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "pterygoid-fovea",
@@ -464,7 +692,7 @@
         "anatomy",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "coronoid-process",
@@ -478,7 +706,7 @@
         "movement",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "mandibular-notch",
@@ -493,7 +721,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "ramus-of-mandible",
@@ -506,7 +734,7 @@
         "anatomy",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "angle-of-mandible",
@@ -521,7 +749,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "mandibular-foramen",
@@ -534,7 +762,7 @@
         "anatomy",
         "innervation"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "mental-foramen",
@@ -547,7 +775,7 @@
         "anatomy",
         "innervation"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "mylohyoid-line",
@@ -559,7 +787,7 @@
       "chapters": [
         "anatomy"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "digastric-fossa",
@@ -571,7 +799,7 @@
       "chapters": [
         "anatomy"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "mental-spines",
@@ -583,7 +811,7 @@
       "chapters": [
         "anatomy"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "lateral-pterygoid-plate",
@@ -595,7 +823,7 @@
       "chapters": [
         "anatomy"
       ],
-      "modelTermId": null
+      "modelTermId": "sphenoid-bone"
     },
     {
       "id": "foramen-ovale",
@@ -609,7 +837,7 @@
         "innervation",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "sphenoid-bone"
     },
     {
       "id": "temporal-fossa",
@@ -624,7 +852,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "infratemporal-fossa",
@@ -639,7 +867,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "sphenoid-bone"
     },
     {
       "id": "mandible",
@@ -655,7 +883,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "mandible"
     },
     {
       "id": "temporal-bone",
@@ -669,7 +897,7 @@
         "innervation",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "temporal-bone"
     },
     {
       "id": "zygomatic-bone",
@@ -682,7 +910,7 @@
         "anatomy",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "zygomatic-bone"
     },
     {
       "id": "sphenoid-bone",
@@ -694,7 +922,7 @@
       "chapters": [
         "anatomy"
       ],
-      "modelTermId": null,
+      "modelTermId": "sphenoid-bone",
       "aliases": [
         "sphenoid"
       ]
@@ -712,7 +940,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "maxilla"
     },
     {
       "id": "hyoid-bone",
@@ -726,7 +954,7 @@
         "movement",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "hyoid-bone"
     },
     {
       "id": "temporomandibular-joint",

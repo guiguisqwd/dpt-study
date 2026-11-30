@@ -2232,8 +2232,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull and none of the four muscles of mastication; adding them needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有颅骨，也没有四块咀嚼肌；补上它们需要先经用户同意（见本章制作记录）。"
+        "en": "The 3D model shows this muscle as two separate meshes, the superficial part and the deep part; the links in the text open each part.",
+        "zh": "3D 模型把这块肌分成浅部和深部两块网格；正文里的链接分别打开浅部和深部。"
       },
       "diagramIds": [
         "fig-04"
@@ -2280,11 +2280,7 @@
         "en": "Deep temporal nerves (anterior and posterior; a middle branch is also described), from the anterior division of the mandibular nerve (CN V3)",
         "zh": "颞深神经（前、后两支，也有资料另列中间支），发自下颌神经（CN V3）前干"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull and none of the four muscles of mastication; adding them needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有颅骨，也没有四块咀嚼肌；补上它们需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "temporalis",
       "diagramIds": [
         "fig-04"
       ],
@@ -2299,7 +2295,8 @@
         "b-kenhub-temporal-fossa"
       ],
       "color": "#2f7f8f",
-      "letter": "Te"
+      "letter": "Te",
+      "modelUnavailableReason": null
     },
     {
       "id": "medial-pterygoid",
@@ -2327,11 +2324,7 @@
         "en": "Nerve to medial pterygoid, from the main trunk of the mandibular nerve (CN V3) before it divides; the same nerve supplies tensor veli palatini and tensor tympani",
         "zh": "翼内肌神经，发自下颌神经（CN V3）分叉之前的主干；同一条神经还支配腭帆张肌和鼓膜张肌"
       },
-      "modelTermId": null,
-      "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull and none of the four muscles of mastication; adding them needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有颅骨，也没有四块咀嚼肌；补上它们需要先经用户同意（见本章制作记录）。"
-      },
+      "modelTermId": "medial-pterygoid",
       "diagramIds": [
         "fig-05"
       ],
@@ -2345,7 +2338,8 @@
         "b-kenhub-mandible"
       ],
       "color": "#7a5aa6",
-      "letter": "MP"
+      "letter": "MP",
+      "modelUnavailableReason": null
     },
     {
       "id": "lateral-pterygoid",
@@ -2375,8 +2369,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull and none of the four muscles of mastication; adding them needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有颅骨，也没有四块咀嚼肌；补上它们需要先经用户同意（见本章制作记录）。"
+        "en": "The 3D model shows this muscle as two separate meshes, the superior head and the inferior head; the links in the text open each head.",
+        "zh": "3D 模型把这块肌分成上头和下头两块网格；正文里的链接分别打开上头和下头。"
       },
       "diagramIds": [
         "fig-05"
@@ -2592,8 +2586,8 @@
       },
       "modelTermId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no occipitofrontalis; adding it needs the owner's approval (see the chapter record).",
-        "zh": "自带 3D 模型没有枕额肌；补上它需要先经用户同意（见本章制作记录）。"
+        "en": "The 3D model shows this muscle as two separate meshes, the frontal belly and the occipital belly, joined by the epicranial aponeurosis; the links in the text open each belly.",
+        "zh": "3D 模型把这块肌分成额腹和枕腹两块网格，中间是帽状腱膜；正文里的链接分别打开额腹和枕腹。"
       },
       "diagramIds": [
         "fig-07"
@@ -2828,11 +2822,11 @@
         "j-radiopaedia-tmj",
         "b-tma-temporal"
       ],
-      "modelTermId": null,
+      "modelTermId": "temporal-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the temporal bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开颞骨。"
       },
       "diagramIds": [
         "fig-01",
@@ -2855,11 +2849,11 @@
         "j-statpearls-tmj",
         "j-elsevier-disc"
       ],
-      "modelTermId": null,
+      "modelTermId": "temporal-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the temporal bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开颞骨。"
       },
       "diagramIds": [
         "fig-01",
@@ -2880,11 +2874,11 @@
         "j-statpearls-tmj",
         "j-tma-tmj"
       ],
-      "modelTermId": null,
+      "modelTermId": "temporal-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the temporal bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开颞骨。"
       },
       "diagramIds": [
         "fig-03"
@@ -2906,11 +2900,11 @@
         "b-kenhub-infratemporal",
         "m-kenhub-mastication"
       ],
-      "modelTermId": null,
+      "modelTermId": "temporal-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the temporal bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开颞骨。"
       },
       "diagramIds": [
         "fig-01",
@@ -2931,11 +2925,11 @@
         "b-tma-temporal",
         "s-kenhub-digastric"
       ],
-      "modelTermId": null,
+      "modelTermId": "temporal-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the temporal bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开颞骨。"
       },
       "diagramIds": [
         "fig-01",
@@ -2957,11 +2951,11 @@
         "s-kenhub-stylohyoid",
         "n-tma-facial"
       ],
-      "modelTermId": null,
+      "modelTermId": "temporal-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the temporal bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开颞骨。"
       },
       "diagramIds": [
         "fig-01",
@@ -2985,11 +2979,11 @@
         "j-statpearls-tmj",
         "j-wsu-tmj"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3012,11 +3006,11 @@
         "m-elsevier-lp",
         "j-radiopaedia-tmj"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3040,11 +3034,11 @@
         "m-kenhub-mastication",
         "m-elsevier-masseter-deep"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3067,11 +3061,11 @@
         "n-elsevier-masseteric",
         "a-gbt12346-2021"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3094,11 +3088,11 @@
         "b-kenhub-infratemporal",
         "m-kenhub-mastication"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3121,11 +3115,11 @@
         "j-statpearls-tmj",
         "a-gbt12346-2021"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3148,11 +3142,11 @@
         "b-radiopaedia-mandible",
         "b-statpearls-mandible"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3175,11 +3169,11 @@
         "b-radiopaedia-mandible",
         "b-statpearls-mandible"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3201,11 +3195,11 @@
         "b-statpearls-mandible",
         "s-kenhub-mylohyoid"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3227,11 +3221,11 @@
         "b-statpearls-mandible",
         "s-kenhub-digastric"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3253,11 +3247,11 @@
         "b-statpearls-mandible",
         "s-kenhub-geniohyoid"
       ],
-      "modelTermId": null,
+      "modelTermId": "mandible",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the mandible.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开下颌骨。"
       },
       "diagramIds": [
         "fig-02",
@@ -3281,11 +3275,11 @@
         "m-elsevier-lp-inf",
         "m-kenhub-mp"
       ],
-      "modelTermId": null,
+      "modelTermId": "sphenoid-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the sphenoid bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开蝶骨。"
       },
       "diagramIds": [
         "fig-01",
@@ -3308,11 +3302,11 @@
         "b-kenhub-infratemporal",
         "n-kenhub-mandibular"
       ],
-      "modelTermId": null,
+      "modelTermId": "sphenoid-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the sphenoid bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开蝶骨。"
       },
       "diagramIds": [
         "fig-09"
@@ -3333,11 +3327,11 @@
         "b-radiopaedia-temporal-fossa",
         "b-tma-temporal"
       ],
-      "modelTermId": null,
+      "modelTermId": "temporal-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the temporal bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开颞骨。"
       },
       "diagramIds": [
         "fig-01",
@@ -3358,11 +3352,11 @@
         "b-kenhub-infratemporal",
         "j-wsu-tmj"
       ],
-      "modelTermId": null,
+      "modelTermId": "sphenoid-bone",
       "viewerLandmarkId": null,
       "modelUnavailableReason": {
-        "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-        "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the sphenoid bone.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开蝶骨。"
       },
       "diagramIds": [
         "fig-05",
@@ -6034,6 +6028,34 @@
     {
       "en": "Buccinator",
       "term": "bucinator"
+    },
+    {
+      "en": "superficial part",
+      "term": "masseter-superficial-part"
+    },
+    {
+      "en": "deep part",
+      "term": "masseter-deep-part"
+    },
+    {
+      "en": "superior head",
+      "term": "lateral-pterygoid-superior-head"
+    },
+    {
+      "en": "inferior head",
+      "term": "lateral-pterygoid-inferior-head"
+    },
+    {
+      "en": "frontal belly",
+      "term": "frontalis"
+    },
+    {
+      "en": "occipital belly",
+      "term": "occipitalis"
+    },
+    {
+      "en": "epicranial aponeurosis",
+      "term": "epicranial-aponeurosis"
     }
   ]
 }
