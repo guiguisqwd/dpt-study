@@ -1,0 +1,307 @@
+{
+  "_note": "Each term: [IPA, respelling with the stressed syllable in capitals, dictionary link]. Acupoint names take tone-marked pinyin.",
+  "terms": {
+    "Rectus femoris": [
+      "/ˈrɛktəs ˈfɛmərɪs/",
+      "REK-tuhs FEM-uh-ris",
+      "https://www.merriam-webster.com/medical/rectus%20femoris"
+    ],
+    "Vastus lateralis": [
+      "/ˈvæstəs ˌlætəˈreɪlɪs/",
+      "VAS-tuhs lat-uh-RAY-lis",
+      "https://www.merriam-webster.com/medical/vastus%20lateralis"
+    ],
+    "Vastus medialis": [
+      "/ˈvæstəs ˌmiːdiˈeɪlɪs/",
+      "VAS-tuhs mee-dee-AY-lis",
+      "https://www.merriam-webster.com/medical/vastus%20medialis"
+    ],
+    "Vastus intermedius": [
+      "/ˈvæstəs ˌɪntərˈmiːdiəs/",
+      "VAS-tuhs in-tuhr-MEE-dee-uhs",
+      "https://www.merriam-webster.com/medical/vastus%20intermedius"
+    ],
+    "Biceps femoris": [
+      "/ˈbaɪsɛps ˈfɛmərɪs/",
+      "BY-seps FEM-uh-ris",
+      "https://www.merriam-webster.com/medical/biceps%20femoris"
+    ],
+    "Semitendinosus": [
+      "/ˌsɛmiˌtɛndɪˈnoʊsəs/",
+      "sem-ee-ten-dih-NOH-suhs",
+      "https://www.merriam-webster.com/medical/semitendinosus"
+    ],
+    "Semimembranosus": [
+      "/ˌsɛmiˌmɛmbrəˈnoʊsəs/",
+      "sem-ee-mem-bruh-NOH-suhs",
+      "https://www.merriam-webster.com/medical/semimembranosus"
+    ],
+    "Sartorius": [
+      "/sɑːrˈtɔːriəs/",
+      "sar-TOR-ee-uhs",
+      "https://www.merriam-webster.com/medical/sartorius"
+    ],
+    "Gracilis": [
+      "/ˈɡræsɪlɪs/",
+      "GRAS-ih-lis",
+      "https://www.merriam-webster.com/medical/gracilis"
+    ],
+    "Popliteus": [
+      "/pɒpˈlɪtiəs/",
+      "pop-LIT-ee-uhs",
+      "https://www.merriam-webster.com/medical/popliteus"
+    ],
+    "Gastrocnemius": [
+      "/ˌɡæstrɒkˈniːmiəs/",
+      "gas-trok-NEE-mee-uhs",
+      "https://www.merriam-webster.com/medical/gastrocnemius"
+    ],
+    "Plantaris": [
+      "/plænˈtɛərɪs/",
+      "plan-TAIR-is",
+      "https://www.merriam-webster.com/medical/plantaris"
+    ],
+    "Femur": [
+      "/ˈfiːmər/",
+      "FEE-muhr",
+      "https://www.merriam-webster.com/dictionary/femur"
+    ],
+    "Tibia": [
+      "/ˈtɪbiə/",
+      "TIB-ee-uh",
+      "https://www.merriam-webster.com/dictionary/tibia"
+    ],
+    "Patella": [
+      "/pəˈtɛlə/",
+      "puh-TEL-uh",
+      "https://www.merriam-webster.com/dictionary/patella"
+    ],
+    "Fibula": [
+      "/ˈfɪbjələ/",
+      "FIB-yuh-luh",
+      "https://www.merriam-webster.com/dictionary/fibula"
+    ],
+    "Medial femoral condyle": [
+      "/ˈmiːdiəl ˈfɛmərəl ˈkɒndaɪl/",
+      "MEE-dee-uhl FEM-uh-ruhl KON-dyl",
+      "https://www.merriam-webster.com/dictionary/condyle"
+    ],
+    "Lateral femoral condyle": [
+      "/ˈlætərəl ˈfɛmərəl ˈkɒndaɪl/",
+      "LAT-uh-ruhl FEM-uh-ruhl KON-dyl",
+      "https://www.merriam-webster.com/dictionary/condyle"
+    ],
+    "Medial epicondyle of the femur": [
+      "/ˈmiːdiəl ˌɛpɪˈkɒndaɪl əv ðə ˈfiːmər/",
+      "MEE-dee-uhl ep-ih-KON-dyl uhv thuh FEE-muhr",
+      "https://www.merriam-webster.com/dictionary/epicondyle"
+    ],
+    "Lateral epicondyle of the femur": [
+      "/ˈlætərəl ˌɛpɪˈkɒndaɪl əv ðə ˈfiːmər/",
+      "LAT-uh-ruhl ep-ih-KON-dyl uhv thuh FEE-muhr",
+      "https://www.merriam-webster.com/dictionary/epicondyle"
+    ],
+    "Adductor tubercle": [
+      "/əˈdʌktər ˈtuːbərkəl/",
+      "uh-DUK-tuhr TOO-buhr-kuhl",
+      "https://www.merriam-webster.com/medical/adductor%20tubercle"
+    ],
+    "Intercondylar fossa": [
+      "/ˌɪntərˈkɒndɪlər ˈfɒsə/",
+      "in-tuhr-KON-dih-luhr FOS-uh",
+      "https://www.merriam-webster.com/medical/intercondylar"
+    ],
+    "Patellar surface of the femur": [
+      "/pəˈtɛlər ˈsɜːrfɪs əv ðə ˈfiːmər/",
+      "puh-TEL-uhr SUR-fis uhv thuh FEE-muhr",
+      "https://www.merriam-webster.com/dictionary/patellar"
+    ],
+    "Popliteal surface of the femur": [
+      "/ˌpɒplɪˈtiːəl ˈsɜːrfɪs əv ðə ˈfiːmər/",
+      "pop-lih-TEE-uhl SUR-fis uhv thuh FEE-muhr",
+      "https://www.merriam-webster.com/dictionary/popliteal"
+    ],
+    "Tibial plateau": [
+      "/ˈtɪbiəl plæˈtoʊ/",
+      "TIB-ee-uhl pla-TOH",
+      "https://www.merriam-webster.com/dictionary/plateau"
+    ],
+    "Intercondylar eminence": [
+      "/ˌɪntərˈkɒndɪlər ˈɛmɪnəns/",
+      "in-tuhr-KON-dih-luhr EM-ih-nuhns",
+      "https://www.merriam-webster.com/medical/intercondylar"
+    ],
+    "Tibial tuberosity": [
+      "/ˈtɪbiəl ˌtuːbəˈrɒsɪti/",
+      "TIB-ee-uhl too-buh-ROS-ih-tee",
+      "https://www.merriam-webster.com/dictionary/tuberosity"
+    ],
+    "Gerdy's tubercle": [
+      "/ʒɛrˈdiːz ˈtuːbərkəl/",
+      "zhair-DEEZ TOO-buhr-kuhl",
+      "https://www.merriam-webster.com/dictionary/tubercle"
+    ],
+    "Soleal line": [
+      "/ˈsoʊliəl laɪn/",
+      "SOH-lee-uhl LYN",
+      "https://www.merriam-webster.com/dictionary/soleus"
+    ],
+    "Head of the fibula": [
+      "/hɛd əv ðə ˈfɪbjələ/",
+      "HED uhv thuh FIB-yuh-luh",
+      "https://www.merriam-webster.com/dictionary/fibula"
+    ],
+    "Neck of the fibula": [
+      "/nɛk əv ðə ˈfɪbjələ/",
+      "NEK uhv thuh FIB-yuh-luh",
+      "https://www.merriam-webster.com/dictionary/fibula"
+    ],
+    "Base of the patella": [
+      "/beɪs əv ðə pəˈtɛlə/",
+      "BAYS uhv thuh puh-TEL-uh",
+      "https://www.merriam-webster.com/dictionary/patella"
+    ],
+    "Apex of the patella": [
+      "/ˈeɪpɛks əv ðə pəˈtɛlə/",
+      "AY-peks uhv thuh puh-TEL-uh",
+      "https://www.merriam-webster.com/dictionary/apex"
+    ],
+    "Tibiofemoral joint": [
+      "/ˌtɪbioʊˈfɛmərəl dʒɔɪnt/",
+      "tib-ee-oh-FEM-uh-ruhl JOYNT",
+      "https://www.merriam-webster.com/medical/tibiofemoral"
+    ],
+    "Patellofemoral joint": [
+      "/pəˌtɛloʊˈfɛmərəl dʒɔɪnt/",
+      "puh-tel-oh-FEM-uh-ruhl JOYNT",
+      "https://www.merriam-webster.com/medical/patellofemoral"
+    ],
+    "Proximal tibiofibular joint": [
+      "/ˈprɒksɪməl ˌtɪbioʊˈfɪbjələr dʒɔɪnt/",
+      "PROK-sih-muhl tib-ee-oh-FIB-yuh-luhr JOYNT",
+      "https://www.merriam-webster.com/medical/tibiofibular"
+    ],
+    "Anterior cruciate ligament": [
+      "/ænˈtɪəriər ˈkruːʃiət ˈlɪɡəmənt/",
+      "an-TEER-ee-uhr KROO-shee-uht LIG-uh-muhnt",
+      "https://www.merriam-webster.com/dictionary/anterior%20cruciate%20ligament"
+    ],
+    "Posterior cruciate ligament": [
+      "/pɒˈstɪəriər ˈkruːʃiət ˈlɪɡəmənt/",
+      "pos-TEER-ee-uhr KROO-shee-uht LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/posterior%20cruciate%20ligament"
+    ],
+    "Tibial collateral ligament": [
+      "/ˈtɪbiəl kəˈlætərəl ˈlɪɡəmənt/",
+      "TIB-ee-uhl kuh-LAT-uh-ruhl LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/medial%20collateral%20ligament"
+    ],
+    "Fibular collateral ligament": [
+      "/ˈfɪbjələr kəˈlætərəl ˈlɪɡəmənt/",
+      "FIB-yuh-luhr kuh-LAT-uh-ruhl LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/lateral%20collateral%20ligament"
+    ],
+    "Medial meniscus": [
+      "/ˈmiːdiəl məˈnɪskəs/",
+      "MEE-dee-uhl muh-NIS-kuhs",
+      "https://www.merriam-webster.com/dictionary/meniscus"
+    ],
+    "Lateral meniscus": [
+      "/ˈlætərəl məˈnɪskəs/",
+      "LAT-uh-ruhl muh-NIS-kuhs",
+      "https://www.merriam-webster.com/dictionary/meniscus"
+    ],
+    "Patellar ligament": [
+      "/pəˈtɛlər ˈlɪɡəmənt/",
+      "puh-TEL-uhr LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/patellar%20ligament"
+    ],
+    "Quadriceps tendon": [
+      "/ˈkwɒdrɪsɛps ˈtɛndən/",
+      "KWOD-rih-seps TEN-duhn",
+      "https://www.merriam-webster.com/dictionary/quadriceps"
+    ],
+    "Oblique popliteal ligament": [
+      "/əˈbliːk ˌpɒplɪˈtiːəl ˈlɪɡəmənt/",
+      "uh-BLEEK pop-lih-TEE-uhl LIG-uh-muhnt",
+      "https://www.merriam-webster.com/dictionary/popliteal"
+    ],
+    "Iliotibial tract": [
+      "/ˌɪlioʊˈtɪbiəl trækt/",
+      "il-ee-oh-TIB-ee-uhl TRAKT",
+      "https://www.merriam-webster.com/medical/iliotibial%20band"
+    ],
+    "Pes anserinus": [
+      "/pɛs ˌænsəˈraɪnəs/",
+      "PES an-suh-RY-nuhs",
+      "https://www.merriam-webster.com/medical/pes%20anserinus"
+    ],
+    "Suprapatellar bursa": [
+      "/ˌsuːprəpəˈtɛlər ˈbɜːrsə/",
+      "soo-pruh-puh-TEL-uhr BUR-suh",
+      "https://www.merriam-webster.com/dictionary/bursa"
+    ],
+    "Infrapatellar fat pad": [
+      "/ˌɪnfrəpəˈtɛlər fæt pæd/",
+      "in-fruh-puh-TEL-uhr FAT PAD",
+      "https://www.merriam-webster.com/medical/infrapatellar"
+    ],
+    "Popliteal fossa": [
+      "/ˌpɒplɪˈtiːəl ˈfɒsə/",
+      "pop-lih-TEE-uhl FOS-uh",
+      "https://www.merriam-webster.com/medical/popliteal%20fossa"
+    ],
+    "Femoral nerve": [
+      "/ˈfɛmərəl nɜːrv/",
+      "FEM-uh-ruhl NURV",
+      "https://www.merriam-webster.com/medical/femoral%20nerve"
+    ],
+    "Saphenous nerve": [
+      "/səˈfiːnəs nɜːrv/",
+      "suh-FEE-nuhs NURV",
+      "https://www.merriam-webster.com/medical/saphenous%20nerve"
+    ],
+    "Sciatic nerve": [
+      "/saɪˈætɪk nɜːrv/",
+      "sy-AT-ik NURV",
+      "https://www.merriam-webster.com/dictionary/sciatic%20nerve"
+    ],
+    "Tibial nerve": [
+      "/ˈtɪbiəl nɜːrv/",
+      "TIB-ee-uhl NURV",
+      "https://www.merriam-webster.com/medical/tibial%20nerve"
+    ],
+    "Common fibular nerve": [
+      "/ˈkɒmən ˈfɪbjələr nɜːrv/",
+      "KOM-uhn FIB-yuh-luhr NURV",
+      "https://www.merriam-webster.com/medical/common%20peroneal%20nerve"
+    ],
+    "Superficial fibular nerve": [
+      "/ˌsuːpərˈfɪʃəl ˈfɪbjələr nɜːrv/",
+      "soo-puhr-FISH-uhl FIB-yuh-luhr NURV",
+      "https://www.merriam-webster.com/medical/superficial%20peroneal%20nerve"
+    ],
+    "Deep fibular nerve": [
+      "/diːp ˈfɪbjələr nɜːrv/",
+      "DEEP FIB-yuh-luhr NURV",
+      "https://www.merriam-webster.com/medical/deep%20peroneal%20nerve"
+    ],
+    "Obturator nerve": [
+      "/ˈɒbtjʊreɪtər nɜːrv/",
+      "OB-tyuh-ray-tuhr NURV",
+      "https://www.merriam-webster.com/medical/obturator%20nerve"
+    ]
+  },
+  "pinyin": {
+    "Liangqiu": "Liángqiū",
+    "Dubi": "Dúbí",
+    "Zusanli": "Zúsānlǐ",
+    "Yinlingquan": "Yīnlíngquán",
+    "Xuehai": "Xuèhǎi",
+    "Yanglingquan": "Yánglíngquán",
+    "Weiyang": "Wěiyáng",
+    "Weizhong": "Wěizhōng",
+    "Ququan": "Qūquán",
+    "Yingu": "Yīngǔ"
+  }
+}

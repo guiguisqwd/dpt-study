@@ -9,7 +9,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'site/build/platform'))
-from topiclib import QA_CHECKS, build, catalog_models, html_order_problems, pair, skeleton, validate, write_json
+from topiclib import QA_CHECKS, build, catalog_models, topic_addons, html_order_problems, pair, skeleton, validate, write_json
 
 
 class TopicTests(unittest.TestCase):
@@ -360,6 +360,19 @@ class TopicTests(unittest.TestCase):
         errors, _ = validate(borrowed, c, path, self.models)
         self.assertIn('viewer term teres-major: teres-major-muscles-teres-major-muscle-right is in the shoulder chapter 3D add-on, which this topic does not load', errors)
 
+    def test_topic_may_share_another_chapter_addon_it_declares(self):
+        m, c, path = self.completed_fixture()
+        m['viewer']['terms'].append({'id': 'teres-major', 'name': pair('Teres major', '大圆肌'), 'kind': 'muscle', 'structures': {
+            'right': 'teres-major-muscles-teres-major-muscle-right', 'left': 'teres-major-muscles-teres-major-muscle-left'}})
+        m['viewer']['sharedAddons'] = ['shoulder']
+        self.assertFalse([e for e in validate(m, c, path, self.models)[0] if 'add-on' in e or 'sharedAddons' in e])
+        self.assertEqual(topic_addons(m, path), ['shoulder'])
+        for bad, message in [(['no-such-chapter'], 'viewer.sharedAddons: no-such-chapter has no built chapter 3D add-on'),
+                             ([m['id']], 'viewer.sharedAddons: a topic loads its own add-on without listing it'),
+                             ('shoulder', 'viewer.sharedAddons must be a list of distinct chapter ids')]:
+            m['viewer']['sharedAddons'] = bad
+            self.assertIn(message, validate(m, c, path, self.models)[0])
+
     def test_topic_with_its_own_addon_lists_it_for_the_viewer(self):
         m, c, path = self.draft(); self.write_topic(m, c, path)
         other, other_content, other_path = self.draft('second-topic'); self.write_topic(other, other_content, other_path)
@@ -374,6 +387,7 @@ class TopicTests(unittest.TestCase):
             catalog = {t['id']: t for t in build(output=Path(output))}
         self.assertEqual(catalog['shoulder']['viewer']['addons'], ['shoulder'])
         self.assertEqual(catalog['hip']['viewer']['addons'], ['hip'])
+        self.assertEqual(catalog['elbow']['viewer']['addons'], ['elbow', 'shoulder'])  # arm muscles come from the shoulder add-on
 
 
 if __name__ == '__main__': unittest.main()
