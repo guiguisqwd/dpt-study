@@ -1,0 +1,685 @@
+{
+  "_note": {
+    "en": "Leg and foot 3D add-on for the ankle-foot chapter: the 18 chapter muscles and the calcaneal tendon, none of which are in the bundled demo model (gui said \"都做\" on 2026-11-29 to the 3D add-on questions; AN-43). Built by site/build/atlas/build-addon.py from the pinned Z-Anatomy source; checked by check-addon.py (CI). Ids come from the exporter (group id + source mesh name). Position checks below were written after measuring the exported meshes.",
+    "zh": "小腿、踝与足一章的 3D 附加模型：本章 18 块肌肉和跟腱，自带演示模型里一块都没有（gui 2026-11-29 对 3D 附加模型的问题回答“都做”；AN-43）。由 site/build/atlas/build-addon.py 从固定的 Z-Anatomy 源文件导出，check-addon.py 检查（CI 也跑）。ID 由导出脚本生成（组 id + 源网格名）。下面的位置检查是导出后按实测范围写的。"
+  },
+  "output": {
+    "glb": "public/models/z-anatomy-1.4.0-ankle-foot-addon.glb",
+    "metadata": "public/models/ankle-foot-addon.metadata.json",
+    "provenance": "public/models/ankle-foot-addon.provenance.json"
+  },
+  "batch": {
+    "description": "Leg and foot muscles and the calcaneal tendon, missing from the bundled z-anatomy-1.4.0 demo model.",
+    "groups": [
+      {
+        "id": "leg-tibialis-anterior-muscles",
+        "name": "Tibialis Anterior",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Tibialis anterior muscle.l",
+          "Tibialis anterior muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-extensor-hallucis-longus-muscles",
+        "name": "Extensor Hallucis Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Extensor hallucis longus.l",
+          "Extensor hallucis longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-extensor-digitorum-longus-muscles",
+        "name": "Extensor Digitorum Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Extensor digitorum longus.l",
+          "Extensor digitorum longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-fibularis-tertius-muscles",
+        "name": "Fibularis Tertius",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Fibularis tertius muscle.l",
+          "Fibularis tertius muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-fibularis-longus-muscles",
+        "name": "Fibularis Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Fibularis longus muscle.l",
+          "Fibularis longus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-fibularis-brevis-muscles",
+        "name": "Fibularis Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Fibularis brevis muscle.l",
+          "Fibularis brevis muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-gastrocnemius-muscles",
+        "name": "Gastrocnemius",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Medial head of gastrocnemius.l",
+          "Medial head of gastrocnemius.r",
+          "Lateral head of gastrocnemius.l",
+          "Lateral head of gastrocnemius.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-soleus-muscles",
+        "name": "Soleus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Soleus muscle.l",
+          "Soleus muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-plantaris-muscles",
+        "name": "Plantaris",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Plantaris muscle.l",
+          "Plantaris muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-calcaneal-tendons",
+        "name": "Calcaneal Tendon",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Calcaneal tendon.l",
+          "Calcaneal tendon.r"
+        ],
+        "material": {
+          "color": [
+            0.86,
+            0.84,
+            0.78,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-tibialis-posterior-muscles",
+        "name": "Tibialis Posterior",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Tibialis posterior muscle.l",
+          "Tibialis posterior muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-flexor-digitorum-longus-muscles",
+        "name": "Flexor Digitorum Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Flexor digitorum longus.l",
+          "Flexor digitorum longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "leg-flexor-hallucis-longus-muscles",
+        "name": "Flexor Hallucis Longus",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Flexor hallucis longus.l",
+          "Flexor hallucis longus.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "foot-abductor-hallucis-muscles",
+        "name": "Abductor Hallucis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Abductor hallucis.l",
+          "Abductor hallucis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "foot-flexor-digitorum-brevis-muscles",
+        "name": "Flexor Digitorum Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Flexor digitorum brevis.l",
+          "Flexor digitorum brevis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "foot-abductor-digiti-minimi-muscles",
+        "name": "Abductor Digiti Minimi of Foot",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Abductor digiti minimi of foot.l",
+          "Abductor digiti minimi of foot.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "foot-quadratus-plantae-muscles",
+        "name": "Quadratus Plantae",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Quadratus plantae muscle.l",
+          "Quadratus plantae muscle.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "foot-flexor-hallucis-brevis-muscles",
+        "name": "Flexor Hallucis Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Medial head of flexor hallucis brevis.l",
+          "Medial head of flexor hallucis brevis.r",
+          "Lateral head of flexor hallucis brevis.l",
+          "Lateral head of flexor hallucis brevis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      },
+      {
+        "id": "foot-extensor-digitorum-brevis-muscles",
+        "name": "Extensor Digitorum Brevis",
+        "system": "muscular",
+        "expandSourceParts": true,
+        "sourceObjects": [
+          "Extensor digitorum brevis.l",
+          "Extensor digitorum brevis.r"
+        ],
+        "material": {
+          "color": [
+            0.62,
+            0.22,
+            0.24,
+            1.0
+          ],
+          "roughness": 0.48
+        },
+        "decimate": 0.7
+      }
+    ]
+  },
+  "checks": [
+    {
+      "structure": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Tibia{side}",
+      "why": "arises from the tibia below the knee joint line"
+    },
+    {
+      "structure": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Medial cuneiform bone{side}",
+      "why": "inserts on the medial cuneiform",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-{side}",
+      "rule": "topBelow",
+      "bone": "Fibula{side}",
+      "why": "arises from the middle of the fibula, below its head"
+    },
+    {
+      "structure": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-{side}",
+      "rule": "overlaps",
+      "bone": "Proximal phalanx of first finger of foot{side}",
+      "why": "its tendon runs along the great toe",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-extensor-digitorum-longus-muscles-extensor-digitorum-longus-{side}",
+      "rule": "overlaps",
+      "bone": "Fibula{side}",
+      "why": "arises from the anterior surface of the fibula",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-extensor-digitorum-longus-muscles-extensor-digitorum-longus-{side}",
+      "rule": "topAbove",
+      "bone": "Talus{side}",
+      "why": "the belly lies in the leg, above the ankle"
+    },
+    {
+      "structure": "leg-fibularis-tertius-muscles-fibularis-tertius-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Fibula{side}",
+      "why": "arises from the lower fibula"
+    },
+    {
+      "structure": "leg-fibularis-tertius-muscles-fibularis-tertius-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Fifth metatarsal bone{side}",
+      "why": "inserts on the base of the fifth metatarsal",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-fibularis-longus-muscles-fibularis-longus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Fibula{side}",
+      "why": "arises from the head and upper fibula",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-fibularis-longus-muscles-fibularis-longus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "First metatarsal bone{side}",
+      "why": "crosses the sole to the first metatarsal",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-fibularis-brevis-muscles-fibularis-brevis-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Fibula{side}",
+      "why": "arises from the lower fibula"
+    },
+    {
+      "structure": "leg-fibularis-brevis-muscles-fibularis-brevis-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Fifth metatarsal bone{side}",
+      "why": "inserts on the tuberosity of the fifth metatarsal",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-{side}",
+      "rule": "topAbove",
+      "bone": "Tibia{side}",
+      "why": "arises from the femur, above the knee joint"
+    },
+    {
+      "structure": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "arises from the medial femoral condyle",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-{side}",
+      "rule": "topAbove",
+      "bone": "Tibia{side}",
+      "why": "arises from the femur, above the knee joint"
+    },
+    {
+      "structure": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-{side}",
+      "rule": "overlaps",
+      "bone": "Femur{side}",
+      "why": "arises from the lateral femoral condyle",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-soleus-muscles-soleus-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Tibia{side}",
+      "why": "arises from the tibia and fibula only, below the knee joint"
+    },
+    {
+      "structure": "leg-soleus-muscles-soleus-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Fibula{side}",
+      "why": "arises from the head and upper fibula",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-plantaris-muscles-plantaris-muscle-{side}",
+      "rule": "topAbove",
+      "bone": "Tibia{side}",
+      "why": "arises from the femur, above the knee joint"
+    },
+    {
+      "structure": "leg-plantaris-muscles-plantaris-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Calcaneus{side}",
+      "why": "its long tendon reaches the calcaneus",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-calcaneal-tendons-calcaneal-tendon-{side}",
+      "rule": "topBelow",
+      "bone": "Tibia{side}",
+      "why": "forms in the calf, below the knee"
+    },
+    {
+      "structure": "leg-calcaneal-tendons-calcaneal-tendon-{side}",
+      "rule": "overlaps",
+      "bone": "Calcaneus{side}",
+      "why": "inserts on the calcaneal tuberosity",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-{side}",
+      "rule": "topBelow",
+      "bone": "Tibia{side}",
+      "why": "arises from the leg bones below the knee joint"
+    },
+    {
+      "structure": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Navicular bone{side}",
+      "why": "inserts on the navicular tuberosity",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "leg-flexor-digitorum-longus-muscles-flexor-digitorum-longus-{side}",
+      "rule": "topBelow",
+      "bone": "Tibia{side}",
+      "why": "arises from the posterior tibia below the soleal line"
+    },
+    {
+      "structure": "leg-flexor-digitorum-longus-muscles-flexor-digitorum-longus-{side}",
+      "rule": "bottomBelow",
+      "bone": "Talus{side}",
+      "why": "its tendons run in the sole"
+    },
+    {
+      "structure": "leg-flexor-hallucis-longus-muscles-flexor-hallucis-longus-{side}",
+      "rule": "topBelow",
+      "bone": "Fibula{side}",
+      "why": "arises from the lower two-thirds of the fibula"
+    },
+    {
+      "structure": "leg-flexor-hallucis-longus-muscles-flexor-hallucis-longus-{side}",
+      "rule": "overlaps",
+      "bone": "Distal phalanx of first finger of foot{side}",
+      "why": "inserts on the distal phalanx of the great toe",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-abductor-hallucis-muscles-abductor-hallucis-{side}",
+      "rule": "overlaps",
+      "bone": "Calcaneus{side}",
+      "why": "arises from the calcaneal tuberosity",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-abductor-hallucis-muscles-abductor-hallucis-{side}",
+      "rule": "overlaps",
+      "bone": "Proximal phalanx of first finger of foot{side}",
+      "why": "inserts on the proximal phalanx of the great toe",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-flexor-digitorum-brevis-muscles-flexor-digitorum-brevis-{side}",
+      "rule": "overlaps",
+      "bone": "Calcaneus{side}",
+      "why": "arises from the calcaneal tuberosity",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-abductor-digiti-minimi-muscles-abductor-digiti-minimi-of-foot-{side}",
+      "rule": "overlaps",
+      "bone": "Calcaneus{side}",
+      "why": "arises from the calcaneal tuberosity",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-abductor-digiti-minimi-muscles-abductor-digiti-minimi-of-foot-{side}",
+      "rule": "overlaps",
+      "bone": "Fifth metatarsal bone{side}",
+      "why": "runs along the lateral border of the foot",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-quadratus-plantae-muscles-quadratus-plantae-muscle-{side}",
+      "rule": "overlaps",
+      "bone": "Calcaneus{side}",
+      "why": "arises from the calcaneus",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-flexor-hallucis-brevis-muscles-medial-head-of-flexor-hallucis-brevis-{side}",
+      "rule": "overlaps",
+      "bone": "First metatarsal bone{side}",
+      "why": "lies under the first metatarsal",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-flexor-hallucis-brevis-muscles-lateral-head-of-flexor-hallucis-brevis-{side}",
+      "rule": "overlaps",
+      "bone": "First metatarsal bone{side}",
+      "why": "lies under the first metatarsal",
+      "tolerance": 0.005
+    },
+    {
+      "structure": "foot-extensor-digitorum-brevis-muscles-extensor-digitorum-brevis-{side}",
+      "rule": "overlaps",
+      "bone": "Calcaneus{side}",
+      "why": "arises from the upper surface of the calcaneus",
+      "tolerance": 0.005
+    }
+  ],
+  "mappingNotes": [
+    {
+      "structure": "leg-gastrocnemius-muscles",
+      "showAs": "Medial head / lateral head of gastrocnemius",
+      "zAnatomyName": "Medial head of gastrocnemius, Lateral head of gastrocnemius",
+      "why": "Z-Anatomy models the two heads as separate meshes, so the chapter has two 3D terms and the muscle card has no single link. Measured 2026-11-29: both meshes end at mid-calf; the tendon is the separate Calcaneal tendon mesh."
+    },
+    {
+      "structure": "leg-soleus-muscles",
+      "showAs": "Soleus",
+      "zAnatomyName": "Soleus muscle",
+      "why": "Measured 2026-11-29: the mesh ends about 12 cm above the calcaneus; its insertion through the calcaneal tendon is shown by the separate Calcaneal tendon mesh."
+    },
+    {
+      "structure": "leg-extensor-digitorum-longus-muscles",
+      "showAs": "Extensor digitorum longus",
+      "zAnatomyName": "Extensor digitorum longus",
+      "why": "Measured 2026-11-29: the mesh ends above the ankle (lowest point about 1.6 cm above the lower end of the tibia), so the four tendons to the toes described in the text are not part of this mesh. The Extensor digitorum brevis mesh extends along the toes."
+    },
+    {
+      "structure": "leg-extensor-hallucis-longus-muscles",
+      "showAs": "Extensor hallucis longus",
+      "zAnatomyName": "Extensor hallucis longus",
+      "why": "Measured 2026-11-29: the tendon mesh stops over the proximal phalanx of the great toe, just short of the distal phalanx where the text places the insertion."
+    },
+    {
+      "structure": "foot-flexor-hallucis-brevis-muscles",
+      "showAs": "Medial head / lateral head of flexor hallucis brevis",
+      "zAnatomyName": "Medial head of flexor hallucis brevis, Lateral head of flexor hallucis brevis",
+      "why": "Two separate meshes in Z-Anatomy; the chapter text calls them the medial and lateral belly and links each one."
+    },
+    {
+      "structure": "foot-abductor-digiti-minimi-muscles",
+      "showAs": "Abductor digiti minimi",
+      "zAnatomyName": "Abductor digiti minimi of foot",
+      "why": "The source name carries \"of foot\" to tell it from the hand muscle; the chapter shows the plain name."
+    }
+  ]
+}

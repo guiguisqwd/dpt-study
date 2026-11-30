@@ -1,0 +1,308 @@
+{
+  "chapter": "cervical",
+  "built": "2026-11-29",
+  "config": "library/cervical/3d/atlas-addon.json",
+  "source": {
+    "repository": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "commit": "bb293be456f6d2245191f37752d14ec76894740d",
+    "zipSha256": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736",
+    "blendSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+    "license": "CC BY-SA 4.0 (Z-Anatomy; derived from BodyParts3D, CC BY-SA 2.1 JP)"
+  },
+  "exporter": {
+    "upstream": "https://github.com/vixotic/Vanatome/blob/8185b3fa46a1dbefdd907390918c57954fd9b816/tools/anatomy/blender/export_batch.py",
+    "sha256": "bee6407e659a3da8b1abe66ef14914295f729d891533201f2eee2fb96ca09783",
+    "license": "MIT (Vanatome contributors); vendored unchanged"
+  },
+  "blenderVersion": "5.2.0 LTS",
+  "glbSha256": "14c7bb245ed95bf0d438dc43acbc6c5b65ded5e3bf47e365ad8b55b648163e6a",
+  "glbBytes": 510340,
+  "objectCount": 17,
+  "meshes": {
+    "cervical-occipital-bone": {
+      "source": "Occipital bone",
+      "minMetres": [
+        -0.0597,
+        1.5507,
+        -0.1034
+      ],
+      "maxMetres": [
+        0.0597,
+        1.6552,
+        0.0125
+      ]
+    },
+    "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-left": {
+      "source": "Obliquus capitis inferior muscle.l",
+      "zAnatomyName": "Obliquus inferior capitis muscle.l",
+      "minMetres": [
+        0.0029,
+        1.5103,
+        -0.0517
+      ],
+      "maxMetres": [
+        0.0416,
+        1.5418,
+        -0.0139
+      ]
+    },
+    "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-right": {
+      "source": "Obliquus capitis inferior muscle.r",
+      "zAnatomyName": "Obliquus inferior capitis muscle.r",
+      "minMetres": [
+        -0.0416,
+        1.5103,
+        -0.0517
+      ],
+      "maxMetres": [
+        -0.0029,
+        1.5418,
+        -0.0139
+      ]
+    },
+    "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-left": {
+      "source": "Obliquus capitis superior muscle.l",
+      "zAnatomyName": "Obliquus superior capitis muscle.l",
+      "minMetres": [
+        0.0284,
+        1.5412,
+        -0.0655
+      ],
+      "maxMetres": [
+        0.0428,
+        1.5641,
+        -0.0157
+      ]
+    },
+    "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-right": {
+      "source": "Obliquus capitis superior muscle.r",
+      "zAnatomyName": "Obliquus superior capitis muscle.r",
+      "minMetres": [
+        -0.0428,
+        1.5412,
+        -0.0655
+      ],
+      "maxMetres": [
+        -0.0284,
+        1.5641,
+        -0.0157
+      ]
+    },
+    "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-left": {
+      "source": "Rectus capitis posterior major muscle.l",
+      "zAnatomyName": "Rectus posterior major capitis muscle.l",
+      "minMetres": [
+        0.0003,
+        1.5145,
+        -0.0615
+      ],
+      "maxMetres": [
+        0.0356,
+        1.5611,
+        -0.0362
+      ]
+    },
+    "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-right": {
+      "source": "Rectus capitis posterior major muscle.r",
+      "zAnatomyName": "Rectus posterior major capitis muscle.r",
+      "minMetres": [
+        -0.0356,
+        1.5145,
+        -0.0615
+      ],
+      "maxMetres": [
+        -0.0003,
+        1.5611,
+        -0.0362
+      ]
+    },
+    "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-left": {
+      "source": "Rectus capitis posterior minor muscle.l",
+      "zAnatomyName": "Rectus posterior minor capitis muscle.l",
+      "minMetres": [
+        0.0,
+        1.5385,
+        -0.0686
+      ],
+      "maxMetres": [
+        0.0237,
+        1.5645,
+        -0.0433
+      ]
+    },
+    "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-right": {
+      "source": "Rectus capitis posterior minor muscle.r",
+      "zAnatomyName": "Rectus posterior minor capitis muscle.r",
+      "minMetres": [
+        -0.0237,
+        1.5385,
+        -0.0686
+      ],
+      "maxMetres": [
+        -0.0,
+        1.5645,
+        -0.0433
+      ]
+    },
+    "semispinalis-capitis-muscles-semispinalis-capitis-muscle-left": {
+      "source": "Semispinalis capitis muscle.l",
+      "zAnatomyName": "Spinalis capitis muscle.l",
+      "minMetres": [
+        0.0028,
+        1.4491,
+        -0.0793
+      ],
+      "maxMetres": [
+        0.0443,
+        1.573,
+        -0.0248
+      ]
+    },
+    "semispinalis-capitis-muscles-semispinalis-capitis-muscle-right": {
+      "source": "Semispinalis capitis muscle.r",
+      "zAnatomyName": "Spinalis capitis muscle.r",
+      "minMetres": [
+        -0.0443,
+        1.4491,
+        -0.0793
+      ],
+      "maxMetres": [
+        -0.0028,
+        1.573,
+        -0.0248
+      ]
+    },
+    "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-left": {
+      "source": "Semispinalis cervicis muscle.l",
+      "zAnatomyName": "Semispinalis colli muscle.l",
+      "minMetres": [
+        0.0001,
+        1.3607,
+        -0.0837
+      ],
+      "maxMetres": [
+        0.0341,
+        1.503,
+        -0.031
+      ]
+    },
+    "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-right": {
+      "source": "Semispinalis cervicis muscle.r",
+      "zAnatomyName": "Semispinalis colli muscle.r",
+      "minMetres": [
+        -0.0341,
+        1.3607,
+        -0.0837
+      ],
+      "maxMetres": [
+        -0.0001,
+        1.503,
+        -0.031
+      ]
+    },
+    "splenius-capitis-muscles-splenius-capitis-muscle-left": {
+      "source": "Splenius capitis muscle.l",
+      "minMetres": [
+        -0.0007,
+        1.3578,
+        -0.1033
+      ],
+      "maxMetres": [
+        0.0606,
+        1.5732,
+        -0.019
+      ]
+    },
+    "splenius-capitis-muscles-splenius-capitis-muscle-right": {
+      "source": "Splenius capitis muscle.r",
+      "minMetres": [
+        -0.0606,
+        1.3578,
+        -0.1033
+      ],
+      "maxMetres": [
+        0.0007,
+        1.5732,
+        -0.019
+      ]
+    },
+    "splenius-cervicis-muscles-splenius-cervicis-muscle-left": {
+      "source": "Splenius cervicis muscle.l",
+      "zAnatomyName": "Splenius colli muscle.l",
+      "minMetres": [
+        -0.001,
+        1.2855,
+        -0.1044
+      ],
+      "maxMetres": [
+        0.0426,
+        1.543,
+        -0.0122
+      ]
+    },
+    "splenius-cervicis-muscles-splenius-cervicis-muscle-right": {
+      "source": "Splenius cervicis muscle.r",
+      "zAnatomyName": "Splenius colli muscle.r",
+      "minMetres": [
+        -0.0426,
+        1.2855,
+        -0.1044
+      ],
+      "maxMetres": [
+        0.001,
+        1.543,
+        -0.0122
+      ]
+    }
+  },
+  "mappingNotes": [
+    {
+      "structure": "semispinalis-capitis-muscles",
+      "showAs": "Semispinalis capitis",
+      "zAnatomyName": "Spinalis capitis muscle",
+      "why": "Renamed before export (renameSourceObjects). Z-Anatomy has no semispinalis capitis mesh; this one lies beside the midline from the occipital bone to about C7 (measured 2026-11-29: y 1.449 to 1.573 m). The origin from the upper thoracic transverse processes is not modelled, so the text describes more muscle than the model shows."
+    },
+    {
+      "structure": "splenius-cervicis-muscles",
+      "showAs": "Splenius cervicis",
+      "zAnatomyName": "Splenius colli muscle",
+      "why": "Renamed before export so that the id follows the name used in the chapter; colli and cervicis are the same muscle."
+    },
+    {
+      "structure": "semispinalis-cervicis-muscles",
+      "showAs": "Semispinalis cervicis",
+      "zAnatomyName": "Semispinalis colli muscle",
+      "why": "Renamed before export so that the id follows the name used in the chapter; colli and cervicis are the same muscle."
+    },
+    {
+      "structure": "cervical-occipital-bone",
+      "showAs": "Occipital bone",
+      "zAnatomyName": "Occipital bone",
+      "why": "The tmj chapter's head add-on exports the same bone as tmj-occipital-bone. A chapter's viewer loads only its own add-on, so the neck chapter carries its own copy for the occipital condyles, the external occipital protuberance and the nuchal lines."
+    },
+    {
+      "structure": "rectus-capitis-posterior-major-muscles",
+      "showAs": "Rectus capitis posterior major",
+      "zAnatomyName": "Rectus posterior major capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    },
+    {
+      "structure": "rectus-capitis-posterior-minor-muscles",
+      "showAs": "Rectus capitis posterior minor",
+      "zAnatomyName": "Rectus posterior minor capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    },
+    {
+      "structure": "obliquus-capitis-superior-muscles",
+      "showAs": "Obliquus capitis superior",
+      "zAnatomyName": "Obliquus superior capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    },
+    {
+      "structure": "obliquus-capitis-inferior-muscles",
+      "showAs": "Obliquus capitis inferior",
+      "zAnatomyName": "Obliquus inferior capitis muscle",
+      "why": "Renamed before export to the Terminologia Anatomica word order."
+    }
+  ]
+}

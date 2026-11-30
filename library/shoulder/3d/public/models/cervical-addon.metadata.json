@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "vanatome-human",
+  "atlasVersion": "1.4.0",
+  "buildId": "994e6cc8ffbb212e",
+  "bundleId": "cervical-addon",
+  "nodeCount": 17,
+  "structures": [
+    {
+      "id": "cervical-occipital-bone",
+      "name": "Occipital Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.0,
+        5.1208,
+        -0.3182
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "obliquus-capitis-inferior-muscles",
+      "name": "Obliquus Capitis Inferior",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.5825,
+        -0.2298
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-left",
+      "name": "Obliquus capitis inferior muscle.l",
+      "kind": "part",
+      "parentId": "obliquus-capitis-inferior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1558,
+        4.5825,
+        -0.2298
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "obliquus-capitis-inferior-muscles-obliquus-capitis-inferior-muscle-right",
+      "name": "Obliquus capitis inferior muscle.r",
+      "kind": "part",
+      "parentId": "obliquus-capitis-inferior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1558,
+        4.5825,
+        -0.2298
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "obliquus-capitis-superior-muscles",
+      "name": "Obliquus Capitis Superior",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.7684,
+        -0.284
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-left",
+      "name": "Obliquus capitis superior muscle.l",
+      "kind": "part",
+      "parentId": "obliquus-capitis-superior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.2492,
+        4.7684,
+        -0.284
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "obliquus-capitis-superior-muscles-obliquus-capitis-superior-muscle-right",
+      "name": "Obliquus capitis superior muscle.r",
+      "kind": "part",
+      "parentId": "obliquus-capitis-superior-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.2492,
+        4.7684,
+        -0.284
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "rectus-capitis-posterior-major-muscles",
+      "name": "Rectus Capitis Posterior Major",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.6644,
+        -0.3423
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-left",
+      "name": "Rectus capitis posterior major muscle.l",
+      "kind": "part",
+      "parentId": "rectus-capitis-posterior-major-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1253,
+        4.6644,
+        -0.3423
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "rectus-capitis-posterior-major-muscles-rectus-capitis-posterior-major-muscle-right",
+      "name": "Rectus capitis posterior major muscle.r",
+      "kind": "part",
+      "parentId": "rectus-capitis-posterior-major-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1253,
+        4.6644,
+        -0.3423
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "rectus-capitis-posterior-minor-muscles",
+      "name": "Rectus Capitis Posterior Minor",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.7605,
+        -0.3915
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-left",
+      "name": "Rectus capitis posterior minor muscle.l",
+      "kind": "part",
+      "parentId": "rectus-capitis-posterior-minor-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.083,
+        4.7605,
+        -0.3915
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "rectus-capitis-posterior-minor-muscles-rectus-capitis-posterior-minor-muscle-right",
+      "name": "Rectus capitis posterior minor muscle.r",
+      "kind": "part",
+      "parentId": "rectus-capitis-posterior-minor-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.083,
+        4.7605,
+        -0.3915
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "semispinalis-capitis-muscles",
+      "name": "Semispinalis Capitis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.4774,
+        -0.3641
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "semispinalis-capitis-muscles-semispinalis-capitis-muscle-left",
+      "name": "Semispinalis capitis muscle.l",
+      "kind": "part",
+      "parentId": "semispinalis-capitis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.165,
+        4.4774,
+        -0.3641
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "semispinalis-capitis-muscles-semispinalis-capitis-muscle-right",
+      "name": "Semispinalis capitis muscle.r",
+      "kind": "part",
+      "parentId": "semispinalis-capitis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.165,
+        4.4774,
+        -0.3641
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "semispinalis-cervicis-muscles",
+      "name": "Semispinalis Cervicis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        3.9231,
+        -0.4016
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-left",
+      "name": "Semispinalis cervicis muscle.l",
+      "kind": "part",
+      "parentId": "semispinalis-cervicis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1196,
+        3.9231,
+        -0.4016
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "semispinalis-cervicis-muscles-semispinalis-cervicis-muscle-right",
+      "name": "Semispinalis cervicis muscle.r",
+      "kind": "part",
+      "parentId": "semispinalis-cervicis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1196,
+        3.9231,
+        -0.4016
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "splenius-capitis-muscles",
+      "name": "Splenius Capitis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.1585,
+        -0.428
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "splenius-capitis-muscles-splenius-capitis-muscle-left",
+      "name": "Splenius capitis muscle.l",
+      "kind": "part",
+      "parentId": "splenius-capitis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.2095,
+        4.1585,
+        -0.428
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "splenius-capitis-muscles-splenius-capitis-muscle-right",
+      "name": "Splenius capitis muscle.r",
+      "kind": "part",
+      "parentId": "splenius-capitis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.2095,
+        4.1585,
+        -0.428
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "splenius-cervicis-muscles",
+      "name": "Splenius Cervicis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        3.7995,
+        -0.4079
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "splenius-cervicis-muscles-splenius-cervicis-muscle-left",
+      "name": "Splenius cervicis muscle.l",
+      "kind": "part",
+      "parentId": "splenius-cervicis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1459,
+        3.7995,
+        -0.4079
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "splenius-cervicis-muscles-splenius-cervicis-muscle-right",
+      "name": "Splenius cervicis muscle.r",
+      "kind": "part",
+      "parentId": "splenius-cervicis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1459,
+        3.7995,
+        -0.4079
+      ],
+      "objectCount": 1
+    }
+  ]
+}

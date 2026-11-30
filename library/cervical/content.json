@@ -2371,11 +2371,8 @@
     "en": "Lateral branches of the posterior rami of C2–C3 (other descriptions give C3–C4)",
     "zh": "C2–C3 后支的外侧支（有资料写 C3–C4）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "splenius-capitis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -2414,11 +2411,8 @@
     "en": "Posterior rami of the lower cervical spinal nerves",
     "zh": "下位颈神经后支"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "splenius-cervicis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -2455,10 +2449,10 @@
     "en": "Greater occipital nerve (posterior ramus of C2) and the posterior ramus of C3",
     "zh": "枕大神经（C2 后支）和 C3 后支"
    },
-   "modelTermId": null,
+   "modelTermId": "semispinalis-capitis",
    "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+    "en": "The 3D model shows only the cervical part of this muscle, from the occipital bone down to about C7; its origin from the upper thoracic vertebrae is not modelled.",
+    "zh": "3D 模型只显示这块肌的颈段，从枕骨到大约第 7 颈椎；起自上胸椎的部分模型里没有。"
    },
    "diagramIds": [
     "fig-06",
@@ -2498,11 +2492,8 @@
     "en": "Medial branches of the posterior rami of the lower cervical and upper thoracic spinal nerves",
     "zh": "下位颈神经和上位胸神经后支的内侧支"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "semispinalis-cervicis",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-06"
    ],
@@ -2540,11 +2531,8 @@
     "en": "Suboccipital nerve (posterior ramus of C1)",
     "zh": "枕下神经（C1 后支）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "rectus-capitis-posterior-major",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07",
     "fig-10"
@@ -2583,11 +2571,8 @@
     "en": "Suboccipital nerve (posterior ramus of C1)",
     "zh": "枕下神经（C1 后支）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "rectus-capitis-posterior-minor",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -2626,11 +2611,8 @@
     "en": "Suboccipital nerve (posterior ramus of C1)",
     "zh": "枕下神经（C1 后支）"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "obliquus-capitis-superior",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07"
    ],
@@ -2668,11 +2650,8 @@
     "en": "Suboccipital nerve (posterior ramus of C1). The greater occipital nerve hooks around its lower border.",
     "zh": "枕下神经（C1 后支）。枕大神经绕过它的下缘。"
    },
-   "modelTermId": null,
-   "modelUnavailableReason": {
-    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
-    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
-   },
+   "modelTermId": "obliquus-capitis-inferior",
+   "modelUnavailableReason": null,
    "diagramIds": [
     "fig-07",
     "fig-10"
@@ -3071,11 +3050,11 @@
     "b-radiopaedia-atlas",
     "j-kenhub-craniovertebral"
    ],
-   "modelTermId": null,
+   "modelTermId": "occipital-bone",
    "viewerLandmarkId": null,
    "modelUnavailableReason": {
-    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
    },
    "diagramIds": [
     "fig-03"
@@ -3096,11 +3075,11 @@
     "b-tma-cervical-spine",
     "m-radiopaedia-scm"
    ],
-   "modelTermId": null,
+   "modelTermId": "occipital-bone",
    "viewerLandmarkId": null,
    "modelUnavailableReason": {
-    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
    },
    "diagramIds": [
     "fig-01",
@@ -3122,11 +3101,11 @@
     "m-kenhub-scm",
     "m-kenhub-splenius-capitis"
    ],
-   "modelTermId": null,
+   "modelTermId": "occipital-bone",
    "viewerLandmarkId": null,
    "modelUnavailableReason": {
-    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
    },
    "diagramIds": [
     "fig-06",
@@ -3148,11 +3127,11 @@
     "m-kenhub-suboccipital",
     "m-elsevier-semispinalis-capitis"
    ],
-   "modelTermId": null,
+   "modelTermId": "occipital-bone",
    "viewerLandmarkId": null,
    "modelUnavailableReason": {
-    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
-    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
    },
    "diagramIds": [
     "fig-07"

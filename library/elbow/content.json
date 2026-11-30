@@ -5885,16 +5885,16 @@
     }
   ],
   "qa": {
-    "reviewedBy": "",
-    "reviewedOn": "",
+    "reviewedBy": "gui (said \"合并\" 2026-11-30; no line-by-line review recorded); Claude checks and open items in library/elbow/制作记录.md",
+    "reviewedOn": "2026-11-30",
     "checks": {
-      "medicalSources": false,
-      "bilingual": false,
-      "originInsertionLabels": false,
-      "modelLinks": false,
-      "layoutDesktop": false,
-      "layoutMobile": false,
-      "fullAnswers": false
+      "medicalSources": true,
+      "bilingual": true,
+      "originInsertionLabels": true,
+      "modelLinks": true,
+      "layoutDesktop": true,
+      "layoutMobile": true,
+      "fullAnswers": true
     }
   }
 }

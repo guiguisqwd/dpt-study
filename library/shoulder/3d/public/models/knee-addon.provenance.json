@@ -1,0 +1,621 @@
+{
+  "chapter": "knee",
+  "built": "2026-11-29",
+  "config": "library/knee/3d/atlas-addon.json",
+  "source": {
+    "repository": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "commit": "bb293be456f6d2245191f37752d14ec76894740d",
+    "zipSha256": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736",
+    "blendSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+    "license": "CC BY-SA 4.0 (Z-Anatomy; derived from BodyParts3D, CC BY-SA 2.1 JP)"
+  },
+  "exporter": {
+    "upstream": "https://github.com/vixotic/Vanatome/blob/8185b3fa46a1dbefdd907390918c57954fd9b816/tools/anatomy/blender/export_batch.py",
+    "sha256": "bee6407e659a3da8b1abe66ef14914295f729d891533201f2eee2fb96ca09783",
+    "license": "MIT (Vanatome contributors); vendored unchanged"
+  },
+  "blenderVersion": "5.2.0 LTS",
+  "glbSha256": "0db9cefd27693c92694b915e64415c1b2e1d4d65130e4a27db83551867ad915a",
+  "glbBytes": 2893780,
+  "objectCount": 44,
+  "meshes": {
+    "knee-biceps-femoris-muscles-long-head-of-biceps-femoris-left": {
+      "source": "Long head of biceps femoris.l",
+      "minMetres": [
+        0.0502,
+        0.3946,
+        -0.0765
+      ],
+      "maxMetres": [
+        0.1283,
+        0.82,
+        -0.0208
+      ]
+    },
+    "knee-biceps-femoris-muscles-long-head-of-biceps-femoris-right": {
+      "source": "Long head of biceps femoris.r",
+      "minMetres": [
+        -0.1283,
+        0.3946,
+        -0.0765
+      ],
+      "maxMetres": [
+        -0.0502,
+        0.82,
+        -0.0208
+      ]
+    },
+    "knee-biceps-femoris-muscles-short-head-of-biceps-femoris-left": {
+      "source": "Short head of biceps femoris.l",
+      "minMetres": [
+        0.0867,
+        0.4032,
+        -0.0561
+      ],
+      "maxMetres": [
+        0.1235,
+        0.7046,
+        -0.0142
+      ]
+    },
+    "knee-biceps-femoris-muscles-short-head-of-biceps-femoris-right": {
+      "source": "Short head of biceps femoris.r",
+      "minMetres": [
+        -0.1235,
+        0.4032,
+        -0.0561
+      ],
+      "maxMetres": [
+        -0.0867,
+        0.7046,
+        -0.0142
+      ]
+    },
+    "knee-collateral-ligaments-deep-part-of-tibial-collateral-ligament-left": {
+      "source": "Deep part of tibial collateral ligament.l",
+      "minMetres": [
+        0.0329,
+        0.3916,
+        -0.0389
+      ],
+      "maxMetres": [
+        0.0668,
+        0.4544,
+        -0.0131
+      ]
+    },
+    "knee-collateral-ligaments-deep-part-of-tibial-collateral-ligament-right": {
+      "source": "Deep part of tibial collateral ligament.r",
+      "minMetres": [
+        -0.0668,
+        0.3916,
+        -0.0389
+      ],
+      "maxMetres": [
+        -0.0329,
+        0.4544,
+        -0.0131
+      ]
+    },
+    "knee-collateral-ligaments-fibular-collateral-ligament-left": {
+      "source": "Fibular collateral ligament.l",
+      "minMetres": [
+        0.1115,
+        0.4073,
+        -0.0438
+      ],
+      "maxMetres": [
+        0.1203,
+        0.4598,
+        -0.0356
+      ]
+    },
+    "knee-collateral-ligaments-fibular-collateral-ligament-right": {
+      "source": "Fibular collateral ligament.r",
+      "minMetres": [
+        -0.1203,
+        0.4073,
+        -0.0438
+      ],
+      "maxMetres": [
+        -0.1115,
+        0.4598,
+        -0.0356
+      ]
+    },
+    "knee-collateral-ligaments-superficial-part-of-tibial-collateral-ligament-left": {
+      "source": "Superficial part of tibial collateral ligament.l",
+      "minMetres": [
+        0.0324,
+        0.3928,
+        -0.0354
+      ],
+      "maxMetres": [
+        0.0652,
+        0.4545,
+        -0.0129
+      ]
+    },
+    "knee-collateral-ligaments-superficial-part-of-tibial-collateral-ligament-right": {
+      "source": "Superficial part of tibial collateral ligament.r",
+      "minMetres": [
+        -0.0651,
+        0.3926,
+        -0.0354
+      ],
+      "maxMetres": [
+        -0.0322,
+        0.4545,
+        -0.0128
+      ]
+    },
+    "knee-cruciate-ligaments-anterior-cruciate-ligament-left": {
+      "source": "Anterior cruciate ligament.l",
+      "minMetres": [
+        0.0669,
+        0.4268,
+        -0.0463
+      ],
+      "maxMetres": [
+        0.0881,
+        0.4566,
+        -0.0217
+      ]
+    },
+    "knee-cruciate-ligaments-anterior-cruciate-ligament-right": {
+      "source": "Anterior cruciate ligament.r",
+      "minMetres": [
+        -0.0881,
+        0.4268,
+        -0.0463
+      ],
+      "maxMetres": [
+        -0.0669,
+        0.4566,
+        -0.0217
+      ]
+    },
+    "knee-cruciate-ligaments-posterior-cruciate-ligament-left": {
+      "source": "Posterior cruciate ligament.l",
+      "minMetres": [
+        0.0612,
+        0.4143,
+        -0.0549
+      ],
+      "maxMetres": [
+        0.0845,
+        0.4522,
+        -0.0363
+      ]
+    },
+    "knee-cruciate-ligaments-posterior-cruciate-ligament-right": {
+      "source": "Posterior cruciate ligament.r",
+      "minMetres": [
+        -0.0845,
+        0.4143,
+        -0.0549
+      ],
+      "maxMetres": [
+        -0.0612,
+        0.4522,
+        -0.0363
+      ]
+    },
+    "knee-gastrocnemius-muscles-lateral-head-of-gastrocnemius-left": {
+      "source": "Lateral head of gastrocnemius.l",
+      "minMetres": [
+        0.0805,
+        0.2202,
+        -0.1064
+      ],
+      "maxMetres": [
+        0.1347,
+        0.4894,
+        -0.0285
+      ]
+    },
+    "knee-gastrocnemius-muscles-lateral-head-of-gastrocnemius-right": {
+      "source": "Lateral head of gastrocnemius.r",
+      "minMetres": [
+        -0.1347,
+        0.2202,
+        -0.1064
+      ],
+      "maxMetres": [
+        -0.0805,
+        0.4894,
+        -0.0285
+      ]
+    },
+    "knee-gastrocnemius-muscles-medial-head-of-gastrocnemius-left": {
+      "source": "Medial head of gastrocnemius.l",
+      "minMetres": [
+        0.0348,
+        0.2065,
+        -0.1041
+      ],
+      "maxMetres": [
+        0.086,
+        0.5061,
+        -0.0181
+      ]
+    },
+    "knee-gastrocnemius-muscles-medial-head-of-gastrocnemius-right": {
+      "source": "Medial head of gastrocnemius.r",
+      "minMetres": [
+        -0.086,
+        0.2065,
+        -0.1041
+      ],
+      "maxMetres": [
+        -0.0348,
+        0.5061,
+        -0.0181
+      ]
+    },
+    "knee-gracilis-muscles-gracilis-muscle-left": {
+      "source": "Gracilis muscle.l",
+      "minMetres": [
+        0.0097,
+        0.3444,
+        -0.0481
+      ],
+      "maxMetres": [
+        0.0627,
+        0.837,
+        0.0424
+      ]
+    },
+    "knee-gracilis-muscles-gracilis-muscle-right": {
+      "source": "Gracilis muscle.r",
+      "minMetres": [
+        -0.0627,
+        0.3444,
+        -0.0481
+      ],
+      "maxMetres": [
+        -0.0097,
+        0.837,
+        0.0424
+      ]
+    },
+    "knee-iliotibial-tracts-iliotibial-tract-left": {
+      "source": "Iliotibial tract.l",
+      "minMetres": [
+        0.0898,
+        0.3924,
+        -0.0535
+      ],
+      "maxMetres": [
+        0.1612,
+        0.9977,
+        0.0281
+      ]
+    },
+    "knee-iliotibial-tracts-iliotibial-tract-right": {
+      "source": "Iliotibial tract.r",
+      "minMetres": [
+        -0.1612,
+        0.3924,
+        -0.0535
+      ],
+      "maxMetres": [
+        -0.0898,
+        0.9977,
+        0.0281
+      ]
+    },
+    "knee-menisci-lateral-meniscus-left": {
+      "source": "Lateral meniscus.l",
+      "minMetres": [
+        0.0763,
+        0.4243,
+        -0.0487
+      ],
+      "maxMetres": [
+        0.1101,
+        0.4396,
+        -0.01
+      ]
+    },
+    "knee-menisci-lateral-meniscus-right": {
+      "source": "Lateral meniscus.r",
+      "minMetres": [
+        -0.1101,
+        0.4243,
+        -0.0487
+      ],
+      "maxMetres": [
+        -0.0763,
+        0.4396,
+        -0.01
+      ]
+    },
+    "knee-menisci-medial-meniscus-left": {
+      "source": "Medial meniscus.l",
+      "minMetres": [
+        0.0416,
+        0.4192,
+        -0.0613
+      ],
+      "maxMetres": [
+        0.0674,
+        0.4341,
+        -0.0166
+      ]
+    },
+    "knee-menisci-medial-meniscus-right": {
+      "source": "Medial meniscus.r",
+      "minMetres": [
+        -0.0674,
+        0.4192,
+        -0.0613
+      ],
+      "maxMetres": [
+        -0.0416,
+        0.4341,
+        -0.0166
+      ]
+    },
+    "knee-plantaris-muscles-plantaris-muscle-left": {
+      "source": "Plantaris muscle.l",
+      "minMetres": [
+        0.0497,
+        0.0282,
+        -0.0853
+      ],
+      "maxMetres": [
+        0.1046,
+        0.5105,
+        -0.0056
+      ]
+    },
+    "knee-plantaris-muscles-plantaris-muscle-right": {
+      "source": "Plantaris muscle.r",
+      "minMetres": [
+        -0.1046,
+        0.0282,
+        -0.0853
+      ],
+      "maxMetres": [
+        -0.0497,
+        0.5105,
+        -0.0056
+      ]
+    },
+    "knee-popliteus-muscles-popliteus-muscle-left": {
+      "source": "Popliteus muscle.l",
+      "minMetres": [
+        0.0579,
+        0.3399,
+        -0.0627
+      ],
+      "maxMetres": [
+        0.1171,
+        0.4651,
+        -0.0262
+      ]
+    },
+    "knee-popliteus-muscles-popliteus-muscle-right": {
+      "source": "Popliteus muscle.r",
+      "minMetres": [
+        -0.1171,
+        0.3399,
+        -0.0627
+      ],
+      "maxMetres": [
+        -0.0579,
+        0.4651,
+        -0.0262
+      ]
+    },
+    "knee-rectus-femoris-muscles-rectus-femoris-muscle-left": {
+      "source": "Rectus femoris muscle.l",
+      "minMetres": [
+        0.0667,
+        0.3705,
+        -0.0089
+      ],
+      "maxMetres": [
+        0.1483,
+        0.9159,
+        0.0603
+      ]
+    },
+    "knee-rectus-femoris-muscles-rectus-femoris-muscle-right": {
+      "source": "Rectus femoris muscle.r",
+      "minMetres": [
+        -0.1483,
+        0.3705,
+        -0.0089
+      ],
+      "maxMetres": [
+        -0.0667,
+        0.9159,
+        0.0603
+      ]
+    },
+    "knee-sartorius-muscles-sartorius-muscle-left": {
+      "source": "Sartorius muscle.l",
+      "minMetres": [
+        0.0213,
+        0.3489,
+        -0.0326
+      ],
+      "maxMetres": [
+        0.1245,
+        0.948,
+        0.0576
+      ]
+    },
+    "knee-sartorius-muscles-sartorius-muscle-right": {
+      "source": "Sartorius muscle.r",
+      "minMetres": [
+        -0.1245,
+        0.3489,
+        -0.0326
+      ],
+      "maxMetres": [
+        -0.0213,
+        0.948,
+        0.0576
+      ]
+    },
+    "knee-semimembranosus-muscles-semimembranosus-muscle-left": {
+      "source": "Semimembranosus muscle.l",
+      "minMetres": [
+        0.0151,
+        0.3853,
+        -0.0692
+      ],
+      "maxMetres": [
+        0.0788,
+        0.8027,
+        -0.0141
+      ]
+    },
+    "knee-semimembranosus-muscles-semimembranosus-muscle-right": {
+      "source": "Semimembranosus muscle.r",
+      "minMetres": [
+        -0.0788,
+        0.3853,
+        -0.0692
+      ],
+      "maxMetres": [
+        -0.0151,
+        0.8027,
+        -0.0141
+      ]
+    },
+    "knee-semitendinosus-muscles-semitendinosus-muscle-left": {
+      "source": "Semitendinosus muscle.l",
+      "minMetres": [
+        0.0327,
+        0.3515,
+        -0.0755
+      ],
+      "maxMetres": [
+        0.0688,
+        0.8114,
+        -0.0173
+      ]
+    },
+    "knee-semitendinosus-muscles-semitendinosus-muscle-right": {
+      "source": "Semitendinosus muscle.r",
+      "minMetres": [
+        -0.0688,
+        0.3515,
+        -0.0755
+      ],
+      "maxMetres": [
+        -0.0327,
+        0.8114,
+        -0.0173
+      ]
+    },
+    "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-left": {
+      "source": "Vastus intermedius muscle.l",
+      "minMetres": [
+        0.0764,
+        0.3987,
+        -0.0097
+      ],
+      "maxMetres": [
+        0.1331,
+        0.8069,
+        0.038
+      ]
+    },
+    "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-right": {
+      "source": "Vastus intermedius muscle.r",
+      "minMetres": [
+        -0.1331,
+        0.3987,
+        -0.0097
+      ],
+      "maxMetres": [
+        -0.0764,
+        0.8069,
+        0.038
+      ]
+    },
+    "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-left": {
+      "source": "Vastus lateralis muscle.l",
+      "minMetres": [
+        0.0851,
+        0.3837,
+        -0.0358
+      ],
+      "maxMetres": [
+        0.1589,
+        0.841,
+        0.0435
+      ]
+    },
+    "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-right": {
+      "source": "Vastus lateralis muscle.r",
+      "minMetres": [
+        -0.1589,
+        0.3837,
+        -0.0358
+      ],
+      "maxMetres": [
+        -0.0851,
+        0.841,
+        0.0435
+      ]
+    },
+    "knee-vastus-medialis-muscles-vastus-medialis-muscle-left": {
+      "source": "Vastus medialis muscle.l",
+      "minMetres": [
+        0.0335,
+        0.3849,
+        -0.0194
+      ],
+      "maxMetres": [
+        0.1052,
+        0.7928,
+        0.049
+      ]
+    },
+    "knee-vastus-medialis-muscles-vastus-medialis-muscle-right": {
+      "source": "Vastus medialis muscle.r",
+      "minMetres": [
+        -0.1052,
+        0.3849,
+        -0.0194
+      ],
+      "maxMetres": [
+        -0.0335,
+        0.7928,
+        0.049
+      ]
+    }
+  },
+  "mappingNotes": [
+    {
+      "structure": "knee-biceps-femoris-muscles",
+      "showAs": "Biceps femoris (long head, short head)",
+      "zAnatomyName": "Long head of biceps femoris / Short head of biceps femoris",
+      "why": "Two meshes in one group; the chapter teaches one muscle with two heads."
+    },
+    {
+      "structure": "knee-gastrocnemius-muscles",
+      "showAs": "Gastrocnemius (medial head, lateral head)",
+      "zAnatomyName": "Medial head of gastrocnemius / Lateral head of gastrocnemius",
+      "why": "Two meshes in one group; the chapter teaches one muscle with two heads."
+    },
+    {
+      "structure": "knee-collateral-ligaments",
+      "showAs": "Tibial collateral ligament (superficial and deep parts); fibular collateral ligament",
+      "zAnatomyName": "Superficial part of tibial collateral ligament / Deep part of tibial collateral ligament / Fibular collateral ligament",
+      "why": "Z-Anatomy splits the tibial collateral ligament into two meshes."
+    },
+    {
+      "structure": "knee-*-muscles (rectus femoris, sartorius, gracilis, biceps femoris, semitendinosus, semimembranosus)",
+      "showAs": "same muscles as the hip add-on",
+      "zAnatomyName": "same source meshes",
+      "why": "An add-on is loaded only by its own chapter, so these six are exported again under knee- ids for the knee chapter."
+    }
+  ]
+}
