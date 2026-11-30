@@ -121,8 +121,16 @@ def catalog_models(root=ROOT):
 
 
 def topic_addons(manifest, topic_dir):
-    """Add-on models a topic's viewer loads: its own chapter add-on, when library/<id>/3d/atlas-addon.json exists."""
-    return [manifest['id']] if (Path(topic_dir) / '3d/atlas-addon.json').is_file() else []
+    """Add-on models a topic's viewer loads: its own chapter add-on, when library/<id>/3d/atlas-addon.json exists,
+    then the other chapters' add-ons it names in topic.json viewer.sharedAddons (a neighbouring region's muscles)."""
+    own = [manifest['id']] if (Path(topic_dir) / '3d/atlas-addon.json').is_file() else []
+    return own + [a for a in shared_addons(manifest) if a not in own]
+
+
+def shared_addons(manifest):
+    viewer = manifest.get('viewer') if isinstance(manifest, dict) else None
+    value = viewer.get('sharedAddons', []) if isinstance(viewer, dict) else []
+    return [a for a in value if isinstance(a, str)] if isinstance(value, list) else []
 
 
 def chapter_3d(topic_dir):
@@ -372,6 +380,14 @@ def validate(manifest, content, topic_dir, models=None, root=ROOT, published_ove
     if type(viewer.get('enabled')) is not bool: fail('viewer.enabled must be boolean')
     terms = viewer.get('terms', [])
     if not isinstance(terms, list): fail('viewer.terms must be a list'); terms = []
+    shared = viewer.get('sharedAddons', [])
+    built_addons = {s.get('addon') for s in models.values() if s.get('addon')}
+    if not isinstance(shared, list) or any(not isinstance(a, str) for a in shared) or len(set(shared)) != len(shared):
+        fail('viewer.sharedAddons must be a list of distinct chapter ids'); shared = []
+    for addon in shared:
+        if addon == tid: fail('viewer.sharedAddons: a topic loads its own add-on without listing it')
+        elif addon not in built_addons: fail('viewer.sharedAddons: ' + addon + ' has no built chapter 3D add-on')
+    loaded = {None, tid, *shared}
     term_ids = set()
     for term in terms:
         label = 'viewer term ' + str(term.get('id'))
@@ -387,7 +403,7 @@ def validate(manifest, content, topic_dir, models=None, root=ROOT, published_ove
             structure = models.get(key)
             if not structure or structure.get('objectCount', 0) < 1:
                 fail(label + ': no renderable geometry for ' + side + ' ' + str(key)); continue
-            if structure.get('addon') not in (None, tid):
+            if structure.get('addon') not in loaded:
                 fail(label + ': ' + key + ' is in the ' + structure['addon'] + ' chapter 3D add-on, which this topic does not load'); continue
             expected_system = 'skeletal' if kind == 'bone' else 'muscular'
             if structure.get('system') != expected_system: fail(label + ': incorrect tissue mapping for ' + str(key))

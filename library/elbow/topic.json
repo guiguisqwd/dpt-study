@@ -55,7 +55,166 @@
           "right": "appendicular-skeleton-radius-right",
           "left": "appendicular-skeleton-radius-left"
         }
+      },
+      {
+        "id": "biceps-brachii-long-head",
+        "name": {
+          "en": "Long head of biceps brachii",
+          "zh": "肱二头肌长头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "biceps-brachii-muscles-long-head-of-biceps-brachii-right",
+          "left": "biceps-brachii-muscles-long-head-of-biceps-brachii-left"
+        }
+      },
+      {
+        "id": "biceps-brachii-short-head",
+        "name": {
+          "en": "Short head of biceps brachii",
+          "zh": "肱二头肌短头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "biceps-brachii-muscles-short-head-of-biceps-brachii-right",
+          "left": "biceps-brachii-muscles-short-head-of-biceps-brachii-left"
+        }
+      },
+      {
+        "id": "brachialis",
+        "name": {
+          "en": "Brachialis",
+          "zh": "肱肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "brachialis-muscles-brachialis-muscle-right",
+          "left": "brachialis-muscles-brachialis-muscle-left"
+        }
+      },
+      {
+        "id": "coracobrachialis",
+        "name": {
+          "en": "Coracobrachialis",
+          "zh": "喙肱肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "coracobrachialis-muscles-coracobrachialis-muscle-right",
+          "left": "coracobrachialis-muscles-coracobrachialis-muscle-left"
+        }
+      },
+      {
+        "id": "triceps-brachii-long-head",
+        "name": {
+          "en": "Long head of triceps brachii",
+          "zh": "肱三头肌长头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "triceps-brachii-muscles-long-head-of-triceps-brachii-right",
+          "left": "triceps-brachii-muscles-long-head-of-triceps-brachii-left"
+        }
+      },
+      {
+        "id": "triceps-brachii-lateral-head",
+        "name": {
+          "en": "Lateral head of triceps brachii",
+          "zh": "肱三头肌外侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "triceps-brachii-muscles-lateral-head-of-triceps-brachii-right",
+          "left": "triceps-brachii-muscles-lateral-head-of-triceps-brachii-left"
+        }
+      },
+      {
+        "id": "triceps-brachii-medial-head",
+        "name": {
+          "en": "Medial head of triceps brachii",
+          "zh": "肱三头肌内侧头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "triceps-brachii-muscles-medial-head-of-triceps-brachii-right",
+          "left": "triceps-brachii-muscles-medial-head-of-triceps-brachii-left"
+        }
+      },
+      {
+        "id": "anconeus",
+        "name": {
+          "en": "Anconeus",
+          "zh": "肘肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "anconeus-muscles-anconeus-muscle-right",
+          "left": "anconeus-muscles-anconeus-muscle-left"
+        }
+      },
+      {
+        "id": "brachioradialis",
+        "name": {
+          "en": "Brachioradialis",
+          "zh": "肱桡肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "brachioradialis-muscles-brachioradialis-muscle-right",
+          "left": "brachioradialis-muscles-brachioradialis-muscle-left"
+        }
+      },
+      {
+        "id": "pronator-teres-superficial-head",
+        "name": {
+          "en": "Superficial head of pronator teres",
+          "zh": "旋前圆肌浅头（肱头）"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pronator-teres-muscles-superficial-head-of-pronator-teres-right",
+          "left": "pronator-teres-muscles-superficial-head-of-pronator-teres-left"
+        }
+      },
+      {
+        "id": "pronator-teres-deep-head",
+        "name": {
+          "en": "Deep head of pronator teres",
+          "zh": "旋前圆肌深头（尺头）"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pronator-teres-muscles-deep-head-of-pronator-teres-right",
+          "left": "pronator-teres-muscles-deep-head-of-pronator-teres-left"
+        }
+      },
+      {
+        "id": "supinator",
+        "name": {
+          "en": "Supinator",
+          "zh": "旋后肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "supinator-muscles-supinator-right",
+          "left": "supinator-muscles-supinator-left"
+        }
+      },
+      {
+        "id": "pronator-quadratus",
+        "name": {
+          "en": "Pronator quadratus",
+          "zh": "旋前方肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pronator-quadratus-muscles-pronator-quadratus-right",
+          "left": "pronator-quadratus-muscles-pronator-quadratus-left"
+        }
       }
+    ],
+    "sharedAddons": [
+      "shoulder"
     ]
   },
   "structures": [
@@ -89,7 +248,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "brachialis"
     },
     {
       "id": "coracobrachialis",
@@ -103,7 +262,7 @@
         "innervation",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "coracobrachialis"
     },
     {
       "id": "triceps-brachii",
@@ -133,7 +292,7 @@
         "movement",
         "clinical"
       ],
-      "modelTermId": null
+      "modelTermId": "anconeus"
     },
     {
       "id": "brachioradialis",
@@ -149,7 +308,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "brachioradialis"
     },
     {
       "id": "pronator-teres",
@@ -181,7 +340,7 @@
         "clinical",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "supinator"
     },
     {
       "id": "pronator-quadratus",
@@ -196,7 +355,7 @@
         "movement",
         "review"
       ],
-      "modelTermId": null
+      "modelTermId": "pronator-quadratus"
     },
     {
       "id": "medial-epicondyle",
