@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "vanatome-human",
+  "atlasVersion": "1.4.0",
+  "buildId": "994e6cc8ffbb212e",
+  "bundleId": "tmj-addon",
+  "nodeCount": 33,
+  "structures": [
+    {
+      "id": "epicranial-aponeurosis",
+      "name": "Epicranial Aponeurosis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        5.4715,
+        -0.0766
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "epicranial-aponeurosis-epicranial-aponeurosis-left",
+      "name": "Epicranial aponeurosis.l",
+      "kind": "part",
+      "parentId": "epicranial-aponeurosis",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.2342,
+        5.4715,
+        -0.0766
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "epicranial-aponeurosis-epicranial-aponeurosis-right",
+      "name": "Epicranial aponeurosis.r",
+      "kind": "part",
+      "parentId": "epicranial-aponeurosis",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.2342,
+        5.4715,
+        -0.0766
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "lateral-pterygoid-muscles",
+      "name": "Lateral Pterygoid",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.887,
+        0.1407
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-left",
+      "name": "Inferior head of lateral pterygoid muscle.l",
+      "kind": "part",
+      "parentId": "lateral-pterygoid-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.2399,
+        4.8644,
+        0.1344
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-right",
+      "name": "Inferior head of lateral pterygoid muscle.r",
+      "kind": "part",
+      "parentId": "lateral-pterygoid-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.2399,
+        4.8644,
+        0.1344
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-left",
+      "name": "Superior head of lateral pterygoid muscle.l",
+      "kind": "part",
+      "parentId": "lateral-pterygoid-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.2263,
+        4.9369,
+        0.1487
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-right",
+      "name": "Superior head of lateral pterygoid muscle.r",
+      "kind": "part",
+      "parentId": "lateral-pterygoid-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.2263,
+        4.9369,
+        0.1487
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "masseter-muscles",
+      "name": "Masseter",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.7188,
+        0.2316
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "masseter-muscles-deep-part-of-masseter-left",
+      "name": "Deep part of masseter.l",
+      "kind": "part",
+      "parentId": "masseter-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.3381,
+        4.723,
+        0.1876
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "masseter-muscles-deep-part-of-masseter-right",
+      "name": "Deep part of masseter.r",
+      "kind": "part",
+      "parentId": "masseter-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.3381,
+        4.723,
+        0.1876
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "masseter-muscles-superficial-part-of-masseter-left",
+      "name": "Superficial part of masseter.l",
+      "kind": "part",
+      "parentId": "masseter-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.3459,
+        4.7028,
+        0.2585
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "masseter-muscles-superficial-part-of-masseter-right",
+      "name": "Superficial part of masseter.r",
+      "kind": "part",
+      "parentId": "masseter-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.3459,
+        4.7028,
+        0.2585
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "medial-pterygoid-muscles",
+      "name": "Medial Pterygoid",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.7602,
+        0.1862
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "medial-pterygoid-muscles-medial-pterygoid-muscle-left",
+      "name": "Medial pterygoid muscle.l",
+      "kind": "part",
+      "parentId": "medial-pterygoid-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.1803,
+        4.7602,
+        0.1862
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "medial-pterygoid-muscles-medial-pterygoid-muscle-right",
+      "name": "Medial pterygoid muscle.r",
+      "kind": "part",
+      "parentId": "medial-pterygoid-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.1803,
+        4.7602,
+        0.1862
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "occipitofrontalis-muscles",
+      "name": "Occipitofrontalis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.0,
+        5.3077,
+        -0.0532
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "occipitofrontalis-muscles-frontalis-muscle-left",
+      "name": "Frontalis muscle.l",
+      "kind": "part",
+      "parentId": "occipitofrontalis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.2048,
+        5.3753,
+        0.4625
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "occipitofrontalis-muscles-frontalis-muscle-right",
+      "name": "Frontalis muscle.r",
+      "kind": "part",
+      "parentId": "occipitofrontalis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.2048,
+        5.3753,
+        0.4625
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "occipitofrontalis-muscles-occipitalis-muscle-left",
+      "name": "Occipitalis muscle.l",
+      "kind": "part",
+      "parentId": "occipitofrontalis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.2671,
+        5.111,
+        -0.57
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "occipitofrontalis-muscles-occipitalis-muscle-right",
+      "name": "Occipitalis muscle.r",
+      "kind": "part",
+      "parentId": "occipitofrontalis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.2671,
+        5.111,
+        -0.57
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "temporalis-muscles",
+      "name": "Temporalis",
+      "kind": "organ",
+      "parentId": "muscular-system",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.0,
+        5.1279,
+        0.0449
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "temporalis-muscles-temporalis-muscle-left",
+      "name": "Temporalis muscle.l",
+      "kind": "part",
+      "parentId": "temporalis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        0.4011,
+        5.1279,
+        0.0449
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "temporalis-muscles-temporalis-muscle-right",
+      "name": "Temporalis muscle.r",
+      "kind": "part",
+      "parentId": "temporalis-muscles",
+      "system": "muscular",
+      "layer": "muscular",
+      "selectable": true,
+      "position": [
+        -0.4011,
+        5.1279,
+        0.0449
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-frontal-bone",
+      "name": "Frontal Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.0,
+        5.4213,
+        0.3679
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-hyoid-bone",
+      "name": "Hyoid Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.4089,
+        0.1471
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-mandible",
+      "name": "Mandible",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.6623,
+        0.2993
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-maxillae",
+      "name": "Maxilla",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.8992,
+        0.4688
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "tmj-maxillae-maxilla-left",
+      "name": "Maxilla.l",
+      "kind": "part",
+      "parentId": "tmj-maxillae",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.1603,
+        4.8992,
+        0.4688
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-maxillae-maxilla-right",
+      "name": "Maxilla.r",
+      "kind": "part",
+      "parentId": "tmj-maxillae",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.1603,
+        4.8992,
+        0.4688
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-nasal-bones",
+      "name": "Nasal Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.0,
+        5.0258,
+        0.6286
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "tmj-nasal-bones-nasal-bone-left",
+      "name": "Nasal bone.l",
+      "kind": "part",
+      "parentId": "tmj-nasal-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.0294,
+        5.0258,
+        0.6286
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-nasal-bones-nasal-bone-right",
+      "name": "Nasal bone.r",
+      "kind": "part",
+      "parentId": "tmj-nasal-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.0294,
+        5.0258,
+        0.6286
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-occipital-bone",
+      "name": "Occipital Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.0,
+        5.1208,
+        -0.3182
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-parietal-bones",
+      "name": "Parietal Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.0004,
+        5.4331,
+        -0.2023
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "tmj-parietal-bones-parietal-bone-left",
+      "name": "Parietal bone.l",
+      "kind": "part",
+      "parentId": "tmj-parietal-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.234,
+        5.4329,
+        -0.2023
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-parietal-bones-parietal-bone-right",
+      "name": "Parietal bone.r",
+      "kind": "part",
+      "parentId": "tmj-parietal-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.2407,
+        5.4334,
+        -0.2141
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-sphenoid-bone",
+      "name": "Sphenoid Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.0,
+        4.9969,
+        0.2019
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-temporal-bones",
+      "name": "Temporal Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.0,
+        5.0016,
+        -0.0237
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "tmj-temporal-bones-temporal-bone-left",
+      "name": "Temporal bone.l",
+      "kind": "part",
+      "parentId": "tmj-temporal-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.2872,
+        5.0016,
+        -0.0237
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-temporal-bones-temporal-bone-right",
+      "name": "Temporal bone.r",
+      "kind": "part",
+      "parentId": "tmj-temporal-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.2872,
+        5.0016,
+        -0.0237
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-zygomatic-bones",
+      "name": "Zygomatic Bone",
+      "kind": "organ",
+      "parentId": "skeletal-system",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.0,
+        4.9676,
+        0.3654
+      ],
+      "objectCount": 0
+    },
+    {
+      "id": "tmj-zygomatic-bones-zygomatic-bone-left",
+      "name": "Zygomatic bone.l",
+      "kind": "part",
+      "parentId": "tmj-zygomatic-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        0.3288,
+        4.9676,
+        0.3654
+      ],
+      "objectCount": 1
+    },
+    {
+      "id": "tmj-zygomatic-bones-zygomatic-bone-right",
+      "name": "Zygomatic bone.r",
+      "kind": "part",
+      "parentId": "tmj-zygomatic-bones",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "selectable": true,
+      "position": [
+        -0.3288,
+        4.9676,
+        0.3654
+      ],
+      "objectCount": 1
+    }
+  ]
+}

@@ -1,0 +1,6087 @@
+{
+ "schemaVersion": 1,
+ "sections": [
+  {
+   "id": "anatomy",
+   "title": {
+    "en": "Anatomy",
+    "zh": "解剖基础"
+   },
+   "overview": {
+    "en": "Seven vertebrae, the joints and ligaments that join them to the skull, and fourteen muscles in four groups.",
+    "zh": "七块颈椎、把它们连到颅骨的关节和韧带，以及分成四组的 14 块肌肉。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.1 Seven vertebrae",
+      "zh": "1.1 七块颈椎"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cervical spine has seven vertebrae, C1 to C7, stacked between the skull and the first thoracic vertebra. They are small and built for movement. Two regions behave differently. The upper cervical spine is the occiput, the atlas (C1) and the axis (C2); the lower cervical spine runs from C3 to C7.",
+      "zh": "颈椎共七块，从 C1 到 C7，位于颅骨和第 1 胸椎之间。它们体积小，结构偏向活动。颈椎分成表现不同的两段。上颈段包括枕骨、寰椎（C1）和枢椎（C2）；下颈段从 C3 到 C7。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-01"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "C3 to C6 are typical cervical vertebrae. Each has a small oval body, a large triangular vertebral foramen for the spinal cord, and a short spinous process that is usually bifid. The upper edges of the body turn up on each side as the uncinate processes. Each transverse process is pierced by a transverse foramen and ends in an anterior and a posterior tubercle, with a groove for the spinal nerve between them.",
+      "zh": "C3 到 C6 是典型颈椎。每块都有较小的椭圆形椎体、容纳脊髓的三角形大椎孔，以及短而通常分叉的棘突。椎体上面的两侧边缘向上翘起，形成钩突。每个横突上有横突孔，末端分为前结节和后结节，两者之间有一条容纳脊神经的沟。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The articular processes form a column of bone on each side behind the transverse processes. Their facets are tilted about 45 degrees between the horizontal and the frontal plane: the upper facets face upward and backward, the lower facets downward and forward. This slope is what ties rotation and side bending together in the lower neck (section 3.3).",
+      "zh": "关节突在横突后方、每侧各排成一列。关节面介于水平面和冠状面之间，约倾斜 45 度：上关节面朝向后上，下关节面朝向前下。正是这个倾斜使下颈段的旋转和侧屈联在一起（见 3.3）。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-02"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The atlas has no body and no spinous process. It is a ring: an anterior arch and a posterior arch join two lateral masses. Each lateral mass carries a concave, kidney-shaped facet above for an occipital condyle and a round, nearly flat facet below for the axis. The back of the anterior arch has a facet for the dens, and the upper surface of the posterior arch has a groove for the vertebral artery.",
+      "zh": "寰椎没有椎体，也没有棘突。它是一个环：前弓和后弓连接两个侧块。每个侧块上面有肾形凹陷的关节面，承接枕髁；下面有圆形、近乎平坦的关节面，与枢椎相接。前弓后面有与齿突相对的关节面，后弓上面有椎动脉沟。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The axis is recognised by the dens, a peg that rises from its body into the ring of the atlas. The dens is the body that the atlas lost during development, and it is the pivot for turning the head. The superior facets of the axis slope downward and outward like shoulders, and its spinous process is large and bifid. C7 is the transition to the thoracic spine: its spinous process is long, not bifid and easy to feel, so C7 is called the vertebra prominens.",
+      "zh": "枢椎的特征是齿突：一个从椎体向上伸入寰椎环内的突起。齿突是寰椎在发育中失去的椎体，是转头的轴。枢椎上关节面像肩膀一样向外下倾斜，棘突粗大而分叉。C7 是向胸椎的过渡：棘突长、不分叉、容易摸到，所以 C7 称为隆椎。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "b-radiopaedia-typical",
+      "b-tma-cervical-spine",
+      "b-tma-cervical-features",
+      "b-kenhub-cervical-spine",
+      "b-radiopaedia-atlas",
+      "b-radiopaedia-axis",
+      "b-physio-cervical-anatomy"
+     ]
+    },
+    {
+     "type": "details",
+     "open": false,
+     "summary": {
+      "en": "Bony landmarks · 20 entries",
+      "zh": "骨性标志 · 20 个条目"
+     },
+     "blocks": [
+      {
+       "type": "landmarks",
+       "ids": [
+        "uncinate-process",
+        "transverse-foramen",
+        "anterior-tubercle-of-transverse-process",
+        "posterior-tubercle-of-transverse-process",
+        "articular-process",
+        "intervertebral-foramen",
+        "anterior-arch-of-atlas",
+        "posterior-arch-of-atlas",
+        "lateral-mass-of-atlas",
+        "transverse-process-of-atlas",
+        "groove-for-vertebral-artery",
+        "dens",
+        "spinous-process-of-axis",
+        "spinous-process-of-c7",
+        "occipital-condyle",
+        "external-occipital-protuberance",
+        "superior-nuchal-line",
+        "inferior-nuchal-line",
+        "mastoid-process",
+        "scalene-tubercle"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.2 Joints and ligaments",
+      "zh": "1.2 关节与韧带"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two joints at the top of the neck do work that no other spinal joint does. The atlanto-occipital joint is a pair of condyloid synovial joints between the occipital condyles and the atlas; it nods the head. The atlanto-axial joint has three parts: a median pivot joint between the dens and the anterior arch, and two lateral plane joints between the facets. It turns the head. Neither joint has an intervertebral disc; the first disc lies between C2 and C3.",
+      "zh": "颈部最上方的两个关节承担着其他脊柱关节没有的功能。寰枕关节是枕髁与寰椎之间的一对髁状滑膜关节，负责点头。寰枢关节由三部分组成：齿突与前弓之间的正中车轴关节，以及两侧关节面之间的平面关节，负责转头。这两个关节都没有椎间盘；第一个椎间盘位于 C2 和 C3 之间。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-03"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Ligaments, not bone, keep the dens in place. The transverse ligament of the atlas crosses behind the dens from one lateral mass to the other and holds it against the anterior arch; with its upper and lower bands it forms the cruciform ligament. The alar ligaments run from the sides of the dens to the occipital condyles and check rotation. The small apical ligament joins the tip of the dens to the front of the foramen magnum and is absent in up to 20 percent of people.",
+      "zh": "固定齿突的是韧带，而不是骨。寰椎横韧带从一侧侧块到另一侧侧块，在齿突后方横过，把齿突固定在前弓后面；它与上、下纵束一起构成十字韧带。翼状韧带从齿突两侧连到枕髁，限制旋转。细小的齿突尖韧带把齿突尖连到枕骨大孔前缘，约 20% 以内的人缺如。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Ligament",
+       "zh": "韧带"
+      },
+      {
+       "en": "Runs between",
+       "zh": "连接"
+      },
+      {
+       "en": "Main job",
+       "zh": "主要作用"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Anterior longitudinal ligament",
+        "zh": "前纵韧带"
+       },
+       {
+        "en": "Fronts of the vertebral bodies and discs",
+        "zh": "椎体和椎间盘前面"
+       },
+       {
+        "en": "Limits extension",
+        "zh": "限制后伸"
+       }
+      ],
+      [
+       {
+        "en": "Posterior longitudinal ligament",
+        "zh": "后纵韧带"
+       },
+       {
+        "en": "Backs of the bodies, inside the vertebral canal; continues upward as the tectorial membrane",
+        "zh": "椎体后面、椎管内；向上延续为覆膜"
+       },
+       {
+        "en": "Limits flexion",
+        "zh": "限制前屈"
+       }
+      ],
+      [
+       {
+        "en": "Ligamentum flavum",
+        "zh": "黄韧带"
+       },
+       {
+        "en": "Laminae of neighbouring vertebrae",
+        "zh": "相邻椎骨的椎弓板"
+       },
+       {
+        "en": "Elastic; closes the canal behind",
+        "zh": "有弹性；封闭椎管后壁"
+       }
+      ],
+      [
+       {
+        "en": "Nuchal ligament",
+        "zh": "项韧带"
+       },
+       {
+        "en": "Tips of the spinous processes of C1–C7, continuing the supraspinous ligament",
+        "zh": "C1–C7 棘突尖，是棘上韧带的延续"
+       },
+       {
+        "en": "Attachment for trapezius and the splenius capitis",
+        "zh": "供斜方肌和头夹肌附着"
+       }
+      ],
+      [
+       {
+        "en": "Transverse ligament of the atlas",
+        "zh": "寰椎横韧带"
+       },
+       {
+        "en": "Lateral mass to lateral mass, behind the dens",
+        "zh": "两侧侧块之间，齿突后方"
+       },
+       {
+        "en": "Holds the dens against the anterior arch",
+        "zh": "把齿突固定在前弓后面"
+       }
+      ],
+      [
+       {
+        "en": "Alar ligaments",
+        "zh": "翼状韧带"
+       },
+       {
+        "en": "Sides of the dens to the occipital condyles",
+        "zh": "齿突两侧到枕髁"
+       },
+       {
+        "en": "Limit rotation of the head",
+        "zh": "限制头的旋转"
+       }
+      ],
+      [
+       {
+        "en": "Tectorial membrane",
+        "zh": "覆膜"
+       },
+       {
+        "en": "Body of the axis to the clivus of the occipital bone",
+        "zh": "枢椎椎体到枕骨斜坡"
+       },
+       {
+        "en": "Covers the dens and its ligaments from behind",
+        "zh": "从后方覆盖齿突及其韧带"
+       }
+      ],
+      [
+       {
+        "en": "Anterior and posterior atlanto-occipital membranes",
+        "zh": "寰枕前膜和寰枕后膜"
+       },
+       {
+        "en": "Arches of the atlas to the margins of the foramen magnum",
+        "zh": "寰椎前、后弓到枕骨大孔边缘"
+       },
+       {
+        "en": "The anterior limits extension, the posterior limits flexion",
+        "zh": "前膜限制后伸，后膜限制前屈"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "From C2 downward each pair of vertebrae is joined at five places: the disc between the bodies, two facet joints behind and two uncovertebral joints at the sides of the disc. The facet joints are synovial and guide movement. The uncovertebral joints lie at the front of the intervertebral foramen and the facet joints at its back, so overgrowth of either can narrow the opening on the spinal nerve.",
+      "zh": "从 C2 向下，每对相邻椎骨在五处相连：椎体之间的椎间盘、后方的两个关节突关节，以及椎间盘两侧的两个钩椎关节。关节突关节是滑膜关节，引导运动。钩椎关节位于椎间孔前方，关节突关节位于椎间孔后方，所以任一处骨质增生都可能使椎间孔变窄、压迫脊神经。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "b-tma-cervical-spine",
+      "b-kenhub-cervical-spine",
+      "b-physio-cervical-anatomy",
+      "j-kenhub-craniovertebral",
+      "j-fiester-2021",
+      "j-anatomystandard-c0c2",
+      "b-radiopaedia-atlas",
+      "b-radiopaedia-axis"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.3 Sternocleidomastoid and the scalene muscles",
+      "zh": "1.3 胸锁乳突肌与斜角肌"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The sternocleidomastoid is the landmark of the side of the neck. It runs obliquely from the sternum and clavicle to the mastoid process and divides the neck into an anterior and a posterior triangle. The external jugular vein and the cutaneous nerves of the cervical plexus cross its surface. Deep to it lie the carotid sheath, with the common carotid artery, the internal jugular vein and the vagus nerve, and the cervical plexus.",
+      "zh": "胸锁乳突肌是颈侧部的标志。它从胸骨和锁骨斜行到乳突，把颈部分成颈前三角和颈后三角。颈外静脉和颈丛的皮神经从它的表面越过。它的深面有颈动脉鞘（内含颈总动脉、颈内静脉和迷走神经）和颈丛。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-04"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The three scalene muscles hang the first two ribs from the cervical transverse processes. The anterior and middle scalenes insert on the first rib and leave a gap between them, the interscalene triangle, through which the roots of the brachial plexus and the subclavian artery pass (section 2.5). The posterior scalene continues to the second rib. All three bend the neck to their own side when the ribs are fixed and lift the ribs when the neck is fixed.",
+      "zh": "三块斜角肌把第 1、2 肋悬吊在颈椎横突上。前斜角肌和中斜角肌止于第 1 肋，两者之间留有间隙，即斜角肌间隙，臂丛神经根和锁骨下动脉从中通过（见 2.5）。后斜角肌向下到第 2 肋。肋骨固定时三者使颈部向同侧侧屈，颈部固定时上提肋骨。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "sternocleidomastoid",
+      "scalenus-anterior",
+      "scalenus-medius",
+      "scalenus-posterior"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The posterior triangle is bounded by the sternocleidomastoid in front, the trapezius behind and the clavicle below. Its floor is muscular: from above downward the splenius capitis, the levator scapulae and the middle and posterior scalenes. The accessory nerve crosses it, and the brachial plexus and the third part of the subclavian artery appear in its lower corner.",
+      "zh": "颈后三角的前界是胸锁乳突肌，后界是斜方肌，下界是锁骨。它的底由肌构成：自上而下是头夹肌、肩胛提肌、中斜角肌和后斜角肌。副神经横过这个三角，臂丛和锁骨下动脉第三段出现在它的下角。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-scm",
+      "m-tma-scm",
+      "m-radiopaedia-scm",
+      "m-elsevier-scm",
+      "m-physio-scm",
+      "m-tma-scalene",
+      "m-kenhub-scalene",
+      "m-radiopaedia-scalene",
+      "n-dartmouth-neck"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.4 Prevertebral muscles",
+      "zh": "1.4 椎前肌"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four small muscles lie directly on the front of the cervical column, behind the pharynx and oesophagus and under the prevertebral fascia. The longus colli covers the vertebral bodies from the atlas to T3 in three parts. The longus capitis runs from the transverse processes to the base of the skull. Two short muscles, the rectus capitis anterior and the rectus capitis lateralis, join the atlas to the occipital bone and are supplied by C1–C2.",
+      "zh": "四块小肌紧贴颈椎前面，位于咽和食管后方、椎前筋膜深面。颈长肌分三部，覆盖从寰椎到 T3 的椎体。头长肌从横突走到颅底。另有两块短肌，头前直肌和头外侧直肌，连接寰椎与枕骨，由 C1–C2 支配。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-05"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The longus colli and longus capitis are the deep neck flexors used in rehabilitation. They sit close to the centre of movement, so they flex and steady the neck with little force and without pulling the head forward. Section 3.4 compares them with the sternocleidomastoid, and section 4.2 describes the test that targets them.",
+      "zh": "颈长肌和头长肌就是康复中所说的颈深屈肌。它们贴近运动中心，所以用很小的力就能屈颈并稳定颈椎，而不会把头向前拉。3.4 把它们与胸锁乳突肌作比较，4.2 介绍针对它们的测试。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "longus-colli",
+      "longus-capitis"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-tma-prevertebral",
+      "m-kenhub-prevertebral",
+      "m-kenhub-longus-colli",
+      "m-kenhub-longus-capitis",
+      "m-statpearls-prevertebral",
+      "m-radiopaedia-longus-capitis",
+      "c-physio-ccft"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.5 Posterior neck muscles",
+      "zh": "1.5 颈后部的肌"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The back of the neck is built in layers. The trapezius is the most superficial. Under it the splenius capitis and splenius cervicis wrap the neck like a bandage, with fibres that run upward and outward. Deeper still the semispinalis capitis forms the thick vertical column felt beside the midline, and the semispinalis cervicis lies under it. The four suboccipital muscles are the deepest layer at the top.",
+      "zh": "颈后部分层排列。最浅的是斜方肌。它的深面是头夹肌和颈夹肌，像绷带一样包绕颈部，纤维向外上走行。再深一层，头半棘肌构成中线两旁能摸到的粗厚纵行肌柱，颈半棘肌在它的深面。最上方最深的一层是四块枕下肌。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-06"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Fibre direction predicts rotation. The splenius muscles run upward and outward from the midline to the skull and the transverse processes, so one side turns the head toward itself. The semispinalis muscles run upward and inward from the transverse processes to the midline, so one side turns the head away. Both groups extend the head and neck when the two sides work together.",
+      "zh": "纤维方向决定旋转方向。夹肌从中线向外上走到颅骨和横突，所以单侧收缩把头转向同侧。半棘肌从横突向内上走到中线，所以单侧收缩把头转向对侧。两组肌在两侧同时收缩时都使头颈后伸。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "splenius-capitis",
+      "splenius-cervicis",
+      "semispinalis-capitis",
+      "semispinalis-cervicis"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-splenius-capitis",
+      "m-elsevier-splenius-capitis",
+      "m-radiopaedia-splenius-capitis",
+      "m-luc-splenius-capitis",
+      "m-kenhub-splenius-cervicis",
+      "m-radiopaedia-splenius-cervicis",
+      "m-elsevier-semispinalis-capitis",
+      "m-kenhub-semispinalis-cervicis",
+      "m-elsevier-semispinalis-cervicis",
+      "m-getbodysmart-semispinalis-cervicis"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.6 Suboccipital muscles and triangle",
+      "zh": "1.6 枕下肌与枕下三角"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four short muscles join the occipital bone, the atlas and the axis on each side: two straight (rectus capitis posterior major and minor) and two oblique (obliquus capitis superior and inferior). All are supplied by the suboccipital nerve, the posterior ramus of C1. They extend and rotate the head at the two upper joints, but their main work is postural: small, continuous adjustments of head position.",
+      "zh": "每侧有四块短肌连接枕骨、寰椎和枢椎：两块直肌（头后大直肌、头后小直肌）和两块斜肌（头上斜肌、头下斜肌）。它们都由枕下神经（C1 后支）支配。它们在上方两个关节处使头后伸和旋转，但主要作用是维持姿势：持续、细微地调整头的位置。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-07"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three of the muscles outline the suboccipital triangle: the rectus capitis posterior major above and medially, the obliquus capitis superior above and laterally, and the obliquus capitis inferior below. The semispinalis capitis roofs it, and the posterior arch of the atlas and the posterior atlanto-occipital membrane form its floor. Inside lie the vertebral artery, the suboccipital nerve and the suboccipital venous plexus.",
+      "zh": "其中三块肌围成枕下三角：内上界是头后大直肌，外上界是头上斜肌，下界是头下斜肌。头半棘肌盖在上面作顶，寰椎后弓和寰枕后膜作底。三角内有椎动脉、枕下神经和枕下静脉丛。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "rectus-capitis-posterior-major",
+      "rectus-capitis-posterior-minor",
+      "obliquus-capitis-superior",
+      "obliquus-capitis-inferior"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-tma-suboccipital",
+      "m-kenhub-suboccipital",
+      "m-radiopaedia-suboccipital",
+      "m-kenhub-rcp-minor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.7 Acupoints of the neck",
+      "zh": "1.7 颈部的穴位"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Eight points are used here to tie surface landmarks to the anatomy underneath. Six lie on the back of the neck between the occiput and C7, and two lie on the front beside the thyroid cartilage. Locations follow the national standard GB/T 12346-2021. On the back of the neck the standard measures 3 cun from GV14 up to the posterior hairline and 9 cun between the two mastoid processes.",
+      "zh": "这里选了八个穴位，用来把体表标志和深面的解剖对应起来。六个在颈后部，位于枕骨和 C7 之间；两个在颈前部，位于甲状软骨旁。定位依据国家标准 GB/T 12346-2021。在颈后部，标准规定大椎到后发际为 3 寸，两乳突之间为 9 寸。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-15"
+    },
+    {
+     "type": "details",
+     "open": false,
+     "summary": {
+      "en": "Acupoints · 8 entries",
+      "zh": "穴位 · 8 个条目"
+     },
+     "blocks": [
+      {
+       "type": "acupoints",
+       "ids": [
+        "gb20",
+        "gv16",
+        "gv15",
+        "bl10",
+        "gb12",
+        "gv14",
+        "li18",
+        "st9"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-gbt12346-2021",
+      "a-who2008"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03",
+    "fig-04",
+    "fig-05",
+    "fig-06",
+    "fig-07",
+    "fig-15"
+   ]
+  },
+  {
+   "id": "innervation",
+   "title": {
+    "en": "Innervation",
+    "zh": "神经支配"
+   },
+   "overview": {
+    "en": "Eight cervical nerves, the cervical plexus, the accessory nerve, the two occipital nerves and the nerve roots of the arm.",
+    "zh": "八对颈神经、颈丛、副神经、两条枕神经和到上肢的神经根。"
+   },
+   "blocks": [
+    {
+     "type": "note",
+     "heading": {
+      "en": "C = cervical; T = thoracic; CN = cranial nerve",
+      "zh": "C = 颈部；T = 胸部；CN = 脑神经"
+     },
+     "paragraphs": [
+      {
+       "en": "In this chapter C followed by a number can mean a vertebra or a spinal nerve, and the two do not line up. There are seven cervical vertebrae but eight cervical nerves. The text says which one is meant: \"the C5 vertebra\", \"the C5 nerve\" or \"the C5 root\". CN XI is the accessory nerve, the only cranial nerve that supplies a neck muscle described here.",
+       "zh": "在本章，C 加数字既可以指椎骨，也可以指脊神经，两者并不一一对应：颈椎有七块，颈神经有八对。正文会写明指的是哪一个，例如“C5 椎骨”“C5 神经”或“C5 神经根”。CN XI 是副神经，是本章唯一支配颈部肌肉的脑神经。"
+      }
+     ]
+    },
+    {
+     "type": "nerveNotation"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.1 Eight nerves, seven vertebrae",
+      "zh": "2.1 八对神经，七块椎骨"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Cervical nerves C1 to C7 leave the vertebral canal above the vertebra of the same number: the C1 nerve passes between the occiput and the atlas, and the C6 nerve between the C5 and C6 vertebrae. The C8 nerve has no vertebra of its own and leaves below C7. From T1 downward every nerve leaves below its vertebra. In the neck, therefore, the nerve at a disc level takes the number of the lower vertebra: the C5–C6 level holds the C6 nerve.",
+      "zh": "C1 到 C7 颈神经从同序数椎骨的上方离开椎管：C1 神经经枕骨与寰椎之间穿出，C6 神经经 C5、C6 椎骨之间穿出。C8 神经没有对应的椎骨，从 C7 下方穿出。从 T1 往下，每对神经都从同序数椎骨的下方穿出。所以在颈部，某个椎间盘平面的神经取下位椎骨的序数：C5–C6 平面是 C6 神经。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-08"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Each spinal nerve is formed by an anterior (motor) root and a posterior (sensory) root and divides at once into two rami. The posterior rami turn backward to supply the deep muscles and the skin of the back of the neck and scalp. The anterior rami run outward in the groove of the transverse process: those of C1–C4 form the cervical plexus, and those of C5–T1 form the brachial plexus.",
+      "zh": "每对脊神经由前根（运动）和后根（感觉）合成，随即分为两支。后支转向后方，支配颈后部的深层肌和颈后、头皮的皮肤。前支沿横突的沟向外走行：C1–C4 前支组成颈丛，C5–T1 前支组成臂丛。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "b-tma-cervical-spine",
+      "b-kenhub-cervical-spine",
+      "b-radiopaedia-typical",
+      "n-kenhub-cervical-plexus",
+      "n-tma-cervical-plexus"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.2 Cervical plexus",
+      "zh": "2.2 颈丛"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cervical plexus is formed by the anterior rami of C1–C4. It lies deep to the sternocleidomastoid and the internal jugular vein, on the levator scapulae and the middle scalene, under the prevertebral fascia. It has three kinds of branches: four cutaneous nerves to the skin, muscular branches that include the ansa cervicalis, and the phrenic nerve to the diaphragm.",
+      "zh": "颈丛由 C1–C4 前支组成，位于胸锁乳突肌和颈内静脉的深面、肩胛提肌和中斜角肌的表面、椎前筋膜之下。它有三类分支：四条到皮肤的皮神经，包括颈袢在内的肌支，以及到膈的膈神经。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-09"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "All four cutaneous nerves come out at one place, the nerve point at the middle of the posterior border of the sternocleidomastoid, and fan out from there. An anaesthetic block of the skin of the neck is placed at this point for the same reason.",
+      "zh": "四条皮神经都从同一处浅出，即胸锁乳突肌后缘中点的神经点，再由此呈扇形散开。颈部皮肤的阻滞麻醉也因此选在这一点。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Branch",
+       "zh": "分支"
+      },
+      {
+       "en": "Roots",
+       "zh": "神经根"
+      },
+      {
+       "en": "Supplies",
+       "zh": "分布"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Lesser occipital nerve",
+        "zh": "枕小神经"
+       },
+       {
+        "en": "C2",
+        "zh": "C2 节段"
+       },
+       {
+        "en": "Skin of the scalp behind the ear",
+        "zh": "耳后的头皮"
+       }
+      ],
+      [
+       {
+        "en": "Great auricular nerve",
+        "zh": "耳大神经"
+       },
+       {
+        "en": "C2–C3",
+        "zh": "C2–C3 节段"
+       },
+       {
+        "en": "Skin over the parotid gland, the ear and from the angle of the mandible to the mastoid process",
+        "zh": "腮腺表面、耳廓以及下颌角到乳突的皮肤"
+       }
+      ],
+      [
+       {
+        "en": "Transverse cervical nerve",
+        "zh": "颈横神经"
+       },
+       {
+        "en": "C2–C3",
+        "zh": "C2–C3 节段"
+       },
+       {
+        "en": "Skin of the front of the neck",
+        "zh": "颈前部皮肤"
+       }
+      ],
+      [
+       {
+        "en": "Supraclavicular nerves",
+        "zh": "锁骨上神经"
+       },
+       {
+        "en": "C3–C4",
+        "zh": "C3–C4 节段"
+       },
+       {
+        "en": "Skin over the clavicle, the shoulder and the upper chest",
+        "zh": "锁骨、肩部和胸上部的皮肤"
+       }
+      ],
+      [
+       {
+        "en": "Ansa cervicalis",
+        "zh": "颈袢"
+       },
+       {
+        "en": "C1–C3",
+        "zh": "C1–C3 节段"
+       },
+       {
+        "en": "Sternohyoid, sternothyroid and omohyoid",
+        "zh": "胸骨舌骨肌、胸骨甲状肌和肩胛舌骨肌"
+       }
+      ],
+      [
+       {
+        "en": "Phrenic nerve",
+        "zh": "膈神经"
+       },
+       {
+        "en": "C3–C5, mainly C4",
+        "zh": "C3–C5，以 C4 为主"
+       },
+       {
+        "en": "The only motor supply of the diaphragm",
+        "zh": "膈的唯一运动神经"
+       }
+      ],
+      [
+       {
+        "en": "Direct muscular branches",
+        "zh": "直接肌支"
+       },
+       {
+        "en": "C1–C4",
+        "zh": "C1–C4 节段"
+       },
+       {
+        "en": "Rectus capitis anterior and lateralis, longus capitis, levator scapulae, middle scalene; proprioceptive fibres to the sternocleidomastoid and trapezius",
+        "zh": "头前直肌和头外侧直肌、头长肌、肩胛提肌、中斜角肌；到胸锁乳突肌和斜方肌的本体感觉纤维"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The phrenic nerve forms at the lateral border of the anterior scalene, at about the level of the upper border of the thyroid cartilage. It runs down the front of that muscle under the prevertebral fascia, passes behind the subclavian vein and enters the chest. Breathing depends on these three segments, which the English rhyme records: C3, 4, 5 keeps the diaphragm alive.",
+      "zh": "膈神经在前斜角肌外缘、约平甲状软骨上缘处形成，在椎前筋膜深面沿前斜角肌前面下行，经锁骨下静脉后方进入胸腔。呼吸依赖这三个节段，英文口诀是 C3, 4, 5 keeps the diaphragm alive。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-kenhub-cervical-plexus",
+      "n-tma-cervical-plexus",
+      "n-elsevier-cervical-plexus",
+      "n-dartmouth-neck"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.3 Accessory nerve (CN XI)",
+      "zh": "2.3 副神经（CN XI）"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The accessory nerve is the motor nerve of the sternocleidomastoid and the trapezius. Its fibres arise from the upper cervical cord, C1 to C5. In the neck it crosses the transverse process of the atlas, runs deep to the posterior belly of the digastric and enters the sternocleidomastoid. It leaves the muscle near the middle of its posterior border, crosses the posterior triangle on the levator scapulae and disappears under the anterior border of the trapezius.",
+      "zh": "副神经是胸锁乳突肌和斜方肌的运动神经，纤维发自上位颈髓（C1 到 C5）。在颈部，它越过寰椎横突，经二腹肌后腹深面进入胸锁乳突肌；在该肌后缘中点附近穿出，贴着肩胛提肌表面横过颈后三角，然后进入斜方肌前缘的深面。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In the posterior triangle the nerve lies just under the skin and fascia, so it can be injured during a lymph node biopsy. The result is a drooping shoulder, weakness in shrugging and lateral winging of the scapula. It is tested by a shrug against resistance and by turning the head against resistance.",
+      "zh": "在颈后三角内，副神经就在皮肤和筋膜下面，所以淋巴结活检时可能伤到它。结果是肩下垂、耸肩无力和肩胛骨外侧翼状突出。检查方法是抗阻耸肩和抗阻转头。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-statpearls-cn11",
+      "n-dartmouth-neck",
+      "m-tma-scm"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.4 Posterior rami: suboccipital and greater occipital nerves",
+      "zh": "2.4 后支：枕下神经与枕大神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The first two posterior rami have names. The suboccipital nerve is the posterior ramus of C1. It emerges above the posterior arch of the atlas inside the suboccipital triangle and supplies the four suboccipital muscles; it has no regular skin branch, which is why there is no C1 dermatome.",
+      "zh": "最上方的两个后支有专门的名称。枕下神经是 C1 的后支，在枕下三角内、寰椎后弓上方穿出，支配四块枕下肌；它通常没有皮支，所以没有 C1 皮节。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-10"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The greater occipital nerve is the medial branch of the posterior ramus of C2 and the thickest cutaneous nerve in the body. It emerges between the atlas and the axis, hooks around the lower border of the obliquus capitis inferior and climbs across the suboccipital triangle. It pierces the semispinalis capitis about 3 cm below and 1.5 to 2 cm lateral to the external occipital protuberance, then the trapezius, and runs with the occipital artery to the skin of the scalp as far as the vertex.",
+      "zh": "枕大神经是 C2 后支的内侧支，是全身最粗的皮神经。它在寰椎和枢椎之间穿出，绕过头下斜肌下缘，向上越过枕下三角；在枕外隆凸下方约 3 cm、外侧 1.5～2 cm 处穿过头半棘肌，再穿过斜方肌，与枕动脉伴行，分布到直至头顶的头皮。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Do not confuse it with the lesser occipital nerve. The greater occipital nerve is a posterior ramus and reaches the scalp through the muscles of the back of the neck. The lesser occipital nerve is an anterior ramus of C2 from the cervical plexus and reaches the scalp around the sternocleidomastoid. The posterior rami below C2 supply the splenius and semispinalis muscles.",
+      "zh": "不要把它和枕小神经混淆。枕大神经是后支，穿过颈后部的肌到达头皮；枕小神经是 C2 前支，来自颈丛，绕过胸锁乳突肌到达头皮。C2 以下的后支支配夹肌和半棘肌。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-radiopaedia-gon",
+      "n-elsevier-gon",
+      "m-tma-suboccipital",
+      "m-kenhub-suboccipital",
+      "n-kenhub-dermatomes"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.5 Interscalene triangle and vertebral artery",
+      "zh": "2.5 斜角肌间隙与椎动脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The interscalene triangle is the gap between the anterior scalene in front, the middle scalene behind and the first rib below. The roots and trunks of the brachial plexus and the subclavian artery pass through it. The subclavian vein does not: it crosses the first rib in front of the anterior scalene. The phrenic nerve lies on the front of the anterior scalene, so one muscle separates the vein and the phrenic nerve in front from the artery and the plexus behind.",
+      "zh": "斜角肌间隙的前界是前斜角肌，后界是中斜角肌，下界是第 1 肋。臂丛的根和干以及锁骨下动脉从中通过。锁骨下静脉不经过这里：它在前斜角肌前方越过第 1 肋。膈神经贴在前斜角肌前面。所以这一块肌把前方的静脉和膈神经与后方的动脉和臂丛隔开。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-11"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vertebral artery arises from the first part of the subclavian artery and is described in four parts. V1 climbs between the longus colli and the anterior scalene to the transverse foramen of C6. V2 ascends through the foramina of C6 to C2. V3 loops outward from C2 to the foramen of the atlas, then runs in the groove on its posterior arch and pierces the posterior atlanto-occipital membrane and the dura. V4 lies inside the skull and joins its fellow to form the basilar artery.",
+      "zh": "椎动脉起自锁骨下动脉第一段，分为四段。V1 在颈长肌和前斜角肌之间上行到 C6 横突孔。V2 穿过 C6 到 C2 的横突孔上行。V3 从 C2 向外绕到寰椎横突孔，再沿寰椎后弓上的沟走行，穿过寰枕后膜和硬脑膜。V4 在颅内，与对侧汇合成基底动脉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The loop of V3 gives the artery slack for head rotation, which happens mostly between the atlas and the axis. The artery is tied to the upper neck along this stretch, which is one reason to ask about dizziness, double vision and other brainstem symptoms before working on the upper neck (section 4.5).",
+      "zh": "V3 的弯曲为转头留出余量，因为转头主要发生在寰椎和枢椎之间。这一段椎动脉与上颈段紧密相邻，所以在处理上颈段之前要询问头晕、复视等脑干症状（见 4.5）。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-tma-scalene",
+      "m-kenhub-scalene",
+      "m-radiopaedia-scalene",
+      "n-dartmouth-neck",
+      "n-kenhub-cervical-plexus",
+      "v-radiopaedia-vertebral-artery",
+      "v-kenhub-vertebral-artery",
+      "c-physio-assessment"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.6 Dermatomes, myotomes and reflexes",
+      "zh": "2.6 皮节、肌节与反射"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The anterior rami of C5 to T1 form the brachial plexus, so the arm is where a cervical root is examined. Three things are tested for each root: an area of skin (dermatome), a key movement (myotome) and a tendon reflex. Published dermatome maps differ in their borders, so the table gives the areas on which they agree.",
+      "zh": "C5 到 T1 的前支组成臂丛，所以检查颈神经根要在上肢进行。每个神经根查三项：一片皮肤（皮节）、一个关键动作（肌节）和一个腱反射。各家皮节图的边界不完全一致，表中只列出一致的区域。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Root",
+       "zh": "神经根"
+      },
+      {
+       "en": "Skin (dermatome)",
+       "zh": "皮肤（皮节）"
+      },
+      {
+       "en": "Key movement (myotome)",
+       "zh": "关键动作（肌节）"
+      },
+      {
+       "en": "Reflex",
+       "zh": "反射"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "C2",
+        "zh": "C2 节段"
+       },
+       {
+        "en": "Back of the head",
+        "zh": "头后部"
+       },
+       {
+        "en": "None tested",
+        "zh": "不查"
+       },
+       {
+        "en": "None",
+        "zh": "无"
+       }
+      ],
+      [
+       {
+        "en": "C3–C4",
+        "zh": "C3–C4 节段"
+       },
+       {
+        "en": "Neck and top of the shoulder",
+        "zh": "颈部和肩上部"
+       },
+       {
+        "en": "None tested in the arm; C3–C5 supply the diaphragm",
+        "zh": "上肢不查；C3–C5 支配膈"
+       },
+       {
+        "en": "None",
+        "zh": "无"
+       }
+      ],
+      [
+       {
+        "en": "C5",
+        "zh": "C5 节段"
+       },
+       {
+        "en": "Lateral arm",
+        "zh": "上臂外侧"
+       },
+       {
+        "en": "Shoulder abduction (deltoid)",
+        "zh": "肩外展（三角肌）"
+       },
+       {
+        "en": "Biceps (C5–C6)",
+        "zh": "肱二头肌反射（C5–C6）"
+       }
+      ],
+      [
+       {
+        "en": "C6",
+        "zh": "C6 节段"
+       },
+       {
+        "en": "Lateral forearm and thumb",
+        "zh": "前臂外侧和拇指"
+       },
+       {
+        "en": "Elbow flexion and wrist extension",
+        "zh": "屈肘和伸腕"
+       },
+       {
+        "en": "Brachioradialis (C5–C6)",
+        "zh": "肱桡肌反射（C5–C6）"
+       }
+      ],
+      [
+       {
+        "en": "C7",
+        "zh": "C7 节段"
+       },
+       {
+        "en": "Middle finger",
+        "zh": "中指"
+       },
+       {
+        "en": "Elbow extension (triceps)",
+        "zh": "伸肘（肱三头肌）"
+       },
+       {
+        "en": "Triceps (C7–C8)",
+        "zh": "肱三头肌反射（C7–C8）"
+       }
+      ],
+      [
+       {
+        "en": "C8",
+        "zh": "C8 节段"
+       },
+       {
+        "en": "Ulnar side of the hand and little finger",
+        "zh": "手的尺侧和小指"
+       },
+       {
+        "en": "Finger flexion",
+        "zh": "屈指"
+       },
+       {
+        "en": "None",
+        "zh": "无"
+       }
+      ],
+      [
+       {
+        "en": "T1",
+        "zh": "T1 节段"
+       },
+       {
+        "en": "Medial forearm",
+        "zh": "前臂内侧"
+       },
+       {
+        "en": "Finger abduction",
+        "zh": "手指外展"
+       },
+       {
+        "en": "None",
+        "zh": "无"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-kenhub-dermatomes",
+      "n-litfl-myotomes",
+      "c-physio-radiculopathy"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.7 Which nerve supplies which muscle",
+      "zh": "2.7 各肌的神经支配一览"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Group",
+       "zh": "肌群"
+      },
+      {
+       "en": "Muscles",
+       "zh": "肌"
+      },
+      {
+       "en": "Nerve",
+       "zh": "神经"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Superficial",
+        "zh": "浅层"
+       },
+       {
+        "en": "Sternocleidomastoid",
+        "zh": "胸锁乳突肌"
+       },
+       {
+        "en": "Accessory nerve (CN XI); C2–C3 for proprioception",
+        "zh": "副神经（CN XI）；本体感觉来自 C2–C3"
+       }
+      ],
+      [
+       {
+        "en": "Scalenes",
+        "zh": "斜角肌"
+       },
+       {
+        "en": "Anterior, middle and posterior scalene",
+        "zh": "前、中、后斜角肌"
+       },
+       {
+        "en": "Anterior rami: C4–C6, C3–C8 and C6–C8",
+        "zh": "前支：分别为 C4–C6、C3–C8、C6–C8"
+       }
+      ],
+      [
+       {
+        "en": "Prevertebral",
+        "zh": "椎前肌"
+       },
+       {
+        "en": "Longus colli and longus capitis",
+        "zh": "颈长肌和头长肌"
+       },
+       {
+        "en": "Anterior rami: C2–C6 and C1–C3",
+        "zh": "前支：分别为 C2–C6、C1–C3"
+       }
+      ],
+      [
+       {
+        "en": "Splenius",
+        "zh": "夹肌"
+       },
+       {
+        "en": "Splenius capitis and splenius cervicis",
+        "zh": "头夹肌和颈夹肌"
+       },
+       {
+        "en": "Posterior rami of the cervical nerves",
+        "zh": "颈神经后支"
+       }
+      ],
+      [
+       {
+        "en": "Semispinalis",
+        "zh": "半棘肌"
+       },
+       {
+        "en": "Semispinalis capitis and semispinalis cervicis",
+        "zh": "头半棘肌和颈半棘肌"
+       },
+       {
+        "en": "Posterior rami; the greater occipital nerve (C2) and C3 for semispinalis capitis",
+        "zh": "后支；头半棘肌为枕大神经（C2）和 C3"
+       }
+      ],
+      [
+       {
+        "en": "Suboccipital",
+        "zh": "枕下肌"
+       },
+       {
+        "en": "Rectus capitis posterior major and minor, obliquus capitis superior and inferior",
+        "zh": "头后大、小直肌，头上、下斜肌"
+       },
+       {
+        "en": "Suboccipital nerve (posterior ramus of C1)",
+        "zh": "枕下神经（C1 后支）"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The rule behind this table is simple. Muscles in front of the transverse processes are supplied by anterior rami, and muscles behind them by posterior rami. The sternocleidomastoid is the exception, because it shares the accessory nerve with the trapezius.",
+      "zh": "这张表背后的规律很简单：横突前方的肌由前支支配，横突后方的肌由后支支配。胸锁乳突肌是例外，因为它和斜方肌共用副神经。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-tma-scm",
+      "m-tma-scalene",
+      "m-tma-prevertebral",
+      "m-kenhub-splenius-capitis",
+      "m-elsevier-semispinalis-capitis",
+      "m-tma-suboccipital"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-08",
+    "fig-09",
+    "fig-10",
+    "fig-11"
+   ]
+  },
+  {
+   "id": "movement",
+   "title": {
+    "en": "Movement",
+    "zh": "运动"
+   },
+   "overview": {
+    "en": "Where the neck moves, why rotation and side bending travel together, and what each muscle group pulls on.",
+    "zh": "颈部在哪里运动、旋转和侧屈为什么一起发生，以及各肌群的拉力方向。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.1 Where the movement happens",
+      "zh": "3.1 运动发生在哪里"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The neck flexes, extends, bends to each side and rotates, and the two regions share the work unequally. The two upper joints supply about half of all rotation and a large nod, although they are only two of the eight levels. The lower five levels add small amounts that sum to a large range. Measured ranges vary with the method, so the figures below are approximate.",
+      "zh": "颈部能前屈、后伸、左右侧屈和旋转，但上、下两段分担得并不平均。上方两个关节只占八个节段中的两个，却提供了约一半的旋转和很大的点头幅度。下方五个节段每节只动一点，合起来范围很大。测得的角度随方法而不同，下面的数字是近似值。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-12"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Level",
+       "zh": "节段"
+      },
+      {
+       "en": "Flexion and extension",
+       "zh": "屈伸"
+      },
+      {
+       "en": "Rotation",
+       "zh": "旋转"
+      },
+      {
+       "en": "Side bending",
+       "zh": "侧屈"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Atlanto-occipital joint (C0–C1)",
+        "zh": "寰枕关节（C0–C1）"
+       },
+       {
+        "en": "The nodding joint; about 25 degrees by one estimate",
+        "zh": "点头的关节；一种估计约 25 度"
+       },
+       {
+        "en": "About 5 degrees or less",
+        "zh": "约 5 度或更少"
+       },
+       {
+        "en": "A few degrees, coupled with rotation to the opposite side",
+        "zh": "几度，并伴有向对侧的旋转"
+       }
+      ],
+      [
+       {
+        "en": "Atlanto-axial joint (C1–C2)",
+        "zh": "寰枢关节（C1–C2）"
+       },
+       {
+        "en": "Some, less than at the joint above",
+        "zh": "有一些，比上一个关节少"
+       },
+       {
+        "en": "Half or more of all neck rotation",
+        "zh": "占颈部全部旋转的一半以上"
+       },
+       {
+        "en": "Almost none",
+        "zh": "几乎没有"
+       }
+      ],
+      [
+       {
+        "en": "Lower cervical spine (C2–C3 to C7–T1)",
+        "zh": "下颈段（C2–C3 到 C7–T1）"
+       },
+       {
+        "en": "About 60 degrees in total, 10 to 16 degrees per level",
+        "zh": "合计约 60 度，每节 10～16 度"
+       },
+       {
+        "en": "About 50 degrees to each side in total",
+        "zh": "合计每侧约 50 度"
+       },
+       {
+        "en": "About 40 degrees to each side in total, about 10 degrees per level",
+        "zh": "合计每侧约 40 度，每节约 10 度"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "j-fiester-2021",
+      "mv-msu-upper-rotation",
+      "mv-msu-upper-flexext",
+      "mv-msu-lower-rotation",
+      "mv-msu-lower-latflex",
+      "mv-msu-lower-flexext",
+      "mv-mayer-2023",
+      "mv-kinematics-review"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.2 Upper cervical spine: nodding and turning",
+      "zh": "3.2 上颈段：点头与转头"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "At the atlanto-occipital joint the convex occipital condyles roll and glide in the concave facets of the atlas. This is the nod, about 25 degrees of flexion and extension. The cup-like fit allows very little rotation. A small side bend is possible and is coupled with rotation to the opposite side.",
+      "zh": "在寰枕关节，凸出的枕髁在寰椎凹陷的关节面内滚动和滑动，这就是点头，屈伸合计约 25 度。这种杯状的吻合几乎不允许旋转。可以有少量侧屈，并伴有向对侧的旋转。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "At the atlanto-axial joint the atlas, carrying the head, spins around the dens. This one level gives more than half of all neck rotation; estimates run from about 55 to about 70 percent. Rotation here is not coupled with side bending and is stopped by the alar ligament. When the lower neck is held in full flexion, most of the remaining rotation comes from this joint, which is the idea behind the flexion-rotation test (section 4.2).",
+      "zh": "在寰枢关节，寰椎带着头绕齿突旋转。这一个节段提供了颈部一半以上的旋转，估计值从约 55% 到约 70% 不等。这里的旋转不伴随侧屈，由翼状韧带限制。当下颈段保持在完全前屈位时，剩余的旋转大部分来自这个关节，这就是屈曲旋转试验的原理（见 4.2）。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "j-fiester-2021",
+      "mv-msu-upper-rotation",
+      "mv-msu-upper-flexext",
+      "mv-mayer-2023",
+      "mv-kinematics-review",
+      "j-kenhub-craniovertebral"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.3 Lower cervical spine: coupled movement",
+      "zh": "3.3 下颈段：耦合运动"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "From C2–C3 downward the sloping facet joints make rotation and side bending travel together to the same side. Turning the head to the right slides the right facets down and back and the left facets up and forward, which also tilts the vertebra to the right. Neither movement can be done alone at these levels.",
+      "zh": "从 C2–C3 向下，倾斜的关节突关节使旋转和侧屈总是向同一侧一起发生。头向右转时，右侧关节面向后下滑，左侧关节面向前上滑，椎骨同时向右倾斜。在这些节段，两种运动都无法单独完成。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Flexion and extension are largest in the middle of the neck: C4–C5 and C5–C6 move most, and C5–C6 is also the level where disc degeneration is most common. Flexion has no bony stop and is checked by the posterior ligaments and muscles; extension closes the facet joints and narrows the intervertebral foramina, which is why extension with side bending is used to provoke a compressed nerve root (section 4.1).",
+      "zh": "屈伸在颈中段最大：C4–C5 和 C5–C6 活动最多，C5–C6 也是椎间盘退变最常见的节段。前屈没有骨性阻挡，由后方的韧带和肌限制；后伸使关节突关节合拢、椎间孔变窄，所以用后伸加侧屈来诱发受压神经根的症状（见 4.1）。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "mv-msu-lower-rotation",
+      "mv-msu-lower-latflex",
+      "mv-msu-lower-flexext",
+      "mv-kinematics-review",
+      "c-physio-radiculopathy"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.4 Lines of pull",
+      "zh": "3.4 肌肉的拉力方向"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-13"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two questions predict what a neck muscle does. Does it pass in front of or behind the joints, and does it run toward or away from the midline as it climbs? The sternocleidomastoid shows why both matter. It lies in front of the lower neck but reaches the skull behind the atlanto-occipital joint, so both sides together flex the lower neck and extend the head.",
+      "zh": "判断一块颈肌的作用，可以问两个问题：它从关节前方还是后方通过？向上走行时是靠近还是远离中线？胸锁乳突肌说明这两点为什么都重要。它位于下颈段前方，却止于寰枕关节后方的颅骨，所以两侧同时收缩时屈下颈段、伸头。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Movement",
+       "zh": "运动"
+      },
+      {
+       "en": "Main muscles",
+       "zh": "主要的肌"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Flexion of the head on the neck (a nod)",
+        "zh": "头在颈上前屈（点头）"
+       },
+       {
+        "en": "Longus capitis, rectus capitis anterior",
+        "zh": "头长肌、头前直肌"
+       }
+      ],
+      [
+       {
+        "en": "Flexion of the neck",
+        "zh": "屈颈"
+       },
+       {
+        "en": "Longus colli, both sternocleidomastoids, both anterior scalenes",
+        "zh": "颈长肌、双侧胸锁乳突肌、双侧前斜角肌"
+       }
+      ],
+      [
+       {
+        "en": "Extension of the head and neck",
+        "zh": "头颈后伸"
+       },
+       {
+        "en": "Splenius capitis and cervicis, semispinalis capitis and cervicis, suboccipital muscles",
+        "zh": "头夹肌和颈夹肌、头半棘肌和颈半棘肌、枕下肌"
+       }
+      ],
+      [
+       {
+        "en": "Side bending",
+        "zh": "侧屈"
+       },
+       {
+        "en": "Scalenes, sternocleidomastoid and splenius of the same side",
+        "zh": "同侧的斜角肌、胸锁乳突肌和夹肌"
+       }
+      ],
+      [
+       {
+        "en": "Rotation to the right",
+        "zh": "向右旋转"
+       },
+       {
+        "en": "Left sternocleidomastoid and left semispinalis; right splenius capitis and cervicis, right obliquus capitis inferior and rectus capitis posterior major",
+        "zh": "左侧胸锁乳突肌和左侧半棘肌；右侧头夹肌和颈夹肌、右侧头下斜肌和头后大直肌"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The deep neck flexors solve the problem that the sternocleidomastoid creates. The longus capitis and longus colli lie on the front of the vertebrae, close to the centre of movement, so they can nod the head and flatten the cervical curve without sliding the head forward. When they are weak the superficial muscles take over. The craniocervical flexion test looks for exactly this substitution.",
+      "zh": "颈深屈肌正好解决胸锁乳突肌带来的问题。头长肌和颈长肌贴在椎体前面、靠近运动中心，所以能点头并使颈曲变平，而不会让头前移。它们无力时由浅层肌代偿。颅颈屈曲试验要找的正是这种代偿。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "With the neck held still the pull reverses. The scalenes lift the first two ribs and the sternocleidomastoid lifts the sternum and clavicle, so all four act as accessory muscles of inspiration.",
+      "zh": "颈部固定不动时，拉力方向反过来：斜角肌上提第 1、2 肋，胸锁乳突肌上提胸骨和锁骨，所以这四块肌都是辅助吸气肌。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-scm",
+      "m-physio-scm",
+      "m-tma-scalene",
+      "m-tma-prevertebral",
+      "m-kenhub-splenius-capitis",
+      "m-kenhub-semispinalis-cervicis",
+      "m-tma-suboccipital",
+      "c-physio-ccft",
+      "c-physiotutors-ccft"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-12",
+    "fig-13"
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": {
+    "en": "Clinical anatomy",
+    "zh": "临床解剖"
+   },
+   "overview": {
+    "en": "Nerve root and cord compression, headache from the upper neck, the thoracic outlet, and screening after trauma.",
+    "zh": "神经根和脊髓受压、来自上颈段的头痛、胸廓出口，以及外伤后的筛查。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.1 Cervical radiculopathy",
+      "zh": "4.1 神经根型颈椎病"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Cervical radiculopathy is compression or irritation of a cervical nerve root, usually in the intervertebral foramen. In younger adults the usual cause is a disc herniation. In older adults it is narrowing of the foramen by spondylosis: osteophytes of the uncovertebral and facet joints and loss of disc height. The C7 root is affected most often, then C6; C8 and C5 are much less common.",
+      "zh": "神经根型颈椎病是颈神经根受压或受刺激，通常发生在椎间孔。年轻成人多因椎间盘突出；年长者多因颈椎退变使椎间孔变窄：钩椎关节和关节突关节的骨赘以及椎间盘高度降低。最常受累的是 C7 神经根，其次是 C6；C8 和 C5 少得多。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The patient has neck pain that runs into the arm, often with tingling or numbness in the fingers, and sometimes weakness. Each root has its own pattern. Remember that the root takes the number of the lower vertebra, so a C5–C6 disc affects the C6 root.",
+      "zh": "患者颈痛并向上肢放射，常伴手指麻木或刺痛，有时有无力。每个神经根有各自的表现。要记住神经根取下位椎骨的序数，所以 C5–C6 椎间盘影响的是 C6 神经根。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-14"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Root",
+       "zh": "神经根"
+      },
+      {
+       "en": "Pain and numbness",
+       "zh": "疼痛和麻木"
+      },
+      {
+       "en": "Weakness",
+       "zh": "无力"
+      },
+      {
+       "en": "Reflex reduced",
+       "zh": "减弱的反射"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "C5",
+        "zh": "C5 神经根"
+       },
+       {
+        "en": "Lateral arm",
+        "zh": "上臂外侧"
+       },
+       {
+        "en": "Deltoid, elbow flexion",
+        "zh": "三角肌、屈肘"
+       },
+       {
+        "en": "Biceps",
+        "zh": "肱二头肌反射"
+       }
+      ],
+      [
+       {
+        "en": "C6",
+        "zh": "C6 神经根"
+       },
+       {
+        "en": "Lateral forearm, thumb",
+        "zh": "前臂外侧、拇指"
+       },
+       {
+        "en": "Biceps, wrist extension",
+        "zh": "肱二头肌、伸腕"
+       },
+       {
+        "en": "Brachioradialis",
+        "zh": "肱桡肌反射"
+       }
+      ],
+      [
+       {
+        "en": "C7",
+        "zh": "C7 神经根"
+       },
+       {
+        "en": "Middle finger",
+        "zh": "中指"
+       },
+       {
+        "en": "Triceps, wrist flexion",
+        "zh": "肱三头肌、屈腕"
+       },
+       {
+        "en": "Triceps",
+        "zh": "肱三头肌反射"
+       }
+      ],
+      [
+       {
+        "en": "C8",
+        "zh": "C8 神经根"
+       },
+       {
+        "en": "Ulnar fingers",
+        "zh": "尺侧手指"
+       },
+       {
+        "en": "Finger flexors",
+        "zh": "屈指肌"
+       },
+       {
+        "en": "None",
+        "zh": "无"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four bedside tests are used together. The Spurling test extends the neck, bends it toward the painful side and adds downward pressure; arm pain is a positive result. The neck distraction test lifts the head of the supine patient; relief is positive. The upper limb tension test A tensions the median nerve. The fourth item is rotation toward the painful side of less than 60 degrees.",
+      "zh": "四项床旁检查要合起来用。Spurling 试验：颈后伸、向痛侧侧屈并向下加压，出现上肢疼痛为阳性。颈牵引试验：患者仰卧，向上牵引头部，症状减轻为阳性。上肢张力试验 A 牵张正中神经。第四项是向痛侧旋转小于 60 度。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Test",
+       "zh": "检查"
+      },
+      {
+       "en": "Sensitivity",
+       "zh": "敏感度"
+      },
+      {
+       "en": "Specificity",
+       "zh": "特异度"
+      },
+      {
+       "en": "Use",
+       "zh": "用途"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Spurling test",
+        "zh": "Spurling 试验"
+       },
+       {
+        "en": "About 50%",
+        "zh": "约 50%"
+       },
+       {
+        "en": "About 86%",
+        "zh": "约 86%"
+       },
+       {
+        "en": "A positive test supports the diagnosis",
+        "zh": "阳性支持诊断"
+       }
+      ],
+      [
+       {
+        "en": "Neck distraction test",
+        "zh": "颈牵引试验"
+       },
+       {
+        "en": "About 44%",
+        "zh": "约 44%"
+       },
+       {
+        "en": "About 90%",
+        "zh": "约 90%"
+       },
+       {
+        "en": "A positive test supports the diagnosis",
+        "zh": "阳性支持诊断"
+       }
+      ],
+      [
+       {
+        "en": "Upper limb tension test A",
+        "zh": "上肢张力试验 A"
+       },
+       {
+        "en": "About 97%",
+        "zh": "约 97%"
+       },
+       {
+        "en": "About 22%",
+        "zh": "约 22%"
+       },
+       {
+        "en": "A negative test argues against the diagnosis",
+        "zh": "阴性不支持诊断"
+       }
+      ]
+     ],
+     "className": "compact"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In the study that proposed this cluster, three positive items gave a probability of about 65 percent and four gave about 90 percent. The figures come from one derivation sample and were read here through later reviews, not from the original paper. A 2026 study of 85 patients found that four positive items were highly specific but present in fewer than one patient in five, while no positive item made the diagnosis very unlikely. Most patients, 75 to 90 percent, improve without surgery.",
+      "zh": "在提出这组检查的研究中，三项阳性时患病概率约 65%，四项阳性时约 90%。这些数字来自一个推导样本，本章是通过后来的综述读到的，没有读到原文。2026 年一项 85 例患者的研究发现，四项全阳性特异度很高，但不到五分之一的患者会出现；四项全阴性则基本可以排除。多数患者（75%～90%）不经手术即可好转。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-physio-radiculopathy",
+      "c-over-2010",
+      "c-rubinstein-2007",
+      "c-physiotutors-grondin-2026",
+      "b-physio-cervical-anatomy"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.2 Cervicogenic headache and the upper neck",
+      "zh": "4.2 颈源性头痛与上颈段"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Cervicogenic headache is a headache caused by a disorder of the neck, most often of the atlanto-occipital joint and the joints of C1 to C3. The link is anatomical: pain fibres of the C1–C3 nerves and of the trigeminal nerve end on the same neurons in the upper cervical cord, the trigeminocervical nucleus, so pain from the upper neck is felt in the head and face.",
+      "zh": "颈源性头痛是由颈部病变引起的头痛，最常来自寰枕关节和 C1 到 C3 的关节。原因在解剖：C1–C3 神经和三叉神经的痛觉纤维终止于上颈髓的同一群神经元（三叉颈核），所以上颈段的疼痛会被感觉为头面部的疼痛。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The headache is one-sided, starts in the neck, and is brought on by neck movement or a sustained posture. The upper cervical joints are tender, rotation is reduced and the deep neck flexors are weak. Tight or tender suboccipital muscles refer pain to the occipital and temporal regions and produce a similar picture.",
+      "zh": "这种头痛为单侧，从颈部开始，由颈部活动或持续的姿势诱发。上颈段关节有压痛，旋转受限，颈深屈肌无力。紧张或有压痛的枕下肌会把疼痛牵涉到枕部和颞部，表现相似。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "Flexion-rotation test",
+        "zh": "屈曲旋转试验"
+       },
+       "paragraphs": [
+        {
+         "en": "The patient lies supine. The examiner bends the neck fully forward, which locks the lower levels, and then turns the head to each side. What remains is rotation at C1–C2.",
+         "zh": "患者仰卧。检查者把颈部完全前屈，锁住下位节段，再把头转向两侧。这时剩下的是 C1–C2 的旋转。"
+        },
+        {
+         "en": "Normal range is about 44 degrees to each side. A loss of more than 10 degrees is positive; in people with cervicogenic headache the mean was about 25 degrees. Sensitivity and specificity were about 90 percent in two studies.",
+         "zh": "正常每侧约 44 度。减少超过 10 度为阳性；颈源性头痛患者平均约 25 度。两项研究中敏感度和特异度都在 90% 左右。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Craniocervical flexion test",
+        "zh": "颅颈屈曲试验"
+       },
+       "paragraphs": [
+        {
+         "en": "The patient lies supine with knees bent and a pressure cuff under the neck, inflated to 20 mmHg. The patient nods slowly to raise the pressure in five steps of 2 mmHg up to 30 mmHg and holds each step for 10 seconds.",
+         "zh": "患者仰卧屈膝，颈下放一个压力气囊，充气到 20 mmHg。患者缓慢点头，使压力每次升高 2 mmHg，分五级升到 30 mmHg，每级保持 10 秒。"
+        },
+        {
+         "en": "The test targets the longus capitis and longus colli. Watch for the substitutions: visible sternocleidomastoid or scalene activity, lifting or pulling back the head, or a jerky movement.",
+         "zh": "这个测试针对头长肌和颈长肌。要观察代偿：胸锁乳突肌或斜角肌明显收缩、抬头或头后缩、动作不平稳。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Physiotherapy is the first-line treatment: mobilisation or manipulation of the upper cervical joints, self-applied C1–C2 rotation glides and training of the deep neck flexors with the same pressure cuff.",
+      "zh": "物理治疗是一线治疗：上颈段关节的松动或手法，患者自己做的 C1–C2 旋转滑动，以及用同一个压力气囊训练颈深屈肌。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-physio-cgh",
+      "c-physio-frt",
+      "c-ogince-2007",
+      "c-hall-2008",
+      "c-hall-2010",
+      "c-physio-ccft",
+      "c-physiotutors-ccft",
+      "m-tma-suboccipital",
+      "m-kenhub-rcp-minor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.3 Cervical myelopathy",
+      "zh": "4.3 脊髓型颈椎病"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Cervical myelopathy is compression of the spinal cord itself, not of a root. Spondylosis, a disc, ossification of the posterior longitudinal ligament or thickening of the ligamentum flavum narrows the vertebral canal. It is the most common spinal cord disorder in people over 55. Because the cord is compressed, the signs are upper motor neuron signs and do not follow one dermatome.",
+      "zh": "脊髓型颈椎病是脊髓本身受压，而不是神经根受压。颈椎退变、椎间盘、后纵韧带骨化或黄韧带增厚使椎管变窄。它是 55 岁以上人群最常见的脊髓疾病。因为受压的是脊髓，表现为上运动神经元体征，不按单一皮节分布。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Patients report numb, clumsy hands and an unsteady, wide-based gait. Examination finds brisk reflexes, a Hoffmann sign (flicking the tip of the middle finger makes the thumb and index finger flex), a Babinski sign and sometimes clonus. One cluster uses five findings: gait deviation, Hoffmann sign, inverted supinator sign, Babinski sign and age over 45. Three of five make myelopathy very likely, and one or none makes it unlikely. Suspected myelopathy needs medical referral.",
+      "zh": "患者诉双手麻木、笨拙，步态不稳、步基增宽。检查可见反射亢进、Hoffmann 征（弹中指末节，拇指和示指屈曲）、Babinski 征，有时有阵挛。有一组检查用五项：步态异常、Hoffmann 征、旋后肌反射倒错、Babinski 征和年龄大于 45 岁。五项中三项阳性时脊髓型颈椎病的可能性很大，只有一项或没有阳性时可能性小。怀疑脊髓受压时需要转诊。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-physiotutors-myelopathy",
+      "c-physio-myelopathy"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.4 Thoracic outlet syndrome",
+      "zh": "4.4 胸廓出口综合征"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Thoracic outlet syndrome is compression of the brachial plexus or the subclavian vessels on their way from the neck to the arm. There are three narrow places: the interscalene triangle, the costoclavicular space between the clavicle and the first rib, and the space under the pectoralis minor. More than 90 percent of cases are neurogenic. A cervical rib, present in about 1 percent of people, narrows the first space.",
+      "zh": "胸廓出口综合征是臂丛或锁骨下血管在从颈部到上肢的途中受压。有三处狭窄：斜角肌间隙、锁骨与第 1 肋之间的肋锁间隙，以及胸小肌下方的间隙。90% 以上为神经型。约 1% 的人有颈肋，它会使第一处间隙变窄。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Symptoms are pain and tingling in the arm, often on the ulnar side of the hand. The provocation tests (the elevated arm stress test, the Adson test and the Wright test) have widely varying accuracy and are not read alone. Treatment starts conservatively.",
+      "zh": "症状是上肢疼痛和麻木，常在手的尺侧。各项诱发试验（上举负荷试验、Adson 试验、Wright 试验）的准确性差别很大，不能单独解读。治疗先从保守方法开始。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-physio-tos",
+      "m-tma-scalene",
+      "m-kenhub-scalene"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.5 Trauma and red flags",
+      "zh": "4.5 外伤与危险信号"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "After blunt trauma the first question is whether the neck needs imaging before it is moved. The Canadian C-Spine Rule answers it for alert, stable adults in three steps. Any high-risk factor (age 65 or over, a dangerous mechanism, or tingling in the limbs) means imaging. If none is present, a low-risk factor must be found before range of motion is tested. A patient who can then turn the head 45 degrees to each side needs no radiograph. The rule had a sensitivity of 100 percent in 8,924 patients.",
+      "zh": "钝性外伤后，第一个问题是在活动颈部之前是否需要影像检查。加拿大颈椎规则针对清醒、稳定的成人，分三步回答。有任何一项高危因素（年龄 65 岁及以上、危险的受伤机制、四肢麻刺感）就要做影像。没有高危因素时，必须先找到一项低危因素才能检查活动度。之后能向两侧各转头 45 度的患者不需要拍片。这个规则在 8,924 例患者中的敏感度为 100%。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "Fractures of the upper neck",
+        "zh": "上颈段骨折"
+       },
+       "items": [
+        {
+         "en": "Jefferson fracture: an axial load on the head bursts the arches of the atlas; the transverse ligament may tear.",
+         "zh": "Jefferson 骨折：头部受到纵向暴力，寰椎前后弓爆裂；寰椎横韧带可能断裂。"
+        },
+        {
+         "en": "Hangman's fracture: the arch of the axis breaks through the pars interarticularis in hyperextension with distraction.",
+         "zh": "Hangman 骨折：过伸加牵拉使枢椎椎弓在峡部骨折。"
+        },
+        {
+         "en": "Dens fracture: about 40 percent of fractures of the axis; often unstable.",
+         "zh": "齿突骨折：约占枢椎骨折的 40%；常不稳定。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Ask before treating the neck",
+        "zh": "治疗颈部之前要问"
+       },
+       "items": [
+        {
+         "en": "Dizziness, double vision, difficulty swallowing or speaking, drop attacks, facial numbness: possible problem of the vertebral artery.",
+         "zh": "头晕、复视、吞咽或说话困难、跌倒发作、面部麻木：可能是椎动脉的问题。"
+        },
+        {
+         "en": "Clumsy hands, unsteady gait, signs in both arms or legs: possible cord compression.",
+         "zh": "双手笨拙、步态不稳、双上肢或双下肢体征：可能是脊髓受压。"
+        },
+        {
+         "en": "Recent trauma: possible fracture or ligament injury of the upper neck.",
+         "zh": "近期外伤：可能有上颈段骨折或韧带损伤。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two other conditions in this region are recognised by posture. In congenital muscular torticollis one sternocleidomastoid is short and fibrous: the head tilts toward that side and the face turns away from it. After injury to the accessory nerve the shoulder droops and the scapula wings laterally (section 2.3).",
+      "zh": "这个区域还有两种情况可以从姿势上看出来。先天性肌性斜颈是一侧胸锁乳突肌短缩、纤维化：头向患侧倾斜，面部转向对侧。副神经损伤后肩下垂，肩胛骨外侧翼状突出（见 2.3）。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-stiell-2001",
+      "c-physio-ccsr-faq",
+      "b-radiopaedia-atlas",
+      "b-radiopaedia-axis",
+      "c-physio-assessment",
+      "m-kenhub-scm",
+      "m-physio-scm",
+      "n-statpearls-cn11"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-14"
+   ]
+  },
+  {
+   "id": "review",
+   "title": {
+    "en": "Review",
+    "zh": "复习"
+   },
+   "overview": {
+    "en": "Memory cues and ten questions with complete answers.",
+    "zh": "口诀和十道带完整答案的问题。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.1 Compact memory cues",
+      "zh": "5.1 简记口诀"
+     }
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Cervical nerves C1 to C7 leave above the vertebra of the same number; the C8 nerve leaves below C7.",
+      "zh": "C1 到 C7 颈神经从同序数椎骨上方穿出；C8 神经从 C7 下方穿出。"
+     },
+     "original": "颈一到七走上方，颈八走在颈七下。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The atlanto-occipital joint nods \"yes\"; the atlanto-axial joint turns \"no\".",
+      "zh": "寰枕关节点头说“是”，寰枢关节转头说“不”。"
+     },
+     "original": "寰枕点头，寰枢摇头。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "In the lower neck, rotation and side bending go to the same side.",
+      "zh": "在下颈段，旋转和侧屈向同一侧发生。"
+     },
+     "original": "下颈段，转和侧屈同侧走。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "One sternocleidomastoid bends the neck to its own side and turns the face to the other side.",
+      "zh": "单侧胸锁乳突肌使颈部向同侧侧屈、面部转向对侧。"
+     },
+     "original": "胸锁乳突肌：同侧屈，对侧转。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Four suboccipital muscles, two straight and two oblique, all supplied by the posterior ramus of C1.",
+      "zh": "四块枕下肌，两直两斜，都由 C1 后支支配。"
+     },
+     "original": "两直两斜，C1 后支全包。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "In front of the anterior scalene: the subclavian vein and the phrenic nerve. Behind it: the subclavian artery and the brachial plexus.",
+      "zh": "前斜角肌前面：锁骨下静脉和膈神经；后面：锁骨下动脉和臂丛。"
+     },
+     "original": "静脉膈神经在前，动脉臂丛在后。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The phrenic nerve comes from C3–C5; the English rhyme is \"C3, 4, 5 keeps the diaphragm alive\".",
+      "zh": "膈神经来自 C3–C5；英文口诀是 C3, 4, 5 keeps the diaphragm alive。"
+     },
+     "original": "颈三四五，膈肌做主。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Key movements by root: C5 shoulder abduction, C6 elbow flexion and wrist extension, C7 elbow extension, C8 finger flexion, T1 finger abduction.",
+      "zh": "各神经根的关键动作：C5 肩外展，C6 屈肘和伸腕，C7 伸肘，C8 屈指，T1 手指外展。"
+     },
+     "original": "五抬肩，六屈肘，七伸肘，八屈指，胸一分指。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Three points lie on one level beside the thyroid cartilage: ST9 at the anterior border of the sternocleidomastoid, LI18 in the middle and SI16 at the posterior border.",
+      "zh": "甲状软骨上缘水平有三个穴位：胸锁乳突肌前缘是人迎，中间是扶突，后缘是天窗。"
+     },
+     "original": "喉结平线三穴：前人迎，中扶突，后天窗。"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "b-tma-cervical-spine",
+      "mv-msu-upper-rotation",
+      "mv-msu-lower-rotation",
+      "m-kenhub-scm",
+      "m-tma-suboccipital",
+      "m-tma-scalene",
+      "n-kenhub-cervical-plexus",
+      "n-litfl-myotomes",
+      "a-gbt12346-2021"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.2 Questions with complete answers",
+      "zh": "5.2 完整问答"
+     }
+    },
+    {
+     "type": "quiz",
+     "ids": [
+      "q-atlas-axis",
+      "q-eight-nerves",
+      "q-scm-actions",
+      "q-interscalene",
+      "q-suboccipital-triangle",
+      "q-greater-occipital",
+      "q-coupling",
+      "q-radiculopathy-cluster",
+      "q-deep-neck-flexors",
+      "q-gb20-layers"
+     ]
+    }
+   ],
+   "diagramIds": []
+  }
+ ],
+ "muscles": [
+  {
+   "id": "sternocleidomastoid",
+   "name": {
+    "en": "Sternocleidomastoid",
+    "zh": "胸锁乳突肌"
+   },
+   "origin": {
+    "en": "Sternal head: a round tendon from the upper anterior surface of the manubrium of the sternum. Clavicular head: fleshy fibres from the superior surface of the medial third of the clavicle",
+    "zh": "胸骨头：以圆形肌腱起自胸骨柄前面上部。锁骨头：以肌纤维起自锁骨内侧三分之一的上面"
+   },
+   "insertion": {
+    "en": "Lateral surface of the mastoid process of the temporal bone and the lateral half of the superior nuchal line of the occipital bone (one description limits it to the lateral third)",
+    "zh": "颞骨乳突外侧面和枕骨上项线外侧半（有资料只写外侧三分之一）"
+   },
+   "course": {
+    "en": "The sternocleidomastoid originates from the manubrium of the sternum and the medial third of the clavicle, passes upward, laterally and backward across the side of the neck as its two heads join, and inserts onto the mastoid process and the lateral part of the superior nuchal line. It is innervated by the accessory nerve (CN XI), with proprioceptive fibres from C2–C3, and contributes to rotation of the head to the opposite side, lateral flexion to the same side and, with both sides together, flexion of the neck.",
+    "zh": "胸锁乳突肌起自胸骨柄和锁骨内侧三分之一，两个头汇合后斜向后外上方越过颈侧部，止于乳突和上项线外侧部。它由副神经（CN XI）支配，本体感觉纤维来自 C2–C3，参与把头转向对侧、向同侧侧屈；两侧同时收缩时屈颈。"
+   },
+   "actions": {
+    "en": "One side: lateral flexion of the neck to the same side and rotation of the head to the opposite side. Both sides: flexion of the lower cervical spine and extension of the head at the upper cervical joints. With the head fixed it raises the sternum and clavicle as an accessory muscle of inspiration.",
+    "zh": "单侧：颈部向同侧侧屈、头转向对侧。双侧：屈下颈段，并在上颈段关节处使头后伸。头固定时上提胸骨和锁骨，是辅助吸气肌。"
+   },
+   "innervation": {
+    "en": "Accessory nerve (CN XI) for movement; anterior rami of C2–C3 through the cervical plexus for proprioception (one description gives C2–C4)",
+    "zh": "运动：副神经（CN XI）；本体感觉：经颈丛的 C2–C3 前支（有资料写 C2–C4）"
+   },
+   "modelTermId": "sternocleidomastoid",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-04",
+    "fig-13"
+   ],
+   "sources": [
+    "m-kenhub-scm",
+    "m-tma-scm",
+    "m-radiopaedia-scm",
+    "m-elsevier-scm",
+    "m-physio-scm",
+    "n-statpearls-cn11"
+   ],
+   "color": "#c2573a",
+   "letter": "SCM"
+  },
+  {
+   "id": "scalenus-anterior",
+   "name": {
+    "en": "Scalenus anterior",
+    "zh": "前斜角肌"
+   },
+   "origin": {
+    "en": "Anterior tubercles of the transverse processes of C3–C6",
+    "zh": "C3–C6 横突前结节"
+   },
+   "insertion": {
+    "en": "Scalene tubercle on the inner border of the first rib, in front of the groove for the subclavian artery",
+    "zh": "第 1 肋内缘的斜角肌结节，在锁骨下动脉沟前方"
+   },
+   "course": {
+    "en": "The scalenus anterior (anterior scalene) originates from the anterior tubercles of the transverse processes of C3–C6, passes downward and slightly laterally behind the sternocleidomastoid, and inserts onto the scalene tubercle of the first rib. It is innervated by anterior rami of C4–C6 and contributes to flexion and same-side lateral flexion of the neck and to elevation of the first rib.",
+    "zh": "前斜角肌起自 C3–C6 横突前结节，在胸锁乳突肌深面向下稍向外走行，止于第 1 肋的斜角肌结节。它由 C4–C6 前支支配，参与屈颈、颈部向同侧侧屈和上提第 1 肋。"
+   },
+   "actions": {
+    "en": "Both sides: flexion of the neck. One side: lateral flexion to the same side (one description adds rotation to the opposite side). With the neck fixed it raises the first rib during inspiration.",
+    "zh": "双侧：屈颈。单侧：向同侧侧屈（有资料加上向对侧旋转）。颈部固定时在吸气中上提第 1 肋。"
+   },
+   "innervation": {
+    "en": "Anterior rami of C4–C6 (one description gives C5–C6)",
+    "zh": "C4–C6 前支（有资料写 C5–C6）"
+   },
+   "modelTermId": "scalenus-anterior",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-04",
+    "fig-11"
+   ],
+   "sources": [
+    "m-tma-scalene",
+    "m-kenhub-scalene",
+    "m-radiopaedia-scalene"
+   ],
+   "color": "#2f7d6d",
+   "letter": "SA"
+  },
+  {
+   "id": "scalenus-medius",
+   "name": {
+    "en": "Scalenus medius",
+    "zh": "中斜角肌"
+   },
+   "origin": {
+    "en": "Posterior tubercles of the transverse processes of C2–C7 (one description adds the transverse processes of the atlas and axis)",
+    "zh": "C2–C7 横突后结节（有资料加上寰椎和枢椎的横突）"
+   },
+   "insertion": {
+    "en": "Upper surface of the first rib, behind the groove for the subclavian artery",
+    "zh": "第 1 肋上面，锁骨下动脉沟后方"
+   },
+   "course": {
+    "en": "The scalenus medius (middle scalene) originates from the posterior tubercles of the transverse processes of C2–C7, passes downward and laterally behind the roots of the brachial plexus, and inserts onto the upper surface of the first rib behind the groove for the subclavian artery. It is innervated by anterior rami of C3–C8 and contributes to same-side lateral flexion of the neck and to elevation of the first rib.",
+    "zh": "中斜角肌起自 C2–C7 横突后结节，在臂丛神经根后方向外下走行，止于第 1 肋上面、锁骨下动脉沟后方。它由 C3–C8 前支支配，参与颈部向同侧侧屈和上提第 1 肋。"
+   },
+   "actions": {
+    "en": "Lateral flexion of the neck to the same side; raises the first rib during inspiration. It is the largest and longest of the three scalene muscles.",
+    "zh": "颈部向同侧侧屈；吸气时上提第 1 肋。它是三块斜角肌中最大、最长的一块。"
+   },
+   "innervation": {
+    "en": "Anterior rami of C3–C8. The dorsal scapular nerve and the nerve to serratus anterior pierce the muscle.",
+    "zh": "C3–C8 前支。肩胛背神经和支配前锯肌的神经穿过这块肌。"
+   },
+   "modelTermId": "scalenus-medius",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-04",
+    "fig-11"
+   ],
+   "sources": [
+    "m-tma-scalene",
+    "m-kenhub-scalene",
+    "m-radiopaedia-scalene"
+   ],
+   "color": "#3f6fa8",
+   "letter": "SM"
+  },
+  {
+   "id": "scalenus-posterior",
+   "name": {
+    "en": "Scalenus posterior",
+    "zh": "后斜角肌"
+   },
+   "origin": {
+    "en": "Posterior tubercles of the transverse processes of C5–C7 (C4–C6 in some people)",
+    "zh": "C5–C7 横突后结节（部分人为 C4–C6）"
+   },
+   "insertion": {
+    "en": "Outer surface of the second rib",
+    "zh": "第 2 肋外面"
+   },
+   "course": {
+    "en": "The scalenus posterior (posterior scalene) originates from the posterior tubercles of the transverse processes of C5–C7, passes downward and laterally behind the scalenus medius, and inserts onto the outer surface of the second rib. It is innervated by anterior rami of C6–C8 and contributes to same-side lateral flexion of the neck and to elevation of the second rib.",
+    "zh": "后斜角肌起自 C5–C7 横突后结节，在中斜角肌后方向外下走行，止于第 2 肋外面。它由 C6–C8 前支支配，参与颈部向同侧侧屈和上提第 2 肋。"
+   },
+   "actions": {
+    "en": "Lateral flexion of the neck to the same side; raises the second rib during inspiration. It is the smallest and deepest scalene.",
+    "zh": "颈部向同侧侧屈；吸气时上提第 2 肋。它是最小、最深的斜角肌。"
+   },
+   "innervation": {
+    "en": "Anterior rami of C6–C8",
+    "zh": "C6–C8 前支"
+   },
+   "modelTermId": "scalenus-posterior",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-04"
+   ],
+   "sources": [
+    "m-tma-scalene",
+    "m-kenhub-scalene",
+    "m-radiopaedia-scalene"
+   ],
+   "color": "#7a5ea8",
+   "letter": "SP"
+  },
+  {
+   "id": "longus-colli",
+   "name": {
+    "en": "Longus colli",
+    "zh": "颈长肌"
+   },
+   "origin": {
+    "en": "Superior oblique part: anterior tubercles of the transverse processes of C3–C5. Vertical part: front of the vertebral bodies from C5 to T3. Inferior oblique part: front of the bodies of T1–T3",
+    "zh": "上斜部：C3–C5 横突前结节。垂直部：C5–T3 椎体前面。下斜部：T1–T3 椎体前面"
+   },
+   "insertion": {
+    "en": "Superior oblique part: anterior tubercle of the atlas. Vertical part: front of the bodies of C2–C4. Inferior oblique part: anterior tubercles of the transverse processes of C5–C6",
+    "zh": "上斜部：寰椎前结节。垂直部：C2–C4 椎体前面。下斜部：C5–C6 横突前结节"
+   },
+   "course": {
+    "en": "The longus colli originates from the bodies of the upper thoracic and lower cervical vertebrae and from the transverse processes of C3–C5, passes upward on the front of the vertebral column behind the pharynx and oesophagus, and inserts onto the anterior tubercle of the atlas, the bodies of C2–C4 and the transverse processes of C5–C6. It is innervated by anterior rami of C2–C6 and contributes to flexion of the neck and to holding the cervical curve steady.",
+    "zh": "颈长肌起自上位胸椎和下位颈椎的椎体以及 C3–C5 横突，在咽和食管后方、脊柱前面向上走行，止于寰椎前结节、C2–C4 椎体和 C5–C6 横突。它由 C2–C6 前支支配，参与屈颈并稳定颈椎的弯曲。"
+   },
+   "actions": {
+    "en": "Both sides: flexion of the neck. One side: rotation to the opposite side and weak lateral flexion to the same side. It stabilises the front of the cervical column.",
+    "zh": "双侧：屈颈。单侧：向对侧旋转，并稍向同侧侧屈。它稳定颈椎的前方。"
+   },
+   "innervation": {
+    "en": "Anterior rami of C2–C6",
+    "zh": "C2–C6 前支"
+   },
+   "modelTermId": "longus-colli",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-05",
+    "fig-13"
+   ],
+   "sources": [
+    "m-tma-prevertebral",
+    "m-kenhub-prevertebral",
+    "m-kenhub-longus-colli",
+    "m-statpearls-prevertebral"
+   ],
+   "color": "#b8860b",
+   "letter": "LCo"
+  },
+  {
+   "id": "longus-capitis",
+   "name": {
+    "en": "Longus capitis",
+    "zh": "头长肌"
+   },
+   "origin": {
+    "en": "Anterior tubercles of the transverse processes of C3–C6",
+    "zh": "C3–C6 横突前结节"
+   },
+   "insertion": {
+    "en": "Inferior surface of the basilar part of the occipital bone",
+    "zh": "枕骨基底部下面"
+   },
+   "course": {
+    "en": "The longus capitis originates from the anterior tubercles of the transverse processes of C3–C6, passes upward and medially in front of the upper part of the longus colli, and inserts onto the inferior surface of the basilar part of the occipital bone. It is innervated by anterior rami of C1–C3 and contributes to flexion of the head on the neck.",
+    "zh": "头长肌起自 C3–C6 横突前结节，在颈长肌上部的前方向内上走行，止于枕骨基底部下面。它由 C1–C3 前支支配，参与头在颈上的前屈。"
+   },
+   "actions": {
+    "en": "Both sides: flexion of the head. One side: slight rotation and tilt of the head to the same side.",
+    "zh": "双侧：屈头。单侧：头稍向同侧旋转和侧倾。"
+   },
+   "innervation": {
+    "en": "Anterior rami of C1–C3 (occasionally C4)",
+    "zh": "C1–C3 前支（偶有 C4）"
+   },
+   "modelTermId": "longus-capitis",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-05",
+    "fig-13"
+   ],
+   "sources": [
+    "m-tma-prevertebral",
+    "m-kenhub-prevertebral",
+    "m-kenhub-longus-capitis",
+    "m-radiopaedia-longus-capitis",
+    "m-statpearls-prevertebral"
+   ],
+   "color": "#d08a2e",
+   "letter": "LCa"
+  },
+  {
+   "id": "splenius-capitis",
+   "name": {
+    "en": "Splenius capitis",
+    "zh": "头夹肌"
+   },
+   "origin": {
+    "en": "Lower half of the nuchal ligament and the spinous processes of C7–T3 (some descriptions end at T4)",
+    "zh": "项韧带下半和 C7–T3 棘突（有资料写到 T4）"
+   },
+   "insertion": {
+    "en": "Mastoid process of the temporal bone and the occipital bone just below the lateral third of the superior nuchal line",
+    "zh": "颞骨乳突和上项线外侧三分之一下方的枕骨"
+   },
+   "course": {
+    "en": "The splenius capitis originates from the lower half of the nuchal ligament and the spinous processes of C7–T3, passes upward and laterally deep to the trapezius and the sternocleidomastoid, and inserts onto the mastoid process and the occipital bone below the lateral part of the superior nuchal line. It is innervated by lateral branches of the posterior rami of C2–C3 and contributes to extension of the head and neck and to rotation of the head to the same side.",
+    "zh": "头夹肌起自项韧带下半和 C7–T3 棘突，在斜方肌和胸锁乳突肌深面向外上走行，止于乳突和上项线外侧部下方的枕骨。它由 C2–C3 后支的外侧支支配，参与头颈后伸和头向同侧旋转。"
+   },
+   "actions": {
+    "en": "Both sides: extension of the head and neck. One side: rotation of the head to the same side, with lateral flexion to that side in some descriptions. It works with the sternocleidomastoid of the opposite side to turn the head.",
+    "zh": "双侧：头颈后伸。单侧：头转向同侧，有资料加上向同侧侧屈。转头时与对侧胸锁乳突肌协同。"
+   },
+   "innervation": {
+    "en": "Lateral branches of the posterior rami of C2–C3 (other descriptions give C3–C4)",
+    "zh": "C2–C3 后支的外侧支（有资料写 C3–C4）"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-06"
+   ],
+   "sources": [
+    "m-kenhub-splenius-capitis",
+    "m-elsevier-splenius-capitis",
+    "m-radiopaedia-splenius-capitis",
+    "m-luc-splenius-capitis"
+   ],
+   "color": "#4a8f5a",
+   "letter": "SpC"
+  },
+  {
+   "id": "splenius-cervicis",
+   "name": {
+    "en": "Splenius cervicis",
+    "zh": "颈夹肌"
+   },
+   "origin": {
+    "en": "Spinous processes of T3–T6",
+    "zh": "T3–T6 棘突"
+   },
+   "insertion": {
+    "en": "Transverse processes of C1–C3 (the posterior tubercle at C3)",
+    "zh": "C1–C3 横突（在 C3 为后结节）"
+   },
+   "course": {
+    "en": "The splenius cervicis originates from the spinous processes of T3–T6, passes upward and laterally below and lateral to the splenius capitis, and inserts onto the transverse processes of C1–C3. It is innervated by posterior rami of the lower cervical nerves and contributes to extension of the neck and to rotation of the neck to the same side.",
+    "zh": "颈夹肌起自 T3–T6 棘突，在头夹肌的外下方向外上走行，止于 C1–C3 横突。它由下位颈神经后支支配，参与颈后伸和颈部向同侧旋转。"
+   },
+   "actions": {
+    "en": "Both sides: extension of the neck. One side: rotation and lateral flexion of the neck to the same side.",
+    "zh": "双侧：颈后伸。单侧：颈部向同侧旋转和侧屈。"
+   },
+   "innervation": {
+    "en": "Posterior rami of the lower cervical spinal nerves",
+    "zh": "下位颈神经后支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-06"
+   ],
+   "sources": [
+    "m-kenhub-splenius-cervicis",
+    "m-radiopaedia-splenius-cervicis"
+   ],
+   "color": "#6aa84f",
+   "letter": "SpCe"
+  },
+  {
+   "id": "semispinalis-capitis",
+   "name": {
+    "en": "Semispinalis capitis",
+    "zh": "头半棘肌"
+   },
+   "origin": {
+    "en": "Articular processes of C4–C7 and the transverse processes of T1–T6",
+    "zh": "C4–C7 关节突和 T1–T6 横突"
+   },
+   "insertion": {
+    "en": "Occipital bone between the superior and inferior nuchal lines",
+    "zh": "枕骨上项线与下项线之间"
+   },
+   "course": {
+    "en": "The semispinalis capitis originates from the articular processes of C4–C7 and the transverse processes of T1–T6, passes vertically upward beside the midline deep to the trapezius and the splenius, and inserts onto the occipital bone between the superior and inferior nuchal lines. It is innervated by the greater occipital nerve (C2) and the posterior ramus of C3 and contributes to extension of the head.",
+    "zh": "头半棘肌起自 C4–C7 关节突和 T1–T6 横突，在斜方肌和夹肌深面、中线两旁垂直上行，止于枕骨上项线与下项线之间。它由枕大神经（C2）和 C3 后支支配，参与头后伸。"
+   },
+   "actions": {
+    "en": "Both sides: extension of the head. One side: rotation of the head to the opposite side. It forms the roof of the suboccipital triangle and is pierced by the greater occipital nerve.",
+    "zh": "双侧：头后伸。单侧：头转向对侧。它构成枕下三角的顶，枕大神经从中穿过。"
+   },
+   "innervation": {
+    "en": "Greater occipital nerve (posterior ramus of C2) and the posterior ramus of C3",
+    "zh": "枕大神经（C2 后支）和 C3 后支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-10"
+   ],
+   "sources": [
+    "m-elsevier-semispinalis-capitis",
+    "n-radiopaedia-gon",
+    "m-tma-suboccipital"
+   ],
+   "color": "#3d7ea6",
+   "letter": "SsC"
+  },
+  {
+   "id": "semispinalis-cervicis",
+   "name": {
+    "en": "Semispinalis cervicis",
+    "zh": "颈半棘肌"
+   },
+   "origin": {
+    "en": "Transverse processes of T1–T6",
+    "zh": "T1–T6 横突"
+   },
+   "insertion": {
+    "en": "Spinous processes of C2–C5",
+    "zh": "C2–C5 棘突"
+   },
+   "course": {
+    "en": "The semispinalis cervicis originates from the transverse processes of T1–T6, passes upward and medially deep to the semispinalis capitis, and inserts onto the spinous processes of C2–C5. It is innervated by medial branches of the posterior rami of the lower cervical and upper thoracic nerves and contributes to extension of the neck.",
+    "zh": "颈半棘肌起自 T1–T6 横突，在头半棘肌深面向内上走行，止于 C2–C5 棘突。它由下位颈神经和上位胸神经后支的内侧支支配，参与颈后伸。"
+   },
+   "actions": {
+    "en": "Both sides: extension of the neck. One side: rotation of the neck to the opposite side and lateral flexion to the same side.",
+    "zh": "双侧：颈后伸。单侧：颈部向对侧旋转、向同侧侧屈。"
+   },
+   "innervation": {
+    "en": "Medial branches of the posterior rami of the lower cervical and upper thoracic spinal nerves",
+    "zh": "下位颈神经和上位胸神经后支的内侧支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-06"
+   ],
+   "sources": [
+    "m-kenhub-semispinalis-cervicis",
+    "m-elsevier-semispinalis-cervicis",
+    "m-getbodysmart-semispinalis-cervicis"
+   ],
+   "color": "#5b6fb5",
+   "letter": "SsCe"
+  },
+  {
+   "id": "rectus-capitis-posterior-major",
+   "name": {
+    "en": "Rectus capitis posterior major",
+    "zh": "头后大直肌"
+   },
+   "origin": {
+    "en": "Spinous process of the axis (C2)",
+    "zh": "枢椎（C2）棘突"
+   },
+   "insertion": {
+    "en": "Lateral part of the inferior nuchal line of the occipital bone",
+    "zh": "枕骨下项线外侧部"
+   },
+   "course": {
+    "en": "The rectus capitis posterior major originates from the spinous process of the axis, passes upward and laterally as it widens, and inserts onto the lateral part of the inferior nuchal line. It is innervated by the suboccipital nerve (posterior ramus of C1) and contributes to extension of the head and to rotation of the head to the same side.",
+    "zh": "头后大直肌起自枢椎棘突，向外上走行并逐渐变宽，止于下项线外侧部。它由枕下神经（C1 后支）支配，参与头后伸和头向同侧旋转。"
+   },
+   "actions": {
+    "en": "Extension of the head and rotation of the head to the same side; mainly a postural muscle.",
+    "zh": "头后伸、头转向同侧；主要起维持姿势的作用。"
+   },
+   "innervation": {
+    "en": "Suboccipital nerve (posterior ramus of C1)",
+    "zh": "枕下神经（C1 后支）"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-07",
+    "fig-10"
+   ],
+   "sources": [
+    "m-tma-suboccipital",
+    "m-kenhub-suboccipital",
+    "m-radiopaedia-suboccipital"
+   ],
+   "color": "#a8483f",
+   "letter": "RMa"
+  },
+  {
+   "id": "rectus-capitis-posterior-minor",
+   "name": {
+    "en": "Rectus capitis posterior minor",
+    "zh": "头后小直肌"
+   },
+   "origin": {
+    "en": "Posterior tubercle of the atlas (C1)",
+    "zh": "寰椎（C1）后结节"
+   },
+   "insertion": {
+    "en": "Medial part of the inferior nuchal line of the occipital bone",
+    "zh": "枕骨下项线内侧部"
+   },
+   "course": {
+    "en": "The rectus capitis posterior minor originates from the posterior tubercle of the atlas, passes straight upward medial to the rectus capitis posterior major, and inserts onto the medial part of the inferior nuchal line. It is innervated by the suboccipital nerve (posterior ramus of C1) and contributes to extension of the head.",
+    "zh": "头后小直肌起自寰椎后结节，在头后大直肌内侧垂直上行，止于下项线内侧部。它由枕下神经（C1 后支）支配，参与头后伸。"
+   },
+   "actions": {
+    "en": "Extension of the head at the atlanto-occipital joint. A band of connective tissue joins the muscle to the dura mater through the posterior atlanto-occipital membrane.",
+    "zh": "在寰枕关节处使头后伸。有一束结缔组织经寰枕后膜把这块肌与硬脑膜相连。"
+   },
+   "innervation": {
+    "en": "Suboccipital nerve (posterior ramus of C1)",
+    "zh": "枕下神经（C1 后支）"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-07"
+   ],
+   "sources": [
+    "m-tma-suboccipital",
+    "m-kenhub-suboccipital",
+    "m-kenhub-rcp-minor",
+    "m-radiopaedia-suboccipital"
+   ],
+   "color": "#c9736b",
+   "letter": "RMi"
+  },
+  {
+   "id": "obliquus-capitis-superior",
+   "name": {
+    "en": "Obliquus capitis superior",
+    "zh": "头上斜肌"
+   },
+   "origin": {
+    "en": "Transverse process of the atlas (C1)",
+    "zh": "寰椎（C1）横突"
+   },
+   "insertion": {
+    "en": "Occipital bone between the superior and inferior nuchal lines, lateral to the semispinalis capitis",
+    "zh": "枕骨上项线与下项线之间，头半棘肌外侧"
+   },
+   "course": {
+    "en": "The obliquus capitis superior originates from the transverse process of the atlas, passes upward and backward, and inserts onto the occipital bone between the superior and inferior nuchal lines. It is innervated by the suboccipital nerve (posterior ramus of C1) and contributes to extension of the head and to lateral flexion of the head to the same side.",
+    "zh": "头上斜肌起自寰椎横突，向后上走行，止于枕骨上项线与下项线之间。它由枕下神经（C1 后支）支配，参与头后伸和头向同侧侧屈。"
+   },
+   "actions": {
+    "en": "Extension of the head and lateral flexion to the same side at the atlanto-occipital joint.",
+    "zh": "在寰枕关节处使头后伸并向同侧侧屈。"
+   },
+   "innervation": {
+    "en": "Suboccipital nerve (posterior ramus of C1)",
+    "zh": "枕下神经（C1 后支）"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-07"
+   ],
+   "sources": [
+    "m-tma-suboccipital",
+    "m-kenhub-suboccipital",
+    "m-radiopaedia-suboccipital"
+   ],
+   "color": "#8e6bb0",
+   "letter": "OCS"
+  },
+  {
+   "id": "obliquus-capitis-inferior",
+   "name": {
+    "en": "Obliquus capitis inferior",
+    "zh": "头下斜肌"
+   },
+   "origin": {
+    "en": "Spinous process of the axis (C2)",
+    "zh": "枢椎（C2）棘突"
+   },
+   "insertion": {
+    "en": "Transverse process of the atlas (C1)",
+    "zh": "寰椎（C1）横突"
+   },
+   "course": {
+    "en": "The obliquus capitis inferior originates from the spinous process of the axis, passes laterally and slightly upward, and inserts onto the transverse process of the atlas. It is innervated by the suboccipital nerve (posterior ramus of C1) and contributes to rotation of the head and atlas to the same side.",
+    "zh": "头下斜肌起自枢椎棘突，向外稍向上走行，止于寰椎横突。它由枕下神经（C1 后支）支配，参与头和寰椎向同侧旋转。"
+   },
+   "actions": {
+    "en": "Rotation of the atlas, and the head with it, to the same side at the atlanto-axial joint. It is the only suboccipital muscle that does not attach to the skull.",
+    "zh": "在寰枢关节处使寰椎连同头向同侧旋转。它是唯一不附着于颅骨的枕下肌。"
+   },
+   "innervation": {
+    "en": "Suboccipital nerve (posterior ramus of C1). The greater occipital nerve hooks around its lower border.",
+    "zh": "枕下神经（C1 后支）。枕大神经绕过它的下缘。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model does not include this muscle; adding it needs the owner's approval (see the chapter record).",
+    "zh": "自带 3D 模型没有这块肌肉；补上它需要先经用户同意（见本章制作记录）。"
+   },
+   "diagramIds": [
+    "fig-07",
+    "fig-10"
+   ],
+   "sources": [
+    "m-tma-suboccipital",
+    "m-kenhub-suboccipital",
+    "m-radiopaedia-suboccipital",
+    "n-radiopaedia-gon"
+   ],
+   "color": "#5a8fb0",
+   "letter": "OCI"
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "uncinate-process",
+   "name": {
+    "en": "Uncinate process",
+    "zh": "钩突"
+   },
+   "description": {
+    "en": "The uncinate process is the raised lip on each side of the upper surface of a cervical vertebral body. It meets the bevelled lower edge of the body above to form the uncovertebral joint, which lies at the front of the intervertebral foramen. The 3D link opens the whole vertebra.",
+    "zh": "钩突是颈椎椎体上面两侧向上翘起的边缘，与上位椎体下缘的斜面构成钩椎关节，位于椎间孔的前方。3D 链接打开的是整块椎骨。"
+   },
+   "sources": [
+    "b-radiopaedia-typical",
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "b-physio-cervical-anatomy"
+   ],
+   "modelTermId": "vertebra-c5",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-14"
+   ]
+  },
+  {
+   "id": "transverse-foramen",
+   "name": {
+    "en": "Transverse foramen",
+    "zh": "横突孔"
+   },
+   "description": {
+    "en": "The transverse foramen is the hole in each transverse process of a cervical vertebra. The vertebral artery usually enters at C6 and climbs through the foramina to the atlas with the vertebral veins and sympathetic fibres; the small foramen of C7 carries only veins. The 3D link opens the whole vertebra.",
+    "zh": "横突孔是每个颈椎横突上的孔。椎动脉通常从 C6 进入，与椎静脉和交感神经纤维一起经各孔上行到寰椎；C7 的横突孔较小，只有静脉通过。3D 链接打开的是整块椎骨。"
+   },
+   "sources": [
+    "b-radiopaedia-typical",
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "v-radiopaedia-vertebral-artery"
+   ],
+   "modelTermId": "vertebra-c5",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-11"
+   ]
+  },
+  {
+   "id": "anterior-tubercle-of-transverse-process",
+   "name": {
+    "en": "Anterior tubercle of the transverse process",
+    "zh": "横突前结节"
+   },
+   "description": {
+    "en": "The anterior tubercle is the front tip of a cervical transverse process. The anterior scalene, longus capitis and the oblique parts of longus colli attach to the anterior tubercles of C3–C6. The 3D link opens the whole vertebra.",
+    "zh": "横突前结节是颈椎横突的前端。前斜角肌、头长肌和颈长肌的斜部附着于 C3–C6 的横突前结节。3D 链接打开的是整块椎骨。"
+   },
+   "sources": [
+    "b-radiopaedia-typical",
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "m-tma-scalene",
+    "m-kenhub-longus-colli"
+   ],
+   "modelTermId": "vertebra-c5",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ]
+  },
+  {
+   "id": "posterior-tubercle-of-transverse-process",
+   "name": {
+    "en": "Posterior tubercle of the transverse process",
+    "zh": "横突后结节"
+   },
+   "description": {
+    "en": "The posterior tubercle is the back tip of a cervical transverse process. The middle and posterior scalenes attach to the posterior tubercles. Between the two tubercles lies a groove in which the anterior ramus of the spinal nerve runs outward. The 3D link opens the whole vertebra.",
+    "zh": "横突后结节是颈椎横突的后端，中斜角肌和后斜角肌附着于此。前、后结节之间有一条沟，脊神经前支沿此沟向外走行。3D 链接打开的是整块椎骨。"
+   },
+   "sources": [
+    "b-radiopaedia-typical",
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "m-tma-scalene"
+   ],
+   "modelTermId": "vertebra-c5",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ]
+  },
+  {
+   "id": "articular-process",
+   "name": {
+    "en": "Articular process",
+    "zh": "关节突"
+   },
+   "description": {
+    "en": "Each cervical vertebra has two superior and two inferior articular processes. The superior facets face upward and backward and the inferior facets face downward and forward, at about 45 degrees on average. Adjacent processes form the facet joints, and the semispinalis capitis arises from the articular processes of C4–C7. The 3D link opens the whole vertebra.",
+    "zh": "每个颈椎有上、下各一对关节突。上关节面朝向后上，下关节面朝向前下，平均约 45 度倾斜。相邻的关节突构成关节突关节；头半棘肌起自 C4–C7 的关节突。3D 链接打开的是整块椎骨。"
+   },
+   "sources": [
+    "b-radiopaedia-typical",
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "mv-kinematics-review",
+    "m-elsevier-semispinalis-capitis"
+   ],
+   "modelTermId": "vertebra-c5",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "intervertebral-foramen",
+   "name": {
+    "en": "Intervertebral foramen",
+    "zh": "椎间孔"
+   },
+   "description": {
+    "en": "The intervertebral foramen is the opening between two neighbouring vertebrae through which a spinal nerve leaves the vertebral canal. In the neck its front wall is formed by the uncovertebral joint and the disc and its back wall by the facet joint, so bony overgrowth of either joint narrows it.",
+    "zh": "椎间孔是相邻两个椎骨之间的孔，脊神经经此离开椎管。在颈部，它的前壁是钩椎关节和椎间盘，后壁是关节突关节，所以任何一个关节的骨质增生都会使它变窄。"
+   },
+   "sources": [
+    "b-physio-cervical-anatomy",
+    "b-radiopaedia-typical",
+    "c-physio-radiculopathy"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The intervertebral foramen is a space between two bones, not a structure of the 3D model.",
+    "zh": "椎间孔是两块骨之间的空隙，不是 3D 模型中的一个结构。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-14"
+   ]
+  },
+  {
+   "id": "anterior-arch-of-atlas",
+   "name": {
+    "en": "Anterior arch of the atlas",
+    "zh": "寰椎前弓"
+   },
+   "description": {
+    "en": "The anterior arch joins the two lateral masses of the atlas in front. Its anterior tubercle receives the superior oblique part of longus colli, and the facet on its posterior surface articulates with the dens. The 3D link opens the whole atlas.",
+    "zh": "寰椎前弓在前方连接两个侧块。它的前结节有颈长肌上斜部附着，后面的关节面与齿突相关节。3D 链接打开的是整块寰椎。"
+   },
+   "sources": [
+    "b-radiopaedia-atlas",
+    "b-tma-cervical-spine",
+    "m-kenhub-longus-colli"
+   ],
+   "modelTermId": "atlas-c1",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "posterior-arch-of-atlas",
+   "name": {
+    "en": "Posterior arch of the atlas",
+    "zh": "寰椎后弓"
+   },
+   "description": {
+    "en": "The posterior arch joins the lateral masses behind. In the midline it carries the posterior tubercle, a rudimentary spinous process that gives origin to the rectus capitis posterior minor. The arch forms part of the floor of the suboccipital triangle. The 3D link opens the whole atlas.",
+    "zh": "寰椎后弓在后方连接两个侧块。中线上有后结节，是退化的棘突，头后小直肌起于此。后弓构成枕下三角底的一部分。3D 链接打开的是整块寰椎。"
+   },
+   "sources": [
+    "b-radiopaedia-atlas",
+    "b-tma-cervical-spine",
+    "m-tma-suboccipital"
+   ],
+   "modelTermId": "atlas-c1",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "lateral-mass-of-atlas",
+   "name": {
+    "en": "Lateral mass of the atlas",
+    "zh": "寰椎侧块"
+   },
+   "description": {
+    "en": "The lateral masses are the two thick pillars of the atlas. Each carries a kidney-shaped concave facet above for the occipital condyle and a round, nearly flat facet below for the axis. The transverse ligament of the atlas stretches between tubercles on their medial sides. The 3D link opens the whole atlas.",
+    "zh": "侧块是寰椎两侧粗厚的骨柱。上面有肾形凹陷的关节面，与枕髁相关节；下面有圆形、近乎平坦的关节面，与枢椎相关节。寰椎横韧带张于两侧块内侧的结节之间。3D 链接打开的是整块寰椎。"
+   },
+   "sources": [
+    "b-radiopaedia-atlas",
+    "b-tma-cervical-spine",
+    "j-kenhub-craniovertebral"
+   ],
+   "modelTermId": "atlas-c1",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "transverse-process-of-atlas",
+   "name": {
+    "en": "Transverse process of the atlas",
+    "zh": "寰椎横突"
+   },
+   "description": {
+    "en": "The transverse process of the atlas projects farther sideways than those of the other cervical vertebrae except C7. The obliquus capitis superior arises from it, the obliquus capitis inferior inserts on it, and the accessory nerve crosses it. The 3D link opens the whole atlas.",
+    "zh": "寰椎横突比除 C7 以外的其他颈椎横突都更向外突出。头上斜肌起于此，头下斜肌止于此，副神经越过它。3D 链接打开的是整块寰椎。"
+   },
+   "sources": [
+    "b-radiopaedia-atlas",
+    "m-tma-suboccipital",
+    "n-statpearls-cn11"
+   ],
+   "modelTermId": "atlas-c1",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "groove-for-vertebral-artery",
+   "name": {
+    "en": "Groove for the vertebral artery",
+    "zh": "椎动脉沟"
+   },
+   "description": {
+    "en": "The groove for the vertebral artery lies on the upper surface of the posterior arch of the atlas, just behind the lateral mass. The vertebral artery and the first cervical nerve run in it before the artery pierces the posterior atlanto-occipital membrane. The 3D link opens the whole atlas.",
+    "zh": "椎动脉沟位于寰椎后弓上面、侧块的后方。椎动脉和第 1 颈神经在沟内走行，然后椎动脉穿过寰枕后膜。3D 链接打开的是整块寰椎。"
+   },
+   "sources": [
+    "b-radiopaedia-atlas",
+    "b-tma-cervical-spine",
+    "v-radiopaedia-vertebral-artery"
+   ],
+   "modelTermId": "atlas-c1",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-11"
+   ]
+  },
+  {
+   "id": "dens",
+   "name": {
+    "en": "Dens",
+    "zh": "齿突"
+   },
+   "description": {
+    "en": "The dens is the tooth-like peg that rises from the body of the axis. It is the pivot around which the atlas and the head rotate. The transverse ligament of the atlas holds it against the anterior arch, and the alar and apical ligaments tie it to the occipital bone. The 3D link opens the whole axis.",
+    "zh": "齿突是从枢椎椎体向上伸出的齿状突起，是寰椎和头旋转的轴。寰椎横韧带把它固定在前弓后面，翼状韧带和齿突尖韧带把它连到枕骨。3D 链接打开的是整块枢椎。"
+   },
+   "sources": [
+    "b-radiopaedia-axis",
+    "b-tma-cervical-spine",
+    "j-kenhub-craniovertebral"
+   ],
+   "modelTermId": "axis-c2",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "spinous-process-of-axis",
+   "name": {
+    "en": "Spinous process of the axis",
+    "zh": "枢椎棘突"
+   },
+   "description": {
+    "en": "The spinous process of the axis is large and usually bifid. The rectus capitis posterior major and the obliquus capitis inferior arise from it, and the semispinalis cervicis inserts on it. The 3D link opens the whole axis.",
+    "zh": "枢椎棘突粗大，通常分叉。头后大直肌和头下斜肌起于此，颈半棘肌止于此。3D 链接打开的是整块枢椎。"
+   },
+   "sources": [
+    "b-radiopaedia-axis",
+    "m-tma-suboccipital",
+    "m-kenhub-semispinalis-cervicis"
+   ],
+   "modelTermId": "axis-c2",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "spinous-process-of-c7",
+   "name": {
+    "en": "Spinous process of C7",
+    "zh": "第 7 颈椎棘突"
+   },
+   "description": {
+    "en": "The spinous process of C7 is the longest in the neck and is not bifid. It is easy to feel at the base of the neck when the head is bent forward, which gives C7 the name vertebra prominens. The 3D link opens the whole vertebra.",
+    "zh": "C7 棘突是颈椎中最长的，不分叉。低头时在颈根部容易摸到，C7 因此称为隆椎。3D 链接打开的是整块椎骨。"
+   },
+   "sources": [
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "b-physio-cervical-anatomy"
+   ],
+   "modelTermId": "vertebra-c7",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-15"
+   ]
+  },
+  {
+   "id": "occipital-condyle",
+   "name": {
+    "en": "Occipital condyle",
+    "zh": "枕髁"
+   },
+   "description": {
+    "en": "The occipital condyles are the two convex knobs on the underside of the occipital bone beside the foramen magnum. They rest in the superior facets of the atlas to form the atlanto-occipital joints, and the alar ligaments attach to their medial sides.",
+    "zh": "枕髁是枕骨下面、枕骨大孔两旁的一对凸起。它们落在寰椎上关节面内，构成寰枕关节；翼状韧带附着于其内侧。"
+   },
+   "sources": [
+    "b-radiopaedia-atlas",
+    "j-kenhub-craniovertebral"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
+    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ]
+  },
+  {
+   "id": "external-occipital-protuberance",
+   "name": {
+    "en": "External occipital protuberance",
+    "zh": "枕外隆凸"
+   },
+   "description": {
+    "en": "The external occipital protuberance is the bump in the midline at the back of the skull. The superior nuchal lines run outward from it. It is the reference point for finding the greater occipital nerve.",
+    "zh": "枕外隆凸是颅骨后面正中的隆起。上项线由此向两侧延伸。它是寻找枕大神经的参照点。"
+   },
+   "sources": [
+    "n-radiopaedia-gon",
+    "b-tma-cervical-spine",
+    "m-radiopaedia-scm"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
+    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-10",
+    "fig-15"
+   ]
+  },
+  {
+   "id": "superior-nuchal-line",
+   "name": {
+    "en": "Superior nuchal line",
+    "zh": "上项线"
+   },
+   "description": {
+    "en": "The superior nuchal line is the ridge that curves outward from the external occipital protuberance toward the mastoid process. The sternocleidomastoid attaches to its lateral part and the splenius capitis just below it.",
+    "zh": "上项线是从枕外隆凸向外弯向乳突的骨嵴。胸锁乳突肌附着于它的外侧部，头夹肌附着于其下方。"
+   },
+   "sources": [
+    "m-kenhub-scm",
+    "m-kenhub-splenius-capitis"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
+    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "inferior-nuchal-line",
+   "name": {
+    "en": "Inferior nuchal line",
+    "zh": "下项线"
+   },
+   "description": {
+    "en": "The inferior nuchal line runs across the occipital bone below the superior nuchal line. The two rectus capitis posterior muscles insert along it, and the semispinalis capitis and obliquus capitis superior insert in the area between the two lines.",
+    "zh": "下项线位于上项线下方，横过枕骨。两块头后直肌止于此线，头半棘肌和头上斜肌止于两条项线之间。"
+   },
+   "sources": [
+    "m-tma-suboccipital",
+    "m-kenhub-suboccipital",
+    "m-elsevier-semispinalis-capitis"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
+    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+   },
+   "diagramIds": [
+    "fig-07"
+   ]
+  },
+  {
+   "id": "mastoid-process",
+   "name": {
+    "en": "Mastoid process",
+    "zh": "乳突"
+   },
+   "description": {
+    "en": "The mastoid process is the rounded bony point of the temporal bone behind the ear lobe. The sternocleidomastoid and the splenius capitis insert on it.",
+    "zh": "乳突是颞骨在耳垂后方的圆形骨突。胸锁乳突肌和头夹肌止于此。"
+   },
+   "sources": [
+    "m-kenhub-scm",
+    "m-kenhub-splenius-capitis"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The bundled 3D model has no skull bones, so this landmark cannot be opened in 3D yet.",
+    "zh": "自带 3D 模型没有颅骨，这个骨性标志暂时不能在 3D 中打开。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-04",
+    "fig-15"
+   ]
+  },
+  {
+   "id": "scalene-tubercle",
+   "name": {
+    "en": "Scalene tubercle",
+    "zh": "斜角肌结节"
+   },
+   "description": {
+    "en": "The scalene tubercle is a small bump on the inner border of the first rib where the anterior scalene inserts. The subclavian vein crosses the rib in front of it and the subclavian artery crosses behind it. The 3D link opens the whole first rib.",
+    "zh": "斜角肌结节是第 1 肋内缘的小隆起，前斜角肌止于此。锁骨下静脉从它前方越过第 1 肋，锁骨下动脉从它后方越过。3D 链接打开的是整根第 1 肋。"
+   },
+   "sources": [
+    "m-tma-scalene",
+    "m-kenhub-scalene",
+    "n-dartmouth-neck"
+   ],
+   "modelTermId": "first-rib",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-11"
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "fig-01",
+   "file": "figures/01-颈椎侧面观骨与骨性标志.svg",
+   "alt": {
+    "en": "Cervical spine, right lateral view: vertebrae and landmarks",
+    "zh": "颈椎右侧面观：椎骨与骨性标志"
+   },
+   "caption": {
+    "en": "Cervical spine, right lateral view: vertebrae and landmarks",
+    "zh": "颈椎右侧面观：椎骨与骨性标志"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External occipital protuberance",
+      "zh": "枕外隆凸"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior arch of the atlas (C1)",
+      "zh": "寰椎后弓（C1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of the axis (C2)",
+      "zh": "枢椎棘突（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Articular processes (facet joints)",
+      "zh": "关节突（关节突关节）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Short spinous processes of C3–C6",
+      "zh": "C3–C6 的短棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of C7 (vertebra prominens)",
+      "zh": "第 7 颈椎棘突（隆椎）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "First thoracic vertebra",
+      "zh": "第 1 胸椎"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mastoid process",
+      "zh": "乳突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior arch of the atlas (C1)",
+      "zh": "寰椎前弓（C1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Body of the axis (C2)",
+      "zh": "枢椎椎体（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hyoid bone, level of C3",
+      "zh": "舌骨，平 C3"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Intervertebral disc",
+      "zh": "椎间盘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Intervertebral foramen (spinal nerve)",
+      "zh": "椎间孔（脊神经）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thyroid cartilage, level of C4–C5",
+      "zh": "甲状软骨，平 C4–C5"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cricoid cartilage, level of C6",
+      "zh": "环状软骨，平 C6"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "First rib",
+      "zh": "第 1 肋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Clavicle",
+      "zh": "锁骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper cervical spine: occiput, C1, C2",
+      "zh": "上颈段：枕骨、C1、C2"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lower cervical spine: C3 to C7",
+      "zh": "下颈段：C3 到 C7"
+     }
+    }
+   ],
+   "sources": [
+    "b-radiopaedia-typical",
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine"
+   ]
+  },
+  {
+   "id": "fig-02",
+   "file": "figures/02-典型颈椎寰椎与枢椎.svg",
+   "alt": {
+    "en": "Typical cervical vertebra, atlas and axis, seen from above",
+    "zh": "典型颈椎、寰椎和枢椎上面观"
+   },
+   "caption": {
+    "en": "Typical cervical vertebra, atlas and axis, seen from above",
+    "zh": "典型颈椎、寰椎和枢椎上面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Body",
+      "zh": "椎体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Uncinate process",
+      "zh": "钩突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse foramen",
+      "zh": "横突孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior articular facet",
+      "zh": "上关节面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Bifid spinous process",
+      "zh": "分叉的棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior tubercle",
+      "zh": "前结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Groove for the spinal nerve",
+      "zh": "脊神经沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tubercle",
+      "zh": "后结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral foramen (spinal cord)",
+      "zh": "椎孔（脊髓）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lamina",
+      "zh": "椎弓板"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior arch and anterior tubercle",
+      "zh": "前弓和前结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral mass, superior facet",
+      "zh": "侧块，上关节面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dens of the axis (dashed)",
+      "zh": "枢椎齿突（虚线）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse ligament of the atlas",
+      "zh": "寰椎横韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse process and foramen",
+      "zh": "横突和横突孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Groove for the vertebral artery",
+      "zh": "椎动脉沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior arch and posterior tubercle",
+      "zh": "后弓和后结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dens",
+      "zh": "齿突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse process",
+      "zh": "横突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral foramen",
+      "zh": "椎孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Large bifid spinous process",
+      "zh": "粗大分叉的棘突"
+     }
+    }
+   ],
+   "sources": [
+    "b-radiopaedia-typical",
+    "b-radiopaedia-atlas",
+    "b-radiopaedia-axis",
+    "b-tma-cervical-features"
+   ]
+  },
+  {
+   "id": "fig-03",
+   "file": "figures/03-颅椎关节与韧带.svg",
+   "alt": {
+    "en": "Craniovertebral joints and ligaments, midline section (schematic)",
+    "zh": "颅椎关节与韧带正中切面（示意）"
+   },
+   "caption": {
+    "en": "Craniovertebral joints and ligaments, midline section (schematic)",
+    "zh": "颅椎关节与韧带正中切面（示意）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tectorial membrane (to the clivus)",
+      "zh": "覆膜（到枕骨斜坡）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Apical ligament of the dens",
+      "zh": "齿突尖韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior atlanto-occipital membrane",
+      "zh": "寰枕前膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior arch of the atlas",
+      "zh": "寰椎前弓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dens (median atlanto-axial joint in front)",
+      "zh": "齿突（前方是寰枢正中关节）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse ligament of the atlas (cut), with its upper and lower bands",
+      "zh": "寰椎横韧带（断面）及其上、下纵束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior longitudinal ligament",
+      "zh": "前纵韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Body of the axis",
+      "zh": "枢椎椎体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Disc between C2 and C3 (the first disc)",
+      "zh": "C2 与 C3 之间的椎间盘（第一个椎间盘）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital bone",
+      "zh": "枕骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior atlanto-occipital membrane",
+      "zh": "寰枕后膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior arch of the atlas",
+      "zh": "寰椎后弓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ligamentum flavum",
+      "zh": "黄韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nuchal ligament",
+      "zh": "项韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of the axis",
+      "zh": "枢椎棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinal cord",
+      "zh": "脊髓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior longitudinal ligament",
+      "zh": "后纵韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital condyle",
+      "zh": "枕髁"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Alar ligament",
+      "zh": "翼状韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral mass of the atlas",
+      "zh": "寰椎侧块"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral atlanto-axial joint",
+      "zh": "寰枢外侧关节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Atlanto-occipital joint",
+      "zh": "寰枕关节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Apical ligament",
+      "zh": "齿突尖韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse ligament",
+      "zh": "寰椎横韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dens (in front of the ligament)",
+      "zh": "齿突（在韧带前方）"
+     }
+    }
+   ],
+   "sources": [
+    "j-kenhub-craniovertebral",
+    "j-anatomystandard-c0c2",
+    "b-tma-cervical-spine"
+   ]
+  },
+  {
+   "id": "fig-04",
+   "file": "figures/04-胸锁乳突肌与斜角肌.svg",
+   "alt": {
+    "en": "Sternocleidomastoid and the scalene muscles: origins and insertions",
+    "zh": "胸锁乳突肌与斜角肌的起止点"
+   },
+   "caption": {
+    "en": "Sternocleidomastoid and the scalene muscles: origins and insertions",
+    "zh": "胸锁乳突肌与斜角肌的起止点"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mastoid process and superior nuchal line",
+      "zh": "乳突和上项线"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Clavicular head",
+      "zh": "锁骨头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternal head",
+      "zh": "胸骨头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Manubrium of the sternum",
+      "zh": "胸骨柄"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior triangle in front",
+      "zh": "前方是颈前三角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior triangle behind",
+      "zh": "后方是颈后三角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Scalenus anterior",
+      "zh": "前斜角肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Scalenus medius",
+      "zh": "中斜角肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Scalenus posterior",
+      "zh": "后斜角肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "First rib",
+      "zh": "第 1 肋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Second rib",
+      "zh": "第 2 肋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right side: muscles",
+      "zh": "图左侧（身体右侧）：肌肉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left side: attachments",
+      "zh": "图右侧（身体左侧）：只画附着区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse processes of C2–C7",
+      "zh": "C2–C7 横突"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "sternocleidomastoid",
+     "text": {
+      "en": "Origin: manubrium of the sternum (sternal head) and medial third of the clavicle (clavicular head)",
+      "zh": "起点：胸骨柄（胸骨头）和锁骨内侧三分之一（锁骨头）"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "sternocleidomastoid",
+     "text": {
+      "en": "Insertion: mastoid process and lateral part of the superior nuchal line",
+      "zh": "止点：乳突和上项线外侧部"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "scalenus-anterior",
+     "text": {
+      "en": "Origin: anterior tubercles of the transverse processes of C3–C6",
+      "zh": "起点：C3–C6 横突前结节"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "scalenus-anterior",
+     "text": {
+      "en": "Insertion: scalene tubercle of the first rib",
+      "zh": "止点：第 1 肋斜角肌结节"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "scalenus-medius",
+     "text": {
+      "en": "Origin: posterior tubercles of the transverse processes of C2–C7",
+      "zh": "起点：C2–C7 横突后结节"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "scalenus-medius",
+     "text": {
+      "en": "Insertion: first rib behind the groove for the subclavian artery",
+      "zh": "止点：第 1 肋，锁骨下动脉沟后方"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "scalenus-posterior",
+     "text": {
+      "en": "Origin: posterior tubercles of the transverse processes of C5–C7",
+      "zh": "起点：C5–C7 横突后结节"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "scalenus-posterior",
+     "text": {
+      "en": "Insertion: outer surface of the second rib",
+      "zh": "止点：第 2 肋外面"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-scm",
+    "m-tma-scm",
+    "m-tma-scalene",
+    "m-kenhub-scalene"
+   ]
+  },
+  {
+   "id": "fig-05",
+   "file": "figures/05-颈长肌与头长肌.svg",
+   "alt": {
+    "en": "Longus colli and longus capitis, anterior view",
+    "zh": "颈长肌与头长肌前面观"
+   },
+   "caption": {
+    "en": "Longus colli and longus capitis, anterior view",
+    "zh": "颈长肌与头长肌前面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rectus capitis lateralis",
+      "zh": "头外侧直肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rectus capitis anterior",
+      "zh": "头前直肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Longus colli: superior oblique part",
+      "zh": "颈长肌：上斜部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Longus colli: vertical part",
+      "zh": "颈长肌：垂直部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Longus colli: inferior oblique part",
+      "zh": "颈长肌：下斜部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Body of T3",
+      "zh": "T3 椎体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Basilar part of the occipital bone",
+      "zh": "枕骨基底部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior tubercle of the atlas",
+      "zh": "寰椎前结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Longus capitis",
+      "zh": "头长肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse processes of C3–C6",
+      "zh": "C3–C6 横突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "First rib",
+      "zh": "第 1 肋"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "longus-colli",
+     "text": {
+      "en": "Origin: bodies of C5–T3 and transverse processes of C3–C5",
+      "zh": "起点：C5–T3 椎体和 C3–C5 横突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "longus-colli",
+     "text": {
+      "en": "Insertion: anterior tubercle of the atlas, bodies of C2–C4 and transverse processes of C5–C6",
+      "zh": "止点：寰椎前结节、C2–C4 椎体和 C5–C6 横突"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "longus-capitis",
+     "text": {
+      "en": "Origin: anterior tubercles of the transverse processes of C3–C6",
+      "zh": "起点：C3–C6 横突前结节"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "longus-capitis",
+     "text": {
+      "en": "Insertion: basilar part of the occipital bone",
+      "zh": "止点：枕骨基底部"
+     }
+    }
+   ],
+   "sources": [
+    "m-tma-prevertebral",
+    "m-kenhub-longus-colli",
+    "m-kenhub-longus-capitis"
+   ]
+  },
+  {
+   "id": "fig-06",
+   "file": "figures/06-夹肌与半棘肌.svg",
+   "alt": {
+    "en": "Splenius and semispinalis muscles, posterior view",
+    "zh": "夹肌与半棘肌后面观"
+   },
+   "caption": {
+    "en": "Splenius and semispinalis muscles, posterior view",
+    "zh": "夹肌与半棘肌后面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mastoid process",
+      "zh": "乳突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Splenius capitis",
+      "zh": "头夹肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse processes of C1–C3",
+      "zh": "C1–C3 横突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Splenius cervicis",
+      "zh": "颈夹肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of C7",
+      "zh": "第 7 颈椎棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous processes of T3–T6",
+      "zh": "T3–T6 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior nuchal line",
+      "zh": "上项线"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Semispinalis capitis",
+      "zh": "头半棘肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous processes of C2–C5",
+      "zh": "C2–C5 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Semispinalis cervicis",
+      "zh": "颈半棘肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lower part of semispinalis capitis (drawn by hand)",
+      "zh": "头半棘肌下部（手绘补全）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse processes of T1–T6",
+      "zh": "T1–T6 横突"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "splenius-capitis",
+     "text": {
+      "en": "Origin: lower half of the nuchal ligament and spinous processes of C7–T3",
+      "zh": "起点：项韧带下半和 C7–T3 棘突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "splenius-capitis",
+     "text": {
+      "en": "Insertion: mastoid process and occipital bone below the superior nuchal line",
+      "zh": "止点：乳突和上项线下方的枕骨"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "splenius-cervicis",
+     "text": {
+      "en": "Origin: spinous processes of T3–T6",
+      "zh": "起点：T3–T6 棘突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "splenius-cervicis",
+     "text": {
+      "en": "Insertion: transverse processes of C1–C3",
+      "zh": "止点：C1–C3 横突"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "semispinalis-capitis",
+     "text": {
+      "en": "Origin: articular processes of C4–C7 and transverse processes of T1–T6",
+      "zh": "起点：C4–C7 关节突和 T1–T6 横突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "semispinalis-capitis",
+     "text": {
+      "en": "Insertion: occipital bone between the superior and inferior nuchal lines",
+      "zh": "止点：枕骨上、下项线之间"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "semispinalis-cervicis",
+     "text": {
+      "en": "Origin: transverse processes of T1–T6",
+      "zh": "起点：T1–T6 横突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "semispinalis-cervicis",
+     "text": {
+      "en": "Insertion: spinous processes of C2–C5",
+      "zh": "止点：C2–C5 棘突"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-splenius-capitis",
+    "m-kenhub-splenius-cervicis",
+    "m-elsevier-semispinalis-capitis",
+    "m-kenhub-semispinalis-cervicis"
+   ]
+  },
+  {
+   "id": "fig-07",
+   "file": "figures/07-枕下肌与枕下三角.svg",
+   "alt": {
+    "en": "Suboccipital muscles and the suboccipital triangle, posterior view",
+    "zh": "枕下肌与枕下三角后面观"
+   },
+   "caption": {
+    "en": "Suboccipital muscles and the suboccipital triangle, posterior view",
+    "zh": "枕下肌与枕下三角后面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Greater occipital nerve (C2)",
+      "zh": "枕大神经（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Suboccipital triangle",
+      "zh": "枕下三角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery on the posterior arch",
+      "zh": "寰椎后弓上的椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Suboccipital nerve (C1)",
+      "zh": "枕下神经（C1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse process of the atlas",
+      "zh": "寰椎横突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of the axis",
+      "zh": "枢椎棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Third cervical vertebra",
+      "zh": "第 3 颈椎"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior nuchal line",
+      "zh": "上项线"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior nuchal line",
+      "zh": "下项线"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rectus capitis posterior minor",
+      "zh": "头后小直肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rectus capitis posterior major",
+      "zh": "头后大直肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Obliquus capitis superior",
+      "zh": "头上斜肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Obliquus capitis inferior",
+      "zh": "头下斜肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tubercle of the atlas",
+      "zh": "寰椎后结节"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "rectus-capitis-posterior-major",
+     "text": {
+      "en": "Origin: spinous process of the axis",
+      "zh": "起点：枢椎棘突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "rectus-capitis-posterior-major",
+     "text": {
+      "en": "Insertion: lateral part of the inferior nuchal line",
+      "zh": "止点：下项线外侧部"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "rectus-capitis-posterior-minor",
+     "text": {
+      "en": "Origin: posterior tubercle of the atlas",
+      "zh": "起点：寰椎后结节"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "rectus-capitis-posterior-minor",
+     "text": {
+      "en": "Insertion: medial part of the inferior nuchal line",
+      "zh": "止点：下项线内侧部"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "obliquus-capitis-superior",
+     "text": {
+      "en": "Origin: transverse process of the atlas",
+      "zh": "起点：寰椎横突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "obliquus-capitis-superior",
+     "text": {
+      "en": "Insertion: occipital bone between the nuchal lines",
+      "zh": "止点：枕骨上、下项线之间"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "obliquus-capitis-inferior",
+     "text": {
+      "en": "Origin: spinous process of the axis",
+      "zh": "起点：枢椎棘突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "obliquus-capitis-inferior",
+     "text": {
+      "en": "Insertion: transverse process of the atlas",
+      "zh": "止点：寰椎横突"
+     }
+    }
+   ],
+   "sources": [
+    "m-tma-suboccipital",
+    "m-kenhub-suboccipital",
+    "m-radiopaedia-suboccipital"
+   ]
+  },
+  {
+   "id": "fig-08",
+   "file": "figures/08-八对颈神经与七块颈椎.svg",
+   "alt": {
+    "en": "Eight cervical nerves and seven cervical vertebrae",
+    "zh": "八对颈神经与七块颈椎"
+   },
+   "caption": {
+    "en": "Eight cervical nerves and seven cervical vertebrae",
+    "zh": "八对颈神经与七块颈椎"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinal cord",
+      "zh": "脊髓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Disc level C5–C6",
+      "zh": "C5–C6 椎间盘平面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "holds the C6 nerve",
+      "zh": "是 C6 神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior root (motor)",
+      "zh": "前根（运动）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery in the transverse foramen",
+      "zh": "横突孔内的椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior ramus (joins a plexus)",
+      "zh": "前支（组成颈丛或臂丛）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior root and its ganglion (sensory)",
+      "zh": "后根及其神经节（感觉）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior ramus (to the back)",
+      "zh": "后支（到颈后部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinal nerve in the foramen",
+      "zh": "椎间孔内的脊神经"
+     }
+    }
+   ],
+   "sources": [
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine"
+   ]
+  },
+  {
+   "id": "fig-09",
+   "file": "figures/09-颈丛膈神经与副神经.svg",
+   "alt": {
+    "en": "Cervical plexus, phrenic nerve and accessory nerve, right lateral view",
+    "zh": "颈丛、膈神经与副神经右侧面观"
+   },
+   "caption": {
+    "en": "Cervical plexus, phrenic nerve and accessory nerve, right lateral view",
+    "zh": "颈丛、膈神经与副神经右侧面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lesser occipital nerve (C2)",
+      "zh": "枕小神经（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Accessory nerve (CN XI)",
+      "zh": "副神经（CN XI）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nerve point of the neck",
+      "zh": "颈部神经点"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trapezius",
+      "zh": "斜方肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Supraclavicular nerves (C3–C4)",
+      "zh": "锁骨上神经（C3–C4）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Clavicle",
+      "zh": "锁骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great auricular nerve (C2–C3)",
+      "zh": "耳大神经（C2–C3）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternocleidomastoid (shown transparent)",
+      "zh": "胸锁乳突肌（画成半透明）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse cervical nerve (C2–C3)",
+      "zh": "颈横神经（C2–C3）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Phrenic nerve (C3–C5) on the anterior scalene",
+      "zh": "膈神经（C3–C5），在前斜角肌前面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior scalene",
+      "zh": "前斜角肌"
+     }
+    }
+   ],
+   "sources": [
+    "n-kenhub-cervical-plexus",
+    "n-tma-cervical-plexus",
+    "n-statpearls-cn11",
+    "n-dartmouth-neck"
+   ]
+  },
+  {
+   "id": "fig-10",
+   "file": "figures/10-枕下神经与枕大神经.svg",
+   "alt": {
+    "en": "Suboccipital and greater occipital nerves, posterior view",
+    "zh": "枕下神经与枕大神经后面观"
+   },
+   "caption": {
+    "en": "Suboccipital and greater occipital nerves, posterior view",
+    "zh": "枕下神经与枕大神经后面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin supplied by the greater occipital nerve",
+      "zh": "枕大神经分布的皮肤"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin supplied by the lesser occipital nerve",
+      "zh": "枕小神经分布的皮肤"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External occipital protuberance",
+      "zh": "枕外隆凸"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior arch of the atlas (C1)",
+      "zh": "寰椎后弓（C1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of the axis (C2)",
+      "zh": "枢椎棘突（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Greater occipital nerve on the scalp",
+      "zh": "头皮上的枕大神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital artery",
+      "zh": "枕动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lesser occipital nerve (anterior ramus of C2)",
+      "zh": "枕小神经（C2 前支）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Point where the nerve pierces semispinalis capitis",
+      "zh": "枕大神经穿出头半棘肌处"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Semispinalis capitis (shown transparent)",
+      "zh": "头半棘肌（画成半透明）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Suboccipital nerve (posterior ramus of C1)",
+      "zh": "枕下神经（C1 后支）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Greater occipital nerve (posterior ramus of C2)",
+      "zh": "枕大神经（C2 后支）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Obliquus capitis inferior",
+      "zh": "头下斜肌"
+     }
+    }
+   ],
+   "sources": [
+    "n-radiopaedia-gon",
+    "n-elsevier-gon",
+    "m-tma-suboccipital"
+   ]
+  },
+  {
+   "id": "fig-11",
+   "file": "figures/11-斜角肌间隙与椎动脉.svg",
+   "alt": {
+    "en": "Interscalene triangle and the vertebral artery",
+    "zh": "斜角肌间隙与椎动脉"
+   },
+   "caption": {
+    "en": "Interscalene triangle and the vertebral artery",
+    "zh": "斜角肌间隙与椎动脉"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle scalene (behind)",
+      "zh": "中斜角肌（后界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Roots and trunks of the brachial plexus",
+      "zh": "臂丛的根和干"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior scalene (in front)",
+      "zh": "前斜角肌（前界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subclavian artery (through the triangle)",
+      "zh": "锁骨下动脉（穿过间隙）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subclavian vein (in front of the anterior scalene)",
+      "zh": "锁骨下静脉（在前斜角肌前方）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery",
+      "zh": "椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "First rib (below)",
+      "zh": "第 1 肋（下界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Clavicle (outline)",
+      "zh": "锁骨（轮廓）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Phrenic nerve on the anterior scalene",
+      "zh": "前斜角肌前面的膈神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "V4: inside the skull",
+      "zh": "V4：颅内段"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "V3: loop around the atlas",
+      "zh": "V3：绕寰椎的弯曲"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "V2: foramina of C6 to C2",
+      "zh": "V2：C6 到 C2 横突孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "V1: below the C6 foramen",
+      "zh": "V1：C6 横突孔以下"
+     }
+    }
+   ],
+   "sources": [
+    "m-tma-scalene",
+    "n-dartmouth-neck",
+    "v-radiopaedia-vertebral-artery",
+    "v-kenhub-vertebral-artery"
+   ]
+  },
+  {
+   "id": "fig-12",
+   "file": "figures/12-上颈段与下颈段的运动.svg",
+   "alt": {
+    "en": "Movement of the upper and lower cervical spine (schematic)",
+    "zh": "上颈段与下颈段的运动（示意）"
+   },
+   "caption": {
+    "en": "Movement of the upper and lower cervical spine (schematic)",
+    "zh": "上颈段与下颈段的运动（示意）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital condyle rolls in the cup of the atlas",
+      "zh": "枕髁在寰椎的凹面里滚动"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dens: the pivot",
+      "zh": "齿突：旋转轴"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Atlas, turned with the head",
+      "zh": "寰椎，随头一起旋转"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Axis, fixed below",
+      "zh": "枢椎，在下方不动"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Facet joint plane",
+      "zh": "关节突关节面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Disc",
+      "zh": "椎间盘"
+     }
+    }
+   ],
+   "sources": [
+    "j-fiester-2021",
+    "mv-msu-upper-rotation",
+    "mv-msu-lower-rotation",
+    "mv-mayer-2023"
+   ]
+  },
+  {
+   "id": "fig-13",
+   "file": "figures/13-颈屈肌的拉力方向.svg",
+   "alt": {
+    "en": "Lines of pull: sternocleidomastoid and the deep neck flexors",
+    "zh": "拉力方向：胸锁乳突肌与颈深屈肌"
+   },
+   "caption": {
+    "en": "Lines of pull: sternocleidomastoid and the deep neck flexors",
+    "zh": "拉力方向：胸锁乳突肌与颈深屈肌"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mastoid process: behind the upper joint",
+      "zh": "乳突：在上方关节的后方"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Atlanto-occipital joint (centre of the nod)",
+      "zh": "寰枕关节（点头的中心）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternocleidomastoid",
+      "zh": "胸锁乳突肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Centre of movement in the mid-neck",
+      "zh": "颈中段的运动中心"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternum and clavicle",
+      "zh": "胸骨和锁骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Longus capitis: in front of the upper joints",
+      "zh": "头长肌：在上方关节的前方"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Longus colli: on the front of the vertebrae",
+      "zh": "颈长肌：贴在椎体前面"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-scm",
+    "m-tma-prevertebral",
+    "c-physio-ccft"
+   ]
+  },
+  {
+   "id": "fig-14",
+   "file": "figures/14-皮节肌节与椎间孔.svg",
+   "alt": {
+    "en": "Dermatomes, key movements and the intervertebral foramen (schematic)",
+    "zh": "皮节、关键动作与椎间孔（示意）"
+   },
+   "caption": {
+    "en": "Dermatomes, key movements and the intervertebral foramen (schematic)",
+    "zh": "皮节、关键动作与椎间孔（示意）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin: Lateral arm",
+      "zh": "皮肤：上臂外侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Movement: Shoulder abduction (deltoid)",
+      "zh": "动作：肩外展（三角肌）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Biceps reflex (C5–C6)",
+      "zh": "肱二头肌反射（C5–C6）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin: Lateral forearm and thumb",
+      "zh": "皮肤：前臂外侧和拇指"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Movement: Elbow flexion and wrist extension",
+      "zh": "动作：屈肘和伸腕"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Brachioradialis reflex (C5–C6)",
+      "zh": "肱桡肌反射（C5–C6）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin: Middle finger",
+      "zh": "皮肤：中指"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Movement: Elbow extension (triceps)",
+      "zh": "动作：伸肘（肱三头肌）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Triceps reflex (C7–C8)",
+      "zh": "肱三头肌反射（C7–C8）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin: Ulnar side of the hand and little finger",
+      "zh": "皮肤：手的尺侧和小指"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Movement: Finger flexion",
+      "zh": "动作：屈指"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "No reflex",
+      "zh": "无反射"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin: Medial forearm",
+      "zh": "皮肤：前臂内侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Movement: Finger abduction",
+      "zh": "动作：手指外展"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Uncinate process: front wall",
+      "zh": "钩突：前壁"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinal nerve in the foramen",
+      "zh": "椎间孔内的脊神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Facet joint: back wall",
+      "zh": "关节突关节：后壁"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery",
+      "zh": "椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Bone spur on the uncinate process",
+      "zh": "钩突的骨赘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Disc pushed back and to the side",
+      "zh": "向后外侧突出的椎间盘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Bone spur on the facet joint",
+      "zh": "关节突关节的骨赘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinal cord",
+      "zh": "脊髓"
+     }
+    }
+   ],
+   "sources": [
+    "n-kenhub-dermatomes",
+    "n-litfl-myotomes",
+    "c-physio-radiculopathy",
+    "b-physio-cervical-anatomy"
+   ]
+  },
+  {
+   "id": "fig-15",
+   "file": "figures/15-颈部穴位.svg",
+   "alt": {
+    "en": "Acupoints of the neck with the local anatomy",
+    "zh": "颈部穴位与局部解剖"
+   },
+   "caption": {
+    "en": "Acupoints of the neck with the local anatomy",
+    "zh": "颈部穴位与局部解剖"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External occipital protuberance",
+      "zh": "枕外隆凸"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mastoid process",
+      "zh": "乳突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternocleidomastoid",
+      "zh": "胸锁乳突肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper trapezius (lateral border)",
+      "zh": "斜方肌上部（外缘）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of the axis (C2)",
+      "zh": "枢椎棘突（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of C7",
+      "zh": "第 7 颈椎棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper border of the thyroid cartilage",
+      "zh": "甲状软骨上缘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior border of the sternocleidomastoid: carotid pulse",
+      "zh": "胸锁乳突肌前缘：颈总动脉搏动处"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper trapezius",
+      "zh": "斜方肌上部"
+     }
+    }
+   ],
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "m-kenhub-scm"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "q-atlas-axis",
+   "question": {
+    "en": "How do the atlas and the axis differ from a typical cervical vertebra, and which movement does each of the two upper joints provide?",
+    "zh": "寰椎和枢椎与典型颈椎有什么不同？上方两个关节各提供什么运动？"
+   },
+   "answer": {
+    "en": "The atlas has no body and no spinous process; it is a ring of two arches and two lateral masses. The axis carries the dens, which rises into the ring of the atlas and is held against the anterior arch by the transverse ligament. The atlanto-occipital joint, between the occipital condyles and the atlas, nods the head: about 25 degrees of flexion and extension with very little rotation. The atlanto-axial joint turns the head around the dens and provides more than half of all neck rotation; the alar ligaments stop it.",
+    "zh": "寰椎没有椎体和棘突，是由两个弓和两个侧块组成的环。枢椎有齿突，向上伸入寰椎环内，由寰椎横韧带固定在前弓后面。寰枕关节位于枕髁和寰椎之间，负责点头：屈伸约 25 度，几乎不能旋转。寰枢关节使头绕齿突旋转，提供颈部一半以上的旋转，由翼状韧带限制。"
+   },
+   "sources": [
+    "b-radiopaedia-atlas",
+    "b-radiopaedia-axis",
+    "j-kenhub-craniovertebral",
+    "j-fiester-2021",
+    "mv-mayer-2023"
+   ]
+  },
+  {
+   "id": "q-eight-nerves",
+   "question": {
+    "en": "A disc herniation at the C5–C6 level compresses which nerve root, and why is the answer not C5?",
+    "zh": "C5–C6 平面的椎间盘突出压迫哪一个神经根？为什么不是 C5？"
+   },
+   "answer": {
+    "en": "It compresses the C6 root. There are eight cervical nerves but seven cervical vertebrae. The C1 nerve leaves between the occiput and the atlas, so each cervical nerve from C1 to C7 leaves above the vertebra of the same number, and the C8 nerve leaves below C7. The nerve in the foramen between the C5 and C6 vertebrae is therefore the C6 nerve. Expect pain or numbness in the lateral forearm and thumb, weakness of elbow flexion and wrist extension, and a reduced brachioradialis reflex.",
+    "zh": "压迫的是 C6 神经根。颈神经有八对，颈椎只有七块。C1 神经从枕骨和寰椎之间穿出，所以 C1 到 C7 每对颈神经都从同序数椎骨的上方穿出，C8 神经从 C7 下方穿出。因此 C5、C6 椎骨之间椎间孔里的是 C6 神经。预期表现是前臂外侧和拇指疼痛或麻木，屈肘和伸腕无力，肱桡肌反射减弱。"
+   },
+   "sources": [
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "c-physio-radiculopathy",
+    "n-kenhub-dermatomes"
+   ]
+  },
+  {
+   "id": "q-scm-actions",
+   "question": {
+    "en": "Give the attachments, nerve supply and actions of the sternocleidomastoid.",
+    "zh": "说出胸锁乳突肌的起止点、神经支配和作用。"
+   },
+   "answer": {
+    "en": "The sternocleidomastoid arises by a sternal head from the manubrium and a clavicular head from the medial third of the clavicle, and inserts on the mastoid process and the lateral part of the superior nuchal line. The accessory nerve (CN XI) is its motor nerve; C2–C3 carry proprioception. One side bends the neck to the same side and turns the face to the opposite side. Both sides flex the lower neck and extend the head on the upper neck, and with the head fixed they lift the sternum and clavicles in forced inspiration.",
+    "zh": "胸锁乳突肌以胸骨头起自胸骨柄、以锁骨头起自锁骨内侧三分之一，止于乳突和上项线外侧部。运动神经是副神经（CN XI），本体感觉由 C2–C3 传导。单侧收缩使颈部向同侧侧屈、面部转向对侧。双侧收缩屈下颈段并在上颈段使头后伸；头固定时在用力吸气中上提胸骨和锁骨。"
+   },
+   "sources": [
+    "m-kenhub-scm",
+    "m-tma-scm",
+    "m-radiopaedia-scm",
+    "m-physio-scm"
+   ]
+  },
+  {
+   "id": "q-interscalene",
+   "question": {
+    "en": "What bounds the interscalene triangle, what passes through it, and which two structures pass in front of the anterior scalene instead?",
+    "zh": "斜角肌间隙的边界是什么？有什么从中通过？哪两个结构改从前斜角肌的前方经过？"
+   },
+   "answer": {
+    "en": "The interscalene triangle is bounded by the anterior scalene in front, the middle scalene behind and the first rib below. The roots and trunks of the brachial plexus and the subclavian artery pass through it. The subclavian vein crosses the first rib in front of the anterior scalene, and the phrenic nerve runs down the front surface of the muscle. The triangle is the first of the three narrow places in thoracic outlet syndrome.",
+    "zh": "斜角肌间隙的前界是前斜角肌，后界是中斜角肌，下界是第 1 肋。臂丛的根和干以及锁骨下动脉从中通过。锁骨下静脉在前斜角肌前方越过第 1 肋，膈神经沿前斜角肌前面下行。这个间隙是胸廓出口综合征三处狭窄中的第一处。"
+   },
+   "sources": [
+    "m-tma-scalene",
+    "m-kenhub-scalene",
+    "m-radiopaedia-scalene",
+    "n-dartmouth-neck",
+    "c-physio-tos"
+   ]
+  },
+  {
+   "id": "q-suboccipital-triangle",
+   "question": {
+    "en": "Name the four suboccipital muscles, their nerve, and the boundaries and contents of the suboccipital triangle.",
+    "zh": "说出四块枕下肌及其神经，以及枕下三角的边界和内容。"
+   },
+   "answer": {
+    "en": "The four muscles are the rectus capitis posterior major, the rectus capitis posterior minor, the obliquus capitis superior and the obliquus capitis inferior. All are supplied by the suboccipital nerve, the posterior ramus of C1. The triangle is bounded by the rectus capitis posterior major above and medially, the obliquus capitis superior above and laterally and the obliquus capitis inferior below. Its roof is the semispinalis capitis and its floor is the posterior arch of the atlas with the posterior atlanto-occipital membrane. It contains the vertebral artery, the suboccipital nerve and the suboccipital venous plexus.",
+    "zh": "四块肌是头后大直肌、头后小直肌、头上斜肌和头下斜肌，都由枕下神经（C1 后支）支配。枕下三角的内上界是头后大直肌，外上界是头上斜肌，下界是头下斜肌；顶是头半棘肌，底是寰椎后弓和寰枕后膜。三角内有椎动脉、枕下神经和枕下静脉丛。"
+   },
+   "sources": [
+    "m-tma-suboccipital",
+    "m-kenhub-suboccipital",
+    "m-radiopaedia-suboccipital"
+   ]
+  },
+  {
+   "id": "q-greater-occipital",
+   "question": {
+    "en": "Trace the greater occipital nerve from its origin to the scalp, and say how it differs from the lesser occipital nerve.",
+    "zh": "描述枕大神经从起始到头皮的走行，并说明它和枕小神经的区别。"
+   },
+   "answer": {
+    "en": "The greater occipital nerve is the medial branch of the posterior ramus of C2. It emerges between the atlas and the axis, hooks around the lower border of the obliquus capitis inferior, climbs across the suboccipital triangle, pierces the semispinalis capitis and then the trapezius, and runs with the occipital artery to the scalp as far as the vertex. The lesser occipital nerve is an anterior ramus of C2 from the cervical plexus; it appears at the posterior border of the sternocleidomastoid and supplies the scalp behind the ear.",
+    "zh": "枕大神经是 C2 后支的内侧支。它在寰椎和枢椎之间穿出，绕过头下斜肌下缘，向上越过枕下三角，先后穿过头半棘肌和斜方肌，与枕动脉伴行到头皮，直至头顶。枕小神经是 C2 前支，来自颈丛；它在胸锁乳突肌后缘浅出，分布到耳后的头皮。"
+   },
+   "sources": [
+    "n-radiopaedia-gon",
+    "n-elsevier-gon",
+    "n-tma-cervical-plexus"
+   ]
+  },
+  {
+   "id": "q-coupling",
+   "question": {
+    "en": "How does rotation differ between the upper and the lower cervical spine, and which clinical test uses the difference?",
+    "zh": "上颈段和下颈段的旋转有什么不同？哪个临床检查利用了这种差别？"
+   },
+   "answer": {
+    "en": "At the atlanto-axial joint the atlas spins around the dens. This single level gives more than half of neck rotation and is not coupled with side bending. From C2–C3 downward the facet joints slope at about 45 degrees, so rotation is always coupled with side bending to the same side. The flexion-rotation test uses the difference: full flexion locks the lower levels, and the rotation that remains, normally about 44 degrees to each side, comes mainly from C1–C2. A loss of more than 10 degrees points to the upper neck, as in cervicogenic headache.",
+    "zh": "在寰枢关节，寰椎绕齿突旋转。这一个节段提供颈部一半以上的旋转，而且不伴随侧屈。从 C2–C3 向下，关节突关节约 45 度倾斜，所以旋转总是伴随向同侧的侧屈。屈曲旋转试验利用了这种差别：完全前屈锁住下位节段，剩下的旋转（正常每侧约 44 度）主要来自 C1–C2。减少超过 10 度提示上颈段的问题，例如颈源性头痛。"
+   },
+   "sources": [
+    "mv-msu-upper-rotation",
+    "mv-msu-lower-rotation",
+    "mv-mayer-2023",
+    "c-physio-frt",
+    "c-hall-2010"
+   ]
+  },
+  {
+   "id": "q-radiculopathy-cluster",
+   "question": {
+    "en": "Which four findings make up the test cluster for cervical radiculopathy, and how is each test read?",
+    "zh": "神经根型颈椎病的四项检查组合是什么？每项怎样解读？"
+   },
+   "answer": {
+    "en": "The four items are a positive Spurling test, a positive neck distraction test, a positive upper limb tension test A and rotation toward the painful side of less than 60 degrees. The Spurling test (specificity 86 percent) and the distraction test (specificity 90 percent) are specific but not sensitive, so a positive result supports the diagnosis. The upper limb tension test A is sensitive (97 percent) but not specific, so a negative result argues against it. In the original study three positive items gave a probability of about 65 percent and four gave about 90 percent.",
+    "zh": "四项是：Spurling 试验阳性、颈牵引试验阳性、上肢张力试验 A 阳性、向痛侧旋转小于 60 度。Spurling 试验（特异度 86%）和牵引试验（特异度 90%）特异但不敏感，阳性支持诊断。上肢张力试验 A 敏感（97%）但不特异，阴性不支持诊断。在原始研究中，三项阳性时患病概率约 65%，四项阳性时约 90%。"
+   },
+   "sources": [
+    "c-physio-radiculopathy",
+    "c-over-2010",
+    "c-rubinstein-2007"
+   ]
+  },
+  {
+   "id": "q-deep-neck-flexors",
+   "question": {
+    "en": "Which muscles are the deep neck flexors, why do they matter, and how does the craniocervical flexion test examine them?",
+    "zh": "颈深屈肌是哪些肌？为什么重要？颅颈屈曲试验怎样检查它们？"
+   },
+   "answer": {
+    "en": "The deep neck flexors are the longus capitis and the longus colli. They lie on the front of the cervical vertebrae, close to the centre of movement, so they nod the head and steady the neck without the forward pull of the sternocleidomastoid. In the test the patient lies supine with a pressure cuff under the neck inflated to 20 mmHg and nods to raise the pressure in 2 mmHg steps to 30 mmHg, holding each step for 10 seconds. Visible sternocleidomastoid or scalene activity, lifting or retracting the head, or a jerky movement shows that the superficial muscles are substituting.",
+    "zh": "颈深屈肌是头长肌和颈长肌。它们贴在颈椎椎体前面、靠近运动中心，所以能点头并稳定颈椎，而没有胸锁乳突肌那样向前的拉力。检查时患者仰卧，颈下的压力气囊充气到 20 mmHg，患者点头使压力每次升高 2 mmHg 直到 30 mmHg，每级保持 10 秒。胸锁乳突肌或斜角肌明显收缩、抬头或头后缩、动作不平稳，都说明浅层肌在代偿。"
+   },
+   "sources": [
+    "m-tma-prevertebral",
+    "m-kenhub-prevertebral",
+    "c-physio-ccft",
+    "c-physiotutors-ccft"
+   ]
+  },
+  {
+   "id": "q-gb20-layers",
+   "question": {
+    "en": "Where is GB20 (Fengchi), and which structures lie under it from the surface inward?",
+    "zh": "风池（GB20）在哪里？从浅到深依次有哪些结构？"
+   },
+   "answer": {
+    "en": "GB20 lies below the occipital bone, level with GV16, in the hollow between the upper ends of the sternocleidomastoid and the trapezius. Under the skin the finger rests in the gap between those two muscles, on the splenius capitis. Deep to it is the semispinalis capitis, and deepest are the suboccipital muscles around the suboccipital triangle, which holds the vertebral artery and the suboccipital nerve. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "风池在枕骨下方，横平风府，胸锁乳突肌上端与斜方肌上端之间的凹陷中。皮下，手指落在这两块肌之间的间隙里，下面是头夹肌；再深是头半棘肌；最深处是枕下三角周围的枕下肌，三角内有椎动脉和枕下神经。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "m-kenhub-splenius-capitis",
+    "m-tma-suboccipital"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "b-radiopaedia-typical",
+   "title": "Typical cervical vertebrae | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/typical-cervical-vertebrae"
+  },
+  {
+   "id": "b-tma-cervical-spine",
+   "title": "The Cervical Spine - Features - Joints - Ligaments - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/bones/cervical-spine/"
+  },
+  {
+   "id": "b-tma-cervical-features",
+   "title": "Characteristic features of a cervical vertebra - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/bones/cervical-spine/characteristic-features-of-a-cervical-vertebrae/"
+  },
+  {
+   "id": "b-kenhub-cervical-spine",
+   "title": "Cervical spine: Anatomy, ligaments, nerves and injury | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/cervical-spine"
+  },
+  {
+   "id": "b-radiopaedia-atlas",
+   "title": "Atlas (C1) | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/atlas-c1?lang=us"
+  },
+  {
+   "id": "b-radiopaedia-axis",
+   "title": "Axis (C2) | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/c2?lang=gb"
+  },
+  {
+   "id": "b-physio-cervical-anatomy",
+   "title": "Cervical Anatomy - Physiopedia",
+   "url": "https://www.physio-pedia.com/Cervical_Anatomy"
+  },
+  {
+   "id": "j-kenhub-craniovertebral",
+   "title": "Craniovertebral joints and ligaments | Kenhub",
+   "url": "https://www.kenhub.com/en/study/craniovertebral-ligaments-and-joints"
+  },
+  {
+   "id": "j-fiester-2021",
+   "title": "Fiester P, Rao D, Soule E, Orallo P, Rahmathulla G. Anatomic, functional, and radiographic review of the ligaments of the craniocervical junction. J Craniovertebr Junction Spine. 2021;12(1):4–9. doi:10.4103/jcvjs.JCVJS_209_20",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8035576"
+  },
+  {
+   "id": "j-anatomystandard-c0c2",
+   "title": "The Atlanto-Occipital & Atlanto-Axial Joints. Related Ligaments & Syndesmoses | Anatomy Standard",
+   "url": "https://www.anatomystandard.com/ossa-et-juncturae/columna-vertebralis/artt-c0-c2.html"
+  },
+  {
+   "id": "mv-msu-upper-rotation",
+   "title": "Upper Cervical Spine Biomechanics: Rotation | Michigan State University (Greenman, Hallgren)",
+   "url": "https://hal.bim.msu.edu/CMEonLine/New_Cervical/Biomechanics/Upper/Rotation/start.html"
+  },
+  {
+   "id": "mv-msu-upper-flexext",
+   "title": "Upper Cervical Spine Biomechanics: Flexion/Extension | Michigan State University (Greenman, Hallgren)",
+   "url": "https://hal.bim.msu.edu/CMEonLine/New_Cervical/Biomechanics/Upper/FlexExt/start.html"
+  },
+  {
+   "id": "mv-msu-lower-rotation",
+   "title": "Lower Cervical Spine Biomechanics: Rotation | Michigan State University (Greenman, Hallgren)",
+   "url": "https://hal.bim.msu.edu/CMEonLine/New_Cervical/Biomechanics/Lower/Rotation/start.html"
+  },
+  {
+   "id": "mv-msu-lower-latflex",
+   "title": "Lower Cervical Spine Biomechanics: Lateral Flexion (Sidebending) | Michigan State University (Greenman, Hallgren)",
+   "url": "https://hal.bim.msu.edu/CMEonLine/New_Cervical/Biomechanics/Lower/LateralFlexion/start.html"
+  },
+  {
+   "id": "mv-msu-lower-flexext",
+   "title": "Lower Cervical Spine Biomechanics: Flexion/Extension | Michigan State University (Greenman, Hallgren)",
+   "url": "https://hal.bim.msu.edu/CMEonLine/New_Cervical/Biomechanics/Lower/FlexExt/start.html"
+  },
+  {
+   "id": "mv-mayer-2023",
+   "title": "Mayer M, Koller J, Auffarth A, et al. Assessment of atlantoaxial rotation: how accurate is clinical measurement? A comparative study of cervical range of motion using MRI and standard orthopedic techniques. Eur Spine J. 2023;32:368–373. doi:10.1007/s00586-022-07464-9",
+   "url": "https://link.springer.com/article/10.1007/s00586-022-07464-9"
+  },
+  {
+   "id": "mv-kinematics-review",
+   "title": "Review of healthy and degenerative cervical spine kinematics (Springer, doi:10.1007/s10439-022-03088-8)",
+   "url": "https://link.springer.com/article/10.1007/s10439-022-03088-8"
+  },
+  {
+   "id": "m-kenhub-scm",
+   "title": "Sternocleidomastoid muscle: Anatomy and functions | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/sternocleidomastoid-muscle"
+  },
+  {
+   "id": "m-tma-scm",
+   "title": "Sternocleidomastoid - Attachments - Actions - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/encyclopaedia/s/sternocleidomastoid/"
+  },
+  {
+   "id": "m-radiopaedia-scm",
+   "title": "Sternocleidomastoid muscle | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/sternocleidomastoid?lang=gb"
+  },
+  {
+   "id": "m-elsevier-scm",
+   "title": "Sternocleidomastoid Muscle (Left) | Complete Anatomy",
+   "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-neck/sternocleidomastoid-muscle-left/19084"
+  },
+  {
+   "id": "m-physio-scm",
+   "title": "Sternocleidomastoid - Physiopedia",
+   "url": "https://www.physio-pedia.com/Sternocleidomastoid"
+  },
+  {
+   "id": "m-tma-scalene",
+   "title": "The Scalene Muscles - Attachments - Action - Innervation - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/muscles/scalene"
+  },
+  {
+   "id": "m-kenhub-scalene",
+   "title": "Scalene muscles: Innervation, function, action, location | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/scalene-muscles"
+  },
+  {
+   "id": "m-radiopaedia-scalene",
+   "title": "Scalene muscles | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/scalene-muscles"
+  },
+  {
+   "id": "m-tma-prevertebral",
+   "title": "Prevertebral Muscles of the Neck: Anatomy, Attachments & Innervation - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/muscles/prevertebral/"
+  },
+  {
+   "id": "m-kenhub-prevertebral",
+   "title": "Prevertebral muscles | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/prevertebral-muscles"
+  },
+  {
+   "id": "m-kenhub-longus-colli",
+   "title": "Longus colli muscle: Origin, insertion, actions | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/longus-colli-muscle"
+  },
+  {
+   "id": "m-kenhub-longus-capitis",
+   "title": "Longus capitis: Origin, insertion, innervation, action | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/longus-capitis-muscle"
+  },
+  {
+   "id": "m-statpearls-prevertebral",
+   "title": "Anatomy, Head and Neck, Prevertebral Muscles - StatPearls - NCBI Bookshelf",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560569/"
+  },
+  {
+   "id": "m-radiopaedia-longus-capitis",
+   "title": "Longus capitis muscle | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/longus-capitis-muscle?lang=gb"
+  },
+  {
+   "id": "m-tma-suboccipital",
+   "title": "Suboccipital Muscles - Attachments - Actions - Innervation - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+  },
+  {
+   "id": "m-kenhub-suboccipital",
+   "title": "Suboccipital muscles: Anatomy | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/suboccipital-muscles"
+  },
+  {
+   "id": "m-radiopaedia-suboccipital",
+   "title": "Suboccipital muscle group | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/suboccipital-muscle-group"
+  },
+  {
+   "id": "m-kenhub-rcp-minor",
+   "title": "Rectus capitis posterior minor: Origin, insertion, action | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/rectus-capitis-posterior-minor-muscle"
+  },
+  {
+   "id": "m-kenhub-splenius-capitis",
+   "title": "Splenius capitis: Origin, insertion, actions, innervation | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle"
+  },
+  {
+   "id": "m-elsevier-splenius-capitis",
+   "title": "Splenius Capitis Muscle | Complete Anatomy",
+   "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-back/splenius-capitis-muscle/24194"
+  },
+  {
+   "id": "m-radiopaedia-splenius-capitis",
+   "title": "Splenius capitis muscle | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/45129"
+  },
+  {
+   "id": "m-luc-splenius-capitis",
+   "title": "Splenius Capitis | Loyola University Medical Education Network",
+   "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/spca.htm"
+  },
+  {
+   "id": "m-kenhub-splenius-cervicis",
+   "title": "Splenius cervicis: Origin, insertion, innervation, action | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/splenius-cervicis-muscle"
+  },
+  {
+   "id": "m-radiopaedia-splenius-cervicis",
+   "title": "Splenius cervicis muscle | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/splenius-cervicis-muscle"
+  },
+  {
+   "id": "m-elsevier-semispinalis-capitis",
+   "title": "Semispinalis Capitis Muscle | Complete Anatomy",
+   "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-back/semispinalis-capitis-muscle/23896"
+  },
+  {
+   "id": "m-kenhub-semispinalis-cervicis",
+   "title": "Semispinalis cervicis: Attachments, innervation, action | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle"
+  },
+  {
+   "id": "m-elsevier-semispinalis-cervicis",
+   "title": "Semispinalis Colli Muscle | Complete Anatomy",
+   "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-back/semispinalis-colli-muscle/18360"
+  },
+  {
+   "id": "m-getbodysmart-semispinalis-cervicis",
+   "title": "Semispinalis Cervicis Muscle | GetBodySmart",
+   "url": "https://www.getbodysmart.com/neck-muscles/semispinalis-cervicis-muscle/"
+  },
+  {
+   "id": "n-kenhub-cervical-plexus",
+   "title": "Cervical plexus: Anatomy, branches, course, innervation | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/cervical-plexus"
+  },
+  {
+   "id": "n-tma-cervical-plexus",
+   "title": "The Cervical Plexus - Spinal nerves - Branches - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/nerves/cervical-plexus/"
+  },
+  {
+   "id": "n-elsevier-cervical-plexus",
+   "title": "Cervical Plexus (Left) | Complete Anatomy",
+   "url": "https://www.elsevier.com/resources/anatomy/nervous-system/peripheral-nervous-system/cervical-plexus-left/19676"
+  },
+  {
+   "id": "n-radiopaedia-gon",
+   "title": "Greater occipital nerve | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/greater-occipital-nerve"
+  },
+  {
+   "id": "n-elsevier-gon",
+   "title": "Greater Occipital Nerve | Complete Anatomy",
+   "url": "https://www.elsevier.com/resources/anatomy/nervous-system/peripheral-nervous-system/greater-occipital-nerve/20989"
+  },
+  {
+   "id": "n-dartmouth-neck",
+   "title": "Chapter 50: The neck | Basic Human Anatomy, Dartmouth",
+   "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_8/chapter_50.html"
+  },
+  {
+   "id": "n-statpearls-cn11",
+   "title": "Neuroanatomy, Cranial Nerve 11 (Accessory) | StatPearls",
+   "url": "https://www.statpearls.com/point-of-care/17059"
+  },
+  {
+   "id": "n-kenhub-dermatomes",
+   "title": "Dermatomes and myotomes | Kenhub",
+   "url": "https://kenhub.com/en/study/anatomy-pns-dermatomes"
+  },
+  {
+   "id": "n-litfl-myotomes",
+   "title": "Myotomes | LITFL",
+   "url": "https://litfl.com/myotomes/"
+  },
+  {
+   "id": "v-radiopaedia-vertebral-artery",
+   "title": "Vertebral artery | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/4858"
+  },
+  {
+   "id": "v-kenhub-vertebral-artery",
+   "title": "Vertebral artery - Course, Segments, Branches | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/vertebral-artery"
+  },
+  {
+   "id": "c-physio-radiculopathy",
+   "title": "Cervical Radiculopathy - Physiopedia",
+   "url": "https://www.physio-pedia.com/Cervical_Radiculopathy"
+  },
+  {
+   "id": "c-over-2010",
+   "title": "Over DR. Provocative Diagnostic Testing for Cervical Radiculopathy (letter). Am Fam Physician. 2010;82(9):1051",
+   "url": "https://www.aafp.org/pubs/afp/issues/2010/1101/p1051.html"
+  },
+  {
+   "id": "c-rubinstein-2007",
+   "title": "Rubinstein SM, Pool JJM, van Tulder MW, Riphagen II, de Vet HCW. A systematic review of the diagnostic accuracy of provocative tests of the neck for diagnosing cervical radiculopathy. Eur Spine J. 2007;16(3):307–319. doi:10.1007/s00586-006-0225-6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2200707"
+  },
+  {
+   "id": "c-physiotutors-grondin-2026",
+   "title": "Validation of a New Clinical Prediction Rule for Diagnosis of Cervical Radiculopathy with Radicular Pain (research review of Grondin et al., Braz J Phys Ther 2026) | Physiotutors",
+   "url": "https://www.physiotutors.com/research/diagnosis-of-cervical-radiculopathy-with-radicular-pain/"
+  },
+  {
+   "id": "c-interview-items-2021",
+   "title": "Diagnostic accuracy of patient interview items and clinical tests for cervical radiculopathy. Physiotherapy. 2021;111:74–82. doi:10.1016/j.physio.2020.07.007 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33309074/"
+  },
+  {
+   "id": "c-physio-frt",
+   "title": "Cervical Flexion-Rotation Test - Physiopedia",
+   "url": "https://www.physio-pedia.com/Cervical_Flexion-Rotation_Test"
+  },
+  {
+   "id": "c-ogince-2007",
+   "title": "Ogince M, Hall T, Robinson K, Blackmore AM. The diagnostic validity of the cervical flexion-rotation test in C1/2-related cervicogenic headache. Man Ther. 2007;12(3):256–262. doi:10.1016/j.math.2006.06.016 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17112768/"
+  },
+  {
+   "id": "c-hall-2008",
+   "title": "Intertester reliability and diagnostic validity of the cervical flexion-rotation test. J Manipulative Physiol Ther. 2008;31(4):293–300. doi:10.1016/j.jmpt.2008.03.012 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18486750/"
+  },
+  {
+   "id": "c-hall-2010",
+   "title": "Hall TM, Briffa K, Hopper D, Robinson K. Comparative analysis and diagnostic accuracy of the cervical flexion–rotation test. J Headache Pain. 2010;11(5):391–397. doi:10.1007/s10194-010-0222-3 (abstract)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3452271"
+  },
+  {
+   "id": "c-physio-cgh",
+   "title": "Cervicogenic Headache - Physiopedia",
+   "url": "https://www.physio-pedia.com/Cervicogenic_Headache"
+  },
+  {
+   "id": "c-physio-assessment",
+   "title": "Overview of Cervical Spine Assessment - Physiopedia",
+   "url": "https://www.physio-pedia.com/An_Introduction_to_Cervical_Spine_Assessment"
+  },
+  {
+   "id": "c-physio-ccsr-faq",
+   "title": "Canadian C-Spine Rule FAQ's - Physiopedia",
+   "url": "https://www.physio-pedia.com/Canadian_C-Spine_Rule_FAQ's"
+  },
+  {
+   "id": "c-stiell-2001",
+   "title": "Stiell IG, Wells GA, Vandemheen KL, et al. The Canadian C-Spine Rule for Radiography in Alert and Stable Trauma Patients. JAMA. 2001;286(15):1841–1848. doi:10.1001/jama.286.15.1841",
+   "url": "https://jamanetwork.com/journals/jama/article-abstract/194296"
+  },
+  {
+   "id": "c-physio-ccft",
+   "title": "Cranio-cervical Flexion Test - Physiopedia",
+   "url": "https://www.physio-pedia.com/Cranio%E2%80%90cervical_Flexion_Test"
+  },
+  {
+   "id": "c-physiotutors-ccft",
+   "title": "Craniocervical Flexion Test | Cervical Motor Control Impairment | Physiotutors",
+   "url": "https://www.physiotutors.com/wiki/craniocervical-flexion-test/"
+  },
+  {
+   "id": "c-physiotutors-myelopathy",
+   "title": "Cervical Spondylotic Myelopathy Cluster | Spine Assessment | Physiotutors",
+   "url": "https://www.physiotutors.com/wiki/cervical-myelopathy-cluster"
+  },
+  {
+   "id": "c-physio-myelopathy",
+   "title": "Cervical Myelopathy - Physiopedia",
+   "url": "https://www.physio-pedia.com/Cervical_Myelopathy"
+  },
+  {
+   "id": "c-physio-tos",
+   "title": "Thoracic Outlet Syndrome (TOS) - Physiopedia",
+   "url": "https://www.physio-pedia.com/Thoracic_Outlet_Syndrome_%28TOS%29"
+  },
+  {
+   "id": "a-gbt12346-2021",
+   "title": "GB/T 12346-2021 经穴名称与定位 Nomenclature and location of meridian points",
+   "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+  },
+  {
+   "id": "a-who2008",
+   "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region (WHO 2008, reprinted 2009)",
+   "url": "https://medbox.org/dl/627a4de115110145a1723f64"
+  }
+ ],
+ "qa": {
+  "reviewedBy": "",
+  "reviewedOn": "",
+  "checks": {
+   "medicalSources": false,
+   "bilingual": false,
+   "originInsertionLabels": false,
+   "modelLinks": false,
+   "layoutDesktop": false,
+   "layoutMobile": false,
+   "fullAnswers": false
+  }
+ },
+ "nerveNotation": {
+  "cranial": {
+   "en": "CN denotes a cranial nerve, numbered with a Roman numeral: CN XI is the accessory nerve.",
+   "zh": "CN 表示脑神经，用罗马数字编号：CN XI 是副神经。"
+  },
+  "cervical": {
+   "en": "C denotes cervical spinal nerves, C1 to C8. C1–C7 leave above the vertebra of the same number and C8 leaves below the C7 vertebra.",
+   "zh": "C 表示颈部脊神经，从 C1 到 C8。C1–C7 从同序数椎骨上方穿出，C8 从 C7 椎骨下方穿出。"
+  },
+  "thoracic": {
+   "en": "T denotes thoracic levels; T1 joins the brachial plexus, and T1–T6 appear as muscle attachments.",
+   "zh": "T 表示胸部节段；T1 参与臂丛，T1–T6 在本章作为肌肉附着点出现。"
+  },
+  "lumbar": {
+   "en": "L denotes lumbar levels; none is used in this chapter.",
+   "zh": "L 表示腰部节段；本章没有用到。"
+  },
+  "sacral": {
+   "en": "S denotes sacral levels; none is used in this chapter.",
+   "zh": "S 表示骶部节段；本章没有用到。"
+  },
+  "spinalNerveVsVertebra": {
+   "en": "A spinal nerve level identifies a nerve, whereas a vertebral level identifies a bone. Specify which is being described.",
+   "zh": "脊神经节段表示神经，椎骨节段表示骨骼；描述时应明确区分。"
+  }
+ },
+ "acupoints": [
+  {
+   "id": "gb20",
+   "code": "GB20",
+   "name": {
+    "en": "Fengchi",
+    "zh": "风池"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. WHO 2008: In the anterior region of the neck, inferior to the occipital bone, in the depression between the origins of sternocleidomastoid and the trapezius muscles. Note (translation of GB/T 12346-2021): on both sides below the occipital bone, level with GV16, in the depression between the sternocleidomastoid and the trapezius.",
+    "zh": "足少阳胆经。在项部，枕骨之下，胸锁乳突肌上端与斜方肌上端之间的凹陷中。注：项部枕骨下两侧，横平风府（GV16），胸锁乳突肌与斜方肌两肌之间凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the gap between the upper ends of the sternocleidomastoid and the trapezius; the splenius capitis; the semispinalis capitis; and, deepest, the suboccipital muscles around the suboccipital triangle, which holds the vertebral artery and the suboccipital nerve. The greater occipital nerve and the occipital artery reach the scalp medial to the point, and the lesser occipital nerve passes lateral to it.",
+    "zh": "皮肤和皮下组织；胸锁乳突肌上端与斜方肌上端之间的间隙；头夹肌；头半棘肌；最深处是枕下三角周围的枕下肌，三角内有椎动脉和枕下神经。枕大神经和枕动脉在本穴内侧到达头皮，枕小神经在本穴外侧经过。"
+   },
+   "target": {
+    "en": "The point lies over the splenius capitis and semispinalis capitis and, deep to them, over the upper lateral corner of the suboccipital region. No source used here assigns a named trigger point to GB20 itself.",
+    "zh": "本穴位于头夹肌和头半棘肌表面，其深面对应枕下区的外上角。本章所用资料没有把某个具体触发点对应到风池本身。"
+   },
+   "howToFind": {
+    "en": "Find the mastoid process behind the ear and the midline hollow under the occiput (GV16). Slide a finger along the lower edge of the occipital bone between them. It drops into a hollow between two muscle edges: the sternocleidomastoid laterally and the trapezius medially. Turning the head against resistance makes the edge of the sternocleidomastoid stand out.",
+    "zh": "先找到耳后的乳突和枕骨下正中的凹陷（风府）。手指沿两者之间的枕骨下缘滑动，会落入两条肌缘之间的凹陷：外侧是胸锁乳突肌，内侧是斜方肌。抗阻转头时胸锁乳突肌的边缘会更明显。"
+   },
+   "safety": {
+    "en": "Deep to the point lie the vertebral artery on the posterior arch of the atlas and, further in, the vertebral canal at the foramen magnum. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "本穴深面有位于寰椎后弓上的椎动脉，更深处是枕骨大孔处的椎管。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "m-kenhub-splenius-capitis",
+    "m-tma-suboccipital",
+    "n-radiopaedia-gon",
+    "v-radiopaedia-vertebral-artery"
+   ]
+  },
+  {
+   "id": "gv16",
+   "code": "GV16",
+   "name": {
+    "en": "Fengfu",
+    "zh": "风府"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the back of the neck, directly below the external occipital protuberance, in the depression between the trapezius muscles of the two sides. Note: with the person seated and the head tilted slightly back so that the trapezius relaxes, push a finger upward from the middle of the posterior hairline until it stops at the occipital bone.",
+    "zh": "督脉。在颈后部，枕外隆凸直下，两侧斜方肌之间凹陷中。注：正坐，头稍仰，使项部斜方肌松弛，从项后发际正中上推至枕骨而止即是本穴。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the nuchal ligament in the midline between the two trapezius and semispinalis capitis muscles; the rectus capitis posterior minor on each side; the posterior atlanto-occipital membrane; and, deep to the membrane, the dura and the junction of the brainstem and spinal cord.",
+    "zh": "皮肤和皮下组织；中线上的项韧带，两旁是斜方肌和头半棘肌；两侧的头后小直肌；寰枕后膜；膜的深面是硬脑膜以及脑干与脊髓的交界处。"
+   },
+   "target": {
+    "en": "The point lies in the midline gap between the occipital bone and the posterior arch of the atlas. No muscle belly lies in the midline; the rectus capitis posterior minor lies just beside it.",
+    "zh": "本穴位于枕骨与寰椎后弓之间的中线间隙。中线上没有肌腹，头后小直肌紧邻其两旁。"
+   },
+   "howToFind": {
+    "en": "Follow the note in the standard: slide a finger up the midline from the hairline until the occipital bone stops it. The external occipital protuberance is the bump directly above.",
+    "zh": "按标准的注来取：手指从发际沿中线向上推，被枕骨挡住处即是。枕外隆凸是其正上方的隆起。"
+   },
+   "safety": {
+    "en": "Only the posterior atlanto-occipital membrane and the dura separate this gap from the lower brainstem and upper spinal cord. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "这个间隙与延髓下部和脊髓上端之间只隔着寰枕后膜和硬脑膜。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "j-kenhub-craniovertebral",
+    "m-tma-suboccipital",
+    "m-kenhub-rcp-minor",
+    "b-tma-cervical-spine"
+   ]
+  },
+  {
+   "id": "gv15",
+   "code": "GV15",
+   "name": {
+    "en": "Yamen",
+    "zh": "哑门"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the back of the neck, in the depression above the spinous process of the second cervical vertebra, on the posterior midline. Notes: locate GV16 first, then take this point 0.5 cun below it; it is 0.5 cun directly above the middle of the posterior hairline.",
+    "zh": "督脉。在颈后部，第2颈椎棘突上际凹陷中，后正中线上。注1：先定风府（GV16），再于风府（GV16）下0.5寸取本穴。注2：后发际正中直上0.5寸。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the nuchal ligament; the interval between the posterior arch of the atlas and the spinous process and laminae of the axis; and, deep to it, the vertebral canal with the upper spinal cord. The rectus capitis posterior major and the obliquus capitis inferior arise from the spinous process just below.",
+    "zh": "皮肤和皮下组织；项韧带；寰椎后弓与枢椎棘突、椎弓板之间的间隙；其深面是椎管和脊髓上端。头后大直肌和头下斜肌起自正下方的枢椎棘突。"
+   },
+   "target": {
+    "en": "The point lies in the midline between the atlas and the axis, level with the median atlanto-axial joint. No muscle belly lies in the midline.",
+    "zh": "本穴位于寰椎与枢椎之间的中线上，平对寰枢正中关节。中线上没有肌腹。"
+   },
+   "howToFind": {
+    "en": "Feel downward in the midline from the occiput. The atlas has no spinous process, so the first bony point met is the large spinous process of the axis. The point is in the hollow just above it.",
+    "zh": "从枕骨沿中线向下摸。寰椎没有棘突，所以最先摸到的骨点是粗大的枢椎棘突，本穴就在它上方的凹陷中。"
+   },
+   "safety": {
+    "en": "The vertebral canal and the upper spinal cord lie directly deep to the interval between the atlas and the axis. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "寰椎与枢椎之间的间隙深面就是椎管和脊髓上端。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "b-radiopaedia-atlas",
+    "b-radiopaedia-axis",
+    "m-tma-suboccipital",
+    "b-tma-cervical-spine"
+   ]
+  },
+  {
+   "id": "bl10",
+   "code": "BL10",
+   "name": {
+    "en": "Tianzhu",
+    "zh": "天柱"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. Translation of GB/T 12346-2021: on the back of the neck, level with the upper border of the spinous process of the second cervical vertebra, in the depression at the lateral border of the trapezius.",
+    "zh": "足太阳膀胱经。在颈后部，横平第2颈椎棘突上际，斜方肌外缘凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the lateral edge of the upper trapezius; the splenius capitis; the semispinalis capitis, which the greater occipital nerve pierces a little higher; and, deep to it, the obliquus capitis inferior passing from the spinous process of the axis to the transverse process of the atlas.",
+    "zh": "皮肤和皮下组织；斜方肌上部的外缘；头夹肌；头半棘肌（枕大神经在稍高处穿过它）；其深面是从枢椎棘突走向寰椎横突的头下斜肌。"
+   },
+   "target": {
+    "en": "The point lies over the semispinalis capitis, the thick column beside the midline, at the level of the obliquus capitis inferior. No source used here assigns a named trigger point to BL10 itself.",
+    "zh": "本穴位于中线旁粗厚的头半棘肌表面，平对头下斜肌。本章所用资料没有把某个具体触发点对应到天柱本身。"
+   },
+   "howToFind": {
+    "en": "Find GV15 above the spinous process of the axis. Move sideways across the firm column of muscle beside the midline to its outer edge, where the finger sinks into a hollow.",
+    "zh": "先在枢椎棘突上方找到哑门，再向外越过中线旁那条结实的肌柱，到它的外缘，手指陷入凹陷处即是。"
+   },
+   "safety": {
+    "en": "The greater occipital nerve and the occipital artery cross this region, and the vertebral artery lies deep between the axis and the atlas. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "枕大神经和枕动脉经过这一区域，深面在枢椎与寰椎之间有椎动脉。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-elsevier-semispinalis-capitis",
+    "n-radiopaedia-gon",
+    "m-tma-suboccipital",
+    "v-radiopaedia-vertebral-artery"
+   ]
+  },
+  {
+   "id": "gb12",
+   "code": "GB12",
+   "name": {
+    "en": "Wangu",
+    "zh": "完骨"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. WHO 2008: In the anterior region of the neck, in the depression posteroinferior to the mastoid process.",
+    "zh": "足少阳胆经。在颈部，耳后乳突的后下方凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue with the lesser occipital and great auricular nerves; the upper end of the sternocleidomastoid at its insertion; the splenius capitis at its insertion on the mastoid process.",
+    "zh": "皮肤和皮下组织，内有枕小神经和耳大神经；胸锁乳突肌上端的止点；头夹肌在乳突上的止点。"
+   },
+   "target": {
+    "en": "The point marks the shared insertion of the sternocleidomastoid and the splenius capitis on the mastoid process. No source used here assigns a named trigger point to GB12 itself.",
+    "zh": "本穴标示胸锁乳突肌和头夹肌在乳突上的共同止点。本章所用资料没有把某个具体触发点对应到完骨本身。"
+   },
+   "howToFind": {
+    "en": "Feel the mastoid process behind the ear lobe and trace its tip. The point is in the hollow just behind and below the tip.",
+    "zh": "摸到耳垂后方的乳突，找到它的尖端。本穴在乳突尖后下方的凹陷中。"
+   },
+   "safety": {
+    "en": "The lesser occipital and great auricular nerves run in the superficial tissue here. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "枕小神经和耳大神经在这里的浅层组织中走行。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "m-kenhub-scm",
+    "m-kenhub-splenius-capitis",
+    "n-tma-cervical-plexus"
+   ]
+  },
+  {
+   "id": "gv14",
+   "code": "GV14",
+   "name": {
+    "en": "Dazhui",
+    "zh": "大椎"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the back of the neck, in the depression below the spinous process of the seventh cervical vertebra, on the posterior midline.",
+    "zh": "督脉。在颈后部，第7颈椎棘突下凹陷中，后正中线上。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the lower end of the nuchal ligament where it continues as the supraspinous ligament; the interspinous ligament between C7 and T1; the ligamentum flavum; and the vertebral canal.",
+    "zh": "皮肤和皮下组织；项韧带下端，在此延续为棘上韧带；C7 与 T1 之间的棘间韧带；黄韧带；椎管。"
+   },
+   "target": {
+    "en": "The point lies in the midline between the spinous processes of C7 and T1. The splenius capitis arises from the nuchal ligament and the spinous processes on each side of it.",
+    "zh": "本穴位于 C7 与 T1 棘突之间的中线上。头夹肌起自其两旁的项韧带和棘突。"
+   },
+   "howToFind": {
+    "en": "Bend the head forward. The most prominent bump at the base of the neck is the spinous process of C7, the vertebra prominens. The point is in the hollow just below it.",
+    "zh": "低头。颈根部最突出的隆起是 C7 棘突，即隆椎。本穴在它下方的凹陷中。"
+   },
+   "safety": {
+    "en": "The vertebral canal lies deep to the ligaments between the two spinous processes. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "两个棘突之间的韧带深面就是椎管。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "b-tma-cervical-spine",
+    "b-kenhub-cervical-spine",
+    "b-physio-cervical-anatomy",
+    "m-kenhub-splenius-capitis"
+   ]
+  },
+  {
+   "id": "li18",
+   "code": "LI18",
+   "name": {
+    "en": "Futu",
+    "zh": "扶突"
+   },
+   "location": {
+    "en": "Large Intestine Meridian of Hand-Yangming. Translation of GB/T 12346-2021: on the front of the neck, level with the upper border of the thyroid cartilage (about the level of the laryngeal prominence), midway between the anterior and posterior borders of the sternocleidomastoid.",
+    "zh": "手阳明大肠经。在颈前部，横平甲状软骨上缘（约相当于喉结处），胸锁乳突肌前、后缘中间。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue with the platysma and the transverse cervical nerve; the belly of the sternocleidomastoid; and, deep to it, the carotid sheath with the internal jugular vein lateral to the common carotid artery and the vagus nerve, and the cervical plexus on the scalene muscles.",
+    "zh": "皮肤和皮下组织，内有颈阔肌和颈横神经；胸锁乳突肌肌腹；其深面是颈动脉鞘（颈内静脉在颈总动脉外侧，还有迷走神经），以及位于斜角肌表面的颈丛。"
+   },
+   "target": {
+    "en": "The point lies on the belly of the sternocleidomastoid. No source used here assigns a named trigger point to LI18 itself.",
+    "zh": "本穴位于胸锁乳突肌肌腹上。本章所用资料没有把某个具体触发点对应到扶突本身。"
+   },
+   "howToFind": {
+    "en": "Find the upper border of the thyroid cartilage. Ask the person to turn the head to the opposite side against light resistance so that the sternocleidomastoid stands out, and take the middle of the muscle at that level. ST9 is at its anterior border and SI16 at its posterior border on the same level.",
+    "zh": "先找到甲状软骨上缘。让对方轻微抗阻把头转向对侧，使胸锁乳突肌隆起，在同一水平取肌的中央。同一水平上，胸锁乳突肌前缘是人迎（ST9），后缘是天窗（SI16）。"
+   },
+   "safety": {
+    "en": "The carotid sheath, with the common carotid artery, the internal jugular vein and the vagus nerve, lies directly deep to the muscle. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "胸锁乳突肌深面紧邻颈动脉鞘，内有颈总动脉、颈内静脉和迷走神经。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-scm",
+    "m-tma-scm",
+    "m-radiopaedia-scm",
+    "n-tma-cervical-plexus"
+   ]
+  },
+  {
+   "id": "st9",
+   "code": "ST9",
+   "name": {
+    "en": "Renying",
+    "zh": "人迎"
+   },
+   "location": {
+    "en": "Stomach Meridian of Foot-Yangming. Translation of GB/T 12346-2021: on the front of the neck, level with the upper border of the thyroid cartilage (about the level of the laryngeal prominence), at the anterior border of the sternocleidomastoid, where the pulse of the common carotid artery is felt.",
+    "zh": "足阳明胃经。在颈前部，横平甲状软骨上缘（约相当于喉结处），胸锁乳突肌前缘，颈总动脉搏动处。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue with the platysma and the transverse cervical nerve; the anterior border of the sternocleidomastoid; and the carotid sheath with the common carotid artery, the internal jugular vein lateral to it and the vagus nerve.",
+    "zh": "皮肤和皮下组织，内有颈阔肌和颈横神经；胸锁乳突肌前缘；颈动脉鞘，内有颈总动脉、其外侧的颈内静脉和迷走神经。"
+   },
+   "target": {
+    "en": "The point marks the carotid pulse at the anterior border of the sternocleidomastoid; the target is a landmark, not a muscle.",
+    "zh": "本穴标示胸锁乳突肌前缘的颈动脉搏动处；它对应的是体表标志，不是某块肌。"
+   },
+   "howToFind": {
+    "en": "Find the upper border of the thyroid cartilage and move sideways to the anterior border of the sternocleidomastoid. The pulse of the common carotid artery is felt under the finger. Feel one side at a time.",
+    "zh": "先找到甲状软骨上缘，再向外移到胸锁乳突肌前缘，指下可以摸到颈总动脉的搏动。一次只摸一侧。"
+   },
+   "safety": {
+    "en": "The common carotid artery lies directly under the point, with the internal jugular vein and the vagus nerve beside it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "颈总动脉就在本穴下方，旁边是颈内静脉和迷走神经。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-scm",
+    "m-tma-scm",
+    "m-radiopaedia-scm"
+   ]
+  }
+ ],
+ "page": {
+  "eyebrow": {
+   "en": "DPT study library · Neck and cervical spine chapter",
+   "zh": "DPT 学习知识库 · 颈部与颈椎章节"
+  },
+  "subtitle": {
+   "en": "Seven vertebrae, the muscles around them and the nerves that leave between them",
+   "zh": "七块颈椎、周围的肌肉和从中穿出的神经"
+  },
+  "lead": {
+   "en": "Location → innervation → movement → clinic → review",
+   "zh": "位置 → 支配 → 动作 → 临床 → 复习"
+  },
+  "sidebarNote": {
+   "en": "Fourteen muscles, the cervical vertebrae and their joints, the cervical plexus and the occipital nerves, neck movement, five clinical problems and eight acupoints.",
+   "zh": "14 块肌肉、颈椎及其关节、颈丛和枕神经、颈部运动、五类临床问题和 8 个穴位。"
+  },
+  "footer": {
+   "en": "Figures are drawn on bones and muscles projected from the Z-Anatomy 3D model (CC BY-SA 4.0).",
+   "zh": "配图画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的骨骼和肌肉上。"
+  }
+ },
+ "modelLinks": [
+  {
+   "en": "rectus capitis anterior",
+   "term": "rectus-anterior-capitis"
+  },
+  {
+   "en": "rectus capitis lateralis",
+   "term": "rectus-lateralis-capitis"
+  }
+ ]
+}

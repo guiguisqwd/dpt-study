@@ -1,0 +1,453 @@
+{
+  "chapter": "tmj",
+  "built": "2026-11-29",
+  "config": "library/tmj/3d/atlas-addon.json",
+  "source": {
+    "repository": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "commit": "bb293be456f6d2245191f37752d14ec76894740d",
+    "zipSha256": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736",
+    "blendSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+    "license": "CC BY-SA 4.0 (Z-Anatomy; derived from BodyParts3D, CC BY-SA 2.1 JP)"
+  },
+  "exporter": {
+    "upstream": "https://github.com/vixotic/Vanatome/blob/8185b3fa46a1dbefdd907390918c57954fd9b816/tools/anatomy/blender/export_batch.py",
+    "sha256": "bee6407e659a3da8b1abe66ef14914295f729d891533201f2eee2fb96ca09783",
+    "license": "MIT (Vanatome contributors); vendored unchanged"
+  },
+  "blenderVersion": "5.2.0 LTS",
+  "glbSha256": "b0369299963243da824d10637d2e8a84e1db570f26733d4839b49967686ef8b4",
+  "glbBytes": 2140124,
+  "objectCount": 33,
+  "meshes": {
+    "epicranial-aponeurosis-epicranial-aponeurosis-left": {
+      "source": "Epicranial aponeurosis.l",
+      "minMetres": [
+        0.0,
+        1.5986,
+        -0.1052
+      ],
+      "maxMetres": [
+        0.0669,
+        1.7076,
+        0.0833
+      ]
+    },
+    "epicranial-aponeurosis-epicranial-aponeurosis-right": {
+      "source": "Epicranial aponeurosis.r",
+      "minMetres": [
+        -0.0669,
+        1.5986,
+        -0.1052
+      ],
+      "maxMetres": [
+        -0.0,
+        1.7076,
+        0.0833
+      ]
+    },
+    "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-left": {
+      "source": "Inferior head of lateral pterygoid muscle.l",
+      "minMetres": [
+        0.0254,
+        1.5551,
+        0.0078
+      ],
+      "maxMetres": [
+        0.0431,
+        1.5776,
+        0.0306
+      ]
+    },
+    "lateral-pterygoid-muscles-inferior-head-of-lateral-pterygoid-muscle-right": {
+      "source": "Inferior head of lateral pterygoid muscle.r",
+      "minMetres": [
+        -0.0431,
+        1.5551,
+        0.0078
+      ],
+      "maxMetres": [
+        -0.0254,
+        1.5776,
+        0.0306
+      ]
+    },
+    "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-left": {
+      "source": "Superior head of lateral pterygoid muscle.l",
+      "minMetres": [
+        0.0217,
+        1.5693,
+        0.0101
+      ],
+      "maxMetres": [
+        0.043,
+        1.5841,
+        0.0324
+      ]
+    },
+    "lateral-pterygoid-muscles-superior-head-of-lateral-pterygoid-muscle-right": {
+      "source": "Superior head of lateral pterygoid muscle.r",
+      "minMetres": [
+        -0.043,
+        1.5693,
+        0.0101
+      ],
+      "maxMetres": [
+        -0.0217,
+        1.5841,
+        0.0324
+      ]
+    },
+    "masseter-muscles-deep-part-of-masseter-left": {
+      "source": "Deep part of masseter.l",
+      "minMetres": [
+        0.0348,
+        1.5134,
+        0.0095
+      ],
+      "maxMetres": [
+        0.0618,
+        1.5789,
+        0.0441
+      ]
+    },
+    "masseter-muscles-deep-part-of-masseter-right": {
+      "source": "Deep part of masseter.r",
+      "minMetres": [
+        -0.0618,
+        1.5134,
+        0.0095
+      ],
+      "maxMetres": [
+        -0.0348,
+        1.5789,
+        0.0441
+      ]
+    },
+    "masseter-muscles-superficial-part-of-masseter-left": {
+      "source": "Superficial part of masseter.l",
+      "minMetres": [
+        0.0361,
+        1.5122,
+        0.0172
+      ],
+      "maxMetres": [
+        0.0627,
+        1.5743,
+        0.0567
+      ]
+    },
+    "masseter-muscles-superficial-part-of-masseter-right": {
+      "source": "Superficial part of masseter.r",
+      "minMetres": [
+        -0.0627,
+        1.5122,
+        0.0172
+      ],
+      "maxMetres": [
+        -0.0361,
+        1.5743,
+        0.0567
+      ]
+    },
+    "medial-pterygoid-muscles-medial-pterygoid-muscle-left": {
+      "source": "Medial pterygoid muscle.l",
+      "minMetres": [
+        0.0145,
+        1.5269,
+        0.0113
+      ],
+      "maxMetres": [
+        0.037,
+        1.5761,
+        0.0419
+      ]
+    },
+    "medial-pterygoid-muscles-medial-pterygoid-muscle-right": {
+      "source": "Medial pterygoid muscle.r",
+      "minMetres": [
+        -0.037,
+        1.5269,
+        0.0113
+      ],
+      "maxMetres": [
+        -0.0145,
+        1.5761,
+        0.0419
+      ]
+    },
+    "occipitofrontalis-muscles-frontalis-muscle-left": {
+      "source": "Frontalis muscle.l",
+      "minMetres": [
+        0.0,
+        1.6043,
+        0.0426
+      ],
+      "maxMetres": [
+        0.0585,
+        1.6743,
+        0.0895
+      ]
+    },
+    "occipitofrontalis-muscles-frontalis-muscle-right": {
+      "source": "Frontalis muscle.r",
+      "minMetres": [
+        -0.0585,
+        1.6043,
+        0.0426
+      ],
+      "maxMetres": [
+        -0.0,
+        1.6743,
+        0.0895
+      ]
+    },
+    "occipitofrontalis-muscles-occipitalis-muscle-left": {
+      "source": "Occipitalis muscle.l",
+      "minMetres": [
+        0.0149,
+        1.585,
+        -0.1047
+      ],
+      "maxMetres": [
+        0.0614,
+        1.6182,
+        -0.0581
+      ]
+    },
+    "occipitofrontalis-muscles-occipitalis-muscle-right": {
+      "source": "Occipitalis muscle.r",
+      "minMetres": [
+        -0.0614,
+        1.585,
+        -0.1047
+      ],
+      "maxMetres": [
+        -0.0149,
+        1.6182,
+        -0.0581
+      ]
+    },
+    "temporalis-muscles-temporalis-muscle-left": {
+      "source": "Temporalis muscle.l",
+      "minMetres": [
+        0.0378,
+        1.546,
+        -0.0505
+      ],
+      "maxMetres": [
+        0.0768,
+        1.662,
+        0.0634
+      ]
+    },
+    "temporalis-muscles-temporalis-muscle-right": {
+      "source": "Temporalis muscle.r",
+      "minMetres": [
+        -0.0768,
+        1.546,
+        -0.0505
+      ],
+      "maxMetres": [
+        -0.0378,
+        1.662,
+        0.0634
+      ]
+    },
+    "tmj-frontal-bone": {
+      "source": "Frontal bone",
+      "minMetres": [
+        -0.0612,
+        1.5926,
+        0.018
+      ],
+      "maxMetres": [
+        0.0612,
+        1.6992,
+        0.0871
+      ]
+    },
+    "tmj-hyoid-bone": {
+      "source": "Hyoid bone",
+      "minMetres": [
+        -0.0227,
+        1.4915,
+        0.003
+      ],
+      "maxMetres": [
+        0.0227,
+        1.511,
+        0.039
+      ]
+    },
+    "tmj-mandible": {
+      "source": "Mandible",
+      "minMetres": [
+        -0.0517,
+        1.4963,
+        0.0018
+      ],
+      "maxMetres": [
+        0.0517,
+        1.5786,
+        0.0837
+      ]
+    },
+    "tmj-maxillae-maxilla-left": {
+      "source": "Maxilla.l",
+      "minMetres": [
+        -0.0002,
+        1.5374,
+        0.0401
+      ],
+      "maxMetres": [
+        0.046,
+        1.6052,
+        0.0939
+      ]
+    },
+    "tmj-maxillae-maxilla-right": {
+      "source": "Maxilla.r",
+      "minMetres": [
+        -0.046,
+        1.5374,
+        0.0401
+      ],
+      "maxMetres": [
+        0.0002,
+        1.6052,
+        0.0939
+      ]
+    },
+    "tmj-nasal-bones-nasal-bone-left": {
+      "source": "Nasal bone.l",
+      "minMetres": [
+        0.0,
+        1.5737,
+        0.0793
+      ],
+      "maxMetres": [
+        0.0084,
+        1.6051,
+        0.1003
+      ]
+    },
+    "tmj-nasal-bones-nasal-bone-right": {
+      "source": "Nasal bone.r",
+      "minMetres": [
+        -0.0084,
+        1.5737,
+        0.0793
+      ],
+      "maxMetres": [
+        -0.0,
+        1.6051,
+        0.1003
+      ]
+    },
+    "tmj-occipital-bone": {
+      "source": "Occipital bone",
+      "minMetres": [
+        -0.0597,
+        1.5507,
+        -0.1034
+      ],
+      "maxMetres": [
+        0.0597,
+        1.6552,
+        0.0125
+      ]
+    },
+    "tmj-parietal-bones-parietal-bone-left": {
+      "source": "Parietal bone.l",
+      "minMetres": [
+        -0.0074,
+        1.5897,
+        -0.1006
+      ],
+      "maxMetres": [
+        0.0743,
+        1.7054,
+        0.0427
+      ]
+    },
+    "tmj-parietal-bones-parietal-bone-right": {
+      "source": "Parietal bone.r",
+      "minMetres": [
+        -0.0744,
+        1.5898,
+        -0.1003
+      ],
+      "maxMetres": [
+        0.0056,
+        1.7055,
+        0.0391
+      ]
+    },
+    "tmj-sphenoid-bone": {
+      "source": "Sphenoid bone",
+      "minMetres": [
+        -0.0544,
+        1.5503,
+        0.0023
+      ],
+      "maxMetres": [
+        0.0544,
+        1.6202,
+        0.0554
+      ]
+    },
+    "tmj-temporal-bones-temporal-bone-left": {
+      "source": "Temporal bone.l",
+      "minMetres": [
+        0.0096,
+        1.5487,
+        -0.0516
+      ],
+      "maxMetres": [
+        0.0724,
+        1.6231,
+        0.0448
+      ]
+    },
+    "tmj-temporal-bones-temporal-bone-right": {
+      "source": "Temporal bone.r",
+      "minMetres": [
+        -0.0724,
+        1.5487,
+        -0.0516
+      ],
+      "maxMetres": [
+        -0.0096,
+        1.6231,
+        0.0448
+      ]
+    },
+    "tmj-zygomatic-bones-zygomatic-bone-left": {
+      "source": "Zygomatic bone.l",
+      "minMetres": [
+        0.0316,
+        1.5537,
+        0.0327
+      ],
+      "maxMetres": [
+        0.0623,
+        1.6085,
+        0.0717
+      ]
+    },
+    "tmj-zygomatic-bones-zygomatic-bone-right": {
+      "source": "Zygomatic bone.r",
+      "minMetres": [
+        -0.0623,
+        1.5537,
+        0.0327
+      ],
+      "maxMetres": [
+        -0.0316,
+        1.6085,
+        0.0717
+      ]
+    }
+  },
+  "mappingNotes": []
+}
