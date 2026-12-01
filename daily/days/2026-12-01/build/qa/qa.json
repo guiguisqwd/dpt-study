@@ -1,0 +1,27 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-01/build/2026-12-01-第8周-腰椎神经根病与腰骶骨性标志.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-radiculopathy-pathway",
+    "consolidate-bony-landmarks"
+  ],
+  "figures": 4,
+  "say_buttons": 51,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/chapter-new-radiculopathy-pathway.png",
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/chapter-consolidate-bony-landmarks.png",
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-01/build/qa/figure-04.png"
+  ],
+  "flashcards": 0
+}

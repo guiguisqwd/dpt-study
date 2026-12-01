@@ -2,6 +2,45 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-01",
+   "day": null,
+   "week": 8,
+   "chapter": "lumbar",
+   "kind": "supplement",
+   "out": "2026-12-01-第8周-腰椎神经根病与腰骶骨性标志",
+   "title": {
+    "zh": "腰椎神经根病：从检查到治疗 · 腰椎与骨盆的骨性标志",
+    "en": "Lumbar radiculopathy, from assessment to treatment · bony landmarks of the lumbar spine and pelvis"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "病理学/腰椎/腰椎神经根病",
+     "检查评估/腰椎/腰椎神经根病",
+     "检查评估/鉴别诊断与红旗征",
+     "康复干预/腰椎/运动疗法与宣教",
+     "循证方法学/诊断准确性",
+     "中医针灸对照/针刺与干针证据",
+     "解剖学/背部/腰椎/骨性标志",
+     "解剖学/骨盆/骶骨与髂骨标志"
+    ],
+    "horizontal": [
+     "结构→病理→干预链",
+     "特殊检查",
+     "敏感度与特异度",
+     "神经卡压",
+     "学术争议",
+     "来源不一致",
+     "看图标注",
+     "记忆法"
+    ]
+   },
+   "figures": 4,
+   "path": "daily/2026-12-01/index.html",
+   "md": "daily/2026-12-01/2026-12-01-第8周-腰椎神经根病与腰骶骨性标志.md"
+  },
+  {
    "date": "2026-11-30",
    "day": null,
    "week": 8,

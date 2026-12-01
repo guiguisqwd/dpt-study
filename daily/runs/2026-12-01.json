@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-01",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-01T02:09:00+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 8,
+      "chapter": "lumbar",
+      "entries": [
+       [
+        "N-2",
+        [
+         "Lumbar radiculopathy 腰椎神经根病：检测到治疗"
+        ],
+        [
+         "F-2",
+         "F-1"
+        ]
+       ],
+       [
+        "O-2",
+        [
+         "Lumbar vertebra 腰椎骨性标志",
+         "Sacrum and pelvis 骶骨与骨盆标志"
+        ],
+        [
+         "F-6",
+         "F-9"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-01T02:59:59+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-01/content.json",
+      "figures": "daily/days/2026-12-01/figures.py",
+      "fingerprint": "9f989fe9e7276bfa"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-01T04:32:24+00:00",
+     "evidence": {
+      "svgs": [
+       "01-椎间盘突出与受压神经根-章节图.svg",
+       "02-神经根感觉点与反射-章节图.svg",
+       "03-典型腰椎-看图标注.svg",
+       "04-骶骨与骨盆-看图标注.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-01T04:32:24+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-01T04:32:24+00:00",
+     "evidence": {
+      "date": "2026-12-01",
+      "out": "2026-12-01-第8周-腰椎神经根病与腰骶骨性标志",
+      "chapters": 2,
+      "figure_occurrences": 4,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04"
+      ],
+      "model_links": [],
+      "html_bytes": 351606
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-01T04:32:33+00:00",
+     "evidence": {
+      "figures": 4,
+      "say_buttons": 51,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 29
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-01T04:33:30+00:00",
+     "evidence": {
+      "viewed": 29,
+      "notes": "Read all 29 screenshots after the final content build. Top page and mobile-top: title, study plan (40/15/10 min), today line (5 + 12 questions, 17 words) and chapter list readable, English first. Chapter 01 (16 shots; the 16th is the empty page end): goals, 17 terms with IPA, both reused chapter figures (11 and 15) with captions matching the drawings, six-step flow with citations, steps 1-3 detail, the 10-row referral table (4 columns, English then Chinese in every cell, nothing cut off), red-fl",
+      "fixed": [
+       "Figure 04 cut off the coccyx: canvas height raised from 940 to 1060 in figures.py",
+       "Study plan times did not add up to the chapter estimates: rewrote study_plan (40/15/10 min) and today_line",
+       "Pitfall box in chapter 01 showed the label twice ('易混点：易混点'): removed the duplicate from the text",
+       "Six independent fact-check rounds against the opened sources; all errors and minor wording issues they found were fixed before this review"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-01T04:33:30+00:00",
+     "evidence": {
+      "entries": 12,
+      "learned_acupoints": 20,
+      "learned_muscles": 17,
+      "page": "site/public/daily/2026-12-01/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-01T04:33:30+00:00",
+     "evidence": {
+      "cards": 45,
+      "acupoints": 32,
+      "muscles": 13,
+      "due_on_2026-12-01": 8
+     }
+    }
+   },
+   "started": "2026-12-01T02:08:59+00:00",
+   "fingerprint": "c1c818934af848d9"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-01T02:09:00+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T02:09:00+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T02:59:59+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T02:59:59+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T02:59:59+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T02:59:59+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:00:15+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:00:15+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T03:06:04+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:06:04+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:06:04+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:06:12+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:06:12+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T03:23:24+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:23:24+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:23:24+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:23:33+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:23:33+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T03:36:44+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:36:44+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:36:44+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:36:53+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:36:53+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T03:53:04+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:53:04+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:53:04+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:53:12+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T03:53:12+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T04:06:13+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:06:13+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:06:13+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:06:22+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:06:22+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T04:32:24+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:32:24+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:32:24+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:32:33+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:32:33+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-01T04:33:30+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:33:30+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-01T04:33:30+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 8,
+ "chapter": "lumbar",
+ "out": "2026-12-01-第8周-腰椎神经根病与腰骶骨性标志"
+}

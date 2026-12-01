@@ -1,0 +1,43 @@
+{
+ "reviewer": "claude",
+ "verdict": "pass",
+ "viewed": [
+  "top.png",
+  "chapter-new-radiculopathy-pathway-1.png",
+  "chapter-new-radiculopathy-pathway-2.png",
+  "chapter-new-radiculopathy-pathway-3.png",
+  "chapter-new-radiculopathy-pathway-4.png",
+  "chapter-new-radiculopathy-pathway-5.png",
+  "chapter-new-radiculopathy-pathway-6.png",
+  "chapter-new-radiculopathy-pathway-7.png",
+  "chapter-new-radiculopathy-pathway-8.png",
+  "chapter-new-radiculopathy-pathway-9.png",
+  "chapter-new-radiculopathy-pathway-10.png",
+  "chapter-new-radiculopathy-pathway-11.png",
+  "chapter-new-radiculopathy-pathway-12.png",
+  "chapter-new-radiculopathy-pathway-13.png",
+  "chapter-new-radiculopathy-pathway-14.png",
+  "chapter-new-radiculopathy-pathway-15.png",
+  "chapter-new-radiculopathy-pathway-16.png",
+  "chapter-consolidate-bony-landmarks-1.png",
+  "chapter-consolidate-bony-landmarks-2.png",
+  "chapter-consolidate-bony-landmarks-3.png",
+  "chapter-consolidate-bony-landmarks-4.png",
+  "chapter-consolidate-bony-landmarks-5.png",
+  "chapter-consolidate-bony-landmarks-6.png",
+  "chapter-consolidate-bony-landmarks-7.png",
+  "mobile-top.png",
+  "figure-01.png",
+  "figure-02.png",
+  "figure-03.png",
+  "figure-04.png"
+ ],
+ "notes": "Read all 29 screenshots after the final content build. Top page and mobile-top: title, study plan (40/15/10 min), today line (5 + 12 questions, 17 words) and chapter list readable, English first. Chapter 01 (16 shots; the 16th is the empty page end): goals, 17 terms with IPA, both reused chapter figures (11 and 15) with captions matching the drawings, six-step flow with citations, steps 1-3 detail, the 10-row referral table (4 columns, English then Chinese in every cell, nothing cut off), red-flag paragraph, treatment and course paragraphs, pitfall box (single label), 5 self-test items, 45 sources, take-home. Chapter 02 (7 shots): figure 03 letters A-L and figure 04 letters M-Q plus dashed line 1 point at the right structures (K at the L4 inferior articular process as the caption says), 12 quiz items, 17 spelling rows, key table A-Q matching the letters, palpation paragraph, pitfall, take-home. Figures 01-04 standalone: labels readable, leaders on target, nothing clipped; figure 04 now shows the coccyx in full.",
+ "fixed": [
+  "Figure 04 cut off the coccyx: canvas height raised from 940 to 1060 in figures.py",
+  "Study plan times did not add up to the chapter estimates: rewrote study_plan (40/15/10 min) and today_line",
+  "Pitfall box in chapter 01 showed the label twice ('易混点：易混点'): removed the duplicate from the text",
+  "Six independent fact-check rounds against the opened sources; all errors and minor wording issues they found were fixed before this review"
+ ],
+ "page_sha": "812fa349767916fa"
+}
