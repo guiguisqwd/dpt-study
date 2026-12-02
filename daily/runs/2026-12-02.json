@@ -124,10 +124,25 @@
       "muscles": 13,
       "due_on_2026-12-02": 0
      }
+    },
+    "publish": {
+     "status": "done",
+     "at": "2026-12-02T04:21:26+00:00",
+     "evidence": {
+      "commit": "d6b79301e380ff6e55a38275f02ff0bc25345e8e",
+      "pushed_to": "origin/main",
+      "site": "https://guiguisqwd.github.io/dpt-study/daily/2026-12-02/index.html"
+     }
     }
    },
    "started": "2026-12-02T02:07:42+00:00",
-   "fingerprint": "b27f30ca88c0b65f"
+   "fingerprint": "b27f30ca88c0b65f",
+   "finished": "2026-12-02T04:21:26+00:00",
+   "verified": {
+    "at": "2026-12-02T04:21:26+00:00",
+    "ok": true,
+    "missing": []
+   }
   }
  },
  "history": [
@@ -405,6 +420,12 @@
    "at": "2026-12-02T04:21:23+00:00",
    "phase": "evening",
    "step": "cards",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-02T04:21:26+00:00",
+   "phase": "evening",
+   "step": "publish",
    "status": "done"
   }
  ],
