@@ -1,0 +1,28 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-02/build/2026-12-02-第8周-L5神经根病案例与腰神经后支.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-case-l5",
+    "consolidate-lumbar-nerves"
+  ],
+  "figures": 5,
+  "say_buttons": 93,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/chapter-new-case-l5.png",
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/chapter-consolidate-lumbar-nerves.png",
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-02/build/qa/figure-05.png"
+  ],
+  "flashcards": 0
+}

@@ -2,6 +2,46 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-02",
+   "day": null,
+   "week": 8,
+   "chapter": "lumbar",
+   "kind": "supplement",
+   "out": "2026-12-02-第8周-L5神经根病案例与腰神经后支",
+   "title": {
+    "zh": "L4–L5 椎间盘突出致 L5 神经根病教学案例 · 腰神经与后支",
+    "en": "A teaching case of L4–L5 disc herniation with L5 radiculopathy · the lumbar spinal nerve and the dorsal ramus"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "病理学/腰椎/腰椎间盘突出",
+     "病理学/腰椎/腰椎神经根病",
+     "检查评估/腰椎/腰椎神经根病",
+     "检查评估/鉴别诊断与红旗征",
+     "康复干预/腰椎/运动疗法与宣教",
+     "康复干预/腰椎/复查与转诊节点",
+     "神经科学/周围神经/腰神经",
+     "神经科学/周围神经/脊神经后支",
+     "神经科学/皮节与肌节",
+     "解剖学/背部/腰椎/神经"
+    ],
+    "horizontal": [
+     "结构→病理→干预链",
+     "教学案例(SOAP)",
+     "英文临床沟通",
+     "特殊检查",
+     "敏感度与特异度",
+     "神经卡压",
+     "来源不一致"
+    ]
+   },
+   "figures": 5,
+   "path": "daily/2026-12-02/index.html",
+   "md": "daily/2026-12-02/2026-12-02-第8周-L5神经根病案例与腰神经后支.md"
+  },
+  {
    "date": "2026-12-01",
    "day": null,
    "week": 8,

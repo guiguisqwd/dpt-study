@@ -1,0 +1,1129 @@
+{
+ "schema": "dpt-daily-pack/2",
+ "date": "2026-12-02",
+ "kind": "supplement",
+ "week": 8,
+ "chapter": "lumbar",
+ "chapter_name": "背部与腰椎 Back and lumbar spine",
+ "slug_zh": "L5神经根病案例与腰神经后支",
+ "title": {
+  "zh": "L4–L5 椎间盘突出致 L5 神经根病教学案例 · 腰神经与后支",
+  "en": "A teaching case of L4–L5 disc herniation with L5 radiculopathy · the lumbar spinal nerve and the dorsal ramus"
+ },
+ "description": "DPT 每日包 · 第 8 周周三（12-02）。新：一个 L4–L5 椎间盘突出致 L5 神经根病的教学案例（首诊和第 7 周复查两份 SOAP、理由表、复查时间线、三段英文对话）；夯实：腰神经与后支的节段、走行、皮节和肌节、受压与卡压点。",
+ "brand_sub": "第 8 周周三 · 12/02",
+ "today_line": "新：L5 神经根病教学案例（两份 SOAP + 英文问诊、解释、转诊汇报）· 夯实：腰神经与后支 · 听音 17 词 + 手敲 7 段",
+ "study_plan": [
+  [
+   "新内容（35 分钟）",
+   "01 章：读首诊 SOAP 和理由表，看图 02 的时间线，再读第 7 周复查和三个选择，最后把三段对话大声练一遍"
+  ],
+  [
+   "夯实（20 分钟）",
+   "02 章：先听音写出 17 个结构名，再凭记忆打出 7 段"
+  ],
+  [
+   "对照（10 分钟）",
+   "02 章：打完再看图 04、05 和总表，标出漏掉的地方"
+  ]
+ ],
+ "footer": "DPT 每日包 · 第 8 周周三（12-02）· 本周章节：背部与腰椎 Back and lumbar spine（知识库 library/lumbar）· 案例为教学用的虚构病人；01 章只用实际打开核对过的来源，列在页末；解剖、神经根检查和 02 章的事实取自本周章节；学习材料，不代替临床判断。",
+ "tags": {
+  "vertical": [
+   "病理学/腰椎/腰椎间盘突出",
+   "病理学/腰椎/腰椎神经根病",
+   "检查评估/腰椎/腰椎神经根病",
+   "检查评估/鉴别诊断与红旗征",
+   "康复干预/腰椎/运动疗法与宣教",
+   "康复干预/腰椎/复查与转诊节点",
+   "神经科学/周围神经/腰神经",
+   "神经科学/周围神经/脊神经后支",
+   "神经科学/皮节与肌节",
+   "解剖学/背部/腰椎/神经"
+  ],
+  "horizontal": [
+   "结构→病理→干预链",
+   "教学案例(SOAP)",
+   "英文临床沟通",
+   "特殊检查",
+   "敏感度与特异度",
+   "神经卡压",
+   "来源不一致"
+  ]
+ },
+ "figures": {
+  "01": "神经根感觉点与反射-章节图",
+  "02": "案例复查时间线",
+  "03": "椎间盘突出与受压神经根-章节图",
+  "04": "脊髓圆锥马尾与神经根出口-章节图",
+  "05": "后支分支与窦椎神经-章节图"
+ },
+ "pronunciation": {
+  "Lumbar radiculopathy": [
+   "/ˈlʌmbɚ rəˌdɪkjəˈlɑpəθi/",
+   "LUM-ber ruh-dik-yuh-LAH-puh-thee",
+   "https://www.merriam-webster.com/medical/radiculopathy"
+  ],
+  "Radicular pain": [
+   "/rəˈdɪkjələr peɪn/",
+   "ruh-DIK-yuh-ler PAYN",
+   "https://www.merriam-webster.com/medical/radicular"
+  ],
+  "Lumbar disc herniation": [
+   "/ˈlʌmbɚ dɪsk ˌhɝniˈeɪʃən/",
+   "LUM-ber DISK hur-nee-AY-shuhn",
+   "https://www.merriam-webster.com/dictionary/herniation"
+  ],
+  "Straight leg raise": [
+   "/streɪt lɛɡ reɪz/",
+   "STRAYT LEG RAYZ",
+   "https://www.merriam-webster.com/dictionary/raise"
+  ],
+  "Crossed straight leg raise": [
+   "/krɔst streɪt lɛɡ reɪz/",
+   "KRAWST STRAYT LEG RAYZ",
+   "https://www.merriam-webster.com/dictionary/crossed"
+  ],
+  "Slump test": [
+   "/slʌmp tɛst/",
+   "SLUMP TEST",
+   "https://www.merriam-webster.com/dictionary/slump"
+  ],
+  "Cauda equina syndrome": [
+   "/ˈkaʊdə ɛkˈwinə ˈsɪnˌdroʊm/",
+   "KOW-duh ek-WEE-nuh SIN-drohm",
+   "https://www.merriam-webster.com/medical/cauda%20equina%20syndrome"
+  ],
+  "Epidural steroid injection": [
+   "/ˌɛpəˈdʊrəl ˈstɪrɔɪd ɪnˈdʒɛkʃən/",
+   "ep-uh-DOOR-uhl STEER-oyd in-JEK-shuhn",
+   "https://www.merriam-webster.com/medical/epidural"
+  ],
+  "Discectomy": [
+   "/dɪˈskɛktəmi/",
+   "dis-KEK-tuh-mee",
+   "https://www.merriam-webster.com/medical/diskectomy"
+  ],
+  "Traversing nerve root": [
+   "/trəˈvɝsɪŋ ˈnɝv ˈrut/",
+   "truh-VUR-sing NURV ROOT",
+   "https://www.merriam-webster.com/dictionary/traverse"
+  ],
+  "Exiting nerve root": [
+   "/ˈɛɡzətɪŋ ˈnɝv ˈrut/",
+   "EG-zuh-ting NURV ROOT",
+   "https://www.merriam-webster.com/dictionary/exit"
+  ],
+  "Key sensory point": [
+   "/ˈki ˈsɛnsəri ˈpɔɪnt/",
+   "KEE SEN-suh-ree POYNT",
+   "https://www.merriam-webster.com/dictionary/sensory"
+  ],
+  "Extensor hallucis longus": [
+   "/ɪkˈstɛnsɚ ˈhæljəsəs ˈlɔŋɡəs/",
+   "ik-STEN-ser HAL-yuh-suhs LAWNG-guhs",
+   "https://www.merriam-webster.com/medical/extensor%20hallucis%20longus"
+  ],
+  "Medial hamstring reflex": [
+   "/ˈmidiəl ˈhæmˌstrɪŋ ˈriˌflɛks/",
+   "MEE-dee-uhl HAM-string REE-fleks",
+   "https://www.merriam-webster.com/dictionary/hamstring"
+  ],
+  "Safety netting": [
+   "/ˈseɪfti ˈnɛtɪŋ/",
+   "SAYF-tee NET-ing",
+   "https://www.merriam-webster.com/dictionary/safety%20net"
+  ],
+  "Intermediate branch": [
+   "/ˌɪntɚˈmidiət ˈbræntʃ/",
+   "in-ter-MEE-dee-uht BRANCH",
+   "https://www.merriam-webster.com/dictionary/intermediate"
+  ],
+  "Lumbosacral trunk": [
+   "/ˌlʌmboʊˈsækrəl ˈtrʌŋk/",
+   "lum-boh-SAK-ruhl TRUNK",
+   "https://www.merriam-webster.com/medical/lumbosacral"
+  ]
+ },
+ "sources": [
+  [
+   "https://www.nice.org.uk/guidance/ng59/chapter/Recommendation",
+   "NICE NG59. Low back pain and sciatica in over 16s: assessment and management (2016, updated 2020), recommendations"
+  ],
+  [
+   "https://www.nice.org.uk/guidance/ng59/resources/low-back-pain-and-sciatica-in-over-16s-assessment-and-management-1837521693637",
+   "NICE NG59. Low back pain and sciatica in over 16s: assessment and management, full guideline document (2016, updated 2020), including 'Terms used in this guideline'"
+  ],
+  [
+   "https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf",
+   "GIRFT 2023. National Suspected Cauda Equina Syndrome Pathway, NHS England, February 2023"
+  ],
+  [
+   "https://rightdecisions.scot.nhs.uk/msk-pathways/spine-pathways/lumbar-spine-pathways/supporting-information-on-relevant-conditions/spine-related-leg-symptoms",
+   "NHS Lothian 2024a. MSK pathways: Spine related leg symptoms (Right Decision Service, reviewed 1 Oct 2024)"
+  ],
+  [
+   "https://www.rightdecisions.scot.nhs.uk/msk-pathways/spine-pathways/lumbar-spine-pathways/supporting-information-on-relevant-conditions/serious-lumbar-spine-conditions",
+   "NHS Lothian 2024b. MSK pathways: Serious lumbar spine conditions (reviewed 1 Oct 2024)"
+  ],
+  [
+   "https://apps.nhslothian.scot/files/sites/2/Lumbar-spine-flowchart.pdf",
+   "NHS Lothian RefHelp 2026. Lumbar spine flowchart (dated 28 Jul 2026)"
+  ],
+  [
+   "https://www.rightdecisions.scot.nhs.uk/ggc-msk-index/lumbar-spine/nerve-root-pain-radiculopathy",
+   "NHS GGC 2026. MSK Index: Nerve root pain, radiculopathy (NHS Greater Glasgow and Clyde, reviewed 15 Jan 2026)"
+  ],
+  [
+   "https://www.nhs.uk/conditions/sciatica/",
+   "NHS 2024. Sciatica, patient page (nhs.uk, last reviewed 3 Dec 2024)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7382548",
+   "Schmid AB, Fundaun J, Tampin B. Entrapment neuropathies: a contemporary approach to pathophysiology, clinical assessment, and management. Pain Rep 2020;5(4):e829"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10338069/",
+   "Jin Q, Chang Y, Lu C, Chen L, Wang Y. Referred pain: characteristics, possible mechanisms, and clinical management. Front Neurol 2023;14:1104817"
+  ],
+  [
+   "https://cochranelibrary.com/es/cdsr/doi/10.1002/14651858.CD007431.pub2/full/zh_HANT",
+   "van der Windt DAWM et al. Physical examination for lumbar radiculopathy due to disc herniation in patients with low-back pain. Cochrane Database Syst Rev 2010;(2):CD007431 (includes Vroomen 2002)"
+  ],
+  [
+   "https://core.ac.uk/download/387934007.pdf",
+   "Finucane LM et al. International framework for red flags for potential serious spinal pathologies. J Orthop Sports Phys Ther 2020;50(7):350-372"
+  ],
+  [
+   "https://www.ifompt.org/site/ifompt/International%20Framework%20for%20Red%20Flags%20for%20Potential%20Serious%20Spinal%20Pathologies%20master%20copy%20.pdf",
+   "Finucane L et al. The International Framework for Red Flags for Potential Serious Spinal Pathologies. IFOMPT master copy, March 2020 (source for the spinal infection items)"
+  ],
+  [
+   "https://www.aafp.org/afp/2024/0400/lumbar-spinal-stenosis.pdf",
+   "AAFP 2024: Webb CW, Aguirre K, Seidenberg PH. Lumbar spinal stenosis: diagnosis and management. Am Fam Physician 2024;109(4):350-359"
+  ],
+  [
+   "https://synapse.koreamed.org/articles/1159161",
+   "Siddiq MAB et al. Extra-spinal sciatica and sciatica mimics: a scoping review. Korean J Pain 2020;33(4):305-317"
+  ],
+  [
+   "https://www.orthopt.org/uploads/content_files/files/jospt.2021.0304.pdf",
+   "George SZ et al. Interventions for the management of acute and chronic low back pain: revision 2021. J Orthop Sports Phys Ther 2021;51(11):CPG1-CPG60"
+  ],
+  [
+   "https://www.orthopt.org/uploads/content_files/files/FINAL_ALL_LBP_CPG_Revision_Decision_Tree_2021.pdf",
+   "AOPT 2021. Low back pain decision tree (Godges JJ et al., Academy of Orthopaedic Physical Therapy)"
+  ],
+  [
+   "https://vbn.aau.dk/ws/files/321279500/National_Clinical_Guidelines_for_non_surgical_treatment_of_patients_with_recent_onset_low_back_pain_or_lumbar_radiculopathy_1_.pdf",
+   "Stochkendahl MJ et al. National clinical guidelines for non-surgical treatment of patients with recent onset low back pain or lumbar radiculopathy. Eur Spine J 2018;27(1):60-75"
+  ],
+  [
+   "https://www.qxmd.com/r/25009200",
+   "Chiu CC et al. The probability of spontaneous regression of lumbar herniated disc: a systematic review. Clin Rehabil 2015;29(2):184-195 (abstract only)"
+  ],
+  [
+   "https://link.springer.com/doi/10.1186/s12891-020-03548-z",
+   "Wang Y et al. The incidence of regression after the non-surgical treatment of symptomatic lumbar disc herniation: a systematic review and meta-analysis. BMC Musculoskelet Disord 2020;21:530"
+  ],
+  [
+   "https://repub.eur.nl/pub/83308",
+   "Pinto R et al. Epidural corticosteroid injections in the management of sciatica: a systematic review and meta-analysis. Ann Intern Med 2012;157(12):865-877 (abstract only)"
+  ],
+  [
+   "https://scholarlypublications.universiteitleiden.nl/access/item%3A2977755/view",
+   "Peul WC et al. Surgery versus prolonged conservative treatment for sciatica. N Engl J Med 2007;356(22):2245-2256 (read as reproduced in Peul's 2008 Leiden thesis, chapter 4)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2427077/",
+   "Peul WC et al. Prolonged conservative care versus early surgery in patients with sciatica caused by lumbar disc herniation: two year results of a randomised controlled trial. BMJ 2008;336(7657):1355-1358"
+  ]
+ ],
+ "chapters": [
+  {
+   "num": 1,
+   "id": "new-case-l5",
+   "content": "N-4",
+   "items": [
+    "L4–L5 disc herniation with L5 radiculopathy 腰椎间盘突出致 L5 神经根病案例"
+   ],
+   "forms": [
+    "F-3",
+    "F-4"
+   ],
+   "title": [
+    "New: a teaching case of L4–L5 disc herniation with L5 radiculopathy",
+    "新内容：L4–L5 椎间盘突出致 L5 神经根病教学案例"
+   ],
+   "toc": [
+    "Teaching case",
+    "教学案例"
+   ],
+   "goals": [
+    [
+     "Read two SOAP notes and say which findings point to the L5 root, and which rule out cauda equina syndrome, a red flag or a mimic.",
+     "读懂两份 SOAP 记录，说出哪些表现指向 L5 神经根，哪些排除了马尾综合征、红旗征和类似病症。"
+    ],
+    [
+     "Say why the examination names the root but not the disc level, and at which points the plan changes, with the source for each.",
+     "说出为什么查体只能定到神经根、定不了椎间盘平面，以及方案在哪些时间点改变，并说出每一点的依据。"
+    ],
+    [
+     "Take a history, explain the problem and the warning signs, and refer to a colleague in English.",
+     "用英文完成问诊，向病人解释病情和危险信号，并向同事转诊汇报。"
+    ]
+   ],
+   "terms": [
+    [
+     "Lumbar radiculopathy",
+     "腰椎神经根病"
+    ],
+    [
+     "Radicular pain",
+     "根性痛"
+    ],
+    [
+     "Lumbar disc herniation",
+     "腰椎间盘突出症"
+    ],
+    [
+     "Traversing nerve root",
+     "走行神经根"
+    ],
+    [
+     "Exiting nerve root",
+     "出口神经根"
+    ],
+    [
+     "Key sensory point",
+     "关键感觉点"
+    ],
+    [
+     "Extensor hallucis longus",
+     "拇长伸肌"
+    ],
+    [
+     "Medial hamstring reflex",
+     "内侧腘绳肌反射"
+    ],
+    [
+     "Straight leg raise",
+     "直腿抬高试验"
+    ],
+    [
+     "Crossed straight leg raise",
+     "交叉直腿抬高试验"
+    ],
+    [
+     "Slump test",
+     "坍塌试验"
+    ],
+    [
+     "Cauda equina syndrome",
+     "马尾综合征"
+    ],
+    [
+     "Safety netting",
+     "安全网建议"
+    ],
+    [
+     "Epidural steroid injection",
+     "硬膜外类固醇注射"
+    ],
+    [
+     "Discectomy",
+     "椎间盘切除术"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "This is a teaching case, not a real patient. It applies yesterday's six-step pathway for lumbar radiculopathy to one person, and uses this week's chapter to name the root: which root an L4–L5 disc meets (chapter 4.2) and how each root is tested (chapter 4.3). Read the first-visit note, then the table of reasons, then the review note seven weeks after onset and the choices it leads to. Finish by practising the three conversations aloud.",
+     "zh": "这是教学案例，不是真实病人。它把昨天讲的腰椎神经根病六步流程用到一个病人身上，并用本周章节来定位神经根：L4–L5 椎间盘会压到哪条神经根（章节 4.2），每条神经根怎么查（章节 4.3）。先读首诊记录，再看理由表，然后读发病第 7 周的复查记录和由此引出的几个选择，最后把三段对话大声练一遍。"
+    },
+    {
+     "t": "case",
+     "title": [
+      "Mr Novak, 42: left leg pain three weeks after lifting a parcel",
+      "Novak 先生，42 岁：搬包裹后左腿痛 3 周"
+     ],
+     "soap": {
+      "S": [
+       "Mr Novak, 42, drives a delivery van and carries parcels of up to 25 kg. Three weeks ago he felt a sharp pain in his low back while lifting a heavy parcel out of the van. Two days later the pain spread down the back of his left thigh and the outside of his left calf to the top of his foot. The leg pain is now worse than the back pain (at worst, leg 7/10 and back 3/10). He describes a sharp, shooting pain in a narrow band, with pins and needles over the top of the foot towards the big toe. Coughing and sneezing send a jolt down the leg. Sitting in the van for more than 20 minutes brings the leg pain on; short walks and lying on his right side ease it. He sleeps through most nights. Asked directly: no numbness between the legs or around the back passage, no change in feeling when wiping, no difficulty starting or stopping urine, normal bowel control and normal sexual function; the symptoms are in the left leg only. No fever, unexplained weight loss, history of cancer, recent infection or immunosuppression. He has been off work for a week. He is worried that the disc has 'slipped out' and that he will need an operation, and he spends part of most days lying down because he thinks moving will make the disc worse. His goal: full delivery rounds again, including carrying parcels up stairs.",
+       "Novak 先生，42 岁，开送货车，要搬最重 25 kg 的包裹。3 周前从车里往外搬一个重包裹时，下腰部一阵锐痛。两天后疼痛沿左大腿后面、左小腿外侧一直放射到足背。现在腿痛比腰痛重（最痛时腿 7/10，腰 3/10）。他形容是一条窄带样的锐痛、窜痛，足背到拇趾方向有刺麻感。咳嗽、打喷嚏时会有一阵痛窜到腿上。在车里坐超过 20 分钟就会出现腿痛；短距离走路和向右侧躺能缓解。大多数晚上能睡整夜。逐项问过：两腿之间和肛门周围没有麻木，便后擦拭时感觉没有改变，排尿开始和中止都没有困难，排便控制正常，性功能正常；症状只在左腿。没有发烧、不明原因的体重下降、癌症史、近期感染或免疫抑制。他已经停工一周。他担心椎间盘“掉出来了”、要做手术；大多数日子里都有一段时间躺着，觉得一动椎间盘会更糟。他的目标：重新跑满送货路线，包括扛包裹上楼。"
+      ],
+      "O": [
+       "Observation: he stands with his weight shifted onto the right leg; no visible muscle wasting. Lumbar flexion is limited and brings on the left leg pain; extension is limited by back pain only. Neurological examination, left compared with right: light touch and pinprick are reduced on the dorsum of the left foot at the third metatarsophalangeal joint (the L5 key sensory point) and normal at the medial malleolus (L4) and the lateral heel (S1). Great toe extension (extensor hallucis longus) is 4/5 and hip abduction 4/5 on the left; ankle dorsiflexion, knee extension and ankle plantarflexion are 5/5. The medial hamstring reflex is reduced on the left; the patellar and Achilles reflexes are equal on both sides. The left straight leg raise reproduces his leg pain down to the top of the foot at 40° of hip flexion, and adding ankle dorsiflexion makes it worse. Raising the right leg causes no pain in either leg (crossed straight leg raise negative). The slump test reproduces his left leg pain, which eases when he lifts his head (neck extension). Femoral nerve tension test negative on both sides. Hips: full, pain-free internal rotation and a negative FADIR test on both sides. Foot pulses present on both sides.",
+       "望诊：站立时重心偏向右腿；未见肌萎缩。腰椎前屈受限，并诱发左腿痛；后伸只因腰痛受限。神经系统检查（左右对比）：左足背第 3 跖趾关节处（L5 关键感觉点）轻触觉和针刺觉减退，内踝（L4）和足跟外侧（S1）正常。左侧伸拇趾（拇长伸肌）4/5，髋外展 4/5；踝背屈、伸膝和踝跖屈均为 5/5。左侧内侧腘绳肌反射减弱；膝反射和跟腱反射两侧对称。左侧直腿抬高在屈髋 40° 时诱发他平时的腿痛，一直放射到足背，加踝背屈后加重。抬右腿时两条腿都不痛（交叉直腿抬高阴性）。坍塌试验诱发左腿痛，抬头（颈后伸）后减轻。两侧股神经牵拉试验阴性。髋关节：两侧内旋全范围且不痛，FADIR 试验阴性。两侧足部动脉搏动都能摸到。"
+      ],
+      "A": [
+       "Working diagnosis: left L5 radiculopathy, most likely from a disc herniation. He has radicular pain (shooting pain in a narrow band below the knee) and signs of conduction loss in one root: reduced sensation at the L5 key sensory point, weak great toe extension and hip abduction, and a reduced medial hamstring reflex, while the L4 and S1 points, muscles and reflexes are normal. The examination names the root, not the disc. A paracentral (posterolateral) L4–L5 herniation meeting the traversing L5 root is the usual cause (chapter 4.2), but a far-lateral L5–S1 herniation or foraminal narrowing at L5–S1 can catch the exiting L5 root (our application of the chapter's rule). Imaging is not routine in a non-specialist setting (NICE NG59) and would not change today's plan (our judgement). No cauda equina symptoms and symptoms in one leg only, so no emergency or urgent referral (GIRFT 2023). Ankle dorsiflexion 5/5 and no weakness of grade 3 or less, so neither motor red flag is present (NHS Lothian 2024b; NHS Lothian RefHelp 2026). Nothing points to neurogenic claudication from spinal stenosis, vascular claudication, the hip or a common fibular nerve lesion (see the table). Factors linked to a poorer outcome: heavy work, time off work and the belief that activity is harmful (NHS Lothian 2024a).",
+       "工作诊断：左侧 L5 神经根病，最可能由椎间盘突出引起。他有根性痛（膝以下、窄带样的窜痛），并有单一神经根传导受损的体征：L5 关键感觉点感觉减退，伸拇趾和髋外展无力，内侧腘绳肌反射减弱；而 L4、S1 的感觉点、肌肉和反射都正常。查体定位的是神经根，不是椎间盘。最常见的原因是 L4–L5 旁中央型（后外侧型）突出压到 L5 走行根（章节 4.2）；但 L5–S1 极外侧型突出或 L5–S1 椎间孔狭窄也会压到 L5 出口根（这是我们按章节的规律推出来的）。在非专科场合不常规做影像（NICE NG59），影像也不会改变今天的方案（我们的判断）。没有马尾综合征症状，症状只在一条腿，所以不需要急诊或紧急转诊（GIRFT 2023）。踝背屈 5/5，也没有 3 级及以下的无力，所以两条运动方面的红旗征都没有出现（NHS Lothian 2024b；NHS Lothian RefHelp 2026）。没有表现指向椎管狭窄引起的神经源性跛行、血管性跛行、髋关节问题或腓总神经病变（见下表）。和预后较差有关的因素：重体力工作、停工，以及认为活动有害的想法（NHS Lothian 2024a）。"
+      ],
+      "P": [
+       "1. Explain: the leg pain comes from an irritated nerve root in the low back; most people improve over weeks to a few months (NHS Lothian 2024a), and a herniated disc often shrinks without surgery (Wang 2020). Surgery is not the default. <br>2. Safety net: give him the cauda equina warning card (our choice; GIRFT 2023 uses it for patients waiting for an urgent appointment) and explain that, as the card says, any of its symptoms means seeking help immediately (GIRFT 2023); the NHS sciatica page tells patients to go to A&amp;E (the emergency department) or call 999 for numbness around the genitals or anus, new bladder or bowel problems, or sciatica on both sides (NHS 2024). If the leg weakness gets worse, he contacts the clinic the same day (our suggestion). <br>3. Activity: keep up normal activities (NICE NG59) rather than bed rest (Stochkendahl 2018), for example with short, regular walks (our suggestion). Break up long drives, and agree lighter rounds with his employer early (our suggestion; NICE NG59 asks clinicians to promote return to work). <br>4. Exercise: specific trunk muscle activation, and trunk strengthening and endurance (George 2021: grade B for acute low back pain with leg pain), daily at home and progressed at each visit (our suggestion). If repeated movement in one direction eases his leg symptoms (our criterion for choosing the direction), those directional exercises can be combined with motor control exercises (Stochkendahl 2018). <br>5. Medicines: for his GP or pharmacist to discuss; NICE advises against gabapentinoids, oral corticosteroids and benzodiazepines for sciatica (NICE NG59). <br>6. Measures: risk stratification with STarT Back at this first contact (NICE NG59 says to consider risk stratification, for example with STarT Back, at first contact), the Oswestry Disability Index, and his own tasks on the Patient-Specific Functional Scale (AOPT 2021). <br>7. Review every 2 weeks, repeating the same sensory, strength and reflex checks each time (our suggestion). When the plan changes: figure 02.",
+       "1. 解释：腿痛来自下腰部一条受刺激的神经根；大多数人在几周到几个月内好转（NHS Lothian 2024a），突出的椎间盘常常不手术也会回缩（Wang 2020）。手术不是默认选项。<br>2. 安全网交代：给他马尾综合征警示卡（这是我们的选择；GIRFT 2023 用它给等待紧急就诊的病人做安全网），并讲清楚卡上写的：任何一个症状出现都要立即求助（GIRFT 2023）；NHS 坐骨神经痛患者页写明，生殖器或肛门周围发麻、新出现的膀胱或排便问题，或两侧都有坐骨神经痛时，要去急诊（A&amp;E）或打 999（NHS 2024）。如果腿部无力加重，当天联系诊所（我们的建议）。<br>3. 活动：保持日常活动（NICE NG59），而不是卧床休息（Stochkendahl 2018），比如规律地短距离步行（我们的建议）。长途开车中间分段休息，尽早和雇主商定较轻的送货路线（我们的建议；NICE NG59 要求临床人员促进重返工作）。<br>4. 运动：躯干特定肌肉激活训练，以及躯干力量和耐力训练（George 2021：伴腿痛的急性下腰痛，B 级），每天在家练，每次复诊时进阶（我们的建议）。如果朝某一个方向的反复运动能减轻他的腿部症状（用这一点来选方向是我们的做法），这类方向性训练可以和运动控制训练结合起来（Stochkendahl 2018）。<br>5. 药物：由他的家庭医生或药剂师讨论；NICE 不建议坐骨神经痛使用加巴喷丁类药物、口服皮质类固醇和苯二氮䓬类药物（NICE NG59）。<br>6. 评估：首次接触时用 STarT Back 做风险分层（NICE NG59 建议在首次接触时考虑做风险分层，STarT Back 是其举的例子），并记录 Oswestry 功能障碍指数和他自己在患者特定功能量表上的任务（AOPT 2021）。<br>7. 每 2 周复查一次，每次都重复同样的感觉、肌力和反射检查（我们的建议）。方案什么时候改：见图 02。"
+      ]
+     }
+    },
+    {
+     "t": "fig",
+     "n": "01",
+     "en": "Chapter figure 15, reused unchanged: the right leg from the front and from behind. Dots mark the ISNCSCI key sensory point of each root (L2 anteromedial thigh, L3 medial femoral condyle, L4 medial malleolus, L5 dorsum of the foot at the third MTP joint, S1 lateral heel); the hammers mark the patellar (mainly L4), medial hamstring (L5) and Achilles (S1) reflexes, and the key muscles are listed on the right. Mr Novak's L5 findings are the green L5 marks: the dot at the third MTP joint, the medial hamstring reflex and the L5 key muscle; his hip abduction is not drawn, and his side is the left.",
+     "zh": "章节图 15，原样复用：右下肢前面观与后面观。圆点是 ISNCSCI 各神经根的关键感觉点（L2 大腿前内侧、L3 股骨内侧髁、L4 内踝、L5 足背第 3 跖趾关节处、S1 足跟外侧）；叩诊锤标出膝反射（主要 L4）、内侧腘绳肌反射（L5）和跟腱反射（S1），右侧列出关键肌。Novak 先生的 L5 表现对应图中绿色的 L5 标记：第 3 跖趾关节处的圆点、内侧腘绳肌反射和 L5 关键肌；图中没有画髋外展，他是左侧。"
+    },
+    {
+     "t": "h3",
+     "en": "Why each finding matters",
+     "zh": "每个表现说明什么"
+    },
+    {
+     "t": "p",
+     "en": "Each row comes from the source named; the chapter rows are from this week's chapter. Setting the rows side by side to reach one working diagnosis is our reasoning.",
+     "zh": "每一行都出自所注明的来源；注明“章节”的行取自本周章节。把各行放在一起推出一个工作诊断，是我们的推理。"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Finding in this case<span class=\"translation\" lang=\"zh-Hans\">本例表现</span></th><th>What it suggests<span class=\"translation\" lang=\"zh-Hans\">说明什么</span></th><th>Source<span class=\"translation\" lang=\"zh-Hans\">来源</span></th></tr></thead><tbody><tr><td><span lang=\"en\">Leg pain worse than back pain, in one leg, below the knee to the foot; pins and needles in one root's area</span><span class=\"translation\" lang=\"zh-Hans\">腿痛重于腰痛，只在一条腿，过膝一直到足；刺麻感在一条神经根的分布区</span></td><td><span lang=\"en\">Typical of lumbar radiculopathy. Pain below the knee alone does not prove radicular pain, because somatic referred pain can also spread below the knee</span><span class=\"translation\" lang=\"zh-Hans\">符合腰椎神经根病的典型表现。但只凭过膝不能证明是根性痛，因为躯体牵涉痛也可以放射到膝以下</span></td><td><span lang=\"en\">NHS Lothian 2024a; Jin 2023</span><span class=\"translation\" lang=\"zh-Hans\">NHS Lothian 2024a；Jin 2023</span></td></tr><tr><td><span lang=\"en\">Sharp, shooting pain in a narrow band</span><span class=\"translation\" lang=\"zh-Hans\">窄带样的锐痛、窜痛</span></td><td><span lang=\"en\">The quality of radicular pain (shooting, lancinating or electric, in a narrow band); somatic referred pain is dull, aching and hard to localise</span><span class=\"translation\" lang=\"zh-Hans\">根性痛的性质（窜痛、刺痛或电击样，呈窄带分布）；躯体牵涉痛则是钝痛、酸痛，难以定位</span></td><td><span lang=\"en\">Jin 2023; NHS Lothian 2024a</span><span class=\"translation\" lang=\"zh-Hans\">Jin 2023；NHS Lothian 2024a</span></td></tr><tr><td><span lang=\"en\">Leg pain worse than back pain; pain on coughing and sneezing</span><span class=\"translation\" lang=\"zh-Hans\">腿痛重于腰痛；咳嗽、打喷嚏时痛</span></td><td><span lang=\"en\">Both are items of a history model that, in the one primary care study in the Cochrane review, predicted root compression on MRI almost as well as history plus examination</span><span class=\"translation\" lang=\"zh-Hans\">两者都是一个病史模型里的条目；在 Cochrane 综述中唯一的基层医疗研究里，这个模型预测磁共振上神经根受压的能力，几乎和病史加查体一样好</span></td><td><span lang=\"en\">van der Windt 2010 (Vroomen 2002)</span><span class=\"translation\" lang=\"zh-Hans\">van der Windt 2010（Vroomen 2002）</span></td></tr><tr><td><span lang=\"en\">Reduced sensation on the dorsum of the foot at the third MTP joint; weak great toe extension; reduced medial hamstring reflex</span><span class=\"translation\" lang=\"zh-Hans\">足背第 3 跖趾关节处感觉减退；伸拇趾无力；内侧腘绳肌反射减弱</span></td><td><span lang=\"en\">The L5 root: the ISNCSCI L5 key sensory point, the L5 key muscle (extensor hallucis longus, long toe extensors) and the L5 reflex. Normal findings at the medial malleolus and lateral heel, normal dorsiflexion and plantarflexion and normal patellar and Achilles reflexes show no sign of L4 or S1 involvement. Sources differ on whether ankle dorsiflexion belongs to L4 or L5</span><span class=\"translation\" lang=\"zh-Hans\">指向 L5 神经根：ISNCSCI 的 L5 关键感觉点、L5 关键肌（拇长伸肌，趾长伸肌群）和 L5 反射。内踝和足跟外侧感觉正常、踝背屈和跖屈正常、膝反射和跟腱反射正常，没有显示 L4 或 S1 受累的体征。踝背屈归 L4 还是 L5，各资料说法不一</span></td><td><span lang=\"en\">Chapter 4.3</span><span class=\"translation\" lang=\"zh-Hans\">章节 4.3</span></td></tr><tr><td><span lang=\"en\">Weak hip abduction</span><span class=\"translation\" lang=\"zh-Hans\">髋外展无力</span></td><td><span lang=\"en\">Listed for L5. A common fibular nerve lesion at the fibular head can mimic sciatica with foot drop; it does not reach the hip abductors, so weakness there points higher up (our inference)</span><span class=\"translation\" lang=\"zh-Hans\">L5 对应的动作之一。腓骨头处的腓总神经病变可以出现足下垂，酷似坐骨神经痛；但腓总神经不支配髋外展肌，所以髋外展无力提示病变在更高处（我们的推断）</span></td><td><span lang=\"en\">Chapter 4.3 (StatPearls, Sciatica); Siddiq 2020</span><span class=\"translation\" lang=\"zh-Hans\">章节 4.3（StatPearls 坐骨神经痛章节）；Siddiq 2020</span></td></tr><tr><td><span lang=\"en\">Weakness and a reflex change are present</span><span class=\"translation\" lang=\"zh-Hans\">有无力和反射改变</span></td><td><span lang=\"en\">In the primary care study, weakness and impaired reflexes were specific (0.93 each) but insensitive (0.27 and 0.15): present, they add weight; absent, they rule little out</span><span class=\"translation\" lang=\"zh-Hans\">在基层医疗研究中，无力和反射减弱特异（都是 0.93）但不敏感（0.27 和 0.15）：出现时加重诊断分量，不出现时排除不了多少</span></td><td><span lang=\"en\">van der Windt 2010</span><span class=\"translation\" lang=\"zh-Hans\">van der Windt 2010</span></td></tr><tr><td><span lang=\"en\">Left straight leg raise reproduces the leg pain at 40°; ankle dorsiflexion makes it worse</span><span class=\"translation\" lang=\"zh-Hans\">左侧直腿抬高 40° 诱发腿痛；加踝背屈后加重</span></td><td><span lang=\"en\">Pain radiating below the knee at less than 70° suggests radiculopathy, and the test is most helpful for the L4, L5 and S1 roots; ankle dorsiflexion is the most commonly cited sensitising manoeuvre. Sensitive (pooled 0.92) but not specific (0.28) in surgical populations; sensitivity 0.64 and specificity 0.57 in the one primary care study</span><span class=\"translation\" lang=\"zh-Hans\">小于 70° 时诱发过膝放射痛提示神经根病，此试验对 L4、L5、S1 神经根最有价值；踝背屈是最常引用的加强动作。在手术人群中敏感（合并 0.92）但不特异（0.28）；在唯一的基层医疗研究中敏感度 0.64、特异度 0.57</span></td><td><span lang=\"en\">Chapter 4.1; van der Windt 2010</span><span class=\"translation\" lang=\"zh-Hans\">章节 4.1；van der Windt 2010</span></td></tr><tr><td><span lang=\"en\">Crossed straight leg raise negative</span><span class=\"translation\" lang=\"zh-Hans\">交叉直腿抬高阴性</span></td><td><span lang=\"en\">Specific (0.90) but insensitive (0.28), so a negative result rules little out; a positive one is linked to a central herniation with severe root irritation</span><span class=\"translation\" lang=\"zh-Hans\">特异（0.90）但不敏感（0.28），所以阴性排除不了多少；阳性则与中央型突出伴严重神经根刺激有关</span></td><td><span lang=\"en\">van der Windt 2010; chapter 4.1</span><span class=\"translation\" lang=\"zh-Hans\">van der Windt 2010；章节 4.1</span></td></tr><tr><td><span lang=\"en\">Slump test reproduces the leg pain, which eases with neck extension</span><span class=\"translation\" lang=\"zh-Hans\">坍塌试验诱发腿痛，颈后伸后减轻</span></td><td><span lang=\"en\">Familiar symptoms that then decrease with cervical extension meet the stricter definition of a positive slump test (Phillips et al., as reported by Tucker et al.)</span><span class=\"translation\" lang=\"zh-Hans\">诱发出熟悉的症状、颈后伸后减轻，符合坍塌试验阳性的较严格定义（Phillips 等，经 Tucker 等转述）</span></td><td><span lang=\"en\">Chapter 4.1</span><span class=\"translation\" lang=\"zh-Hans\">章节 4.1</span></td></tr><tr><td><span lang=\"en\">Femoral nerve tension test negative</span><span class=\"translation\" lang=\"zh-Hans\">股神经牵拉试验阴性</span></td><td><span lang=\"en\">The test loads the femoral nerve and the L2–L4 roots, so a negative result fits a lower root (our reading)</span><span class=\"translation\" lang=\"zh-Hans\">此试验牵拉股神经和 L2–L4 神经根，所以阴性结果与较低位的神经根受累相符（我们的理解）</span></td><td><span lang=\"en\">Chapter 4.1</span><span class=\"translation\" lang=\"zh-Hans\">章节 4.1</span></td></tr><tr><td><span lang=\"en\">No saddle, bladder, bowel or sexual symptoms; one leg only</span><span class=\"translation\" lang=\"zh-Hans\">没有鞍区、膀胱、排便或性功能症状；只在一条腿</span></td><td><span lang=\"en\">No cauda equina features. Any of them of recent onset (within 2 weeks) needs emergency referral; sudden-onset sciatica in both legs, or sciatica that spreads from one leg to both, needs urgent referral even without them. The NHS patient page goes further: sciatica on both sides means A&amp;E or 999</span><span class=\"translation\" lang=\"zh-Hans\">没有马尾综合征表现。近期（2 周内）出现其中任何一项都要急诊转诊；即使没有这些表现，突然出现的双侧坐骨神经痛，或由单侧发展为双侧的坐骨神经痛，也要紧急转诊。NHS 面向病人的网页更严：两侧都有坐骨神经痛就去急诊（A&amp;E）或打 999</span></td><td><span lang=\"en\">GIRFT 2023; NHS 2024</span><span class=\"translation\" lang=\"zh-Hans\">GIRFT 2023；NHS 2024</span></td></tr><tr><td><span lang=\"en\">Ankle dorsiflexion 5/5; great toe extension and hip abduction 4/5</span><span class=\"translation\" lang=\"zh-Hans\">踝背屈 5/5；伸拇趾和髋外展 4/5</span></td><td><span lang=\"en\">Does not meet the red flag of acute foot drop or of a worsening radiculopathy with weakness of grade 3 or less</span><span class=\"translation\" lang=\"zh-Hans\">未达到急性足下垂或伴 3 级及以下无力的进行性加重神经根病这两条红旗征</span></td><td><span lang=\"en\">NHS Lothian 2024b; NHS Lothian RefHelp 2026</span><span class=\"translation\" lang=\"zh-Hans\">NHS Lothian 2024b；NHS Lothian RefHelp 2026</span></td></tr><tr><td><span lang=\"en\">No fever, weight loss, cancer history, recent infection or immunosuppression</span><span class=\"translation\" lang=\"zh-Hans\">没有发烧、体重下降、癌症史、近期感染或免疫抑制</span></td><td><span lang=\"en\">None of the spinal malignancy or infection flags he was asked about. Red flags are weak one by one and are weighed together</span><span class=\"translation\" lang=\"zh-Hans\">问到的提示脊柱恶性肿瘤或感染的危险信号都没有。单个红旗征提示力很弱，要综合起来判断</span></td><td><span lang=\"en\">Finucane 2020 (JOSPT paper; infection items from the IFOMPT master copy)</span><span class=\"translation\" lang=\"zh-Hans\">Finucane 2020（JOSPT 论文；感染相关条目取自 IFOMPT 原稿）</span></td></tr><tr><td><span lang=\"en\">Short walks ease the leg pain; full, pain-free hip internal rotation and negative FADIR; foot pulses present</span><span class=\"translation\" lang=\"zh-Hans\">短距离步行能缓解腿痛；髋内旋全范围不痛，FADIR 阴性；足部动脉搏动可触及</span></td><td><span lang=\"en\">Against neurogenic claudication (pain brought on by walking or standing), hip joint pathology and vascular claudication</span><span class=\"translation\" lang=\"zh-Hans\">不支持神经源性跛行（走路或站立时诱发疼痛）、髋关节病变和血管性跛行</span></td><td><span lang=\"en\">NHS Lothian 2024a; AAFP 2024</span><span class=\"translation\" lang=\"zh-Hans\">NHS Lothian 2024a；AAFP 2024</span></td></tr><tr><td><span lang=\"en\">Heavy work, off work, believes that activity is harmful</span><span class=\"translation\" lang=\"zh-Hans\">重体力工作、停工、认为活动有害</span></td><td><span lang=\"en\">Factors linked to a poorer outcome; they shape the explanation and the return-to-work plan (our reading)</span><span class=\"translation\" lang=\"zh-Hans\">与预后较差有关的因素；解释病情和制定返岗计划时要针对它们（我们的理解）</span></td><td><span lang=\"en\">NHS Lothian 2024a</span><span class=\"translation\" lang=\"zh-Hans\">NHS Lothian 2024a</span></td></tr></tbody></table></div>",
+     "md": "| Finding in this case · 本例表现 | What it suggests · 说明什么 | Source · 来源 |\n|---|---|---|\n| Leg pain worse than back pain, in one leg, below the knee to the foot; pins and needles in one root's area · 腿痛重于腰痛，只在一条腿，过膝一直到足；刺麻感在一条神经根的分布区 | Typical of lumbar radiculopathy. Pain below the knee alone does not prove radicular pain, because somatic referred pain can also spread below the knee · 符合腰椎神经根病的典型表现。但只凭过膝不能证明是根性痛，因为躯体牵涉痛也可以放射到膝以下 | NHS Lothian 2024a; Jin 2023 · NHS Lothian 2024a；Jin 2023 |\n| Sharp, shooting pain in a narrow band · 窄带样的锐痛、窜痛 | The quality of radicular pain (shooting, lancinating or electric, in a narrow band); somatic referred pain is dull, aching and hard to localise · 根性痛的性质（窜痛、刺痛或电击样，呈窄带分布）；躯体牵涉痛则是钝痛、酸痛，难以定位 | Jin 2023; NHS Lothian 2024a · Jin 2023；NHS Lothian 2024a |\n| Leg pain worse than back pain; pain on coughing and sneezing · 腿痛重于腰痛；咳嗽、打喷嚏时痛 | Both are items of a history model that, in the one primary care study in the Cochrane review, predicted root compression on MRI almost as well as history plus examination · 两者都是一个病史模型里的条目；在 Cochrane 综述中唯一的基层医疗研究里，这个模型预测磁共振上神经根受压的能力，几乎和病史加查体一样好 | van der Windt 2010 (Vroomen 2002) · van der Windt 2010（Vroomen 2002） |\n| Reduced sensation on the dorsum of the foot at the third MTP joint; weak great toe extension; reduced medial hamstring reflex · 足背第 3 跖趾关节处感觉减退；伸拇趾无力；内侧腘绳肌反射减弱 | The L5 root: the ISNCSCI L5 key sensory point, the L5 key muscle (extensor hallucis longus, long toe extensors) and the L5 reflex. Normal findings at the medial malleolus and lateral heel, normal dorsiflexion and plantarflexion and normal patellar and Achilles reflexes show no sign of L4 or S1 involvement. Sources differ on whether ankle dorsiflexion belongs to L4 or L5 · 指向 L5 神经根：ISNCSCI 的 L5 关键感觉点、L5 关键肌（拇长伸肌，趾长伸肌群）和 L5 反射。内踝和足跟外侧感觉正常、踝背屈和跖屈正常、膝反射和跟腱反射正常，没有显示 L4 或 S1 受累的体征。踝背屈归 L4 还是 L5，各资料说法不一 | Chapter 4.3 · 章节 4.3 |\n| Weak hip abduction · 髋外展无力 | Listed for L5. A common fibular nerve lesion at the fibular head can mimic sciatica with foot drop; it does not reach the hip abductors, so weakness there points higher up (our inference) · L5 对应的动作之一。腓骨头处的腓总神经病变可以出现足下垂，酷似坐骨神经痛；但腓总神经不支配髋外展肌，所以髋外展无力提示病变在更高处（我们的推断） | Chapter 4.3 (StatPearls, Sciatica); Siddiq 2020 · 章节 4.3（StatPearls 坐骨神经痛章节）；Siddiq 2020 |\n| Weakness and a reflex change are present · 有无力和反射改变 | In the primary care study, weakness and impaired reflexes were specific (0.93 each) but insensitive (0.27 and 0.15): present, they add weight; absent, they rule little out · 在基层医疗研究中，无力和反射减弱特异（都是 0.93）但不敏感（0.27 和 0.15）：出现时加重诊断分量，不出现时排除不了多少 | van der Windt 2010 · van der Windt 2010 |\n| Left straight leg raise reproduces the leg pain at 40°; ankle dorsiflexion makes it worse · 左侧直腿抬高 40° 诱发腿痛；加踝背屈后加重 | Pain radiating below the knee at less than 70° suggests radiculopathy, and the test is most helpful for the L4, L5 and S1 roots; ankle dorsiflexion is the most commonly cited sensitising manoeuvre. Sensitive (pooled 0.92) but not specific (0.28) in surgical populations; sensitivity 0.64 and specificity 0.57 in the one primary care study · 小于 70° 时诱发过膝放射痛提示神经根病，此试验对 L4、L5、S1 神经根最有价值；踝背屈是最常引用的加强动作。在手术人群中敏感（合并 0.92）但不特异（0.28）；在唯一的基层医疗研究中敏感度 0.64、特异度 0.57 | Chapter 4.1; van der Windt 2010 · 章节 4.1；van der Windt 2010 |\n| Crossed straight leg raise negative · 交叉直腿抬高阴性 | Specific (0.90) but insensitive (0.28), so a negative result rules little out; a positive one is linked to a central herniation with severe root irritation · 特异（0.90）但不敏感（0.28），所以阴性排除不了多少；阳性则与中央型突出伴严重神经根刺激有关 | van der Windt 2010; chapter 4.1 · van der Windt 2010；章节 4.1 |\n| Slump test reproduces the leg pain, which eases with neck extension · 坍塌试验诱发腿痛，颈后伸后减轻 | Familiar symptoms that then decrease with cervical extension meet the stricter definition of a positive slump test (Phillips et al., as reported by Tucker et al.) · 诱发出熟悉的症状、颈后伸后减轻，符合坍塌试验阳性的较严格定义（Phillips 等，经 Tucker 等转述） | Chapter 4.1 · 章节 4.1 |\n| Femoral nerve tension test negative · 股神经牵拉试验阴性 | The test loads the femoral nerve and the L2–L4 roots, so a negative result fits a lower root (our reading) · 此试验牵拉股神经和 L2–L4 神经根，所以阴性结果与较低位的神经根受累相符（我们的理解） | Chapter 4.1 · 章节 4.1 |\n| No saddle, bladder, bowel or sexual symptoms; one leg only · 没有鞍区、膀胱、排便或性功能症状；只在一条腿 | No cauda equina features. Any of them of recent onset (within 2 weeks) needs emergency referral; sudden-onset sciatica in both legs, or sciatica that spreads from one leg to both, needs urgent referral even without them. The NHS patient page goes further: sciatica on both sides means A&E or 999 · 没有马尾综合征表现。近期（2 周内）出现其中任何一项都要急诊转诊；即使没有这些表现，突然出现的双侧坐骨神经痛，或由单侧发展为双侧的坐骨神经痛，也要紧急转诊。NHS 面向病人的网页更严：两侧都有坐骨神经痛就去急诊（A&E）或打 999 | GIRFT 2023; NHS 2024 · GIRFT 2023；NHS 2024 |\n| Ankle dorsiflexion 5/5; great toe extension and hip abduction 4/5 · 踝背屈 5/5；伸拇趾和髋外展 4/5 | Does not meet the red flag of acute foot drop or of a worsening radiculopathy with weakness of grade 3 or less · 未达到急性足下垂或伴 3 级及以下无力的进行性加重神经根病这两条红旗征 | NHS Lothian 2024b; NHS Lothian RefHelp 2026 · NHS Lothian 2024b；NHS Lothian RefHelp 2026 |\n| No fever, weight loss, cancer history, recent infection or immunosuppression · 没有发烧、体重下降、癌症史、近期感染或免疫抑制 | None of the spinal malignancy or infection flags he was asked about. Red flags are weak one by one and are weighed together · 问到的提示脊柱恶性肿瘤或感染的危险信号都没有。单个红旗征提示力很弱，要综合起来判断 | Finucane 2020 (JOSPT paper; infection items from the IFOMPT master copy) · Finucane 2020（JOSPT 论文；感染相关条目取自 IFOMPT 原稿） |\n| Short walks ease the leg pain; full, pain-free hip internal rotation and negative FADIR; foot pulses present · 短距离步行能缓解腿痛；髋内旋全范围不痛，FADIR 阴性；足部动脉搏动可触及 | Against neurogenic claudication (pain brought on by walking or standing), hip joint pathology and vascular claudication · 不支持神经源性跛行（走路或站立时诱发疼痛）、髋关节病变和血管性跛行 | NHS Lothian 2024a; AAFP 2024 · NHS Lothian 2024a；AAFP 2024 |\n| Heavy work, off work, believes that activity is harmful · 重体力工作、停工、认为活动有害 | Factors linked to a poorer outcome; they shape the explanation and the return-to-work plan (our reading) · 与预后较差有关的因素；解释病情和制定返岗计划时要针对它们（我们的理解） | NHS Lothian 2024a · NHS Lothian 2024a |"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "① 查体定位的是神经根，不是椎间盘平面。椎间盘突出引起的 L5 神经根病，通常是 L4–L5 旁中央型突出压到走行的 L5 根（章节 4.2）；但 L5–S1 极外侧型突出或 L5–S1 椎间孔狭窄压到的出口根也是 L5（按章节 4.2 的规律推出）。② 神经根和椎骨不要混：L5 神经根在第 5 腰椎下方出孔，却通常在更高处、越过 L4–L5 椎间盘时受压（章节 4.3）。③ 查不出无力或反射改变，不能排除神经根病：在基层医疗研究中它们特异但不敏感（van der Windt 2010）；在经神经传导检查证实的神经根病人中，最多 31% 查不出无力，最多 45% 查不出感觉改变（NHS GGC 2026）。④ 交叉直腿抬高阴性排除不了什么：它特异但不敏感（van der Windt 2010）。"
+    },
+    {
+     "t": "h3",
+     "en": "When the plan changes",
+     "zh": "什么时候改方案"
+    },
+    {
+     "t": "fig",
+     "n": "02",
+     "en": "The case on a timeline of weeks since onset. Above the axis: what happened at each visit. Below it: the time points in the pathways that change the plan, and, in red, the signs that need action at any time.",
+     "zh": "按发病周数排列的本例时间线。轴上方：每次就诊做了什么。轴下方：各路径中会改变方案的时间节点；红色是任何时候出现都要处理的信号。"
+    },
+    {
+     "t": "h3",
+     "en": "Seven weeks after onset: the review that changes the plan",
+     "zh": "发病第 7 周：改变方案的那次复查"
+    },
+    {
+     "t": "case",
+     "title": [
+      "Mr Novak, 7 weeks after onset: third visit",
+      "Novak 先生，发病第 7 周：第 3 次就诊"
+     ],
+     "soap": {
+      "S": [
+       "The back pain has settled to 1–2/10, but the left leg pain is still 6/10 on most days, and the pins and needles over the top of the foot are unchanged. He went back to lighter rounds in week 5 and walks every day; sitting for more than 30 minutes still brings the leg pain on. He does his exercises daily. Asked again, as at every visit: no saddle, bladder, bowel or sexual symptoms, and nothing in the right leg.",
+       "腰痛已降到 1–2/10，但左腿痛大多数日子仍是 6/10，足背刺麻感没有变化。他第 5 周回去跑较轻的路线，每天走路；坐超过 30 分钟仍会诱发腿痛。每天都做训练。和每次就诊一样再问一遍：没有鞍区、膀胱、排便或性功能症状，右腿没有任何症状。"
+      ],
+      "O": [
+       "Great toe extension still 4/5 and hip abduction 4/5 on the left; sensation at the L5 key sensory point still reduced; medial hamstring reflex still reduced. The left straight leg raise now reproduces the leg pain at 50°. No new weakness, and no change at the L4 or S1 points, muscles or reflexes.",
+       "左侧伸拇趾仍为 4/5，髋外展 4/5；L5 关键感觉点感觉仍减退；内侧腘绳肌反射仍减弱。左侧直腿抬高现在到 50° 才诱发腿痛。没有新的无力，L4 和 S1 的感觉点、肌肉和反射也没有变化。"
+      ],
+      "A": [
+       "Left L5 radiculopathy that is not following the expected course: the back pain has improved, but the leg pain and the neurological signs have not, more than six weeks after they began. In our judgement, stable weakness with sensory and reflex loss counts as significant (NHS GGC does not define the term), so this meets the NHS GGC criterion for early review by an advanced practice physiotherapist: 6 weeks of significant or progressive neurological changes with pain (NHS GGC 2026). The signs are stable rather than worsening and there are still no red flags, so this is an early referral, not an urgent one (our reading of the pathways).",
+       "左侧 L5 神经根病，病程不符合预期：腰痛好转了，但腿痛和神经体征在出现 6 周多以后仍没有改善。我们判断，稳定存在的无力加上感觉和反射减退属于“显著”的神经改变（NHS GGC 没有定义这个词），所以符合 NHS GGC 提前转给高级实践物理治疗师评估的标准：显著或进行性的神经改变伴疼痛持续 6 周（NHS GGC 2026）。体征稳定、没有加重，仍然没有红旗征，所以这是提前转诊，不是紧急转诊（这是我们对这几份路径的理解）。"
+      ],
+      "P": [
+       "1. Refer for early review by the advanced practice physiotherapist (lumbar): NHS GGC says to consider this once the 6-week criterion is met (NHS GGC 2026). An MRI can be considered there (we take the APP lumbar service to be a specialist setting in NICE's sense, like its example of a musculoskeletal interface clinic): NICE NG59 advises considering imaging in specialist settings only if the result is likely to change management, and with an injection or surgery now among the options, it is (our judgement). <br>2. Continue the exercise programme and the lighter rounds. <br>3. Repeat the safety-net advice and go over the warning card again (our suggestion; the MACP warning card that GIRFT 2023 uses for safety-netting). <br>4. Tell him which options may come up at that review (more time with conservative care, an epidural injection or a surgical opinion; see below) and that he will decide with the spinal team (our suggestion).",
+       "1. 转诊，请腰椎方向的高级实践物理治疗师提前评估：符合 6 周标准时，NHS GGC 建议考虑这样做（NHS GGC 2026）。可以在那里考虑做磁共振（我们把腰椎方向的高级实践物理治疗服务看作 NICE 所说的专科场合，类似它举例的肌肉骨骼衔接门诊）：NICE NG59 建议在专科场合，只有在结果很可能改变处理时才考虑影像检查；现在注射或手术都已是可能的选择，结果很可能改变处理（我们的判断）。<br>2. 继续训练方案和较轻的送货路线。<br>3. 再次交代安全网建议，再讲一遍警示卡（我们的建议；警示卡是 GIRFT 2023 用来做安全网的 MACP 警示卡）。<br>4. 告诉他评估时可能会谈到哪些选择（继续保守治疗一段时间、硬膜外注射或请外科意见；见下文），并由他和脊柱团队一起决定（我们的建议）。"
+      ]
+     }
+    },
+    {
+     "t": "h3",
+     "en": "The scan and the choices",
+     "zh": "影像结果和几个选择"
+    },
+    {
+     "t": "p",
+     "en": "In week 9 the advanced practice physiotherapist reviewed him and arranged an MRI, which showed a left paracentral L4–L5 disc extrusion displacing the traversing left L5 root, the pattern in figure 03 (the scan result is part of the teaching case). Here the level on the scan matches the examination, but that is not a given: the level seen on imaging and the level found on examination often do not match (Schmid 2020). Three options were then discussed.",
+     "zh": "第 9 周高级实践物理治疗师评估后安排了磁共振，结果显示左侧 L4–L5 旁中央型椎间盘脱出，推移左侧 L5 走行根，就是图 03 画的情形（扫描结果是教学案例的设定）。本例影像上的节段和查体相符，但这不是必然的：影像上的节段和查体定出的节段常常对不上（Schmid 2020）。随后讨论了三个选择。"
+    },
+    {
+     "t": "fig",
+     "n": "03",
+     "en": "Chapter figure 11, reused unchanged. Left: the L4–L5 level from behind with the arches drawn see-through; a paracentral herniation meets the traversing L5 root and a far-lateral one the exiting L4 root. Right: the L4–L5 disc from above with the zones of herniation (central, paracentral, foraminal, extraforaminal).",
+     "zh": "章节图 11，原样复用。左：从后方看 L4–L5 平面，椎弓画成半透明；旁中央型突出压到 L5 走行根，极外侧型压到 L4 出口根。右：从上方看 L4–L5 椎间盘与突出的分区（中央型、旁中央型、椎间孔型、椎间孔外型）。"
+    },
+    {
+     "t": "p",
+     "en": "More time with conservative care. Most people improve: one pathway expects 80% to be better at 6 weeks and 90% at 12 weeks, without naming the study behind the figures (NHS GGC 2026). Extrusions are among the herniations most likely to shrink: in a review of conservatively treated herniations with repeat imaging, 70% of extrusions regressed (Chiu 2015, abstract only).",
+     "zh": "继续保守治疗一段时间。多数人会好转：一份路径预计 6 周时 80%、12 周时 90% 的人好转，但没有注明数字出自哪项研究（NHS GGC 2026）。脱出型属于最容易回缩的突出类型：一篇对保守治疗病人复查影像的综述里，70% 的脱出型突出出现回缩（Chiu 2015，只读到摘要）。"
+    },
+    {
+     "t": "p",
+     "en": "An epidural injection. NICE says to consider an epidural injection of local anaesthetic and steroid for acute and severe sciatica (NICE NG59). At 9 weeks his sciatica is acute by NICE's definition (under 3 months; NICE NG59, terms used); whether 6/10 leg pain on lighter rounds counts as severe is a judgement, and we do not read it as clearly severe (our reading). In a meta-analysis of 23 placebo-controlled trials, the effect on leg pain was small (6.2 points on a 0 to 100 scale) and short-term (more than 2 weeks up to 3 months), with no significant effect at 12 months or more (Pinto 2012, abstract only).",
+     "zh": "硬膜外注射。NICE 建议对急性重度坐骨神经痛考虑硬膜外注射局麻药加类固醇（NICE NG59）。到第 9 周，按 NICE 的定义（不足 3 个月；NICE NG59 术语定义）他的坐骨神经痛属于急性；腿痛 6/10、还在跑较轻的路线，算不算重度需要判断，我们认为还不算明显的重度（我们的理解）。一项纳入 23 个安慰剂对照试验的荟萃分析显示，它对腿痛的效果小（0–100 分量表上 6.2 分）而且是短期的（2 周以上至 3 个月），12 个月及以后没有显著效果（Pinto 2012，只读到摘要）。"
+    },
+    {
+     "t": "p",
+     "en": "A surgical opinion. NICE says to consider spinal decompression when non-surgical treatment has not improved pain or function and the imaging matches the symptoms (NICE NG59). In the Dutch trial of 283 people with 6 to 12 weeks of severe sciatica, early surgery relieved leg pain faster and brought faster perceived recovery (median time to recovery 4.0 against 12.1 weeks), but at one year the probability of perceived recovery was 95% in both groups, and by two years 44% of the conservative group had had surgery (Peul 2007; Peul 2008). The Danish guideline states as good practice that people with recent-onset nerve root compression are assessed by a back surgeon within 12 weeks if severe, disabling pain persists despite non-surgical treatment (Stochkendahl 2018).",
+     "zh": "请外科意见。NICE 建议在非手术治疗未能改善疼痛或功能、且影像与症状相符时，考虑脊柱减压手术（NICE NG59）。荷兰那项试验纳入 283 名重度坐骨神经痛 6–12 周的病人：早期手术让腿痛缓解得更快，病人自觉恢复也更快（恢复时间中位数 4.0 周对 12.1 周）；但 1 年时两组自觉恢复的概率都是 95%，到 2 年时保守组有 44% 的人做了手术（Peul 2007；Peul 2008）。丹麦指南把下面这一条列为良好实践：近期发生的神经根受压病人，如果经非手术治疗后仍有严重的致残性疼痛，应在 12 周内由脊柱外科医生评估（Stochkendahl 2018）。"
+    },
+    {
+     "t": "p",
+     "en": "Mr Novak chose more time with conservative care, with a planned review at 12 weeks after onset and a surgical opinion then if the leg pain has not settled. New or worsening weakness brings the review forward (our suggestion), and any cauda equina symptom means going to the emergency department straight away (GIRFT 2023; NHS 2024). The 12-week point is our own choice. NHS GGC uses 12 weeks of persistent pain as a point to consider early review by an advanced practice physiotherapist (NHS GGC 2026), a review he has already had at week 9. The Danish guideline, as good practice, would have a back surgeon assess him within 12 weeks if severe, disabling pain persisted (Stochkendahl 2018). His leg pain is 6/10 and he is working lighter rounds, so we read that point as not yet applying; if his pain became severe and disabling before week 12, the surgical opinion would come earlier (our reading). His choice is part of the teaching case.",
+     "zh": "Novak 先生选择继续保守治疗一段时间：发病第 12 周复查，如果那时腿痛仍未缓解，再请外科意见。出现新的无力或无力加重就提前复查（我们的建议）；出现任何马尾综合征症状都要马上去急诊（GIRFT 2023；NHS 2024）。12 周这个节点是我们自己定的。NHS GGC 把持续疼痛 12 周作为考虑提前转给高级实践物理治疗师评估的节点（NHS GGC 2026）；这次评估他在第 9 周已经做过。丹麦指南把下面这一条列为良好实践：如果仍有严重的致残性疼痛，应在 12 周内由脊柱外科医生评估（Stochkendahl 2018）。他的腿痛是 6/10，也在跑较轻的路线，所以我们认为这一条目前还不适用；如果 12 周前疼痛变得严重且致残，就提前请外科意见（我们的理解）。他的选择是教学案例的设定。"
+    },
+    {
+     "t": "h3",
+     "en": "Speaking practice 1: taking the history",
+     "zh": "口语练习 1：问诊"
+    },
+    {
+     "t": "p",
+     "en": "Play each line, then say it yourself. The questions follow the S line: where the pain goes, back against leg, what it feels like, coughing and sneezing, what changes it, the cauda equina questions in plain words, the other red flags, his worries and his goal. Asking about worries matters here, because the belief that activity is harmful is one of the factors linked to a poorer outcome (NHS Lothian 2024a). The key terms at the top of this chapter show the IPA and stress of the hard words.",
+     "zh": "先播放每一句，再自己说一遍。问题按 S 一栏的顺序：疼痛放射到哪里、腰和腿哪个重、是什么感觉、咳嗽和打喷嚏、加重和缓解因素、用日常说法问马尾综合征、其他红旗征、他的担心和目标。这里问担心很重要，因为认为活动有害的想法是与预后较差有关的因素之一（NHS Lothian 2024a）。难词的音标和重音见本章开头的关键词。"
+    },
+    {
+     "t": "dialogue",
+     "lines": [
+      [
+       "Physio · 治疗师",
+       "Hi, I'm Sam, one of the physiotherapists. What brings you in today?",
+       "你好，我是 Sam，这里的物理治疗师。今天是哪里不舒服？"
+      ],
+      [
+       "Patient · 病人",
+       "I hurt my lower back three weeks ago, and now the pain goes down my left leg.",
+       "三周前我伤到了下腰，现在疼到左腿上去了。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Can you show me where the leg pain goes?",
+       "能指给我看腿痛到哪里吗？"
+      ],
+      [
+       "Patient · 病人",
+       "Down the back of my thigh, the outside of my calf, and onto the top of my foot.",
+       "大腿后面，小腿外侧，一直到脚背。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Which is worse at the moment, your back or your leg?",
+       "现在腰和腿哪个更痛？"
+      ],
+      [
+       "Patient · 病人",
+       "The leg, definitely. My back is only about three out of ten.",
+       "肯定是腿。腰只有 3 分左右。"
+      ],
+      [
+       "Physio · 治疗师",
+       "What does the leg pain feel like?",
+       "腿痛是什么感觉？"
+      ],
+      [
+       "Patient · 病人",
+       "Sharp and shooting, like an electric shock. And my foot tingles.",
+       "刺痛，一阵阵往下窜，像过电一样。脚还发麻。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Does coughing or sneezing make the leg pain worse?",
+       "咳嗽或打喷嚏时腿痛会加重吗？"
+      ],
+      [
+       "Patient · 病人",
+       "Yes, I get a jolt right down to my foot.",
+       "会，一下子窜到脚上。"
+      ],
+      [
+       "Physio · 治疗师",
+       "What makes it worse, and what helps?",
+       "做什么会加重？什么能缓解？"
+      ],
+      [
+       "Patient · 病人",
+       "Sitting in the van for more than twenty minutes. Walking a bit and lying on my right side help.",
+       "在车里坐超过二十分钟会加重。走一走、向右侧躺会好一些。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Now I need to ask some important questions. Any numbness between your legs or around your back passage?",
+       "现在我要问几个重要的问题。两腿之间或者肛门周围有没有发麻？"
+      ],
+      [
+       "Patient · 病人",
+       "No.",
+       "没有。"
+      ],
+      [
+       "Physio · 治疗师",
+       "When you wipe after going to the toilet, does it feel normal?",
+       "上完厕所擦的时候，感觉正常吗？"
+      ],
+      [
+       "Patient · 病人",
+       "Yes, it feels normal.",
+       "正常。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Any trouble starting or stopping when you pass urine, or any leaking from your bladder or bowel?",
+       "小便开始解或者中途停住有没有困难？有没有漏尿，或者大便控制不住的情况？"
+      ],
+      [
+       "Patient · 病人",
+       "No, nothing like that.",
+       "没有，都没有。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Any change in your sexual function, or any symptoms in your right leg?",
+       "性功能有没有变化？右腿有没有症状？"
+      ],
+      [
+       "Patient · 病人",
+       "No. It's just the left leg.",
+       "没有，只有左腿。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Have you had a fever, lost weight without trying, or ever been treated for cancer?",
+       "最近有没有发烧、没刻意减重却瘦了，或者以前治疗过癌症？"
+      ],
+      [
+       "Patient · 病人",
+       "No, I'm healthy otherwise.",
+       "没有，别的都挺健康。"
+      ],
+      [
+       "Physio · 治疗师",
+       "What worries you most about this?",
+       "这件事你最担心什么？"
+      ],
+      [
+       "Patient · 病人",
+       "That the disc has slipped out and I'll need an operation. I've been lying down a lot so I don't make it worse.",
+       "担心椎间盘掉出来了，要开刀。我最近躺着的时间很多，怕弄得更糟。"
+      ],
+      [
+       "Physio · 治疗师",
+       "And what would you most like to get back to?",
+       "你最想恢复做什么？"
+      ],
+      [
+       "Patient · 病人",
+       "My full delivery rounds, including carrying parcels up stairs.",
+       "跑满所有的送货路线，包括扛包裹上楼。"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Speaking practice 2: explaining to the patient",
+     "zh": "口语练习 2：给病人解释"
+    },
+    {
+     "t": "p",
+     "en": "The explanation answers his worries in order: what is wrong, whether the disc has 'slipped out', the scan, rest, the outlook, then the warning signs. The last two lines check understanding: the patient repeats the safety-net advice in his own words, and you correct anything that is missing.",
+     "zh": "解释按他的担心依次回答：哪里出了问题、椎间盘是不是“掉出来了”、要不要扫描、要不要休息、预后如何，最后是危险信号。最后两句是确认病人听懂了：让他用自己的话复述安全网建议，漏了什么再补上。"
+    },
+    {
+     "t": "dialogue",
+     "lines": [
+      [
+       "Physio · 治疗师",
+       "From what you've told me and what I've found, the pain is coming from a nerve root in your lower back. Most likely part of a disc there has pushed out and is pressing on it.",
+       "根据你说的情况和我的检查，疼痛来自下腰部的一条神经根。最可能是那里的椎间盘有一部分突出来，压到了它。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Fibres from that root run down your leg to the top of your foot. That's why your leg hurts more than your back, and why your foot tingles.",
+       "这条神经根的纤维一直走到脚背。所以你腿比腰痛，脚也发麻。"
+      ],
+      [
+       "Patient · 病人",
+       "So has the disc slipped out?",
+       "那椎间盘是掉出来了吗？"
+      ],
+      [
+       "Physio · 治疗师",
+       "Discs don't slip out of place. When a disc is the cause, some of its soft centre pushes out through a tear in its outer ring, and in many people that part shrinks over time without an operation.",
+       "椎间盘不会整个滑出去。如果是椎间盘引起的，是它中间柔软的部分有一些从外圈的裂口里挤了出来；很多人挤出来的这部分会随着时间推移自己回缩，不用开刀。"
+      ],
+      [
+       "Patient · 病人",
+       "Do I need a scan?",
+       "我需要做扫描吗？"
+      ],
+      [
+       "Physio · 治疗师",
+       "Not now. The diagnosis comes from your story and the examination, and a scan wouldn't change what we do first. If you don't improve as expected, we'll think about it again.",
+       "现在不需要。诊断靠你的病史和查体，扫描也不会改变我们第一步要做的事。如果恢复得不如预期，我们再考虑。"
+      ],
+      [
+       "Patient · 病人",
+       "Should I keep resting?",
+       "我还要继续躺着休息吗？"
+      ],
+      [
+       "Physio · 治疗师",
+       "No. We'd advise you to keep up your normal activities rather than rest in bed. Short walks a few times a day are good, and we'll start some exercises today.",
+       "不用。我们建议你保持日常活动，而不是卧床休息。一天几次短距离步行很好，今天我们就开始做一些训练。"
+      ],
+      [
+       "Patient · 病人",
+       "Will it get better?",
+       "能好吗？"
+      ],
+      [
+       "Physio · 治疗师",
+       "Most people with this improve over weeks to a few months. I'll check the nerve every two weeks, and if it isn't improving as expected, we'll change the plan.",
+       "大多数人在几周到几个月内会好转。我每两周查一次神经，如果没有按预期好转，就调整方案。"
+      ],
+      [
+       "Physio · 治疗师",
+       "One more important thing. This card lists some serious warning signs. If you notice numbness between your legs or around your back passage, a change in feeling when you wipe, or any change in your bladder, bowel or sexual function, go to the emergency department straight away. The same goes if the pain starts shooting down both legs. And if your leg gets weaker, call us the same day.",
+       "还有一件重要的事。这张卡上列着一些严重的危险信号。如果两腿之间或肛门周围发麻、擦拭时感觉变了，膀胱、排便、性功能有任何变化，要马上去急诊。如果痛开始往两条腿下面窜，也一样马上去急诊。如果腿越来越没劲，当天就给我们打电话。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Can you tell me in your own words what you'll do if any of those happen?",
+       "你能用自己的话说说，如果出现这些情况你会怎么做吗？"
+      ],
+      [
+       "Patient · 病人",
+       "Go straight to the emergency department and show them this card. And if my leg gets weaker, I call you the same day.",
+       "直接去急诊，把这张卡给他们看。如果腿越来越没劲，当天就给你们打电话。"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Speaking practice 3: referring to a colleague",
+     "zh": "口语练习 3：向同事转诊汇报"
+    },
+    {
+     "t": "p",
+     "en": "This is the call at the 7-week visit. A referral runs in the same order as the note: who the patient is and for how long, what has and has not changed, the key findings, what was ruled out, why you are referring now, and what the patient already knows.",
+     "zh": "这是第 7 周复诊时打的电话。转诊汇报的顺序和记录一样：病人是谁、病程多久，哪些变了、哪些没变，关键体征，排除了什么，为什么现在转诊，以及病人已经知道了什么。"
+    },
+    {
+     "t": "dialogue",
+     "lines": [
+      [
+       "Physio · 治疗师",
+       "Hi, it's Sam from the physio team. Could I talk to you about a patient I'd like you to see early?",
+       "你好，我是物理治疗组的 Sam。有一位病人我想请你提前看，能跟你说一下吗？"
+      ],
+      [
+       "Colleague · 同事",
+       "Of course. Go ahead.",
+       "当然，你说。"
+      ],
+      [
+       "Physio · 治疗师",
+       "Mr Novak is a 42-year-old delivery driver with seven weeks of left L5 radiculopathy after lifting a parcel.",
+       "Novak 先生，42 岁，送货司机，搬包裹后出现左侧 L5 神经根病，已经 7 周。"
+      ],
+      [
+       "Physio · 治疗师",
+       "His back pain has settled, but his leg pain is still six out of ten, with pins and needles on the top of his foot.",
+       "他的腰痛已经缓解，但腿痛仍有 6 分，足背刺麻。"
+      ],
+      [
+       "Physio · 治疗师",
+       "He has reduced sensation at the L5 key point, great toe extension and hip abduction at four out of five, and a reduced medial hamstring reflex. L4 and S1 are normal, and the straight leg raise is positive at fifty degrees.",
+       "查体：L5 关键点感觉减退，伸拇趾和髋外展 4/5，内侧腘绳肌反射减弱。L4 和 S1 正常，直腿抬高 50° 阳性。"
+      ],
+      [
+       "Colleague · 同事",
+       "Any red flags or cauda equina symptoms?",
+       "有红旗征或马尾综合征症状吗？"
+      ],
+      [
+       "Physio · 治疗师",
+       "None. I've asked at every visit, it's only the left leg, and the weakness hasn't progressed.",
+       "没有。每次就诊我都问过，只有左腿，无力也没有加重。"
+      ],
+      [
+       "Physio · 治疗师",
+       "He's back on lighter rounds and doing his exercises, but his leg pain and neuro signs have lasted more than six weeks now without improving, so he meets our criteria for early review.",
+       "他已经回去跑较轻的路线，也在做训练，但腿痛和神经体征已经持续六周多，一直没有改善，所以符合我们提前转去评估的标准。"
+      ],
+      [
+       "Colleague · 同事",
+       "Okay. I'll see him and consider an MRI. What does he know so far?",
+       "好的。我来看他，考虑做磁共振。他现在了解多少？"
+      ],
+      [
+       "Physio · 治疗师",
+       "He has the warning card, and he knows the options may include an injection or a surgical opinion. He'd like to talk them through with you.",
+       "他有警示卡，也知道可能的选择包括注射或请外科意见。他想跟你详细聊聊。"
+      ],
+      [
+       "Colleague · 同事",
+       "Great, thanks. I'll book him in.",
+       "好，谢谢。我来给他约时间。"
+      ]
+     ]
+    },
+    {
+     "t": "sources",
+     "end": true,
+     "note": "以上来源用于 01 章，都是实际打开并逐条核对过的指南、路径、试验和综述（与 12-01 包为同一批来源，另加 12-01 查证时已打开全文的 NHS 坐骨神经痛患者页，以及 NICE NG59 完整指南文件中的术语定义）；只读到摘要或只读到二手转述的地方，正文已注明。案例中的解剖、神经根检查和特殊检查取自本周章节 library/lumbar/content.json 的 4.1 至 4.3 节；02 章的事实也取自本周章节。"
+    }
+   ],
+   "check": [
+    [
+     "Which three findings localise this case to the L5 root, and which normal findings show no sign of L4 or S1 involvement?",
+     "哪三个表现把本例定位到 L5 神经根？哪些正常表现说明没有 L4 或 S1 受累的体征？",
+     "Reduced sensation on the dorsum of the foot at the third MTP joint (the L5 key sensory point), weak great toe extension (the L5 key muscle) and a reduced medial hamstring reflex (L5). Normal sensation at the medial malleolus (L4) and the lateral heel (S1), normal ankle dorsiflexion and plantarflexion, and normal patellar and Achilles reflexes show no sign of L4 or S1 involvement (chapter 4.3).",
+     "足背第 3 跖趾关节处感觉减退（L5 关键感觉点）、伸拇趾无力（L5 关键肌）、内侧腘绳肌反射减弱（L5）。内踝（L4）和足跟外侧（S1）感觉正常，踝背屈和跖屈正常，膝反射和跟腱反射正常，没有显示 L4 或 S1 受累的体征（章节 4.3）。"
+    ],
+    [
+     "At the first visit, why is 'L4–L5 disc herniation' only a hypothesis?",
+     "首诊时，为什么“L4–L5 椎间盘突出”只是一个假设？",
+     "The examination names the root. If a disc is the cause, a paracentral L4–L5 herniation meeting the traversing L5 root is the usual one (chapter 4.2), but a far-lateral L5–S1 herniation or foraminal narrowing at L5–S1 can compress the exiting L5 root (applying the chapter's rule). Imaging was not done because it is not routine outside specialist settings (NICE NG59) and, in our judgement, would not have changed the first steps.",
+     "查体定位的是神经根。如果是椎间盘引起的，通常是 L4–L5 旁中央型突出压到 L5 走行根（章节 4.2）；但 L5–S1 极外侧型突出或 L5–S1 椎间孔狭窄也会压到 L5 出口根（按章节的规律推出）。当时没做影像，因为在非专科场合不常规做（NICE NG59），而且我们判断它不会改变最初的处理。"
+    ],
+    [
+     "Which findings in the first note mean no emergency or urgent referral was needed, and no red flag was present?",
+     "首诊记录里哪些表现说明不需要急诊或紧急转诊，也没有红旗征？",
+     "No saddle, bladder, bowel or sexual symptoms and symptoms in one leg only (GIRFT 2023); ankle dorsiflexion 5/5, so no acute foot drop (NHS Lothian 2024b), and no muscle weaker than 4/5, so no worsening radiculopathy with weakness of grade 3 or less (NHS Lothian RefHelp 2026); the RefHelp flowchart lists both as red flags without a referral time frame, and the Lothian 2024b page says that in acute cases an early opinion is essential to see whether surgery is indicated; none of the malignancy or infection flags he was asked about (Finucane 2020).",
+     "没有鞍区、膀胱、排便或性功能症状，症状只在一条腿（GIRFT 2023）；踝背屈 5/5，没有急性足下垂（NHS Lothian 2024b）；没有低于 4/5 的肌力，也就没有伴 3 级及以下无力的进行性加重神经根病（NHS Lothian RefHelp 2026）；RefHelp 流程图把这两项列为红旗征，但没有给出转诊时限；Lothian 2024b 页面说急性病例必须尽早取得意见、看是否需要手术；问到的提示恶性肿瘤或感染的危险信号都没有（Finucane 2020）。"
+    ],
+    [
+     "What changed the plan at 7 weeks, and which criterion did it meet?",
+     "第 7 周是什么改变了方案？符合哪一条标准？",
+     "The back pain had improved, but the leg pain and the neurological signs had not, more than six weeks after they began. Counting stable weakness with sensory and reflex loss as significant (our judgement; NHS GGC does not define the term), that meets the NHS GGC criterion for early review by an advanced practice physiotherapist: 6 weeks of significant or progressive neurological changes with pain (NHS GGC 2026).",
+     "腰痛好转了，但腿痛和神经体征在出现 6 周多以后仍没有改善。把稳定存在的无力加上感觉和反射减退算作“显著”（我们的判断；NHS GGC 没有定义这个词），就符合 NHS GGC 提前转给高级实践物理治疗师评估的标准：显著或进行性的神经改变伴疼痛持续 6 周（NHS GGC 2026）。"
+    ],
+    [
+     "When does NICE say to consider an epidural injection, and how large is its effect?",
+     "NICE 建议在什么情况下考虑硬膜外注射？效果有多大？",
+     "For acute and severe sciatica (NICE NG59). In the meta-analysis of 23 placebo-controlled trials, the effect on leg pain was small (6.2 points on a 0 to 100 scale) and short-term, with no significant effect at 12 months or more (Pinto 2012, abstract only).",
+     "用于急性重度坐骨神经痛（NICE NG59）。在纳入 23 个安慰剂对照试验的荟萃分析中，它对腿痛的效果小（0–100 分量表上 6.2 分）而且是短期的，12 个月及以后没有显著效果（Pinto 2012，只读到摘要）。"
+    ]
+   ],
+   "take": [
+    "Let the history and the root-by-root examination name the root, keep the disc level as a hypothesis until imaging would change the plan, safety-net at every visit, and decide in advance which time points change the plan.",
+    "让病史和逐根查体去定位神经根；在影像能改变方案之前，椎间盘平面只是一个假设；每次就诊都交代安全网；事先定好哪些时间点会改方案。"
+   ],
+   "bridge": [
+    "consolidate-lumbar-nerves",
+    "Next: the lumbar spinal nerve and its dorsal ramus, from root to branch. 下一章：腰神经和它的后支，从神经根到分支。",
+    "02 Lumbar nerves"
+   ]
+  },
+  {
+   "num": 2,
+   "id": "consolidate-lumbar-nerves",
+   "content": "O-4",
+   "items": [
+    "Lumbar spinal nerve",
+    "Dorsal ramus"
+   ],
+   "forms": [
+    "F-8",
+    "F-11"
+   ],
+   "title": [
+    "Consolidate: the lumbar spinal nerve and the dorsal ramus",
+    "夯实：腰神经与后支"
+   ],
+   "toc": [
+    "Lumbar nerves",
+    "腰神经"
+   ],
+   "goals": [
+    [
+     "Give the segments and course of a lumbar spinal nerve, from its roots in the cauda equina to its two rami.",
+     "说出腰神经的节段和走行：从马尾中的神经根到它的两条分支。"
+    ],
+    [
+     "Name the branches of the dorsal ramus and what each supplies, and say why each facet joint has two nerves.",
+     "说出后支的各分支及其支配，并说出为什么每个关节突关节有两条神经。"
+    ],
+    [
+     "Define dermatome and myotome, and give the key sensory point, key muscle and reflex of L4, L5 and S1.",
+     "说出皮节和肌节的定义，以及 L4、L5、S1 的关键感觉点、关键肌和反射。"
+    ],
+    [
+     "Say where the lumbar nerves are compressed or entrapped, and recognise the English names by ear.",
+     "说出腰神经在哪里受压或卡压，并能听英文读音认出结构名。"
+    ]
+   ],
+   "terms": [
+    [
+     "Lumbar spinal nerve",
+     "腰神经"
+    ],
+    [
+     "Dorsal ramus",
+     "后支"
+    ],
+    [
+     "Ventral ramus",
+     "前支"
+    ],
+    [
+     "Dorsal root ganglion",
+     "背根神经节"
+    ],
+    [
+     "Medial branch",
+     "内侧支"
+    ],
+    [
+     "Lateral branch",
+     "外侧支"
+    ],
+    [
+     "Superior cluneal nerves",
+     "臀上皮神经"
+    ],
+    [
+     "Sinuvertebral nerve",
+     "窦椎神经"
+    ],
+    [
+     "Zygapophyseal joint",
+     "关节突关节"
+    ],
+    [
+     "Dermatome",
+     "皮节"
+    ],
+    [
+     "Myotome",
+     "肌节"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "Today's two items come from this week's chapter: section 2 on the nerves, 4.2 on where they are compressed and 4.3 on how each root is tested. The facts and the reference answers below are the chapter's own wording. The case in chapter 01 used the first item: Mr Novak's leg findings came from the L5 spinal nerve. The second item, the dorsal ramus, supplies the back itself: the deep paraspinal muscles, the skin of the back and upper buttock, and the facet joints.",
+     "zh": "今天的两个条目取自本周章节：第 2 节讲神经，4.2 节讲受压部位，4.3 节讲每条神经根怎么查。下面的事实和参考答案用的都是章节原文。01 章的案例用到了第一个条目：Novak 先生腿上的表现来自 L5 脊神经。第二个条目后支则支配背部本身：背部深层椎旁肌、背部和臀上部皮肤以及关节突关节。"
+    },
+    {
+     "t": "p",
+     "en": "In one line each: there are five pairs of lumbar spinal nerves, L1–L5, and each leaves below the vertebra of the same number. Near the intervertebral foramen each divides into a dorsal ramus, usually the smaller, to the deep back muscles, the facet joints and the skin of the back, and a ventral ramus, the larger, which runs forward: the ventral rami of L1–L4 join within psoas major to form the lumbar plexus, and fibres of L4 join L5 as the lumbosacral trunk (chapter 2.1).",
+     "zh": "各用一句话概括：腰神经共 5 对，即 L1–L5，每条都在同序数椎骨的下方穿出。在椎间孔附近，每条腰神经分为两支。后支通常较细，分布于背部深层肌、关节突关节和背部皮肤；前支较粗，走向前方：L1–L4 前支在腰大肌内汇合组成腰丛，部分 L4 纤维与 L5 合成腰骶干（章节 2.1）。"
+    },
+    {
+     "t": "h3",
+     "en": "Listen and write the structure name",
+     "zh": "听音写出结构名"
+    },
+    {
+     "t": "p",
+     "en": "Play each word, write the English name, then open the answer. Seventeen structures along the course, from the cord to the branches of the dorsal ramus.",
+     "zh": "播放每个词，写出英文结构名，再打开答案。共 17 个结构，沿走行从脊髓一直到后支的分支。"
+    },
+    {
+     "t": "listen",
+     "words": [
+      [
+       "Conus medullaris",
+       "脊髓圆锥"
+      ],
+      [
+       "Cauda equina",
+       "马尾"
+      ],
+      [
+       "Lumbar spinal nerve",
+       "腰神经"
+      ],
+      [
+       "Intervertebral foramen",
+       "椎间孔"
+      ],
+      [
+       "Dorsal root ganglion",
+       "背根神经节"
+      ],
+      [
+       "Traversing nerve root",
+       "走行神经根"
+      ],
+      [
+       "Exiting nerve root",
+       "出口神经根"
+      ],
+      [
+       "Dorsal ramus",
+       "后支"
+      ],
+      [
+       "Ventral ramus",
+       "前支"
+      ],
+      [
+       "Intertransverse ligament",
+       "横突间韧带"
+      ],
+      [
+       "Medial branch",
+       "内侧支"
+      ],
+      [
+       "Intermediate branch",
+       "中间支"
+      ],
+      [
+       "Lateral branch",
+       "外侧支"
+      ],
+      [
+       "Superior cluneal nerves",
+       "臀上皮神经"
+      ],
+      [
+       "Sinuvertebral nerve",
+       "窦椎神经"
+      ],
+      [
+       "Zygapophyseal joint",
+       "关节突关节"
+      ],
+      [
+       "Lumbosacral trunk",
+       "腰骶干"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Type from memory",
+     "zh": "凭记忆打出来"
+    },
+    {
+     "t": "p",
+     "en": "Type each answer in the box without looking, then open the reference answer (the chapter's wording) and mark what you missed. Your text stays in this browser.",
+     "zh": "不看资料，在框里打出答案，再打开参考答案（章节原文），标出漏掉的地方。你打的内容只保存在这个浏览器里。"
+    },
+    {
+     "t": "notes",
+     "id": "1202-exit",
+     "prompt": [
+      "Exit rule: which root leaves through the L4–L5 foramen, which root crosses the L4–L5 disc, and why?",
+      "出孔规律：从 L4–L5 椎间孔穿出的是哪条神经根？越过 L4–L5 椎间盘的是哪条？为什么？"
+     ],
+     "answer": [
+      "Each lumbar spinal nerve leaves the vertebral column below the vertebra of the same number: at each disc level the exiting root hooks around the pedicle above the disc. The next root down, the traversing root, runs past the same disc to exit one level lower; it passes close to the disc and is the root that a disc herniation most often affects, whereas the exiting root is seldom compressed. At L4–L5 the exiting root is L4 and the traversing root is L5, which is why a paracentral or posterolateral L4–L5 herniation usually gives L5 symptoms and a far-lateral one gives L4 symptoms.",
+      "每条腰神经都在同序数椎骨的下方离开脊柱：在每个椎间盘平面，出口根绕过该椎间盘上方的椎弓根穿出。下一条神经根，即走行根，越过同一椎间盘，在下一节段穿出；它紧贴椎间盘经过，是椎间盘突出最常累及的神经根，而出口根很少受压。在 L4–L5 平面，出口根是 L4，走行根是 L5，因此 L4–L5 旁中央型或后外侧型突出通常表现为 L5 症状，极外侧型突出则表现为 L4 症状。"
+     ]
+    },
+    {
+     "t": "notes",
+     "id": "1202-rami",
+     "prompt": [
+      "From cord to rami: where does the cord end, how is a lumbar spinal nerve formed, and how does it divide?",
+      "从脊髓到分支：脊髓在哪里终止？腰神经怎样形成？它怎样分支？"
+     ],
+     "answer": [
+      "In adults the spinal cord usually ends at the L1–L2 vertebral level, most often opposite the L1/L2 disc. Below the conus, the lumbar, sacral and coccygeal nerve roots continue downward as the cauda equina; because the cord ends far above the lower foramina, each root must travel downward before it exits. At its own level, the dorsal (posterior, sensory) root and the ventral (anterior, motor) root of each segment unite at the intervertebral foramen to form one lumbar spinal nerve. Near its exit from the intervertebral foramen, each lumbar spinal nerve divides into two rami. The dorsal ramus, usually the smaller, turns backward to the deep back muscles, the facet joints and the skin of the back. The ventral ramus, the larger, runs forward: the ventral rami of L1–L4 join within psoas major to form the lumbar plexus, and fibres of L4 join L5 as the lumbosacral trunk.",
+      "成人脊髓圆锥通常终止于第 1–2 腰椎水平，最常见于 L1/L2 椎间盘平面。在脊髓圆锥以下，腰、骶、尾神经根继续下行，构成马尾；由于脊髓终止位置远高于下位椎间孔，每条神经根都须先向下走行一段才能穿出。到达本节段水平时，该节段的背根（后根，感觉性）与腹根（前根，运动性）在椎间孔处汇合，形成一条腰神经。每条腰神经在出椎间孔后不久分为两支。后支通常较细，转向后方，分布于背部深层肌、关节突关节和背部皮肤。前支较粗，走向前方：L1–L4 前支在腰大肌内汇合组成腰丛，部分 L4 纤维与 L5 合成腰骶干。"
+     ]
+    },
+    {
+     "t": "notes",
+     "id": "1202-dr",
+     "prompt": [
+      "Dorsal ramus: its course, its branches and what each branch supplies.",
+      "后支：走行、分支，以及每条分支支配什么。"
+     ],
+     "answer": [
+      "The dorsal ramus is one of the two terminal branches of each lumbar spinal nerve and is usually the smaller. It branches off near the exit from the intervertebral foramen, turns backward through the intertransverse ligament and muscle, and divides into a medial branch and a lateral branch; a variable intermediate branch is also described. The lateral branches reach iliocostalis and spinalis, the intermediate (and lateral) branches longissimus, and the medial branches multifidus, the rotatores and interspinales. Through its branches the dorsal ramus also supplies the skin of the back and upper buttock (sensory) and the synovial facet joints.",
+      "后支是每条腰神经的两条终支之一，通常较前支细小。它在腰神经出椎间孔后不久分出，转向后方穿过横突间韧带和横突间肌，分为内侧支和外侧支；资料还描述了一条不恒定的中间支。外侧支到髂肋肌和棘肌，中间支（及外侧支）到最长肌，内侧支到多裂肌、回旋肌和棘间肌。通过其分支，后支还支配背部和臀上部皮肤（感觉）以及滑膜性关节突关节。"
+     ]
+    },
+    {
+     "t": "notes",
+     "id": "1202-mb",
+     "prompt": [
+      "Medial branch: its course over the transverse process, and the two medial branches that supply the L4–L5 facet joint.",
+      "内侧支：它怎样越过横突？L4–L5 关节突关节由哪两条内侧支支配？"
+     ],
+     "answer": [
+      "After the dorsal ramus passes through the intertransverse ligament and the medial intertransverse muscle, the medial branches of L1–L4 cross the top of the transverse process one level below. Each lies in the groove where the root of that transverse process meets the root of the superior articular process of the same vertebra, held tightly there by the mamillo-accessory ligament, which bridges the mamillary and accessory processes; the nerve passes beneath this ligament. It then runs medially and downward across the lamina deep to multifidus. Each medial branch sends one articular twig to the joint at its own level and one to the joint below. A facet joint therefore receives two medial branches, usually from the same level and the level above: the L4–L5 joint receives the L3 and L4 medial branches.",
+      "后支穿过横突间韧带和腰内侧横突间肌后，L1–L4 的内侧支越过下一节段横突的上缘。每条内侧支位于该横突根部与同一椎骨上关节突根部交界处形成的沟内，被连接乳突与副突的乳突副突韧带紧紧压在沟内，神经从该韧带深面通过。随后它向内下方越过椎弓板，位于多裂肌深面。每条内侧支向本节段的关节和下一节段的关节各发出一支关节支。因此每个关节突关节接受两条内侧支，通常来自同一节段和上一节段：L4–L5 关节接受 L3 和 L4 内侧支。"
+     ]
+    },
+    {
+     "t": "notes",
+     "id": "1202-scn",
+     "prompt": [
+      "Lateral branch and superior cluneal nerves: course, skin territory and where they can be entrapped.",
+      "外侧支与臀上皮神经：走行、皮肤分布区，以及在哪里可能卡压。"
+     ],
+     "answer": [
+      "The lateral branch leaves the dorsal ramus immediately after the ramus passes through the intertransverse ligament and runs downward, backward and laterally, deep to the iliocostalis and longissimus parts of the lumbar erector spinae; there is typically no lateral branch at L5. The upper three lateral branches (L1–L3) emerge from the lateral border of iliocostalis lumborum, pierce the posterior layer of the thoracolumbar fascia and become cutaneous over the buttock as the superior cluneal nerves, which supply the skin of the upper buttock and over the posterior iliac crest. They cross the posterior iliac crest, where the medial branch of the superior cluneal nerves passes through an osteofibrous tunnel formed by the thoracolumbar fascia and the iliac crest, usually about 7 cm from the midline (reported distances vary). Entrapment in the osteofibrous tunnel, or where the nerves pierce the thoracolumbar fascia, is a cause of low back pain.",
+      "后支穿过横突间韧带后立即发出外侧支，在腰部竖脊肌的髂肋肌和最长肌深面向下、向后、向外走行；L5 通常没有外侧支。上三条外侧支（L1–L3）自腰髂肋肌外侧缘穿出，穿过胸腰筋膜后层，在臀区浅出成为皮神经，即臀上皮神经，分布于臀上部及髂嵴后部的皮肤。它们越过髂嵴后部；在此处，臀上皮神经内侧支穿过由胸腰筋膜和髂嵴围成的骨纤维管，该处通常距后正中线约 7 cm（各资料给出的距离不同）。在骨纤维管内或神经穿出胸腰筋膜处发生的卡压是下背痛的原因之一。"
+     ]
+    },
+    {
+     "t": "notes",
+     "id": "1202-roots",
+     "prompt": [
+      "Dermatome and myotome: define both, then give the key sensory point, key muscle and reflex of L4, L5 and S1.",
+      "皮节和肌节：分别下定义，再写出 L4、L5、S1 的关键感觉点、关键肌和反射。"
+     ],
+     "answer": [
+      "A dermatome is the area of skin supplied by nerves arising from a single spinal root, and a myotome is the group of skeletal muscles that a single spinal nerve innervates. ISNCSCI key sensory points: L4 the medial malleolus; L5 the dorsum of the foot at the third metatarsophalangeal joint; S1 the lateral heel (calcaneus). ISNCSCI key muscles: L4 the ankle dorsiflexors (tibialis anterior); L5 the long toe extensors (extensor hallucis longus); S1 the ankle plantar flexors (gastrocnemius and soleus). Reflexes: the patellar reflex, tested mainly at L4; the medial hamstring (semitendinosus and semimembranosus) reflex, L5; the Achilles reflex, usually S1. Sources differ on several of these (chapter 4.3).",
+      "皮节是由单一脊神经根发出的神经所分布的皮肤区域；肌节是单一脊神经所支配的一组骨骼肌。ISNCSCI 关键感觉点：L4 内踝；L5 足背第 3 跖趾关节处；S1 足跟外侧（跟骨）。ISNCSCI 关键肌：L4 踝背屈肌群（胫骨前肌）；L5 趾长伸肌群（拇长伸肌）；S1 踝跖屈肌群（腓肠肌和比目鱼肌）。反射：膝反射主要检测 L4；内侧腘绳肌（半腱肌和半膜肌）反射对应 L5；跟腱反射通常归于 S1。其中好几项各资料说法不一（章节 4.3）。"
+     ]
+    },
+    {
+     "t": "notes",
+     "id": "1202-compress",
+     "prompt": [
+      "Compression points: where is the traversing root caught, where the exiting root, and what changes when the dorsal root ganglion is involved?",
+      "受压点：走行根在哪里受压？出口根在哪里受压？累及背根神经节时有什么不同？"
+     ],
+     "answer": [
+      "A posterolateral herniation, also called a paracentral, subarticular or lateral recess herniation, usually compresses the traversing nerve root as it enters the lateral recess. The exiting root is seldom affected, except by a far-lateral (foraminal or extraforaminal) herniation, which compresses the exiting root at the index level and most often involves the L4 nerve root, or by a very large posterolateral herniation that extends into the foraminal zone. Foraminal stenosis compresses the exiting nerve root against the pedicle above (vertical stenosis) or between the superior articular facet and the posterior vertebral body (transverse stenosis). Foraminal and extraforaminal herniations can compress the dorsal root ganglion, so their pain may have a burning or dysaesthetic quality.",
+      "后外侧突出（又称旁中央型、关节下区型或侧隐窝型突出）通常在走行神经根进入侧隐窝时压迫它。出口神经根很少受累；例外是极外侧型（椎间孔型或椎间孔外型）突出，它在本节段压迫出口神经根，最常累及 L4 神经根；或是延伸到椎间孔区的巨大后外侧突出。椎间孔狭窄会把出口神经根压向上方的椎弓根（垂直型狭窄），或夹在上关节突与椎体后缘之间（横向型狭窄）。椎间孔型和椎间孔外型突出可压迫背根神经节，因此其疼痛可呈烧灼样或感觉异常样。"
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Check against the chapter's figures",
+     "zh": "对照章节原图"
+    },
+    {
+     "t": "fig",
+     "n": "04",
+     "en": "Chapter figure 09, reused unchanged: the lumbar spine from behind with the laminae and spinous processes see-through. The cord ends at the conus medullaris (about the L1–L2 vertebrae); below it the roots run down in the dural sac as the cauda equina, and each leaves below the vertebra of the same number (the L4 root exits at L4–L5). Outside the foramen each nerve splits into a dorsal ramus and a ventral ramus. The ventral rami are drawn dashed because they lie in front of the bone: L1–L4 form the lumbar plexus in psoas major (femoral nerve L2–L4), and L4–S3 join the sciatic nerve.",
+     "zh": "章节图 09，原样复用：腰椎后面观，椎板和棘突画成半透明。脊髓止于脊髓圆锥（约第 1–2 腰椎）；其下方的神经根在硬脊膜囊内下行，组成马尾，每条都在同序数椎骨下方穿出（L4 神经根从 L4–L5 穿出）。出椎间孔后，每条神经分为后支和前支。前支在骨的前方，所以画成虚线：L1–L4 前支在腰大肌内组成腰丛（股神经 L2–L4），L4–S3 汇成坐骨神经。"
+    },
+    {
+     "t": "fig",
+     "n": "05",
+     "en": "Chapter figure 10, reused unchanged. A: the L4 level from above. The dorsal ramus turns backward and splits into a medial branch (to multifidus and the facet joint), a variable intermediate branch (to longissimus) and a lateral branch (to iliocostalis); the sinuvertebral nerve runs back to the posterior longitudinal ligament and the back of the disc. B: the right side from behind. Each facet joint receives two medial branches (L4–L5: L3 and L4; L5–S1: L4 and L5), and the L3 lateral branch runs down and laterally toward the iliac crest.",
+     "zh": "章节图 10，原样复用。A：第 4 腰椎平面上面观。后支转向后方，分为内侧支（到多裂肌和关节突关节）、不恒定的中间支（到最长肌）和外侧支（到髂肋肌）；窦椎神经返回，分布于后纵韧带和椎间盘后部。B：右侧后面观。每个关节突关节接受两条内侧支（L4–L5：L3 和 L4；L5–S1：L4 和 L5），L3 外侧支向外下方走向髂嵴。"
+    },
+    {
+     "t": "h3",
+     "en": "Segments, course, supply and compression points",
+     "zh": "节段、走行、支配和受压点"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Structure<span class=\"translation\" lang=\"zh-Hans\">结构</span></th><th>Segments<span class=\"translation\" lang=\"zh-Hans\">节段</span></th><th>Course<span class=\"translation\" lang=\"zh-Hans\">走行</span></th><th>Supplies<span class=\"translation\" lang=\"zh-Hans\">支配</span></th><th>Compressed or entrapped<span class=\"translation\" lang=\"zh-Hans\">受压或卡压点</span></th></tr></thead><tbody><tr><td><span lang=\"en\">Lumbar spinal nerve</span><span class=\"translation\" lang=\"zh-Hans\">腰神经</span></td><td><span lang=\"en\">L1–L5, five pairs</span><span class=\"translation\" lang=\"zh-Hans\">L1–L5，共 5 对</span></td><td><span lang=\"en\">Roots run down (the cauda equina carries roughly the lower three to five lumbar pairs), unite at the intervertebral foramen and leave below the vertebra of the same number</span><span class=\"translation\" lang=\"zh-Hans\">神经根下行（马尾大约包含下部 3–5 对腰神经根），在椎间孔处汇合，在同序数椎骨下方穿出</span></td><td><span lang=\"en\">Through its two rami: the back (dorsal ramus); the plexuses and the leg (ventral ramus)</span><span class=\"translation\" lang=\"zh-Hans\">经两条分支：背部（后支）；神经丛和下肢（前支）</span></td><td><span lang=\"en\">Traversing root at the lateral recess (paracentral herniation); exiting root in or just outside the foramen (far-lateral, that is foraminal or extraforaminal, herniation; foraminal stenosis)</span><span class=\"translation\" lang=\"zh-Hans\">走行根在侧隐窝（旁中央型突出）；出口根在椎间孔内或孔外（极外侧型即椎间孔型或椎间孔外型突出；椎间孔狭窄）</span></td></tr><tr><td><span lang=\"en\">Dorsal ramus</span><span class=\"translation\" lang=\"zh-Hans\">后支</span></td><td><span lang=\"en\">Each lumbar spinal nerve, L1–L5</span><span class=\"translation\" lang=\"zh-Hans\">L1–L5 每条腰神经</span></td><td><span lang=\"en\">Turns backward through the intertransverse ligament and muscle, then divides into medial, lateral and (variable) intermediate branches</span><span class=\"translation\" lang=\"zh-Hans\">转向后方穿过横突间韧带和横突间肌，再分为内侧支、外侧支和不恒定的中间支</span></td><td><span lang=\"en\">Deep paraspinal muscles (motor), skin of the back and upper buttock (sensory), facet joints</span><span class=\"translation\" lang=\"zh-Hans\">背部深层椎旁肌（运动）、背部和臀上部皮肤（感觉）、关节突关节</span></td><td><span lang=\"en\">Through its branches (rows below); the medial branches supply no sensation or muscles in the limbs</span><span class=\"translation\" lang=\"zh-Hans\">经其分支（见下面几行）；内侧支不负责四肢的感觉或肌肉</span></td></tr><tr><td><span lang=\"en\">Medial branch</span><span class=\"translation\" lang=\"zh-Hans\">内侧支</span></td><td><span lang=\"en\">L1–L5</span><span class=\"translation\" lang=\"zh-Hans\">L1–L5</span></td><td><span lang=\"en\">L1–L4 cross the top of the transverse process one level below, under the mamillo-accessory ligament, then down across the lamina deep to multifidus</span><span class=\"translation\" lang=\"zh-Hans\">L1–L4 越过下一节段横突上缘，从乳突副突韧带深面通过，再向下越过椎弓板，位于多裂肌深面</span></td><td><span lang=\"en\">Multifidus, rotatores, interspinales and the interspinous ligament; facet joints, each from two levels</span><span class=\"translation\" lang=\"zh-Hans\">多裂肌、回旋肌、棘间肌和棘间韧带；关节突关节（每个关节两个节段）</span></td><td><span lang=\"en\">Carries facet joint pain: the target of medial branch blocks and radiofrequency denervation</span><span class=\"translation\" lang=\"zh-Hans\">传导关节突关节痛：内侧支阻滞和射频去神经治疗的靶点</span></td></tr><tr><td><span lang=\"en\">Lateral branch and superior cluneal nerves</span><span class=\"translation\" lang=\"zh-Hans\">外侧支与臀上皮神经</span></td><td><span lang=\"en\">Lateral branch: none at L5, typically. Superior cluneal nerves: L1–L3 classically; studies report T11 or T12 to L5</span><span class=\"translation\" lang=\"zh-Hans\">外侧支：L5 通常没有。臀上皮神经：经典为 L1–L3；研究报告可从 T11 或 T12 到 L5</span></td><td><span lang=\"en\">Deep to iliocostalis and longissimus; L1–L3 pierce the posterior layer of the thoracolumbar fascia and cross the posterior iliac crest</span><span class=\"translation\" lang=\"zh-Hans\">在髂肋肌和最长肌深面；L1–L3 穿过胸腰筋膜后层，越过髂嵴后部</span></td><td><span lang=\"en\">Mainly iliocostalis lumborum; skin of the upper buttock and over the posterior iliac crest</span><span class=\"translation\" lang=\"zh-Hans\">主要是腰髂肋肌；臀上部及髂嵴后部的皮肤</span></td><td><span lang=\"en\">Osteofibrous tunnel at the posterior iliac crest (medial branch of the superior cluneal nerves, usually about 7 cm from the midline; reported distances vary), or where the nerves pierce the fascia</span><span class=\"translation\" lang=\"zh-Hans\">髂嵴后部的骨纤维管（臀上皮神经内侧支，通常距后正中线约 7 cm；各资料给出的距离不同），或神经穿出筋膜处</span></td></tr><tr><td><span lang=\"en\">Ventral ramus</span><span class=\"translation\" lang=\"zh-Hans\">前支</span></td><td><span lang=\"en\">L1–L5; the plexus usually adds T12</span><span class=\"translation\" lang=\"zh-Hans\">L1–L5；腰丛通常还有 T12 参与</span></td><td><span lang=\"en\">Runs forward; L1–L4 join within psoas major as the lumbar plexus; L4 fibres join L5 as the lumbosacral trunk</span><span class=\"translation\" lang=\"zh-Hans\">走向前方；L1–L4 在腰大肌内组成腰丛；部分 L4 纤维与 L5 合成腰骶干</span></td><td><span lang=\"en\">Psoas major, quadratus lumborum (with T12), usually the lateral intertransversarii; the femoral (L2–L4) and sciatic (L4–S3) nerves</span><span class=\"translation\" lang=\"zh-Hans\">腰大肌、腰方肌（与 T12 一起），通常还有腰外侧横突间肌；股神经（L2–L4）和坐骨神经（L4–S3）</span></td><td><span lang=\"en\">Outside today's items (chapter 2.3)</span><span class=\"translation\" lang=\"zh-Hans\">不属于今天的条目（章节 2.3）</span></td></tr><tr><td><span lang=\"en\">Sinuvertebral nerve</span><span class=\"translation\" lang=\"zh-Hans\">窦椎神经</span></td><td><span lang=\"en\">Usually two roots: somatic from the ventral ramus, autonomic from the grey ramus communicans</span><span class=\"translation\" lang=\"zh-Hans\">通常有两个根：躯体根来自前支，自主神经根来自灰交通支</span></td><td><span lang=\"en\">Recurrent: back through the intervertebral foramen into the vertebral canal</span><span class=\"translation\" lang=\"zh-Hans\">返行：经椎间孔回到椎管</span></td><td><span lang=\"en\">Posterior annulus fibrosus, posterior longitudinal ligament, vertebral periosteum, ventral dura, epidural vessels</span><span class=\"translation\" lang=\"zh-Hans\">纤维环后部、后纵韧带、椎体骨膜、硬脊膜腹侧面、硬膜外隙血管</span></td><td><span lang=\"en\">Regarded as one of the main structures in lumbar discogenic pain</span><span class=\"translation\" lang=\"zh-Hans\">被视为腰椎间盘源性疼痛的主要相关结构之一</span></td></tr></tbody></table></div>",
+     "md": "| Structure · 结构 | Segments · 节段 | Course · 走行 | Supplies · 支配 | Compressed or entrapped · 受压或卡压点 |\n|---|---|---|---|---|\n| Lumbar spinal nerve · 腰神经 | L1–L5, five pairs · L1–L5，共 5 对 | Roots run down (the cauda equina carries roughly the lower three to five lumbar pairs), unite at the intervertebral foramen and leave below the vertebra of the same number · 神经根下行（马尾大约包含下部 3–5 对腰神经根），在椎间孔处汇合，在同序数椎骨下方穿出 | Through its two rami: the back (dorsal ramus); the plexuses and the leg (ventral ramus) · 经两条分支：背部（后支）；神经丛和下肢（前支） | Traversing root at the lateral recess (paracentral herniation); exiting root in or just outside the foramen (far-lateral, that is foraminal or extraforaminal, herniation; foraminal stenosis) · 走行根在侧隐窝（旁中央型突出）；出口根在椎间孔内或孔外（极外侧型即椎间孔型或椎间孔外型突出；椎间孔狭窄） |\n| Dorsal ramus · 后支 | Each lumbar spinal nerve, L1–L5 · L1–L5 每条腰神经 | Turns backward through the intertransverse ligament and muscle, then divides into medial, lateral and (variable) intermediate branches · 转向后方穿过横突间韧带和横突间肌，再分为内侧支、外侧支和不恒定的中间支 | Deep paraspinal muscles (motor), skin of the back and upper buttock (sensory), facet joints · 背部深层椎旁肌（运动）、背部和臀上部皮肤（感觉）、关节突关节 | Through its branches (rows below); the medial branches supply no sensation or muscles in the limbs · 经其分支（见下面几行）；内侧支不负责四肢的感觉或肌肉 |\n| Medial branch · 内侧支 | L1–L5 · L1–L5 | L1–L4 cross the top of the transverse process one level below, under the mamillo-accessory ligament, then down across the lamina deep to multifidus · L1–L4 越过下一节段横突上缘，从乳突副突韧带深面通过，再向下越过椎弓板，位于多裂肌深面 | Multifidus, rotatores, interspinales and the interspinous ligament; facet joints, each from two levels · 多裂肌、回旋肌、棘间肌和棘间韧带；关节突关节（每个关节两个节段） | Carries facet joint pain: the target of medial branch blocks and radiofrequency denervation · 传导关节突关节痛：内侧支阻滞和射频去神经治疗的靶点 |\n| Lateral branch and superior cluneal nerves · 外侧支与臀上皮神经 | Lateral branch: none at L5, typically. Superior cluneal nerves: L1–L3 classically; studies report T11 or T12 to L5 · 外侧支：L5 通常没有。臀上皮神经：经典为 L1–L3；研究报告可从 T11 或 T12 到 L5 | Deep to iliocostalis and longissimus; L1–L3 pierce the posterior layer of the thoracolumbar fascia and cross the posterior iliac crest · 在髂肋肌和最长肌深面；L1–L3 穿过胸腰筋膜后层，越过髂嵴后部 | Mainly iliocostalis lumborum; skin of the upper buttock and over the posterior iliac crest · 主要是腰髂肋肌；臀上部及髂嵴后部的皮肤 | Osteofibrous tunnel at the posterior iliac crest (medial branch of the superior cluneal nerves, usually about 7 cm from the midline; reported distances vary), or where the nerves pierce the fascia · 髂嵴后部的骨纤维管（臀上皮神经内侧支，通常距后正中线约 7 cm；各资料给出的距离不同），或神经穿出筋膜处 |\n| Ventral ramus · 前支 | L1–L5; the plexus usually adds T12 · L1–L5；腰丛通常还有 T12 参与 | Runs forward; L1–L4 join within psoas major as the lumbar plexus; L4 fibres join L5 as the lumbosacral trunk · 走向前方；L1–L4 在腰大肌内组成腰丛；部分 L4 纤维与 L5 合成腰骶干 | Psoas major, quadratus lumborum (with T12), usually the lateral intertransversarii; the femoral (L2–L4) and sciatic (L4–S3) nerves · 腰大肌、腰方肌（与 T12 一起），通常还有腰外侧横突间肌；股神经（L2–L4）和坐骨神经（L4–S3） | Outside today's items (chapter 2.3) · 不属于今天的条目（章节 2.3） |\n| Sinuvertebral nerve · 窦椎神经 | Usually two roots: somatic from the ventral ramus, autonomic from the grey ramus communicans · 通常有两个根：躯体根来自前支，自主神经根来自灰交通支 | Recurrent: back through the intervertebral foramen into the vertebral canal · 返行：经椎间孔回到椎管 | Posterior annulus fibrosus, posterior longitudinal ligament, vertebral periosteum, ventral dura, epidural vessels · 纤维环后部、后纵韧带、椎体骨膜、硬脊膜腹侧面、硬膜外隙血管 | Regarded as one of the main structures in lumbar discogenic pain · 被视为腰椎间盘源性疼痛的主要相关结构之一 |"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "① 后根（dorsal root）不是后支（dorsal ramus）：后根是感觉根，在椎间孔处和前根汇合成腰神经；后支是腰神经出孔后分出的一支，支配背部深层肌、关节突关节和背部皮肤。② 内侧支的编号：L1–L4 内侧支越过的是低一个节段的横突，例如 L4 内侧支越过第 5 腰椎横突；有的资料只写每条内侧支越过“各自的”横突，读资料时要看清用的是哪种编号（章节 2.2）。③ 臀上皮神经卡压也可有酷似坐骨神经痛的下肢症状：章节 4.2 引用的尸体研究描述其牵涉痛可放射至大腿后侧、小腿，偶达足部（假性坐骨神经痛），但这条神经来自后支的皮支；Isu 等的诊断标准看的是髂嵴后部的触发点、按压时的蒂内尔征，以及阻滞后症状缓解（章节 4.2）。"
+    },
+    {
+     "t": "chapter_link"
+    }
+   ],
+   "take": [
+    "Each lumbar spinal nerve leaves below the vertebra of the same number and splits near the foramen: the dorsal ramus serves the back (medial branch to multifidus and two facet joints, lateral branch to iliocostalis and, from L1–L3, the superior cluneal nerves to the upper buttock), and the ventral ramus serves the plexuses and the leg.",
+    "每条腰神经都在同序数椎骨下方出孔，在椎间孔附近分为两支：后支管背部（内侧支到多裂肌和两个关节突关节，外侧支到髂肋肌，L1–L3 外侧支延续为臀上皮神经、分布到臀上部），前支组成神经丛并管下肢。"
+   ]
+  }
+ ]
+}
