@@ -1,0 +1,30 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-04/build/2026-12-04-第8周-六项腰椎特殊检查与腰椎骨盆节律口述.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-lumbar-special-tests",
+    "consolidate-lumbopelvic-rhythm"
+  ],
+  "figures": 7,
+  "say_buttons": 31,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/chapter-new-lumbar-special-tests.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/chapter-consolidate-lumbopelvic-rhythm.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/figure-05.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/figure-06.png",
+    "/home/claude/dpt-study/daily/days/2026-12-04/build/qa/figure-07.png"
+  ],
+  "flashcards": 0
+}

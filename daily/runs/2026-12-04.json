@@ -1,0 +1,636 @@
+{
+ "date": "2026-12-04",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-04T02:09:02+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 8,
+      "chapter": "lumbar",
+      "entries": [
+       [
+        "N-7",
+        [
+         "Straight leg raise test",
+         "Crossed straight leg raise test",
+         "Slump test",
+         "Femoral nerve tension test",
+         "Prone instability test",
+         "Stork test"
+        ],
+        [
+         "F-1"
+        ]
+       ],
+       [
+        "O-6",
+        [
+         "Lumbopelvic rhythm 腰椎-骨盆节律",
+         "Feedforward activation 前馈激活"
+        ],
+        [
+         "F-12"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-04T03:18:00+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-04/content.json",
+      "figures": "daily/days/2026-12-04/figures.py",
+      "fingerprint": "56bcc35e178778e9"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-04T10:18:26+00:00",
+     "evidence": {
+      "svgs": [
+       "01-直腿抬高与交叉直腿抬高.svg",
+       "02-坍塌试验.svg",
+       "03-股神经牵拉试验.svg",
+       "04-俯卧不稳定试验.svg",
+       "05-单腿过伸试验.svg",
+       "06-检查准确性对比.svg",
+       "07-腰椎骨盆节律与前馈激活.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-04T10:18:26+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-04T10:18:26+00:00",
+     "evidence": {
+      "date": "2026-12-04",
+      "out": "2026-12-04-第8周-六项腰椎特殊检查与腰椎骨盆节律口述",
+      "chapters": 2,
+      "figure_occurrences": 7,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05",
+       "06",
+       "07"
+      ],
+      "model_links": [
+       "deltoid"
+      ],
+      "html_bytes": 393041
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-04T10:18:35+00:00",
+     "evidence": {
+      "figures": 7,
+      "say_buttons": 31,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 35
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-04T10:19:02+00:00",
+     "evidence": {
+      "viewed": 35,
+      "notes": "Viewed all 35 screenshots of the 09:52 build with Read; after the last one-sentence wording fix the build was regenerated at 10:18, md5 comparison showed only chapter-consolidate-lumbopelvic-rhythm-1, -2, -8 and -9 changed, and those four were viewed again. Checked: English first and Chinese second throughout; no text cut off or overlapping; figure labels readable and not covering the bodies; leaders end on the structure named (hypothenar hand on the spinous process in figure 04, sensitising arr",
+      "fixed": [
+       "Figure 02: examiner's hand removed from the neck in step 3 and step-3 note names the neck hand",
+       "Figure 04: reinforcing second hand removed; panel B lifted leg redrawn with a straight knee; panel B subtitle says holding the table is optional",
+       "Figure 03: bottom note rewritten to give each source's pain location",
+       "Figure 06: Stankovic 1999 row added; prone instability Chinese label changed to 稳定性训练成功",
+       "Summary table: Markdown twin added so the table appears in the .md edition, with a blank line after it"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-04T10:19:03+00:00",
+     "evidence": {
+      "entries": 14,
+      "learned_acupoints": 20,
+      "learned_muscles": 17,
+      "page": "site/public/daily/2026-12-04/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-04T10:19:03+00:00",
+     "evidence": {
+      "cards": 45,
+      "acupoints": 32,
+      "muscles": 13,
+      "due_on_2026-12-04": 0
+     }
+    }
+   },
+   "started": "2026-12-04T02:09:02+00:00",
+   "fingerprint": "74f3c8549c439c64"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-04T02:09:02+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T02:09:02+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T03:18:00+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:18:00+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:18:00+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:18:00+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:18:16+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:18:16+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T03:44:16+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:44:16+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:44:16+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:44:23+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T03:44:23+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T04:17:03+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T04:17:03+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T04:17:04+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T04:17:11+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T04:17:11+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T05:01:25+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:01:25+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:01:25+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:01:33+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:01:33+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T05:32:22+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:32:22+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:32:22+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:32:30+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T05:32:30+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T06:01:44+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:01:44+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:01:44+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:01:52+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:01:52+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T06:30:32+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:30:32+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:30:32+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:30:40+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T06:30:40+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T07:00:30+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:00:30+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:00:30+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:00:39+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:00:39+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T07:30:36+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:30:36+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:30:37+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:30:45+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:30:45+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T07:59:25+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:59:25+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:59:25+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:59:34+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T07:59:34+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T08:25:48+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:25:48+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:25:48+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:25:57+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:25:57+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T08:57:24+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:57:24+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:57:24+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:57:32+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T08:57:32+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T09:25:35+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:25:35+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:25:35+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:25:44+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:25:44+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T09:52:28+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:52:28+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:52:28+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:52:38+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T09:52:38+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T10:18:26+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T10:18:26+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T10:18:26+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T10:18:35+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T10:18:35+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-04T10:19:02+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T10:19:03+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-04T10:19:03+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 8,
+ "chapter": "lumbar",
+ "out": "2026-12-04-第8周-六项腰椎特殊检查与腰椎骨盆节律口述"
+}

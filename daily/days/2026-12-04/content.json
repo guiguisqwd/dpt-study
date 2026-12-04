@@ -1,0 +1,1174 @@
+{
+ "schema": "dpt-daily-pack/2",
+ "date": "2026-12-04",
+ "kind": "supplement",
+ "week": 8,
+ "chapter": "lumbar",
+ "chapter_name": "背部与腰椎 Back and lumbar spine",
+ "slug_zh": "六项腰椎特殊检查与腰椎骨盆节律口述",
+ "title": {
+  "zh": "六项腰椎特殊检查：怎么做、能信几分 · 夯实：腰椎-骨盆节律与前馈激活口述",
+  "en": "Six lumbar special tests, how to do them and how far to trust them · consolidate the lumbopelvic rhythm and feedforward activation aloud"
+ },
+ "description": "DPT 每日包 · 第 8 周周五（12-04）。新：直腿抬高、交叉直腿抬高、坍塌、股神经牵拉、俯卧不稳定、单腿过伸六项检查的做法、阳性标准和准确性数字（连同研究人群和参考标准）；夯实：凭记忆口述腰椎-骨盆节律和前馈激活。",
+ "brand_sub": "第 8 周周五 · 12/04",
+ "today_line": "新：六项腰椎特殊检查（做法、阳性标准、准确性）· 夯实：腰椎-骨盆节律与前馈激活口述 · 自查 6 + 4 题",
+ "study_plan": [
+  [
+   "新内容（45 分钟）",
+   "01 章：先读“先看懂数字”两段，再逐项看检查的图、做法和准确性，最后对照图 06 和总表，答 6 道自查题"
+  ],
+  [
+   "夯实（25 分钟）",
+   "02 章：先看图 07，再盖住答案，按提示逐条大声说出来，说完再对答案，最后答 4 道自查题"
+  ],
+  [
+   "动手（10 分钟）",
+   "找一位同学，按图 01 到 05 互相摆一遍体位，边做边说出每一步和阳性标准"
+  ]
+ ],
+ "footer": "DPT 每日包 · 第 8 周周五（12-04）· 本周章节：背部与腰椎 Back and lumbar spine（知识库 library/lumbar）· 01 章只用实际打开核对过的来源，列在页末，只读到摘要的在正文中注明；02 章的事实取自本周章节及其引用的原文（直接引用处已注明）；准确性数字要连同研究人群和参考标准一起读；学习材料，不代替临床判断。",
+ "tags": {
+  "vertical": [
+   "检查评估/腰椎/特殊检查",
+   "检查评估/腰椎/腰椎神经根病",
+   "循证方法学/诊断准确性",
+   "病理学/腰椎/腰椎间盘突出",
+   "病理学/腰椎/椎弓峡部裂",
+   "病理学/腰椎/腰椎节段性不稳",
+   "运动学/生物力学/腰椎/腰椎-骨盆节律",
+   "神经科学/运动控制/前馈激活",
+   "解剖学/背部/腰背部固有肌",
+   "解剖学/腹壁/腹横肌"
+  ],
+  "horizontal": [
+   "特殊检查",
+   "敏感度与特异度",
+   "体位示意图",
+   "口述练习",
+   "来源不一致",
+   "结构→检查链"
+  ]
+ },
+ "figures": {
+  "01": "直腿抬高与交叉直腿抬高",
+  "02": "坍塌试验",
+  "03": "股神经牵拉试验",
+  "04": "俯卧不稳定试验",
+  "05": "单腿过伸试验",
+  "06": "检查准确性对比",
+  "07": "腰椎骨盆节律与前馈激活"
+ },
+ "pronunciation": {
+  "Straight leg raise": [
+   "/streɪt lɛɡ reɪz/",
+   "STRAYT LEG RAYZ",
+   "https://www.merriam-webster.com/dictionary/raise"
+  ],
+  "Crossed straight leg raise": [
+   "/krɔst streɪt lɛɡ reɪz/",
+   "KRAWST STRAYT LEG RAYZ",
+   "https://www.merriam-webster.com/dictionary/crossed"
+  ],
+  "Slump test": [
+   "/slʌmp tɛst/",
+   "SLUMP TEST",
+   "https://www.merriam-webster.com/dictionary/slump"
+  ],
+  "Sensitivity": [
+   "/ˌsɛnsəˈtɪvəti/",
+   "sen-suh-TIV-uh-tee",
+   "https://www.merriam-webster.com/dictionary/sensitivity"
+  ],
+  "Specificity": [
+   "/ˌspɛsəˈfɪsəti/",
+   "spes-uh-FIS-uh-tee",
+   "https://www.merriam-webster.com/dictionary/specificity"
+  ],
+  "Reference standard": [
+   "/ˈrɛfərəns ˈstændərd/",
+   "REF-er-uhns STAN-derd",
+   "https://www.merriam-webster.com/dictionary/reference"
+  ],
+  "Lumbar radiculopathy": [
+   "/ˈlʌmbɚ rəˌdɪkjəˈlɑpəθi/",
+   "LUM-ber ruh-dik-yuh-LAH-puh-thee",
+   "https://www.merriam-webster.com/medical/radiculopathy"
+  ],
+  "Femoral nerve tension test": [
+   "/ˈfɛmərəl ˈnɝv ˈtɛnʃən ˈtɛst/",
+   "FEM-uh-ruhl NURV TEN-shuhn TEST",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Prone knee bend": [
+   "/ˈproʊn ˈni ˈbɛnd/",
+   "PROHN NEE BEND",
+   "https://www.merriam-webster.com/dictionary/prone"
+  ],
+  "Prone instability test": [
+   "/ˈproʊn ˌɪnstəˈbɪləti ˈtɛst/",
+   "PROHN in-stuh-BIL-uh-tee TEST",
+   "https://www.merriam-webster.com/dictionary/instability"
+  ],
+  "Stork test": [
+   "/ˈstɔrk ˈtɛst/",
+   "STORK TEST",
+   "https://www.merriam-webster.com/dictionary/stork"
+  ],
+  "Structural differentiation": [
+   "/ˈstrʌktʃərəl ˌdɪfəˌrɛnʃiˈeɪʃən/",
+   "STRUK-cher-uhl dif-uh-ren-shee-AY-shuhn",
+   "https://www.merriam-webster.com/dictionary/differentiation"
+  ],
+  "Dorsiflexion": [
+   "/ˌdɔrsəˈflɛkʃən/",
+   "dor-suh-FLEK-shuhn",
+   "https://www.merriam-webster.com/medical/dorsiflexion"
+  ],
+  "Likelihood ratio": [
+   "/ˈlaɪkliˌhʊd ˈreɪʃioʊ/",
+   "LYKE-lee-hood RAY-shee-oh",
+   "https://www.merriam-webster.com/dictionary/likelihood"
+  ],
+  "Pre-test probability": [
+   "/ˈpriˌtɛst ˌprɑbəˈbɪləti/",
+   "PREE-test prah-buh-BIL-uh-tee",
+   "https://www.merriam-webster.com/dictionary/probability"
+  ],
+  "Lumbopelvic rhythm": [
+   "/ˌlʌmboʊˈpɛlvɪk ˈrɪðəm/",
+   "lum-boh-PEL-vik RITH-uhm",
+   "https://www.merriam-webster.com/medical/pelvic"
+  ],
+  "Hip-spine coordination": [
+   "/ˈhɪp ˈspaɪn koʊˌɔrdənˈeɪʃən/",
+   "HIP SPYN koh-or-duh-NAY-shuhn",
+   "https://www.merriam-webster.com/dictionary/coordination"
+  ],
+  "Eccentric contraction": [
+   "/ɪkˈsɛntrɪk kənˈtrækʃən/",
+   "ik-SEN-trik kuhn-TRAK-shuhn",
+   "https://www.merriam-webster.com/dictionary/eccentric"
+  ],
+  "Concentric contraction": [
+   "/kənˈsɛntrɪk kənˈtrækʃən/",
+   "kuhn-SEN-trik kuhn-TRAK-shuhn",
+   "https://www.merriam-webster.com/dictionary/concentric"
+  ],
+  "Flexion-relaxation phenomenon": [
+   "/ˈflɛkʃən ˌriˌlækˈseɪʃən fəˈnɑməˌnɑn/",
+   "FLEK-shuhn ree-lak-SAY-shuhn fuh-NAH-muh-nahn",
+   "https://www.merriam-webster.com/dictionary/flexion"
+  ],
+  "Feedforward activation": [
+   "/ˌfidˈfɔrwərd ˌæktəˈveɪʃən/",
+   "feed-FOR-werd ak-tuh-VAY-shuhn",
+   "https://www.merriam-webster.com/dictionary/forward"
+  ],
+  "Electromyography": [
+   "/ɪˌlɛktroʊmaɪˈɑɡrəfi/",
+   "ih-lek-troh-my-AH-gruh-fee",
+   "https://www.merriam-webster.com/medical/electromyography"
+  ],
+  "Intra-abdominal pressure": [
+   "/ˌɪntrə æbˈdɑmənəl ˈprɛʃər/",
+   "in-truh-ab-DAH-muh-nuhl PRESH-er",
+   "https://www.merriam-webster.com/medical/intra-abdominal"
+  ]
+ },
+ "sources": [
+  [
+   "https://www.ncbi.nlm.nih.gov/books/NBK557491/",
+   "Shreffler J, Huecker MR. Diagnostic testing accuracy: sensitivity, specificity, predictive values and likelihood ratios. StatPearls (updated 2023 Mar 6)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418138",
+   "Denegar CR, Cordova ML. Application of statistics in establishing diagnostic certainty. J Athl Train 2012;47(2):233–236"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC487735",
+   "Pewsner D, Battaglia M, Minder C, Marx A, Bucher HC, Egger M. Ruling a diagnosis in or out with \"SpPIn\" and \"SnNOut\": a note of caution. BMJ 2004;329(7459):209–213"
+  ],
+  [
+   "https://www.physio-pedia.com/Straight_Leg_Raise_Test",
+   "Physiopedia. Straight Leg Raise Test"
+  ],
+  [
+   "https://book.physiotutors.com/?p=256",
+   "Physiotutors assessment book. Straight leg raise test"
+  ],
+  [
+   "https://www.ncbi.nlm.nih.gov/books/NBK539717/",
+   "StatPearls. Straight Leg Raise Test"
+  ],
+  [
+   "https://cochranelibrary.com/es/cdsr/doi/10.1002/14651858.CD007431.pub2/full/zh_HANT",
+   "van der Windt DA, Simons E, Riphagen II, et al. Physical examination for lumbar radiculopathy due to disc herniation in patients with low-back pain. Cochrane Database Syst Rev 2010;(2):CD007431 (full text on the Cochrane Library)"
+  ],
+  [
+   "https://www.cochrane.org/evidence/CD007431_physical-examination-diagnosis-lumbar-radiculopathy-due-disc-herniation-patients-low-back-pain-and",
+   "Cochrane. Evidence summary of review CD007431 (van der Windt 2010)"
+  ],
+  [
+   "https://research.vu.nl/files/1856883/156216.pdf",
+   "Devillé WLJM, van der Windt DAWM, Dzaferagić A, Bezemer PD, Bouter LM. The test of Lasègue: systematic review of the accuracy in diagnosing herniated discs. Spine 2000;25(9):1140–1147"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10742430/",
+   "Montaner-Cuello A, Bueno-Gracia E, Rodríguez-Mena D, et al. Is the straight leg raise suitable for the diagnosis of radiculopathy? Analysis of diagnostic accuracy in a phase III study. Healthcare (Basel) 2023;11(24):3138"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579046/",
+   "González Espinosa de los Monteros FJ, Gonzalez-Medina G, Garrido Ardila EM, et al. Use of neurodynamic or orthopedic tension tests for the diagnosis of lumbar and lumbosacral radiculopathies: study of the diagnostic validity. Int J Environ Res Public Health 2020;17(19):7046 (the MRI study cited by the week's chapter)"
+  ],
+  [
+   "https://physio-pedia.com/Crossed_Straight_Leg_Raise_Test",
+   "Physiopedia. Crossed Straight Leg Raise Test"
+  ],
+  [
+   "https://www.physiotutors.com/wiki/crossed-straight-leg-raise-test/",
+   "Physiotutors. Crossed Straight Leg Raise Test"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5483767",
+   "Kamath SU, Kamath SS. Lasègue's sign. J Clin Diagn Res 2017;11(5):RG01–RG02"
+  ],
+  [
+   "https://www.physiotutors.com/wiki/slump-test/",
+   "Physiotutors. Slump Test"
+  ],
+  [
+   "https://www.physio-pedia.com/Slump_Test",
+   "Physiopedia. Slump Test"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565641/",
+   "Walsh J, Flatley M, Johnston N, Bennett K. Slump test: sensory responses in asymptomatic subjects. J Man Manip Ther 2007;15(4):231–238"
+  ],
+  [
+   "https://mspace.lib.umanitoba.ca/bitstreams/c08d27fd-a862-4d3d-95f8-7572d9f333e6/download",
+   "Urban LM. The slump test, a screening tool for neuropathic pain. MSc thesis, University of Manitoba, 2011"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4893951/",
+   "Delitto A, George SZ, Van Dillen L, et al. Low back pain: clinical practice guidelines linked to the International Classification of Functioning, Disability, and Health from the Orthopaedic Section of the American Physical Therapy Association. J Orthop Sports Phys Ther 2012;42(4):A1–A57"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565640/",
+   "Tucker N, Reid D, McNair P. Reliability and measurement error of active knee extension range of motion in a modified slump test position: a pilot study. J Man Manip Ther 2007;15(4):E85–E91"
+  ],
+  [
+   "https://www.scilit.net/publications/a18074e56caff6e8f8297bdfce9ae51e",
+   "Majlesi J, Togay H, Unalan H, Toprak S. The sensitivity and specificity of the Slump and the Straight Leg Raising tests in patients with lumbar disc herniation. J Clin Rheumatol 2008;14(2):87–91 (abstract only)"
+  ],
+  [
+   "https://pubmed.ncbi.nlm.nih.gov/26107044/",
+   "Urban LM, MacNeil BJ. Diagnostic accuracy of the slump test for identifying neuropathic pain in the lower limb. J Orthop Sports Phys Ther 2015;45(8):596–603 (abstract only)"
+  ],
+  [
+   "https://www.physio-pedia.com/Femoral_Nerve_Tension_Test",
+   "Physiopedia. Femoral Nerve Tension Test"
+  ],
+  [
+   "https://www.physiotutors.com/wiki/prone-knee-bending-test/",
+   "Physiotutors. Prone Knee Bending Test"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2978791",
+   "Suri P, Rainville J, Katz JN, et al. The accuracy of the physical examination for the diagnosis of midlumbar and low lumbar nerve root impingement. Spine 2011;36(1):63–73"
+  ],
+  [
+   "https://www.ncbi.nlm.nih.gov/books/NBK430837/",
+   "Alexander CE, Weisbrod LJ, Varacallo MA. Lumbosacral Radiculopathy. StatPearls"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3716914/",
+   "Iversen T, Solberg TK, Romner B, et al. Accuracy of physical examination for chronic lumbar radiculopathy. BMC Musculoskelet Disord 2013;14:206"
+  ],
+  [
+   "https://www.ajol.info/index.php/hmrj/article/view/226609",
+   "Uhunmwangho CU, Taiwo FO, Dung-Gwom PS. Femoral nerve stretch test predicts radiological features of lumbar spondylosis in Nigerians with low back pain. Highland Med Res J 2021;21(2):36–41 (abstract only)"
+  ],
+  [
+   "https://bacpar.csp.org.uk/node/338429",
+   "Trainor K, Pinnington MA. Reliability and diagnostic validity of the slump knee bend neurodynamic test for upper/mid lumbar nerve root compression: a pilot study. Physiotherapy 2011;97(1):59–64 (abstract only)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324296/",
+   "Tawa N, Rhoda A, Diener I. Accuracy of clinical neurological examination in diagnosing lumbo-sacral radiculopathy: a systematic literature review. BMC Musculoskelet Disord 2017;18:93"
+  ],
+  [
+   "https://vompti.com/wp-content/uploads/2017/10/Preliminary-Development-of-a-Clinical-Prediction-Rule-for-Determining-Which-Patients-With-Low-Back-Pain-Will-Respond-to-a-Stabilization-Exercise-Program.pdf",
+   "Hicks GE, Fritz JM, Delitto A, McGill SM. Preliminary development of a clinical prediction rule for determining which patients with low back pain will respond to a stabilization exercise program. Arch Phys Med Rehabil 2005;86(9):1753–1762 (full text, copy on a third-party website)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3489248",
+   "Fritz JM, Piva SR, Childs JD. Accuracy of the clinical examination to predict radiographic instability of the lumbar spine. Eur Spine J 2005;14(8):743–750"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4727732",
+   "Alyazedi FM, Lohman EB, Swen RW, Bahjri K. The inter-rater reliability of clinical tests that best predict the subclassification of lumbar segmental instability: structural, functional and combined instability. J Man Manip Ther 2015;23(4):197–204"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8609735/",
+   "Chatprem T, Puntumetakul R, Kanpittaya J, Selfe J, Yeowell G. A diagnostic tool for people with lumbar instability: a criterion-related validity study. BMC Musculoskelet Disord 2021"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4392873",
+   "Ferrari S, Manni T, Bonetti F, Villafañe JH, Vanti C. A literature review of clinical tests for lumbar instability in low back pain: validity and applicability in clinical practice. Chiropr Man Therap 2015;23:14"
+  ],
+  [
+   "https://cris.iucc.ac.il/en/publications/a-clinical-prediction-rule-to-identify-patients-with-low-back-pai-2/",
+   "Rabin A, Shashua A, Pizem K, Dickstein R, Dar G. A clinical prediction rule to identify patients with low back pain who are likely to experience short-term success following lumbar stabilization exercises: a randomized controlled validation study. J Orthop Sports Phys Ther 2014;44(1):6–18 (abstract only)"
+  ],
+  [
+   "https://pubmed.ncbi.nlm.nih.gov/21621668/",
+   "Ravenna MM, Hoffman SL, Van Dillen LR. Low interrater reliability of examiners performing the prone instability test: a clinical test for lumbar shear instability. Arch Phys Med Rehabil 2011;92(6):913–919 (abstract only)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2465027",
+   "Masci L, Pike J, Malara F, Phillips B, Bennell K, Brukner P. Use of the one-legged hyperextension test and magnetic resonance imaging in the diagnosis of active spondylolysis. Br J Sports Med 2006;40(11):940–946"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3350074/",
+   "Landman ZC, Beres S, Cabana MD. A pain in the buttock. Case Rep Pediatr 2011;2011:414693"
+  ],
+  [
+   "https://inis.iaea.org/records/5ay2s-pc707",
+   "Jackson DW, Wiltse LL, Dingeman RD, Hayes M. Stress reactions involving the pars interarticularis in young athletes. Am J Sports Med 1981;9(5):304–312 (abstract record only)"
+  ],
+  [
+   "https://www.ncbi.nlm.nih.gov/books/NBK513333/",
+   "StatPearls. Spondylolysis (archived chapter)"
+  ],
+  [
+   "https://core.ac.uk/download/185494097.pdf",
+   "Grødahl LHJ, Fawcett L, Nazareth M, et al. Diagnostic utility of patient history and physical examination data to detect spondylolysis and spondylolisthesis in athletes with low back pain: a systematic review. Man Ther 2016;24:7–17 (accepted manuscript)"
+  ],
+  [
+   "https://acquire.cqu.edu.au/articles/journal_contribution/Clinical_tests_to_diagnose_lumbar_spondylolysis_and_spondylolisthesis_a_systematic_review/13435019",
+   "Alqarni AM, Schneiders AG, Cook CE, Hendrick PA. Clinical tests to diagnose lumbar spondylolysis and spondylolisthesis: a systematic review. Phys Ther Sport 2015;16(3):268–275 (abstract only)"
+  ],
+  [
+   "https://www.physio-pedia.com/Stork_test",
+   "Physiopedia. Stork Test (the page describes the Gillet test of the sacroiliac joint)"
+  ],
+  [
+   "https://physio-pedia.com/Lumbopelvic_Rhythm",
+   "Lumbopelvic Rhythm - Physiopedia (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://profiles.wustl.edu/en/publications/lumbopelvic-rhythm-in-the-sagittal-plane-a-review-of-the-effects-/",
+   "Vazirian, Van Dillen and Bazrgari 2016. Lumbopelvic rhythm in the sagittal plane: A review of the effects of participants and task characteristics (abstract only) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://link.springer.com/content/pdf/10.1186/1471-2474-11-112.pdf?code=30fcc7cb-07de-47f0-857a-c29e1dcc6292&error=cookies_not_supported",
+   "Descarreaux and colleagues 2010 (full-text PDF). Changes in the flexion-relaxation response induced by hip extensor and erector spinae muscle fatigue (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://read.qxmd.com/read/16226632/the-biomechanical-and-clinical-significance-of-the-lumbar-erector-spinae-flexion-relaxation-phenomenon-a-review-of-literature",
+   "Colloca and Hinrichs 2005. The biomechanical and clinical significance of the lumbar erector spinae flexion-relaxation phenomenon: a review of literature (abstract only) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://www.nature.com/articles/s41598-024-52900-z.pdf",
+   "A systematic review and meta analysis of measurement properties for the flexion relaxation ratio in people with and without non specific spine pain (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://www.physio-pedia.com/Erector_Spinae",
+   "Erector Spinae - Physiopedia (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://kenhub.com/en/library/anatomy/erector-spinae-muscles",
+   "Erector spinae: Attachments, innervation and function | Kenhub (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://kenhub.com/en/library/anatomy/iliocostalis-muscle",
+   "Iliocostalis: Origin, insertion, innervation, function | Kenhub (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://kenhub.com/en/library/anatomy/longissimus-muscle",
+   "Longissimus: Origins, insertions, innervation and actions | Kenhub (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/multifidus-muscle",
+   "Multifidus: Origin, insertion, innervation, action | Kenhub (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://www.physio-pedia.com/Transversus_Abdominis",
+   "Transversus Abdominis - Physiopedia (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://pubmed.ncbi.nlm.nih.gov/8961451/",
+   "Hodges and Richardson 1996. Inefficient muscular stabilization of the lumbar spine associated with low back pain. A motor control evaluation of transversus abdominis (abstract only) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_79043647",
+   "Hodges and Richardson 1997, arm task. Feedforward contraction of transversus abdominis is not influenced by the direction of arm movement (abstract only) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://core.ac.uk/download/14990765.pdf",
+   "Hodges and Richardson 1997, hip task. Contraction of the Abdominal Muscles Associated With Movement of the Lower Limb (full-text PDF) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_70049154",
+   "Hodges and Richardson 1999. Altered trunk muscle recruitment in people with low back pain with upper limb movement at different speeds (abstract only) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://www.neuroscience.ox.ac.uk/publications/209988",
+   "MacDonald D, Moseley GL, Hodges PW. Why do some patients keep hurting their back? Evidence of ongoing back muscle dysfunction during remission from recurrent back pain. (abstract only) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://pubmed.ncbi.nlm.nih.gov/22000066/",
+   "Morris and colleagues 2012. Corset hypothesis rebutted--transversus abdominis does not co-contract in unison prior to rapid arm movements (abstract only) (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://core.ac.uk/download/195676087.pdf",
+   "Morris, Lay and Allison 2013 (full-text PDF). Transversus abdominis is part of a global not local muscle synergy during arm movement (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3512278",
+   "Willard and colleagues 2012 (full text). The thoracolumbar fascia: anatomy, function and clinical considerations (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://physio-pedia.com/The_Role_of_the_Diaphragm_in_Trunk_Stability",
+   "The Role of the Diaphragm in Trunk Stability - Physiopedia (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://Www.physio-Pedia.com/Iliocostalis_Lumborum",
+   "Iliocostalis Lumborum - Physiopedia (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://physio-pedia.com/Longissimus_Thoracis",
+   "Longissimus Thoracis (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://www.physio-pedia.com/Core_Stability",
+   "Core Stability - Physiopedia (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2716159",
+   "A Morphological Comparison of the Human Lumbar Multifidus by Chemical Dissection (cited by the week's chapter, library/lumbar)"
+  ],
+  [
+   "https://teachmeanatomy.info/back/muscles/intrinsic",
+   "The Intrinsic Back Muscles - Attachments - Actions - TeachMeAnatomy (cited by the week's chapter, library/lumbar)"
+  ]
+ ],
+ "chapters": [
+  {
+   "num": 1,
+   "id": "new-lumbar-special-tests",
+   "content": "N-7",
+   "items": [
+    "Straight leg raise test",
+    "Crossed straight leg raise test",
+    "Slump test",
+    "Femoral nerve tension test",
+    "Prone instability test",
+    "Stork test"
+   ],
+   "forms": [
+    "F-1"
+   ],
+   "title": [
+    "New: six lumbar special tests, how to do them and how far to trust them",
+    "新内容：六项腰椎特殊检查怎么做、能信几分"
+   ],
+   "toc": [
+    "Six lumbar tests",
+    "六项腰椎检查"
+   ],
+   "goals": [
+    [
+     "Perform each of the six tests: the patient's position, what the examiner does, what the patient does, and in what order.",
+     "会做六项检查：病人的体位、检查者做什么、病人做什么、按什么顺序。"
+    ],
+    [
+     "Say what counts as a positive result for each test and which structure it loads, and where the sources disagree.",
+     "说出每项检查怎样算阳性、加载哪个结构，以及各来源在哪里说法不一。"
+    ],
+    [
+     "Quote each test's sensitivity and specificity together with the study, its patients, the target condition and the reference standard, and turn a likelihood ratio into a change in probability.",
+     "引用每项检查的敏感度和特异度时，连同研究、病人、目标疾病和参考标准一起说，并会用似然比算出概率的变化。"
+    ],
+    [
+     "Explain why the prone instability test and the stork test cannot diagnose instability or spondylolysis on their own.",
+     "解释为什么俯卧不稳定试验和单腿过伸试验不能单独诊断不稳或椎弓峡部裂。"
+    ]
+   ],
+   "terms": [
+    [
+     "Straight leg raise",
+     "直腿抬高试验"
+    ],
+    [
+     "Crossed straight leg raise",
+     "交叉直腿抬高试验"
+    ],
+    [
+     "Slump test",
+     "坍塌试验"
+    ],
+    [
+     "Femoral nerve tension test",
+     "股神经牵拉试验"
+    ],
+    [
+     "Prone knee bend",
+     "俯卧屈膝试验"
+    ],
+    [
+     "Prone instability test",
+     "俯卧不稳定试验"
+    ],
+    [
+     "Stork test",
+     "单腿过伸试验（鹳立试验）"
+    ],
+    [
+     "Structural differentiation",
+     "结构区分"
+    ],
+    [
+     "Dorsiflexion",
+     "背屈"
+    ],
+    [
+     "Sensitivity",
+     "敏感度"
+    ],
+    [
+     "Specificity",
+     "特异度"
+    ],
+    [
+     "Likelihood ratio",
+     "似然比"
+    ],
+    [
+     "Reference standard",
+     "参考标准"
+    ],
+    [
+     "Pre-test probability",
+     "验前概率"
+    ],
+    [
+     "Lumbar radiculopathy",
+     "腰椎神经根病"
+    ],
+    [
+     "Spondylolysis",
+     "椎弓峡部裂"
+    ],
+    [
+     "Pars interarticularis",
+     "椎弓峡部"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "Tuesday's pathway listed the neurodynamic tests (the straight leg raise, the crossed straight leg raise, the slump test and, for L2–L4, the femoral nerve tension test) and left how each one is done for today. This chapter takes the six tests named for Friday from section 4.1 of this week's chapter, the four nerve tension tests plus the prone instability test and the stork test, and goes one level deeper than the chapter's table: the position, what the examiner and the patient each do, what counts as positive, and the accuracy numbers together with the study, its patients, the target condition and the reference standard. Everything here comes from sources opened for this pack, listed at the end; where only an abstract, or another author's report of a study, could be read, the text says so. Where our reading differs from the chapter's one-line summary, the text says that too.",
+     "zh": "周二的流程列出了神经动力学检查（直腿抬高、交叉直腿抬高、坍塌试验，以及针对 L2–L4 的股神经牵拉试验），把每项怎么做留到了今天。本章取本周章节 4.1 节里安排在周五的六项检查：四项神经张力检查，加上俯卧不稳定试验和单腿过伸试验，比章节表格再深一层：体位，检查者和病人各做什么，怎样算阳性，以及准确性数字连同研究、病人、目标疾病和参考标准。下面的内容都取自为本包实际打开的来源，列在页末；只读到摘要、或只读到别的作者转述的地方，正文写明。我们的读法与章节一行摘要不同的地方，正文也会指出。"
+    },
+    {
+     "t": "h3",
+     "en": "First, how to read the numbers",
+     "zh": "先看懂数字"
+    },
+    {
+     "t": "p",
+     "en": "Every accuracy number comes from a two-by-two table that compares the test with a reference standard. Sensitivity is the share of people with the target condition who test positive; specificity is the share of people without it who test negative (StatPearls, Shreffler and Huecker). Both start from a known diagnosis. In the clinic the question runs the other way: given this result, how likely is the condition? Predictive values answer that, but they change with prevalence, so a study's predictive values do not carry over to a clinic where the condition is more or less common. Likelihood ratios are not affected by prevalence (StatPearls), so they travel better than predictive values, although they can still change when the patients differ, as the straight leg raise shows below. The positive likelihood ratio is sensitivity divided by (1 − specificity), and the negative likelihood ratio is (1 − sensitivity) divided by specificity (StatPearls). As a rule of thumb, an LR+ above 10 or an LR− below 0.1 shifts the probability a lot; 5 to 10 or 0.1 to 0.2 moderately; 2 to 5 or 0.2 to 0.5 a little; 1 to 2 or 0.5 to 1 hardly at all (Jaeschke and colleagues' bands, as reprinted by Denegar and Cordova 2012).",
+     "zh": "每个准确性数字都来自一张四格表（2×2 表），把检查结果和参考标准对比。敏感度是有目标疾病的人里检查阳性的比例；特异度是没有这个病的人里检查阴性的比例（StatPearls，Shreffler 与 Huecker）。两者都从已知的诊断出发。临床上问的方向正好相反：有了这个结果，病的可能性有多大？回答这个问题的是预测值，但预测值随患病率变化，所以一项研究的预测值搬到患病率不同的诊所就不再适用。似然比不受患病率影响（StatPearls），所以比预测值更能搬用；但病人群体不同时，似然比仍会变，下面的直腿抬高就是例子。阳性似然比 = 敏感度 ÷（1 − 特异度），阴性似然比 =（1 − 敏感度）÷ 特异度（StatPearls）。粗略地说，LR+ 大于 10 或 LR− 小于 0.1，概率变化很大；5 到 10 或 0.1 到 0.2，中等；2 到 5 或 0.2 到 0.5，较小；1 到 2 或 0.5 到 1，几乎不变（Jaeschke 等的分档，见 Denegar 与 Cordova 2012 的转载）。"
+    },
+    {
+     "t": "p",
+     "en": "To use a likelihood ratio, turn the probability before the test into odds, multiply, and turn it back. A worked example with numbers we chose for illustration: if the chance of disc herniation with radiculopathy is 30% before testing, the odds are 0.3 ÷ 0.7 = 0.43. A positive crossed straight leg raise (LR+ 2.1 in the Cochrane review) gives odds of 0.90, a probability of 47% (with 2.8, the value the formula gives from the review's pooled sensitivity and specificity, 55%); a negative straight leg raise (LR− 0.30) gives odds of 0.13, a probability of 11%. The arithmetic is ours, and it assumes that likelihood ratios measured mostly in people referred for surgery also hold for this patient. The mnemonics SnNout (a highly sensitive test, if negative, rules out) and SpPin (a highly specific test, if positive, rules in) are shortcuts; Pewsner and colleagues warn that ruling out also depends on specificity, ruling in also depends on sensitivity, and both depend on the probability before the test.",
+     "zh": "用似然比的方法：把验前概率换成比值，乘以似然比，再换回概率。下面用我们为说明而设的数字算一遍：假设检查前椎间盘突出致神经根病的可能性是 30%，比值就是 0.3 ÷ 0.7 = 0.43。交叉直腿抬高阳性（Cochrane 综述中 LR+ 2.1）得到比值 0.90，即概率 47%（若用公式由综述合并的敏感度和特异度算出的 2.8，则为 55%）；直腿抬高阴性（LR− 0.30）得到比值 0.13，即概率 11%。这笔算术是我们算的，前提是主要在准备手术的人群里测得的似然比也适用于眼前这位病人。SnNout（高敏感度的检查阴性可排除）和 SpPin（高特异度的检查阳性可确诊）只是口诀；Pewsner 等提醒，排除能力也取决于特异度，确诊能力也取决于敏感度，两者还都取决于检查前的概率。"
+    },
+    {
+     "t": "h3",
+     "en": "Straight leg raise (Lasègue test)",
+     "zh": "直腿抬高试验（Lasègue 试验）"
+    },
+    {
+     "t": "p",
+     "en": "The patient lies supine with no pillow under the head. Each leg is tested on its own, the unaffected leg first. The examiner cups the heel with the distal hand, rests the proximal hand on the front of the distal thigh to keep the knee fully extended, and slowly lifts the leg by the back of the ankle, flexing the hip. Stop when the patient's symptoms appear or hip flexion reaches its maximum, and record the angle and where the pain is felt (Physiopedia; Physiotutors). Then tell a nerve from a tight muscle: ease the hip flexion slightly and add ankle dorsiflexion (Bragard's sign) or neck flexion (Physiotutors); the Cochrane review describes lowering the leg by five to ten degrees before dorsiflexing. Pain that is nerve-related changes with these remote movements; StatPearls adds that buttock pain is usually relieved by flexing the knee.",
+     "zh": "病人仰卧，头下不垫枕。两侧分别检查，先查健侧。检查者远端手托住足跟，近端手放在大腿远端前面，保持膝关节完全伸直，托住踝关节后方慢慢抬腿，使髋关节屈曲。出现病人的症状或屈髋到最大时停下，记录角度和疼痛部位（Physiopedia；Physiotutors）。接着区分神经和紧张的肌肉：把屈髋稍稍放回一点，再加踝背屈（Bragard 征）或颈前屈（Physiotutors）；Cochrane 综述描述的是先把腿放低 5 到 10 度再背屈。与神经有关的疼痛会随这些远处关节的动作改变；StatPearls 还提到，屈膝通常能缓解臀部疼痛。"
+    },
+    {
+     "t": "fig",
+     "n": "01",
+     "en": "A: straight leg raise. One hand lifts at the heel, the other keeps the knee straight; θ is the hip angle at which the leg pain appears, and the shaded band is the 30° to 70° that Physiopedia gives (other sources use other angles). Ankle dorsiflexion is added as a sensitising movement. B: crossed straight leg raise. The leg without symptoms (here the far leg) is raised; a positive test is pain in the symptomatic leg that stays on the table. The 40° is StatPearls' figure.",
+     "zh": "A：直腿抬高试验。一只手在足跟处抬腿，另一只手保持膝关节伸直；θ 是出现腿痛时的屈髋角度，阴影带是 Physiopedia 给出的30° 到 70°（其他来源用别的角度）。踝背屈作为加强动作加上。B：交叉直腿抬高试验。抬起的是没有症状的一侧（图中远侧下肢）；阳性是留在床上的有症状一侧出现疼痛。40° 是 StatPearls 的数字。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as positive is not fixed. The Cochrane review defines it as pain below the knee on elevation, but most of its studies counted pain in the same leg at any angle. StatPearls sets the limit at pain below 45° of hip flexion, in the distribution of the lower lumbosacral roots, usually L5 or S1; Physiopedia gives roughly 30° to 70°; Physiotutors says shooting pain down the leg before 60°. Neurodynamic criteria ask for three things: the patient's familiar complaint, a response that clearly differs from the other leg or departs substantially from typical values, and a change when a joint away from the pain is moved (Physiopedia). What it loads: it mechanically stresses the lower lumbosacral nerve roots, and Physiopedia lists its nerve bias as the sciatic and tibial nerves.",
+     "zh": "怎样算阳性并不统一。Cochrane 综述的定义是抬腿时出现膝以下疼痛，但它纳入的多数研究只要同侧腿在任何角度出现疼痛就算阳性。StatPearls 把界限定在屈髋不到 45° 时出现疼痛，分布在下位腰骶神经根区，通常是 L5 或 S1；Physiopedia 给的是约 30° 到 70°；Physiotutors 说的是 60° 之前出现沿腿向下的窜痛。神经动力学标准要求三点：复现病人熟悉的症状；反应与另一侧明显不同，或明显偏离常见值；活动远离疼痛部位的关节时症状改变（Physiopedia）。加载什么：它对下位腰骶神经根施加机械应力，Physiopedia 把它的神经偏向列为坐骨神经和胫神经。"
+    },
+    {
+     "t": "p",
+     "en": "How accurate: it depends on who is tested. In the Cochrane review (van der Windt 2010), nine pooled studies of patients referred for surgery, with findings at surgery as the reference standard and disc herniation present in 82% on average, gave a sensitivity of 0.92 (95% CI 0.87 to 0.95) and a specificity of 0.28 (0.18 to 0.40), an LR+ of 1.3 and an LR− of 0.30. With imaging as the reference, sensitivity was lower and both measures varied widely (sensitivity 0.35 to 0.81, specificity 0.37 to 1.00, not pooled); in the one primary care study they were 0.64 and 0.57. A newer study of 142 consecutive patients referred for electrodiagnosis, the reference standard, found that reproducing the patient's symptoms below 70° had a sensitivity of 75.6% and a specificity of 28.3% (LR+ 1.06); also requiring a change with structural differentiation gave 73.2% and 33.3%; a looser rule, a change with structural differentiation together with either the symptoms reproduced at any angle or a side-to-side asymmetry, raised sensitivity to 89.0% with a specificity of 25.0% (LR− 0.44) (Montaner-Cuello 2023). The chapter also quotes an MRI study with a sensitivity of 83.33% and a specificity of 74.24% (González Espinosa de los Monteros 2020); that paper does not describe how its straight leg raise was done or judged, and its specificity is well above that of the surgical and electrodiagnostic studies, though within the range of the imaging studies. So a positive result adds little anywhere; a negative result argues against disc herniation mainly in surgical patients.",
+     "zh": "准确性取决于在谁身上做。Cochrane 综述（van der Windt 2010）合并了 9 项准备手术病人的研究，以手术所见为参考标准，平均 82% 的人确有椎间盘突出：敏感度 0.92（95% CI 0.87 到 0.95），特异度 0.28（0.18 到 0.40），LR+ 1.3，LR− 0.30。以影像为参考时，敏感度更低，两项指标都差别很大（敏感度 0.35 到 0.81，特异度 0.37 到 1.00，未合并）；唯一一项基层医疗研究中分别为 0.64 和 0.57。一项较新的研究纳入 142 名连续转诊做电生理检查的病人，以电生理诊断为参考标准：70° 以下复现病人的症状，敏感度 75.6%、特异度 28.3%（LR+ 1.06）；再要求结构区分时症状改变，为 73.2% 和 33.3%；改用较宽的标准（结构区分时症状改变，再加上任何角度复现症状或两侧不对称其中一项），敏感度升到 89.0%，特异度 25.0%（LR− 0.44）（Montaner-Cuello 2023）。章节还引用了一项 MRI 研究，敏感度 83.33%、特异度 74.24%（González Espinosa de los Monteros 2020）；那篇论文没有写直腿抬高是怎么做、怎么判的，它的特异度远高于手术研究和电生理研究，但仍在影像研究的范围之内。所以阳性结果在哪里帮助都不大；阴性结果主要在准备手术的病人里能说明不太像椎间盘突出。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "“敏感度约 0.9、特异度约 0.4”（Physiopedia，章节照录）是取整后的二手数字；两项荟萃分析给的特异度是 0.26（Devillé 2000）和 0.28（Cochrane 2010），而且都来自准备手术、患病率很高的人群，Cochrane 明说不一定适用于基层。引用时连人群和参考标准一起说。另外，“Lasègue 试验”在多数来源里就是直腿抬高的别名，Cochrane 却用它专指“放低 5 到 10 度再背屈”这一步；说清楚自己做的是哪一步。只有腰痛或只有大腿后侧牵拉感，不按阳性判，要用踝背屈或颈前屈区分神经与肌肉。"
+    },
+    {
+     "t": "h3",
+     "en": "Crossed straight leg raise (Fajersztajn's test)",
+     "zh": "交叉直腿抬高试验（Fajersztajn 试验）"
+    },
+    {
+     "t": "p",
+     "en": "The position is the same, but the examiner raises the leg WITHOUT symptoms, keeping its knee straight, while the symptomatic leg lies flat on the table (StatPearls; Physiopedia; figure 01, panel B). Physiotutors raises it to about 60° to 70° and says that, as in the ordinary test, raising this leg pulls the dura caudally and stresses the L4–S2 nerve roots. Because the ordinary straight leg raise tests the unaffected leg first, the crossed sign can show up during that first test; that connection is our reading. A positive test is pain in the symptomatic leg, the one left on the table: StatPearls says at 40° of hip flexion of the raised leg, Physiotutors says shooting pain in the extended leg, and the Cochrane review counted leg pain at any angle. StatPearls, Physiopedia and Kamath link a positive crossed test to a central disc herniation with severe root irritation; Physiotutors instead mentions large axillary protrusions (lying in the axilla of the nerve root). The review notes that it is usually positive only with major root impingement.",
+     "zh": "体位相同，但检查者抬起的是没有症状的一侧，同样保持膝关节伸直，有症状的一侧平放在床上（StatPearls；Physiopedia；图 01 B）。Physiotutors 抬到约 60° 到 70°，并说和普通直腿抬高一样，抬这条腿会把硬脊膜向尾端牵拉，给 L4–S2 神经根施加应力。普通直腿抬高先查健侧，所以交叉征可能在查第一侧时就出现；这一联系是我们的读法。阳性是留在床上的有症状一侧出现疼痛：StatPearls 说是被抬起的腿屈髋 40° 时，Physiotutors 说是伸直平放的那条腿出现窜痛，Cochrane 综述则把任何角度出现的腿痛都算在内。StatPearls、Physiopedia 和 Kamath 把交叉试验阳性与中央型椎间盘突出伴严重神经根刺激联系起来；Physiotutors 提的则是较大的腋下型突出（突出物位于神经根腋部）。综述指出它通常只在神经根严重受压时才阳性。"
+    },
+    {
+     "t": "p",
+     "en": "How accurate: the Cochrane review pooled five studies (2,950 participants; four with surgery and one with imaging as the reference; disc herniation in 77% on average): sensitivity 0.28 (95% CI 0.22 to 0.35), specificity 0.90 (0.85 to 0.94). The review prints LR+ 2.1 (1.6 to 2.8) and LR− 0.86; its methods say the likelihood ratios were calculated from the pooled sensitivity and specificity, yet the formula above gives 2.8 and 0.80 from those values, and we found no explanation for the difference in the review. An earlier review pooled six surgical studies and found 0.29 and 0.88; it calculated that, in such surgical series, using the crossed test to confirm a positive straight leg raise would raise the positive predictive value to 0.94, but it concluded that the studies did not allow a valid evaluation of either test (Devillé 2000). The two tests mirror each other: the straight leg raise is sensitive and the crossed test specific. Even so, an LR+ of 2.1, or 2.8, falls in the 2 to 5 band, which shifts the probability only a little, so a positive crossed test raises it only somewhat (see the worked example above).",
+     "zh": "准确性：Cochrane 综述合并了 5 项研究（2,950 人；4 项以手术、1 项以影像为参考；平均 77% 确有椎间盘突出）：敏感度 0.28（95% CI 0.22 到 0.35），特异度 0.90（0.85 到 0.94）。综述印出的是 LR+ 2.1（1.6 到 2.8）、LR− 0.86；它的方法部分说似然比由合并的敏感度和特异度算出，但按上面的公式用这两个值算出的是 2.8 和 0.80，我们在综述里没有找到对这一差别的解释。更早的一篇综述合并 6 项手术研究，得到 0.29 和 0.88；它算出在这类手术病例中，若在直腿抬高阳性后再用交叉试验确认，阳性预测值可升到 0.94，但它的结论是这些研究不足以有效评价两项检查的准确性（Devillé 2000）。两项检查正好互补：直腿抬高敏感，交叉试验特异。即便如此，LR+ 不论是 2.1 还是 2.8 都在 2 到 5 这一“较小”档，交叉试验阳性也只能让可能性升高一些（见上面算的例子）。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "交叉试验最常错在“哪一侧痛”：抬的是健侧，痛的是留在床上的患侧；被抬起的那条腿痛不是交叉征。Physiopedia 写的“患侧（对侧）下肢”里，“对侧”是相对被抬起的腿说的。Physiotutors 在引用 Cochrane 数字的同一段给出 LR+ 2.8，这正是用上面的公式由 Cochrane 合并的 0.28 和 0.90 算出的值；Cochrane 结果表印的却是 2.1（1.6 到 2.8）。引用时说清用的是哪一个。章节表格从 MRI 研究（González Espinosa de los Monteros 2020）引用的 83.33% 和 74.24% 是普通直腿抬高的数字，不要安到交叉试验上。该研究另列了一项“Fajersztajn 试验”（以 MRI 为参考，敏感度 43.12%、特异度 80.70%），但没有写它怎么做，无法确认就是这里的交叉直腿抬高。"
+    },
+    {
+     "t": "h3",
+     "en": "Slump test",
+     "zh": "坍塌试验"
+    },
+    {
+     "t": "p",
+     "en": "The patient sits on the long edge of the table with the thighs supported, the knees together and the hips in neutral, hands clasped behind the back (Physiotutors; Walsh 2007). The patient slumps into thoracic and lumbar flexion without rolling the pelvis forward (Urban 2011). The examiner gently presses down over the shoulders while the patient brings the chin to the chest; holding this, the knee is extended, then the ankle dorsiflexed. Physiotutors has the examiner add both passively and stop adding components as soon as the symptoms increase. Then comes structural differentiation: the examiner lifts the hand from the base of the neck (Walsh 2007) and the patient looks up, releasing the neck, and says whether the symptoms change; releasing a distal component (ankle plantarflexion or knee flexion) is the alternative (APTA low back pain guideline 2012). Repeat on the other side. The order varies between protocols: Maitland's order, as described in Urban's thesis, is the one above; Urban's own protocol dorsiflexes the ankle before extending the knee, and Walsh tucks the chin during the slump. What it loads: the neural and meningeal structures in the vertebral canal and foramina are progressively stretched (Physiopedia; Tucker 2007), and extending the knee and dorsiflexing the ankle add mechanical stress to the nervous system (Walsh 2007).",
+     "zh": "病人坐在检查床长边，大腿有支撑，双膝并拢，髋关节中立位，双手在背后相扣（Physiotutors；Walsh 2007）。病人弓背，做胸椎和腰椎屈曲，骨盆不要向前滚（Urban 2011）。检查者在双肩上轻轻向下加压，同时病人低头使下颌贴胸；保持住，再伸膝，然后踝背屈。Physiotutors 让检查者被动地加上这两步，症状一加重就不再往下加。接着做结构区分：检查者把放在颈根部的手拿开（Walsh 2007），病人抬头，松开颈部，说出症状有没有变化；另一种做法是松开远端的一个动作（踝跖屈或屈膝）（APTA 2012 年腰痛指南）。再换另一侧做。各方案的顺序不同：上面是 Urban 论文所述的 Maitland 顺序；Urban 自己的方案先踝背屈再伸膝，Walsh 则在弓背时同时收下颌。加载什么：椎管和椎间孔内的神经与脊膜结构被逐步牵拉（Physiopedia；Tucker 2007），伸膝和踝背屈又给神经系统增加机械应力（Walsh 2007）。"
+    },
+    {
+     "t": "fig",
+     "n": "02",
+     "en": "Slump test, one component at a time. 1: slump with the hands behind the back, then chin to chest under gentle overpressure. 2: extend the knee, then dorsiflex the ankle; stop adding components as soon as the symptoms increase. 3: the examiner lifts the hand off the neck (the knee stays extended and the ankle dorsiflexed) and the patient releases the neck by looking up; symptoms that ease point to a neural source. Only the leg nearer to you is drawn.",
+     "zh": "坍塌试验，一次加一个动作。1：双手放在背后弓背，再在轻轻加压下低头贴胸。2：伸膝，再踝背屈；症状一加重就不再往下加。3：检查者把颈部的手拿开（膝仍伸直、踝仍背屈），病人抬头松开颈部；症状减轻提示来自神经。图中只画出靠近你的一侧下肢。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as positive: Physiotutors accepts reproduction of the patient's familiar neurological symptoms, and calls hamstring tension with limited knee extension, or tension around T8–T9, a normal response. The stricter definition asks for symptoms that are reproduced and then ease when the neck is extended (Philip 1989, as reported by Tucker 2007), or when a distal component is released (APTA guideline). The strictness matters. In 84 people without symptoms, 94% felt something at knee extension and 97.6% at dorsiflexion, and 79.2% of those who felt something at dorsiflexion had complete or partial relief when they extended the neck (Walsh 2007). A sensation, even one that eases with neck extension, is therefore not enough; the response must be the patient's own symptoms, or differ from the other side.",
+     "zh": "怎样算阳性：Physiotutors 只要复现病人熟悉的神经症状即可，并把腘绳肌紧张伴伸膝受限、或 T8–T9 附近的紧张感算作正常反应。更严格的定义要求症状复现后，在颈部伸展时减轻（Philip 1989，Tucker 2007 转述），或在松开远端动作时减轻（APTA 指南）。严格与否关系很大：在 84 名没有症状的人中，伸膝时 94%、踝背屈时 97.6% 有感觉，踝背屈时有感觉的人里 79.2% 在伸颈后完全或部分缓解（Walsh 2007）。所以有感觉、甚至伸颈后减轻都还不够，必须是病人自己的症状，或与另一侧不同。"
+    },
+    {
+     "t": "p",
+     "en": "How accurate: the numbers come from studies with different targets, two of them small. Majlesi 2008 tested 75 patients at neurosurgery outpatient clinics, 38 with disc herniation on MRI and 37 controls whose MRI showed no bulge or herniation: the slump test had a sensitivity of 0.84 and a specificity of 0.83, and the straight leg raise in the same patients 0.52 and 0.89 (abstract only; the positive criterion is not stated, and a case-control design whose controls have no bulge or herniation on MRI can make specificity look higher). The Cochrane review (van der Windt 2010) found only two slump studies, Majlesi and Stankovic 1999, both in secondary care with MRI or CT as the reference. In Stankovic 1999 (as reported by the review; 88% had a herniation), the strict cut-off, pain radiating below the knee, gave a sensitivity of 0.44 (95% CI 0.34 to 0.55) and a specificity of 0.58 (0.28 to 0.85); a milder cut-off, pain anywhere, raised sensitivity and lowered specificity. The review's summary table gives 0.44 to 0.87 and 0.23 to 0.63 'depending on cut-point'; the row lists both studies, but Majlesi's specificity of 0.83 lies outside that range, so the range appears to come from Stankovic's cut-points only. This is the range the week's chapter quotes, via Physiotutors, as the slump test's accuracy. The review judged the evidence insufficient to make recommendations about the test. Urban and MacNeil 2015 tested 21 people with low back pain, 11 of whom had neuropathic leg pain on a standardised neurosensory examination: sensitivity 0.91, specificity 0.70, LR+ 3.03, LR− 0.13; adding the criterion \"pain below the knee\" raised specificity to 1.00, but the combined rule identified only half of those with neuropathic pain, so sensitivity fell to about half (abstract only). The chapter's MRI study (864 patients in all, divided into four test groups; the size of the slump group is not reported) reports 80.17% and 77.78% for lumbar radiculopathy, again without a stated positive criterion. Agreement between physiotherapists was high when the stricter definition was used: kappa 0.83 to 0.89 (Philip 1989, as reported by Tucker 2007; the 2012 APTA guideline adds that six pairs of physical therapists tested 93 patients).",
+     "zh": "准确性：数字来自目标各不相同的研究，其中两项是小样本。Majlesi 2008 在神经外科门诊检查了 75 名病人，38 人 MRI 显示椎间盘突出，37 名对照者 MRI 没有膨出或突出：坍塌试验敏感度 0.84、特异度 0.83，同一批病人的直腿抬高为 0.52 和 0.89（只读到摘要；没有写阳性标准；病例对照设计、对照组只选 MRI 上没有膨出或突出的人，会让特异度显得更高）。Cochrane 综述（van der Windt 2010）只找到两项坍塌试验研究，即 Majlesi 和 Stankovic 1999，都是二级医疗（专科转诊）环境中的研究，以 MRI 或 CT 为参考标准。Stankovic 1999（综述转述；88% 的人确有突出）用严格标准（疼痛放射到膝以下）时，敏感度 0.44（95% CI 0.34 到 0.55），特异度 0.58（0.28 到 0.85）；用较宽的标准（任何部位疼痛）时，敏感度升高、特异度降低。综述汇总表按不同界值给出敏感度 0.44 到 0.87、特异度 0.23 到 0.63；这一行虽然列了两项研究，但 Majlesi 的特异度 0.83 不在这个范围内，所以这一范围看来只来自 Stankovic 的不同界值。本周章节经 Physiotutors 把它当作坍塌试验的准确性范围引用。综述认为证据不足，无法就这项检查给出建议。Urban 与 MacNeil 2015 检查了 21 名腰痛者，其中 11 人经标准化神经感觉检查判为下肢神经病理性疼痛：敏感度 0.91，特异度 0.70，LR+ 3.03，LR− 0.13；加上“疼痛到膝以下”这一条，特异度升到 1.00，但合并后的标准只认出了一半有神经病理性疼痛的人，敏感度降到约一半（只读到摘要）。章节引用的 MRI 研究（共 864 名病人，分成四个检查组，坍塌试验组的人数没有报告）对腰椎神经根病报告 80.17% 和 77.78%，同样没写阳性标准。用较严格的定义时，治疗师之间一致性高：kappa 0.83 到 0.89（Philip 1989，Tucker 2007 转述；2012 年 APTA 指南补充说是 6 对物理治疗师检查了 93 名病人）。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "Physiopedia 按 Dutton 改编的流程里，“回到颈部中立后仍因疼痛不能伸膝”算阳性，和上面“松开颈部后症状减轻”算阳性的逻辑正好相反；按 Philip 和 APTA 指南的定义来学，遇到另一种要认得出。Physiotutors 页面文字写“主动伸膝”，同一页又主张由检查者被动伸膝，自己做时说清是哪一种。坍塌试验阳性后仍要查皮节、肌节和反射（Physiotutors）。"
+    },
+    {
+     "t": "h3",
+     "en": "Femoral nerve tension test (prone knee bend)",
+     "zh": "股神经牵拉试验（俯卧屈膝试验）"
+    },
+    {
+     "t": "p",
+     "en": "The patient lies prone. The examiner stands on the affected side and stabilises the pelvis so that it cannot rotate forward (Physiopedia), then flexes the knee to end range (Physiopedia; Physiotutors); in Suri 2011 the examiner holds the ankle. If that brings on nothing, the examiner keeps the knee bent and extends the hip (Physiopedia); Physiotutors adds hip extension when the knee cannot bend past 90° or to stretch the femoral nerve further. Test both sides and compare (Physiopedia). The crossed femoral stretch test does the same to the other leg and is positive when the pain appears in the symptomatic leg (Suri 2011).",
+     "zh": "病人俯卧。检查者站在患侧，固定骨盆使其不能向前旋转（Physiopedia），再把膝关节屈到最大（Physiopedia；Physiotutors）；Suri 2011 中检查者握的是踝部。如果这样没有症状，检查者保持屈膝，再伸髋（Physiopedia）；Physiotutors 在膝关节屈不过 90° 或想进一步牵拉股神经时加伸髋。两侧都查并比较（Physiopedia）。交叉股神经牵拉试验在另一条腿上做同样的动作，若疼痛出现在有症状的一侧即为阳性（Suri 2011）。"
+    },
+    {
+     "t": "fig",
+     "n": "03",
+     "en": "Femoral nerve tension test. A: the examiner holds the pelvis down and bends the knee to end range. B: if nothing appears, the knee stays bent and the hip is extended. The star marks the front of the thigh; sources differ on where the pain of a positive test is felt.",
+     "zh": "股神经牵拉试验。A：检查者按住骨盆，把膝关节屈到最大。B：若无症状，保持屈膝再伸髋。星号标在大腿前面；阳性时疼痛在哪里，各来源说法不同。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as positive, and what it loads: in Suri's study it was reproduction of the patient's typical leg pain. Physiotutors says shooting pain down the leg or into the front of the thigh; the technique section of Physiopedia describes one-sided pain in the lumbar region, buttock or back of the thigh appearing between 80° and 100° of knee flexion, and its research section counts pain in the groin, the front or back of the thigh, the buttock or the lumbar region as positive (citing Nadler 2001), adding, with Suri, that the pain is usually provoked only in the groin and the front of the thigh, though it may also be felt in the calf, ankle and foot. Physiopedia also warns that pain before 80°, or the pelvis rising on that side, points to a tight or injured quadriceps instead. The test stretches the femoral nerve and the L2 to L4 roots (StatPearls, Lumbosacral Radiculopathy, which calls it the reverse straight leg test). A tight rectus femoris also hurts at the front of the thigh, which is why both sides are compared.",
+     "zh": "怎样算阳性、加载什么：Suri 的研究以复现病人典型的腿痛为阳性。Physiotutors 说是沿腿向下或到大腿前面的窜痛；Physiopedia 的操作部分描述的是屈膝 80° 到 100° 之间出现的单侧腰部、臀部或大腿后侧疼痛；同一页的研究部分引用 Nadler 2001，把腹股沟、大腿前面或后面、臀部或腰部的疼痛都算阳性，又引用 Suri 说，疼痛通常只出现在腹股沟和大腿前面，也可能出现在小腿、踝部和足部。Physiopedia 还提醒 80° 之前就痛、或那一侧骨盆抬起，说明的是股四头肌紧张或损伤。这项检查牵拉股神经和 L2 到 L4 神经根（StatPearls 的 Lumbosacral Radiculopathy 一章，称之为反向直腿抬高试验）。股直肌紧张也会引起大腿前面疼痛，所以要两侧比较。"
+    },
+    {
+     "t": "p",
+     "en": "How accurate: the main study is still Suri 2011. It recruited consecutive adults at a hospital spine centre; the 54 analysed were those with no imaging before the examination who then had MRI. All had radiating leg pain for less than 12 weeks and all had some nerve root impingement on MRI; the reference standard was the neuroradiologist's report of the most severely impinged level. For impingement at L2–L4 rather than L5/S1, the femoral stretch test had a sensitivity of 50% (95% CI 31 to 69) and a specificity of 100% (88 to 100), LR− 0.50; the positive likelihood ratio could not be calculated (Suri prints it as infinite) because no patient whose worst level was L5/S1 tested positive. For the L3 level alone, 70% and 88%. Its protocol was gentle knee flexion only, without hip extension. Iversen 2013 studied 116 patients at five Norwegian hospitals with one-sided radiculopathy for more than 12 weeks, with MRI or CT as the reference standard. It analysed only the L4, L5 and S1 roots (3, 30 and 27 patients impinged; no L3 cases), so it gives no figure for L2–L3. The test was positive in only 6 patients; for L5, sensitivity was 0.17 and specificity 0.99. By our arithmetic, 5 of the 6 positives had L5 impingement, and none of the 3 L4 cases tested positive. No pooled estimate was found.",
+     "zh": "准确性：主要的研究仍是 Suri 2011。它在一家医院脊柱中心连续招募成人病人，进入分析的 54 人是检查前没有影像、检查后做了 MRI 的那部分人；他们都有不到 12 周的下肢放射痛，MRI 上都有某种程度的神经根受压；参考标准是神经放射科医生报告的受压最重的节段。要分辨受压在 L2–L4 而不在 L5/S1 时，股神经牵拉试验敏感度 50%（95% CI 31 到 69），特异度 100%（88 到 100），LR− 0.50；阳性似然比算不出来（Suri 印作无穷大），因为受压最重在 L5/S1 的病人没有一个阳性。只看 L3 节段为 70% 和 88%。它的做法只是轻柔屈膝，没有伸髋。Iversen 2013 在挪威五家医院纳入 116 名单侧神经根病超过 12 周的病人，以 MRI 或 CT 为参考标准；它只分析了 L4、L5 和 S1 神经根（受压分别为 3、30、27 人，没有 L3 受压者），所以对 L2–L3 没有数据。这项检查只有 6 人阳性；对 L5，敏感度 0.17、特异度 0.99。按我们的计算，6 名阳性者中有 5 人是 L5 受压，3 名 L4 受压者没有一人阳性。没有找到合并估计。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "Suri 的“特异度 100%”是说受压最重在 L5/S1 的病人没有一个阳性，不是说它能把神经根病和没有神经根病分开：研究里每个人都有受压。另外，Iversen 2013 的 6 名阳性者中按我们计算有 5 人是 L5 受压，所以单凭阳性不能排除 L5 受压。两个常被抄错的数字：Physiopedia 的 85.96% 和 64.38% 来自尼日利亚一项社区调查中的 187 名腰痛者，预测的是 X 线上的腰椎骨关节病（Uhunmwangho 2021，只读到摘要），不是神经根受压；Tawa 2017 摘要里归给股神经牵拉试验的 1.00 和 0.83，其实是另一项检查“坍塌屈膝试验”（slump knee bend；Trainor 与 Pinnington 2011，16 名病人，只读到摘要），Tawa 自己的表格把它放在坍塌试验下。Physiopedia 说它是“最可靠的检查之一”，“结果在 88% 到 100% 之间”，但没有说是哪个指标；这两个数与 Suri 报告的特异度相符（L2–L4 为 100%，95% CI 88 到 100；L3 为 88%），不是可靠性。"
+    },
+    {
+     "t": "h3",
+     "en": "Prone instability test",
+     "zh": "俯卧不稳定试验"
+    },
+    {
+     "t": "p",
+     "en": "The patient lies prone with the trunk on the table, the legs over the edge and the feet resting on the floor (Hicks 2005; APTA guideline 2012). With the trunk muscles relaxed, the examiner presses posterior to anterior on the lumbar spinous processes, level by level (Fritz 2005; Alyazedi 2015), and the patient reports any pain. The patient then lifts the legs off the floor, slightly is enough (Alyazedi), holding the table if needed, and the examiner applies the same pressure to the painful segment again. No description of this test says which part of the hand presses; Fritz used the hypothenar eminence for the same pressure test, and the figure follows that.",
+     "zh": "病人俯卧，躯干在检查床上，双腿垂在床沿外，双足着地（Hicks 2005；APTA 2012 年指南）。在躯干肌放松时，检查者逐个节段从后向前按压腰椎棘突（Fritz 2005；Alyazedi 2015），病人说出哪里痛。然后病人把双腿抬离地面，稍稍离地即可（Alyazedi），需要时可抓住床沿，检查者在疼痛的节段上用同样的力再按一次。这项检查的描述都没有写用手的哪个部位按；Fritz 做同样的按压检查时用小鱼际，图中照此画。"
+    },
+    {
+     "t": "fig",
+     "n": "04",
+     "en": "Prone instability test. A: feet on the floor, trunk muscles relaxed; the examiner presses each lumbar spinous process and the patient names the painful level. B: the patient lifts the feet just off the floor, so the back muscles work, and the same level is pressed again; pain that clearly subsides (not just a mild improvement) is a positive test.",
+     "zh": "俯卧不稳定试验。A：双足着地，躯干肌放松；检查者逐个按压腰椎棘突，病人说出疼痛的节段。B：病人把双脚稍稍抬离地面，背部肌肉收缩，再按同一节段；疼痛明显消退为阳性（轻微好转不算）。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as positive: pain in the first position that subsides in the second (Hicks 2005). The 2012 guideline is stricter: the pain must subside substantially, and mild improvement does not count; no pain in the first position makes the test negative. The reasoning given by Hicks and colleagues is that if the extensors, once active, can stop the pain of a passively stressed segment, the patient may benefit from stabilisation exercise.",
+     "zh": "怎样算阳性：第一个体位痛、第二个体位疼痛消退（Hicks 2005）。2012 年指南更严格：疼痛必须明显消退，轻微好转不算；第一个体位不痛，检查就是阴性。Hicks 等给出的道理是：如果被动加压时痛的节段在伸肌收缩后不痛了，病人可能适合做稳定性训练。"
+    },
+    {
+     "t": "p",
+     "en": "How accurate, and for what: the well-known numbers come from Hicks 2005, a cohort of 54 people with nonradicular low back pain (leg pain was allowed and 46% had distal symptoms; people with two or more signs of nerve root compression were excluded) who had eight weeks of stabilisation exercise. The target was success, a 50% or greater improvement on the modified Oswestry questionnaire. Against that, the test had a sensitivity of 0.72 (95% CI 0.49 to 0.88), a specificity of 0.58 (0.42 to 0.73), an LR+ of 1.7 and an LR− of 0.48, and it became one of four items in a prediction rule (with aberrant movement, a straight leg raise above 91° and age under 40). These numbers predict a treatment response; they do not diagnose instability. In a randomised trial of 105 patients the full rule could not be validated (no significant interaction between rule status and treatment, P = .17); only a post hoc pair, aberrant movement plus a positive test, showed a significant interaction (P = .02), which the authors say needs a prospective test (Rabin 2014, abstract only). In 49 patients with low back pain referred for flexion-extension radiographs because instability was suspected, the test was positive in 60.7% of the 28 with radiographic instability and 42.9% of the 21 without, a difference that was not significant (Fritz 2005); in 140 adults aged 20 to 60 with chronic low back pain, recruited in the community, it was not associated with radiographic instability (odds ratio 0.95, 95% CI 0.34 to 2.61; Chatprem 2021). Agreement between examiners ranges from kappa 0.87 (Hicks 2003, as reported by Ferrari 2015) down to 0.04: the Ravenna 2011 abstract reports 0.10 (abstract only), and Ferrari 2015, which lists two conditions for that study, gives 0.10 with additional guidelines and 0.04 without them.",
+     "zh": "准确性，以及“准”的是什么：常见的数字来自 Hicks 2005，一个 54 名非神经根性腰痛者做 8 周稳定性训练的队列（可以有腿痛，46% 有远端症状；有两项或以上神经根受压体征的人被排除）。目标是成功，即改良 Oswestry 问卷改善 50% 或以上。对这个目标，检查的敏感度 0.72（95% CI 0.49 到 0.88），特异度 0.58（0.42 到 0.73），LR+ 1.7，LR− 0.48，并成为一个预测规则的四项之一（另三项是异常动作、直腿抬高超过 91° 和年龄小于 40 岁）。这些数字预测的是治疗反应，不是诊断不稳。在一项 105 名病人的随机试验中，完整的规则没能得到验证（规则状态与治疗之间的交互作用不显著，P = .17）；只有事后挑出的两项组合（异常动作加本试验阳性）交互作用显著（P = .02），作者说还需要前瞻性检验（Rabin 2014，只读到摘要）。在 49 名因怀疑不稳而转诊拍屈伸位 X 线的腰痛病人中，28 名 X 线上有不稳的人 60.7% 阳性，21 名没有不稳的人 42.9% 阳性，差异没有统计学意义（Fritz 2005）；在社区招募的 140 名 20 到 60 岁慢性腰痛成人中，它与 X 线上的不稳也没有关联（比值比 0.95，95% CI 0.34 到 2.61；Chatprem 2021）。检查者之间的一致性从 kappa 0.87（Hicks 2003，Ferrari 2015 转述）低到 0.04：Ravenna 2011 的摘要报告 0.10（只读到摘要）；Ferrari 2015 列出该研究的两种条件，有补充指引时 0.10，没有补充指引时 0.04。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "0.72 和 0.58 的参考标准是“稳定性训练成功”，不是 X 线上的不稳，读的时候要分清。章节说阳性“提示腰椎节段（腰椎-骨盆）不稳”，那是这项检查的设计思路；以 X 线为参考的两项研究都没有发现它能区分有没有不稳。第一个体位按压不痛，结果是阴性，不是阳性；第二个体位双脚必须真正离地，按的还是同一个节段、同样的力。"
+    },
+    {
+     "t": "h3",
+     "en": "Stork test (single-leg hyperextension test)",
+     "zh": "单腿过伸试验（鹳立试验）"
+    },
+    {
+     "t": "p",
+     "en": "In Masci 2006, the accuracy study whose numbers are quoted below, the patient stands with the back to the examiner, stands on the left leg and raises the right leg with the hip slightly flexed and the knee bent to 80°, then actively extends the lumbar spine and says whether this reproduces the pain; the test is repeated standing on the right leg. The examiner only watches and asks; no hand placement is described. Keep the stance knee straight, so that the trunk tilts back through lumbar extension rather than through a bent knee (Landman 2011). Some descriptions add rotation of the spine (StatPearls, an archived chapter); Masci's protocol has none.",
+     "zh": "下面引用其准确性数字的研究（Masci 2006）是这样做的：病人背对检查者站立，左腿站立，右腿抬起，髋关节稍屈、膝关节屈到 80°，然后主动后伸腰椎，说出是否复现了疼痛；再换右腿站立重复。检查者只观察和询问，没有描述手放在哪里。支撑腿的膝关节要伸直，让躯干的后仰来自腰椎后伸，而不是来自屈膝（Landman 2011）。有的描述还加上脊柱旋转（StatPearls，已归档的章节）；Masci 的方案没有旋转。"
+    },
+    {
+     "t": "fig",
+     "n": "05",
+     "en": "Single-leg hyperextension (stork) test as Masci 2006 did it. A: standing on the left leg, the right hip slightly bent and the knee bent to 80°, the patient leans back by extending the lumbar spine. B: the same standing on the right leg. The examiner stands behind and only asks about pain. The star marks the low back on the stance side, where the original description expects the pain.",
+     "zh": "按 Masci 2006 的做法画的单腿过伸试验。A：左腿站立，右髋稍屈、右膝屈到 80°，病人后伸腰椎向后仰。B：换右腿站立做同样的动作。检查者站在后面，只询问疼痛。星号标在支撑腿一侧的下腰部，即最初描述中预期疼痛的位置。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as positive, and what it loads: Masci counted reproduction of the patient's pain. The original description, a series of seven young athletes, found the pain on the side of the stance leg (Jackson 1981, abstract only). The movement is meant to load the pars interarticularis, but Masci and colleagues suggest that it may also stress the facet joints and the posterior discs, and may load L5 most, so bone stress higher up in the lumbar spine may not provoke it.",
+     "zh": "怎样算阳性、加载什么：Masci 以复现病人的疼痛为阳性。最早的描述来自 7 名年轻运动员的病例系列，疼痛在支撑腿一侧（Jackson 1981，只读到摘要）。这个动作本意是加载椎弓峡部，但 Masci 等推测，它也可能给关节突关节和椎间盘后部加压，而且可能主要加载 L5，所以腰椎更高节段的骨应力损伤可能不会诱发疼痛。"
+    },
+    {
+     "t": "p",
+     "en": "How accurate: Masci 2006 tested 71 young active people aged 10 to 30 with low back pain for six months or less, in whom a sports physician or sports medicine practitioner had already made a provisional diagnosis of active spondylolysis and who had been referred for bone scintigraphy (with SPECT)/CT as the first investigation; most were referred by sports physicians in sports medicine clinics (a Melbourne study), and 39 (55%) had increased tracer uptake on the scan. The reference standard was bone scintigraphy with SPECT, with CT added when the scan was positive; MRI was a second test under study, not the reference. Standing on the left leg, the test had a sensitivity of 50% (17 of 34); standing on the right, a sensitivity of 55.2% as printed (21 of 38, that is 55.3%) and a specificity of 45.5% (15 of 33, that is 45.45%). For the left leg the paper's summary table prints a specificity of 67.6%, but its own counts give 12 of 37, which is 32.4% (the printed figure is 25 of 37, the share of people without the condition who tested positive); a later review also lists 32.4 (Grødahl 2016), and we use the count. Note that the paper's two side tables count 34 people (left) and 38 (right) as having active spondylolysis, not the 39 its results report as scan-positive, and the paper does not say how each side was classified; all counts quoted here are the tables' own. The authors concluded that the test was neither sensitive nor specific for active spondylolysis. Two systematic reviews found the test of little or no use for diagnosis. Alqarni 2015 (abstract only; the abstract does not name the included studies) gives a sensitivity of 50% to 73% and a specificity of 17% to 32%. Grødahl 2016 gives 50% to 73% and 0% to 87%, from three studies: Masci, Gregg 2009 (73% and 17.2%, with a test result for only 44 participants) and Sundell 2013 (25 participants; 61.5% and 0%). In Grødahl's own results table none of the three reaches 87% specificity, so we could not trace that upper limit.",
+     "zh": "准确性：Masci 2006 检查了 71 名 10 到 30 岁、腰痛不超过 6 个月、平时运动活跃的年轻人，这些人都已经运动医生或运动医学从业者评估，初步诊断为活动性椎弓峡部裂，并已转诊做骨扫描（含 SPECT）/CT 作为首项检查；大多由运动医学诊所的运动医生转诊（墨尔本的研究），其中 39 人（55%）骨扫描显示示踪剂摄取增加。参考标准是骨扫描加 SPECT，扫描阳性者再加 CT；MRI 是另一项被研究的检查，不是参考标准。左腿站立时，敏感度 50%（34 人中 17 人）；右腿站立时敏感度印作 55.2%（38 人中 21 人，即 55.3%），特异度 45.5%（33 人中 15 人，即 45.45%）。左腿的特异度在论文的汇总表里印成 67.6%，但按论文自己的人数算是 37 人中 12 人，即 32.4%（印出的数字是 37 人中的 25 人，也就是没有病而检查阳性的比例）；后来的一篇综述也列为 32.4（Grødahl 2016），我们采用按人数算出的值。要注意，论文左右两侧的四格表分别把 34 人（左）和 38 人（右）算作活动性椎弓峡部裂，而不是结果部分所说的 39 名骨扫描阳性者，论文也没有说明每一侧是怎样归类的；这里引用的人数都取自这两张表。作者的结论是：这项检查对活动性椎弓峡部裂既不敏感也不特异。两篇系统综述都认为这项检查对诊断几乎没有用处。Alqarni 2015（只读到摘要，摘要没有列出纳入的研究）给出敏感度 50% 到 73%、特异度 17% 到 32%。Grødahl 2016 给出敏感度 50% 到 73%、特异度 0% 到 87%，依据三项研究：Masci、Gregg 2009（73% 和 17.2%，只有 44 人有这项检查的结果）和 Sundell 2013（25 人；61.5% 和 0%）。在 Grødahl 自己的结果表里，三项研究的特异度都没有达到 87%，我们查不到这个上限的出处。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "zh": "“Stork test”这个名字有两个意思：Physiopedia 的 Stork Test 页面讲的是骶髂关节的 Gillet 试验（摸髂后上棘、看它在单腿站立屈髋时怎样移动），和这里以疼痛为指标的单腿过伸试验不是一回事，说全名。本周章节把这项研究写成“与 MRI 对照的研究”，并照录汇总表的 67.6%；按论文正文，参考标准是骨扫描加 SPECT，左腿特异度按人数是 32.4%。StatPearls（已归档）说阳性“在被证明不是之前都可诊断为椎弓峡部裂”，与上面的研究结论相反，不要这样用。"
+    },
+    {
+     "t": "h3",
+     "en": "The six side by side",
+     "zh": "六项放在一起看"
+    },
+    {
+     "t": "fig",
+     "n": "06",
+     "en": "Sensitivity (blue) and specificity (gold) as reported by the studies quoted above; each row names its study and target condition. Rows differ in patients, target and reference standard, so read each test's two bars together rather than ranking the rows. For the stork test with the left leg, the specificity is the 32.4% given by the study's own counts.",
+     "zh": "上文所引研究报告的敏感度（蓝）和特异度（金）；每行写明研究和目标疾病。各行的病人、目标疾病和参考标准都不同，要把同一行的两条横条放在一起看，不要拿不同行排名。单腿过伸试验左腿的特异度用的是按论文人数算出的 32.4%。"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Test<span class=\"translation\" lang=\"zh-Hans\">检查</span></th><th>How<span class=\"translation\" lang=\"zh-Hans\">怎么做</span></th><th>Positive<span class=\"translation\" lang=\"zh-Hans\">阳性</span></th><th>Loads<span class=\"translation\" lang=\"zh-Hans\">加载结构</span></th><th>Numbers quoted (study; target, reference standard)<span class=\"translation\" lang=\"zh-Hans\">引用的数字（研究；目标疾病、参考标准）</span></th></tr></thead><tbody><tr><td><span lang=\"en\">Straight leg raise</span><span class=\"translation\" lang=\"zh-Hans\">直腿抬高试验</span></td><td><span lang=\"en\">Supine; the leg is raised with the knee straight</span><span class=\"translation\" lang=\"zh-Hans\">仰卧，伸膝抬腿</span></td><td><span lang=\"en\">The patient's leg pain; most studies: leg pain at any angle; textbook angles differ</span><span class=\"translation\" lang=\"zh-Hans\">复现病人的腿痛；多数研究按任何角度出现同侧腿痛判；各书角度标准不一</span></td><td><span lang=\"en\">Sciatic nerve and the lower lumbosacral roots (pain usually L5 or S1)</span><span class=\"translation\" lang=\"zh-Hans\">坐骨神经和下位腰骶神经根（疼痛通常在 L5 或 S1）</span></td><td><span lang=\"en\">92% and 28% (Cochrane 2010; disc herniation with radiculopathy, surgery, patients referred for surgery)</span><span class=\"translation\" lang=\"zh-Hans\">92% 和 28%（Cochrane 2010；椎间盘突出致神经根病，以手术为参考标准，准备手术的病人）</span></td></tr><tr><td><span lang=\"en\">Crossed straight leg raise</span><span class=\"translation\" lang=\"zh-Hans\">交叉直腿抬高试验</span></td><td><span lang=\"en\">Supine; the leg WITHOUT symptoms is raised</span><span class=\"translation\" lang=\"zh-Hans\">仰卧，抬起没有症状的一侧</span></td><td><span lang=\"en\">Pain in the symptomatic leg that stays on the table</span><span class=\"translation\" lang=\"zh-Hans\">留在床上的有症状一侧出现疼痛</span></td><td><span lang=\"en\">The dura, pulled caudally, and the L4–S2 roots (Physiotutors)</span><span class=\"translation\" lang=\"zh-Hans\">硬脊膜（被向尾端牵拉）和 L4–S2 神经根（Physiotutors）</span></td><td><span lang=\"en\">28% and 90% (Cochrane 2010; same target, surgery or imaging)</span><span class=\"translation\" lang=\"zh-Hans\">28% 和 90%（Cochrane 2010；目标同上，手术或影像为参考）</span></td></tr><tr><td><span lang=\"en\">Slump test</span><span class=\"translation\" lang=\"zh-Hans\">坍塌试验</span></td><td><span lang=\"en\">Sitting; slump, chin to chest, knee extension, ankle dorsiflexion, then release the neck</span><span class=\"translation\" lang=\"zh-Hans\">坐位；弓背、低头、伸膝、踝背屈，再松开颈部</span></td><td><span lang=\"en\">The patient's own symptoms, eased when the neck is released</span><span class=\"translation\" lang=\"zh-Hans\">复现病人自己的症状，松开颈部后减轻</span></td><td><span lang=\"en\">Neural and meningeal structures in the vertebral canal and foramina; knee extension and dorsiflexion add stress</span><span class=\"translation\" lang=\"zh-Hans\">椎管和椎间孔内的神经与脊膜结构；伸膝和踝背屈再加应力</span></td><td><span lang=\"en\">44% and 58% (Stankovic 1999, via Cochrane 2010; disc herniation, MRI or CT; strict cut-off, pain below the knee); 84% and 83% (Majlesi 2008; disc herniation on MRI, case-control); 91% and 70% (Urban 2015; neuropathic leg pain on a standardised neurosensory examination, 21 people)</span><span class=\"translation\" lang=\"zh-Hans\">44% 和 58%（Stankovic 1999，Cochrane 2010 转述；椎间盘突出，以 MRI 或 CT 为参考；严格标准：疼痛到膝以下）；84% 和 83%（Majlesi 2008；MRI 椎间盘突出，病例对照）；91% 和 70%（Urban 2015；以标准化神经感觉检查判定的下肢神经病理性疼痛，21 人）</span></td></tr><tr><td><span lang=\"en\">Femoral nerve tension test</span><span class=\"translation\" lang=\"zh-Hans\">股神经牵拉试验</span></td><td><span lang=\"en\">Prone; knee flexion, then hip extension if needed</span><span class=\"translation\" lang=\"zh-Hans\">俯卧；屈膝，需要时再伸髋</span></td><td><span lang=\"en\">The patient's typical leg pain; sources differ on where</span><span class=\"translation\" lang=\"zh-Hans\">复现病人典型的腿痛；部位各来源说法不同</span></td><td><span lang=\"en\">Femoral nerve and the L2–L4 roots</span><span class=\"translation\" lang=\"zh-Hans\">股神经和 L2–L4 神经根</span></td><td><span lang=\"en\">50% and 100% (Suri 2011; L2–L4 against L5/S1 impingement on MRI, every patient impinged)</span><span class=\"translation\" lang=\"zh-Hans\">50% 和 100%（Suri 2011；MRI 上 L2–L4 与 L5/S1 受压相比，所有病人都有受压）</span></td></tr><tr><td><span lang=\"en\">Prone instability test</span><span class=\"translation\" lang=\"zh-Hans\">俯卧不稳定试验</span></td><td><span lang=\"en\">Prone over the table end, feet on the floor; spinous process pressure, then again with the legs lifted</span><span class=\"translation\" lang=\"zh-Hans\">俯卧在床端、双足着地；按压棘突，抬腿后再按</span></td><td><span lang=\"en\">Pain with the muscles relaxed that subsides when the legs are lifted</span><span class=\"translation\" lang=\"zh-Hans\">肌肉放松时痛、抬腿后疼痛消退</span></td><td><span lang=\"en\">A painful lumbar segment, with and without trunk muscle activity</span><span class=\"translation\" lang=\"zh-Hans\">疼痛的腰椎节段，分别在躯干肌放松与收缩时</span></td><td><span lang=\"en\">72% and 58% (Hicks 2005; success with stabilisation exercise, not a diagnosis)</span><span class=\"translation\" lang=\"zh-Hans\">72% 和 58%（Hicks 2005；稳定性训练能否成功，不是诊断）</span></td></tr><tr><td><span lang=\"en\">Stork test (one-legged hyperextension)</span><span class=\"translation\" lang=\"zh-Hans\">单腿过伸试验（鹳立试验）</span></td><td><span lang=\"en\">Standing on one leg, active lumbar extension; both sides</span><span class=\"translation\" lang=\"zh-Hans\">单腿站立，主动后伸腰椎；两侧都做</span></td><td><span lang=\"en\">The patient's own pain</span><span class=\"translation\" lang=\"zh-Hans\">复现病人自己的疼痛</span></td><td><span lang=\"en\">Pars interarticularis; may also stress facet joints and posterior disc</span><span class=\"translation\" lang=\"zh-Hans\">椎弓峡部；也可能给关节突关节和椎间盘后部加压</span></td><td><span lang=\"en\">Left 50% and 32%, right 55% and 45% (Masci 2006; suspected cases; active spondylolysis on bone scan with SPECT)</span><span class=\"translation\" lang=\"zh-Hans\">左腿 50% 和 32%，右腿 55% 和 45%（Masci 2006；疑似病例；骨扫描 SPECT 显示的活动性椎弓峡部裂）</span></td></tr></tbody></table></div>",
+     "md": "| Test · 检查 | How · 怎么做 | Positive · 阳性 | Loads · 加载结构 | Numbers quoted (study; target, reference standard) · 引用的数字（研究；目标疾病、参考标准） |\n|---|---|---|---|---|\n| Straight leg raise · 直腿抬高试验 | Supine; the leg is raised with the knee straight · 仰卧，伸膝抬腿 | The patient's leg pain; most studies: leg pain at any angle; textbook angles differ · 复现病人的腿痛；多数研究按任何角度出现同侧腿痛判；各书角度标准不一 | Sciatic nerve and the lower lumbosacral roots (pain usually L5 or S1) · 坐骨神经和下位腰骶神经根（疼痛通常在 L5 或 S1） | 92% and 28% (Cochrane 2010; disc herniation with radiculopathy, surgery, patients referred for surgery) · 92% 和 28%（Cochrane 2010；椎间盘突出致神经根病，以手术为参考标准，准备手术的病人） |\n| Crossed straight leg raise · 交叉直腿抬高试验 | Supine; the leg WITHOUT symptoms is raised · 仰卧，抬起没有症状的一侧 | Pain in the symptomatic leg that stays on the table · 留在床上的有症状一侧出现疼痛 | The dura, pulled caudally, and the L4–S2 roots (Physiotutors) · 硬脊膜（被向尾端牵拉）和 L4–S2 神经根（Physiotutors） | 28% and 90% (Cochrane 2010; same target, surgery or imaging) · 28% 和 90%（Cochrane 2010；目标同上，手术或影像为参考） |\n| Slump test · 坍塌试验 | Sitting; slump, chin to chest, knee extension, ankle dorsiflexion, then release the neck · 坐位；弓背、低头、伸膝、踝背屈，再松开颈部 | The patient's own symptoms, eased when the neck is released · 复现病人自己的症状，松开颈部后减轻 | Neural and meningeal structures in the vertebral canal and foramina; knee extension and dorsiflexion add stress · 椎管和椎间孔内的神经与脊膜结构；伸膝和踝背屈再加应力 | 44% and 58% (Stankovic 1999, via Cochrane 2010; disc herniation, MRI or CT; strict cut-off, pain below the knee); 84% and 83% (Majlesi 2008; disc herniation on MRI, case-control); 91% and 70% (Urban 2015; neuropathic leg pain on a standardised neurosensory examination, 21 people) · 44% 和 58%（Stankovic 1999，Cochrane 2010 转述；椎间盘突出，以 MRI 或 CT 为参考；严格标准：疼痛到膝以下）；84% 和 83%（Majlesi 2008；MRI 椎间盘突出，病例对照）；91% 和 70%（Urban 2015；以标准化神经感觉检查判定的下肢神经病理性疼痛，21 人） |\n| Femoral nerve tension test · 股神经牵拉试验 | Prone; knee flexion, then hip extension if needed · 俯卧；屈膝，需要时再伸髋 | The patient's typical leg pain; sources differ on where · 复现病人典型的腿痛；部位各来源说法不同 | Femoral nerve and the L2–L4 roots · 股神经和 L2–L4 神经根 | 50% and 100% (Suri 2011; L2–L4 against L5/S1 impingement on MRI, every patient impinged) · 50% 和 100%（Suri 2011；MRI 上 L2–L4 与 L5/S1 受压相比，所有病人都有受压） |\n| Prone instability test · 俯卧不稳定试验 | Prone over the table end, feet on the floor; spinous process pressure, then again with the legs lifted · 俯卧在床端、双足着地；按压棘突，抬腿后再按 | Pain with the muscles relaxed that subsides when the legs are lifted · 肌肉放松时痛、抬腿后疼痛消退 | A painful lumbar segment, with and without trunk muscle activity · 疼痛的腰椎节段，分别在躯干肌放松与收缩时 | 72% and 58% (Hicks 2005; success with stabilisation exercise, not a diagnosis) · 72% 和 58%（Hicks 2005；稳定性训练能否成功，不是诊断） |\n| Stork test (one-legged hyperextension) · 单腿过伸试验（鹳立试验） | Standing on one leg, active lumbar extension; both sides · 单腿站立，主动后伸腰椎；两侧都做 | The patient's own pain · 复现病人自己的疼痛 | Pars interarticularis; may also stress facet joints and posterior disc · 椎弓峡部；也可能给关节突关节和椎间盘后部加压 | Left 50% and 32%, right 55% and 45% (Masci 2006; suspected cases; active spondylolysis on bone scan with SPECT) · 左腿 50% 和 32%，右腿 55% 和 45%（Masci 2006；疑似病例；骨扫描 SPECT 显示的活动性椎弓峡部裂） |\n"
+    },
+    {
+     "t": "p",
+     "en": "Three patterns run through these studies. The straight leg raise is sensitive in surgical patients, and the crossed straight leg raise and the femoral nerve tension test are specific but miss many cases. Even so, no single test makes the diagnosis. For the straight leg raise and the crossed test this matches the Cochrane review's conclusion that most physical tests perform poorly when used on their own; their likelihood ratios move the probability only a little or hardly at all. The femoral test's 100% specificity comes from Suri's study of 54 patients who all had root impingement, so it only separates L2–L4 from L5/S1, and its confidence interval reaches down to 88%. The slump test's better-looking numbers come from two small studies with special designs (a case-control study and a sample of 21) and from an MRI study that does not state what counted as positive; the one Cochrane study that stated its cut-offs found 0.44 and 0.58 with the strict one (pain below the knee), and milder cut-offs raised sensitivity only by lowering specificity. And the last two tests answer other questions: the prone instability test was studied as a predictor of who would do well with stabilisation exercise, and a weak one (LR+ 1.7, and the rule it belongs to was not validated), and, against radiographs, it did not separate patients with and without instability; and the stork test did not separate people with and without active spondylolysis. Combine the tests with the history and the root-by-root examination from Tuesday's chapter.",
+     "zh": "这些研究里有三条规律。直腿抬高在手术病人中敏感，交叉直腿抬高和股神经牵拉试验特异但漏诊多。即便如此，没有哪一项能单独下诊断。对直腿抬高和交叉试验来说，这与 Cochrane 综述的结论一致：多数体格检查单独使用时诊断效能差；它们的似然比只让概率变化一点或几乎不变。股神经牵拉试验 100% 的特异度来自 Suri 那项 54 名病人都有神经根受压的研究，只能分辨 L2–L4 和 L5/S1，置信区间下限是 88%。坍塌试验好看一些的数字来自两项设计特殊的小样本研究（一项病例对照研究、一项 21 人的样本），以及一项没写明阳性标准的 MRI 研究；Cochrane 纳入的、写明阳性标准的那项研究，用严格标准（疼痛到膝以下）时只得到 0.44 和 0.58，放宽标准后敏感度升高、特异度随之降低。最后两项回答的是别的问题：俯卧不稳定试验研究的是能否预测谁做稳定性训练效果好，而且预测力弱（LR+ 1.7，它所在的预测规则也没有得到验证），以 X 线为参考时，它也分不开有不稳和没有不稳的病人；单腿过伸试验也分不开有和没有活动性椎弓峡部裂的人。把这些检查和问诊、以及周二那一章逐个神经根的检查结合起来用。"
+    },
+    {
+     "t": "chapter_link"
+    }
+   ],
+   "check": [
+    [
+     "In the Cochrane review, the straight leg raise had a sensitivity of 0.92 and a specificity of 0.28 in surgical patients. Which result helps more, a negative or a positive one, and in whom?",
+     "Cochrane 综述中，直腿抬高在手术病人中敏感度 0.92、特异度 0.28。阴性和阳性哪个更有用？在什么人身上？",
+     "A negative one (LR− 0.30 against LR+ 1.3), and mainly in patients like those studied: people referred for surgery, 82% of whom had a herniation. With imaging or electrodiagnosis as the reference, sensitivity was lower and a negative result helped less.",
+     "阴性更有用（LR− 0.30，LR+ 只有 1.3），而且主要是在和研究对象相似的病人中：准备手术、82% 确有突出的人。以影像或电生理为参考时，敏感度更低，阴性的帮助也更小。"
+    ],
+    [
+     "You raise a patient's left leg and they feel pain in the right leg, which has the symptoms. What is this test, and what is it linked to?",
+     "你抬起病人的左腿，他在有症状的右腿感到疼痛。这是什么检查？与什么有关？",
+     "A positive crossed straight leg raise. It is linked to a central disc herniation with severe root irritation, and it is specific (0.90 in the Cochrane review) but insensitive (0.28).",
+     "交叉直腿抬高阳性。它与中央型椎间盘突出伴严重神经根刺激有关，特异（Cochrane 综述中 0.90）但不敏感（0.28）。"
+    ],
+    [
+     "During a slump test the patient feels a pull behind the knee that eases when they look up. Is the test positive?",
+     "做坍塌试验时病人觉得膝后发紧，抬头后减轻。这算阳性吗？",
+     "Not on that alone. Walsh 2007 found that most people without symptoms feel something at knee extension and dorsiflexion, and most of them get some relief with neck extension. It is positive when the patient's own symptoms are reproduced and ease with neck extension, or the response differs from the other side.",
+     "单凭这一点不算。Walsh 2007 发现，大多数没有症状的人在伸膝和踝背屈时都有感觉，而且大多在伸颈后有所缓解。要复现病人自己的症状并在伸颈后减轻，或者与另一侧不同，才算阳性。"
+    ],
+    [
+     "Suri 2011 found a specificity of 100% for the femoral stretch test. Why does that not mean a positive test proves a nerve root problem?",
+     "Suri 2011 中股神经牵拉试验的特异度是 100%。为什么这不等于阳性就证明有神经根问题？",
+     "Every patient in that study already had root impingement on MRI; the comparison was L2–L4 against L5/S1 as the worst level, so the 100% means that no patient whose most severely impinged level was L5/S1 tested positive (in another study, Iversen 2013, most of the few positives had L5 impingement). The sample was small (95% CI 88 to 100), and its sensitivity was only 50%.",
+     "那项研究里每个病人 MRI 上都已有神经根受压；比较的是受压最重的节段在 L2–L4 还是 L5/S1，所以 100% 的意思是受压最重在 L5/S1 的病人没有一个阳性（另一项研究 Iversen 2013 中，为数不多的阳性者大多是 L5 受压）。样本也小（95% CI 88 到 100），敏感度只有 50%。"
+    ],
+    [
+     "What target condition sits behind the prone instability test's sensitivity of 0.72 and specificity of 0.58?",
+     "俯卧不稳定试验敏感度 0.72、特异度 0.58，背后的目标疾病是什么？",
+     "Success with an eight-week stabilisation exercise programme (50% or more improvement on the modified Oswestry; Hicks 2005), not radiographic instability. Against flexion-extension radiographs the test did not separate patients with and without instability (Fritz 2005).",
+     "8 周稳定性训练是否成功（改良 Oswestry 改善 50% 或以上；Hicks 2005），不是 X 线上的不稳。以屈伸位 X 线为参考时，它分不开有不稳和没有不稳的病人（Fritz 2005）。"
+    ],
+    [
+     "For the stork test standing on the left leg, Masci's summary table prints a specificity of 67.6%. What does the study's own count give, and what was the reference standard?",
+     "单腿过伸试验左腿站立时，Masci 汇总表印的特异度是 67.6%。按论文自己的人数算是多少？参考标准是什么？",
+     "12 of 37, that is 32.4%; the 67.6% is the share of people without the condition who tested positive. The reference standard was bone scintigraphy with SPECT (CT when positive); MRI was a second test under study.",
+     "37 人中 12 人，即 32.4%；67.6% 是没有病而检查阳性的比例。参考标准是骨扫描加 SPECT（阳性者加 CT）；MRI 是另一项被研究的检查。"
+    ]
+   ],
+   "take": [
+    "Do each test in a fixed order and state what you counted as positive. The straight leg raise is sensitive and the crossed straight leg raise specific, mostly in surgical patients; the slump test needs the patient's own symptoms, not just a stretch that eases with neck extension; the femoral nerve tension test, in one small study, helped to tell an L2–L4 level from L5/S1. The prone instability test's best-known numbers (Hicks 2005) predict, and only weakly, the response to stabilisation exercise; tested against flexion-extension radiographs, it did not separate patients with and without instability; and the stork test cannot rule spondylolysis in or out. Quote every number with its study, patients, target and reference standard.",
+    "每项检查按固定顺序做，并说清按什么判阳性。直腿抬高敏感、交叉直腿抬高特异，主要是在手术病人中；坍塌试验要复现病人自己的症状，不能只是伸颈后减轻的牵拉感；股神经牵拉试验在一项小样本研究中有助于分辨 L2–L4 节段和 L5/S1。俯卧不稳定试验最常引用的数字（Hicks 2005）预测的是稳定性训练的反应，而且预测力弱；以屈伸位 X 线为参考检验时，它分不开有不稳和没有不稳的病人；单腿过伸试验既不能确诊也不能排除椎弓峡部裂。引用每个数字都要带上研究、病人、目标疾病和参考标准。"
+   ],
+   "bridge": [
+    "consolidate-lumbopelvic-rhythm",
+    "Next: the prone instability test leans on the trunk muscles; say aloud how they and the hips share forward bending, and when the deep trunk muscles switch on. 下一章：俯卧不稳定试验靠的是躯干肌；凭记忆讲出前屈时它们和髋部怎样分工，以及深层躯干肌什么时候激活。",
+    "02 Rhythm and feedforward"
+   ]
+  },
+  {
+   "num": 2,
+   "id": "consolidate-lumbopelvic-rhythm",
+   "content": "O-6",
+   "items": [
+    "Lumbopelvic rhythm 腰椎-骨盆节律",
+    "Feedforward activation 前馈激活"
+   ],
+   "forms": [
+    "F-12"
+   ],
+   "title": [
+    "Consolidate: lumbopelvic rhythm and feedforward activation, said aloud",
+    "夯实：腰椎-骨盆节律与前馈激活（凭记忆口述）"
+   ],
+   "toc": [
+    "Rhythm and feedforward",
+    "节律与前馈激活"
+   ],
+   "goals": [
+    [
+     "Describe forward bending and the return to standing in the classic stages: what the lumbar spine, the pelvis and the hips do, and whether each muscle group works concentrically or eccentrically.",
+     "按经典分阶段描述讲出前屈和回到站立：腰椎、骨盆和髋关节各在做什么，每组肌肉是向心还是离心收缩。"
+    ],
+    [
+     "Explain the flexion-relaxation phenomenon and what carries the load near full flexion.",
+     "解释屈曲-放松现象，以及接近完全前屈时由什么承担负荷。"
+    ],
+    [
+     "Trace iliocostalis lumborum, longissimus thoracis, multifidus and transversus abdominis from origin to insertion, with the nerve where the chapter gives it.",
+     "从起点到止点讲出腰髂肋肌、胸最长肌、多裂肌和腹横肌的走行；章节给出神经的，连神经一起说。"
+    ],
+    [
+     "Say what feedforward activation means, what Hodges and Richardson found in healthy people and in people with low back pain, and what later studies questioned.",
+     "说出前馈激活是什么意思，Hodges 与 Richardson 在健康人和腰痛者身上分别发现了什么，以及后来的研究质疑了什么。"
+    ]
+   ],
+   "terms": [
+    [
+     "Lumbopelvic rhythm",
+     "腰椎-骨盆节律"
+    ],
+    [
+     "Hip-spine coordination",
+     "髋-脊柱协调"
+    ],
+    [
+     "Eccentric contraction",
+     "离心收缩"
+    ],
+    [
+     "Concentric contraction",
+     "向心收缩"
+    ],
+    [
+     "Flexion-relaxation phenomenon",
+     "屈曲-放松现象"
+    ],
+    [
+     "Erector spinae",
+     "竖脊肌"
+    ],
+    [
+     "Iliocostalis lumborum",
+     "腰髂肋肌"
+    ],
+    [
+     "Longissimus thoracis",
+     "胸最长肌"
+    ],
+    [
+     "Multifidus",
+     "多裂肌"
+    ],
+    [
+     "Transversus abdominis",
+     "腹横肌"
+    ],
+    [
+     "Feedforward activation",
+     "前馈激活"
+    ],
+    [
+     "Electromyography",
+     "肌电图"
+    ],
+    [
+     "Thoracolumbar fascia",
+     "胸腰筋膜"
+    ],
+    [
+     "Intra-abdominal pressure",
+     "腹内压"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "This chapter turns section 3.5 of this week's chapter into speaking practice: the lumbopelvic rhythm, the flexion-relaxation phenomenon and feedforward activation of the deep trunk muscles, with the course sentences from the muscle records (iliocostalis lumborum, longissimus thoracis and multifidus) and, for transversus abdominis, from section 3.5. Every fact comes from library/lumbar or the papers it cites. A few details go beyond the chapter and come directly from those papers: in the fixed-ratio classmate question, what Descarreaux 2010 reports (earlier measurements of the order and its own lumbar-to-hip ratio; the chapter calls the order a classic description, not a measured rule, and says its sources give no ratio); in the multifidus question, the direction-by-direction timing and the authors' conclusion (Hodges and Richardson 1997; the chapter says only that multifidus onset varied with direction); the 1999 study's intermediate-speed result (the chapter gives only fast and slow); for Morris, Lay and Allison 2013, the six healthy participants and the fact that the point about chronic low back pain was a suggestion (the chapter states it as a finding); and, in the fascia question, two points from Willard and colleagues 2012: the lateral raphe is described as positioned to distribute tension (the chapter states it as a fact), and the sheath around the paraspinal muscles is formed by the deep lamina of the posterior layer, with the middle layer as its front wall (the chapter says 'the posterior layers'). The link to chapter 1's prone instability test at the end is ours and is marked. For each prompt, look away from the screen, say the answer aloud in English, then open the reference answer and check what you missed.",
+     "zh": "这一章把本周章节 3.5 节变成口述练习：腰椎-骨盆节律、屈曲-放松现象和深层躯干肌的前馈激活；腰髂肋肌、胸最长肌和多裂肌的走行取自章节的肌肉记录，腹横肌的走行取自 3.5 节。所有事实都取自 library/lumbar 或它引用的论文。有几处细节超出章节，直接取自这些论文：“比例固定”那道同学提问题中 Descarreaux 2010 的内容（它转述的以往实测结果和它自己测得的腰椎/髋部比值；章节说这一顺序是经典描述、不是实测规律，也说所用资料没有给出比值）；多裂肌一题中按运动方向分开的激活时间和作者结论（Hodges 与 Richardson 1997；章节只写多裂肌的激活时间随方向而变）；1999 年研究的中速结果（章节只写了快速和慢速）；Morris、Lay 与 Allison 2013 的 6 名健康受试者，和他们关于慢性腰痛的说法只是推测（章节写成了发现）；以及筋膜一题中取自 Willard 等 2012 的两点：外侧缝只被描述为所处位置能够分散张力（章节写成了事实），椎旁肌周围的支持带鞘由胸腰筋膜后层的深层形成、中层构成鞘的前壁（章节写作“后方各层”）。末尾与 01 章俯卧不稳定试验的联系是我们加的，已标明。每道题先把视线移开，用英文大声说出答案，再展开参考答案，对照漏了什么。"
+    },
+    {
+     "t": "h3",
+     "en": "Forward bending and the return",
+     "zh": "前屈与回到站立"
+    },
+    {
+     "t": "p",
+     "en": "Lumbopelvic rhythm, also called hip-spine coordination, is the kinematic relationship between the lumbar spine and the hip joints during sagittal-plane movement such as bending forward. The stages in the answers below follow the classic textbook description, as the chapter gives it: stages 1, 2 and 4 and the muscle work in stage 5 are the textbook sequence, while stage 3 (flexion-relaxation) and the later rise of the lumbar contribution in stage 5 come from studies the chapter cites (the flexion-relaxation review by Colloca and Hinrichs 2005, abstract only, and Descarreaux 2010).",
+     "zh": "腰椎-骨盆节律又称髋-脊柱协调，是指在前屈等矢状面运动中腰椎与髋关节之间的运动学关系。下面参考答案里的分阶段描述采用经典教科书的说法，与章节一致：第 1、2、4 阶段和第 5 阶段的肌肉工作方式是教科书的经典顺序；第 3 阶段（屈曲-放松）和第 5 阶段中腰椎贡献在后期增加这一点，来自章节引用的研究（Colloca 与 Hinrichs 2005 的屈曲-放松现象综述，只读到摘要；以及 Descarreaux 2010）。"
+    },
+    {
+     "t": "fig",
+     "n": "07",
+     "en": "The chapter's figure 14, unchanged. A: forward bending in the classic model, upright, then lumbosacral flexion, then the pelvis tilting forward at the hips; on the way back the hips lead. B: in a rapid arm movement, transversus abdominis switches on before the deltoid in healthy people, the other trunk muscles at times that vary, and later in low back pain. The bars show order only, not times. The numbers 1 to 3 in panel A label positions, not the stages used in the answers below: its 2 is stage 1 (lumbosacral flexion) and its 3 is stage 2 (anterior pelvic tilt).",
+     "zh": "章节图 14，原样使用。A：经典模型中的前屈，先直立，再腰骶部屈曲，然后骨盆在髋关节处前倾；回来时髋部先动。B：快速上肢运动时，健康人的腹横肌先于三角肌激活，其他躯干肌的激活时间不定，腰痛者的腹横肌激活较晚。横条只表示先后，不表示具体时间。A 图中的 1 到 3 是姿势编号，不是下面答案里的阶段编号：图中 2 对应第 1 阶段（腰骶部屈曲），图中 3 对应第 2 阶段（骨盆前倾）。"
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Going down: describe forward bending from upright in the classic stages. For each stage say what moves, what gravity does, and how the erector spinae, the hip flexors and the hip extensors work.",
+      "向下：按经典分阶段描述，从直立开始讲前屈。每个阶段说出什么在动、重力起什么作用，以及竖脊肌、屈髋肌和伸髋肌怎样工作。"
+     ],
+     "answer": [
+      "Stage 1: forward bending begins with lumbosacral flexion. Gravity flexes the trunk, and the erector spinae (iliocostalis lumborum and longissimus thoracis) contract eccentrically, lengthening while they contract, to control trunk flexion. Stage 2: the pelvis tilts anteriorly at the hips, which is hip flexion. The erector spinae keep working eccentrically to control the anterior pelvic tilt, the hip flexors contract concentrically, and the hip extensors contract eccentrically to balance the hip flexion. Stage 3: in healthy people, near full flexion the electrical activity of the lumbar erector spinae falls to low levels or silence (flexion-relaxation), and the posterior disc-ligament structures and the passive stretch of the erector spinae carry the load.",
+      "第 1 阶段：前屈从腰骶部屈曲开始。重力使躯干屈曲，竖脊肌（腰髂肋肌和胸最长肌）离心收缩，即在被拉长的同时收缩，以控制躯干屈曲。第 2 阶段：骨盆在髋关节处前倾，也就是屈髋。竖脊肌继续离心收缩以控制骨盆前倾，屈髋肌群向心收缩，伸髋肌群离心收缩以平衡髋关节屈曲。第 3 阶段：健康人接近完全前屈时，腰部竖脊肌的电活动降至很低或静息（屈曲-放松），由后方椎间盘-韧带结构和竖脊肌自身的被动牵张承担负荷。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Coming back up: which region starts the return, which muscles start it, and when does the lumbar spine take over? Then say what can overload the lumbar extensors.",
+      "向上：回到站立时由哪个部位先动、哪些肌肉启动，腰椎什么时候接手？再说出什么情况会让腰部伸肌负荷过重。"
+     ],
+     "answer": [
+      "Stage 4: the return is initiated by posterior tilting of the pelvis at the hip; the hip extensors start the posterior rotation of the pelvis (Descarreaux and colleagues likewise describe re-extension as starting mainly at the hip). Stage 5: the lumbar contribution increases in the later stages, when the erector spinae contract concentrically to extend the lumbar spine while the hip flexors work eccentrically to help control the movement. If the hip flexors are tight, or the hip extensors too weak to start the pelvic rotation, the lumbar extensors can be overloaded.",
+      "第 4 阶段：回位先由骨盆在髋关节处后倾启动，伸髋肌群开始使骨盆向后旋转（Descarreaux 等同样描述回伸主要先在髋部开始）。第 5 阶段：腰椎的贡献在后期增加，此时竖脊肌向心收缩使腰椎后伸，屈髋肌群离心工作以协助控制运动。如果屈髋肌紧张，或伸髋肌过弱而无法启动骨盆旋转，腰部伸肌就可能负荷过重。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "A classmate says the lumbar spine always moves first and the pelvis second, in a fixed ratio. Answer them.",
+      "同学说前屈时总是腰椎先动、骨盆后动，而且两者比例固定。回答他。"
+     ],
+     "answer": [
+      "Only as a general trend, not a strict sequence or a fixed ratio. Descarreaux and colleagues (2010), a source the chapter cites, refer to earlier studies showing that the first half of forward bending happens mainly at the lumbar spine and the last half mainly by forward rotation of the pelvis. In their own 27 healthy adults, the lumbar-to-hip ratio for each quarter of flexion fell from 1.34 in the first quarter to 0.42 in the last (no load, no fatigue), and it changed with a 12-kg load and with muscle fatigue. A review by Vazirian, Van Dillen and Bazrgari (2016, abstract only) examined how the rhythm varies with participant characteristics such as age, sex and low back pain, and with task conditions such as pace of motion, external load and muscle fatigue, and it reports that the magnitude of the lumbar contribution is smaller in people with low back pain.",
+      "只能算总体趋势，既不是严格的先后顺序，比例也不固定。章节引用的 Descarreaux 等（2010）提到以往研究：前屈的前半段主要发生在腰椎，后半段主要靠骨盆前旋完成。他们在 27 名健康成人中按前屈的每个四分之一段计算腰椎/髋部比值：无负荷、无疲劳时，从第一段的 1.34 降到最后一段的 0.42；加 12 kg 负荷或肌肉疲劳后，比值也会改变。Vazirian、Van Dillen 与 Bazrgari（2016，只读到摘要）的综述探讨了这一节律如何随年龄、性别和是否有腰痛等个体特征，以及运动速度、外加负荷和肌肉疲劳等任务条件而变化，并指出腰痛者的腰椎贡献幅度较小。"
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Flexion-relaxation",
+     "zh": "屈曲-放松现象"
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "What is the flexion-relaxation phenomenon? Say what the lumbar erector spinae do on the way down, what carries the extension moment near full flexion, and how it can differ in people with back pain.",
+      "什么是屈曲-放松现象？说出腰部竖脊肌在向下过程中怎样变化，接近完全前屈时由什么承担伸展力矩，以及背痛者可能有什么不同。"
+     ],
+     "answer": [
+      "It is the reduced or silent myoelectric activity of the lumbar erector spinae when a healthy person reaches full trunk flexion: the muscles first increase their activity to control the trunk eccentrically, then become suddenly quiet near the end of the range. The extension moment needed to hold the bent trunk is then increasingly carried by passive tissues, and other muscles, such as quadratus lumborum and the deep erector spinae, are also proposed to share the load. Studies have found differences between people with chronic low back pain and healthy individuals, and some people with non-specific spine pain do not show it; the persistent erector spinae activity seen in back pain has been interpreted as a possible protective response to injured or diseased spinal structures. The chapter gives no general trunk angle for the silence, because the studies it uses report the angle only for specific load and fatigue conditions.",
+      "它是指健康人躯干完全前屈时，腰部竖脊肌的肌电活动减弱或消失：这些肌肉先增加活动，以离心方式控制躯干，接近活动范围末端时突然安静下来。此时维持前屈躯干所需的伸展力矩越来越多地由被动组织承担；也有观点认为，腰方肌和深层竖脊肌等其他肌肉参与分担负荷。研究发现，慢性腰痛患者与健康人在这一现象上存在差异，部分非特异性脊柱疼痛者不出现这一现象；腰痛者竖脊肌持续活动的现象被解释为对受损或病变脊柱结构的一种可能的保护性反应。章节没有给出肌电静息时的通用躯干角度，因为所用研究只报告了特定负荷和疲劳条件下的角度。"
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Trace the muscles from memory",
+     "zh": "凭记忆讲出肌肉走行"
+    },
+    {
+     "t": "p",
+     "en": "Each reference answer is the chapter's course sentence for that muscle. Say all of it: origin, path, insertion, and the nerve where the chapter gives one.",
+     "zh": "每个参考答案都是章节里这块肌肉的走行句。要完整说出：起点、走向、止点，章节给出神经的还要说出神经。"
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Trace iliocostalis lumborum: origin, path, insertion, nerve, and what it does to the lumbar spine.",
+      "讲出腰髂肋肌：起点、走向、止点、神经，以及它对腰椎的作用。"
+     ],
+     "answer": [
+      "The iliocostalis lumborum originates from the lateral sacral crest, the medial end of the iliac crest and the thoracolumbar fascia, passes superiorly as the most lateral column of the erector spinae, deep to the thoracolumbar fascia, and inserts onto the transverse processes of the L1–L4 vertebrae and the angles of the lower ribs (usually ribs 5–12). It is innervated by the lateral branches of the dorsal rami of the thoracic and lumbar spinal nerves (one source gives the segments as T7–L3) and contributes to extension and lateral flexion to the same side of the lumbar spine.",
+      "腰髂肋肌起自骶外侧嵴、髂嵴内侧端和胸腰筋膜，在胸腰筋膜深面作为竖脊肌最外侧的一柱向上走行，止于第 1–4 腰椎横突和下位肋的肋角（通常为第 5–12 肋）。它由胸神经和腰神经后支的外侧支支配（有资料给出的节段为 T7–L3），参与腰椎的后伸和向同侧侧屈。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Trace longissimus thoracis: origin, which column it forms, insertion, nerve, and its action.",
+      "讲出胸最长肌：起点、它是竖脊肌的哪一柱、止点、神经和作用。"
+     ],
+     "answer": [
+      "The longissimus thoracis originates from the lumbar intermuscular aponeurosis, the lumbar spinous and transverse processes, the sacrum and the posterior iliac crest, passes superiorly as the intermediate column of the erector spinae, between the iliocostalis laterally and the spinalis medially, and inserts onto the lumbar accessory and transverse processes, the thoracic transverse processes and the lower ribs. It is innervated by the dorsal rami of the thoracic and lumbar spinal nerves (intermediate and lateral branches in the lumbar region; one source gives the segments as T7–L5) and contributes to extension and lateral flexion to the same side of the thoracic and lumbar spine.",
+      "胸最长肌起自腰肌间腱膜、腰椎棘突和横突、骶骨及髂嵴后部，在外侧的髂肋肌与内侧的棘肌之间作为竖脊肌的中间一柱向上走行，止于腰椎副突和横突、胸椎横突及下位肋。它由胸神经和腰神经后支支配（腰段为中间支和外侧支；有资料给出的节段为T7–L5），参与胸椎和腰椎的后伸和向同侧侧屈。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Trace lumbar multifidus: origin, how far each fascicle spans, its layer, insertion, nerve and action.",
+      "讲出腰部多裂肌：起点、每束跨越几个节段、所在层次、止点、神经和作用。"
+     ],
+     "answer": [
+      "The lumbar multifidus originates from the mammillary processes of the lumbar vertebrae, the posterior surface of the sacrum, the posterior superior iliac spine and the erector spinae aponeurosis, passes superomedially in fascicles that usually span two to five segments, deep to the erector spinae and superficial to the rotatores, and inserts onto the spinous processes and laminae of the lumbar vertebrae above. It is innervated by the medial branches of the dorsal rami of the lumbar spinal nerves and contributes to extension and segmental stabilisation of the lumbar spine.",
+      "腰部多裂肌起自腰椎乳突、骶骨背面、髂后上棘和竖脊肌腱膜，以通常跨越 2–5 个节段的肌束向内上方走行，位于竖脊肌深面、回旋肌浅面，止于上位腰椎的棘突和椎弓板。它由腰神经后支的内侧支支配，参与腰椎的伸展和节段性稳定。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Trace transversus abdominis: which layer it is, which way its fibres run, its origin and its insertion.",
+      "讲出腹横肌：位于哪一层、纤维朝哪个方向走、起点和止点。"
+     ],
+     "answer": [
+      "Transversus abdominis is the deepest abdominal muscle and its fibres run horizontally: it originates from the thoracolumbar fascia, the lateral third of the inguinal ligament, the anterior two-thirds of the iliac crest and the inner surfaces of the lower six costal cartilages, passes horizontally forward around the abdominal wall, and inserts onto the linea alba, the aponeurosis of internal oblique, the pubic crest and the pectineal line. The chapter does not give its nerve.",
+      "腹横肌是腹壁最深层的肌肉，纤维呈水平走行：它起自胸腰筋膜、腹股沟韧带外侧 1/3、髂嵴前 2/3 和下 6 个肋软骨的内面，呈水平方向绕腹壁向前走行，止于白线、腹内斜肌腱膜、耻骨嵴和耻骨梳线。章节没有写它的神经。"
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Feedforward activation",
+     "zh": "前馈激活"
+    },
+    {
+     "t": "p",
+     "en": "In healthy people, transversus abdominis is activated in a feedforward (anticipatory) way, before the limb movement that disturbs the trunk. In the hip-task study below, trunk activity that started before, or less than 50 ms after, the onset of the limb prime mover was classed as feedforward.",
+     "zh": "在健康人中，腹横肌以前馈（预期性）方式激活，即在扰动躯干的肢体运动开始之前就已收缩。在下面的髋部任务研究中，躯干肌在肢体主动肌激活之前或之后不足 50 毫秒内开始活动的，被归为前馈活动。"
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Healthy people: what did Hodges and Richardson find in the rapid arm task, and in the hip task? Give the number of subjects, what moved, and which muscle came first.",
+      "健康人：Hodges 与 Richardson 在快速上肢任务和髋部任务中分别发现了什么？说出受试人数、做什么动作、哪块肌肉最先激活。"
+     ],
+     "answer": [
+      "Arm task (1997, abstract only; the abstract does not say whether the 15 subjects were free of back pain): 15 subjects with fine-wire electromyography made rapid shoulder movements in response to a visual stimulus. Transversus abdominis became active before the deltoid whatever the movement direction, whereas the onsets of internal oblique, external oblique, rectus abdominis and multifidus varied with direction; the authors suggested this non-direction-specific contraction may relate to the control of trunk stability. Hip task (1997): 15 healthy subjects with no history of low back pain stood with their weight on the left leg and moved the right hip rapidly into flexion, abduction and extension. Transversus abdominis was invariably the first muscle active: in flexion it preceded each other trunk muscle by 42 to 104 milliseconds, in abduction it came before all other trunk muscles except internal oblique by 40 to 72 milliseconds, and in extension it preceded internal oblique, external oblique and multifidus by 35 to 96 milliseconds. Those intervals compare transversus abdominis with the other trunk muscles, not with the limb muscle.",
+      "上肢任务（1997，只读到摘要；摘要没有说明这 15 名受试者是否没有腰痛）：15 名受试者用细丝电极记录肌电，对视觉刺激作快速肩部运动。无论运动方向如何，腹横肌都先于三角肌激活，而腹内斜肌、腹外斜肌、腹直肌和多裂肌的激活时间随方向而变；作者认为这种不依赖方向的收缩可能与躯干稳定的控制有关。髋部任务（1997）：15 名无腰痛史的健康受试者站立，体重移到左腿，用右髋快速做屈曲、外展和后伸。腹横肌总是最先激活的肌肉：屈髋时比其他各躯干肌提前 42 至 104 毫秒；外展时除腹内斜肌外，比其他所有躯干肌提前 40 至 72 毫秒；后伸时比腹内斜肌、腹外斜肌和多裂肌提前 35 至 96 毫秒。这些间隔是腹横肌与其他躯干肌之间的比较，而不是与下肢肌肉的比较。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "People with low back pain: what did the 1996 and 1999 studies find, and what did MacDonald, Moseley and Hodges find in people in remission?",
+      "腰痛者：1996 年和 1999 年的研究分别发现了什么？MacDonald、Moseley 与 Hodges 在缓解期患者身上发现了什么？"
+     ],
+     "answer": [
+      "1996 (abstract only): 15 people with low back pain and 15 matched controls made rapid shoulder flexion, abduction and extension; contraction of transversus abdominis was significantly delayed for all movements, which the authors interpreted as a motor control deficit hypothesised to cause inefficient muscular stabilisation of the spine (the abstract gives no millisecond values). 1999 (abstract only): 14 people with recurrent low back pain and age- and sex-matched controls moved the arm at three speeds; with fast movements the people with back pain failed to recruit transversus abdominis or internal oblique before the limb moved, at the intermediate speed no abdominal activity was recorded in most of their trials, and with slow movements there was no group difference. MacDonald and colleagues (abstract only): in healthy participants the short fibres of lumbar multifidus became active earlier than the long fibres on both sides, and people in remission from recurrent one-sided low back pain showed a later short-fibre onset than healthy participants.",
+      "1996 年（只读到摘要）：15 名腰痛者和 15 名配对对照者快速做肩关节前屈、外展和后伸，所有运动中腹横肌的收缩都明显延迟；作者将其解释为一种运动控制缺陷，并推测它会导致脊柱的肌肉稳定效率降低（该摘要没有给出毫秒数值）。1999 年（只读到摘要）：14 名复发性腰痛者及年龄、性别配对的对照者以三种速度做上肢运动；快速运动时，腰痛者未能在肢体运动之前募集腹横肌或腹内斜肌；中速运动时，他们多数试次记录不到腹肌活动；慢速运动时两组无差异。MacDonald 等（只读到摘要）：健康受试者两侧腰部多裂肌的短纤维激活均早于长纤维；复发性单侧腰痛缓解期患者的短纤维激活晚于健康受试者。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "A classmate says: 'Transversus abdominis is a local corset, so teach every patient to brace it on both sides before any fast movement.' Answer with the two Morris studies.",
+      "同学说：“腹横肌是局部的束腰，所以要教每个病人在快速动作前先把两侧腹横肌一起收紧。”用 Morris 的两项研究回答他。"
+     ],
+     "answer": [
+      "Morris and colleagues (2012, abstract only), with rapid arm movements, found that feedforward transversus abdominis activity was not symmetrical on the two sides and was related to the rotational forces produced by the arm movement, so training bilateral pre-activation before rapid movement was judged not justified. Morris, Lay and Allison (2013), in six healthy participants, found that transversus abdominis behaved as part of a global, not local, muscle synergy during arm movement, and suggested that the delayed onset reported in chronic low back pain may reflect a different movement strategy rather than a problem of local muscle control.",
+      "Morris 等（2012，只读到摘要）在快速上肢运动中发现，腹横肌的前馈活动两侧并不对称，并与上肢运动产生的旋转力有关，因此认为在快速运动前训练双侧预激活缺乏依据。Morris、Lay 与 Allison（2013）在 6 名健康受试者中发现，上肢运动时腹横肌表现为整体而非局部肌肉协同的一部分；他们据此推测，慢性腰痛中报告的激活延迟，可能反映的是运动策略的不同，而不是局部肌肉控制的问题。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Does multifidus switch on ahead of loading in the same way as transversus abdominis? Answer from the studies in this chapter.",
+      "多裂肌是否和腹横肌一样在负荷之前就激活？用本章的研究回答。"
+     ],
+     "answer": [
+      "Not in the same way. In the hip task (Hodges and Richardson 1997, 15 healthy subjects), multifidus came on before the prime mover in hip flexion, but in abduction and extension its onset did not differ significantly from the prime mover's, although by the study's 50-millisecond rule it still counted as feedforward in all three directions; the authors suggested that the central nervous system stabilises the spine by contracting the abdominal and multifidus muscles in anticipation of the reactive forces from limb movement. In the arm task (abstract only), multifidus onset varied with direction and was earliest when its action opposed the reactive forces. Transversus abdominis came on before the limb muscle whatever the direction. Within multifidus, the short fibres became active earlier than the long fibres in healthy participants (MacDonald and colleagues, abstract only).",
+      "方式不同。髋部任务中（Hodges 与 Richardson 1997，15 名健康受试者），屈髋时多裂肌先于主动肌激活，但外展和后伸时，它的激活时间与主动肌没有显著差异，不过按该研究的 50 毫秒标准，三个方向上它的活动都仍算前馈；作者认为，中枢神经系统通过腹肌和多裂肌预先收缩来应对肢体运动产生的反作用力，从而稳定脊柱。上肢任务中（只读到摘要），多裂肌的激活时间随方向而变，它的作用与反作用力方向相反时激活最早。腹横肌则不论运动方向，都先于肢体肌肉激活。在多裂肌内部，健康受试者的短纤维比长纤维更早激活（MacDonald 等，只读到摘要）。"
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Fascia and pressure",
+     "zh": "筋膜与腹内压"
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "How does tension from transversus abdominis reach the lumbar spine, and what does the muscle do to intra-abdominal pressure and spinal stiffness?",
+      "腹横肌的张力怎样传到腰椎？它对腹内压和脊柱刚度有什么作用？"
+     ],
+     "answer": [
+      "Posteriorly, the aponeuroses of transversus abdominis and internal oblique join to become the middle layer of the thoracolumbar fascia. The lateral raphe is in a position to distribute tension from the surrounding trunk and limb muscles into the layers of the fascia (Willard and colleagues 2012), and the middle layer has been suggested as the primary link between the tension generated in the abdominal muscle band and the lumbar spine. The deep lamina of the posterior layer forms a retinacular sheath around the paraspinal muscles, with the middle layer as its front wall, and this sheath can act as a 'hydraulic amplifier' (Willard and colleagues 2012; the chapter says 'the posterior layers'). Transversus abdominis also raises intra-abdominal pressure, as in forceful expiration, coughing and defecation. When the diaphragm, pelvic floor and abdominal muscles contract together they form a rigid cylinder that is described as decreasing the load on the spine, and transversus abdominis itself is described as increasing spinal stiffness during functional postures and movements.",
+      "在后方，腹横肌与腹内斜肌的腱膜汇合，形成胸腰筋膜中层。外侧缝所处的位置使它能够把周围躯干肌和四肢肌的张力分散到筋膜各层（Willard 等 2012）；有观点认为，胸腰筋膜中层是腹肌带所产生的张力与腰椎之间的主要联系。胸腰筋膜后层的深层在椎旁肌周围形成支持带鞘，中层构成鞘的前壁；这个鞘可起“液压放大器”的作用（Willard 等 2012；章节写作“后方各层”）。腹横肌还能升高腹内压，如用力呼气、咳嗽和排便时。膈肌、盆底肌和腹肌共同收缩时形成一个坚固的圆筒，被描述为可以减轻脊柱负荷；腹横肌本身则被描述为在功能性姿势和运动中增加脊柱刚度。"
+     ]
+    },
+    {
+     "t": "p",
+     "en": "Chapter 1's prone instability test presses a painful lumbar segment first with the trunk muscles relaxed and then with the legs lifted and the trunk muscles contracted; pain that subsides in the second position is read as a segment that muscle activity can stabilise (chapter 4.1). That link to this chapter's trunk muscles is ours; the chapter states the feedforward findings and the test separately.",
+     "zh": "01 章的俯卧不稳定试验先在躯干肌放松时按压疼痛节段，再在抬腿、躯干肌收缩时按压；第二个体位下疼痛消退，被解读为该节段可以被肌肉活动稳定（章节 4.1）。把它和本章的躯干肌联系起来是我们加的，章节把前馈激活的研究和这项检查分开写。"
+    },
+    {
+     "t": "chapter_link"
+    },
+    {
+     "t": "sources",
+     "end": true,
+     "note": "01 章六项检查的做法、阳性标准和准确性数字取自页末列出、2026-12-04 实际打开的来源；只读到摘要或只见他人转述的研究（如 Majlesi 2008、Stankovic 1999、Urban 与 MacNeil 2015、Rabin 2014、Alqarni 2015、Philip 1989），正文在引用处逐一注明。Hicks 2005 读的是第三方网站上的全文副本。读数字一节的验前概率 30% 是假设值，换算结果是我们按似然比算的。章节 4.1 表格中单腿过伸试验一行写“与 MRI 对照的研究”、特异度 67.6%；原文的参考标准是骨扫描加 SPECT，按原文计数特异度是 32.4%，01 章按原文写并在易混点中说明。图 01 至 05 是按这些来源的文字描述新画的体位示意图，角度只作示意，不按比例；图 06 只画正文引用的数字。02 章取自本周章节 3.5 节和肌肉记录，末尾联系段对俯卧不稳定试验的描述取自 4.1 节；“比例固定”那道同学提问题中的以往实测结果和腰椎/髋部比值取自章节引用的 Descarreaux 2010 原文（全文），章节 3.5 节说这一顺序不是实测规律、所用资料没有给出具体比值，都与该文不符；多裂肌一题中屈髋时先于主动肌、外展和后伸时与主动肌无显著差异以及作者结论，取自 Hodges 与 Richardson 1997 髋部任务全文，“作用与反作用力方向相反时激活最早”取自上肢任务摘要；1999 年研究的中速结果取自该文摘要（章节 3.5 节表格只写了快速和慢速）；Morris、Lay 与 Allison 2013 的 6 名健康受试者和“推测”的表述取自其全文（章节 3.5 节表格把运动策略一说写成了发现）；筋膜一题中外侧缝“所处位置能够分散张力”的说法，以及支持带鞘由胸腰筋膜后层的深层形成、中层构成鞘的前壁，取自章节引用的 Willard 等 2012 原文（全文）；章节 3.5 节把前者写成事实，把后者写作“后方各层”。02 章中 Vazirian 2016、Colloca 与 Hinrichs 2005 屈曲-放松现象综述、Hodges 与 Richardson 1996、1997 上肢任务、1999、MacDonald 等和 Morris 等 2012 只读到摘要，正文首次引用处已注明；Morris、Lay 与 Allison 2013 读的是全文。图 07 是章节图 14 原样复用；把 01 章俯卧不稳定试验与躯干肌联系起来是我们加的。"
+    }
+   ],
+   "check": [
+    [
+     "In the classic description of forward bending, how do the erector spinae work in stage 1 and stage 2?",
+     "在前屈的经典描述中，竖脊肌在第 1、第 2 阶段怎样工作？",
+     "Eccentrically in both: first to control trunk flexion, then to control the anterior pelvic tilt.",
+     "两个阶段都是离心收缩：先控制躯干屈曲，再控制骨盆前倾。"
+    ],
+    [
+     "Which region leads the return to standing, and which muscles start it?",
+     "回到站立时哪个部位先动？由哪些肌肉启动？",
+     "The hips: the hip extensors start the posterior tilt of the pelvis; the lumbar spine extends later.",
+     "髋部：伸髋肌群启动骨盆后倾，腰椎随后才后伸。"
+    ],
+    [
+     "In the hip task, the 42 to 104 milliseconds compare transversus abdominis with what?",
+     "髋部任务中，42 至 104 毫秒是腹横肌和什么相比？",
+     "With the other trunk muscles, not with the limb muscle.",
+     "和其他躯干肌相比，而不是和下肢肌肉相比。"
+    ],
+    [
+     "What changed in people with recurrent low back pain in 1999, and at which arm speeds?",
+     "1999 年的研究中，复发性腰痛者在哪些上肢速度下有什么变化？",
+     "With fast movements they failed to recruit transversus abdominis or internal oblique before the limb moved; at the intermediate speed most of their trials showed no abdominal activity; with slow movements there was no group difference.",
+     "快速运动时，他们未能在肢体运动之前募集腹横肌或腹内斜肌；中速运动时，多数试次记录不到腹肌活动；慢速运动时两组无差异。"
+    ]
+   ],
+   "take": [
+    "Going down, the lumbar spine flexes and the pelvis tilts forward at the hips while the erector spinae work eccentrically, then, in healthy people, fall quiet near full flexion as passive tissues take the load; coming up, the hip extensors lead and the lumbar spine extends later. Measured, this is a trend, not a fixed ratio: in 27 healthy adults bending without load or fatigue, the lumbar-to-hip ratio fell from 1.34 in the first quarter of flexion to 0.42 in the last, and it changed with load and fatigue (Descarreaux 2010). Transversus abdominis switched on before rapid limb movements in healthy people and later in low back pain, but later work found it asymmetrical and part of a global synergy.",
+    "向下时腰椎屈曲、骨盆在髋关节处前倾，竖脊肌离心工作，健康人接近完全前屈时安静下来，由被动组织承担负荷；向上时伸髋肌先动，腰椎随后后伸。实测显示这是一种趋势，比例并不固定：Descarreaux（2010）在 27 名健康成人无负荷、无疲劳的前屈中测得，前屈第一个四分之一段的腰椎/髋部比值为 1.34，最后一个四分之一段降到 0.42；加负荷或疲劳后比值会改变。健康人做快速肢体动作前腹横肌先激活，腰痛者较晚；但后来的研究发现它两侧不对称，而且属于整体协同。"
+   ]
+  }
+ ]
+}
