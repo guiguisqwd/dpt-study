@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-05",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-05T02:08:27+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 8,
+      "chapter": "lumbar",
+      "entries": [
+       [
+        "quiz",
+        [
+         "本周新旧混合小测"
+        ],
+        [
+         "F-6"
+        ]
+       ],
+       [
+        "review",
+        [
+         "跨周间隔复习"
+        ],
+        [
+         "F-10"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-05T02:28:17+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-05/content.json",
+      "figures": "daily/days/2026-12-05/figures.py",
+      "fingerprint": "ca256a822ac7cf7a"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-05T03:25:03+00:00",
+     "evidence": {
+      "svgs": [
+       "01-下背部四穴-编号自测.svg",
+       "02-典型腰椎-编号自测.svg",
+       "03-神经根感觉点与反射-编号自测.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-05T03:25:03+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-05T03:25:04+00:00",
+     "evidence": {
+      "date": "2026-12-05",
+      "out": "2026-12-05-第8周-本周小测与间隔复习",
+      "chapters": 2,
+      "figure_occurrences": 3,
+      "figures": [
+       "01",
+       "02",
+       "03"
+      ],
+      "model_links": [],
+      "html_bytes": 244367
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-05T03:25:08+00:00",
+     "evidence": {
+      "figures": 3,
+      "say_buttons": 30,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 18
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-05T03:30:35+00:00",
+     "evidence": {
+      "viewed": 18,
+      "notes": "Read all 18 screenshots. Top and mobile top: title, today line (33 questions; no cards due), plan blocks and chapter list render, English first; nothing cut off. Quiz chapter: goals, 23 key terms with pronunciation, intro, parts 1-4 render with EN then ZH and collapsed answers; P2-2 shows the new 'usually' / 通常; case paragraph includes the added normal findings and red-flag negatives; chapter link, take-home and bridge to chapter 02 render. Figure 01: dots on the 1.5/3/3.5 cun lines and midline,",
+      "fixed": [
+       "Fig 01: ring 6 moved off the tip of the L4 transverse process onto quadratus lumborum",
+       "Fig 02: ring 11 moved from a point hidden under L5 onto visible L4 inferior articular process; footnote, caption and sources note now state the exception",
+       "Footnotes moved clear of the engine footer and drawing; fig 01 tag 5 and fig 03 tags 6 and 8 moved off labels and hammer icons (earlier rounds)"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-05T03:30:35+00:00",
+     "evidence": {
+      "entries": 15,
+      "learned_acupoints": 20,
+      "learned_muscles": 17,
+      "page": "site/public/daily/2026-12-05/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-05T03:30:35+00:00",
+     "evidence": {
+      "cards": 45,
+      "acupoints": 32,
+      "muscles": 13,
+      "due_on_2026-12-05": 0
+     }
+    }
+   },
+   "started": "2026-12-05T02:08:27+00:00",
+   "fingerprint": "a308b7799d6bc9f2"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-05T02:08:27+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T02:08:28+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-05T02:28:17+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T02:28:17+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T02:28:17+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T02:28:18+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T02:28:24+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T02:28:24+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-05T03:25:03+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T03:25:03+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T03:25:04+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T03:25:08+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T03:25:08+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-05T03:30:35+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T03:30:35+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-05T03:30:35+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 8,
+ "chapter": "lumbar",
+ "out": "2026-12-05-第8周-本周小测与间隔复习"
+}

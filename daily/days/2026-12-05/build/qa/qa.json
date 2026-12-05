@@ -1,0 +1,26 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-05/build/2026-12-05-第8周-本周小测与间隔复习.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "quiz-week8",
+    "review-spaced"
+  ],
+  "figures": 3,
+  "say_buttons": 30,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-05/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-05/build/qa/chapter-quiz-week8.png",
+    "/home/claude/dpt-study/daily/days/2026-12-05/build/qa/chapter-review-spaced.png",
+    "/home/claude/dpt-study/daily/days/2026-12-05/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-05/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-05/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-05/build/qa/figure-03.png"
+  ],
+  "flashcards": 0
+}
