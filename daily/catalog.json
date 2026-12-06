@@ -2,6 +2,31 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-06",
+   "day": null,
+   "week": 9,
+   "chapter": "thorax-abdomen",
+   "kind": "chapter_day",
+   "out": "2026-12-06-第9周-章节日-胸壁、腹壁与盆底",
+   "title": {
+    "zh": "本周章节：胸壁、腹壁与盆底",
+    "en": "This week's chapter: Thorax, abdomen and pelvic floor"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "每周章节"
+    ]
+   },
+   "figures": 0,
+   "path": "daily/2026-12-06/index.html",
+   "md": "daily/2026-12-06/2026-12-06-第9周-章节日-胸壁、腹壁与盆底.md"
+  },
+  {
    "date": "2026-12-05",
    "day": null,
    "week": 8,

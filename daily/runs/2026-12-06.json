@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-06",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-06T02:08:53+00:00",
+     "evidence": {
+      "kind": "chapter_day",
+      "week": 9,
+      "chapter": "thorax-abdomen",
+      "entries": []
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-06T02:08:53+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-06/content.json",
+      "figures": "daily/days/2026-12-06/figures.py",
+      "fingerprint": "d20f614e1392a4d7"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-06T02:08:53+00:00",
+     "evidence": {
+      "svgs": []
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-06T02:08:53+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-06T02:08:53+00:00",
+     "evidence": {
+      "date": "2026-12-06",
+      "out": "2026-12-06-第9周-章节日-胸壁、腹壁与盆底",
+      "chapters": 1,
+      "figure_occurrences": 0,
+      "figures": [],
+      "model_links": [],
+      "html_bytes": 42865
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-06T02:08:57+00:00",
+     "evidence": {
+      "figures": 0,
+      "say_buttons": 0,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 4
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-06T02:09:42+00:00",
+     "evidence": {
+      "viewed": 4,
+      "notes": "Read all 4 screenshots. Top (desktop and mobile): title 本周章节：胸壁、腹壁与盆底 with English after it, week 9 Sunday, today line and the three plan blocks render, nothing cut off. Chapter 1: goals render (EN then ZH), the chapter link opens 胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor, and the week table lists Monday 12-07 to Saturday 12-12 with content, items and forms matching plan/weeks.json; done button renders. No figures in this auto-generated pack. The key-terms box is empty, as expected for the chapt",
+      "fixed": []
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-06T02:09:42+00:00",
+     "evidence": {
+      "entries": 16,
+      "learned_acupoints": 20,
+      "learned_muscles": 17,
+      "page": "site/public/daily/2026-12-06/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-06T02:09:42+00:00",
+     "evidence": {
+      "cards": 45,
+      "acupoints": 32,
+      "muscles": 13,
+      "due_on_2026-12-06": 0
+     }
+    }
+   },
+   "started": "2026-12-06T02:08:53+00:00",
+   "fingerprint": "d20f614e1392a4d7"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-06T02:08:53+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:08:53+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:08:53+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:08:53+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:08:53+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:08:57+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:08:57+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-06T02:09:42+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:09:42+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-06T02:09:42+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "chapter_day",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "out": "2026-12-06-第9周-章节日-胸壁、腹壁与盆底"
+}

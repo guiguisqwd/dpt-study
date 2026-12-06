@@ -1,0 +1,13 @@
+{
+ "reviewer": "claude",
+ "verdict": "pass",
+ "viewed": [
+  "top.png",
+  "chapter-chapter-1.png",
+  "chapter-chapter-2.png",
+  "mobile-top.png"
+ ],
+ "notes": "Read all 4 screenshots. Top (desktop and mobile): title 本周章节：胸壁、腹壁与盆底 with English after it, week 9 Sunday, today line and the three plan blocks render, nothing cut off. Chapter 1: goals render (EN then ZH), the chapter link opens 胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor, and the week table lists Monday 12-07 to Saturday 12-12 with content, items and forms matching plan/weeks.json; done button renders. No figures in this auto-generated pack. The key-terms box is empty, as expected for the chapter-day pack. Thursday 12-10's paper slot still reads 待定 because no paper record exists yet; that is a plan state, not a rendering problem.",
+ "fixed": [],
+ "page_sha": "21ed7287e30d1871"
+}
