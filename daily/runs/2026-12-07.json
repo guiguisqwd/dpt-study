@@ -50,7 +50,7 @@
     },
     "figures": {
      "status": "done",
-     "at": "2026-12-07T04:25:58+00:00",
+     "at": "2026-12-07T04:29:36+00:00",
      "evidence": {
       "svgs": [
        "01-气海中极大横京门-叠加图.svg",
@@ -64,12 +64,12 @@
     },
     "validate": {
      "status": "done",
-     "at": "2026-12-07T04:25:58+00:00",
+     "at": "2026-12-07T04:29:36+00:00",
      "evidence": "schema dpt-daily-pack/2: 0 problems"
     },
     "build": {
      "status": "done",
-     "at": "2026-12-07T04:25:58+00:00",
+     "at": "2026-12-07T04:29:36+00:00",
      "evidence": {
       "date": "2026-12-07",
       "out": "2026-12-07-第9周-腹壁四穴与膈和腹壁三肌",
@@ -91,7 +91,7 @@
     },
     "qa": {
      "status": "done",
-     "at": "2026-12-07T04:26:04+00:00",
+     "at": "2026-12-07T04:29:43+00:00",
      "evidence": {
       "figures": 6,
       "say_buttons": 77,
@@ -102,27 +102,16 @@
     },
     "visual_review": {
      "status": "done",
-     "at": "2026-12-07T04:26:48+00:00",
+     "at": "2026-12-07T04:29:43+00:00",
      "evidence": {
       "viewed": 29,
       "notes": "Read all 29 screenshots one by one (run before the last text-only fix, then re-read chapter-consolidate-trunk-wall-muscles-10 and -11, the only regions the last fix changed: the sources list and its note). Top and mobile top: week 9, Monday, chapter link 胸壁、腹壁与盆底, two chapter tabs, plan blocks; the header block is the engine's Chinese-first template, same as earlier packs. Chapter 1: goals and key terms render EN then ZH; four acupoint cards with English locations labelled as translations of GB/",
-      "fixed": [
-       "Four independent fact-check rounds (4 lenses + adversarial verify each); round 4 found no acupoint or anatomy errors",
-       "GB25 nerve, kidney/colon/pleura and muscle statements reworded to what the sources say (subcostal nerve vs textbook 11th intercostal; distances not given; pleura reaches the 12th rib, not shown to reach under GB25)",
-       "SP15: which nerve lies under the point stated as not given; GB25 textbook warning quoted exactly",
-       "Meridian of each point added (text and a self-check); CV3 retropubic space and pyramidalis insertion added",
-       "English layers (layers_en) added for all four points; flashcards now bilingual on both sides",
-       "Figure 01 restacked to 900 px so labels stay readable; vertebral labels moved to the margin; labels cleared of structures",
-       "Figure 02 rows and footers wrap; Caution/Danger badges bilingual",
-       "Both pitfalls render English first; figure captions numbered; pronunciation table added for all key terms",
-       "Diaphragm actions sentence 'sources differ only on…' dropped (chapter's own fields show a second difference)",
-       "Chinese sources note no longer names a file path; duplicate Kenhub source removed; GB25 self-check English now says 'edge of the costal cartilages'"
-      ]
+      "carried_over": "page and figures identical to the reviewed version"
      }
     },
     "site": {
      "status": "done",
-     "at": "2026-12-07T04:26:48+00:00",
+     "at": "2026-12-07T04:29:43+00:00",
      "evidence": {
       "entries": 17,
       "learned_acupoints": 24,
@@ -132,7 +121,7 @@
     },
     "cards": {
      "status": "done",
-     "at": "2026-12-07T04:26:48+00:00",
+     "at": "2026-12-07T04:29:43+00:00",
      "evidence": {
       "cards": 53,
       "acupoints": 36,
@@ -141,7 +130,7 @@
      }
     },
     "publish": {
-     "status": "done",
+     "status": "stale",
      "at": "2026-12-07T04:26:51+00:00",
      "evidence": {
       "commit": "d2219e34af691b676ef9b60f18ce4607453502a5",
@@ -151,7 +140,7 @@
     }
    },
    "started": "2026-12-07T02:08:21+00:00",
-   "fingerprint": "ecb84f4092bd09f4",
+   "fingerprint": "dfec2f1fbb47f73d",
    "finished": "2026-12-07T04:26:51+00:00",
    "verified": {
     "at": "2026-12-07T04:26:51+00:00",
@@ -435,6 +424,48 @@
    "at": "2026-12-07T04:26:51+00:00",
    "phase": "evening",
    "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:29:36+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:29:36+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:29:36+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:29:43+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:29:43+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:29:43+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:29:43+00:00",
+   "phase": "evening",
+   "step": "cards",
    "status": "done"
   }
  ],

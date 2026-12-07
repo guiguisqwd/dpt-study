@@ -235,6 +235,9 @@ class Renderer(WeeklyBlocks):
 
     def b_fig(self, b):
         n = b["n"]
+        if "figure-numbers" not in self.c.get("render", []):  # packs made before 2026-12-07 keep their captions unchanged
+            return (f'<figure class="diagram"><div class="figure-scroll" tabindex="0" aria-label="{E(b["en"])} · {E(b["zh"])}">{{{{FIGURE:{n}}}}}</div><figcaption>{E(b["en"])}<br><span lang="zh-Hans">{E(b["zh"])}</span></figcaption></figure>',
+                    f"![{b['zh']}]({ASSET_DIR}/{self.figs[n]})\n\n*{b['en']}*  \n*{b['zh']}*\n")
         # the caption carries the figure number, so "figure 03" in the text and quiz can be found on the page
         return (f'<figure class="diagram"><div class="figure-scroll" tabindex="0" aria-label="Figure {n}: {E(b["en"])} · 图 {n}：{E(b["zh"])}">{{{{FIGURE:{n}}}}}</div><figcaption><b>Figure {n}.</b> {E(b["en"])}<br><span lang="zh-Hans"><b>图 {n}</b>　{E(b["zh"])}</span></figcaption></figure>',
                 f"![图 {n}：{b['zh']}]({ASSET_DIR}/{self.figs[n]})\n\n*Figure {n}. {b['en']}*  \n*图 {n}　{b['zh']}*\n")
@@ -333,6 +336,14 @@ class Renderer(WeeklyBlocks):
 
     def deck(self, extra):
         deck = []
+        if "bilingual-cards" not in self.c.get("render", []):  # packs made before 2026-12-07 keep their cards unchanged
+            for a in self.acu:
+                deck.append({"f": [a["name"] + " " + a["pinyin"], "定位？层次？"], "say": a["name"], "lang": "zh-CN", "b": [a["loc_short"], f"{a['loc']}。层次：{a['layers']}"]})
+            for m in self.mus:
+                deck.append({"f": [m["en"], m["zh"]], "say": m["en"], "lang": "en-US", "b": [m["sentence"][0], f"神经：{m['n'][1]}；动作：{m['a'][1]}"]})
+            for e, z, x, y in extra:
+                deck.append({"f": [e, z], "say": e.replace("____", "blank"), "lang": "en-US", "b": [x, y]})
+            return deck
         # each side is English first, then its Chinese translation (G-01): the Chinese back carries no fact the English lacks
         for a in self.acu:
             loc_en = a.get("loc_en") or a["loc_short"]

@@ -22,6 +22,7 @@ is the reference day.
 | `figures` | `{"01": "Chinese file name", …}` every figure figures.py draws; each must be shown somewhere |
 | `pronunciation` | extra `{term: [IPA, "STRESS-ed syl-la-bles", dictionary_url]}` (merged over engine/data/pronunciation.json) |
 | `sources` | `[[url, label], …]` shown at the end of the English chapter |
+| `render` | optional list of newer rendering options; packs made before they existed omit it and keep their old output (tests/test_daily_pipeline.py re-renders every day). `figure-numbers`: captions start “Figure 01.” / “图 01”. `bilingual-cards`: English-first flashcards (see Acupoint). New packs use both: `["figure-numbers", "bilingual-cards"]` |
 | `chapters` | six chapters (below) |
 
 ## Muscle
@@ -38,9 +39,9 @@ optional `vertical` / `horizontal` (item-level archive tags).
 `name`, `pinyin` (tone marks), `code`, `meridian`, `loc` (GB/T 12346 wording), optional `loc_en` (WHO 2008),
 `loc_short` (short English), `layers` (`皮肤 → 皮下组织 → … → 深层`), `safety`, `muscles`, `find`,
 optional `special` (特定穴: 络穴, 原穴, 井穴 …), `sources` (URLs), optional `vertical` / `horizontal`,
-optional `layers_en` (full English translation of `layers`). Flashcards: a point with `layers_en` gets a
-“location and layers?” card (`loc_en` or `loc_short` + `layers_en` / `loc` + `layers`); without it, a location-only card.
-Muscle flashcards show the course sentence (`sentence`) on the back.
+optional `layers_en` (full English translation of `layers`). With `render` option `bilingual-cards`: a point with
+`layers_en` gets a “location and layers?” card (`loc_en` or `loc_short` + `layers_en` / `loc` + `layers`); without it,
+a location-only card; muscle flashcards show the course sentence (`sentence`, both languages) on the back.
 
 ## Chapter
 
