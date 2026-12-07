@@ -1442,5 +1442,277 @@
    ]
   ],
   "ask": "英文名？起点、止点、神经、动作？"
+ },
+ {
+  "id": "acu-气海",
+  "type": "acu",
+  "learned": "2026-12-07",
+  "title": "气海",
+  "sub": "任脉",
+  "meridian": "任脉",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "定位",
+    "在下腹部，脐中下1.5寸，前正中线上（GB/T 12346-2021）"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织（脐以下分为两层：浅层脂肪性的 Camper 筋膜、深层膜性的 Scarpa 筋膜）→ 白线 → 腹横筋膜 → 腹膜外脂肪 → 壁腹膜 → 腹膜腔（教材：深部为小肠）。教材：腹壁浅动、静脉分支，腹壁下动、静脉分支；第 11 肋间神经前皮支的内侧支"
+   ],
+   [
+    "安全提示",
+    "白线深面只隔腹横筋膜、腹膜外脂肪和壁腹膜就是腹膜腔，教材写“深部为小肠”。充盈的膀胱可以升到脐平面（O'Rahilly），所以膀胱很满时，这一段腹壁深面也可能是膀胱（这是由资料推断的，资料没有逐穴说明）。1988 年版函授教材《针灸学》刺灸一栏记载“直刺1～2寸。可灸”，只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "正中线上没有肌腹，下面是白线；白线两侧是包在腹直肌鞘里的腹直肌"
+   ],
+   [
+    "怎么找",
+    "GB/T 12346-2021 把脐中到耻骨联合上缘定为 5 寸（直寸）。气海在这条线自上而下的 1.5 寸处，比本周章节的关元（脐下 3 寸）高 1.5 寸（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "acu-中极",
+  "type": "acu",
+  "learned": "2026-12-07",
+  "title": "中极",
+  "sub": "任脉",
+  "meridian": "任脉",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "定位",
+    "在下腹部，脐中下4寸，前正中线上（GB/T 12346-2021）"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织（Camper 筋膜、Scarpa 筋膜）→ 白线（两侧是锥状肌和腹直肌）→ 腹横筋膜 → 腹膜外脂肪（属耻骨后间隙，即膀胱前间隙；Radiopaedia 写该间隙向上达脐平面）→ 膀胱空虚时：壁腹膜和腹膜腔；膀胱充盈时：膀胱直接贴着腹前壁，中间没有腹膜。教材：腹壁浅动、静脉，腹壁下动、静脉分支；髂腹下神经前皮支"
+   ],
+   [
+    "安全提示",
+    "膀胱空虚时完全在盆腔内、耻骨联合后方；充盈时上升，可达脐平面，并把腹膜从腹前壁掀起，所以充盈的膀胱直接贴在这里的腹前壁深面（Kenhub；O'Rahilly；Radiopaedia）。教材刺灸一栏记载“直刺1～1.5寸，孕妇不宜针，针前排尿。可灸”；“针前排尿”与上述膀胱位置有关，这是本包的解读，教材没有写理由。以上只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "正中线上没有肌腹，下面是白线；两侧是腹直肌，其前面有锥状肌（锥状肌约在脐与耻骨的中点止于白线，约 20% 的人没有锥状肌，Radiopaedia）"
+   ],
+   [
+    "怎么找",
+    "脐中到耻骨联合上缘为 5 寸，中极在脐下 4 寸，也就是耻骨联合上缘上 1 寸（教材定位原文）。从耻骨联合上缘往上量 1 寸，比找脐更直接（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "acu-大横",
+  "type": "acu",
+  "learned": "2026-12-07",
+  "title": "大横",
+  "sub": "足太阴脾经",
+  "meridian": "足太阴脾经",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "定位",
+    "在上腹部，脐中旁开4寸（GB/T 12346-2021）。注：横平内侧的天枢（ST25）、肓俞（KI16）、神阙（CV8）"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织（脐平面属 T10 皮节）→ 腹外斜肌 → 腹内斜肌 → 腹内斜肌与腹横肌之间：胸腹神经和血管（教材：第 10 肋间动、静脉及第 10 肋间神经；哪一条在本穴深面，资料没有说明）→ 腹横肌 → 腹横筋膜 → 腹膜外脂肪 → 壁腹膜 → 腹膜腔。教材释名：内有横结肠"
+   ],
+   [
+    "安全提示",
+    "三层扁肌深面隔腹横筋膜、腹膜外脂肪和壁腹膜就是腹膜腔。教材释名写“内有横结肠”；解剖资料写升结肠（右）和降结肠（左）贴在腹后壁两侧，它们和本穴的确切距离资料没有说明。教材刺灸一栏记载“直刺0.7～1寸，可灸”，没有另写警示；只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "腹外斜肌、腹内斜肌、腹横肌（教材：在腹内外斜肌及腹横肌部）；内侧是腹直肌的外侧缘（半月线）"
+   ],
+   [
+    "怎么找",
+    "先定脐中。GB/T 12346-2021 规定两乳头之间为 8 寸（横寸），用于胸腹部的横向距离，4 寸就是其中一半。自脐中向外量 4 寸；同一水平线上由内向外依次是神阙、肓俞、天枢（2 寸）和大横（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "acu-京门",
+  "type": "acu",
+  "learned": "2026-12-07",
+  "title": "京门",
+  "sub": "足少阳胆经",
+  "meridian": "足少阳胆经",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "定位",
+    "在侧腹部，第12肋骨游离端的下际（GB/T 12346-2021）。注：侧卧举臂，从腋后线的肋弓软骨缘下方向后触及第12肋骨游离端，在下方取穴"
+   ],
+   [
+    "层次（浅 → 深）",
+    "皮肤 → 皮下组织 → 腹外斜肌（附着于第 12 肋外面的外侧部）→ 腹内斜肌（止于第 10–12 肋下缘）→ 腹内斜肌与腹横肌之间：肋下神经（T12）和肋下血管，沿第 12 肋下缘走行 → 腹横肌 → 腹横筋膜 → 腹膜外脂肪 → 壁腹膜（结肠旁沟）或腹膜后的肾、结肠：本穴深面是哪一种，资料没有给出。胸膜在后方越过第 12 肋（O'Rahilly）；它是否伸到本穴深面，资料没有给出；第 12 肋长短差异很大。教材：腹内外斜肌及腹横肌，第十一肋间动、静脉，第十一肋间神经"
+   ],
+   [
+    "安全提示",
+    "第 12 肋是两侧肾的后方毗邻（Radiopaedia；TeachMeAnatomy），胸膜下界在后方也达到第 12 肋（O'Rahilly；WSU）。第 12 肋的长短差异很大（Radiopaedia；O'Rahilly），这些结构与本穴的确切距离，所用资料没有说明。教材讲述一栏写“刺本穴不可过深，免伤内脏”，刺灸一栏记载“斜刺0.5～0.8寸。可灸”，都只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径"
+   ],
+   [
+    "相关肌肉",
+    "腹外斜肌、腹内斜肌、腹横肌（教材）；Radiopaedia 记载腹外斜肌、背阔肌和下后锯肌都附着于第 12 肋外面的外侧部，哪一块覆盖本穴，资料没有给出"
+   ],
+   [
+    "怎么找",
+    "侧卧举臂。在腋后线的肋弓下方，沿肋弓缘向后摸到最短的浮肋尖，即第 12 肋游离端，京门在它的下际。再沿肋弓缘向前摸到的浮肋尖是第 11 肋游离端，其下是本周章节的章门（GB/T 12346-2021 §4.2.1）。第 12 肋长短因人而异，所以要摸到肋尖，不能按固定距离找（见图 01）"
+   ]
+  ],
+  "ask": "定位在哪里？从浅到深经过哪些肌肉？"
+ },
+ {
+  "id": "mus-Diaphragm",
+  "type": "mus",
+  "learned": "2026-12-07",
+  "title": "膈",
+  "sub": "Diaphragm",
+  "meridian": "",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "英文名",
+    "Diaphragm"
+   ],
+   [
+    "起点 Origin",
+    "Sternal part: posterior surface of the xiphoid process. Costal part: inner surfaces of the lower six costal cartilages and adjoining ribs (ribs 7–12). Lumbar part: right crus from the bodies of the L1–L3 vertebrae, left crus from L1–L2, and the medial and lateral arcuate ligaments｜胸骨部：剑突后面。肋部：下 6 对肋软骨及相邻肋骨（第 7–12 肋）的内面。腰部：右膈脚起自第 1–3 腰椎椎体，左膈脚起自第 1–2 腰椎椎体，另有内侧和外侧弓状韧带"
+   ],
+   [
+    "止点 Insertion",
+    "Central tendon of the diaphragm, a single aponeurosis that is fused with the fibrous pericardium above｜膈的中心腱；它是一整片腱膜，上面与纤维心包融合"
+   ],
+   [
+    "神经 Nerve",
+    "Motor: phrenic nerve (C3–C5, mainly C4), the only motor supply of each half. Sensory: phrenic nerve for the central part; lower intercostal nerves (given as the 6th–11th, or the lower five or six) for the periphery｜运动：膈神经（C3–C5，以 C4 为主），是每侧膈唯一的运动神经。感觉：中央部由膈神经支配；周边部由下位肋间神经支配（资料写第 6–11 肋间神经，或最下 5–6 对）"
+   ],
+   [
+    "动作 Action",
+    "It is the main muscle of inspiration; quiet expiration is its passive relaxation back into the dome shape. Acting with the abdominal wall muscles it raises intra-abdominal pressure for straining, defecation, urination, vomiting and childbirth. The right dome is higher than the left because of the liver.｜它是主要的吸气肌；平静呼气是膈被动放松、恢复穹窿形的过程。与腹壁肌共同收缩时升高腹内压，用于屏气用力、排便、排尿、呕吐和分娩。右侧穹窿因肝脏而高于左侧。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
+ },
+ {
+  "id": "mus-Rectus abdominis",
+  "type": "mus",
+  "learned": "2026-12-07",
+  "title": "腹直肌",
+  "sub": "Rectus abdominis",
+  "meridian": "",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "英文名",
+    "Rectus abdominis"
+   ],
+   [
+    "起点 Origin",
+    "Pubic symphysis and pubic crest｜耻骨联合和耻骨嵴"
+   ],
+   [
+    "止点 Insertion",
+    "Xiphoid process and costal cartilages 5–7｜剑突和第 5–7 肋软骨"
+   ],
+   [
+    "神经 Nerve",
+    "Thoraco-abdominal nerves (anterior rami of T7–T11) and subcostal nerve (T12)｜胸腹神经（T7–T11 前支）和肋下神经（T12）"
+   ],
+   [
+    "动作 Action",
+    "It flexes the trunk, compresses the abdominal viscera and raises intra-abdominal pressure, assists forced expiration, and stabilises the pelvis and controls its tilt, countering an increase in lumbar lordosis. The three tendinous intersections lie at the level of the xiphoid process, at the umbilicus and midway between the two. One source starts the nerve supply at T6.｜使躯干前屈，压迫腹腔脏器并升高腹内压，协助用力呼气，并稳定骨盆、控制骨盆倾斜，对抗腰椎前凸加大。三条腱划分别位于剑突平面、脐平面和两者中间。有一份资料把神经支配从 T6 算起。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
+ },
+ {
+  "id": "mus-External abdominal oblique",
+  "type": "mus",
+  "learned": "2026-12-07",
+  "title": "腹外斜肌",
+  "sub": "External abdominal oblique",
+  "meridian": "",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "英文名",
+    "External abdominal oblique"
+   ],
+   [
+    "起点 Origin",
+    "External surfaces of ribs 5–12, interdigitating with serratus anterior and latissimus dorsi｜第 5–12 肋的外面，与前锯肌和背阔肌的肌齿交错"
+   ],
+   [
+    "止点 Insertion",
+    "Linea alba, pubic tubercle and the anterior half of the iliac crest｜白线、耻骨结节和髂嵴前半"
+   ],
+   [
+    "神经 Nerve",
+    "Thoraco-abdominal nerves (T7–T11) and subcostal nerve (T12)｜胸腹神经（T7–T11）和肋下神经（T12）"
+   ],
+   [
+    "动作 Action",
+    "One side alone bends the trunk to the same side and rotates it to the opposite side, working with the internal oblique of the opposite side. Both sides together flex the trunk and raise intra-abdominal pressure for forced expiration, urination, defecation and labour. The free lower edge of its aponeurosis, between the anterior superior iliac spine and the pubic tubercle, forms the inguinal ligament. Two sources add the iliohypogastric nerve (L1) to the supply.｜单侧收缩使躯干向同侧侧屈并向对侧旋转，与对侧腹内斜肌协同。两侧同时收缩使躯干前屈并升高腹内压，用于用力呼气、排尿、排便和分娩。其腱膜在髂前上棘与耻骨结节之间的游离下缘形成腹股沟韧带。有两份资料在神经支配中加上髂腹下神经（L1）。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
+ },
+ {
+  "id": "mus-Transversus abdominis",
+  "type": "mus",
+  "learned": "2026-12-07",
+  "title": "腹横肌",
+  "sub": "Transversus abdominis",
+  "meridian": "",
+  "region": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+  "fields": [
+   [
+    "英文名",
+    "Transversus abdominis"
+   ],
+   [
+    "起点 Origin",
+    "Inner surfaces of costal cartilages 7–12, thoracolumbar fascia, anterior two thirds of the iliac crest, and the iliopectineal arch (classically the lateral third of the inguinal ligament)｜第 7–12 肋软骨的内面、胸腰筋膜、髂嵴前三分之二和髂耻弓（经典描述为腹股沟韧带外侧三分之一）"
+   ],
+   [
+    "止点 Insertion",
+    "Linea alba through a broad aponeurosis, and the pubic crest and pectineal line through the conjoint tendon｜经宽阔的腱膜止于白线，并经联合腱止于耻骨嵴和耻骨梳"
+   ],
+   [
+    "神经 Nerve",
+    "Thoraco-abdominal nerves (T7–T11), subcostal nerve (T12), iliohypogastric and ilioinguinal nerves (L1)｜胸腹神经（T7–T11）、肋下神经（T12）、髂腹下神经和髂腹股沟神经（L1）"
+   ],
+   [
+    "动作 Action",
+    "It compresses the abdominal viscera and raises intra-abdominal pressure in forced expiration, coughing, urination, defecation and the final stage of childbirth, and it keeps tension in the abdominal wall. The transversalis fascia lies on its deep surface. One side alone is described as assisting rotation of the trunk to the same side.｜压迫腹腔脏器并升高腹内压，用于用力呼气、咳嗽、排尿、排便和分娩末期，并维持腹壁张力。其深面为腹横筋膜。有资料提到单侧收缩可协助躯干向同侧旋转。"
+   ],
+   [
+    "穴位锚点",
+    ""
+   ]
+  ],
+  "ask": "英文名？起点、止点、神经、动作？"
  }
 ]

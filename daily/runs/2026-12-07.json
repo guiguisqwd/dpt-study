@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-07",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-07T02:08:21+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 9,
+      "chapter": "thorax-abdomen",
+      "entries": [
+       [
+        "N-1",
+        [
+         "CV6 气海 · 任脉",
+         "CV3 中极 · 任脉",
+         "SP15 大横 · 足太阴脾经",
+         "GB25 京门 · 足少阳胆经"
+        ],
+        [
+         "F-1"
+        ]
+       ],
+       [
+        "O-1",
+        [
+         "Diaphragm",
+         "Rectus abdominis",
+         "External abdominal oblique",
+         "Transversus abdominis"
+        ],
+        [
+         "F-6",
+         "F-7"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-07T02:29:54+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-07/content.json",
+      "figures": "daily/days/2026-12-07/figures.py",
+      "fingerprint": "c41d1468bf89d983"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-07T04:25:58+00:00",
+     "evidence": {
+      "svgs": [
+       "01-气海中极大横京门-叠加图.svg",
+       "02-四穴深面层次示意.svg",
+       "03-膈与三个裂孔-章节图.svg",
+       "04-腹前外侧壁的肌-章节图.svg",
+       "05-弓状线上下的腹直肌鞘-章节图.svg",
+       "06-呼吸与核心圆筒-章节图.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-07T04:25:58+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-07T04:25:58+00:00",
+     "evidence": {
+      "date": "2026-12-07",
+      "out": "2026-12-07-第9周-腹壁四穴与膈和腹壁三肌",
+      "chapters": 2,
+      "figure_occurrences": 6,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05",
+       "06"
+      ],
+      "model_links": [
+       "latissimus-dorsi"
+      ],
+      "html_bytes": 825013
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-07T04:26:04+00:00",
+     "evidence": {
+      "figures": 6,
+      "say_buttons": 77,
+      "mobile_scroll_width": 390,
+      "flashcards": 13,
+      "views": 29
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-07T04:26:48+00:00",
+     "evidence": {
+      "viewed": 29,
+      "notes": "Read all 29 screenshots one by one (run before the last text-only fix, then re-read chapter-consolidate-trunk-wall-muscles-10 and -11, the only regions the last fix changed: the sources list and its note). Top and mobile top: week 9, Monday, chapter link 胸壁、腹壁与盆底, two chapter tabs, plan blocks; the header block is the engine's Chinese-first template, same as earlier packs. Chapter 1: goals and key terms render EN then ZH; four acupoint cards with English locations labelled as translations of GB/",
+      "fixed": [
+       "Four independent fact-check rounds (4 lenses + adversarial verify each); round 4 found no acupoint or anatomy errors",
+       "GB25 nerve, kidney/colon/pleura and muscle statements reworded to what the sources say (subcostal nerve vs textbook 11th intercostal; distances not given; pleura reaches the 12th rib, not shown to reach under GB25)",
+       "SP15: which nerve lies under the point stated as not given; GB25 textbook warning quoted exactly",
+       "Meridian of each point added (text and a self-check); CV3 retropubic space and pyramidalis insertion added",
+       "English layers (layers_en) added for all four points; flashcards now bilingual on both sides",
+       "Figure 01 restacked to 900 px so labels stay readable; vertebral labels moved to the margin; labels cleared of structures",
+       "Figure 02 rows and footers wrap; Caution/Danger badges bilingual",
+       "Both pitfalls render English first; figure captions numbered; pronunciation table added for all key terms",
+       "Diaphragm actions sentence 'sources differ only on…' dropped (chapter's own fields show a second difference)",
+       "Chinese sources note no longer names a file path; duplicate Kenhub source removed; GB25 self-check English now says 'edge of the costal cartilages'"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-07T04:26:48+00:00",
+     "evidence": {
+      "entries": 17,
+      "learned_acupoints": 24,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-07/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-07T04:26:48+00:00",
+     "evidence": {
+      "cards": 53,
+      "acupoints": 36,
+      "muscles": 17,
+      "due_on_2026-12-07": 8
+     }
+    }
+   },
+   "started": "2026-12-07T02:08:21+00:00",
+   "fingerprint": "ecb84f4092bd09f4"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-07T02:08:21+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:08:21+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T02:29:54+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:29:54+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:29:54+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "failed"
+  },
+  {
+   "at": "2026-12-07T02:29:59+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:29:59+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "failed"
+  },
+  {
+   "at": "2026-12-07T02:30:14+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:30:14+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:30:14+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:30:20+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T02:30:20+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T03:03:34+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:03:34+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:03:35+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:03:40+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:03:40+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T03:05:28+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:05:28+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:05:28+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:05:33+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:05:33+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T03:38:14+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:38:14+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:38:14+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:38:20+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:38:20+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T03:39:24+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:39:24+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:39:24+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:39:30+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T03:39:30+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T04:04:18+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:04:18+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:04:18+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:04:24+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:04:24+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T04:25:58+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:25:58+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:25:58+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:26:04+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:26:04+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-07T04:26:48+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:26:48+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-07T04:26:48+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "out": "2026-12-07-第9周-腹壁四穴与膈和腹壁三肌"
+}

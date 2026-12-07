@@ -37,7 +37,10 @@ optional `vertical` / `horizontal` (item-level archive tags).
 
 `name`, `pinyin` (tone marks), `code`, `meridian`, `loc` (GB/T 12346 wording), optional `loc_en` (WHO 2008),
 `loc_short` (short English), `layers` (`皮肤 → 皮下组织 → … → 深层`), `safety`, `muscles`, `find`,
-optional `special` (特定穴: 络穴, 原穴, 井穴 …), `sources` (URLs), optional `vertical` / `horizontal`.
+optional `special` (特定穴: 络穴, 原穴, 井穴 …), `sources` (URLs), optional `vertical` / `horizontal`,
+optional `layers_en` (full English translation of `layers`). Flashcards: a point with `layers_en` gets a
+“location and layers?” card (`loc_en` or `loc_short` + `layers_en` / `loc` + `layers`); without it, a location-only card.
+Muscle flashcards show the course sentence (`sentence`) on the back.
 
 ## Chapter
 
@@ -60,7 +63,7 @@ Learning days use exactly: `muscles`, `nerve`, `motion`, `acupoints`, `review`, 
 | `muscle_cards` | — | O/I card per muscle (+ the memory card) |
 | `acu_cards` | `show_en_loc` (optional) | one card per acupoint |
 | `levels` | `title`, `items: [[segments, 中文], …]` | nerve-level key (C = Cervical …) |
-| `pitfall` | `zh`, `label` | highlighted note (易混点) |
+| `pitfall` | `zh`, `label`; optional `en`, `label_en` | highlighted note (易混点); with `en` it renders English first, then the Chinese note as its translation |
 | `song` | `zh`, `label` | traditional point song |
 | `summary_tables` | — | muscle table + acupoint table |
 | `pron_table` | `terms`, `zh_map` | stress + IPA + dictionary table |

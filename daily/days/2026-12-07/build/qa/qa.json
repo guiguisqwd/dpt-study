@@ -1,0 +1,29 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-07/build/2026-12-07-第9周-腹壁四穴与膈和腹壁三肌.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-acupoints",
+    "consolidate-trunk-wall-muscles"
+  ],
+  "figures": 6,
+  "say_buttons": 77,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/chapter-new-acupoints.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/chapter-consolidate-trunk-wall-muscles.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/figure-05.png",
+    "/home/claude/dpt-study/daily/days/2026-12-07/build/qa/figure-06.png"
+  ],
+  "flashcards": 13
+}

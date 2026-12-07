@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "out": "2026-12-07-第9周-腹壁四穴与膈和腹壁三肌",
+  "chapters": 2,
+  "figure_occurrences": 6,
+  "figures": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "model_links": [
+    "latissimus-dorsi"
+  ],
+  "html_bytes": 825013
+}

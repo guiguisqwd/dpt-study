@@ -1,0 +1,1212 @@
+{
+ "schema": "dpt-daily-pack/2",
+ "date": "2026-12-07",
+ "kind": "supplement",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "chapter_name": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+ "slug_zh": "腹壁四穴与膈和腹壁三肌",
+ "title": {
+  "zh": "气海、中极、大横、京门 · 膈与三块腹壁肌",
+  "en": "CV6, CV3, SP15, GB25 · the diaphragm and three abdominal wall muscles"
+ },
+ "description": "DPT 每日包 · 第 9 周周一（12-07）。新：气海、中极、大横、京门；夯实：膈、腹直肌、腹外斜肌、腹横肌。",
+ "brand_sub": "第 9 周周一 · 12/07",
+ "today_line": "新：4 个穴位（气海、中极、大横、京门）· 夯实：膈、腹直肌、腹外斜肌、腹横肌 · 自测 12 题 + 记忆卡",
+ "study_plan": [
+  [
+   "新穴位（20 分钟）",
+   "01 章：看图 01，在自己身上找脐、耻骨联合上缘和第 12 肋尖，再看图 02 的层次"
+  ],
+  [
+   "夯实（15 分钟）",
+   "02 章：先读一览表和走行句，再答 12 道自测"
+  ],
+  [
+   "记忆卡（10 分钟）",
+   "02 章末：新穴位和四块肌肉混在一起刷"
+  ]
+ ],
+ "footer": "DPT 每日包 · 第 9 周周一（12-07）· 本周章节：胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor（知识库 library/thorax-abdomen）· 穴位定位依据 GB/T 12346-2021（大横另有 WHO 2008）；层次为学习用的简化描述，不表示进针深度、方向或路径。",
+ "tags": {
+  "vertical": [
+   "解剖学/腹部/腹前外侧壁",
+   "解剖学/胸部/膈",
+   "解剖学/盆部/膀胱",
+   "中医针灸对照/经络/任脉",
+   "中医针灸对照/经络/足太阴脾经",
+   "中医针灸对照/经络/足少阳胆经"
+  ],
+  "horizontal": [
+   "中西医对照/穴位-层次",
+   "体表定位/骨度分寸",
+   "体表定位/骨性标志",
+   "针刺安全/危险结构",
+   "来源不一致",
+   "看图标注",
+   "记忆法"
+  ]
+ },
+ "figures": {
+  "01": "气海中极大横京门-叠加图",
+  "02": "四穴深面层次示意",
+  "03": "膈与三个裂孔-章节图",
+  "04": "腹前外侧壁的肌-章节图",
+  "05": "弓状线上下的腹直肌鞘-章节图",
+  "06": "呼吸与核心圆筒-章节图"
+ },
+ "pronunciation": {
+  "Umbilicus": [
+   "/ˌʌmˈbɪlɪkəs/",
+   "um-BIL-ih-kus",
+   "https://www.merriam-webster.com/medical/umbilicus"
+  ],
+  "Urinary bladder": [
+   "/ˈjʊrəˌnɛri ˈblædɚ/",
+   "YOOR-uh-nair-ee BLAD-er",
+   "https://www.merriam-webster.com/dictionary/urinary"
+  ],
+  "Parietal peritoneum": [
+   "/pəˈraɪətl̩ ˌpɛrətn̩ˈiəm/",
+   "puh-RYE-uh-tul pair-uh-tuh-NEE-um",
+   "https://www.merriam-webster.com/medical/peritoneum"
+  ],
+  "Linea semilunaris": [
+   "/ˈlɪniə ˌsɛmɪluˈnɛrəs/",
+   "LIN-ee-uh sem-ih-loo-NAIR-us",
+   "https://www.merriam-webster.com/medical/linea%20semilunaris"
+  ],
+  "Kidney": [
+   "/ˈkɪdni/",
+   "KID-nee",
+   "https://www.merriam-webster.com/dictionary/kidney"
+  ],
+  "Transversalis fascia": [
+   "/ˌtrænsvɚˈseɪləs ˈfæʃiə/",
+   "trans-ver-SAY-luhs FASH-ee-uh",
+   "https://www.merriam-webster.com/medical/transversalis%20cervicis"
+  ],
+  "Scarpa's fascia": [
+   "/ˈskɑrpəz ˈfæʃiə/",
+   "SKAR-puhz FASH-ee-uh",
+   "https://www.merriam-webster.com/medical/Scarpa's%20fascia"
+  ],
+  "Retropubic space": [
+   "/ˌrɛtroʊˈpjubɪk speɪs/",
+   "ret-roh-PYOO-bik spays",
+   "https://www.merriam-webster.com/medical/retropubic"
+  ],
+  "Pleura": [
+   "/ˈplʊrə/",
+   "PLOOR-uh",
+   "https://www.merriam-webster.com/medical/pleura"
+  ],
+  "Caval opening": [
+   "/ˈkeɪvəl ˈoʊpnɪŋ/",
+   "KAY-vuhl OHP-ning",
+   "https://www.merriam-webster.com/dictionary/vena%20caval"
+  ],
+  "Oesophageal hiatus": [
+   "/ɪˌsɑfəˈdʒiəl haɪˈeɪtəs/",
+   "ih-sah-fuh-JEE-uhl hy-AY-tuhs",
+   "https://www.merriam-webster.com/medical/esophageal"
+  ],
+  "Aortic hiatus": [
+   "/eɪˈɔrtɪk haɪˈeɪtəs/",
+   "ay-OR-tik hy-AY-tuhs",
+   "https://www.merriam-webster.com/medical/aortic"
+  ],
+  "Tendinous intersections": [
+   "/ˈtɛndənəs ˌɪntɚˈsɛkʃənz/",
+   "TEN-duh-nuhs in-ter-SEK-shuhnz",
+   "https://www.merriam-webster.com/medical/tendinous"
+  ],
+  "Conjoint tendon": [
+   "/kənˈdʒɔɪnt ˈtɛndən/",
+   "kuhn-JOYNT TEN-duhn",
+   "https://www.merriam-webster.com/medical/conjoint"
+  ],
+  "Thoracolumbar fascia": [
+   "/ˌθoʊrəkoʊˈlʌmbɚ ˈfæʃiə/",
+   "thoh-ruh-koh-LUM-ber FASH-ee-uh",
+   "https://www.merriam-webster.com/medical/thoracolumbar"
+  ],
+  "Central tendon": [
+   "/ˈsɛntrəl ˈtɛndən/",
+   "SEN-truhl TEN-duhn",
+   "https://www.merriam-webster.com/medical/central%20tendon"
+  ],
+  "Iliohypogastric nerve": [
+   "/ˌɪlioʊˌhaɪpəˈɡæstrɪk nɝv/",
+   "il-ee-oh-hy-puh-GAS-trik nurv",
+   "https://www.merriam-webster.com/medical/iliohypogastric%20nerve"
+  ]
+ },
+ "acupoints": [
+  {
+   "name": "气海",
+   "pinyin": "Qìhǎi",
+   "code": "CV6",
+   "meridian": "任脉",
+   "loc": "在下腹部，脐中下1.5寸，前正中线上（GB/T 12346-2021）",
+   "loc_en": "English translation of GB/T 12346-2021 (not checked against WHO 2008): On the lower abdomen, 1.5 B-cun below the centre of the umbilicus, on the anterior median line.",
+   "loc_short": "1.5 cun below the centre of the umbilicus, on the anterior midline",
+   "layers": "皮肤 → 皮下组织（脐以下分为两层：浅层脂肪性的 Camper 筋膜、深层膜性的 Scarpa 筋膜）→ 白线 → 腹横筋膜 → 腹膜外脂肪 → 壁腹膜 → 腹膜腔（教材：深部为小肠）。教材：腹壁浅动、静脉分支，腹壁下动、静脉分支；第 11 肋间神经前皮支的内侧支",
+   "layers_en": "Skin → subcutaneous tissue (below the umbilicus in two layers: the superficial, fatty Camper's fascia and the deep, membranous Scarpa's fascia) → linea alba → transversalis fascia → extraperitoneal fat → parietal peritoneum → peritoneal cavity (textbook: the small intestine lies deep to it). Textbook: branches of the superficial and inferior epigastric vessels; the medial branch of the anterior cutaneous branch of the 11th intercostal nerve.",
+   "safety": "白线深面只隔腹横筋膜、腹膜外脂肪和壁腹膜就是腹膜腔，教材写“深部为小肠”。充盈的膀胱可以升到脐平面（O'Rahilly），所以膀胱很满时，这一段腹壁深面也可能是膀胱（这是由资料推断的，资料没有逐穴说明）。1988 年版函授教材《针灸学》刺灸一栏记载“直刺1～2寸。可灸”，只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径",
+   "muscles": "正中线上没有肌腹，下面是白线；白线两侧是包在腹直肌鞘里的腹直肌",
+   "find": "GB/T 12346-2021 把脐中到耻骨联合上缘定为 5 寸（直寸）。气海在这条线自上而下的 1.5 寸处，比本周章节的关元（脐下 3 寸）高 1.5 寸（见图 01）",
+   "sources": [
+    "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf",
+    "https://www.gmzyjx.com/books/zjs/zjs-zjs3.2.1-0.1.1.3.6/",
+    "https://teachmeanatomy.info/abdomen/muscles/the-abdominal-wall/",
+    "https://radiopaedia.org/articles/anterior-abdominal-wall",
+    "https://kenhub.com/en/library/anatomy/anterior-abdominal-wall",
+    "https://www.humananatomy.host.dartmouth.edu/BHA/public_html/part_6/chapter_33.html"
+   ]
+  },
+  {
+   "name": "中极",
+   "pinyin": "Zhōngjí",
+   "code": "CV3",
+   "meridian": "任脉",
+   "loc": "在下腹部，脐中下4寸，前正中线上（GB/T 12346-2021）",
+   "loc_en": "English translation of GB/T 12346-2021 (not checked against WHO 2008): On the lower abdomen, 4 B-cun below the centre of the umbilicus, on the anterior median line.",
+   "loc_short": "4 cun below the centre of the umbilicus, on the anterior midline",
+   "layers": "皮肤 → 皮下组织（Camper 筋膜、Scarpa 筋膜）→ 白线（两侧是锥状肌和腹直肌）→ 腹横筋膜 → 腹膜外脂肪（属耻骨后间隙，即膀胱前间隙；Radiopaedia 写该间隙向上达脐平面）→ 膀胱空虚时：壁腹膜和腹膜腔；膀胱充盈时：膀胱直接贴着腹前壁，中间没有腹膜。教材：腹壁浅动、静脉，腹壁下动、静脉分支；髂腹下神经前皮支",
+   "layers_en": "Skin → subcutaneous tissue (Camper's fascia, Scarpa's fascia) → linea alba (pyramidalis and rectus abdominis on each side) → transversalis fascia → extraperitoneal fat (part of the retropubic, or prevesical, space; Radiopaedia says this space reaches up to the level of the umbilicus) → bladder empty: parietal peritoneum and the peritoneal cavity; bladder full: the bladder lies directly against the anterior abdominal wall, with no peritoneum in between. Textbook: the superficial epigastric vessels and branches of the inferior epigastric vessels; the anterior cutaneous branch of the iliohypogastric nerve.",
+   "safety": "膀胱空虚时完全在盆腔内、耻骨联合后方；充盈时上升，可达脐平面，并把腹膜从腹前壁掀起，所以充盈的膀胱直接贴在这里的腹前壁深面（Kenhub；O'Rahilly；Radiopaedia）。教材刺灸一栏记载“直刺1～1.5寸，孕妇不宜针，针前排尿。可灸”；“针前排尿”与上述膀胱位置有关，这是本包的解读，教材没有写理由。以上只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径",
+   "muscles": "正中线上没有肌腹，下面是白线；两侧是腹直肌，其前面有锥状肌（锥状肌约在脐与耻骨的中点止于白线，约 20% 的人没有锥状肌，Radiopaedia）",
+   "find": "脐中到耻骨联合上缘为 5 寸，中极在脐下 4 寸，也就是耻骨联合上缘上 1 寸（教材定位原文）。从耻骨联合上缘往上量 1 寸，比找脐更直接（见图 01）",
+   "special": "膀胱募穴（教材：别称膀胱募）",
+   "sources": [
+    "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf",
+    "https://www.gmzyjx.com/books/zjs/zjs-zjs3.2.1-0.1.1.3.3/",
+    "https://www.kenhub.com/en/library/anatomy/urinary-bladder",
+    "https://www.humananatomy.host.dartmouth.edu/BHA/public_html/part_6/chapter_33.html",
+    "https://www.radiopaedia.org/articles/retropubic-space?lang=us",
+    "https://www.kenhub.com/en/library/anatomy/pyramidalis-muscle",
+    "https://radiopaedia.org/articles/27059"
+   ]
+  },
+  {
+   "name": "大横",
+   "pinyin": "Dàhéng",
+   "code": "SP15",
+   "meridian": "足太阴脾经",
+   "loc": "在上腹部，脐中旁开4寸（GB/T 12346-2021）。注：横平内侧的天枢（ST25）、肓俞（KI16）、神阙（CV8）",
+   "loc_en": "WHO 2008: On the upper abdomen, 4 B-cun lateral to the centre of the umbilicus. Note: At the same level and lateral to ST25, KI16 and CV8.",
+   "loc_short": "4 cun lateral to the centre of the umbilicus",
+   "layers": "皮肤 → 皮下组织（脐平面属 T10 皮节）→ 腹外斜肌 → 腹内斜肌 → 腹内斜肌与腹横肌之间：胸腹神经和血管（教材：第 10 肋间动、静脉及第 10 肋间神经；哪一条在本穴深面，资料没有说明）→ 腹横肌 → 腹横筋膜 → 腹膜外脂肪 → 壁腹膜 → 腹膜腔。教材释名：内有横结肠",
+   "layers_en": "Skin → subcutaneous tissue (the umbilical level lies in the T10 dermatome) → external abdominal oblique → internal abdominal oblique → between internal oblique and transversus abdominis: thoraco-abdominal nerves and vessels (textbook: the 10th intercostal artery, vein and nerve; the sources do not say which of these nerves lies under SP15) → transversus abdominis → transversalis fascia → extraperitoneal fat → parietal peritoneum → peritoneal cavity. The textbook's name explanation says the transverse colon lies within.",
+   "safety": "三层扁肌深面隔腹横筋膜、腹膜外脂肪和壁腹膜就是腹膜腔。教材释名写“内有横结肠”；解剖资料写升结肠（右）和降结肠（左）贴在腹后壁两侧，它们和本穴的确切距离资料没有说明。教材刺灸一栏记载“直刺0.7～1寸，可灸”，没有另写警示；只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径",
+   "muscles": "腹外斜肌、腹内斜肌、腹横肌（教材：在腹内外斜肌及腹横肌部）；内侧是腹直肌的外侧缘（半月线）",
+   "find": "先定脐中。GB/T 12346-2021 规定两乳头之间为 8 寸（横寸），用于胸腹部的横向距离，4 寸就是其中一半。自脐中向外量 4 寸；同一水平线上由内向外依次是神阙、肓俞、天枢（2 寸）和大横（见图 01）",
+   "sources": [
+    "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf",
+    "https://www.medbox.org/index.php/dl/627a4de115110145a1723f64",
+    "https://www.gmzyjx.com/books/zjs/zjs-zjs3.1.4-6-0.0.1.3.15/",
+    "https://teachmeanatomy.info/abdomen/muscles/the-abdominal-wall/",
+    "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_5/chapter_25.html",
+    "https://www.statpearls.com/point-of-care/32106",
+    "https://radiopaedia.org/articles/38680",
+    "https://teachmeanatomy.info/abdomen/gi-tract/large-intestine/",
+    "https://www.kenhub.com/en/library/anatomy/descending-colon"
+   ]
+  },
+  {
+   "name": "京门",
+   "pinyin": "Jīngmén",
+   "code": "GB25",
+   "meridian": "足少阳胆经",
+   "loc": "在侧腹部，第12肋骨游离端的下际（GB/T 12346-2021）。注：侧卧举臂，从腋后线的肋弓软骨缘下方向后触及第12肋骨游离端，在下方取穴",
+   "loc_en": "English translation of GB/T 12346-2021 (not checked against WHO 2008): On the lateral abdomen, below the free end of the 12th rib. Note: lying on the side with the arm raised, feel backward from below the edge of the costal cartilages at the posterior axillary line to the free end of the 12th rib; the point is below it.",
+   "loc_short": "On the lateral abdomen, below the free end of the 12th rib",
+   "layers": "皮肤 → 皮下组织 → 腹外斜肌（附着于第 12 肋外面的外侧部）→ 腹内斜肌（止于第 10–12 肋下缘）→ 腹内斜肌与腹横肌之间：肋下神经（T12）和肋下血管，沿第 12 肋下缘走行 → 腹横肌 → 腹横筋膜 → 腹膜外脂肪 → 壁腹膜（结肠旁沟）或腹膜后的肾、结肠：本穴深面是哪一种，资料没有给出。胸膜在后方越过第 12 肋（O'Rahilly）；它是否伸到本穴深面，资料没有给出；第 12 肋长短差异很大。教材：腹内外斜肌及腹横肌，第十一肋间动、静脉，第十一肋间神经",
+   "layers_en": "Skin → subcutaneous tissue → external abdominal oblique (attached to the lateral part of the outer surface of the 12th rib) → internal abdominal oblique (inserts on the lower borders of ribs 10–12) → between internal oblique and transversus abdominis: the subcostal nerve (T12) and subcostal vessels, running along the lower border of the 12th rib → transversus abdominis → transversalis fascia → extraperitoneal fat → parietal peritoneum (paracolic gutter) or the retroperitoneal kidney and colon: the sources do not say which lies under the point. The pleura crosses the 12th rib posteriorly (O'Rahilly); whether it reaches under this point is not given, and the 12th rib's length is highly variable. Textbook: external and internal oblique and transversus abdominis; the 11th intercostal artery and vein; the 11th intercostal nerve.",
+   "safety": "第 12 肋是两侧肾的后方毗邻（Radiopaedia；TeachMeAnatomy），胸膜下界在后方也达到第 12 肋（O'Rahilly；WSU）。第 12 肋的长短差异很大（Radiopaedia；O'Rahilly），这些结构与本穴的确切距离，所用资料没有说明。教材讲述一栏写“刺本穴不可过深，免伤内脏”，刺灸一栏记载“斜刺0.5～0.8寸。可灸”，都只作文献记载，不是操作指导。层次只作学习参照，没有临床校准，不表示进针深度、方向或路径",
+   "muscles": "腹外斜肌、腹内斜肌、腹横肌（教材）；Radiopaedia 记载腹外斜肌、背阔肌和下后锯肌都附着于第 12 肋外面的外侧部，哪一块覆盖本穴，资料没有给出",
+   "find": "侧卧举臂。在腋后线的肋弓下方，沿肋弓缘向后摸到最短的浮肋尖，即第 12 肋游离端，京门在它的下际。再沿肋弓缘向前摸到的浮肋尖是第 11 肋游离端，其下是本周章节的章门（GB/T 12346-2021 §4.2.1）。第 12 肋长短因人而异，所以要摸到肋尖，不能按固定距离找（见图 01）",
+   "special": "肾募穴（教材：穴属肾募）",
+   "sources": [
+    "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf",
+    "https://www.gmzyjx.com/books/zjs/zjs-zjs3.1.9-12-0.0.3.3.25/",
+    "https://radiopaedia.org/articles/twelfth-rib?lang=gb",
+    "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_4/chapter_19.html",
+    "https://kenhub.com/en/library/anatomy/floating-ribs",
+    "https://www.kenhub.com/en/library/anatomy/internal-abdominal-oblique-muscle",
+    "https://kenhub.com/en/library/anatomy/subcostal-nerve",
+    "https://radiopaedia.org/articles/kidney?lang=gb",
+    "https://teachmeanatomy.info/abdomen/viscera/kidney/",
+    "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_4/chapter_22.html",
+    "https://learning.medicine.wsu.edu/gross-anatomy/textbook/37-lungs"
+   ]
+  }
+ ],
+ "muscles": [
+  {
+   "id": "diaphragm",
+   "en": "Diaphragm",
+   "zh": "膈",
+   "o": [
+    "Sternal part: posterior surface of the xiphoid process. Costal part: inner surfaces of the lower six costal cartilages and adjoining ribs (ribs 7–12). Lumbar part: right crus from the bodies of the L1–L3 vertebrae, left crus from L1–L2, and the medial and lateral arcuate ligaments",
+    "胸骨部：剑突后面。肋部：下 6 对肋软骨及相邻肋骨（第 7–12 肋）的内面。腰部：右膈脚起自第 1–3 腰椎椎体，左膈脚起自第 1–2 腰椎椎体，另有内侧和外侧弓状韧带"
+   ],
+   "i": [
+    "Central tendon of the diaphragm, a single aponeurosis that is fused with the fibrous pericardium above",
+    "膈的中心腱；它是一整片腱膜，上面与纤维心包融合"
+   ],
+   "n": [
+    "Motor: phrenic nerve (C3–C5, mainly C4), the only motor supply of each half. Sensory: phrenic nerve for the central part; lower intercostal nerves (given as the 6th–11th, or the lower five or six) for the periphery",
+    "运动：膈神经（C3–C5，以 C4 为主），是每侧膈唯一的运动神经。感觉：中央部由膈神经支配；周边部由下位肋间神经支配（资料写第 6–11 肋间神经，或最下 5–6 对）"
+   ],
+   "a": [
+    "It is the main muscle of inspiration; quiet expiration is its passive relaxation back into the dome shape. Acting with the abdominal wall muscles it raises intra-abdominal pressure for straining, defecation, urination, vomiting and childbirth. The right dome is higher than the left because of the liver.",
+    "它是主要的吸气肌；平静呼气是膈被动放松、恢复穹窿形的过程。与腹壁肌共同收缩时升高腹内压，用于屏气用力、排便、排尿、呕吐和分娩。右侧穹窿因肝脏而高于左侧。"
+   ],
+   "sentence": [
+    "The diaphragm originates from the xiphoid process, the lower six costal cartilages and ribs, and the upper lumbar vertebrae through its two crura and the arcuate ligaments, passes upward and inward as a double dome between the thoracic and abdominal cavities, and inserts onto its own central tendon. It is innervated by the phrenic nerve (C3–C5) and contributes to inspiration by flattening and descending, which increases the vertical diameter of the thorax.",
+    "膈起自剑突、下 6 对肋软骨和肋骨，并通过左右膈脚和弓状韧带起自上部腰椎，向内上方走行，形成分隔胸腔和腹腔的双穹窿，止于自身的中心腱。它由膈神经（C3–C5）支配，收缩时变平并下降，使胸腔上下径增大，从而参与吸气。"
+   ],
+   "source": "https://www.kenhub.com/en/library/anatomy/diaphragm",
+   "vertical": [
+    "解剖学/胸部/膈"
+   ]
+  },
+  {
+   "id": "rectus-abdominis",
+   "en": "Rectus abdominis",
+   "zh": "腹直肌",
+   "o": [
+    "Pubic symphysis and pubic crest",
+    "耻骨联合和耻骨嵴"
+   ],
+   "i": [
+    "Xiphoid process and costal cartilages 5–7",
+    "剑突和第 5–7 肋软骨"
+   ],
+   "n": [
+    "Thoraco-abdominal nerves (anterior rami of T7–T11) and subcostal nerve (T12)",
+    "胸腹神经（T7–T11 前支）和肋下神经（T12）"
+   ],
+   "a": [
+    "It flexes the trunk, compresses the abdominal viscera and raises intra-abdominal pressure, assists forced expiration, and stabilises the pelvis and controls its tilt, countering an increase in lumbar lordosis. The three tendinous intersections lie at the level of the xiphoid process, at the umbilicus and midway between the two. One source starts the nerve supply at T6.",
+    "使躯干前屈，压迫腹腔脏器并升高腹内压，协助用力呼气，并稳定骨盆、控制骨盆倾斜，对抗腰椎前凸加大。三条腱划分别位于剑突平面、脐平面和两者中间。有一份资料把神经支配从 T6 算起。"
+   ],
+   "sentence": [
+    "The rectus abdominis originates from the pubic symphysis and pubic crest, passes vertically upward beside the linea alba, enclosed in the rectus sheath and crossed by three tendinous intersections, and inserts onto the xiphoid process and costal cartilages 5–7. It is innervated by the thoraco-abdominal nerves (T7–T11) and the subcostal nerve (T12) and contributes to flexion of the trunk.",
+    "腹直肌起自耻骨联合和耻骨嵴，在腹直肌鞘内沿白线两侧垂直向上走行，中途有三条腱划横过，止于剑突和第 5–7 肋软骨。它由胸腹神经（T7–T11）和肋下神经（T12）支配，参与躯干前屈。"
+   ],
+   "source": "https://www.kenhub.com/en/library/anatomy/rectus-abdominis-muscle",
+   "vertical": [
+    "解剖学/腹部/腹前外侧壁肌"
+   ]
+  },
+  {
+   "id": "external-oblique",
+   "en": "External abdominal oblique",
+   "zh": "腹外斜肌",
+   "o": [
+    "External surfaces of ribs 5–12, interdigitating with serratus anterior and latissimus dorsi",
+    "第 5–12 肋的外面，与前锯肌和背阔肌的肌齿交错"
+   ],
+   "i": [
+    "Linea alba, pubic tubercle and the anterior half of the iliac crest",
+    "白线、耻骨结节和髂嵴前半"
+   ],
+   "n": [
+    "Thoraco-abdominal nerves (T7–T11) and subcostal nerve (T12)",
+    "胸腹神经（T7–T11）和肋下神经（T12）"
+   ],
+   "a": [
+    "One side alone bends the trunk to the same side and rotates it to the opposite side, working with the internal oblique of the opposite side. Both sides together flex the trunk and raise intra-abdominal pressure for forced expiration, urination, defecation and labour. The free lower edge of its aponeurosis, between the anterior superior iliac spine and the pubic tubercle, forms the inguinal ligament. Two sources add the iliohypogastric nerve (L1) to the supply.",
+    "单侧收缩使躯干向同侧侧屈并向对侧旋转，与对侧腹内斜肌协同。两侧同时收缩使躯干前屈并升高腹内压，用于用力呼气、排尿、排便和分娩。其腱膜在髂前上棘与耻骨结节之间的游离下缘形成腹股沟韧带。有两份资料在神经支配中加上髂腹下神经（L1）。"
+   ],
+   "sentence": [
+    "The external oblique originates from the external surfaces of ribs 5–12, passes inferomedially as the most superficial of the three flat abdominal muscles, and inserts onto the linea alba, the pubic tubercle and the anterior half of the iliac crest. It is innervated by the thoraco-abdominal nerves (T7–T11) and the subcostal nerve (T12) and contributes to rotation of the trunk to the opposite side and to flexion of the trunk.",
+    "腹外斜肌起自第 5–12 肋的外面，作为三层扁肌中最浅的一层向内下方走行，止于白线、耻骨结节和髂嵴前半。它由胸腹神经（T7–T11）和肋下神经（T12）支配，参与躯干向对侧旋转和躯干前屈。"
+   ],
+   "source": "https://www.kenhub.com/en/library/anatomy/external-abdominal-oblique-muscle",
+   "vertical": [
+    "解剖学/腹部/腹前外侧壁肌"
+   ]
+  },
+  {
+   "id": "transversus-abdominis",
+   "en": "Transversus abdominis",
+   "zh": "腹横肌",
+   "o": [
+    "Inner surfaces of costal cartilages 7–12, thoracolumbar fascia, anterior two thirds of the iliac crest, and the iliopectineal arch (classically the lateral third of the inguinal ligament)",
+    "第 7–12 肋软骨的内面、胸腰筋膜、髂嵴前三分之二和髂耻弓（经典描述为腹股沟韧带外侧三分之一）"
+   ],
+   "i": [
+    "Linea alba through a broad aponeurosis, and the pubic crest and pectineal line through the conjoint tendon",
+    "经宽阔的腱膜止于白线，并经联合腱止于耻骨嵴和耻骨梳"
+   ],
+   "n": [
+    "Thoraco-abdominal nerves (T7–T11), subcostal nerve (T12), iliohypogastric and ilioinguinal nerves (L1)",
+    "胸腹神经（T7–T11）、肋下神经（T12）、髂腹下神经和髂腹股沟神经（L1）"
+   ],
+   "a": [
+    "It compresses the abdominal viscera and raises intra-abdominal pressure in forced expiration, coughing, urination, defecation and the final stage of childbirth, and it keeps tension in the abdominal wall. The transversalis fascia lies on its deep surface. One side alone is described as assisting rotation of the trunk to the same side.",
+    "压迫腹腔脏器并升高腹内压，用于用力呼气、咳嗽、排尿、排便和分娩末期，并维持腹壁张力。其深面为腹横筋膜。有资料提到单侧收缩可协助躯干向同侧旋转。"
+   ],
+   "sentence": [
+    "The transversus abdominis originates from the inner surfaces of costal cartilages 7–12, the thoracolumbar fascia and the iliac crest, passes horizontally forward around the abdomen as the deepest of the three flat abdominal muscles, and inserts onto the linea alba through a broad aponeurosis and onto the pubic crest through the conjoint tendon. It is innervated by the thoraco-abdominal nerves (T7–T11), the subcostal nerve (T12) and the iliohypogastric and ilioinguinal nerves (L1) and contributes to compression of the abdominal contents.",
+    "腹横肌起自第 7–12 肋软骨的内面、胸腰筋膜和髂嵴，作为三层扁肌中最深的一层水平向前环绕腹部，经宽阔的腱膜止于白线，并经联合腱止于耻骨嵴。它由胸腹神经（T7–T11）、肋下神经（T12）以及髂腹下神经和髂腹股沟神经（L1）支配，参与压迫腹腔内容物。"
+   ],
+   "source": "https://www.kenhub.com/en/library/anatomy/transversus-abdominis-muscle",
+   "vertical": [
+    "解剖学/腹部/腹前外侧壁肌"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "num": 1,
+   "id": "new-acupoints",
+   "content": "N-1",
+   "items": [
+    "CV6 气海 · 任脉",
+    "CV3 中极 · 任脉",
+    "SP15 大横 · 足太阴脾经",
+    "GB25 京门 · 足少阳胆经"
+   ],
+   "forms": [
+    "F-1"
+   ],
+   "title": [
+    "New: four acupoints of the abdominal wall",
+    "新内容：腹壁上的四个穴位"
+   ],
+   "toc": [
+    "New acupoints",
+    "新穴位"
+   ],
+   "goals": [
+    [
+     "Locate CV6, CV3, SP15 and GB25 using the umbilicus, the pubic symphysis, the 8 cun between the nipples and the free end of the 12th rib.",
+     "用脐、耻骨联合、两乳头间 8 寸和第 12 肋游离端，找到气海、中极、大横和京门。"
+    ],
+    [
+     "Name the meridian of each point and the layers beneath it, from the skin to the abdominal cavity.",
+     "说出每个穴位所属的经脉，以及从皮肤到腹腔的层次。"
+    ],
+    [
+     "Explain which deep structures matter at each point: the bladder at CV3, the colon at SP15, and at GB25 the kidney and pleura, which reach the 12th rib posteriorly.",
+     "说明每个穴位要留意的深部结构：中极下的膀胱，大横深面的结肠，以及京门处在后方达到第 12 肋的肾和胸膜。"
+    ]
+   ],
+   "terms": [
+    [
+     "气海",
+     "Qìhǎi",
+     "zh"
+    ],
+    [
+     "中极",
+     "Zhōngjí",
+     "zh"
+    ],
+    [
+     "大横",
+     "Dàhéng",
+     "zh"
+    ],
+    [
+     "京门",
+     "Jīngmén",
+     "zh"
+    ],
+    [
+     "Umbilicus",
+     "脐"
+    ],
+    [
+     "Linea alba",
+     "白线"
+    ],
+    [
+     "Pubic symphysis",
+     "耻骨联合"
+    ],
+    [
+     "Pyramidalis",
+     "锥状肌"
+    ],
+    [
+     "Urinary bladder",
+     "膀胱"
+    ],
+    [
+     "Parietal peritoneum",
+     "壁腹膜"
+    ],
+    [
+     "Linea semilunaris",
+     "半月线"
+    ],
+    [
+     "Internal abdominal oblique",
+     "腹内斜肌"
+    ],
+    [
+     "Twelfth rib",
+     "第 12 肋"
+    ],
+    [
+     "Subcostal nerve",
+     "肋下神经"
+    ],
+    [
+     "Kidney",
+     "肾"
+    ],
+    [
+     "Transversalis fascia",
+     "腹横筋膜"
+    ],
+    [
+     "Scarpa's fascia",
+     "Scarpa 筋膜"
+    ],
+    [
+     "Retropubic space",
+     "耻骨后间隙"
+    ],
+    [
+     "Pleura",
+     "胸膜"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "This week's chapter placed CV4 on the midline 3 cun below the umbilicus and ST25 2 cun lateral to the umbilicus, and noted that SP15 lies further out on the same level, 4 cun from the umbilicus. Today's four points fill in the rest of this map. CV6 and CV3 lie on the midline, above and below CV4. SP15 lies on the level of the umbilicus. GB25 lies on the lateral abdomen below the free end of the 12th rib, one floating rib behind LR13, which lies below the free end of the 11th rib. CV6 and CV3 are on the Conception Vessel, SP15 on the Spleen Meridian of Foot-Taiyin, and GB25 on the Gallbladder Meridian of Foot-Shaoyang.",
+     "zh": "本周章节把关元放在正中线上脐下 3 寸，天枢在脐旁 2 寸，并提到大横在同一水平更外侧，距脐中 4 寸。今天的四个穴位把这张图补全：气海和中极在正中线上，一个在关元之上，一个在关元之下；大横在脐的水平线上；京门在侧腹部第 12 肋游离端下际，比章门（在第 11 肋游离端下际）靠后一根浮肋。气海、中极属任脉，大横属足太阴脾经，京门属足少阳胆经。"
+    },
+    {
+     "t": "fig",
+     "n": "01",
+     "en": "Panel A, anterior view: CV6 and CV3 on the anterior midline, measured on the 5 cun from the umbilicus to the upper border of the pubic symphysis, and SP15 on both sides, 4 cun lateral to the umbilicus. Panel B, posterior view of the right side: GB25 below the free end of the 12th rib, with LR13 below the free end of the 11th rib. Grey points are from this week's chapter. In this model the lateral edge of rectus abdominis (dashed) lies medial to SP15; the sources read here do not give that distance for real bodies.",
+     "zh": "A 图为前面观：气海、中极在前正中线上，按脐中到耻骨联合上缘的 5 寸量取；大横在两侧，脐旁 4 寸。B 图为右侧后面观：京门在第 12 肋游离端下际，章门在第 11 肋游离端下际。灰色点取自本周章节。本模型的腹直肌外侧缘（虚线）在大横内侧；所查资料没有给出真人身上的这一距离。"
+    },
+    {
+     "t": "acu_cards",
+     "show_en_loc": true
+    },
+    {
+     "t": "p",
+     "en": "Two of today's points are front-mu (alarm) points in the 1988 textbook: CV3 for the bladder and GB25 for the kidney. The textbook's nerve lines are the medial branch of the anterior cutaneous branch of the 11th intercostal nerve at CV6, the anterior cutaneous branch of the iliohypogastric nerve at CV3, the 10th intercostal nerve at SP15 and the 11th intercostal nerve at GB25. For vessels, the textbook lists branches of the superficial and inferior epigastric vessels at CV6, the superficial epigastric vessels and branches of the inferior epigastric vessels at CV3, the 10th intercostal vessels at SP15 and the 11th intercostal vessels at GB25. It gives no separate warning for SP15. For all four points the textbook's needling line also says that moxibustion may be used; this is quoted as a record, not as instructions.",
+     "zh": "1988 年版教材里，今天有两个募穴：中极是膀胱募，京门是肾募。教材记的神经：气海为第 11 肋间神经前皮支的内侧支，中极为髂腹下神经前皮支，大横为第 10 肋间神经，京门为第 11 肋间神经。血管：教材在气海下写腹壁浅动、静脉分支和腹壁下动、静脉分支，中极写腹壁浅动、静脉和腹壁下动、静脉分支，大横写第 10 肋间动、静脉，京门写第十一肋间动、静脉。大横条下教材没有另写警示。四穴的刺灸一栏都另写“可灸”，只作文献记载，不是操作指导。"
+    },
+    {
+     "t": "h3",
+     "en": "How to find them",
+     "zh": "怎么找"
+    },
+    {
+     "t": "p",
+     "en": "CV6 and CV3 are measured on one vertical scale. GB/T 12346-2021 counts 5 cun from the centre of the umbilicus to the upper border of the pubic symphysis. CV6 is 1.5 cun down, halfway between the umbilicus and CV4. CV3 is 4 cun down, which the 1988 textbook also gives as 1 cun above the upper border of the pubic symphysis, so it is easier to measure up from the bone than down from the umbilicus.",
+     "zh": "气海和中极用同一把竖尺量。GB/T 12346-2021 把脐中到耻骨联合上缘定为 5 寸。气海在下 1.5 寸，正好在脐和关元的中点。中极在下 4 寸，1988 年版教材也写作耻骨联合上缘上 1 寸，所以从耻骨往上量比从脐往下量更直接。"
+    },
+    {
+     "t": "p",
+     "en": "SP15 uses the transverse scale. GB/T 12346-2021 takes the distance between the two nipples as 8 cun for the horizontal distances on the chest and abdomen, so 4 cun is half of it. Both standards put SP15 4 cun lateral to the centre of the umbilicus, level with CV8 (the umbilicus), KI16 and ST25. They class it with the upper abdomen: the umbilical line is the border between the upper and lower abdomen, and both standards assign points that lie on a border line to the upper region.",
+     "zh": "大横用横尺量。GB/T 12346-2021 以两乳头之间为 8 寸，用于胸腹部的横向距离，4 寸就是一半。两份标准都把大横放在脐中旁开 4 寸，与神阙、肓俞、天枢在同一水平；并把它归入上腹部：脐水平线是上、下腹部的分界，两份标准都规定位于界线上的穴位属于上区。"
+    },
+    {
+     "t": "p",
+     "en": "GB25 needs a landmark, not a measurement. GB/T 12346-2021 has the person lie on the side with the arm raised, and feel backward from below the edge of the costal cartilages at the posterior axillary line to the free end of the 12th rib; the point is just below it. Moving forward along the costal margin from there, the next floating rib tip is the free end of the 11th rib, with LR13 just below it. The 12th rib is the shortest rib and its length varies a great deal, so feel for the tip rather than estimating where it should be.",
+     "zh": "京门靠骨性标志，不靠量寸。GB/T 12346-2021 的方法是侧卧举臂，在腋后线的肋弓软骨缘下方向后摸到第 12 肋游离端，穴位就在它的下际。从这里沿肋弓缘向前摸到的下一个浮肋尖是第 11 肋游离端，章门在其下。第 12 肋是最短的肋，长短差异很大，所以要摸到肋尖，不要凭估计。"
+    },
+    {
+     "t": "pitfall",
+     "label": "来源不一致",
+     "label_en": "Sources differ",
+     "en": "Distance of SP15: the 1988 textbook's commentary records three opinions, 3.5 cun, 4.5 cun and 4 cun lateral to the umbilicus, suggests the difference may come from measuring from the centre of the umbilicus or from the edge of its opening, and follows 4 cun lateral at the level of the umbilicus; GB/T 12346-2021 and WHO 2008 both give 4 cun lateral to the centre of the umbilicus. Nerve at GB25: the textbook says the 11th intercostal nerve is distributed here; the anatomy sources say the nerve running along the lower border of the 12th rib is the subcostal nerve (T12), while the 11th intercostal nerve runs in the 11th intercostal space below the 11th rib. GB25 lies below the tip of the 12th rib, and the sources read here do not say which nerve lies closer to the point. The English locations of CV6, CV3 and GB25 are translated from the national standard and were not checked against WHO 2008.",
+     "zh": "大横的旁开距离：1988 年版教材讲述一栏写“按此穴定位有三说：一说脐旁3.5寸，一说脐旁4.5寸，一说平脐旁开4寸”，并解释差别可能来自从脐中央量还是从脐孔边缘量，今从平脐旁开 4 寸；GB/T 12346-2021 和 WHO 2008 都是脐中旁开 4 寸。京门的神经：教材写“布有第十一肋间神经”；解剖资料写沿第 12 肋下缘走行的是肋下神经（T12），第 11 肋间神经走在第 11 肋下方的肋间隙里。京门在第 12 肋尖下方，哪一条神经更贴近本穴，所查资料没有直接回答。气海、中极、京门的英文定位译自国标，未与 WHO 2008 核对。"
+    },
+    {
+     "t": "h3",
+     "en": "What lies beneath",
+     "zh": "深面有什么"
+    },
+    {
+     "t": "fig",
+     "n": "02",
+     "en": "Layers under the four points, assembled from the textbook entries and regional anatomy. Learning reference only, not clinically calibrated, not to scale, and not a needling depth, direction or path; the textbook needling lines are quoted as a record, not as instructions.",
+     "zh": "四个穴位深面的层次，按教材条目和局部解剖整理。仅作学习参照，没有临床校准，不按比例，不表示进针深度、方向或路径；图中教材的刺灸记载只作文献引用，不是操作指导。"
+    },
+    {
+     "t": "p",
+     "en": "CV6 and CV3 lie on the linea alba, where there is no muscle belly. Below the umbilicus the subcutaneous tissue has two layers, the fatty Camper's fascia and the membranous Scarpa's fascia. Deep to the linea alba come the transversalis fascia, extraperitoneal fat and the parietal peritoneum. The textbook gives the small intestine as the deep structure at CV6. At CV3 the pyramidalis lies on each side of the linea alba, in front of rectus abdominis; it inserts into the linea alba about midway between the umbilicus and the pubis, and it is absent in about one person in five.",
+     "zh": "气海和中极在白线上，下面没有肌腹。脐以下的皮下组织分两层：脂肪性的 Camper 筋膜和膜性的 Scarpa 筋膜。白线深面依次是腹横筋膜、腹膜外脂肪和壁腹膜。教材写气海“深部为小肠”。中极处白线两侧、腹直肌前面有锥状肌；锥状肌约在脐与耻骨的中点止于白线，大约五个人里有一个没有锥状肌。"
+    },
+    {
+     "t": "p",
+     "en": "The bladder decides what lies under CV3. When empty, it lies entirely within the pelvis, behind the pubic bones and the pubic symphysis. As it fills it rises into the abdomen, can reach the level of the umbilicus, and lifts the peritoneum off the anterior abdominal wall, so a full bladder lies directly against the wall with no peritoneum in between. The fat-filled retropubic space in front of the bladder is extraperitoneal. Because a full bladder can reach the level of the umbilicus, a very full bladder may also lie deep to CV6; this is an inference, as the sources do not describe each point. The textbook's needling line for CV3 says to empty the bladder first and not to needle in pregnancy; it is quoted here as a record. Linking “empty the bladder first” to the bladder's position is this pack's reading; the textbook gives no reason.",
+     "zh": "中极下面是什么，取决于膀胱。膀胱空虚时完全在盆腔内，位于耻骨和耻骨联合后方；充盈时上升进入腹部，可达脐平面，并把腹膜从腹前壁掀起，所以充盈的膀胱直接贴着腹壁，中间没有腹膜。膀胱前方充满脂肪的耻骨后间隙在腹膜外。充盈的膀胱可升到脐平面，所以膀胱很满时，气海深面也可能是膀胱；这是由资料推断的，资料没有逐穴说明。教材中极的刺灸一栏写“孕妇不宜针，针前排尿”，这里只作文献记载。把“针前排尿”与膀胱位置联系起来是本包的解读，教材没有写理由。"
+    },
+    {
+     "t": "p",
+     "en": "SP15 and GB25 lie over the three flat muscles, from superficial to deep external oblique, internal oblique and transversus abdominis; the textbook names the same three muscles for both points. At GB25, Radiopaedia lists external oblique, latissimus dorsi and serratus posterior inferior as all attaching to the lateral part of the outer surface of the 12th rib; the sources do not say which of them covers the point. The nerves of the wall run between the internal oblique and transversus abdominis. At SP15 the textbook names the 10th intercostal nerve (the T10 thoraco-abdominal nerve). The anatomy sources say that T10 supplies the region of the umbilicus and that these nerves run downward as they pass forward, but not which nerve lies under SP15. Along the lower border of the 12th rib run the subcostal nerve (T12) and its vessels, which then pass between the same two muscles; the textbook lists the 11th intercostal nerve at GB25, and the sources read here do not say which lies closer to the point.",
+     "zh": "大横和京门在三层扁肌之上，由浅入深是腹外斜肌、腹内斜肌、腹横肌；教材对两穴都写“腹内外斜肌及腹横肌”。在京门处，Radiopaedia 记载腹外斜肌、背阔肌和下后锯肌都附着于第 12 肋外面的外侧部；哪一块覆盖本穴，资料没有给出。腹壁的神经走在腹内斜肌与腹横肌之间。大横处教材写第 10 肋间神经（即 T10 胸腹神经）；解剖资料只说 T10 分布于脐区、这些神经向前下走行，没有说明哪一条正好在大横深面。第 12 肋下缘有肋下神经（T12）和肋下血管走行，随后进入同样的两层肌之间；教材在京门条下写第十一肋间神经，所查资料没有说明哪一条更贴近本穴。"
+    },
+    {
+     "t": "p",
+     "en": "Deep to the 12th rib lie the kidneys: the 12th rib is a posterior relation of both kidneys, and the kidneys lie at about the level of the T12 to L3 vertebrae. Posteriorly, the lowest edge of the pleura also reaches the 12th rib. Inside the abdomen, the ascending colon (right) and descending colon (left) lie against the posterior abdominal wall on each side; the textbook's name explanation for SP15 mentions the transverse colon. The sources read here do not give the distance from either point to these organs, and the textbook adds for GB25 that it should not be needled too deeply, to avoid injuring the internal organs.",
+     "zh": "第 12 肋深面有肾：第 12 肋是两侧肾的后方毗邻，肾约位于第 12 胸椎到第 3 腰椎之间。在后方，胸膜下界也达到第 12 肋。腹腔内，升结肠（右）和降结肠（左）贴在两侧的腹后壁上；教材在大横的释名里提到横结肠。所查资料没有给出这两个穴位与这些器官的距离；教材在京门条下另写“刺本穴不可过深，免伤内脏”。"
+    },
+    {
+     "t": "p",
+     "en": "Link to chapter 2: all four points sit on muscles reviewed there or on their aponeuroses. CV6 and CV3 lie on the linea alba, the midline seam of the aponeuroses of the flat muscles, between the two rectus abdominis muscles. SP15 and GB25 lie over external abdominal oblique and transversus abdominis. GB25 also lies below the 12th rib, and the costal part of the diaphragm arises from the inner surfaces of ribs 7 to 12.",
+     "zh": "和第 2 章的联系：四个穴位都在第 2 章复习的肌肉或其腱膜上。气海和中极在白线上，白线是扁肌腱膜在正中线的接缝，位于两侧腹直肌之间。大横和京门在腹外斜肌和腹横肌之上。京门还在第 12 肋下方，而膈的肋部起自第 7–12 肋的内面。"
+    }
+   ],
+   "check": [
+    [
+     "Which meridian does each of today's four points belong to?",
+     "今天四个穴位各属哪条经？",
+     "CV6 and CV3: the Conception Vessel. SP15: the Spleen Meridian of Foot-Taiyin. GB25: the Gallbladder Meridian of Foot-Shaoyang.",
+     "气海、中极：任脉。大横：足太阴脾经。京门：足少阳胆经。"
+    ],
+    [
+     "Which two of today's points lie on the anterior midline, and how far below the umbilicus is each?",
+     "今天哪两个穴位在前正中线上？各在脐下几寸？",
+     "CV6, 1.5 cun, and CV3, 4 cun. The umbilicus to the upper border of the pubic symphysis is 5 cun, so CV3 is 1 cun above the upper border of the pubic symphysis.",
+     "气海 1.5 寸，中极 4 寸。脐中到耻骨联合上缘为 5 寸，所以中极在耻骨联合上缘上 1 寸。"
+    ],
+    [
+     "What lies deep to CV3 when the bladder is full?",
+     "膀胱充盈时，中极深面是什么？",
+     "The bladder itself. As it fills it rises out of the pelvis and lifts the peritoneum off the anterior abdominal wall, so it lies against the wall with no peritoneum in between.",
+     "膀胱本身。膀胱充盈时从盆腔升起，把腹膜从腹前壁掀起，直接贴着腹壁，中间没有腹膜。"
+    ],
+    [
+     "How do you measure 4 cun for SP15, and which points lie on the same level?",
+     "大横的 4 寸怎么量？同一水平上还有哪些穴位？",
+     "The distance between the nipples is 8 cun, so 4 cun is half of it, measured from the centre of the umbilicus. CV8, KI16 and ST25 lie medial to it on the same level.",
+     "两乳头之间为 8 寸，4 寸是一半，从脐中量起。同一水平内侧依次有神阙、肓俞、天枢。"
+    ],
+    [
+     "How does GB/T 12346-2021 tell you to find GB25, and where does LR13 lie in relation to it?",
+     "GB/T 12346-2021 怎样找京门？章门在它的什么位置？",
+     "Side-lying with the arm raised, feel backward from below the edge of the costal cartilages at the posterior axillary line to the free end of the 12th rib; GB25 is just below it. Forward along the costal margin is the free end of the 11th rib, with LR13 just below it.",
+     "侧卧举臂，在腋后线的肋弓软骨缘下方向后摸到第 12 肋游离端，京门在其下际。沿肋弓缘向前是第 11 肋游离端，章门在其下际。"
+    ],
+    [
+     "Which nerve runs along the lower border of the 12th rib? Which organ has the 12th rib as a posterior relation, and which serous membrane reaches the 12th rib posteriorly?",
+     "哪条神经沿第 12 肋下缘走行？哪个器官以第 12 肋为后方毗邻？哪层浆膜在后方达到第 12 肋？",
+     "The subcostal nerve (T12), with the subcostal vessels. The kidney: the 12th rib is a posterior relation of both kidneys. The pleura: its lowest part reaches the 12th rib posteriorly. The diaphragm also arises from the 12th rib (chapter 2).",
+     "肋下神经（T12），伴肋下血管。肾：第 12 肋是两侧肾的后方毗邻。胸膜：其最下部在后方达到第 12 肋。膈也起自第 12 肋（见第 2 章）。"
+    ]
+   ],
+   "take": [
+    "Midline below the umbilicus: CV6 at 1.5 cun and CV3 at 4 cun, with the bladder under CV3 when it is full. On the umbilical level: SP15 at 4 cun, over the three flat muscles. On the lateral abdomen: GB25 below the free end of the 12th rib, one floating rib behind LR13; the 12th rib is a posterior relation of the kidney and the pleura reaches it posteriorly, but the sources do not give their distance from GB25.",
+    "脐下正中线：气海 1.5 寸，中极 4 寸，膀胱充盈时就在中极深面。脐的水平线上：大横旁开 4 寸，在三层扁肌之上。侧腹部：京门在第 12 肋游离端下际，比章门靠后一根浮肋；第 12 肋是肾的后方毗邻，胸膜在后方也达到第 12 肋，但它们与京门的距离资料没有说明。"
+   ],
+   "bridge": [
+    "consolidate-trunk-wall-muscles",
+    "Next: the diaphragm and three abdominal wall muscles. 下一章：膈与三块腹壁肌。",
+    "02 Trunk wall muscles"
+   ]
+  },
+  {
+   "num": 2,
+   "id": "consolidate-trunk-wall-muscles",
+   "content": "O-1",
+   "items": [
+    "Diaphragm",
+    "Rectus abdominis",
+    "External abdominal oblique",
+    "Transversus abdominis"
+   ],
+   "forms": [
+    "F-6",
+    "F-7"
+   ],
+   "title": [
+    "Consolidate: the diaphragm and three abdominal wall muscles",
+    "夯实：膈与三块腹壁肌"
+   ],
+   "toc": [
+    "Trunk wall muscles",
+    "膈与腹壁三肌"
+   ],
+   "goals": [
+    [
+     "Say the origin, insertion, nerve with its levels, and action of the diaphragm, rectus abdominis, external abdominal oblique and transversus abdominis without looking.",
+     "不看书说出膈、腹直肌、腹外斜肌和腹横肌的起点、止点、神经（含节段）和动作。"
+    ],
+    [
+     "Say the course sentence of each muscle in English.",
+     "用英文说出每块肌肉的走行句。"
+    ],
+    [
+     "Place each muscle in the core cylinder and say what it adds to breathing and to intra-abdominal pressure.",
+     "说出每块肌肉在核心圆筒中的位置，以及它对呼吸和腹内压的作用。"
+    ]
+   ],
+   "terms": [
+    [
+     "Diaphragm",
+     "膈"
+    ],
+    [
+     "Rectus abdominis",
+     "腹直肌"
+    ],
+    [
+     "External abdominal oblique",
+     "腹外斜肌"
+    ],
+    [
+     "Transversus abdominis",
+     "腹横肌"
+    ],
+    [
+     "Central tendon",
+     "中心腱"
+    ],
+    [
+     "Phrenic nerve",
+     "膈神经"
+    ],
+    [
+     "Thoraco-abdominal nerves",
+     "胸腹神经"
+    ],
+    [
+     "Subcostal nerve",
+     "肋下神经"
+    ],
+    [
+     "Iliohypogastric nerve",
+     "髂腹下神经"
+    ],
+    [
+     "Ilioinguinal nerve",
+     "髂腹股沟神经"
+    ],
+    [
+     "Linea alba",
+     "白线"
+    ],
+    [
+     "Rectus sheath",
+     "腹直肌鞘"
+    ],
+    [
+     "Arcuate line",
+     "弓状线"
+    ],
+    [
+     "Inguinal ligament",
+     "腹股沟韧带"
+    ],
+    [
+     "Caval opening",
+     "腔静脉孔"
+    ],
+    [
+     "Oesophageal hiatus",
+     "食管裂孔"
+    ],
+    [
+     "Aortic hiatus",
+     "主动脉裂孔"
+    ],
+    [
+     "Tendinous intersections",
+     "腱划"
+    ],
+    [
+     "Transversalis fascia",
+     "腹横筋膜"
+    ],
+    [
+     "Conjoint tendon",
+     "联合腱"
+    ],
+    [
+     "Thoracolumbar fascia",
+     "胸腰筋膜"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "These facts come straight from this week's chapter (library: thorax-abdomen, Thorax, abdomen and pelvic floor). The diaphragm is the roof of the abdominal cavity and the main muscle of inspiration, supplied from the neck by the phrenic nerve (C3–C5). Rectus abdominis, the external oblique and transversus abdominis form the front and sides of the abdominal wall and are supplied by the lower thoracic nerves (T7–T12), with L1 added for transversus abdominis.",
+     "zh": "这些内容直接取自本周章节（知识库：thorax-abdomen，胸壁、腹壁与盆底）。膈是腹腔的顶，也是主要的吸气肌，由来自颈部的膈神经（C3–C5）支配。腹直肌、腹外斜肌和腹横肌组成腹壁的前壁和侧壁，由下位胸神经（T7–T12）支配，腹横肌另有 L1。"
+    },
+    {
+     "t": "fig",
+     "n": "03",
+     "en": "From the chapter: the diaphragm in anterior view, with the domes, the central tendon and the three openings at the levels of the T8, T10 and T12 vertebrae. Green dashes mark the origin areas and red dashes the insertion. The diaphragm is drawn schematically over the ribs and vertebrae. The figure's note that the model has no diaphragm refers to the model the drawing is based on; the chapter's 3D view does show the diaphragm.",
+     "zh": "取自本周章节：膈的前面观，显示两个穹窿、中心腱和分别平第 8、10、12 胸椎的三个裂孔。绿色虚线为起点区，红色虚线为止点区。膈是在肋骨和椎骨上示意画出的。图中“模型没有膈”的说明指作图所依据的模型；章节 3D 视图里能看到膈。"
+    },
+    {
+     "t": "fig",
+     "n": "04",
+     "en": "From the chapter: muscles of the anterolateral abdominal wall, anterior view. Panel A shows the right external oblique (and the left internal oblique); panel B shows the right rectus abdominis with its tendinous intersections, the pyramidalis and the left transversus abdominis. The two leaders at the bottom of panel B cross: the left label (tendinous intersections) points to a white line across rectus, the right label (linea semilunaris) to the lateral edge of the muscle.",
+     "zh": "取自本周章节：腹前外侧壁的肌，前面观。A 图为右侧腹外斜肌（和左侧腹内斜肌）；B 图为右侧腹直肌及其腱划、锥状肌和左侧腹横肌。B 图下方的两条引线交叉：左边的标签（腱划）指向横过腹直肌的白色横线，右边的标签（半月线）指向该肌的外侧缘。"
+    },
+    {
+     "t": "h3",
+     "en": "The four at a glance",
+     "zh": "四块肌肉一览"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Muscle<span class=\"translation\" lang=\"zh-Hans\">肌肉</span></th><th>Origin<span class=\"translation\" lang=\"zh-Hans\">起点</span></th><th>Insertion<span class=\"translation\" lang=\"zh-Hans\">止点</span></th><th>Nerve<span class=\"translation\" lang=\"zh-Hans\">神经</span></th><th>Main action<span class=\"translation\" lang=\"zh-Hans\">主要动作</span></th></tr></thead><tbody><tr><th><span lang=\"en\">Diaphragm</span><span class=\"translation\" lang=\"zh-Hans\">膈</span></th><td><span lang=\"en\">Xiphoid process; lower six costal cartilages and ribs (7–12); L1–L3 vertebrae (right crus) and L1–L2 vertebrae (left crus); arcuate ligaments</span><span class=\"translation\" lang=\"zh-Hans\">剑突；下 6 对肋软骨和肋骨（第 7–12 肋）；第 1–3 腰椎（右膈脚）和第 1–2 腰椎（左膈脚）；弓状韧带</span></td><td><span lang=\"en\">Its own central tendon</span><span class=\"translation\" lang=\"zh-Hans\">自身的中心腱</span></td><td><span lang=\"en\">Phrenic nerve (C3–C5, mainly C4), its only motor nerve; the rim is sensory from the lower intercostal nerves</span><span class=\"translation\" lang=\"zh-Hans\">膈神经（C3–C5，以 C4 为主），唯一的运动神经；周边部感觉来自下位肋间神经</span></td><td><span lang=\"en\">Main muscle of inspiration: flattens and descends</span><span class=\"translation\" lang=\"zh-Hans\">主要吸气肌：收缩时变平并下降</span></td></tr><tr><th><span lang=\"en\">Rectus abdominis</span><span class=\"translation\" lang=\"zh-Hans\">腹直肌</span></th><td><span lang=\"en\">Pubic symphysis and pubic crest</span><span class=\"translation\" lang=\"zh-Hans\">耻骨联合和耻骨嵴</span></td><td><span lang=\"en\">Xiphoid process and costal cartilages 5–7</span><span class=\"translation\" lang=\"zh-Hans\">剑突和第 5–7 肋软骨</span></td><td><span lang=\"en\">Thoraco-abdominal nerves (T7–T11) and subcostal nerve (T12)</span><span class=\"translation\" lang=\"zh-Hans\">胸腹神经（T7–T11）和肋下神经（T12）</span></td><td><span lang=\"en\">Flexes the trunk; raises intra-abdominal pressure; controls pelvic tilt</span><span class=\"translation\" lang=\"zh-Hans\">使躯干前屈；升高腹内压；控制骨盆倾斜</span></td></tr><tr><th><span lang=\"en\">External abdominal oblique</span><span class=\"translation\" lang=\"zh-Hans\">腹外斜肌</span></th><td><span lang=\"en\">External surfaces of ribs 5–12</span><span class=\"translation\" lang=\"zh-Hans\">第 5–12 肋的外面</span></td><td><span lang=\"en\">Linea alba, pubic tubercle, anterior half of the iliac crest</span><span class=\"translation\" lang=\"zh-Hans\">白线、耻骨结节、髂嵴前半</span></td><td><span lang=\"en\">Thoraco-abdominal nerves (T7–T11) and subcostal nerve (T12)</span><span class=\"translation\" lang=\"zh-Hans\">胸腹神经（T7–T11）和肋下神经（T12）</span></td><td><span lang=\"en\">One side: bends to the same side, rotates to the opposite side. Both sides: flex the trunk</span><span class=\"translation\" lang=\"zh-Hans\">一侧：向同侧侧屈、向对侧旋转。两侧：使躯干前屈</span></td></tr><tr><th><span lang=\"en\">Transversus abdominis</span><span class=\"translation\" lang=\"zh-Hans\">腹横肌</span></th><td><span lang=\"en\">Inner surfaces of costal cartilages 7–12, thoracolumbar fascia, anterior two thirds of the iliac crest, iliopectineal arch</span><span class=\"translation\" lang=\"zh-Hans\">第 7–12 肋软骨内面、胸腰筋膜、髂嵴前三分之二、髂耻弓</span></td><td><span lang=\"en\">Linea alba (aponeurosis); pubic crest and pectineal line (conjoint tendon)</span><span class=\"translation\" lang=\"zh-Hans\">白线（腱膜）；耻骨嵴和耻骨梳（联合腱）</span></td><td><span lang=\"en\">Thoraco-abdominal nerves (T7–T11), subcostal nerve (T12), iliohypogastric and ilioinguinal nerves (L1)</span><span class=\"translation\" lang=\"zh-Hans\">胸腹神经（T7–T11）、肋下神经（T12）、髂腹下神经和髂腹股沟神经（L1）</span></td><td><span lang=\"en\">Compresses the abdomen and raises intra-abdominal pressure</span><span class=\"translation\" lang=\"zh-Hans\">压迫腹腔内容物，升高腹内压</span></td></tr></tbody></table></div>",
+     "md": "| Muscle 肌肉 | Origin 起点 | Insertion 止点 | Nerve 神经 | Main action 主要动作 |\n| --- | --- | --- | --- | --- |\n| Diaphragm<br>膈 | Xiphoid process; lower six costal cartilages and ribs (7–12); L1–L3 vertebrae (right crus) and L1–L2 vertebrae (left crus); arcuate ligaments<br>剑突；下 6 对肋软骨和肋骨（第 7–12 肋）；第 1–3 腰椎（右膈脚）和第 1–2 腰椎（左膈脚）；弓状韧带 | Its own central tendon<br>自身的中心腱 | Phrenic nerve (C3–C5, mainly C4), its only motor nerve; the rim is sensory from the lower intercostal nerves<br>膈神经（C3–C5，以 C4 为主），唯一的运动神经；周边部感觉来自下位肋间神经 | Main muscle of inspiration: flattens and descends<br>主要吸气肌：收缩时变平并下降 |\n| Rectus abdominis<br>腹直肌 | Pubic symphysis and pubic crest<br>耻骨联合和耻骨嵴 | Xiphoid process and costal cartilages 5–7<br>剑突和第 5–7 肋软骨 | Thoraco-abdominal nerves (T7–T11) and subcostal nerve (T12)<br>胸腹神经（T7–T11）和肋下神经（T12） | Flexes the trunk; raises intra-abdominal pressure; controls pelvic tilt<br>使躯干前屈；升高腹内压；控制骨盆倾斜 |\n| External abdominal oblique<br>腹外斜肌 | External surfaces of ribs 5–12<br>第 5–12 肋的外面 | Linea alba, pubic tubercle, anterior half of the iliac crest<br>白线、耻骨结节、髂嵴前半 | Thoraco-abdominal nerves (T7–T11) and subcostal nerve (T12)<br>胸腹神经（T7–T11）和肋下神经（T12） | One side: bends to the same side, rotates to the opposite side. Both sides: flex the trunk<br>一侧：向同侧侧屈、向对侧旋转。两侧：使躯干前屈 |\n| Transversus abdominis<br>腹横肌 | Inner surfaces of costal cartilages 7–12, thoracolumbar fascia, anterior two thirds of the iliac crest, iliopectineal arch<br>第 7–12 肋软骨内面、胸腰筋膜、髂嵴前三分之二、髂耻弓 | Linea alba (aponeurosis); pubic crest and pectineal line (conjoint tendon)<br>白线（腱膜）；耻骨嵴和耻骨梳（联合腱） | Thoraco-abdominal nerves (T7–T11), subcostal nerve (T12), iliohypogastric and ilioinguinal nerves (L1)<br>胸腹神经（T7–T11）、肋下神经（T12）、髂腹下神经和髂腹股沟神经（L1） | Compresses the abdomen and raises intra-abdominal pressure<br>压迫腹腔内容物，升高腹内压 |\n"
+    },
+    {
+     "t": "pitfall",
+     "label": "来源不一致",
+     "label_en": "Sources differ",
+     "en": "Differences the chapter records: the costal origin of the diaphragm is worded as ribs 7–12, or as costal cartilages 7–10 with ribs 11–12; the sensory supply of its periphery is given as the 6th–11th intercostal nerves, or as the lower five or six. One source starts the nerve supply of rectus abdominis at T6. Two sources add the iliohypogastric nerve (L1) to the supply of the external oblique. For the lower origin of transversus abdominis the chapter gives the iliopectineal arch, classically described as the lateral third of the inguinal ligament.",
+     "zh": "章节已注明的几处出入：膈的肋部起点，有的资料写第 7–12 肋，有的写第 7–10 肋软骨加第 11–12 肋；膈周边部的感觉神经，有的写第 6–11 肋间神经，有的写最下 5–6 对。腹直肌的神经，有一份资料从 T6 算起。腹外斜肌的神经，有两份资料加上髂腹下神经（L1）。腹横肌的下部起点，章节写髂耻弓，经典描述为腹股沟韧带外侧三分之一。"
+    },
+    {
+     "t": "h3",
+     "en": "Say it in English: the course sentences",
+     "zh": "用英文说：走行句"
+    },
+    {
+     "t": "p",
+     "en": "<b>Diaphragm.</b> The diaphragm originates from the xiphoid process, the lower six costal cartilages and ribs, and the upper lumbar vertebrae through its two crura and the arcuate ligaments, passes upward and inward as a double dome between the thoracic and abdominal cavities, and inserts onto its own central tendon. It is innervated by the phrenic nerve (C3–C5) and contributes to inspiration by flattening and descending, which increases the vertical diameter of the thorax.",
+     "zh": "<b>膈。</b>膈起自剑突、下 6 对肋软骨和肋骨，并通过左右膈脚和弓状韧带起自上部腰椎，向内上方走行，形成分隔胸腔和腹腔的双穹窿，止于自身的中心腱。它由膈神经（C3–C5）支配，收缩时变平并下降，使胸腔上下径增大，从而参与吸气。"
+    },
+    {
+     "t": "p",
+     "en": "<b>Rectus abdominis.</b> The rectus abdominis originates from the pubic symphysis and pubic crest, passes vertically upward beside the linea alba, enclosed in the rectus sheath and crossed by three tendinous intersections, and inserts onto the xiphoid process and costal cartilages 5–7. It is innervated by the thoraco-abdominal nerves (T7–T11) and the subcostal nerve (T12) and contributes to flexion of the trunk.",
+     "zh": "<b>腹直肌。</b>腹直肌起自耻骨联合和耻骨嵴，在腹直肌鞘内沿白线两侧垂直向上走行，中途有三条腱划横过，止于剑突和第 5–7 肋软骨。它由胸腹神经（T7–T11）和肋下神经（T12）支配，参与躯干前屈。"
+    },
+    {
+     "t": "p",
+     "en": "<b>External abdominal oblique.</b> The external oblique originates from the external surfaces of ribs 5–12, passes inferomedially as the most superficial of the three flat abdominal muscles, and inserts onto the linea alba, the pubic tubercle and the anterior half of the iliac crest. It is innervated by the thoraco-abdominal nerves (T7–T11) and the subcostal nerve (T12) and contributes to rotation of the trunk to the opposite side and to flexion of the trunk.",
+     "zh": "<b>腹外斜肌。</b>腹外斜肌起自第 5–12 肋的外面，作为三层扁肌中最浅的一层向内下方走行，止于白线、耻骨结节和髂嵴前半。它由胸腹神经（T7–T11）和肋下神经（T12）支配，参与躯干向对侧旋转和躯干前屈。"
+    },
+    {
+     "t": "p",
+     "en": "<b>Transversus abdominis.</b> The transversus abdominis originates from the inner surfaces of costal cartilages 7–12, the thoracolumbar fascia and the iliac crest, passes horizontally forward around the abdomen as the deepest of the three flat abdominal muscles, and inserts onto the linea alba through a broad aponeurosis and onto the pubic crest through the conjoint tendon. It is innervated by the thoraco-abdominal nerves (T7–T11), the subcostal nerve (T12) and the iliohypogastric and ilioinguinal nerves (L1) and contributes to compression of the abdominal contents.",
+     "zh": "<b>腹横肌。</b>腹横肌起自第 7–12 肋软骨的内面、胸腰筋膜和髂嵴，作为三层扁肌中最深的一层水平向前环绕腹部，经宽阔的腱膜止于白线，并经联合腱止于耻骨嵴。它由胸腹神经（T7–T11）、肋下神经（T12）以及髂腹下神经和髂腹股沟神经（L1）支配，参与压迫腹腔内容物。"
+    },
+    {
+     "t": "fig",
+     "n": "05",
+     "en": "From the chapter: the rectus sheath above (A) and below (B) the arcuate line, transverse sections. Below the line all three aponeuroses pass in front of rectus abdominis, which then rests on the transversalis fascia.",
+     "zh": "取自本周章节：弓状线以上（A）和以下（B）的腹直肌鞘，横断面。弓状线以下三层腱膜都走到腹直肌前面，腹直肌后面直接贴着腹横筋膜。"
+    },
+    {
+     "t": "fig",
+     "n": "06",
+     "en": "From the chapter: breathing and the core cylinder. Panel A: in quiet inspiration the diaphragm flattens and descends. Panel B: the diaphragm is the roof of a pressure cylinder whose front and sides are the abdominal wall (transversus abdominis and the other abdominal muscles), whose back is the deep back muscles (multifidus and others) and whose floor is the pelvic floor (levator ani).",
+     "zh": "取自本周章节：呼吸与核心圆筒。A 图：平静吸气时膈变平并下降。B 图：膈是压力圆筒的顶，腹壁（腹横肌等腹肌）是前壁和侧壁，背部深层肌（多裂肌等）是后壁，盆底（肛提肌）是底。"
+    },
+    {
+     "t": "p",
+     "en": "Link to chapter 1: CV6 and CV3 lie on the linea alba, where the aponeuroses of the three flat muscles meet in the midline. SP15 and GB25 lie over the three flat muscles themselves, external oblique outermost and transversus abdominis deepest, so the layer stacks in figure 02 repeat this chapter's order.",
+     "zh": "和第 1 章的联系：气海、中极在白线上，白线由三层扁肌的腱膜在正中线会合而成。大横、京门在三层扁肌本身之上，腹外斜肌最浅、腹横肌最深，所以图 02 的层次与本章的顺序一致。"
+    },
+    {
+     "t": "h3",
+     "en": "Self-test",
+     "zh": "自测"
+    },
+    {
+     "t": "quiz",
+     "items": [
+      [
+       "Choose one: which nerve is the only motor nerve to each half of the diaphragm? (a) the lower intercostal nerves (b) the phrenic nerve (c) the subcostal nerve (d) the vagal trunks",
+       "单选：每侧半个膈唯一的运动神经是哪一条？（a）下位肋间神经（b）膈神经（c）肋下神经（d）迷走神经干",
+       "(b) The phrenic nerve, C3–C5, mainly C4. The lower intercostal nerves carry sensation from the rim of the diaphragm, not motor supply.",
+       "（b）膈神经，C3–C5，以 C4 为主。下位肋间神经只传导膈周边部的感觉，不支配运动。"
+      ],
+      [
+       "Fill in: the right crus of the diaphragm arises from the bodies of ____, the left crus from ____.",
+       "填空：右膈脚起自 ____ 椎体，左膈脚起自 ____ 椎体。",
+       "L1–L3; L1–L2.",
+       "第 1–3 腰椎；第 1–2 腰椎。"
+      ],
+      [
+       "Label figure 03: name the three openings of the diaphragm with their vertebral levels, from highest to lowest.",
+       "看图 03 标注：从高到低说出膈的三个裂孔及其椎体平面。",
+       "Caval opening, T8 vertebral level; oesophageal hiatus, T10 vertebral level; aortic hiatus, T12 vertebral level. Figure 03 shows the levels only; in the body the caval opening lies in the central tendon, the oesophageal hiatus lies in the muscle of the right crus, and the aortic hiatus lies behind the median arcuate ligament (chapter).",
+       "腔静脉孔，平第 8 胸椎；食管裂孔，平第 10 胸椎；主动脉裂孔，平第 12 胸椎。图 03 只表示平面；在人体上，腔静脉孔在中心腱内，食管裂孔位于右膈脚的肌质内，主动脉裂孔在正中弓状韧带后方（章节）。"
+      ],
+      [
+       "Fill in: rectus abdominis originates from the pubic symphysis and pubic crest and inserts onto the ____ and costal cartilages ____.",
+       "填空：腹直肌起自耻骨联合和耻骨嵴，止于 ____ 和第 ____ 肋软骨。",
+       "Xiphoid process; 5–7.",
+       "剑突；5–7。"
+      ],
+      [
+       "Label figure 04, panel B: what are the white lines across the right rectus abdominis, and at which levels do the chapter's sources place the three of them?",
+       "看图 04 的 B 图标注：横过右侧腹直肌的几条白色横线是什么？章节资料把这三条放在哪些平面？",
+       "Tendinous intersections: one at the level of the xiphoid process, one at the umbilicus and one midway between the two. Figure 04 draws them schematically: its lowest line is drawn above the umbilicus, not at it.",
+       "腱划：一条平剑突，一条平脐，一条在两者中间。图 04 为示意画法，最下一条画在脐平面以上，不在脐平面。"
+      ],
+      [
+       "Choose one: the right external oblique contracts alone. Which way does it turn the trunk? (a) to the right (b) to the left",
+       "单选：右侧腹外斜肌单独收缩，躯干向哪边旋转？（a）向右（b）向左",
+       "(b) To the left, the opposite side, working with the left internal oblique (figure 04, panel A). It also bends the trunk to the right, the same side.",
+       "（b）向左，即向对侧，与左侧腹内斜肌协同（图 04 的 A 图）。它同时使躯干向右、即向同侧侧屈。"
+      ],
+      [
+       "Fill in: the free lower edge of the external oblique aponeurosis, between the ____ and the ____, forms the inguinal ligament.",
+       "填空：腹外斜肌腱膜在 ____ 与 ____ 之间的游离下缘形成腹股沟韧带。",
+       "Anterior superior iliac spine; pubic tubercle.",
+       "髂前上棘；耻骨结节。"
+      ],
+      [
+       "Choose one: which of today's four muscles has L1 in the chapter's nerve line? (a) rectus abdominis (b) external abdominal oblique (c) transversus abdominis (d) diaphragm",
+       "单选：今天四块肌肉中，哪一块在章节的神经一栏里写有 L1？（a）腹直肌（b）腹外斜肌（c）腹横肌（d）膈",
+       "(c) Transversus abdominis: T7–T11, T12 and the iliohypogastric and ilioinguinal nerves (L1). The chapter notes that two sources also add the iliohypogastric nerve (L1) to the external oblique.",
+       "（c）腹横肌：T7–T11、T12，以及髂腹下神经和髂腹股沟神经（L1）。章节注明有两份资料在腹外斜肌的神经里也加上髂腹下神经（L1）。"
+      ],
+      [
+       "Label figure 05, section B: below the arcuate line, what lies directly behind rectus abdominis?",
+       "看图 05 的 B 断面标注：弓状线以下，紧贴腹直肌后面的是什么？",
+       "The transversalis fascia. Below the arcuate line all three aponeuroses pass in front of the muscle, so the sheath has no posterior layer there.",
+       "腹横筋膜。弓状线以下三层腱膜都走到腹直肌前面，所以这里没有鞘的后层。"
+      ],
+      [
+       "True or false: in quiet breathing, expiration is produced by contraction of the abdominal muscles.",
+       "判断：平静呼吸时，呼气靠腹肌收缩完成。",
+       "False. Quiet expiration is passive: the diaphragm relaxes back into its dome and the lungs and chest wall recoil. The abdominal muscles raise intra-abdominal pressure for forced expiration, coughing and straining.",
+       "错。平静呼气是被动的：膈放松、回到穹窿形，肺和胸壁弹性回缩。腹肌在用力呼气、咳嗽和屏气用力时升高腹内压。"
+      ],
+      [
+       "Label figure 06, panel B: name the roof, the floor, the front and sides, and the back of the core cylinder.",
+       "看图 06 的 B 图标注：说出核心圆筒的顶、底、前壁和侧壁、后壁。",
+       "Roof: diaphragm. Floor: pelvic floor. Front and sides: transversus abdominis and the other abdominal muscles. Back: the deep back muscles.",
+       "顶：膈。底：盆底。前壁和侧壁：腹横肌和其他腹肌。后壁：背部深层肌。"
+      ],
+      [
+       "Say it in English: the course sentence of transversus abdominis.",
+       "用英文说出腹横肌的走行句。",
+       "The transversus abdominis originates from the inner surfaces of costal cartilages 7–12, the thoracolumbar fascia and the iliac crest, passes horizontally forward around the abdomen as the deepest of the three flat abdominal muscles, and inserts onto the linea alba through a broad aponeurosis and onto the pubic crest through the conjoint tendon. It is innervated by the thoraco-abdominal nerves (T7–T11), the subcostal nerve (T12) and the iliohypogastric and ilioinguinal nerves (L1) and contributes to compression of the abdominal contents.",
+       "腹横肌起自第 7–12 肋软骨的内面、胸腰筋膜和髂嵴，作为三层扁肌中最深的一层水平向前环绕腹部，经宽阔的腱膜止于白线，并经联合腱止于耻骨嵴。它由胸腹神经（T7–T11）、肋下神经（T12）以及髂腹下神经和髂腹股沟神经（L1）支配，参与压迫腹腔内容物。"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Flashcards",
+     "zh": "记忆卡"
+    },
+    {
+     "t": "flashcards",
+     "extra": [
+      [
+       "Diaphragm: the three openings and their levels?",
+       "膈的三个裂孔及其平面？",
+       "Caval opening, T8 vertebral level (central tendon); oesophageal hiatus, T10 vertebral level (right crus); aortic hiatus, T12 vertebral level (behind the median arcuate ligament).",
+       "腔静脉孔平第 8 胸椎（中心腱）；食管裂孔平第 10 胸椎（右膈脚）；主动脉裂孔平第 12 胸椎（正中弓状韧带后方）。"
+      ],
+      [
+       "Nerve levels of today's four muscles?",
+       "今天四块肌肉的神经节段？",
+       "Diaphragm C3–C5 (phrenic). Rectus abdominis and external oblique T7–T12. Transversus abdominis T7–T12 plus L1.",
+       "膈 C3–C5（膈神经）。腹直肌和腹外斜肌 T7–T12。腹横肌 T7–T12 加 L1。"
+      ],
+      [
+       "Fibre direction: external oblique, transversus abdominis, rectus abdominis?",
+       "纤维方向：腹外斜肌、腹横肌、腹直肌？",
+       "External oblique inferomedially; transversus abdominis horizontally around the abdomen; rectus abdominis vertically beside the linea alba.",
+       "腹外斜肌向内下；腹横肌水平环绕腹部；腹直肌沿白线两侧垂直。"
+      ],
+      [
+       "Rectus sheath above and below the arcuate line?",
+       "弓状线上下的腹直肌鞘？",
+       "Above: anterior layer = external oblique aponeurosis + half of the internal oblique aponeurosis; posterior layer = the other half of the internal oblique aponeurosis + transversus abdominis aponeurosis. Below: all three aponeuroses pass in front; rectus abdominis rests on the transversalis fascia.",
+       "以上：前层 = 腹外斜肌腱膜 + 腹内斜肌腱膜的一半；后层 = 腹内斜肌腱膜的另一半 + 腹横肌腱膜。以下：三层腱膜都在前面，腹直肌后面直接贴腹横筋膜。"
+      ],
+      [
+       "Why is the right dome of the diaphragm higher?",
+       "为什么膈的右穹窿较高？",
+       "Because of the liver beneath it.",
+       "因为下方有肝。"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Pronunciation of today's key terms",
+     "zh": "今天关键术语的读音"
+    },
+    {
+     "t": "pron_table",
+     "terms": [
+      "Umbilicus",
+      "Linea alba",
+      "Pubic symphysis",
+      "Pyramidalis",
+      "Urinary bladder",
+      "Parietal peritoneum",
+      "Linea semilunaris",
+      "Internal abdominal oblique",
+      "Twelfth rib",
+      "Subcostal nerve",
+      "Kidney",
+      "Transversalis fascia",
+      "Scarpa's fascia",
+      "Retropubic space",
+      "Pleura",
+      "Diaphragm",
+      "Rectus abdominis",
+      "External abdominal oblique",
+      "Transversus abdominis",
+      "Central tendon",
+      "Phrenic nerve",
+      "Thoraco-abdominal nerves",
+      "Iliohypogastric nerve",
+      "Ilioinguinal nerve",
+      "Rectus sheath",
+      "Arcuate line",
+      "Inguinal ligament",
+      "Caval opening",
+      "Oesophageal hiatus",
+      "Aortic hiatus",
+      "Tendinous intersections",
+      "Conjoint tendon",
+      "Thoracolumbar fascia"
+     ],
+     "zh_map": {
+      "Umbilicus": "脐",
+      "Linea alba": "白线",
+      "Pubic symphysis": "耻骨联合",
+      "Pyramidalis": "锥状肌",
+      "Urinary bladder": "膀胱",
+      "Parietal peritoneum": "壁腹膜",
+      "Linea semilunaris": "半月线",
+      "Internal abdominal oblique": "腹内斜肌",
+      "Twelfth rib": "第 12 肋",
+      "Subcostal nerve": "肋下神经",
+      "Kidney": "肾",
+      "Transversalis fascia": "腹横筋膜",
+      "Scarpa's fascia": "Scarpa 筋膜",
+      "Retropubic space": "耻骨后间隙",
+      "Pleura": "胸膜",
+      "Diaphragm": "膈",
+      "Rectus abdominis": "腹直肌",
+      "External abdominal oblique": "腹外斜肌",
+      "Transversus abdominis": "腹横肌",
+      "Central tendon": "中心腱",
+      "Phrenic nerve": "膈神经",
+      "Thoraco-abdominal nerves": "胸腹神经",
+      "Iliohypogastric nerve": "髂腹下神经",
+      "Ilioinguinal nerve": "髂腹股沟神经",
+      "Rectus sheath": "腹直肌鞘",
+      "Arcuate line": "弓状线",
+      "Inguinal ligament": "腹股沟韧带",
+      "Caval opening": "腔静脉孔",
+      "Oesophageal hiatus": "食管裂孔",
+      "Aortic hiatus": "主动脉裂孔",
+      "Tendinous intersections": "腱划",
+      "Conjoint tendon": "联合腱",
+      "Thoracolumbar fascia": "胸腰筋膜"
+     }
+    },
+    {
+     "t": "sources",
+     "end": true,
+     "note": "Muscle facts are taken from this week's chapter (thorax-abdomen: Thorax, abdomen and pelvic floor); figures 03–06 are the chapter's own figures. Point locations follow GB/T 12346-2021 (all four points) and WHO 2008 (SP15; the other three were not checked against WHO 2008); layers and needling lines follow the 1988 correspondence textbook Zhenjiuxue (Acupuncture and Moxibustion) and the anatomy sources listed. 肌肉内容取自本周章节（thorax-abdomen：胸壁、腹壁与盆底），图 03 至 06 为章节原图。穴位定位依据 GB/T 12346-2021（四穴）与 WHO 2008（大横；其余三穴未与 WHO 2008 核对）；层次与刺灸依据 1988 年版函授教材《针灸学》和所列解剖资料。"
+    }
+   ],
+   "take": [
+    "Roof and walls: the diaphragm (phrenic, C3–C5) breathes in; rectus abdominis, external oblique and transversus abdominis (T7–T12, L1 for transversus) flex, turn and compress, and together with the diaphragm raise intra-abdominal pressure.",
+    "顶和壁：膈（膈神经，C3–C5）负责吸气；腹直肌、腹外斜肌和腹横肌（T7–T12，腹横肌另有 L1）负责前屈、旋转和压缩，并与膈一起升高腹内压。"
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf",
+   "GB/T 12346-2021 经穴名称与定位"
+  ],
+  [
+   "https://www.medbox.org/index.php/dl/627a4de115110145a1723f64",
+   "WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008)"
+  ],
+  [
+   "https://www.gmzyjx.com/books/zjs/zjs-zjs3.2.1-0.1.1.3.6/",
+   "《针灸学》（1988 年函授教材）气海"
+  ],
+  [
+   "https://www.gmzyjx.com/books/zjs/zjs-zjs3.2.1-0.1.1.3.3/",
+   "《针灸学》（1988 年函授教材）中极"
+  ],
+  [
+   "https://www.gmzyjx.com/books/zjs/zjs-zjs3.1.4-6-0.0.1.3.15/",
+   "《针灸学》（1988 年函授教材）大横"
+  ],
+  [
+   "https://www.gmzyjx.com/books/zjs/zjs-zjs3.1.9-12-0.0.3.3.25/",
+   "《针灸学》（1988 年函授教材）京门"
+  ],
+  [
+   "https://teachmeanatomy.info/abdomen/muscles/the-abdominal-wall/",
+   "TeachMeAnatomy: The abdominal wall"
+  ],
+  [
+   "https://radiopaedia.org/articles/anterior-abdominal-wall",
+   "Radiopaedia: Anterior abdominal wall"
+  ],
+  [
+   "https://kenhub.com/en/library/anatomy/anterior-abdominal-wall",
+   "Kenhub: Abdominal wall"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/rectus-sheath",
+   "Kenhub: Rectus sheath"
+  ],
+  [
+   "https://www.radiopaedia.org/articles/arcuate-line?lang=us",
+   "Radiopaedia: Arcuate line"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/pyramidalis-muscle",
+   "Kenhub: Pyramidalis muscle"
+  ],
+  [
+   "https://radiopaedia.org/articles/27059",
+   "Radiopaedia: Pyramidalis muscle"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/urinary-bladder",
+   "Kenhub: Urinary bladder"
+  ],
+  [
+   "https://www.humananatomy.host.dartmouth.edu/BHA/public_html/part_6/chapter_33.html",
+   "O'Rahilly, Basic Human Anatomy, ch. 33: The ureter, bladder and urethra"
+  ],
+  [
+   "https://www.radiopaedia.org/articles/retropubic-space?lang=us",
+   "Radiopaedia: Retropubic space"
+  ],
+  [
+   "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_5/chapter_25.html",
+   "O'Rahilly, Basic Human Anatomy, ch. 25: Abdominal walls"
+  ],
+  [
+   "https://www.statpearls.com/point-of-care/32106",
+   "StatPearls: Anatomy, anterolateral abdominal wall nerves"
+  ],
+  [
+   "https://radiopaedia.org/articles/38680",
+   "Radiopaedia: Semilunar line"
+  ],
+  [
+   "https://teachmeanatomy.info/abdomen/gi-tract/large-intestine/",
+   "TeachMeAnatomy: The large intestine"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/descending-colon",
+   "Kenhub: Descending colon"
+  ],
+  [
+   "https://radiopaedia.org/articles/twelfth-rib?lang=gb",
+   "Radiopaedia: Twelfth rib"
+  ],
+  [
+   "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_4/chapter_19.html",
+   "O'Rahilly, Basic Human Anatomy, ch. 19: The skeleton of the thorax"
+  ],
+  [
+   "https://kenhub.com/en/library/anatomy/floating-ribs",
+   "Kenhub: Floating ribs"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/internal-abdominal-oblique-muscle",
+   "Kenhub: Internal abdominal oblique muscle"
+  ],
+  [
+   "https://kenhub.com/en/library/anatomy/subcostal-nerve",
+   "Kenhub: Subcostal nerve"
+  ],
+  [
+   "https://radiopaedia.org/articles/kidney?lang=gb",
+   "Radiopaedia: Kidney"
+  ],
+  [
+   "https://teachmeanatomy.info/abdomen/viscera/kidney/",
+   "TeachMeAnatomy: The kidneys"
+  ],
+  [
+   "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_4/chapter_22.html",
+   "O'Rahilly, Basic Human Anatomy, ch. 22: The pleurae and lungs"
+  ],
+  [
+   "https://learning.medicine.wsu.edu/gross-anatomy/textbook/37-lungs",
+   "WSU Gross Anatomy: The pleura and lungs (table 37.1)"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/diaphragm",
+   "Diaphragm: Location, anatomy, innervation and function | Kenhub"
+  ],
+  [
+   "https://teachmeanatomy.info/thorax/muscles/diaphragm/",
+   "The Diaphragm - Actions - Innervation - TeachMeAnatomy"
+  ],
+  [
+   "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-thorax/diaphragm/19316",
+   "Diaphragm | Complete Anatomy"
+  ],
+  [
+   "https://radiopaedia.org/articles/diaphragm?lang=gb",
+   "Diaphragm | Radiopaedia"
+  ],
+  [
+   "https://teachmeanatomy.info/neck/nerves/phrenic/",
+   "The Phrenic Nerve - Anatomical Course - Functions - TeachMeAnatomy"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/rectus-abdominis-muscle",
+   "Rectus abdominis: Origin, insertion, innervation,function | Kenhub"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/anterior-abdominal-muscles",
+   "Anterior abdominal muscles: Anatomy and functions | Kenhub"
+  ],
+  [
+   "https://teachmeanatomy.info/abdomen/muscles/abdominal-wall/",
+   "The Anterolateral Abdominal Wall - Muscles - TeachMeAnatomy"
+  ],
+  [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+   "11.4 Axial Muscles of the Abdominal Wall, and Thorax - Anatomy and Physiology 2e | OpenStax"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/external-abdominal-oblique-muscle",
+   "External abdominal oblique: Anatomy, innervation,function | Kenhub"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/transversus-abdominis-muscle",
+   "Transversus abdominis: Origin, insertion and function | Kenhub"
+  ],
+  [
+   "https://www.physio-pedia.com/Transversus_Abdominis",
+   "Transversus Abdominis - Physiopedia"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/anatomy-of-breathing",
+   "Anatomy of breathing: Process and muscles of respiration | Kenhub"
+  ],
+  [
+   "https://www.physio-pedia.com/Abdominal_Muscles",
+   "Abdominal Muscles - Physiopedia"
+  ],
+  [
+   "https://www.physio-pedia.com/Core_Stability",
+   "Core Stability - Physiopedia"
+  ],
+  [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+   "22.3 The Process of Breathing - Anatomy and Physiology 2e | OpenStax"
+  ]
+ ]
+}

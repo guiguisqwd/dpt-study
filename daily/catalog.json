@@ -2,6 +2,80 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-07",
+   "day": null,
+   "week": 9,
+   "chapter": "thorax-abdomen",
+   "kind": "supplement",
+   "out": "2026-12-07-第9周-腹壁四穴与膈和腹壁三肌",
+   "title": {
+    "zh": "气海、中极、大横、京门 · 膈与三块腹壁肌",
+    "en": "CV6, CV3, SP15, GB25 · the diaphragm and three abdominal wall muscles"
+   },
+   "acupoints": [
+    [
+     "气海",
+     "Qìhǎi",
+     "CV6"
+    ],
+    [
+     "中极",
+     "Zhōngjí",
+     "CV3"
+    ],
+    [
+     "大横",
+     "Dàhéng",
+     "SP15"
+    ],
+    [
+     "京门",
+     "Jīngmén",
+     "GB25"
+    ]
+   ],
+   "muscles": [
+    [
+     "Diaphragm",
+     "膈"
+    ],
+    [
+     "Rectus abdominis",
+     "腹直肌"
+    ],
+    [
+     "External abdominal oblique",
+     "腹外斜肌"
+    ],
+    [
+     "Transversus abdominis",
+     "腹横肌"
+    ]
+   ],
+   "tags": {
+    "vertical": [
+     "解剖学/腹部/腹前外侧壁",
+     "解剖学/胸部/膈",
+     "解剖学/盆部/膀胱",
+     "中医针灸对照/经络/任脉",
+     "中医针灸对照/经络/足太阴脾经",
+     "中医针灸对照/经络/足少阳胆经"
+    ],
+    "horizontal": [
+     "中西医对照/穴位-层次",
+     "体表定位/骨度分寸",
+     "体表定位/骨性标志",
+     "针刺安全/危险结构",
+     "来源不一致",
+     "看图标注",
+     "记忆法"
+    ]
+   },
+   "figures": 6,
+   "path": "daily/2026-12-07/index.html",
+   "md": "daily/2026-12-07/2026-12-07-第9周-腹壁四穴与膈和腹壁三肌.md"
+  },
+  {
    "date": "2026-12-06",
    "day": null,
    "week": 9,

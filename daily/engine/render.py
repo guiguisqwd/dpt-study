@@ -235,8 +235,9 @@ class Renderer(WeeklyBlocks):
 
     def b_fig(self, b):
         n = b["n"]
-        return (f'<figure class="diagram"><div class="figure-scroll" tabindex="0" aria-label="{E(b["en"])} · {E(b["zh"])}">{{{{FIGURE:{n}}}}}</div><figcaption>{E(b["en"])}<br><span lang="zh-Hans">{E(b["zh"])}</span></figcaption></figure>',
-                f"![{b['zh']}]({ASSET_DIR}/{self.figs[n]})\n\n*{b['en']}*  \n*{b['zh']}*\n")
+        # the caption carries the figure number, so "figure 03" in the text and quiz can be found on the page
+        return (f'<figure class="diagram"><div class="figure-scroll" tabindex="0" aria-label="Figure {n}: {E(b["en"])} · 图 {n}：{E(b["zh"])}">{{{{FIGURE:{n}}}}}</div><figcaption><b>Figure {n}.</b> {E(b["en"])}<br><span lang="zh-Hans"><b>图 {n}</b>　{E(b["zh"])}</span></figcaption></figure>',
+                f"![图 {n}：{b['zh']}]({ASSET_DIR}/{self.figs[n]})\n\n*Figure {n}. {b['en']}*  \n*图 {n}　{b['zh']}*\n")
 
     def b_html(self, b):
         return b["html"], b.get("md", "")
@@ -248,7 +249,13 @@ class Renderer(WeeklyBlocks):
 
     def b_pitfall(self, b):
         label = b.get("label", "易混点")
-        return (f'<p class="mnemonic-original" lang="zh-Hans"><b>{label}：</b>{b["zh"]}</p>', f"**{label}：** {b['zh']}\n")
+        if not b.get("en"):
+            return (f'<p class="mnemonic-original" lang="zh-Hans"><b>{label}：</b>{b["zh"]}</p>', f"**{label}：** {b['zh']}\n")
+        # optional English first (G-01): an English sentence, then the Chinese note as its translation
+        label_en = b.get("label_en", "Watch out")
+        return (f'<div class="bilingual-pair pitfall-pair"><p lang="en"><b>{label_en}:</b> {b["en"]}</p>'
+                f'<p class="translation" lang="zh-Hans"><b>{label}：</b>{b["zh"]}</p></div>',
+                f"**{label_en}:** {strip(b['en'])}\n\n**{label}：** {b['zh']}\n")
 
     def b_song(self, b):
         label = b.get("label", "经穴歌（传统）")
@@ -312,7 +319,7 @@ class Renderer(WeeklyBlocks):
         h1, m1 = self._table([("Muscle", "肌肉"), ("Origin", "起点"), ("Insertion", "止点"), ("Nerve", "神经"), ("Action", "动作"), ("Acupoint", "穴位锚点")],
                              [[(m["en"], m["zh"]), tuple(m["o_short"]), tuple(m["i_short"]), tuple(m["n_short"]), tuple(m["a_short"]), (m["acu_en"], m["acu"])] for m in self.mus], cls="summary-table")
         h2, m2 = self._table([("Point", "穴位"), ("Location", "定位"), ("Layers", "层次"), ("Safety", "安全")],
-                             [[(a["pinyin"], a["name"]), (a["loc_short"], a["loc"]), ("", a["layers"]), ("", a["safety"])] for a in self.acu], cls="summary-table")
+                             [[(a["pinyin"], a["name"]), (a["loc_short"], a["loc"]), (a.get("layers_en", ""), a["layers"]), ("", a["safety"])] for a in self.acu], cls="summary-table")
         return h1 + h2, m1 + "\n" + m2
 
     def b_pron_table(self, b):
@@ -326,10 +333,17 @@ class Renderer(WeeklyBlocks):
 
     def deck(self, extra):
         deck = []
+        # each side is English first, then its Chinese translation (G-01): the Chinese back carries no fact the English lacks
         for a in self.acu:
-            deck.append({"f": [a["name"] + " " + a["pinyin"], "定位？层次？"], "say": a["name"], "lang": "zh-CN", "b": [a["loc_short"], f"{a['loc']}。层次：{a['layers']}"]})
+            loc_en = a.get("loc_en") or a["loc_short"]
+            if a.get("layers_en"):
+                f, b = ([f"{a['code']} {a['pinyin']}: location and layers?", f"{a['name']}：定位？层次？"],
+                        [f"{loc_en} Layers: {a['layers_en']}", f"{a['loc']}。层次：{a['layers']}"])
+            else:
+                f, b = [f"{a['code']} {a['pinyin']}: location?", f"{a['name']}：定位？"], [loc_en, a["loc"]]
+            deck.append({"f": f, "say": a["name"], "lang": "zh-CN", "b": b})
         for m in self.mus:
-            deck.append({"f": [m["en"], m["zh"]], "say": m["en"], "lang": "en-US", "b": [m["sentence"][0], f"神经：{m['n'][1]}；动作：{m['a'][1]}"]})
+            deck.append({"f": [m["en"], m["zh"]], "say": m["en"], "lang": "en-US", "b": [m["sentence"][0], m["sentence"][1]]})
         for e, z, x, y in extra:
             deck.append({"f": [e, z], "say": e.replace("____", "blank"), "lang": "en-US", "b": [x, y]})
         return deck
