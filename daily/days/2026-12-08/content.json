@@ -1,0 +1,1349 @@
+{
+ "schema": "dpt-daily-pack/2",
+ "date": "2026-12-08",
+ "kind": "supplement",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "chapter_name": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+ "slug_zh": "压力性尿失禁与胸廓和骨盆下口标志",
+ "title": {
+  "zh": "压力性尿失禁：从检查到治疗 · 胸廓与骨盆下口的骨性标志",
+  "en": "Stress urinary incontinence, from assessment to treatment · bony landmarks of the thoracic cage and pelvic outlet"
+ },
+ "description": "DPT 每日包 · 第 9 周周二（12-08）。新：压力性尿失禁从问诊到回归活动的六步流程；夯实：胸廓、肋间隙与骨盆下口的 26 个字母标注。",
+ "brand_sub": "第 9 周周二 · 12/08",
+ "today_line": "新：压力性尿失禁六步流程（问诊 → 回归）· 夯实：胸廓、肋间隙与骨盆下口 26 个字母标注 · 自测 5 + 14 题 + 拼写 21 词",
+ "study_plan": [
+  [
+   "新内容（40 分钟）",
+   "01 章：先看图 01 和六步流程，再读细讲、转诊信号表和治疗证据，最后答 5 道自测"
+  ],
+  [
+   "夯实（15 分钟）",
+   "02 章：在图 02、03、04 上说出 A 到 Z，再答 14 道自测"
+  ],
+  [
+   "拼写（10 分钟）",
+   "02 章：21 个名称（骨性标志、肋间血管神经和韧带）的英文拼写，最后对照答案表"
+  ]
+ ],
+ "footer": "DPT 每日包 · 第 9 周周二（12-08）· 本周章节：胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor（知识库 library/thorax-abdomen）· 01 章用实际打开核对过的来源（列在页末），另有两处取自本周章节并已注明；02 章的事实取自本周章节；学习材料，不代替临床判断。",
+ "tags": {
+  "vertical": [
+   "病理学/盆部/压力性尿失禁",
+   "检查评估/盆底/压力性尿失禁",
+   "检查评估/鉴别诊断与红旗征",
+   "康复干预/盆底/盆底肌训练与宣教",
+   "循证方法学/系统综述与随机对照试验",
+   "中医针灸对照/针刺与干针证据",
+   "解剖学/胸部/胸廓/骨性标志",
+   "解剖学/盆部/骨盆下口标志"
+  ],
+  "horizontal": [
+   "结构→病理→干预链",
+   "特殊检查",
+   "学术争议",
+   "来源不一致",
+   "看图标注",
+   "记忆法",
+   "体表定位/骨性标志",
+   "针刺安全/危险结构"
+  ]
+ },
+ "figures": {
+  "01": "咳嗽时尿道如何保持关闭",
+  "02": "胸廓骨性标志-看图标注",
+  "03": "肋间隙纵切面-看图标注",
+  "04": "骨盆下口标志-看图标注"
+ },
+ "pronunciation": {
+  "Anal triangle": [
+   "/ˈeɪnəl ˈtraɪˌæŋɡəl/",
+   "AY-nul TRY-ang-gul",
+   "https://www.merriam-webster.com/medical/anal"
+  ],
+  "Angle of rib": [
+   "/ˈæŋɡəl əv ˈrɪb/",
+   "ANG-gul uv RIB",
+   "https://www.merriam-webster.com/dictionary/angle"
+  ],
+  "Biofeedback": [
+   "/ˌbaɪoʊˈfidˌbæk/",
+   "by-oh-FEED-bak",
+   "https://www.merriam-webster.com/medical/biofeedback"
+  ],
+  "Bladder diary": [
+   "/ˈblædɚ ˈdaɪəri/",
+   "BLAD-er DY-uh-ree",
+   "https://www.merriam-webster.com/medical/bladder"
+  ],
+  "Body of sternum": [
+   "/ˈbɑdi əv ˈstɝnəm/",
+   "BOD-ee uv STUR-num",
+   "https://www.merriam-webster.com/medical/sternum"
+  ],
+  "Colposuspension": [
+   "/ˌkɑlpoʊsəˈspɛnʃən/",
+   "kol-poh-suh-SPEN-shun",
+   "https://www.merriam-webster.com/medical/colpopexy"
+  ],
+  "Cough stress test": [
+   "/ˈkɔf ˈstrɛs ˈtɛst/",
+   "KAWF STRESS TEST",
+   "https://www.merriam-webster.com/medical/cough"
+  ],
+  "Detrusor": [
+   "/dɪˈtruzɚ/",
+   "dih-TROO-zer",
+   "https://www.merriam-webster.com/medical/detrusor"
+  ],
+  "Duloxetine": [
+   "/duˈlɑksəˌtin/",
+   "doo-LOK-suh-teen",
+   "https://www.merriam-webster.com/medical/duloxetine"
+  ],
+  "Electroacupuncture": [
+   "/ɪˌlɛktroʊˈækjəˌpʌŋktʃɚ/",
+   "ih-lek-troh-AK-yuh-punk-cher",
+   "https://www.merriam-webster.com/medical/electroacupuncture"
+  ],
+  "Endopelvic fascia": [
+   "/ˌɛndoʊˈpɛlvɪk ˈfæʃ(i)ə/",
+   "en-doh-PEL-vik FASH-ee-uh",
+   "https://www.merriam-webster.com/medical/fascia"
+  ],
+  "Floating ribs": [
+   "/ˈfloʊtɪŋ ˈrɪbz/",
+   "FLOH-ting RIBZ",
+   "https://www.merriam-webster.com/dictionary/floating%20rib"
+  ],
+  "Greater sciatic foramen": [
+   "/ˈɡreɪtɚ saɪˈætɪk fəˈreɪmən/",
+   "GRAY-ter sy-AT-ik fuh-RAY-mun",
+   "https://www.merriam-webster.com/medical/sciatic"
+  ],
+  "Intercostal artery": [
+   "/ˌɪntɚˈkɑstəl ˈɑrtəri/",
+   "in-ter-KOS-tul AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/intercostal"
+  ],
+  "Intercostal nerve": [
+   "/ˌɪntɚˈkɑstəl ˈnɝv/",
+   "in-ter-KOS-tul NURV",
+   "https://www.merriam-webster.com/medical/intercostal"
+  ],
+  "Intercostal vein": [
+   "/ˌɪntɚˈkɑstəl ˈveɪn/",
+   "in-ter-KOS-tul VAYN",
+   "https://www.merriam-webster.com/medical/intercostal"
+  ],
+  "Intra-abdominal pressure": [
+   "/ˌɪntrəæbˈdɑmənəl ˈprɛʃɚ/",
+   "in-truh-ab-DOM-uh-nul PRESH-er",
+   "https://www.merriam-webster.com/medical/intra-abdominal"
+  ],
+  "Intrinsic sphincter deficiency": [
+   "/ɪnˈtrɪnzɪk ˈsfɪŋktɚ dɪˈfɪʃənsi/",
+   "in-TRIN-zik SFINK-ter dih-FISH-un-see",
+   "https://www.merriam-webster.com/medical/sphincter"
+  ],
+  "Lesser sciatic foramen": [
+   "/ˈlɛsɚ saɪˈætɪk fəˈreɪmən/",
+   "LES-er sy-AT-ik fuh-RAY-mun",
+   "https://www.merriam-webster.com/medical/sciatic"
+  ],
+  "Midurethral sling": [
+   "/ˌmɪdjʊˈriθrəl ˈslɪŋ/",
+   "mid-yoo-REE-thrul SLING",
+   "https://www.merriam-webster.com/medical/urethra"
+  ],
+  "Mixed urinary incontinence": [
+   "/ˈmɪkst ˈjʊrəˌnɛri ɪnˈkɑntənəns/",
+   "MIKST YOOR-uh-nair-ee in-KON-tuh-nuns",
+   "https://www.merriam-webster.com/medical/incontinence"
+  ],
+  "Modified Oxford Scale": [
+   "/ˈmɑdəˌfaɪd ˈɑksfɚd ˈskeɪl/",
+   "MOD-uh-fyd OKS-ferd SKAYL",
+   "https://www.merriam-webster.com/dictionary/Oxford"
+  ],
+  "Obturator internus": [
+   "/ˈɑbtəˌreɪtɚ ɪnˈtɝnəs/",
+   "OB-tuh-ray-ter in-TUR-nus",
+   "https://www.merriam-webster.com/medical/obturator%20internus"
+  ],
+  "Pad test": [
+   "/ˈpæd ˈtɛst/",
+   "PAD TEST",
+   "https://www.merriam-webster.com/dictionary/pad"
+  ],
+  "Parietal pleura": [
+   "/pəˈraɪətəl ˈplʊrə/",
+   "puh-RY-uh-tul PLOOR-uh",
+   "https://www.merriam-webster.com/medical/pleura"
+  ],
+  "Pelvic floor": [
+   "/ˈpɛlvɪk ˈflɔr/",
+   "PEL-vik FLOR",
+   "https://www.merriam-webster.com/medical/pelvic"
+  ],
+  "Pelvic floor muscle training": [
+   "/ˈpɛlvɪk ˈflɔr ˈmʌsəl ˈtreɪnɪŋ/",
+   "PEL-vik FLOR MUSS-ul TRAY-ning",
+   "https://www.merriam-webster.com/medical/pelvic"
+  ],
+  "Pelvic organ prolapse": [
+   "/ˈpɛlvɪk ˈɔrɡən proʊˈlæps/",
+   "PEL-vik OR-gun proh-LAPS",
+   "https://www.merriam-webster.com/medical/prolapse"
+  ],
+  "Pelvic outlet": [
+   "/ˈpɛlvɪk ˈaʊtˌlɛt/",
+   "PEL-vik OWT-let",
+   "https://www.merriam-webster.com/medical/pelvic"
+  ],
+  "Perineum": [
+   "/ˌpɛrəˈniəm/",
+   "pair-uh-NEE-um",
+   "https://www.merriam-webster.com/medical/perineum"
+  ],
+  "Post-void residual": [
+   "/ˌpoʊstˈvɔɪd rɪˈzɪdʒuəl/",
+   "pohst-VOYD rih-ZIJ-oo-ul",
+   "https://www.merriam-webster.com/medical/residual"
+  ],
+  "Pubic arch": [
+   "/ˈpjubɪk ˈɑrtʃ/",
+   "PYOO-bik ARCH",
+   "https://www.merriam-webster.com/medical/pubic"
+  ],
+  "Sacrospinous ligament": [
+   "/ˌseɪkroʊˈspaɪnəs ˈlɪɡəmənt/",
+   "say-kroh-SPY-nus LIG-uh-ment",
+   "https://www.merriam-webster.com/medical/sacrospinous%20ligament"
+  ],
+  "Sacrotuberous ligament": [
+   "/ˌseɪkroʊˈtubərəs ˈlɪɡəmənt/",
+   "say-kroh-TOO-ber-us LIG-uh-ment",
+   "https://www.merriam-webster.com/medical/sacrotuberous%20ligament"
+  ],
+  "Sternal angle": [
+   "/ˈstɝnəl ˈæŋɡəl/",
+   "STUR-nul ANG-gul",
+   "https://www.merriam-webster.com/medical/sternal"
+  ],
+  "Stress urinary incontinence": [
+   "/ˈstrɛs ˈjʊrəˌnɛri ɪnˈkɑntənəns/",
+   "STRESS YOOR-uh-nair-ee in-KON-tuh-nuns",
+   "https://www.merriam-webster.com/medical/incontinence"
+  ],
+  "Tendinous arch of pelvic fascia": [
+   "/ˈtɛndənəs ˈɑrtʃ əv ˈpɛlvɪk ˈfæʃ(i)ə/",
+   "TEN-duh-nus ARCH uv PEL-vik FASH-ee-uh",
+   "https://www.merriam-webster.com/medical/tendinous"
+  ],
+  "Thoracic cage": [
+   "/θəˈræsɪk ˈkeɪdʒ/",
+   "thuh-RAS-ik KAYJ",
+   "https://www.merriam-webster.com/medical/thoracic"
+  ],
+  "Urethra": [
+   "/jʊˈriθrə/",
+   "yoo-REE-thruh",
+   "https://www.merriam-webster.com/medical/urethra"
+  ],
+  "Urethral hypermobility": [
+   "/jʊˈriθrəl ˌhaɪpɚmoʊˈbɪləti/",
+   "yoo-REE-thrul hy-per-moh-BIL-ih-tee",
+   "https://www.merriam-webster.com/medical/hypermobility"
+  ],
+  "Urgency urinary incontinence": [
+   "/ˈɝdʒənsi ˈjʊrəˌnɛri ɪnˈkɑntənəns/",
+   "UR-jun-see YOOR-uh-nair-ee in-KON-tuh-nuns",
+   "https://www.merriam-webster.com/medical/urgency"
+  ],
+  "Urogenital hiatus": [
+   "/ˌjʊroʊˈdʒɛnətəl haɪˈeɪtəs/",
+   "yoor-oh-JEN-uh-tul hy-AY-tus",
+   "https://www.merriam-webster.com/medical/urogenital"
+  ],
+  "Urogenital triangle": [
+   "/ˌjʊroʊˈdʒɛnətəl ˈtraɪˌæŋɡəl/",
+   "yoor-oh-JEN-uh-tul TRY-ang-gul",
+   "https://www.merriam-webster.com/medical/urogenital"
+  ]
+ },
+ "sources": [
+  [
+   "https://thepogp.co.uk/_userfiles/pages/files/haylen.pdf",
+   "Haylen BT et al. 2010. An IUGA/ICS joint report on the terminology for female pelvic floor dysfunction. Int Urogynecol J 21(1):5–26 (reprint hosted by POGP)"
+  ],
+  [
+   "https://pubmed.ncbi.nlm.nih.gov/8203431/",
+   "DeLancey JO 1994. Structural support of the urethra as it relates to stress urinary incontinence: the hammock hypothesis. Am J Obstet Gynecol 170(6):1713–20 (abstract)"
+  ],
+  [
+   "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations",
+   "NICE NG123. Urinary incontinence and pelvic organ prolapse in women: management (2019), recommendations"
+  ],
+  [
+   "https://www.nice.org.uk/guidance/ng123/resources/urinary-incontinence-and-pelvic-organ-prolapse-in-womenmanagement-pdf-66141657205189",
+   "NICE NG123, full guideline PDF (recommendations 1.3.21 and 1.5.2)"
+  ],
+  [
+   "https://www.nice.org.uk/guidance/ng210/chapter/Recommendations",
+   "NICE NG210. Pelvic floor dysfunction: prevention and non-surgical management (2021), recommendations"
+  ],
+  [
+   "https://www.nice.org.uk/guidance/ng210/resources/pelvic-floor-dysfunction-prevention-and-nonsurgical-management-pdf-66143768482501",
+   "NICE NG210, full guideline PDF (recommendation numbers)"
+  ],
+  [
+   "https://nice.org.uk/guidance/cg97/resources/lower-urinary-tract-symptoms-in-men-management-975754394053",
+   "NICE CG97. Lower urinary tract symptoms in men: management (2010, updated 2015), PDF"
+  ],
+  [
+   "https://www.auanet.org/documents/Guidelines/PDF/SUI/SUI%20Unabridged%20FINAL.pdf",
+   "Kobashi KC et al. Surgical treatment of female stress urinary incontinence: AUA/SUFU guideline (2017, amended 2023)"
+  ],
+  [
+   "https://iciq.net/iciq-ui-sf",
+   "ICIQ-UI Short Form, module page (items, score range)"
+  ],
+  [
+   "https://iciq.net/wp-content/uploads/2019/08/Sample-ICIQ-UI-Short-Form.pdf",
+   "ICIQ-UI Short Form, sample questionnaire (recall period, scoring)"
+  ],
+  [
+   "https://academic.oup.com/ptj/article-abstract/85/3/269/2805029",
+   "Bø K, Sherburn M 2005. Evaluation of female pelvic-floor muscle function and strength. Phys Ther 85(3):269–82 (abstract)"
+  ],
+  [
+   "https://www.sciencedirect.com/science/article/abs/pii/S003194060561108X",
+   "Laycock J, Jerwood D 2001. Pelvic floor muscle assessment: the PERFECT scheme. Physiotherapy 87(12):631–42 (abstract)"
+  ],
+  [
+   "https://www.physio-pedia.com/Incontinence",
+   "Physiopedia (wiki). Urinary incontinence: Modified Oxford Scale, PERFECT, palpation"
+  ],
+  [
+   "https://www.physio-pedia.com/An_Overview_of_Physiotherapy_Assessment_and_Treatment_of_the_Pelvic_Floor",
+   "Physiopedia (wiki). An overview of physiotherapy assessment and treatment of the pelvic floor"
+  ],
+  [
+   "https://www.physio-pedia.com/Pelvic_Floor_Muscle_Function_and_Strength",
+   "Physiopedia (wiki). Pelvic floor muscle function and strength: PERFECT, squeeze and lift"
+  ],
+  [
+   "https://www.ics.org/Workshops/HandoutFiles/001042.pdf",
+   "Frawley H et al. 2021. An ICS report on the terminology for pelvic floor muscle assessment. Neurourol Urodyn 40(5):1217–60 (ICS handout)"
+  ],
+  [
+   "https://link.springer.com/10.1007/s00192-016-3123-4",
+   "Bø K et al. 2017. An IUGA/ICS joint report on the terminology for the conservative and nonpharmacological management of female pelvic floor dysfunction. Int Urogynecol J 28:191–213 (abstract and footnotes)"
+  ],
+  [
+   "https://openaccess.marmara.edu.tr/entities/publication/7493b751-384c-4264-ad18-5b31ed794f25/full",
+   "Guralnick ML et al. 2018. ICS educational module: cough stress test in the evaluation of female urinary incontinence: introducing the ICS-Uniform Cough Stress Test. Neurourol Urodyn 37(5):1849–55 (abstract)"
+  ],
+  [
+   "https://www.ics.org/Wasabi/Documents/DocumentsDownload.aspx?DocumentID=3457",
+   "Krhut J et al. 2014. Pad weight testing in the evaluation of urinary incontinence. Neurourol Urodyn 33:507–10 (ICS teaching module)"
+  ],
+  [
+   "https://pubmed.ncbi.nlm.nih.gov/9670874/",
+   "Miller JM, Ashton-Miller JA, DeLancey JOL 1998. A pelvic muscle precontraction can reduce cough-related urine loss in selected women with mild SUI. J Am Geriatr Soc 46(7):870–4 (abstract)"
+  ],
+  [
+   "https://www.cochrane.org/CD005654/INCONT_pelvic-floor-muscle-training-women-urinary-incontinence",
+   "Dumoulin C, Cacciari LP, Hay-Smith EJC 2018. Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women. Cochrane CD005654 (abstract and summary)"
+  ],
+  [
+   "https://www.cochrane.org/evidence/CD009252_exercise-pelvic-floor-muscles-more-effective-treating-unintentional-passing-urine-incontinence-women",
+   "Fernandes ACNL et al. 2025. Feedback or biofeedback to augment pelvic floor muscle training for urinary incontinence in women. Cochrane CD009252.pub2 (abstract and summary)"
+  ],
+  [
+   "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012390.pub2",
+   "Stewart F, Berghmans B, Bø K, Glazener CMA 2017. Electrical stimulation with non-implanted devices for stress urinary incontinence in women. Cochrane CD012390 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5815072",
+   "Liu Z et al. 2017. Effect of electroacupuncture on urinary leakage among women with stress urinary incontinence: a randomized clinical trial. JAMA 317(24):2493–501"
+  ],
+  [
+   "https://ctv.veeva.com/study/neuromuscular-re-eduaction-exercise-and-electric-dry-needling-vs-neuromuscular-re-education-and-ex",
+   "NCT03238716. Neuromuscular re-eduaction [sic], exercise and electric dry needling vs. neuromuscular re-education and exercise for stress urinary incontinence (registry record, Veeva mirror)"
+  ],
+  [
+   "https://trial.medpath.com/clinical-trial/3717f03be6203780/nct03238716-neuromuscular-re-education-exercise-dry-needling-urinary-incontinence",
+   "NCT03238716, registry record (MedPath mirror: dates, outcome, no results posted)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2877497",
+   "Subak LL et al. 2009. Weight loss to treat urinary incontinence in overweight and obese women. N Engl J Med 360(5):481–90"
+  ],
+  [
+   "https://www.cochrane.org/evidence/CD001843_conservative-management-men-urinary-incontinence-after-prostate-surgery",
+   "Anderson CA et al. 2015. Conservative management for postprostatectomy urinary incontinence. Cochrane CD001843 (summary)"
+  ],
+  [
+   "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001843.pub5/pdf/CDSR/CD001843/CD001843_abstract.pdf",
+   "Anderson CA et al. 2015, Cochrane CD001843, abstract PDF"
+  ],
+  [
+   "https://link.springer.com/article/10.1007/s00192-004-1125-0",
+   "Bø K 2004. Pelvic floor muscle training is effective in treatment of female stress urinary incontinence, but how does it work? Int Urogynecol J 15(2):76–84 (abstract)"
+  ],
+  [
+   "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD009508/pdf/CDSR/CD009508/CD009508_abstract.pdf",
+   "Hay-Smith EJC et al. 2011. Comparisons of approaches to pelvic floor muscle training for urinary incontinence in women. Cochrane CD009508 (abstract; superseded by the 2024 update)"
+  ],
+  [
+   "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD009508.pub2/pdf/CDSR/CD009508/CD009508_abstract.pdf",
+   "Hay-Smith EJC et al. 2024. Comparisons of approaches to pelvic floor muscle training for urinary incontinence in women. Cochrane CD009508.pub2 (abstract)"
+  ],
+  [
+   "https://nih.brage.unit.no/nih-xmlui/handle/11250/171026?show=full",
+   "Bø K, Hilde G 2013. Does it work in the long term? A systematic review on pelvic floor muscle training for female stress urinary incontinence. Neurourol Urodyn 32(3):215–23 (repository abstract)"
+  ],
+  [
+   "https://www.ics.org/Abstracts/Publish/106/000147.pdf",
+   "Bø K, Hilde G. Long term effect of pelvic floor muscle training for female stress and mixed urinary incontinence: a systematic review (ICS conference abstract)"
+  ],
+  [
+   "https://eprints.gla.ac.uk/106923",
+   "Dumoulin C et al. 2015. 2014 consensus statement on improving pelvic floor muscle training adherence: ICS 2011 State-of-the-Science Seminar (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175265",
+   "Ghaderi F, Oskouei AE 2014. Physiotherapy for women with stress urinary incontinence: a review article. J Phys Ther Sci 26(9):1493–9"
+  ],
+  [
+   "https://www.racgp.org.au/getattachment/0254e2cc-c6ac-46b3-9b7e-867986b60ef4/Pelvic-floor-muscle-training-urinary-incontinence.aspx",
+   "RACGP Handbook of Non-Drug Interventions (HANDI) 2014. Pelvic floor muscle training: urinary incontinence"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103460",
+   "Sheng Y, Carpenter JS, Ashton-Miller JA, Miller JM 2022. Mechanisms of pelvic floor muscle training for managing urinary incontinence in women: a scoping review. BMC Womens Health"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6887794",
+   "García-Sánchez E et al. 2019. What pelvic floor muscle training load is optimal in minimizing urine loss in women with stress urinary incontinence? A systematic review and meta-analysis. Int J Environ Res Public Health 16(22):4358"
+  ]
+ ],
+ "render": [
+  "figure-numbers",
+  "bilingual-cards"
+ ],
+ "chapters": [
+  {
+   "num": 1,
+   "id": "new-sui-pathway",
+   "content": "N-2",
+   "items": [
+    "Stress urinary incontinence 压力性尿失禁：检测到治疗"
+   ],
+   "forms": [
+    "F-2",
+    "F-1"
+   ],
+   "title": [
+    "New: stress urinary incontinence, from assessment to treatment",
+    "新内容：压力性尿失禁，从检查到治疗"
+   ],
+   "toc": [
+    "Stress incontinence pathway",
+    "压力性尿失禁流程"
+   ],
+   "goals": [
+    [
+     "Define stress, urgency and mixed urinary incontinence, and use the hammock hypothesis to explain why the urethra stays closed in a cough.",
+     "说出压力性、急迫性和混合性尿失禁的定义，并用“吊床假说”解释咳嗽时尿道为什么能保持关闭。"
+    ],
+    [
+     "Walk through the six steps from history to return, including the tests the guidelines ask for and the ones they advise against.",
+     "走一遍从问诊到回归的六步，包括指南要求做和不建议做的检查。"
+    ],
+    [
+     "Name the findings that call for referral, and say what the evidence shows for supervised pelvic floor muscle training, biofeedback, electrical stimulation, electroacupuncture, dry needling and weight loss, and what NICE offers when surgery is considered.",
+     "说出需要转诊的表现，并说出证据对有指导的盆底肌训练、生物反馈、电刺激、电针、干针和减重的结论，以及考虑手术时 NICE 提供的选择。"
+    ]
+   ],
+   "terms": [
+    [
+     "Stress urinary incontinence",
+     "压力性尿失禁"
+    ],
+    [
+     "Urgency urinary incontinence",
+     "急迫性尿失禁"
+    ],
+    [
+     "Mixed urinary incontinence",
+     "混合性尿失禁"
+    ],
+    [
+     "Pelvic floor muscle training",
+     "盆底肌训练"
+    ],
+    [
+     "Bladder diary",
+     "排尿日记"
+    ],
+    [
+     "Cough stress test",
+     "咳嗽压力试验"
+    ],
+    [
+     "Pad test",
+     "尿垫试验"
+    ],
+    [
+     "Modified Oxford Scale",
+     "改良牛津分级"
+    ],
+    [
+     "Urethral hypermobility",
+     "尿道过度活动"
+    ],
+    [
+     "Intrinsic sphincter deficiency",
+     "尿道固有括约肌功能缺陷"
+    ],
+    [
+     "Post-void residual",
+     "残余尿量"
+    ],
+    [
+     "Biofeedback",
+     "生物反馈"
+    ],
+    [
+     "Electroacupuncture",
+     "电针"
+    ],
+    [
+     "Midurethral sling",
+     "尿道中段吊带"
+    ],
+    [
+     "Endopelvic fascia",
+     "盆内筋膜"
+    ],
+    [
+     "Levator ani",
+     "肛提肌"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "Stress urinary incontinence (SUI) is the complaint of involuntary loss of urine on effort or physical exertion, such as sporting activities, or on sneezing or coughing (Haylen 2010). The same terminology report keeps the complaint apart from two other things: the sign, which is leakage seen from the urethra at the same moment as the effort, sneeze or cough, and urodynamic stress incontinence, which is leakage during filling cystometry with a rise in abdominal pressure and no detrusor contraction (Haylen 2010). This week's chapter puts SUI on the underactive side of pelvic floor dysfunction, a pelvic floor that cannot contract enough when it is needed, and names pelvic floor muscle training as the first-line treatment (this week's chapter).",
+     "zh": "压力性尿失禁（SUI）是指在用力或体力活动（如运动）、打喷嚏或咳嗽时不自主漏尿的主诉（Haylen 2010）。这份术语报告把主诉和另外两件事分开：体征，即在用力、打喷嚏或咳嗽的同一时刻看到尿液从尿道漏出；尿动力学压力性尿失禁，即充盈期膀胱测压时，腹压升高、逼尿肌没有收缩而出现的漏尿（Haylen 2010）。本周章节把 SUI 归在盆底功能障碍“收缩不足”的一侧，即需要时盆底收缩不够，并把盆底肌训练列为一线治疗（本周章节）。"
+    },
+    {
+     "t": "p",
+     "en": "Two other types sit beside it. Urgency urinary incontinence is leakage associated with urgency, a sudden, compelling desire to pass urine that is difficult to defer; mixed urinary incontinence is leakage associated with urgency and also with effort, exertion, sneezing or coughing (Haylen 2010). The type changes the first treatment, so NICE asks for it to be recorded at the first assessment, with treatment in mixed incontinence aimed at the predominant symptom (NICE NG123 1.3.1). For stress or mixed incontinence the first-line treatment is supervised pelvic floor muscle training for at least 3 months; for urgency or mixed incontinence it is bladder training for at least 6 weeks (NICE NG123 1.4.4, 1.4.11).",
+     "zh": "与它并列的还有两型。急迫性尿失禁是伴随尿急的漏尿，尿急指突然、强烈、难以推迟的排尿欲望；混合性尿失禁既伴随尿急，也在用力、体力活动、打喷嚏或咳嗽时出现（Haylen 2010）。类型不同，首选治疗就不同，所以 NICE 要求首次评估就记下类型；混合性尿失禁按最主要的症状确定治疗方向（NICE NG123 1.3.1）。压力性或混合性尿失禁的一线治疗是至少 3 个月有指导的盆底肌训练；急迫性或混合性尿失禁是至少 6 周的膀胱训练（NICE NG123 1.4.4、1.4.11）。"
+    },
+    {
+     "t": "fig",
+     "n": "01",
+     "en": "How the urethra stays closed in a cough, drawn after DeLancey's hammock hypothesis (DeLancey 1994, abstract only). A: side view of the female pelvis, front to the left; it also labels the bladder, pubic symphysis, rectum and anal canal, perineal body, sacrum and coccyx for orientation; the dashed red line marks the section shown in B and C. B: with firm support, the rise in pressure pushes the urethra down onto a stiff layer, the front wall of the vagina with the endopelvic fascia, which is held at its sides by the tendinous arch of the pelvic fascia and levator ani, and the urethra is squeezed shut; obturator internus is labelled on the side wall of the pelvis. C: when that support is stretched, the same push moves the urethra down with less firm backing; on this model it is compressed less well and can leak, although urethral mobility alone does not always mean leakage (AUA/SUFU 2023). Panel C is our reading of the model. Sizes and layers are simplified and the uterus is not drawn.",
+     "zh": "咳嗽时尿道如何保持关闭，依据 DeLancey 的“吊床假说”绘制（DeLancey 1994，只读到摘要）。A：女性盆腔侧面观，前方在左；图中还标出膀胱、耻骨联合、直肠和肛管、会阴体、骶骨和尾骨，便于定位；红色虚线是 B、C 所示切面的位置。B：支撑牢固时，升高的压力把尿道向下推到一层坚实的支撑上，即阴道前壁连同盆内筋膜，两侧由盆筋膜腱弓和肛提肌拉住，尿道被压扁、关闭；盆侧壁上标出了闭孔内肌。C：支撑被拉松时，同样的压力把尿道推低，后方的支撑不那么坚实；按这一模型，尿道压得不紧，可能漏尿，但尿道活动度大不一定就漏尿（AUA/SUFU 2023）。C 图是我们对该模型的理解。大小和层次均已简化，子宫未画出。"
+    },
+    {
+     "t": "p",
+     "en": "DeLancey built the hammock hypothesis from the dissection of 19 embalmed and 42 fresh cadavers and 13 sets of serial pelvic sections. The urethra lies on a supportive layer made of the endopelvic fascia and the anterior vaginal wall; the layer is stable because it is attached at the sides to the tendinous arch of the pelvic fascia (arcus tendineus fasciae pelvis) and to levator ani; and pressure from above compresses the urethra against this layer and closes its lumen (DeLancey 1994, abstract only). He concluded that the rise in urethral closure pressure during a cough probably comes from this compression, rather than from the urethra being truly 'intra-abdominal' (DeLancey 1994). On our reading, this anatomy underlies the chapter's point that pressure from above must be met from below, with the pelvic floor contracting as pressure rises in a cough or a lift (this week's chapter; the chapter does not discuss DeLancey's model).",
+     "zh": "DeLancey 解剖了 19 具防腐尸体和 42 具新鲜尸体，并观察了 13 套盆腔连续切片，提出吊床假说：尿道躺在由盆内筋膜和阴道前壁构成的支撑层上；这层之所以稳定，是因为它两侧连到盆筋膜腱弓和肛提肌；来自上方的压力把尿道压向这层支撑，使管腔闭合（DeLancey 1994，只读到摘要）。他的结论是，咳嗽时尿道闭合压的升高，很可能来自这种压迫，而不是因为尿道真的位于“腹腔内”（DeLancey 1994）。按我们的理解，这一解剖正对应本周章节的要点：上方来的压力要由下方接住，咳嗽或提重物使腹内压升高时盆底要收缩（本周章节；章节本身没有讨论 DeLancey 模型）。"
+    },
+    {
+     "t": "p",
+     "en": "Two contributors are often contrasted (our summary; the AUA/SUFU guideline uses both terms and gives a definition for intrinsic sphincter deficiency). In urethral hypermobility the urethra and bladder neck move down under strain (figure 01 C draws this as a stretched support layer, our reading); in DeLancey's hammock model the supporting layer is stable only while its connections to the tendinous arch of the pelvic fascia and levator ani are intact (DeLancey 1994). In intrinsic sphincter deficiency the closing mechanism of the urethra itself is weak; the AUA/SUFU guideline says it is often defined as a leak point pressure below 60 cm H2O or a maximal urethral closure pressure below 20 cm H2O, often with little urethral mobility (AUA/SUFU 2023). The two are not cleanly separable: the same guideline notes that SUI may exist without urethral hypermobility and the reverse, and the IUGA/ICS report says there is no consensus on what counts as excessive bladder neck mobility (AUA/SUFU 2023; Haylen 2010). NICE's first-line treatment does not ask for either mechanism to be measured first (our reading of NICE NG123 1.4.4).",
+     "zh": "常把两种机制对照来看（这是我们的归纳；AUA/SUFU 指南两个术语都用，并给出了尿道固有括约肌功能缺陷的定义）。尿道过度活动时，用力时尿道和膀胱颈向下移位（图 01 C 把它画成被拉松的支撑层，这是我们的理解）；按 DeLancey 的吊床模型，支撑层只有在与盆筋膜腱弓和肛提肌的连接完好时才稳定（DeLancey 1994）。尿道固有括约肌功能缺陷是尿道自身的闭合机制薄弱；AUA/SUFU 指南说它常被定义为漏尿点压低于 60 cmH2O，或最大尿道闭合压低于 20 cmH2O，且往往尿道活动度很小（AUA/SUFU 2023）。两者分不太清：同一指南指出，SUI 可以没有尿道过度活动，尿道过度活动也可以没有 SUI；IUGA/ICS 报告也说，膀胱颈活动多大算“过度”尚无共识（AUA/SUFU 2023；Haylen 2010）。NICE 的一线治疗并不要求先测定是哪种机制（这是我们对 NICE NG123 1.4.4 的理解）。"
+    },
+    {
+     "t": "h3",
+     "en": "The pathway in six steps",
+     "zh": "六步流程"
+    },
+    {
+     "t": "flow",
+     "steps": [
+      {
+       "title": [
+        "History: what the patient tells you",
+        "主诉与问诊"
+       ],
+       "text": [
+        "Ask when the leaks happen. Leaking with a cough, sneeze, lift or jump is stress incontinence; leaking with a sudden urge that is hard to put off is urgency incontinence; both together is mixed (Haylen 2010). Record the type at this first visit and, in mixed incontinence, aim treatment at the predominant symptom (NICE NG123 1.3.1). Ask for a bladder diary of at least 3 days covering working and leisure days, and use a validated symptom and quality-of-life questionnaire, such as the ICIQ-UI Short Form, when treatment is evaluated (NICE NG123 1.3.12, 1.3.13; ICIQ).",
+        "先问什么时候漏。咳嗽、打喷嚏、提重物或跳跃时漏，是压力性；突然尿急、难以忍住时漏，是急迫性；两者都有，是混合性（Haylen 2010）。首诊就记下类型；混合性按最主要的症状确定治疗方向（NICE NG123 1.3.1）。请病人记至少 3 天的排尿日记，涵盖工作日和休息日；评估疗效时用经过验证的症状与生活质量问卷，例如 ICIQ-UI 简表（NICE NG123 1.3.12、1.3.13；ICIQ）。"
+       ]
+      },
+      {
+       "title": [
+        "Observation and palpation",
+        "观察与触诊"
+       ],
+       "text": [
+        "With consent, look at the perineum at rest and during a contraction: note whether it sits low or high at rest, and whether it moves inward and up (perineal elevation) when she contracts (Frawley 2021; Bø 2017, abstract and footnotes only). Observation alone is not enough (Physiopedia, a wiki). NICE asks for a digital examination to confirm that the pelvic floor contracts before supervised training starts, and for her ability to relax it to be checked as well (NICE NG123 1.3.4; NICE NG210 1.3.16). Depending on her symptoms and preferences, NICE suggests considering asking her to bear down, to check for a visible vaginal or rectal prolapse (NICE NG210 1.5.5).",
+        "征得同意后，观察静息和收缩时的会阴：静息时位置偏低还是偏高，收缩时是否向内上移动（会阴上抬）（Frawley 2021；Bø 2017，只读到摘要和脚注）。单靠观察不够（Physiopedia，维基类页面）。NICE 要求在有指导的训练开始前，用指诊确认盆底能收缩，同时检查她能否放松（NICE NG123 1.3.4；NICE NG210 1.3.16）。NICE 建议视症状和她的意愿，考虑让她向下用力，检查有无可见的阴道或直肠脱垂（NICE NG210 1.5.5）。"
+       ]
+      },
+      {
+       "title": [
+        "ROM, strength grading and special tests",
+        "关节活动度、肌力分级与特殊检查"
+       ],
+       "text": [
+        "Range of motion: none of the guidelines we opened (NICE NG123, NICE NG210, AUA/SUFU 2023) lists joint range-of-motion testing for stress incontinence; the movements they examine are urethral mobility and prolapse on bearing down (our reading). Grade the squeeze and lift on the Modified Oxford Scale, from 0 (no contraction) to 5 (strong squeeze with lift) (Physiopedia, a wiki), and record PERFECT: power, endurance, repetitions, fast contractions, every contraction timed (Laycock 2001, abstract only). Show the leak with a cough stress test on a comfortably full bladder (Haylen 2010); if she does not leak lying down, the test may be repeated standing (AUA/SUFU 2023). Test every woman's urine with a dipstick, and scan for residual urine if she has voiding symptoms or recurrent infections (NICE NG123 1.3.5, 1.3.10, 1.3.11). NICE advises against routine pad tests, the Q-tip, Bonney, Marshall and Fluid-Bridge tests, and routine cystoscopy or imaging (NICE NG123 1.3.14, 1.3.17 to 1.3.19).",
+        "关节活动度：我们打开的指南（NICE NG123、NICE NG210、AUA/SUFU 2023）都没有把关节活动度检查列入压力性尿失禁的评估，它们检查的“活动”是尿道活动度和向下用力时的脱垂（这是我们的理解）。用改良牛津分级给“收紧和上提”评分，从 0（无收缩）到 5（强力收紧并上提）（Physiopedia，维基类页面）；并按 PERFECT 记录：力量、耐力、重复次数、快速收缩次数、每次收缩都计时（Laycock 2001，只读到摘要）。在膀胱适度充盈时做咳嗽压力试验（Haylen 2010）；平卧不漏时，可以站立重做（AUA/SUFU 2023）。所有女性都做尿试纸检查；有排尿困难症状或反复感染时，用膀胱扫描测残余尿（NICE NG123 1.3.5、1.3.10、1.3.11）。NICE 不建议常规做尿垫试验，不用 Q-tip、Bonney、Marshall 和 Fluid-Bridge 试验，也不常规做膀胱镜或影像检查（NICE NG123 1.3.14、1.3.17 至 1.3.19）。"
+       ]
+      },
+      {
+       "title": [
+        "Differential diagnosis and referral",
+        "鉴别诊断与转诊信号"
+       ],
+       "text": [
+        "Look for what is not simple stress incontinence: blood in the urine, recurrent or persistent unexplained urinary infection, persisting pain in the bladder or urethra, a bladder still palpable after voiding, faecal incontinence, signs of neurological disease, a pelvic mass, a suspected fistula, or previous continence surgery, pelvic cancer surgery or pelvic radiotherapy (NICE NG123 1.3.20, 1.3.21). Men with stress incontinence are referred for specialist assessment (NICE CG97 1.3.7). The table below gives each finding.",
+        "寻找不是单纯压力性尿失禁的线索：血尿、反复或持续而原因不明的尿路感染、膀胱或尿道持续疼痛、排尿后仍可摸到膀胱、合并大便失禁、神经系统疾病征象、盆腔包块、怀疑尿瘘，或既往有尿失禁手术、盆腔癌症手术或盆腔放疗史（NICE NG123 1.3.20、1.3.21）。男性压力性尿失禁转专科评估（NICE CG97 1.3.7）。逐项见下表。"
+       ]
+      },
+      {
+       "title": [
+        "Treatment",
+        "治疗"
+       ],
+       "text": [
+        "Discuss and agree a management plan with her (NICE NG210), and start supervised pelvic floor muscle training for at least 3 months, the first-line treatment for stress and mixed incontinence (NICE NG123 1.4.4; NICE NG210 1.6.14), and teach the Knack, a contraction made just before and during a cough (Miller 1998, abstract only). Advise weight loss if her BMI is over 30 (NICE NG210 1.6.5), without waiting for it before other treatment (NICE NG210). If she cannot contract effectively, consider adding biofeedback, electrical stimulation or vaginal cones; NICE does not use biofeedback or electrical stimulation routinely with training (NICE NG210 1.6.19; NICE NG123 1.4.6, 1.4.9, 1.4.10). The recommendations we read contain no manual therapy. Electroacupuncture has been tested in a large trial of 504 women (Liu 2017); for dry needling we found no published randomised trial, only a registered trial that was terminated without results (NCT03238716). If conservative treatment fails, surgery is a shared decision (NICE NG123 1.5.1, 1.5.2).",
+        "和她讨论并商定管理计划（NICE NG210），并开始至少 3 个月有指导的盆底肌训练，这是压力性和混合性尿失禁的一线治疗（NICE NG123 1.4.4；NICE NG210 1.6.14）；教会“诀窍”（the Knack），即在咳嗽前一刻和咳嗽时收缩盆底（Miller 1998，只读到摘要）。BMI 超过 30 时建议减重（NICE NG210 1.6.5），但不等减重再开始其他治疗（NICE NG210）。如果她无法有效收缩，可考虑加用生物反馈、电刺激或阴道锥；NICE 不把生物反馈或电刺激作为训练的常规部分（NICE NG210 1.6.19；NICE NG123 1.4.6、1.4.9、1.4.10）。我们读到的推荐里没有手法治疗。电针做过一项 504 名女性的大型试验（Liu 2017）；干针我们没有找到已发表的随机试验，只有一项已终止、未公布结果的注册试验（NCT03238716）。保守治疗无效时，手术由医患共同决定（NICE NG123 1.5.1、1.5.2）。"
+       ]
+      },
+      {
+       "title": [
+        "Progression and return",
+        "进阶与回归"
+       ],
+       "text": [
+        "Progress from lying to sitting to standing, lengthen the holds, add repetitions and quick contractions, and practise the contraction in the tasks that make her leak, such as coughing, lifting and jumping (RACGP HANDI 2014; Ghaderi 2014; Sheng 2022). Review at least once during the programme and once at the end, judge the result with a validated questionnaire, and if training helps, advise her to keep it going after supervision ends (NICE NG210 1.6.18, 1.6.20; NICE NG123 1.3.12). If at least 3 months of training has failed and she wants to think about an operation, discuss the surgical options (NICE NG123 1.4.4, 1.5.2).",
+        "体位从卧位进到坐位再到站立，延长保持时间，增加重复次数和快速收缩，并在会让她漏尿的动作中练习收缩，例如咳嗽、提重物和跳跃（RACGP HANDI 2014；Ghaderi 2014；Sheng 2022）。训练期间至少复查 1 次、结束时再复查 1 次，用经过验证的问卷判断效果；训练有效，就建议她在指导结束后继续练（NICE NG210 1.6.18、1.6.20；NICE NG123 1.3.12）。至少 3 个月的训练无效、她又想考虑手术时，讨论手术选择（NICE NG123 1.4.4、1.5.2）。"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Steps 1 to 3 in more detail",
+     "zh": "第 1–3 步细讲"
+    },
+    {
+     "t": "p",
+     "en": "The history also covers what makes it worse and what else is going on. The AUA/SUFU guideline, written for women considering surgery, lists among the details to collect: the type of leakage, how long it has lasted, how often it happens and how much it bothers her, what she expects from treatment, pad use, other urinary and pelvic symptoms such as urgency, a bulge or pain, previous treatment including pelvic floor exercises, past medical history such as diabetes or pelvic radiation, and menopausal status (AUA/SUFU 2023). NICE asks clinicians to look for predisposing and precipitating factors and for other diagnoses that may require referral for further investigation and treatment (NICE NG123 1.3.3), and to review the medicines of women who take several (NICE NG210 1.5.4). The ICIQ-UI Short Form has 4 items and asks about the past four weeks: its score of 0 to 21 is the sum of how often she leaks, how much, and how much it interferes with everyday life, and a fourth, unscored item asks when the leaks happen, for example on coughing or sneezing or before reaching the toilet (ICIQ).",
+     "zh": "问诊还要问清什么情况会加重、同时还有什么问题。为考虑手术的女性编写的 AUA/SUFU 指南，列出的要收集的内容包括：漏尿类型、持续多久、发生频率和困扰程度、对治疗的期望、护垫使用情况、其他泌尿和盆腔症状（如尿急、膨出感或疼痛）、既往治疗（包括盆底肌练习）、既往病史（如糖尿病或盆腔放疗）以及是否绝经（AUA/SUFU 2023）。NICE 要求找出易感因素和诱发因素，以及可能需要转诊做进一步检查和治疗的其他诊断（NICE NG123 1.3.3）；同时服用多种药物的女性要做用药核查（NICE NG210 1.5.4）。ICIQ-UI 简表有 4 个条目，问的是过去四周：0 到 21 的总分由漏尿频率、漏尿量和对日常生活的影响三项相加；第四项不计分，问什么时候漏，例如咳嗽、打喷嚏时，或来不及走到厕所时（ICIQ）。"
+    },
+    {
+     "t": "p",
+     "en": "Palpation is how the contraction is taught and checked. Vaginal palpation is the standard way to assess whether a woman can contract the pelvic floor; the assessment serves to teach and give feedback, and to record change during treatment (Bø 2005, abstract only). In men the muscles are palpated per rectum (Physiopedia, a wiki). The examiner feels for both a squeeze and a lift (Physiopedia). Speed matters too: slow recruitment can go with leakage on coughing and sneezing, when a quick contraction is needed (Bø 2017, abstract and footnotes only). Palpation has limits. It is less reliable and less responsive than manometers and dynamometers (Bø 2017), and the ICS terminology report says palpation and observation give subjective results, many with only fair agreement between observers (Frawley 2021).",
+     "zh": "触诊是教会和检查收缩的方法。阴道触诊是判断女性能否收缩盆底的标准方法；评估用来教学和给反馈，并记录治疗中的变化（Bø 2005，只读到摘要）。男性经直肠触诊（Physiopedia，维基类页面）。检查者要同时感到“收紧”和“上提”（Physiopedia）。速度也重要：咳嗽、打喷嚏需要快速收缩，募集太慢就可能漏尿（Bø 2017，只读到摘要和脚注）。触诊有局限：它的可靠性和对变化的敏感性都不如压力计和测力计（Bø 2017）；ICS 术语报告也说，触诊和观察的结果是主观的，很多项目在不同检查者之间只有一般的一致性（Frawley 2021）。"
+    },
+    {
+     "t": "p",
+     "en": "The grades are worded differently from page to page. One version reads: 0 no contraction, 1 flicker, 2 weak squeeze with no lift, 3 fair squeeze with a definite lift, 4 good squeeze with lift, 5 strong squeeze with a lift (Physiopedia, a wiki: Urinary Incontinence page); another gives 2 as 'weak' and 3 to 5 as moderate, good and strong contractions with a lift (Physiopedia, overview page). In PERFECT, the original abstract defines P as power, or pressure measured with a perineometer (Laycock 2001), while clinical wiki pages grade power on the Modified Oxford Scale, hold endurance for up to 10 seconds and count up to 10 fast contractions of 1 second (Physiopedia). The abstract reports a high correlation between two examiners' power scores (r = 0.947) (Laycock 2001, abstract only). A correlation shows that the scores rise and fall together, not that the examiners gave the same grade (our reading).",
+     "zh": "各页面对分级的措辞不一样。一种写法是：0 无收缩，1 颤动，2 弱收紧、无上提，3 尚可的收紧、明确上提，4 良好收紧并上提，5 强力收紧并上提（Physiopedia 维基“尿失禁”页面）；另一种把 2 写成“弱”，3 到 5 写成中等、良好、强力的收缩并上提（Physiopedia 概述页面）。PERFECT 中的 P，原文摘要定义为力量，或用会阴压力计测得的压力（Laycock 2001）；临床维基页面则用改良牛津分级评力量，耐力最多保持 10 秒，快速收缩每次 1 秒、最多数 10 次（Physiopedia）。摘要报告两位检查者的力量评分高度相关（r = 0.947）（Laycock 2001，只读到摘要）。相关只说明两人的评分同升同降，不等于两人给出相同的分级（这是我们的理解）。"
+    },
+    {
+     "t": "p",
+     "en": "The ICS has standardised the cough stress test: she lies supine or in lithotomy with 200 to 400 mL in the bladder, coughs forcefully 1 to 4 times, and the examiner watches the urethral meatus; leakage at the same moment as the cough is a positive test (Guralnick 2018, abstract only). For women being evaluated for surgery, the AUA/SUFU guideline calls a positive stress test, or leakage seen at the urethral meatus as abdominal pressure rises, the sine qua non for a definitive diagnosis (AUA/SUFU 2023). The 1-hour pad test of the ICS uses 500 mL of fluid and set activities such as walking, stairs, coughing and running on the spot, and a weight gain over 1 g is positive (Krhut 2014). It measures how much she leaks but cannot separate the types, and NICE advises against using it routinely (Krhut 2014; NICE NG123 1.3.14). NICE says not to do multichannel filling and voiding cystometry before a first operation when a detailed history and a leak seen on examination have diagnosed stress or stress-predominant mixed incontinence (NICE NG123 1.3.15). In the VALUE trial, in uncomplicated stress incontinence (pure stress or stress-predominant mixed) before surgery, 630 patients had an office evaluation with or without urodynamics and outcomes did not differ, although another trial found better outcomes with urodynamics added (AUA/SUFU 2023).",
+     "zh": "ICS 对咳嗽压力试验做了统一规定：病人仰卧或取膀胱截石位，膀胱内有 200 至 400 mL，用力咳嗽 1 至 4 次，检查者盯着尿道外口；与咳嗽同时出现漏尿即为阳性（Guralnick 2018，只读到摘要）。对考虑手术的女性，AUA/SUFU 指南说，压力试验阳性，或腹压升高时看到尿液从尿道外口漏出，是确诊的必要条件（AUA/SUFU 2023）。ICS 的 1 小时尿垫试验先饮 500 mL 液体，再做走路、上下楼梯、咳嗽、原地跑等规定动作，尿垫增重超过 1 g 为阳性（Krhut 2014）。它能量出漏多少，但分不出类型，NICE 也不建议常规使用（Krhut 2014；NICE NG123 1.3.14）。如果详细病史加上检查时看到的漏尿已确诊压力性或以压力性为主的混合性尿失禁，NICE 要求首次手术前不做多通道充盈期和排尿期膀胱测压（NICE NG123 1.3.15）。在针对拟手术的无并发症压力性尿失禁（单纯压力性或以压力性为主的混合性）的 VALUE 试验中，630 名病人分别接受门诊评估或门诊评估加尿动力学检查，结果没有差别；但另一项试验发现加做尿动力学的结果更好（AUA/SUFU 2023）。"
+    },
+    {
+     "t": "h3",
+     "en": "Step 4: when it is not simple stress incontinence",
+     "zh": "第 4 步：不是单纯压力性尿失禁的时候"
+    },
+    {
+     "t": "p",
+     "en": "Each row below comes from the guideline named in its last column. The 'think of' column is our reading, and NICE frames most rows as reasons to consider referral, not as diagnoses.",
+     "zh": "下表每一行出自最后一栏所列的指南。“想到”一栏是我们的理解；NICE 把大多数行写成“考虑转诊”的理由，而不是诊断。"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Finding<span class=\"translation\" lang=\"zh-Hans\">表现</span></th><th>Think of<span class=\"translation\" lang=\"zh-Hans\">想到</span></th><th>What the source says to do<span class=\"translation\" lang=\"zh-Hans\">来源怎么说</span></th><th>Source<span class=\"translation\" lang=\"zh-Hans\">来源</span></th></tr></thead><tbody><tr><th><span lang=\"en\">Blood in the urine, or urinary infections that recur or persist without explanation</span><span class=\"translation\" lang=\"zh-Hans\">血尿，或反复、持续而原因不明的尿路感染</span></th><td><span lang=\"en\">Urinary tract cancer</span><span class=\"translation\" lang=\"zh-Hans\">泌尿系肿瘤</span></td><td><span lang=\"en\">Follow the referral recommendations for urinary tract cancer in the NICE guideline on suspected cancer (NG12; not opened for this pack)</span><span class=\"translation\" lang=\"zh-Hans\">按 NICE 疑似癌症指南中泌尿系肿瘤转诊的建议处理（NG12，本包未打开核对）</span></td><td><span lang=\"en\">NICE NG123 1.3.21</span></td></tr><tr><th><span lang=\"en\">Symptoms of urinary infection with a dipstick positive for leucocytes and nitrites</span><span class=\"translation\" lang=\"zh-Hans\">有尿路感染症状，试纸白细胞和亚硝酸盐均阳性</span></th><td><span lang=\"en\">Urinary tract infection</span><span class=\"translation\" lang=\"zh-Hans\">尿路感染</span></td><td><span lang=\"en\">Send a midstream urine for culture and treat while waiting for the result</span><span class=\"translation\" lang=\"zh-Hans\">送中段尿培养，结果出来前先用抗生素</span></td><td><span lang=\"en\">NICE NG123 1.3.6</span></td></tr><tr><th><span lang=\"en\">Bladder still palpable after voiding, or symptoms of voiding difficulty</span><span class=\"translation\" lang=\"zh-Hans\">排尿后仍可摸到膀胱，或有排尿困难症状</span></th><td><span lang=\"en\">Voiding dysfunction or retention</span><span class=\"translation\" lang=\"zh-Hans\">排尿功能障碍或尿潴留</span></td><td><span lang=\"en\">Measure residual urine, by bladder scan in preference to a catheter; consider referral</span><span class=\"translation\" lang=\"zh-Hans\">测残余尿，首选膀胱扫描而非导尿；考虑转诊</span></td><td><span lang=\"en\">NICE NG123 1.3.10, 1.3.11, 1.3.20</span></td></tr><tr><th><span lang=\"en\">Persisting pain in the bladder or urethra</span><span class=\"translation\" lang=\"zh-Hans\">膀胱或尿道持续疼痛</span></th><td><span lang=\"en\">A cause other than stress incontinence</span><span class=\"translation\" lang=\"zh-Hans\">压力性尿失禁以外的病因</span></td><td><span lang=\"en\">Consider referral to a specialist service</span><span class=\"translation\" lang=\"zh-Hans\">考虑转专科</span></td><td><span lang=\"en\">NICE NG123 1.3.20</span></td></tr><tr><th><span lang=\"en\">Faecal incontinence as well</span><span class=\"translation\" lang=\"zh-Hans\">同时有大便失禁</span></th><td><span lang=\"en\">A wider pelvic floor or anal sphincter problem</span><span class=\"translation\" lang=\"zh-Hans\">更广泛的盆底或肛门括约肌问题</span></td><td><span lang=\"en\">Consider referral to a specialist service</span><span class=\"translation\" lang=\"zh-Hans\">考虑转专科</span></td><td><span lang=\"en\">NICE NG123 1.3.20</span></td></tr><tr><th><span lang=\"en\">Signs of neurological disease</span><span class=\"translation\" lang=\"zh-Hans\">神经系统疾病征象</span></th><td><span lang=\"en\">Neurogenic bladder</span><span class=\"translation\" lang=\"zh-Hans\">神经源性膀胱</span></td><td><span lang=\"en\">Consider referral; exclude neurological disease</span><span class=\"translation\" lang=\"zh-Hans\">考虑转诊；排除神经系统疾病</span></td><td><span lang=\"en\">NICE NG123 1.3.20; NICE NG210 1.5.2</span></td></tr><tr><th><span lang=\"en\">A pelvic mass</span><span class=\"translation\" lang=\"zh-Hans\">盆腔包块</span></th><td><span lang=\"en\">A benign or malignant mass</span><span class=\"translation\" lang=\"zh-Hans\">良性或恶性包块</span></td><td><span lang=\"en\">Benign masses: consider referral to a specialist service; cancer is one of the causes to exclude, and NICE points to its suspected cancer guideline for further information (NG12; not opened for this pack)</span><span class=\"translation\" lang=\"zh-Hans\">良性包块：考虑转专科；癌症是需要排除的其他原因之一，NICE 请读者参阅其疑似癌症指南了解更多（NG12，本包未打开核对）</span></td><td><span lang=\"en\">NICE NG123 1.3.20; NICE NG210 1.5.2</span></td></tr><tr><th><span lang=\"en\">Suspected urogenital fistula</span><span class=\"translation\" lang=\"zh-Hans\">怀疑泌尿生殖道瘘</span></th><td><span lang=\"en\">Urine leaking by a route other than the urethra</span><span class=\"translation\" lang=\"zh-Hans\">尿液不经尿道漏出</span></td><td><span lang=\"en\">Consider referral to a specialist service</span><span class=\"translation\" lang=\"zh-Hans\">考虑转专科</span></td><td><span lang=\"en\">NICE NG123 1.3.20</span></td></tr><tr><th><span lang=\"en\">Previous continence surgery, pelvic cancer surgery or pelvic radiotherapy</span><span class=\"translation\" lang=\"zh-Hans\">既往尿失禁手术、盆腔癌症手术或盆腔放疗</span></th><td><span lang=\"en\">Changed anatomy and a harder problem</span><span class=\"translation\" lang=\"zh-Hans\">解剖已改变，问题更复杂</span></td><td><span lang=\"en\">Consider referral to a specialist service</span><span class=\"translation\" lang=\"zh-Hans\">考虑转专科</span></td><td><span lang=\"en\">NICE NG123 1.3.20</span></td></tr><tr><th><span lang=\"en\">A bulge seen when she bears down</span><span class=\"translation\" lang=\"zh-Hans\">向下用力时看到膨出</span></th><td><span lang=\"en\">Pelvic organ prolapse</span><span class=\"translation\" lang=\"zh-Hans\">盆腔器官脱垂</span></td><td><span lang=\"en\">Depending on her symptoms and preferences, consider asking her to bear down to check for prolapse; if the prolapse is symptomatic and extends no more than 1 cm beyond the hymen on straining, consider supervised training for at least 4 months</span><span class=\"translation\" lang=\"zh-Hans\">可视症状和她的意愿，考虑让她向下用力检查有无脱垂；脱垂有症状、且用力时不超过处女膜外 1 cm 时，考虑至少 4 个月有指导的训练</span></td><td><span lang=\"en\">NICE NG210 1.5.5, 1.6.13</span></td></tr><tr><th><span lang=\"en\">Stress incontinence in a man, for example after prostatectomy</span><span class=\"translation\" lang=\"zh-Hans\">男性压力性尿失禁，例如前列腺切除术后</span></th><td><span lang=\"en\">Postprostatectomy incontinence</span><span class=\"translation\" lang=\"zh-Hans\">前列腺切除术后尿失禁</span></td><td><span lang=\"en\">After prostatectomy: offer supervised pelvic floor muscle training, continued for at least 3 months before other options. Any man with stress incontinence: refer for specialist assessment</span><span class=\"translation\" lang=\"zh-Hans\">前列腺切除术后：给予有指导的盆底肌训练，至少坚持 3 个月再考虑其他方法；所有男性压力性尿失禁：转专科评估</span></td><td><span lang=\"en\">NICE CG97 1.3.6, 1.3.7</span></td></tr><tr><th><span lang=\"en\">Several medicines, diabetes, or limited mobility or cognition</span><span class=\"translation\" lang=\"zh-Hans\">服用多种药物、糖尿病，或活动、认知受限</span></th><td><span lang=\"en\">Leakage made worse by another condition</span><span class=\"translation\" lang=\"zh-Hans\">其他情况加重漏尿</span></td><td><span lang=\"en\">Review the medicines; exclude these causes</span><span class=\"translation\" lang=\"zh-Hans\">核查用药；排除这些原因</span></td><td><span lang=\"en\">NICE NG210 1.5.2, 1.5.4</span></td></tr></tbody></table></div>",
+     "md": "| Finding 表现 | Think of 想到 | What the source says to do 来源怎么说 | Source 来源 |\n| --- | --- | --- | --- |\n| Blood in the urine, or urinary infections that recur or persist without explanation 血尿，或反复、持续而原因不明的尿路感染 | Urinary tract cancer 泌尿系肿瘤 | Follow the referral recommendations for urinary tract cancer in the NICE guideline on suspected cancer (NG12; not opened for this pack) 按 NICE 疑似癌症指南中泌尿系肿瘤转诊的建议处理（NG12，本包未打开核对） | NICE NG123 1.3.21 |\n| Symptoms of urinary infection with a dipstick positive for leucocytes and nitrites 有尿路感染症状，试纸白细胞和亚硝酸盐均阳性 | Urinary tract infection 尿路感染 | Send a midstream urine for culture and treat while waiting for the result 送中段尿培养，结果出来前先用抗生素 | NICE NG123 1.3.6 |\n| Bladder still palpable after voiding, or symptoms of voiding difficulty 排尿后仍可摸到膀胱，或有排尿困难症状 | Voiding dysfunction or retention 排尿功能障碍或尿潴留 | Measure residual urine, by bladder scan in preference to a catheter; consider referral 测残余尿，首选膀胱扫描而非导尿；考虑转诊 | NICE NG123 1.3.10, 1.3.11, 1.3.20 |\n| Persisting pain in the bladder or urethra 膀胱或尿道持续疼痛 | A cause other than stress incontinence 压力性尿失禁以外的病因 | Consider referral to a specialist service 考虑转专科 | NICE NG123 1.3.20 |\n| Faecal incontinence as well 同时有大便失禁 | A wider pelvic floor or anal sphincter problem 更广泛的盆底或肛门括约肌问题 | Consider referral to a specialist service 考虑转专科 | NICE NG123 1.3.20 |\n| Signs of neurological disease 神经系统疾病征象 | Neurogenic bladder 神经源性膀胱 | Consider referral; exclude neurological disease 考虑转诊；排除神经系统疾病 | NICE NG123 1.3.20; NICE NG210 1.5.2 |\n| A pelvic mass 盆腔包块 | A benign or malignant mass 良性或恶性包块 | Benign masses: consider referral to a specialist service; cancer is one of the causes to exclude, and NICE points to its suspected cancer guideline for further information (NG12; not opened for this pack) 良性包块：考虑转专科；癌症是需要排除的其他原因之一，NICE 请读者参阅其疑似癌症指南了解更多（NG12，本包未打开核对） | NICE NG123 1.3.20; NICE NG210 1.5.2 |\n| Suspected urogenital fistula 怀疑泌尿生殖道瘘 | Urine leaking by a route other than the urethra 尿液不经尿道漏出 | Consider referral to a specialist service 考虑转专科 | NICE NG123 1.3.20 |\n| Previous continence surgery, pelvic cancer surgery or pelvic radiotherapy 既往尿失禁手术、盆腔癌症手术或盆腔放疗 | Changed anatomy and a harder problem 解剖已改变，问题更复杂 | Consider referral to a specialist service 考虑转专科 | NICE NG123 1.3.20 |\n| A bulge seen when she bears down 向下用力时看到膨出 | Pelvic organ prolapse 盆腔器官脱垂 | Depending on her symptoms and preferences, consider asking her to bear down to check for prolapse; if the prolapse is symptomatic and extends no more than 1 cm beyond the hymen on straining, consider supervised training for at least 4 months 可视症状和她的意愿，考虑让她向下用力检查有无脱垂；脱垂有症状、且用力时不超过处女膜外 1 cm 时，考虑至少 4 个月有指导的训练 | NICE NG210 1.5.5, 1.6.13 |\n| Stress incontinence in a man, for example after prostatectomy 男性压力性尿失禁，例如前列腺切除术后 | Postprostatectomy incontinence 前列腺切除术后尿失禁 | After prostatectomy: offer supervised pelvic floor muscle training, continued for at least 3 months before other options. Any man with stress incontinence: refer for specialist assessment 前列腺切除术后：给予有指导的盆底肌训练，至少坚持 3 个月再考虑其他方法；所有男性压力性尿失禁：转专科评估 | NICE CG97 1.3.6, 1.3.7 |\n| Several medicines, diabetes, or limited mobility or cognition 服用多种药物、糖尿病，或活动、认知受限 | Leakage made worse by another condition 其他情况加重漏尿 | Review the medicines; exclude these causes 核查用药；排除这些原因 | NICE NG210 1.5.2, 1.5.4 |"
+    },
+    {
+     "t": "h3",
+     "en": "Step 5: treatment in more detail",
+     "zh": "第 5 步：治疗细讲"
+    },
+    {
+     "t": "p",
+     "en": "Explanation and lifestyle. NICE asks for a management plan discussed and agreed with the woman (NICE NG210). It advises weight loss when the BMI is over 30 (NICE NG123 1.4.3; NICE NG210 1.6.5), but says not to wait for weight loss before starting other treatment (NICE NG210). In a trial in overweight and obese women, a 6-month programme of diet, exercise and behaviour change gave a mean weight loss of 8.0%, against 1.6% in the control group; weekly incontinence episodes fell by 47% against 28%, stress episodes by 57.6% against 32.7%, and urge episodes did not differ significantly (Subak 2009). Advice on fluid intake is considered when intake is high or low (NICE NG123 1.4.2). Lifestyle changes may take weeks or months to show a benefit, so NICE asks for regular encouragement (NICE NG210).",
+     "zh": "解释与生活方式。NICE 要求和病人讨论并商定管理计划（NICE NG210）。BMI 超过 30 时建议减重（NICE NG123 1.4.3；NICE NG210 1.6.5），但不等减重再开始其他治疗（NICE NG210）。在一项针对超重和肥胖女性的试验中，6 个月的饮食、运动和行为干预使体重平均下降 8.0%，对照组为 1.6%；每周漏尿次数下降 47%，对照组为 28%；压力性漏尿次数下降 57.6%，对照组为 32.7%；急迫性漏尿次数的差别没有统计学意义（Subak 2009）。饮水过多或过少时，可考虑调整饮水量（NICE NG123 1.4.2）。生活方式的改变可能要几周到几个月才见效，所以 NICE 要求经常鼓励（NICE NG210）。"
+    },
+    {
+     "t": "p",
+     "en": "Supervised pelvic floor muscle training. NICE recommends a trial of at least 3 months as the first-line treatment for stress or mixed incontinence, supervised by a physiotherapist or another professional with the right expertise, in group or individual sessions, with at least one review during the programme and one at the end (NICE NG123 1.4.4; NICE NG210 1.3.15, 1.6.16, 1.6.18). Supervision includes tailoring the programme to her ability to contract and relax, any discomfort, and her needs and goals (NICE NG210 1.3.16). The only dose NICE gives is from 2006: at least 8 contractions, 3 times a day (NICE NG123 1.4.5). In the Cochrane review, women with stress incontinence who trained were about eight times as likely to report cure as women given no treatment or an inactive control treatment (56% against 6%; 4 trials, 165 women; high-quality evidence) and had about one leak fewer in 24 hours (7 trials, 432 women; moderate-quality evidence; Dumoulin 2018, abstract and summary only). The authors add that long-term effectiveness still needs research (Dumoulin 2018).",
+     "zh": "有指导的盆底肌训练。NICE 推荐至少 3 个月的训练作为压力性或混合性尿失禁的一线治疗，由物理治疗师或其他有相应专长的专业人员指导，可选小组或个人课程，训练期间至少复查 1 次、结束时再复查 1 次（NICE NG123 1.4.4；NICE NG210 1.3.15、1.6.16、1.6.18）。指导包括按她收缩和放松的能力、有无不适以及她的需要和目标调整方案（NICE NG210 1.3.16）。NICE 给出的唯一剂量来自 2006 年：每次至少 8 次收缩，每天 3 次（NICE NG123 1.4.5）。Cochrane 综述中，接受训练的压力性尿失禁女性报告治愈的可能是不治疗或非活性对照治疗组的约 8 倍（56% 对 6%；4 项试验，165 名女性；高质量证据），24 小时内漏尿约少 1 次（7 项试验，432 名女性；中等质量证据；Dumoulin 2018，只读到摘要和通俗摘要）。作者也说，长期效果还需要研究（Dumoulin 2018）。"
+    },
+    {
+     "t": "p",
+     "en": "Biofeedback and electrical stimulation. NICE does not use them routinely with training, but suggests considering them, or vaginal cones, when a woman cannot contract the pelvic floor effectively (NICE NG123 1.4.6, 1.4.9, 1.4.10; NICE NG210 1.6.19). The 2025 Cochrane update found that adding biofeedback to training probably makes little or no difference to cure or improvement (14 studies, 1383 women; moderate certainty), with 0.29 fewer leaks in 24 hours, a drop the review says may not be clinically important (Fernandes 2025, abstract and summary only). Electrical stimulation is probably better than no active treatment; there may be no difference between it and training, and no gain from adding it to training, but the review found the evidence too low in quality to give reliable results (Stewart 2017, abstract only).",
+     "zh": "生物反馈和电刺激。NICE 不把它们作为训练的常规附加，但在女性无法有效收缩盆底时，建议考虑生物反馈、电刺激或阴道锥（NICE NG123 1.4.6、1.4.9、1.4.10；NICE NG210 1.6.19）。2025 年 Cochrane 更新发现，在训练上加生物反馈，对治愈或改善很可能几乎没有差别（14 项研究，1383 名女性；中等确定性），24 小时内漏尿少 0.29 次，综述认为这一减少可能没有临床意义（Fernandes 2025，只读到摘要和通俗摘要）。电刺激很可能优于不做积极治疗；它和训练之间可能没有差别，加到训练上也可能没有额外好处，但综述认为证据质量太低，结果不可靠（Stewart 2017，只读到摘要）。"
+    },
+    {
+     "t": "p",
+     "en": "Manual therapy. The NICE recommendations we read (NG123, NG210) list no manual therapy for stress incontinence. The hands-on part of this pathway is the digital examination, used to confirm the contraction, teach it and give feedback (NICE NG123 1.3.4; Bø 2005).",
+     "zh": "手法治疗。我们读到的 NICE 推荐（NG123、NG210）没有为压力性尿失禁列出手法治疗。本流程里的“动手”部分是指诊：用来确认收缩、教会收缩并给反馈（NICE NG123 1.3.4；Bø 2005）。"
+    },
+    {
+     "t": "p",
+     "en": "Electroacupuncture and dry needling. A large multicentre trial randomised 504 women with stress incontinence at 12 hospitals in China to electroacupuncture or sham: 18 sessions over 6 weeks, at BL33 Zhongliao, in the third sacral foramen, on both sides, and at BL35 Huiyang, with a 50 Hz current for 30 minutes. Urine loss on the 1-hour pad test fell by 9.9 g, against 2.6 g with sham, a difference of 7.4 g (95% CI 4.8 to 10.0), and treatment-related adverse events were 1.6% against 2.0% (Liu 2017). The authors say the mechanism is unclear, long-term efficacy needs study, and no clinically meaningful difference had been defined for the pad test (Liu 2017). For dry needling we found no published randomised trial in stress incontinence. The only registered trial we found, which added electric dry needling to neuromuscular re-education and exercise, is listed as terminated with an enrolment of 24 and has posted no results (NCT03238716, read through registry mirrors because the ClinicalTrials.gov page did not load).",
+     "zh": "电针与干针。一项大型多中心试验在中国 12 家医院把 504 名压力性尿失禁女性随机分到电针组或假电针组：6 周共 18 次，取双侧中髎（BL33，位于第 3 骶后孔）和会阳（BL35），50 Hz 电流，每次 30 分钟。1 小时尿垫试验的漏尿量电针组减少 9.9 g，假电针组 2.6 g，相差 7.4 g（95% CI 4.8 至 10.0）；与治疗有关的不良事件为 1.6% 对 2.0%（Liu 2017）。作者说作用机制不清楚，长期疗效还要研究，而且尿垫试验没有预先确定有临床意义的差值（Liu 2017）。干针方面，我们没有找到压力性尿失禁的已发表随机试验。我们找到的唯一一项注册试验是在神经肌肉再教育和运动的基础上加电干针，登记入组 24 人，状态为终止，没有公布结果（NCT03238716；ClinicalTrials.gov 页面打不开，经注册信息镜像网站读取）。"
+    },
+    {
+     "t": "p",
+     "en": "Devices, pads and medicines. Absorbent pads help her cope while waiting for or alongside treatment; they are not a treatment (NICE NG123 1.4.16). The two NICE guidelines differ on devices: in 2006 NICE limited intravaginal and intraurethral devices to occasional use, for example during exercise, while in 2021 it allows a trial of intravaginal devices only if other non-surgical options have failed (NICE NG123 1.4.23; NICE NG210 1.6.21). Duloxetine is not a first-line treatment and is not routinely offered second line either; it may be offered second line only if she prefers a medicine to surgery or is not suitable for surgery, with counselling about its adverse effects (NICE NG123 1.4.35).",
+     "zh": "器具、护垫和药物。吸收性护垫只是在等待治疗或治疗期间帮助应对，不是治疗（NICE NG123 1.4.16）。两份 NICE 指南对器具的说法不同：2006 年的推荐只允许偶尔使用阴道内或尿道内器具，例如运动时；2021 年的推荐则只有在其他非手术方法都无效时，才考虑试用阴道内器具（NICE NG123 1.4.23；NICE NG210 1.6.21）。度洛西汀不是一线治疗，也不常规作为二线治疗；只有在病人更愿意用药而不是手术，或不适合手术时，才可作为二线治疗，并告知其不良反应（NICE NG123 1.4.35）。"
+    },
+    {
+     "t": "p",
+     "en": "Surgery. If non-surgical treatment has failed and she wants to consider an operation, NICE uses its patient decision aid and offers a choice of colposuspension or an autologous rectus fascial sling, with a retropubic mid-urethral mesh sling also in the choice; she is told the mesh is a permanent implant and complete removal might not be possible, and intramural bulking agents are considered if the other procedures are not suitable for or acceptable to her (NICE NG123 1.5.1, 1.5.2, 1.5.3, 1.5.7). When stress symptoms predominate in mixed incontinence, non-surgical management and medicines for overactive bladder are discussed before surgery (NICE NG123 1.3.2).",
+     "zh": "手术。非手术治疗无效、病人想考虑手术时，NICE 用其患者决策辅助工具，提供耻骨后膀胱颈悬吊术或自体腹直肌筋膜吊带的选择，经耻骨后的尿道中段网片吊带也在可选之列；要告诉病人网片是永久植入物，可能无法完全取出；其他手术不适合或她不接受时，考虑尿道壁内填充剂（NICE NG123 1.5.1、1.5.2、1.5.3、1.5.7）。混合性尿失禁以压力症状为主时，手术前要先讨论非手术处理和治疗膀胱过度活动的药物（NICE NG123 1.3.2）。"
+    },
+    {
+     "t": "p",
+     "en": "Men after prostate surgery. NICE recommends supervised pelvic floor muscle training, continued for at least 3 months before other options are considered, and specialist referral (NICE CG97 1.3.6, 1.3.7). The 2015 Cochrane review called the evidence conflicting: eight trials gave no evidence that training, with or without biofeedback, was better than control at 12 months (57% against 62% still incontinent; moderate-quality evidence), while pooled treatment and prevention trials showed a benefit at one year (10% against 32%) that pad tests did not support (Anderson 2015, summary and abstract only).",
+     "zh": "前列腺术后的男性。NICE 推荐有指导的盆底肌训练，坚持至少 3 个月再考虑其他方法，并转专科（NICE CG97 1.3.6、1.3.7）。2015 年 Cochrane 综述认为证据相互矛盾：8 项试验没有证据显示训练（加或不加生物反馈）在 12 个月时优于对照（仍失禁者 57% 对 62%；中等质量证据）；把治疗和预防试验合并后，1 年时显示有益（10% 对 32%），但尿垫试验数据不支持这一结果（Anderson 2015，只读到摘要和通俗摘要）。"
+    },
+    {
+     "t": "h3",
+     "en": "Step 6: progression and return",
+     "zh": "第 6 步：进阶与回归"
+    },
+    {
+     "t": "p",
+     "en": "Dose. The only dose figure in NICE is at least 8 contractions, 3 times a day (NICE NG123 1.4.5). The RACGP sheet gives 1 to 3 sets a day, each of 8 to 12 near-maximal contractions held for 6 to 8 seconds with a few seconds' rest, done lying, sitting and standing, in a programme of 3 months or more with regular, frequent appointments; over time the holds get longer, the repetitions more and the rests shorter (RACGP HANDI 2014). RACGP's lower end, one set of 8 to 12 contractions a day, is below NICE's minimum of at least 8 contractions 3 times a day, so the two sources differ on how often to train. A 2014 review describes progression from gravity-eliminated to anti-gravity positions and then to an unstable base such as a Swiss ball, and describes exercises for both slow-twitch and fast-twitch fibres, noting that levator ani contains both types; it adds that the maximal effect of strength training does not usually come before 5 months (Ghaderi 2014). A 2019 meta-analysis of 10 small, varied trials suggested programmes of 6 to 12 weeks with more than 3 sessions a week, and its authors ask for caution (García-Sánchez 2019). These figures answer different questions: the 6 to 12 weeks are the programme lengths linked with less urine loss in those trials, NICE's 3 months is the minimum length of the first trial of training (NICE NG123 1.4.4), and Ghaderi's 5 months is the point before which strength training does not usually reach its maximal effect.",
+     "zh": "剂量。NICE 唯一的剂量数字是每次至少 8 次收缩，每天 3 次（NICE NG123 1.4.5）。RACGP 的资料页给出：每天 1 到 3 组，每组 8 到 12 次接近最大的收缩，每次保持 6 到 8 秒，间隔休息几秒，分别在卧位、坐位和站立位做，整个方案 3 个月或更长，并定期、经常复诊；随着时间推移，保持时间延长、次数增加、休息缩短（RACGP HANDI 2014）。RACGP 的下限（每天 1 组、每组 8 到 12 次）低于 NICE 的最低要求（每次至少 8 次收缩、每天 3 次），两份来源对每天练几次的说法不一致。一篇 2014 年的综述描述的进阶是：从去除重力的体位到抗重力体位，再到不稳定支撑面（如瑞士球）；它描述的练习同时针对慢肌纤维和快肌纤维，并指出肛提肌两种纤维都有；它还指出力量训练的最大效果通常不会在 5 个月之前出现（Ghaderi 2014）。一项 2019 年的荟萃分析纳入 10 项规模小、差异大的试验，建议方案持续 6 到 12 周、每周多于 3 次，作者提醒解读时要谨慎（García-Sánchez 2019）。这几个数字回答的是不同的问题：6 到 12 周是这些试验中与漏尿减少相关的方案时长，NICE 的 3 个月是首次试训的最短时长（NICE NG123 1.4.4），Ghaderi 的 5 个月是一个下限：力量训练通常不会在 5 个月之前达到最大效果。"
+    },
+    {
+     "t": "p",
+     "en": "Why it works. Bø's 2004 paper sets out three proposed mechanisms: women learn to pre-contract the pelvic floor consciously before and during a rise in abdominal pressure; strength training builds lasting muscle volume and so gives structural support; and abdominal muscle training strengthens the pelvic floor indirectly. In 2004 Bø wrote that trials and basic anatomy studies supported only the first two (Bø 2004, abstract only). The first is the Knack. In 27 older women with mild to moderate SUI, one week after they learned it, a contraction timed before and during a cough cut urine loss by an average of 98.2% in a medium cough and 73.3% in a deep cough, and the reduction was not significantly correlated with a digital measure of strength (Miller 1998, abstract only). A 2022 scoping review is more cautious: it found extremely limited data supporting the proposed mechanisms, so its judgement differs from Bø's (Sheng 2022).",
+     "zh": "为什么有效。Bø 2004 年的论文列出三种已提出的机制：女性学会在腹压升高之前和升高时有意识地预先收缩盆底；力量训练使肌肉体积持久增加，从而提供结构支撑；腹肌训练间接加强盆底。Bø 写道，到 2004 年为止，随机试验和基础解剖研究只支持前两种（Bø 2004，只读到摘要）。第一种就是“诀窍”（the Knack）：27 名轻到中度 SUI 的老年女性学会 1 周后，在咳嗽前和咳嗽时适时收缩，中等力度咳嗽的漏尿量平均减少 98.2%，用力咳嗽减少 73.3%；漏尿的减少与指诊测得的肌力没有显著相关（Miller 1998，只读到摘要）。一篇 2022 年的范围综述更为谨慎：它发现支持这些已提出机制的数据极其有限，与 Bø 的判断不一致（Sheng 2022）。"
+    },
+    {
+     "t": "p",
+     "en": "Supervision and the long term. The 2011 Cochrane review found, from few data, that women with regular, for example weekly, supervision were more likely to report improvement than women training with little or no supervision, although its authors judged the evidence insufficient for any strong recommendation about the best approach (Hay-Smith 2011, abstract only). Its 2024 update, which replaces it, included 63 trials and 4920 women with quality of life as the primary outcome; it found that supervising individually or in a group probably makes little or no difference and had no usable data on more against less clinician contact, so it could not test that finding again (Hay-Smith 2024, abstract only). For the long term, Bø and Hilde concluded that the short-term outcome can be maintained without incentives for continued training, with high heterogeneity between studies (Bø 2013, abstract only); in the authors' conference abstract of 18 studies and 1100 women followed for 1 to 15 years, adherence varied between 10% and 70%; in the 10 studies that reported surgery during follow-up, the pooled surgery rate was 27.6%. These numbers may differ from the published paper (Bø and Hilde, ICS abstract). The ICS consensus, which relied on expert opinion because high-quality studies were lacking, calls adherence central to both the short- and the longer-term effect (Dumoulin 2015, abstract only).",
+     "zh": "指导与长期效果。2011 年的 Cochrane 综述根据很少的数据发现，定期（如每周）接受指导的女性，比很少或没有指导的女性更可能报告改善，但作者认为现有证据不足以对最佳方式作出任何强推荐（Hay-Smith 2011，只读到摘要）。取代它的 2024 年更新纳入 63 项试验、4920 名女性，以生活质量为主要结局，发现个人指导与小组指导很可能几乎没有差别；至于临床人员接触多与少的比较，没有可用数据，因此无法再次检验这一发现（Hay-Smith 2024，只读到摘要）。长期效果方面，Bø 和 Hilde 的结论是，短期效果在没有鼓励继续训练的情况下也能在长期随访中保持，但研究之间的异质性很高（Bø 2013，只读到摘要）；在两位作者的会议摘要中，18 项研究、1100 名女性随访 1 到 15 年，长期坚持训练的比例在 10% 到 70% 之间；其中 10 项研究报告了随访期间的手术率，合并手术率为 27.6%。这些数字可能和正式发表的论文不同（Bø 和 Hilde，ICS 会议摘要）。ICS 共识（因缺乏高质量研究，结论依据专家意见）认为，坚持训练是短期和长期效果的核心（Dumoulin 2015，只读到摘要）。"
+    },
+    {
+     "t": "p",
+     "en": "Judging the result and the return. NICE asks for at least one review during the programme and one at the end, uses a validated symptom and quality-of-life questionnaire to evaluate therapy, and advises continuing training after supervision if it helped (NICE NG210 1.6.18, 1.6.20; NICE NG123 1.3.12, 1.4.7). Trials have also judged the result with the pad test, a 24-hour diary and vaginal closure pressure (Sheng 2022). Beyond the 3-month trial, NICE gives no fixed time for deciding that conservative treatment has failed (our reading of NICE NG123 1.4.4 and 1.5.2). None of the sources we opened gives a numerical criterion for returning to sport. Our suggestion is to rehearse the Knack inside the activity she wants back, for example lifting or jumping, and to judge success by her own diary and questionnaire.",
+     "zh": "判断效果与回归。NICE 要求训练期间至少复查 1 次、结束时再复查 1 次，用经过验证的症状与生活质量问卷评价疗效，训练有效就建议在指导结束后继续（NICE NG210 1.6.18、1.6.20；NICE NG123 1.3.12、1.4.7）。试验中还用尿垫试验、24 小时排尿日记和阴道闭合压来判断效果（Sheng 2022）。除了 3 个月的试训期，NICE 没有给出判定保守治疗失败的固定时间（这是我们对 NICE NG123 1.4.4 和 1.5.2 的理解）。我们打开的来源都没有给出恢复运动的量化标准。我们的建议是：在她想恢复的活动（如提重物或跳跃）中演练“诀窍”，并以她自己的排尿日记和问卷结果判断是否成功。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "① Stress incontinence is a complaint; the sign is leakage seen with the cough, and urodynamic stress incontinence is a finding on cystometry, so use the word that matches what you have (Haylen 2010). ② A mobile urethra is not the diagnosis: SUI can occur without urethral hypermobility and the reverse, a positive Q-tip test has little diagnostic value, and NICE advises against the Q-tip, Bonney, Marshall and Fluid-Bridge tests (AUA/SUFU 2023; NICE NG123 1.3.17). ③ A pad test measures how much she leaks, not which type, and is not routine (Krhut 2014; NICE NG123 1.3.14). ④ Biofeedback and electrical stimulation are not routine extras; consider them when she cannot contract effectively (NICE NG123 1.4.6, 1.4.9, 1.4.10; NICE NG210 1.6.19). ⑤ Electroacupuncture and dry needling are different things: the large trial is of electroacupuncture at acupoints, and we found no published randomised trial of dry needling in SUI. ⑥ Pads help her cope; they do not treat (NICE NG123 1.4.16).",
+     "zh": "① 压力性尿失禁是主诉；体征是咳嗽时看到漏尿；尿动力学压力性尿失禁是膀胱测压的发现。手里有什么，就用相应的词（Haylen 2010）。② 尿道活动度大不等于诊断：SUI 可以没有尿道过度活动，反之亦然；Q-tip 试验阳性对诊断价值很小，NICE 也不建议用 Q-tip、Bonney、Marshall 和 Fluid-Bridge 试验（AUA/SUFU 2023；NICE NG123 1.3.17）。③ 尿垫试验量的是漏多少，分不出类型，也不是常规检查（Krhut 2014；NICE NG123 1.3.14）。④ 生物反馈和电刺激不是常规附加；她无法有效收缩时再考虑（NICE NG123 1.4.6、1.4.9、1.4.10；NICE NG210 1.6.19）。⑤ 电针和干针是两回事：那项大型试验做的是穴位电针，干针我们没有找到 SUI 的已发表随机试验。⑥ 护垫帮助应对，但不是治疗（NICE NG123 1.4.16）。"
+    },
+    {
+     "t": "p",
+     "en": "The rest of this week builds on today: Wednesday is a teaching case of postpartum diastasis recti with the intercostal and pudendal nerves, Thursday is a paper with the costovertebral and costotransverse joints, Friday covers the trunk wall tests (Beevor sign, Carnett sign, the superficial abdominal reflex, chest expansion and the inter-rectus distance), and Saturday is the weekly quiz.",
+     "zh": "本周后面几天接着今天的内容：周三是产后腹直肌分离的教学病例，同时夯实肋间神经和阴部神经；周四读一篇论文，同时夯实肋椎关节和肋横突关节；周五逐个讲躯干壁的检查（Beevor 征、Carnett 征、腹壁浅反射、胸廓扩张度和腹直肌间距）；周六是本周小测。"
+    },
+    {
+     "t": "h3",
+     "en": "Pronunciation",
+     "zh": "读音",
+     "end": true
+    },
+    {
+     "t": "pron_table",
+     "terms": [
+      "Stress urinary incontinence",
+      "Urgency urinary incontinence",
+      "Mixed urinary incontinence",
+      "Pelvic floor muscle training",
+      "Bladder diary",
+      "Cough stress test",
+      "Pad test",
+      "Modified Oxford Scale",
+      "Urethral hypermobility",
+      "Intrinsic sphincter deficiency",
+      "Post-void residual",
+      "Biofeedback",
+      "Electroacupuncture",
+      "Midurethral sling",
+      "Endopelvic fascia",
+      "Levator ani",
+      "Urethra",
+      "Detrusor",
+      "Pelvic organ prolapse",
+      "Duloxetine",
+      "Colposuspension",
+      "Urogenital hiatus",
+      "Intra-abdominal pressure",
+      "Tendinous arch of pelvic fascia",
+      "Obturator internus",
+      "Perineum",
+      "Pelvic floor"
+     ],
+     "zh_map": {
+      "Stress urinary incontinence": "压力性尿失禁",
+      "Urgency urinary incontinence": "急迫性尿失禁",
+      "Mixed urinary incontinence": "混合性尿失禁",
+      "Pelvic floor muscle training": "盆底肌训练",
+      "Bladder diary": "排尿日记",
+      "Cough stress test": "咳嗽压力试验",
+      "Pad test": "尿垫试验",
+      "Modified Oxford Scale": "改良牛津分级",
+      "Urethral hypermobility": "尿道过度活动",
+      "Intrinsic sphincter deficiency": "尿道固有括约肌功能缺陷",
+      "Post-void residual": "残余尿量",
+      "Biofeedback": "生物反馈",
+      "Electroacupuncture": "电针",
+      "Midurethral sling": "尿道中段吊带",
+      "Endopelvic fascia": "盆内筋膜",
+      "Levator ani": "肛提肌",
+      "Urethra": "尿道",
+      "Detrusor": "逼尿肌",
+      "Pelvic organ prolapse": "盆腔器官脱垂",
+      "Duloxetine": "度洛西汀",
+      "Colposuspension": "耻骨后膀胱颈悬吊术",
+      "Urogenital hiatus": "尿生殖裂孔",
+      "Intra-abdominal pressure": "腹内压",
+      "Tendinous arch of pelvic fascia": "盆筋膜腱弓",
+      "Obturator internus": "闭孔内肌",
+      "Perineum": "会阴",
+      "Pelvic floor": "盆底"
+     },
+     "end": true
+    },
+    {
+     "t": "sources",
+     "end": true,
+     "note": "Chapter 01 uses the guidelines, trials, reviews and teaching pages listed here, each opened and checked line by line, plus two framing points marked 'this week's chapter' (library/thorax-abdomen); where we read only an abstract, where sources disagree and where a page is a wiki, the text says so. Chapter 02 takes its landmarks and attachments from this week's chapter (library/thorax-abdomen). 01 章使用这里列出的、实际打开并逐条核对过的指南、试验、综述和教学页面，另有两处标注“本周章节”的内容取自本周章节（library/thorax-abdomen）；只读到摘要、来源之间有分歧、或来源是维基类页面的地方，正文已注明。02 章的骨性标志与附着关系取自本周章节（library/thorax-abdomen）。"
+    }
+   ],
+   "check": [
+    [
+     "What separates stress, urgency and mixed urinary incontinence, and why does NICE want the type recorded at the first assessment?",
+     "压力性、急迫性和混合性尿失禁怎么区分？NICE 为什么要求首次评估就记下类型？",
+     "Stress: leakage on effort, exertion, sneezing or coughing. Urgency: leakage with a sudden, compelling desire to pass urine that is hard to defer. Mixed: both (Haylen 2010). The first treatment depends on the type: supervised pelvic floor muscle training for at least 3 months for stress or mixed, bladder training for at least 6 weeks for urgency or mixed, and in mixed incontinence treatment is aimed at the predominant symptom (NICE NG123 1.3.1, 1.4.4, 1.4.11).",
+     "压力性：用力、体力活动、打喷嚏或咳嗽时漏尿。急迫性：伴随突然、强烈、难以推迟的尿意而漏尿。混合性：两者都有（Haylen 2010）。首选治疗取决于类型：压力性或混合性先做至少 3 个月有指导的盆底肌训练，急迫性或混合性先做至少 6 周的膀胱训练；混合性按最主要的症状确定治疗方向（NICE NG123 1.3.1、1.4.4、1.4.11）。"
+    ],
+    [
+     "In the hammock hypothesis, what closes the urethra during a cough, and what changes when the support is stretched?",
+     "按吊床假说，咳嗽时是什么让尿道闭合？支撑被拉松后会怎样？",
+     "Pressure from above compresses the urethra against a supportive layer of endopelvic fascia and anterior vaginal wall, held at its sides by the tendinous arch of the pelvic fascia and levator ani (DeLancey 1994). On our reading of this model, when that layer is stretched the urethra is pushed down with less firm backing and is compressed less well (figure 01 C).",
+     "上方的压力把尿道压向由盆内筋膜和阴道前壁构成的支撑层，这层两侧由盆筋膜腱弓和肛提肌拉住（DeLancey 1994）。按我们对这一模型的理解，支撑层被拉松后，尿道被推低，后方的支撑不那么坚实，就压得不紧（图 01 C）。"
+    ],
+    [
+     "Name four tests NICE advises against in the routine assessment of women with urinary incontinence, and three it asks for.",
+     "说出 NICE 不建议在女性尿失禁常规评估中使用的四种检查，以及它要求做的三项。",
+     "Against: pad tests, the Q-tip, Bonney, Marshall and Fluid-Bridge tests, cystoscopy in the initial assessment, imaging other than ultrasound for residual urine, and urodynamics before a first operation when stress incontinence is clear (NICE NG123 1.3.14 to 1.3.19). Asked for: a urine dipstick for all, a bladder diary of at least 3 days, and a digital check of the contraction before supervised training (NICE NG123 1.3.4, 1.3.5, 1.3.13).",
+     "不建议：尿垫试验，Q-tip、Bonney、Marshall 和 Fluid-Bridge 试验，初次评估做膀胱镜，除用超声测残余尿以外的影像检查，以及在压力性尿失禁已明确时首次手术前做尿动力学（NICE NG123 1.3.14 至 1.3.19）。要求做：所有人做尿试纸检查，至少 3 天的排尿日记，开始有指导的训练前用指诊确认收缩（NICE NG123 1.3.4、1.3.5、1.3.13）。"
+    ],
+    [
+     "What is the first-line treatment for stress urinary incontinence in NICE, how is it delivered, and what did the Cochrane review find?",
+     "NICE 对压力性尿失禁的一线治疗是什么？怎样实施？Cochrane 综述发现了什么？",
+     "Supervised pelvic floor muscle training for at least 3 months, supervised by a physiotherapist or other professional with expertise, in group or individual sessions, with a review during and at the end (NICE NG123 1.4.4; NICE NG210 1.3.15, 1.6.16, 1.6.18). Women who trained were about eight times as likely to report cure (56% against 6%; high-quality evidence) and had about one leak fewer a day (moderate-quality evidence; Dumoulin 2018, abstract and summary only).",
+     "至少 3 个月有指导的盆底肌训练，由物理治疗师或其他有专长的人员指导，可选小组或个人课程，训练期间和结束时各复查一次（NICE NG123 1.4.4；NICE NG210 1.3.15、1.6.16、1.6.18）。接受训练的女性报告治愈的可能约为对照组的 8 倍（56% 对 6%；高质量证据），每天漏尿约少 1 次（中等质量证据；Dumoulin 2018，只读到摘要和通俗摘要）。"
+    ],
+    [
+     "A patient asks for acupuncture or dry needling for her stress incontinence. What can you tell her from the evidence in this chapter?",
+     "病人想用针刺或干针治疗压力性尿失禁。根据本章的证据，你能告诉她什么？",
+     "Electroacupuncture at BL33 and BL35 for 6 weeks reduced pad-test leakage more than sham in one large trial (9.9 g against 2.6 g; difference 7.4 g, with no clinically meaningful difference defined for the pad test), with few, mild adverse events, but the mechanism is unclear and long-term effect unknown (Liu 2017). For dry needling we found no published randomised trial in stress incontinence. Supervised pelvic floor muscle training remains the first-line treatment (NICE NG123 1.4.4).",
+     "一项大型试验中，中髎（BL33）和会阳（BL35）电针 6 周，尿垫试验漏尿量的减少多于假电针（9.9 g 对 2.6 g，相差 7.4 g；作者没有界定尿垫试验有临床意义的差值），不良事件少且轻微；但机制不清楚，长期效果未知（Liu 2017）。干针方面，我们没有找到压力性尿失禁的已发表随机试验。一线治疗仍是有指导的盆底肌训练（NICE NG123 1.4.4）。"
+    ]
+   ],
+   "take": [
+    "Ask when she leaks and record the type; check with a finger that she can squeeze, lift and let go; show the leak with a cough on a comfortably full bladder; dipstick everyone; follow the suspected-cancer guideline for blood in the urine, and consider referral for pain, voiding difficulty or retention, neurological signs, a mass, a fistula, or previous continence surgery, pelvic cancer surgery or pelvic radiotherapy. Treat with supervised pelvic floor muscle training for at least 3 months, the Knack, and weight loss when the BMI is over 30; consider biofeedback and electrical stimulation for women who cannot contract, and surgery when conservative care fails.",
+    "问：什么时候漏，记下类型；查：用手指确认她能收紧、上提并放松，膀胱适度充盈时用咳嗽显示漏尿，人人做尿试纸；有血尿按疑似癌症指南处理；有疼痛、排尿困难或尿潴留、神经体征、包块、尿瘘，或既往尿失禁手术、盆腔癌症手术、盆腔放疗史时考虑转诊。治疗：至少 3 个月有指导的盆底肌训练，加上“诀窍”，BMI 超过 30 时减重；无法收缩时考虑生物反馈和电刺激，保守治疗无效时再考虑手术。"
+   ],
+   "bridge": [
+    "consolidate-bony-landmarks",
+    "Next: the bony landmarks of the thoracic cage and the pelvic outlet. 下一章：胸廓与骨盆下口的骨性标志。",
+    "02 Bony landmarks"
+   ]
+  },
+  {
+   "num": 2,
+   "id": "consolidate-bony-landmarks",
+   "content": "O-2",
+   "items": [
+    "Thoracic cage 胸廓骨性标志（胸骨角、肋弓、肋沟）",
+    "Pelvic outlet 骨盆下口标志（坐骨棘、坐骨结节、尾骨）"
+   ],
+   "forms": [
+    "F-6",
+    "F-9"
+   ],
+   "title": [
+    "Consolidate: bony landmarks of the thoracic cage and the pelvic outlet",
+    "夯实：胸廓与骨盆下口的骨性标志"
+   ],
+   "toc": [
+    "Bony landmarks",
+    "骨性标志"
+   ],
+   "goals": [
+    [
+     "Name eight landmarks of the thoracic cage, the parts of an intercostal space, and the bones and ligaments around the pelvic outlet on unlabelled figures.",
+     "在没有标注的图上，说出胸廓的 8 个骨性标志、肋间隙的各层结构，以及骨盆下口周围的骨和韧带。"
+    ],
+    [
+     "Use the sternal angle to find the second rib and count the ribs, and say why a needle is passed along the upper border of the rib below.",
+     "用胸骨角找到第 2 肋并向下数肋，说出为什么穿刺针要贴着下一肋的上缘进入。"
+    ],
+    [
+     "Name the boundaries of the pelvic outlet and the two triangles of the perineum, and spell all twenty-one names.",
+     "说出骨盆下口的边界和会阴的两个三角，并拼出全部 21 个名称。"
+    ]
+   ],
+   "terms": [
+    [
+     "Jugular notch",
+     "颈静脉切迹"
+    ],
+    [
+     "Manubrium",
+     "胸骨柄"
+    ],
+    [
+     "Sternal angle",
+     "胸骨角"
+    ],
+    [
+     "Body of sternum",
+     "胸骨体"
+    ],
+    [
+     "Xiphoid process",
+     "剑突"
+    ],
+    [
+     "Costal cartilage",
+     "肋软骨"
+    ],
+    [
+     "Costal margin",
+     "肋弓"
+    ],
+    [
+     "Floating ribs",
+     "浮肋"
+    ],
+    [
+     "Costal groove",
+     "肋沟"
+    ],
+    [
+     "Intercostal vein",
+     "肋间静脉"
+    ],
+    [
+     "Intercostal artery",
+     "肋间动脉"
+    ],
+    [
+     "Intercostal nerve",
+     "肋间神经"
+    ],
+    [
+     "Sacrospinous ligament",
+     "骶棘韧带"
+    ],
+    [
+     "Ischial spine",
+     "坐骨棘"
+    ],
+    [
+     "Greater sciatic foramen",
+     "坐骨大孔"
+    ],
+    [
+     "Lesser sciatic foramen",
+     "坐骨小孔"
+    ],
+    [
+     "Sacrotuberous ligament",
+     "骶结节韧带"
+    ],
+    [
+     "Ischial tuberosity",
+     "坐骨结节"
+    ],
+    [
+     "Coccyx",
+     "尾骨"
+    ],
+    [
+     "Pubic arch",
+     "耻骨弓"
+    ],
+    [
+     "Pubic symphysis",
+     "耻骨联合"
+    ],
+    [
+     "Thoracic cage",
+     "胸廓"
+    ],
+    [
+     "Pelvic outlet",
+     "骨盆下口"
+    ],
+    [
+     "External intercostals",
+     "肋间外肌"
+    ],
+    [
+     "Internal intercostals",
+     "肋间内肌"
+    ],
+    [
+     "Innermost intercostals",
+     "肋间最内肌"
+    ],
+    [
+     "Parietal pleura",
+     "壁层胸膜"
+    ],
+    [
+     "Urogenital triangle",
+     "尿生殖三角"
+    ],
+    [
+     "Anal triangle",
+     "肛门三角"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "These landmarks and attachments come from this week's chapter (library: thorax-abdomen). Today is retrieval practice: name each lettered landmark on figures 02, 03 and 04 before you open the answers, then spell the English names. The key table comes after the self-test and spelling, so you check yourself after recalling.",
+     "zh": "这些骨性标志和附着关系取自本周章节（知识库：thorax-abdomen）。今天练的是回忆：先在图 02、03、04 上说出每个字母指的标志，再展开答案，然后拼写英文名称。对照表放在自测和拼写之后，回忆完再核对。"
+    },
+    {
+     "t": "fig",
+     "n": "02",
+     "en": "Drawn on the same base art as the chapter's figure 01: the thoracic cage from the front and from the right (front to the right), with the labels replaced by letters. Letters A to H mark eight landmarks of the anterior view. In the lateral view the dashed line runs straight back from C to I. Point positions come from the 3D model and are approximate teaching positions; the pale blue bars are drawn in schematically because the model lacks them (see the key).",
+     "zh": "用章节图 01 的同一套底图绘制：胸廓前面观和右侧面观（前方在右），标注换成字母。字母 A 到 H 标出前面观的 8 个标志。侧面观中的虚线从 C 水平向后到 I。各点位置取自 3D 模型，是学习用的近似位置；浅蓝色条是示意补画的，因为模型里没有这些结构（见对照表）。"
+    },
+    {
+     "t": "fig",
+     "n": "03",
+     "en": "The chapter's figure 03, panel B, with the labels replaced by letters: a vertical section through one intercostal space, outside (skin) on the left and inside (lung) on the right. J to Q mark eight structures (the letters inside the coloured circles have been removed), and R is the path of a needle or chest drain. Schematic, not to scale.",
+     "zh": "章节图 03 的 B 图，标注换成字母：一个肋间隙的纵切面，左边是外（皮肤侧），右边是内（肺侧）。J 到 Q 标出 8 个结构（彩色圆圈里原有的字母已去掉），R 是穿刺针或胸腔引流管的路径。示意图，不按比例。"
+    },
+    {
+     "t": "fig",
+     "n": "04",
+     "en": "Drawn on the same base art as the chapter's figures 10 and 14. A: the pelvis from behind with the chapter's two schematic ligaments (the one nearer the viewer is drawn see-through; the oval openings seen through the ischium are the obturator foramina). B: the outlet from below, front at the top, with one ligament drawn in schematically; the dashed outline joins the outlet landmarks and the solid line divides the outlet into triangles 1 and 2. The same letter marks the same landmark in A and B.",
+     "zh": "用章节图 10 和图 14 的同一套底图绘制。A：骨盆后面观，带章节图里示意的两条韧带（离观者较近的一条画成半透明；透过坐骨看到的卵圆形孔是闭孔）。B：从下方看骨盆下口，前方在上，示意补画了一条韧带；虚线连起下口的各标志，实线把下口分成三角 1 和 2。A、B 两图中相同的字母是同一个标志。"
+    },
+    {
+     "t": "h3",
+     "en": "Self-test",
+     "zh": "自测"
+    },
+    {
+     "t": "quiz",
+     "items": [
+      [
+       "Figure 02, anterior view: name landmarks A to E.",
+       "看图 02 的前面观：说出 A 到 E。",
+       "A Jugular notch; B Manubrium; C Sternal angle; D Body of sternum; E Xiphoid process.",
+       "A 颈静脉切迹；B 胸骨柄；C 胸骨角；D 胸骨体；E 剑突。"
+      ],
+      [
+       "Figure 02, anterior view: name F, G and H.",
+       "看图 02 的前面观：说出 F、G、H。",
+       "F Costal cartilage; G Costal margin (the joined cartilages of ribs 7–10); H Floating ribs (ribs 11 and 12).",
+       "F 肋软骨；G 肋弓（第 7–10 肋的肋软骨相连而成）；H 浮肋（第 11、12 肋）。"
+      ],
+      [
+       "Figure 02, lateral view: the dashed line runs straight back from C. Which vertebral level is I, and which costal cartilage attaches beside C?",
+       "看图 02 的侧面观：虚线从 C 水平向后。I 是哪个椎骨平面？C 旁边附着的是第几肋软骨？",
+       "I is about the T4–T5 level. The second costal cartilage attaches beside the sternal angle, so the second rib is found there and the other ribs are counted down from it.",
+       "I 约平第 4–5 胸椎。第 2 肋软骨附着在胸骨角旁边，所以在这里找到第 2 肋，再向下数其他肋。"
+      ],
+      [
+       "Figure 03: name J to M.",
+       "看图 03：说出 J 到 M。",
+       "J Costal groove; K Intercostal vein; L Intercostal artery; M Intercostal nerve (vein, artery, nerve from above down).",
+       "J 肋沟；K 肋间静脉；L 肋间动脉；M 肋间神经（自上而下：静脉、动脉、神经）。"
+      ],
+      [
+       "Figure 03: name N to Q.",
+       "看图 03：说出 N 到 Q。",
+       "N External intercostals; O Internal intercostals; P Innermost intercostals; Q Parietal pleura (the line just outside it is the endothoracic fascia).",
+       "N 肋间外肌；O 肋间内肌；P 肋间最内肌；Q 壁层胸膜（紧贴其外侧的线是胸内筋膜）。"
+      ],
+      [
+       "Figure 03: R is the path of a needle or chest drain. Along which border does it run, and why?",
+       "看图 03：R 是穿刺针或胸腔引流管的路径。它贴着哪个边缘？为什么？",
+       "Along the upper border of the rib below, because the intercostal vein, artery and nerve run in the costal groove on the lower border of the rib above.",
+       "贴着下一肋的上缘，因为肋间静脉、动脉和神经走在上一肋下缘的肋沟里。"
+      ],
+      [
+       "Figure 04, posterior view: name S, T and U.",
+       "看图 04 的后面观：说出 S、T、U。",
+       "S Sacrospinous ligament; T Ischial spine; U Greater sciatic foramen.",
+       "S 骶棘韧带；T 坐骨棘；U 坐骨大孔。"
+      ],
+      [
+       "Figure 04: name V, W and X.",
+       "看图 04：说出 V、W、X。",
+       "V Sacrotuberous ligament; W Ischial tuberosity; X Coccyx (its tip).",
+       "V 骶结节韧带；W 坐骨结节；X 尾骨（尖）。"
+      ],
+      [
+       "Figure 04, view from below: name Y and Z, and the two triangles 1 and 2.",
+       "看图 04 的下面观：说出 Y、Z，以及三角 1 和 2。",
+       "Y Pubic arch; Z Pubic symphysis. Triangle 1 is the urogenital triangle and triangle 2 the anal triangle; the line between the two ischial tuberosities divides them.",
+       "Y 耻骨弓；Z 耻骨联合。三角 1 是尿生殖三角，三角 2 是肛门三角；两者以两侧坐骨结节的连线为界。"
+      ],
+      [
+       "Fill in: the pelvic outlet is bounded by the ____ in front, the ____ and ____ at the sides, and the ____ behind.",
+       "填空：骨盆下口前方以 ____ 为界，两侧以 ____ 和 ____ 为界，后方以 ____ 为界。",
+       "Pubic arch; ischial tuberosities and sacrotuberous ligaments; tip of the coccyx.",
+       "耻骨弓；坐骨结节和骶结节韧带；尾骨尖。"
+      ],
+      [
+       "Choose one: which ligament turns the greater sciatic notch into the greater sciatic foramen? (a) sacrotuberous (b) sacrospinous (c) anococcygeal",
+       "单选：哪条韧带把坐骨大切迹围成坐骨大孔？(a) 骶结节韧带 (b) 骶棘韧带 (c) 肛尾韧带",
+       "(b) The sacrospinous ligament, from the sacrum to the ischial spine. The sacrotuberous ligament completes the lesser sciatic foramen below it, and the pudendal nerve passes through both foramina.",
+       "(b) 骶棘韧带，从骶骨连到坐骨棘。骶结节韧带在它下方围成坐骨小孔；阴部神经先后穿过这两个孔。"
+      ],
+      [
+       "Choose one: the costal margin is formed by (a) ribs 11 and 12 (b) the costal cartilages of ribs 7–10 (c) the costal cartilages of ribs 1–7",
+       "单选：肋弓由什么构成？(a) 第 11、12 肋 (b) 第 7–10 肋的肋软骨 (c) 第 1–7 肋的肋软骨",
+       "(b) The joined costal cartilages of ribs 7–10, running down and outward from the xiphisternal junction.",
+       "(b) 第 7–10 肋的肋软骨相连而成，自剑胸结合向外下方走行。"
+      ],
+      [
+       "Fill in: ribs 1–7 are ____ ribs, ribs 8–12 are ____ ribs, and ribs 11 and 12 are also called ____ ribs.",
+       "填空：第 1–7 肋是 ____ 肋，第 8–12 肋是 ____ 肋，第 11、12 肋又叫 ____ 肋。",
+       "True; false; floating.",
+       "真；假；浮。"
+      ],
+      [
+       "Link to chapter 01: from which of today's bones does levator ani arise, and where do its parts end?",
+       "联系 01 章：肛提肌起于今天哪些骨性结构？它的各部分止于哪里？",
+       "From the back of the body of the pubis, from the tendinous arch of levator ani on the obturator internus fascia, and from the ischial spine. Puborectalis has no bony insertion (a sling behind the anorectal junction); pubococcygeus ends on the anococcygeal ligament, coccyx and perineal body, and iliococcygeus on the coccyx and anococcygeal ligament.",
+       "起于耻骨体后面、闭孔内肌筋膜上的肛提肌腱弓和坐骨棘。耻骨直肠肌没有骨性止点（在肛管直肠连接处后方形成吊带）；耻骨尾骨肌止于肛尾韧带、尾骨和会阴体，髂骨尾骨肌止于尾骨和肛尾韧带。"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Spelling",
+     "zh": "拼写默写"
+    },
+    {
+     "t": "p",
+     "en": "Type the English name for each Chinese term. Capital letters do not matter; the box checks your spelling.",
+     "zh": "看中文，打出英文名称。大小写不计；输入框会核对拼写。"
+    },
+    {
+     "t": "spell",
+     "words": [
+      [
+       "Jugular notch",
+       "颈静脉切迹"
+      ],
+      [
+       "Manubrium",
+       "胸骨柄"
+      ],
+      [
+       "Sternal angle",
+       "胸骨角"
+      ],
+      [
+       "Body of sternum",
+       "胸骨体"
+      ],
+      [
+       "Xiphoid process",
+       "剑突"
+      ],
+      [
+       "Costal cartilage",
+       "肋软骨"
+      ],
+      [
+       "Costal margin",
+       "肋弓"
+      ],
+      [
+       "Floating ribs",
+       "浮肋"
+      ],
+      [
+       "Costal groove",
+       "肋沟"
+      ],
+      [
+       "Intercostal vein",
+       "肋间静脉"
+      ],
+      [
+       "Intercostal artery",
+       "肋间动脉"
+      ],
+      [
+       "Intercostal nerve",
+       "肋间神经"
+      ],
+      [
+       "Sacrospinous ligament",
+       "骶棘韧带"
+      ],
+      [
+       "Ischial spine",
+       "坐骨棘"
+      ],
+      [
+       "Greater sciatic foramen",
+       "坐骨大孔"
+      ],
+      [
+       "Lesser sciatic foramen",
+       "坐骨小孔"
+      ],
+      [
+       "Sacrotuberous ligament",
+       "骶结节韧带"
+      ],
+      [
+       "Ischial tuberosity",
+       "坐骨结节"
+      ],
+      [
+       "Coccyx",
+       "尾骨"
+      ],
+      [
+       "Pubic arch",
+       "耻骨弓"
+      ],
+      [
+       "Pubic symphysis",
+       "耻骨联合"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Key: what each letter marks",
+     "zh": "答案对照：每个字母指什么"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Letter<span class=\"translation\" lang=\"zh-Hans\">字母</span></th><th>Landmark<span class=\"translation\" lang=\"zh-Hans\">标志</span></th><th>What attaches or passes here<span class=\"translation\" lang=\"zh-Hans\">附着或经过的结构</span></th></tr></thead><tbody><tr><th><span lang=\"en\">A</span></th><td><span lang=\"en\">Jugular notch</span><span class=\"translation\" lang=\"zh-Hans\">颈静脉切迹</span></td><td><span lang=\"en\">The shallow, U-shaped dip on the upper border of the manubrium, felt between the medial ends of the two clavicles; the upper end of the anterior median line used for proportional measurement on the chest.</span><span class=\"translation\" lang=\"zh-Hans\">胸骨柄上缘的浅 U 形凹陷，可在两侧锁骨内侧端之间摸到；胸部骨度分寸所用前正中线的上端。</span></td></tr><tr><th><span lang=\"en\">B</span></th><td><span lang=\"en\">Manubrium</span><span class=\"translation\" lang=\"zh-Hans\">胸骨柄</span></td><td><span lang=\"en\">The upper of the three parts of the sternum; the jugular notch is on its upper border, and it meets the body of the sternum at the sternal angle.</span><span class=\"translation\" lang=\"zh-Hans\">胸骨三部分中的最上部；上缘有颈静脉切迹，与胸骨体在胸骨角相接。</span></td></tr><tr><th><span lang=\"en\">C</span></th><td><span lang=\"en\">Sternal angle</span><span class=\"translation\" lang=\"zh-Hans\">胸骨角</span></td><td><span lang=\"en\">The transverse ridge where the manubrium meets the body of the sternum. The second costal cartilage attaches beside it, so the second rib is found here and the ribs are counted down from it; it lies at about the level of the T4–T5 vertebrae.</span><span class=\"translation\" lang=\"zh-Hans\">胸骨柄与胸骨体相接处的横嵴。第 2 肋软骨附着在它旁边，所以在这里找到第 2 肋，再向下数其他肋；它约平第 4–5 胸椎。</span></td></tr><tr><th><span lang=\"en\">D</span></th><td><span lang=\"en\">Body of sternum</span><span class=\"translation\" lang=\"zh-Hans\">胸骨体</span></td><td><span lang=\"en\">The middle part of the sternum; costal cartilages join it at the sternocostal joints, and transversus thoracis arises from the back of its lower third.</span><span class=\"translation\" lang=\"zh-Hans\">胸骨的中部；肋软骨经胸肋关节连到它上面，胸横肌起于它下三分之一的后面。</span></td></tr><tr><th><span lang=\"en\">E</span></th><td><span lang=\"en\">Xiphoid process</span><span class=\"translation\" lang=\"zh-Hans\">剑突</span></td><td><span lang=\"en\">The lowest part of the sternum. The sternal part of the diaphragm arises from its back, rectus abdominis inserts onto it and onto costal cartilages 5–7, and the linea alba runs from it to the pubic symphysis. The level of its tip is given as T10 by one source and T8–T9 by another.</span><span class=\"translation\" lang=\"zh-Hans\">胸骨的最下部。膈的胸骨部起于它的后面，腹直肌止于它和第 5–7 肋软骨，白线从它延伸到耻骨联合。剑突尖的平面一份资料写第 10 胸椎，另一份写第 8–9 胸椎。</span></td></tr><tr><th><span lang=\"en\">F</span></th><td><span lang=\"en\">Costal cartilage</span><span class=\"translation\" lang=\"zh-Hans\">肋软骨</span></td><td><span lang=\"en\">The bar of hyaline cartilage that continues each rib forward: those of ribs 1–7 reach the sternum directly, those of ribs 8–10 join the cartilage above, and those of ribs 11–12 end in the abdominal wall muscles. The 3D model has none; the figure draws them schematically.</span><span class=\"translation\" lang=\"zh-Hans\">每根肋骨向前延续的透明软骨条：第 1–7 肋的直接连到胸骨，第 8–10 肋的连到上一肋的肋软骨，第 11–12 肋的止于腹壁肌内。3D 模型没有肋软骨，图中为示意补画。</span></td></tr><tr><th><span lang=\"en\">G</span></th><td><span lang=\"en\">Costal margin</span><span class=\"translation\" lang=\"zh-Hans\">肋弓</span></td><td><span lang=\"en\">The lower edge of the front of the thoracic cage, formed by the joined costal cartilages of ribs 7–10 running down and outward from the xiphisternal junction; the thoraco-abdominal nerves pass behind it. The chapter notes that this definition is the standard anatomical one and that its pages use the term without defining it.</span><span class=\"translation\" lang=\"zh-Hans\">胸廓前部的下缘，由第 7–10 肋的肋软骨相连而成，自剑胸结合向外下方走行；胸腹神经从它后方穿过。章节注明这是通行的解剖学定义，所引网页只使用这个词而没有给出定义。</span></td></tr><tr><th><span lang=\"en\">H</span></th><td><span lang=\"en\">Floating ribs</span><span class=\"translation\" lang=\"zh-Hans\">浮肋</span></td><td><span lang=\"en\">Ribs 11 and 12, whose cartilages end in the abdominal wall muscles. Ribs 1–7 are true ribs and ribs 8–12 false ribs.</span><span class=\"translation\" lang=\"zh-Hans\">第 11、12 肋，其肋软骨止于腹壁肌内。第 1–7 肋是真肋，第 8–12 肋是假肋。</span></td></tr><tr><th><span lang=\"en\">I</span></th><td><span lang=\"en\">T4–T5 level</span><span class=\"translation\" lang=\"zh-Hans\">第 4–5 胸椎平面</span></td><td><span lang=\"en\">The vertebral level of the sternal angle (about T4–T5), reached by carrying the sternal angle straight back.</span><span class=\"translation\" lang=\"zh-Hans\">胸骨角所平对的椎骨平面（约第 4–5 胸椎）：从胸骨角水平向后即到。</span></td></tr><tr><th><span lang=\"en\">J</span></th><td><span lang=\"en\">Costal groove</span><span class=\"translation\" lang=\"zh-Hans\">肋沟</span></td><td><span lang=\"en\">Runs along the inner surface of the lower border of the rib and shelters the intercostal vein, artery and nerve, in that order from above down.</span><span class=\"translation\" lang=\"zh-Hans\">沿肋骨下缘的内面走行，容纳并保护肋间静脉、动脉和神经，三者自上而下依次排列。</span></td></tr><tr><th><span lang=\"en\">K, L, M</span></th><td><span lang=\"en\">Intercostal vein, artery and nerve</span><span class=\"translation\" lang=\"zh-Hans\">肋间静脉、动脉、神经</span></td><td><span lang=\"en\">They run between the internal intercostals and the innermost layer, in the costal groove, vein above, then artery, then nerve.</span><span class=\"translation\" lang=\"zh-Hans\">走在肋间内肌与最内层之间的肋沟里，自上而下为静脉、动脉、神经。</span></td></tr><tr><th><span lang=\"en\">N</span></th><td><span lang=\"en\">External intercostals</span><span class=\"translation\" lang=\"zh-Hans\">肋间外肌</span></td><td><span lang=\"en\">The outer layer; fibres run downward and forward, and the muscle is replaced by a membrane near the sternum.</span><span class=\"translation\" lang=\"zh-Hans\">外层；纤维向前下走，近胸骨处由膜代替。</span></td></tr><tr><th><span lang=\"en\">O</span></th><td><span lang=\"en\">Internal intercostals</span><span class=\"translation\" lang=\"zh-Hans\">肋间内肌</span></td><td><span lang=\"en\">The middle layer; fibres run downward and backward, at right angles to the external layer, and are replaced by a membrane behind the angle of the rib.</span><span class=\"translation\" lang=\"zh-Hans\">中层；纤维向后下走，与外层垂直，在肋角以后由膜代替。</span></td></tr><tr><th><span lang=\"en\">P</span></th><td><span lang=\"en\">Innermost intercostals</span><span class=\"translation\" lang=\"zh-Hans\">肋间最内肌</span></td><td><span lang=\"en\">The side part of the innermost layer (transversus thoracis is its front part, the subcostal muscles its back part).</span><span class=\"translation\" lang=\"zh-Hans\">最内层的外侧部分（前方部分是胸横肌，后方部分是肋下肌）。</span></td></tr><tr><th><span lang=\"en\">Q</span></th><td><span lang=\"en\">Parietal pleura</span><span class=\"translation\" lang=\"zh-Hans\">壁层胸膜</span></td><td><span lang=\"en\">Lies deep to the muscles, with the endothoracic fascia (the line just outside it in the figure) between them.</span><span class=\"translation\" lang=\"zh-Hans\">位于肌层深面，它与肌层之间是胸内筋膜（图中紧贴其外侧的线）。</span></td></tr><tr><th><span lang=\"en\">R</span></th><td><span lang=\"en\">Needle or chest drain path</span><span class=\"translation\" lang=\"zh-Hans\">穿刺针或胸腔引流管的路径</span></td><td><span lang=\"en\">Along the upper border of the rib below, away from the vessels and nerve in the costal groove of the rib above.</span><span class=\"translation\" lang=\"zh-Hans\">贴着下一肋的上缘进入，避开上一肋肋沟里的血管和神经。</span></td></tr><tr><th><span lang=\"en\">S</span></th><td><span lang=\"en\">Sacrospinous ligament</span><span class=\"translation\" lang=\"zh-Hans\">骶棘韧带</span></td><td><span lang=\"en\">Runs from the sacrum to the ischial spine and turns the greater sciatic notch into the greater sciatic foramen; coccygeus lies on its pelvic surface.</span><span class=\"translation\" lang=\"zh-Hans\">从骶骨连到坐骨棘，把坐骨大切迹围成坐骨大孔；尾骨肌贴在它的盆面上。</span></td></tr><tr><th><span lang=\"en\">T</span></th><td><span lang=\"en\">Ischial spine</span><span class=\"translation\" lang=\"zh-Hans\">坐骨棘</span></td><td><span lang=\"en\">The pointed projection on the posterior border of the ischium. Coccygeus, the back end of the tendinous arch of levator ani and the sacrospinous ligament attach to it, and iliococcygeus arises from it; the pudendal nerve hooks around it, which makes it the landmark for a pudendal nerve block.</span><span class=\"translation\" lang=\"zh-Hans\">坐骨后缘的尖形突起。尾骨肌、肛提肌腱弓的后端和骶棘韧带附着于此，髂骨尾骨肌也起于此；阴部神经绕过它，因此它是阴部神经阻滞的定位标志。</span></td></tr><tr><th><span lang=\"en\">U</span></th><td><span lang=\"en\">Greater sciatic foramen</span><span class=\"translation\" lang=\"zh-Hans\">坐骨大孔</span></td><td><span lang=\"en\">Above the sacrospinous ligament; the pudendal nerve leaves the pelvis through it, below piriformis.</span><span class=\"translation\" lang=\"zh-Hans\">在骶棘韧带上方；阴部神经经此孔、在梨状肌下方出骨盆。</span></td></tr><tr><th><span lang=\"en\">V</span></th><td><span lang=\"en\">Sacrotuberous ligament</span><span class=\"translation\" lang=\"zh-Hans\">骶结节韧带</span></td><td><span lang=\"en\">Completes the lesser sciatic foramen below the sacrospinous ligament (the pudendal nerve re-enters through that foramen and runs on in the pudendal canal on the lateral wall of the ischioanal fossa), and with the ischial tuberosities forms the side boundaries of the outlet.</span><span class=\"translation\" lang=\"zh-Hans\">在骶棘韧带下方围成坐骨小孔（阴部神经经此孔返回，继续在坐骨肛门窝外侧壁的阴部管内走行），并与坐骨结节一起构成骨盆下口的两侧界。</span></td></tr><tr><th><span lang=\"en\">W</span></th><td><span lang=\"en\">Ischial tuberosity</span><span class=\"translation\" lang=\"zh-Hans\">坐骨结节</span></td><td><span lang=\"en\">The thick posteroinferior part of the ischium that carries the body weight in sitting. The line joining the two tuberosities divides the perineum into the urogenital triangle in front (1) and the anal triangle behind (2).</span><span class=\"translation\" lang=\"zh-Hans\">坐骨后下部的粗大部分，坐位时承受体重。两侧坐骨结节的连线把会阴分为前方的尿生殖三角（1）和后方的肛门三角（2）。</span></td></tr><tr><th><span lang=\"en\">X</span></th><td><span lang=\"en\">Coccyx (tip)</span><span class=\"translation\" lang=\"zh-Hans\">尾骨（尖）</span></td><td><span lang=\"en\">The tip of the coccyx is the back boundary of the outlet. Pubococcygeus and iliococcygeus insert onto the coccyx and the anococcygeal ligament, and coccygeus onto the lateral margin of the lower sacrum and coccyx.</span><span class=\"translation\" lang=\"zh-Hans\">尾骨尖是骨盆下口的后界。耻骨尾骨肌和髂骨尾骨肌止于尾骨和肛尾韧带，尾骨肌止于骶骨下部和尾骨的外侧缘。</span></td></tr><tr><th><span lang=\"en\">Y</span></th><td><span lang=\"en\">Pubic arch</span><span class=\"translation\" lang=\"zh-Hans\">耻骨弓</span></td><td><span lang=\"en\">The front boundary of the pelvic outlet.</span><span class=\"translation\" lang=\"zh-Hans\">骨盆下口的前界。</span></td></tr><tr><th><span lang=\"en\">Z</span></th><td><span lang=\"en\">Pubic symphysis</span><span class=\"translation\" lang=\"zh-Hans\">耻骨联合</span></td><td><span lang=\"en\">Where the two pubic bones meet. Puborectalis and pubococcygeus arise from the back of the body of the pubis beside it.</span><span class=\"translation\" lang=\"zh-Hans\">两侧耻骨相接处。耻骨直肠肌和耻骨尾骨肌起于其两旁耻骨体的后面。</span></td></tr></tbody></table></div>",
+     "md": "| Letter 字母 | Landmark 标志 | What attaches or passes here 附着或经过的结构 |\n| --- | --- | --- |\n| A | Jugular notch 颈静脉切迹 | The shallow, U-shaped dip on the upper border of the manubrium, felt between the medial ends of the two clavicles; the upper end of the anterior median line used for proportional measurement on the chest. 胸骨柄上缘的浅 U 形凹陷，可在两侧锁骨内侧端之间摸到；胸部骨度分寸所用前正中线的上端。 |\n| B | Manubrium 胸骨柄 | The upper of the three parts of the sternum; the jugular notch is on its upper border, and it meets the body of the sternum at the sternal angle. 胸骨三部分中的最上部；上缘有颈静脉切迹，与胸骨体在胸骨角相接。 |\n| C | Sternal angle 胸骨角 | The transverse ridge where the manubrium meets the body of the sternum. The second costal cartilage attaches beside it, so the second rib is found here and the ribs are counted down from it; it lies at about the level of the T4–T5 vertebrae. 胸骨柄与胸骨体相接处的横嵴。第 2 肋软骨附着在它旁边，所以在这里找到第 2 肋，再向下数其他肋；它约平第 4–5 胸椎。 |\n| D | Body of sternum 胸骨体 | The middle part of the sternum; costal cartilages join it at the sternocostal joints, and transversus thoracis arises from the back of its lower third. 胸骨的中部；肋软骨经胸肋关节连到它上面，胸横肌起于它下三分之一的后面。 |\n| E | Xiphoid process 剑突 | The lowest part of the sternum. The sternal part of the diaphragm arises from its back, rectus abdominis inserts onto it and onto costal cartilages 5–7, and the linea alba runs from it to the pubic symphysis. The level of its tip is given as T10 by one source and T8–T9 by another. 胸骨的最下部。膈的胸骨部起于它的后面，腹直肌止于它和第 5–7 肋软骨，白线从它延伸到耻骨联合。剑突尖的平面一份资料写第 10 胸椎，另一份写第 8–9 胸椎。 |\n| F | Costal cartilage 肋软骨 | The bar of hyaline cartilage that continues each rib forward: those of ribs 1–7 reach the sternum directly, those of ribs 8–10 join the cartilage above, and those of ribs 11–12 end in the abdominal wall muscles. The 3D model has none; the figure draws them schematically. 每根肋骨向前延续的透明软骨条：第 1–7 肋的直接连到胸骨，第 8–10 肋的连到上一肋的肋软骨，第 11–12 肋的止于腹壁肌内。3D 模型没有肋软骨，图中为示意补画。 |\n| G | Costal margin 肋弓 | The lower edge of the front of the thoracic cage, formed by the joined costal cartilages of ribs 7–10 running down and outward from the xiphisternal junction; the thoraco-abdominal nerves pass behind it. The chapter notes that this definition is the standard anatomical one and that its pages use the term without defining it. 胸廓前部的下缘，由第 7–10 肋的肋软骨相连而成，自剑胸结合向外下方走行；胸腹神经从它后方穿过。章节注明这是通行的解剖学定义，所引网页只使用这个词而没有给出定义。 |\n| H | Floating ribs 浮肋 | Ribs 11 and 12, whose cartilages end in the abdominal wall muscles. Ribs 1–7 are true ribs and ribs 8–12 false ribs. 第 11、12 肋，其肋软骨止于腹壁肌内。第 1–7 肋是真肋，第 8–12 肋是假肋。 |\n| I | T4–T5 level 第 4–5 胸椎平面 | The vertebral level of the sternal angle (about T4–T5), reached by carrying the sternal angle straight back. 胸骨角所平对的椎骨平面（约第 4–5 胸椎）：从胸骨角水平向后即到。 |\n| J | Costal groove 肋沟 | Runs along the inner surface of the lower border of the rib and shelters the intercostal vein, artery and nerve, in that order from above down. 沿肋骨下缘的内面走行，容纳并保护肋间静脉、动脉和神经，三者自上而下依次排列。 |\n| K, L, M | Intercostal vein, artery and nerve 肋间静脉、动脉、神经 | They run between the internal intercostals and the innermost layer, in the costal groove, vein above, then artery, then nerve. 走在肋间内肌与最内层之间的肋沟里，自上而下为静脉、动脉、神经。 |\n| N | External intercostals 肋间外肌 | The outer layer; fibres run downward and forward, and the muscle is replaced by a membrane near the sternum. 外层；纤维向前下走，近胸骨处由膜代替。 |\n| O | Internal intercostals 肋间内肌 | The middle layer; fibres run downward and backward, at right angles to the external layer, and are replaced by a membrane behind the angle of the rib. 中层；纤维向后下走，与外层垂直，在肋角以后由膜代替。 |\n| P | Innermost intercostals 肋间最内肌 | The side part of the innermost layer (transversus thoracis is its front part, the subcostal muscles its back part). 最内层的外侧部分（前方部分是胸横肌，后方部分是肋下肌）。 |\n| Q | Parietal pleura 壁层胸膜 | Lies deep to the muscles, with the endothoracic fascia (the line just outside it in the figure) between them. 位于肌层深面，它与肌层之间是胸内筋膜（图中紧贴其外侧的线）。 |\n| R | Needle or chest drain path 穿刺针或胸腔引流管的路径 | Along the upper border of the rib below, away from the vessels and nerve in the costal groove of the rib above. 贴着下一肋的上缘进入，避开上一肋肋沟里的血管和神经。 |\n| S | Sacrospinous ligament 骶棘韧带 | Runs from the sacrum to the ischial spine and turns the greater sciatic notch into the greater sciatic foramen; coccygeus lies on its pelvic surface. 从骶骨连到坐骨棘，把坐骨大切迹围成坐骨大孔；尾骨肌贴在它的盆面上。 |\n| T | Ischial spine 坐骨棘 | The pointed projection on the posterior border of the ischium. Coccygeus, the back end of the tendinous arch of levator ani and the sacrospinous ligament attach to it, and iliococcygeus arises from it; the pudendal nerve hooks around it, which makes it the landmark for a pudendal nerve block. 坐骨后缘的尖形突起。尾骨肌、肛提肌腱弓的后端和骶棘韧带附着于此，髂骨尾骨肌也起于此；阴部神经绕过它，因此它是阴部神经阻滞的定位标志。 |\n| U | Greater sciatic foramen 坐骨大孔 | Above the sacrospinous ligament; the pudendal nerve leaves the pelvis through it, below piriformis. 在骶棘韧带上方；阴部神经经此孔、在梨状肌下方出骨盆。 |\n| V | Sacrotuberous ligament 骶结节韧带 | Completes the lesser sciatic foramen below the sacrospinous ligament (the pudendal nerve re-enters through that foramen and runs on in the pudendal canal on the lateral wall of the ischioanal fossa), and with the ischial tuberosities forms the side boundaries of the outlet. 在骶棘韧带下方围成坐骨小孔（阴部神经经此孔返回，继续在坐骨肛门窝外侧壁的阴部管内走行），并与坐骨结节一起构成骨盆下口的两侧界。 |\n| W | Ischial tuberosity 坐骨结节 | The thick posteroinferior part of the ischium that carries the body weight in sitting. The line joining the two tuberosities divides the perineum into the urogenital triangle in front (1) and the anal triangle behind (2). 坐骨后下部的粗大部分，坐位时承受体重。两侧坐骨结节的连线把会阴分为前方的尿生殖三角（1）和后方的肛门三角（2）。 |\n| X | Coccyx (tip) 尾骨（尖） | The tip of the coccyx is the back boundary of the outlet. Pubococcygeus and iliococcygeus insert onto the coccyx and the anococcygeal ligament, and coccygeus onto the lateral margin of the lower sacrum and coccyx. 尾骨尖是骨盆下口的后界。耻骨尾骨肌和髂骨尾骨肌止于尾骨和肛尾韧带，尾骨肌止于骶骨下部和尾骨的外侧缘。 |\n| Y | Pubic arch 耻骨弓 | The front boundary of the pelvic outlet. 骨盆下口的前界。 |\n| Z | Pubic symphysis 耻骨联合 | Where the two pubic bones meet. Puborectalis and pubococcygeus arise from the back of the body of the pubis beside it. 两侧耻骨相接处。耻骨直肠肌和耻骨尾骨肌起于其两旁耻骨体的后面。 |"
+    },
+    {
+     "t": "p",
+     "en": "Palpation from the chapter: slide down from the jugular notch to the ridge of the sternal angle; the second rib is beside it, and below it is the second intercostal space, so count down obliquely along the side of the sternum. Follow the body of the sternum down to the xiphoid process, then follow the costal margin outward and down to the free ends of the eleventh and twelfth ribs. In side lying, the ischial tuberosity is the bone that takes weight in sitting, and the tip of the coccyx lies in the midline above the anus.",
+     "zh": "章节里的触诊：从颈静脉切迹向下滑，摸到胸骨角的横嵴，它旁边就是第 2 肋；第 2 肋下方是第 2 肋间隙，沿胸骨旁斜向下数。沿胸骨体向下摸到剑突，再沿肋弓向外下方摸到第 11、12 肋的游离端。侧卧位，坐骨结节是坐位时承重的骨，尾骨尖在肛门上方的正中线上。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "① The sternal angle marks the second costal cartilage, not the first: count from the second rib beside it. ② The costal groove is on the lower border of a rib, on its inner surface, so a needle goes in along the upper border of the rib below. ③ The costal margin (肋弓) is the cartilages of ribs 7–10 at the front; the angle of the rib (肋角) is where a rib turns forward at the back; the Chinese names, 肋弓 and 肋角, differ by one character. ④ The sacrospinous ligament goes to the ischial spine and the sacrotuberous ligament to the ischial tuberosity: spine and spinous, tuberosity and tuberous. ⑤ Sources differ on the level of the tip of the xiphoid process: T10 in one, T8–T9 in another.",
+     "zh": "① 胸骨角标志的是第 2 肋软骨，不是第 1：从它旁边的第 2 肋开始数。② 肋沟在肋骨下缘的内面，所以穿刺针贴着下一肋的上缘进入。③ 肋弓是前方第 7–10 肋的肋软骨；肋角是肋骨在后方转向前的地方，两者只差一个字。④ 骶棘韧带到坐骨棘，骶结节韧带到坐骨结节：“棘”对“棘”，“结节”对“结节”。⑤ 剑突尖的平面来源不一致：一份写第 10 胸椎，另一份写第 8–9 胸椎。"
+    },
+    {
+     "t": "h3",
+     "en": "Pronunciation",
+     "zh": "读音"
+    },
+    {
+     "t": "pron_table",
+     "terms": [
+      "Jugular notch",
+      "Manubrium",
+      "Sternal angle",
+      "Body of sternum",
+      "Xiphoid process",
+      "Costal cartilage",
+      "Costal margin",
+      "Floating ribs",
+      "Costal groove",
+      "Intercostal vein",
+      "Intercostal artery",
+      "Intercostal nerve",
+      "Sacrospinous ligament",
+      "Ischial spine",
+      "Greater sciatic foramen",
+      "Lesser sciatic foramen",
+      "Sacrotuberous ligament",
+      "Ischial tuberosity",
+      "Coccyx",
+      "Pubic arch",
+      "Pubic symphysis",
+      "Thoracic cage",
+      "Pelvic outlet",
+      "Angle of rib",
+      "External intercostals",
+      "Internal intercostals",
+      "Innermost intercostals",
+      "Parietal pleura",
+      "Urogenital triangle",
+      "Anal triangle"
+     ],
+     "zh_map": {
+      "Jugular notch": "颈静脉切迹",
+      "Manubrium": "胸骨柄",
+      "Sternal angle": "胸骨角",
+      "Body of sternum": "胸骨体",
+      "Xiphoid process": "剑突",
+      "Costal cartilage": "肋软骨",
+      "Costal margin": "肋弓",
+      "Floating ribs": "浮肋",
+      "Costal groove": "肋沟",
+      "Intercostal vein": "肋间静脉",
+      "Intercostal artery": "肋间动脉",
+      "Intercostal nerve": "肋间神经",
+      "Sacrospinous ligament": "骶棘韧带",
+      "Ischial spine": "坐骨棘",
+      "Greater sciatic foramen": "坐骨大孔",
+      "Lesser sciatic foramen": "坐骨小孔",
+      "Sacrotuberous ligament": "骶结节韧带",
+      "Ischial tuberosity": "坐骨结节",
+      "Coccyx": "尾骨",
+      "Pubic arch": "耻骨弓",
+      "Pubic symphysis": "耻骨联合",
+      "Thoracic cage": "胸廓",
+      "Pelvic outlet": "骨盆下口",
+      "Angle of rib": "肋角",
+      "External intercostals": "肋间外肌",
+      "Internal intercostals": "肋间内肌",
+      "Innermost intercostals": "肋间最内肌",
+      "Parietal pleura": "壁层胸膜",
+      "Urogenital triangle": "尿生殖三角",
+      "Anal triangle": "肛门三角"
+     }
+    }
+   ],
+   "check": [],
+   "take": [
+    "Front of the chest: jugular notch, manubrium, sternal angle (second rib, T4–T5), body, xiphoid; cartilages 7–10 make the costal margin, ribs 11–12 float. In each space the vein, artery and nerve hide under the rib above, so go in above the rib below. The outlet is a diamond: pubic arch in front, ischial tuberosities and sacrotuberous ligaments at the sides, coccyx tip behind; the line between the tuberosities splits it into the urogenital and anal triangles.",
+    "胸前：颈静脉切迹、胸骨柄、胸骨角（第 2 肋，平第 4–5 胸椎）、胸骨体、剑突；第 7–10 肋软骨组成肋弓，第 11–12 肋是浮肋。每个肋间隙里静脉、动脉、神经藏在上一肋下缘，所以从下一肋上缘进针。骨盆下口像菱形：前为耻骨弓，两侧为坐骨结节和骶结节韧带，后为尾骨尖；两侧坐骨结节的连线把它分为尿生殖三角和肛门三角。"
+   ],
+   "bridge": [
+    "new-sui-pathway",
+    "Back to chapter 01: the pathway these landmarks support. 回到 01 章：这些标志支撑的流程。",
+    "01 Stress incontinence"
+   ]
+  }
+ ]
+}

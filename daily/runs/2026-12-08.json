@@ -1,0 +1,387 @@
+{
+ "date": "2026-12-08",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-08T02:08:08+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 9,
+      "chapter": "thorax-abdomen",
+      "entries": [
+       [
+        "N-2",
+        [
+         "Stress urinary incontinence 压力性尿失禁：检测到治疗"
+        ],
+        [
+         "F-2",
+         "F-1"
+        ]
+       ],
+       [
+        "O-2",
+        [
+         "Thoracic cage 胸廓骨性标志（胸骨角、肋弓、肋沟）",
+         "Pelvic outlet 骨盆下口标志（坐骨棘、坐骨结节、尾骨）"
+        ],
+        [
+         "F-6",
+         "F-9"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-08T02:40:30+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-08/content.json",
+      "figures": "daily/days/2026-12-08/figures.py",
+      "fingerprint": "57f0e64718086cbd"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-08T04:22:46+00:00",
+     "evidence": {
+      "svgs": [
+       "01-咳嗽时尿道如何保持关闭.svg",
+       "02-胸廓骨性标志-看图标注.svg",
+       "03-肋间隙纵切面-看图标注.svg",
+       "04-骨盆下口标志-看图标注.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-08T04:22:46+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-08T04:22:46+00:00",
+     "evidence": {
+      "date": "2026-12-08",
+      "out": "2026-12-08-第9周-压力性尿失禁与胸廓和骨盆下口标志",
+      "chapters": 2,
+      "figure_occurrences": 4,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04"
+      ],
+      "model_links": [],
+      "html_bytes": 470437
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-08T04:22:52+00:00",
+     "evidence": {
+      "figures": 4,
+      "say_buttons": 123,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 39
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-08T04:23:46+00:00",
+     "evidence": {
+      "viewed": 39,
+      "notes": "Viewed all 39 screenshots from the 04:22 UTC build one by one. Page: bilingual EN-first text in both chapters, key-term cards and pronunciation tables render with stress respelling and IPA, referral table readable, pitfall boxes, self-tests and the spelling block render; the sources note now sits after the list and says 'listed here'; pitfall 4 reads 'not routine extras; consider them when she cannot contract effectively'. Mobile top fits the 390 px width. Figure 01: panel A labels sit beside th",
+      "fixed": [
+       "Five rounds of source and translation fact-checking; about 140 wording, citation and translation fixes applied, including abstract-only flags at first mention and NICE recommendation numbers",
+       "Figure 01 relabelled: vagina front wall and endopelvic fascia marked as parts of the support layer, panel C stretched-layer label, three-line note on DeLancey 1994 and the dashed levator ani",
+       "Figure 02 note shortened to the schematic cartilage bars and the C to I line; figure 03 note cut to one line so it does not name the answer",
+       "Figure 04 panel B gets a second W tag so both ischial tuberosities are labelled",
+       "Figure 02, 03 and 04 captions rewritten so they no longer give away the self-test answers",
+       "Pronunciations added for parietal pleura, urogenital triangle and anal triangle (Merriam-Webster medical) and the intercostal muscles",
+       "Pitfall 4 reworded to match NICE (consider, not routine); sources note says 'listed here' because it renders after the list"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-08T04:23:46+00:00",
+     "evidence": {
+      "entries": 18,
+      "learned_acupoints": 24,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-08/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-08T04:23:46+00:00",
+     "evidence": {
+      "cards": 53,
+      "acupoints": 36,
+      "muscles": 17,
+      "due_on_2026-12-08": 8
+     }
+    }
+   },
+   "started": "2026-12-08T02:08:08+00:00",
+   "fingerprint": "a814770c38f112aa"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-08T02:08:08+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T02:08:08+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T02:40:30+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T02:40:30+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T02:40:30+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T02:40:30+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T02:40:44+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T02:40:44+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T03:02:05+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:02:05+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:02:06+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:02:12+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:02:12+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T03:23:21+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:23:21+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:23:21+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:23:27+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:23:27+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T03:43:35+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:43:35+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:43:35+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:43:41+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T03:43:41+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T04:00:41+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:00:41+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:00:41+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:00:47+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:00:47+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T04:20:29+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:20:29+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:20:29+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:20:35+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:20:35+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T04:22:46+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:22:46+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:22:46+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:22:52+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:22:52+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-08T04:23:46+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:23:46+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-08T04:23:46+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "out": "2026-12-08-第9周-压力性尿失禁与胸廓和骨盆下口标志"
+}

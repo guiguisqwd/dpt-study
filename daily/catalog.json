@@ -2,6 +2,45 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-08",
+   "day": null,
+   "week": 9,
+   "chapter": "thorax-abdomen",
+   "kind": "supplement",
+   "out": "2026-12-08-第9周-压力性尿失禁与胸廓和骨盆下口标志",
+   "title": {
+    "zh": "压力性尿失禁：从检查到治疗 · 胸廓与骨盆下口的骨性标志",
+    "en": "Stress urinary incontinence, from assessment to treatment · bony landmarks of the thoracic cage and pelvic outlet"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "病理学/盆部/压力性尿失禁",
+     "检查评估/盆底/压力性尿失禁",
+     "检查评估/鉴别诊断与红旗征",
+     "康复干预/盆底/盆底肌训练与宣教",
+     "循证方法学/系统综述与随机对照试验",
+     "中医针灸对照/针刺与干针证据",
+     "解剖学/胸部/胸廓/骨性标志",
+     "解剖学/盆部/骨盆下口标志"
+    ],
+    "horizontal": [
+     "结构→病理→干预链",
+     "特殊检查",
+     "学术争议",
+     "来源不一致",
+     "看图标注",
+     "记忆法",
+     "体表定位/骨性标志",
+     "针刺安全/危险结构"
+    ]
+   },
+   "figures": 4,
+   "path": "daily/2026-12-08/index.html",
+   "md": "daily/2026-12-08/2026-12-08-第9周-压力性尿失禁与胸廓和骨盆下口标志.md"
+  },
+  {
    "date": "2026-12-07",
    "day": null,
    "week": 9,

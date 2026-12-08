@@ -1,0 +1,27 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-08/build/2026-12-08-第9周-压力性尿失禁与胸廓和骨盆下口标志.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-sui-pathway",
+    "consolidate-bony-landmarks"
+  ],
+  "figures": 4,
+  "say_buttons": 123,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/chapter-new-sui-pathway.png",
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/chapter-consolidate-bony-landmarks.png",
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-08/build/qa/figure-04.png"
+  ],
+  "flashcards": 0
+}
