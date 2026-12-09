@@ -2,6 +2,45 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-09",
+   "day": null,
+   "week": 9,
+   "chapter": "thorax-abdomen",
+   "kind": "supplement",
+   "out": "2026-12-09-第9周-产后腹直肌分离案例与肋间神经和阴部神经",
+   "title": {
+    "zh": "产后腹直肌分离教学案例 · 肋间神经与阴部神经",
+    "en": "A teaching case of postpartum diastasis recti abdominis · the intercostal and pudendal nerves"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "病理学/腹部/腹直肌分离",
+     "检查评估/腹部/腹直肌间距",
+     "检查评估/鉴别诊断与红旗征",
+     "康复干预/腹部/产后腹肌训练与宣教",
+     "康复干预/盆底/盆底肌训练与宣教",
+     "康复干预/重返运动/产后恢复跑步",
+     "神经科学/周围神经/肋间神经",
+     "神经科学/周围神经/阴部神经",
+     "神经科学/皮节与肌节",
+     "解剖学/腹部/腹前外侧壁/白线与腹直肌鞘"
+    ],
+    "horizontal": [
+     "结构→病理→干预链",
+     "教学案例(SOAP)",
+     "英文临床沟通",
+     "来源不一致",
+     "学术争议",
+     "神经卡压"
+    ]
+   },
+   "figures": 5,
+   "path": "daily/2026-12-09/index.html",
+   "md": "daily/2026-12-09/2026-12-09-第9周-产后腹直肌分离案例与肋间神经和阴部神经.md"
+  },
+  {
    "date": "2026-12-08",
    "day": null,
    "week": 9,

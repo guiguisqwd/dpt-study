@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-09",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-09T02:08:04+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 9,
+      "chapter": "thorax-abdomen",
+      "entries": [
+       [
+        "N-4",
+        [
+         "Postpartum diastasis recti abdominis 产后腹直肌分离案例"
+        ],
+        [
+         "F-3",
+         "F-4"
+        ]
+       ],
+       [
+        "O-4",
+        [
+         "Intercostal nerves",
+         "Pudendal nerve"
+        ],
+        [
+         "F-8",
+         "F-11"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-09T02:46:01+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-09/content.json",
+      "figures": "daily/days/2026-12-09/figures.py",
+      "fingerprint": "02790da6336a646a"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-09T05:34:00+00:00",
+     "evidence": {
+      "svgs": [
+       "01-腹直肌之间的白线与测量位置.svg",
+       "02-案例时间线与来源中的时间节点.svg",
+       "03-肋间神经的走行-章节图.svg",
+       "04-躯干壁的神经与皮节标志-章节图.svg",
+       "05-阴部神经侧面观与受压点.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-09T05:34:00+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-09T05:34:00+00:00",
+     "evidence": {
+      "date": "2026-12-09",
+      "out": "2026-12-09-第9周-产后腹直肌分离案例与肋间神经和阴部神经",
+      "chapters": 2,
+      "figure_occurrences": 5,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05"
+      ],
+      "model_links": [],
+      "html_bytes": 450914
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-09T05:34:07+00:00",
+     "evidence": {
+      "figures": 5,
+      "say_buttons": 145,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 38
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-09T05:34:45+00:00",
+     "evidence": {
+      "viewed": 38,
+      "notes": "Read all 38 screenshots one by one (top, mobile-top, chapter-new 1-17, chapter-consolidate 1-13, figures 01, 02, 03, 04, 05-1, 05-2); after the last content change re-read the three that changed (chapter-new-4, chapter-new-8, figure-01). English first everywhere; nothing cut off; tables, SOAP cards, dialogues, check questions, pronunciation tables and sources render fully on desktop and mobile. Figure 01: leaders end on costal margin, rectus abdominis, umbilicus and linea alba; level labels sit ",
+      "fixed": [
+       "Figure 02 redrawn at 1000 px wide as a numbered visit list over a time axis (the 1500 px version was scaled down and its labels were too small)",
+       "Figure 02: Swedish 2-year arrow now starts at the end of the axis and reads '>= 2 years (off the scale)' / '>= 2 年（超出本轴）'",
+       "Figure 02: Chinese lines added under the tick labels and the 2-year marker; 60.0% label moved clear of the NHS dashed line",
+       "Figure 05: label order changed so the leaders no longer cross; ischial tuberosity label moved below the pudendal-canal leader; piriformis label shortened to 'Piriformis (cut)'",
+       "Figure 01: one label pointing at all three flat-muscle bands replaced by EO/IO/TA tags inside the bands plus a key; 'Umbilicus' level label centred on its line",
+       "Chapter 02: pack reading of 'Thoraco-abdominal nerves' removed so the chapter's dictionary-checked reading is shown; listen intro rewritten to match the order of the 21 words; tag 看图标注 removed",
+       "SOAP 2 A: 'a standardised 6-month core-training programme', matching the Chinese and the Swedish guideline"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-09T05:34:45+00:00",
+     "evidence": {
+      "entries": 19,
+      "learned_acupoints": 24,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-09/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-09T05:34:45+00:00",
+     "evidence": {
+      "cards": 53,
+      "acupoints": 36,
+      "muscles": 17,
+      "due_on_2026-12-09": 0
+     }
+    }
+   },
+   "started": "2026-12-09T02:08:04+00:00",
+   "fingerprint": "67ba4549e8906fca"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-09T02:08:04+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T02:08:04+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-09T02:46:01+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T02:46:01+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T02:46:01+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "failed"
+  },
+  {
+   "at": "2026-12-09T03:11:14+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T03:11:14+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T03:11:14+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T03:11:21+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T03:11:21+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-09T04:46:23+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:46:23+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:46:23+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:46:30+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:46:30+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-09T04:50:45+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:50:45+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:50:45+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:50:53+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T04:50:53+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-09T05:24:32+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:24:32+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:24:32+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:24:39+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:24:39+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-09T05:34:00+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:34:00+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:34:00+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:34:07+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:34:07+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-09T05:34:45+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:34:45+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-09T05:34:45+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "out": "2026-12-09-第9周-产后腹直肌分离案例与肋间神经和阴部神经"
+}

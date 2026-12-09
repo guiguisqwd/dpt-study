@@ -1,0 +1,28 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-09/build/2026-12-09-第9周-产后腹直肌分离案例与肋间神经和阴部神经.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-postpartum-dra",
+    "consolidate-intercostal-pudendal"
+  ],
+  "figures": 5,
+  "say_buttons": 145,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/chapter-new-postpartum-dra.png",
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/chapter-consolidate-intercostal-pudendal.png",
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-09/build/qa/figure-05.png"
+  ],
+  "flashcards": 0
+}
