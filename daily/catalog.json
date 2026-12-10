@@ -2,6 +2,40 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-10",
+   "day": null,
+   "week": 9,
+   "chapter": "thorax-abdomen",
+   "kind": "supplement",
+   "out": "2026-12-10-第9周-产后训练试验精读与肋头关节和肋横突关节",
+   "title": {
+    "zh": "论文精读：产后训练与腹直肌分离 · 肋头关节与肋横突关节",
+    "en": "Reading a trial of postpartum training for diastasis recti abdominis · the costovertebral and costotransverse joints"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "循证方法学/随机对照试验",
+     "循证方法学/效应量与置信区间",
+     "病理学/腹部/腹直肌分离",
+     "康复干预/腹部/产后腹肌训练与宣教",
+     "康复干预/盆底/盆底肌训练与宣教",
+     "解剖学/胸部/胸廓/肋头关节与肋横突关节",
+     "运动学/生物力学/胸廓/运动平面与轴"
+    ],
+    "horizontal": [
+     "论文精读",
+     "效应量与置信区间",
+     "来源不一致",
+     "看图标注"
+    ]
+   },
+   "figures": 3,
+   "path": "daily/2026-12-10/index.html",
+   "md": "daily/2026-12-10/2026-12-10-第9周-产后训练试验精读与肋头关节和肋横突关节.md"
+  },
+  {
    "date": "2026-12-09",
    "day": null,
    "week": 9,

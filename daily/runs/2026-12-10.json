@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-10",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-10T02:07:49+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 9,
+      "chapter": "thorax-abdomen",
+      "entries": [
+       [
+        "N-5",
+        [
+         "待定：本周论文记录还没做（需从打开的原文制作，放 daily/papers/）"
+        ],
+        [
+         "F-5"
+        ]
+       ],
+       [
+        "O-3",
+        [
+         "Costovertebral and costotransverse joints 肋头关节与肋横突关节：韧带与运动"
+        ],
+        [
+         "F-6"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-10T05:20:16+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-10/content.json",
+      "figures": "daily/days/2026-12-10/figures.py",
+      "fingerprint": "3c0165d953da0ec0"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-10T05:20:17+00:00",
+     "evidence": {
+      "svgs": [
+       "01-Gluppe-2018-两组腹直肌分离比例与相对危险度.svg",
+       "02-肋头关节与肋横突关节的韧带.svg",
+       "03-肋头关节与肋横突关节的韧带-看图标注.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-10T05:20:17+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-10T05:20:17+00:00",
+     "evidence": {
+      "date": "2026-12-10",
+      "out": "2026-12-10-第9周-产后训练试验精读与肋头关节和肋横突关节",
+      "chapters": 2,
+      "figure_occurrences": 3,
+      "figures": [
+       "01",
+       "02",
+       "03"
+      ],
+      "model_links": [],
+      "html_bytes": 288706
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-10T05:20:23+00:00",
+     "evidence": {
+      "figures": 3,
+      "say_buttons": 76,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 34
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-10T05:22:13+00:00",
+     "evidence": {
+      "viewed": 34,
+      "notes": "Read all 34 screenshots one by one. Desktop chapter pages: paper card, eight-step table, figures 01-03 in place, the four rib-joint tables, the 'where the sources differ' list, quiz (16 items, labelling key A-M), pronunciation tables, sources, take-homes and bridges all render without overlap or clipping. Mobile top: tabs, mode switch, title and timeline fit 390 px. Figure 01: bars to scale with counts, forest plot on log scale with all three intervals crossing 1, notes say the bracketed ranges ",
+      "fixed": [
+       "Eight adversarial fact-check rounds before review (confirmed findings 29/5/8/8/2/2/3/0) on the paper record, joint facts, figures and wording; all confirmed findings were fixed in the paper record, content and figures.py",
+       "Figure 01: note added that the paper prints the ranges in brackets without naming them and that the usual 95% method reproduces them (our arithmetic); figure height raised to fit",
+       "Figure 02 panel C: right-hand note now says sources differ on rib 10",
+       "Figure 02/03 round-1 fixes: lateral costotransverse band, costotransverse joint ring, label swaps and capsule arcs corrected",
+       "Figure 03: note explains that repeated letters keep one name and that the two Ks and Ls in panel C belong to two different joints"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-10T05:22:13+00:00",
+     "evidence": {
+      "entries": 20,
+      "learned_acupoints": 24,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-10/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-10T05:22:13+00:00",
+     "evidence": {
+      "cards": 53,
+      "acupoints": 36,
+      "muscles": 17,
+      "due_on_2026-12-10": 8
+     }
+    }
+   },
+   "started": "2026-12-10T02:07:49+00:00",
+   "fingerprint": "3c0165d953da0ec0"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-10T02:07:49+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T02:07:49+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-10T05:20:16+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T05:20:17+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T05:20:17+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T05:20:17+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T05:20:23+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T05:20:23+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-10T05:22:13+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T05:22:13+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-10T05:22:13+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "out": "2026-12-10-第9周-产后训练试验精读与肋头关节和肋横突关节"
+}
