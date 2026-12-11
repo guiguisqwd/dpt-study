@@ -1,0 +1,1019 @@
+{
+  "schemaVersion": 1,
+  "id": "pelvis-si",
+  "title": {
+    "en": "Pelvis and sacroiliac joint",
+    "zh": "骨盆与骶髂关节"
+  },
+  "summary": {
+    "en": "The pelvic ring: hip bones, sacrum and coccyx, the sacroiliac joints and their ligaments, the pubic symphysis and the sciatic foramina, with the sacral plexus, nutation, form and force closure, clinical tests and review.",
+    "zh": "骨盆环：髋骨、骶骨与尾骨，骶髂关节及其韧带，耻骨联合与坐骨孔，以及骶丛、点头运动、形闭合与力闭合、临床检查与复习。"
+  },
+  "region": {
+    "en": "Pelvis",
+    "zh": "骨盆"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "sacrum",
+    "terms": [
+      {
+        "id": "hip-bone",
+        "name": {
+          "en": "Hip bone",
+          "zh": "髋骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-hip-bone-right",
+          "left": "skeleton-hip-bone-left"
+        }
+      },
+      {
+        "id": "sacrum",
+        "name": {
+          "en": "Sacrum",
+          "zh": "骶骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-sacrum",
+          "left": "skeleton-sacrum"
+        }
+      },
+      {
+        "id": "coccyx",
+        "name": {
+          "en": "Coccyx",
+          "zh": "尾骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-coccyx",
+          "left": "skeleton-coccyx"
+        }
+      },
+      {
+        "id": "vertebra-l5",
+        "name": {
+          "en": "Vertebra L5",
+          "zh": "第 5 腰椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-l5",
+          "left": "skeleton-vertebra-l5"
+        }
+      },
+      {
+        "id": "femur",
+        "name": {
+          "en": "Femur",
+          "zh": "股骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-femur-right",
+          "left": "appendicular-skeleton-femur-left"
+        }
+      },
+      {
+        "id": "gluteus-maximus",
+        "name": {
+          "en": "Gluteus maximus",
+          "zh": "臀大肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "superficial-gluteal-muscles-gluteus-maximus-muscle-right",
+          "left": "superficial-gluteal-muscles-gluteus-maximus-muscle-left"
+        }
+      },
+      {
+        "id": "piriformis",
+        "name": {
+          "en": "Piriformis",
+          "zh": "梨状肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "deep-gluteal-muscles-piriformis-muscle-right",
+          "left": "deep-gluteal-muscles-piriformis-muscle-left"
+        }
+      },
+      {
+        "id": "coccygeus",
+        "name": {
+          "en": "Coccygeus",
+          "zh": "尾骨肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "coccygeus-muscles-coccygeus-muscle-right",
+          "left": "coccygeus-muscles-coccygeus-muscle-left"
+        }
+      },
+      {
+        "id": "multifidus-lumborum",
+        "name": {
+          "en": "Multifidus lumborum",
+          "zh": "腰多裂肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "multifidus-lumborum-muscles-multifidus-lumborum-muscle-right",
+          "left": "multifidus-lumborum-muscles-multifidus-lumborum-muscle-left"
+        }
+      },
+      {
+        "id": "biceps-femoris-long-head",
+        "name": {
+          "en": "Long head of biceps femoris",
+          "zh": "股二头肌长头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "biceps-femoris-muscles-long-head-of-biceps-femoris-right",
+          "left": "biceps-femoris-muscles-long-head-of-biceps-femoris-left"
+        }
+      }
+    ],
+    "landmarks": [],
+    "sharedAddons": [
+      "hip",
+      "lumbar",
+      "thorax-abdomen"
+    ]
+  },
+  "structures": [
+    {
+      "id": "gluteus-maximus",
+      "kind": "muscle",
+      "name": {
+        "en": "Gluteus maximus",
+        "zh": "臀大肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "gluteus-maximus"
+    },
+    {
+      "id": "piriformis",
+      "kind": "muscle",
+      "name": {
+        "en": "Piriformis",
+        "zh": "梨状肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "piriformis"
+    },
+    {
+      "id": "coccygeus",
+      "kind": "muscle",
+      "name": {
+        "en": "Coccygeus",
+        "zh": "尾骨肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "coccygeus"
+    },
+    {
+      "id": "multifidus",
+      "kind": "muscle",
+      "name": {
+        "en": "Multifidus lumborum",
+        "zh": "腰多裂肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "multifidus-lumborum",
+      "aliases": [
+        "Multifidus"
+      ]
+    },
+    {
+      "id": "biceps-femoris-long-head",
+      "kind": "muscle",
+      "name": {
+        "en": "Long head of biceps femoris",
+        "zh": "股二头肌长头"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "biceps-femoris-long-head",
+      "aliases": [
+        "Biceps femoris"
+      ]
+    },
+    {
+      "id": "latissimus-dorsi",
+      "kind": "muscle",
+      "name": {
+        "en": "Latissimus dorsi",
+        "zh": "背阔肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sacrum",
+      "kind": "bone",
+      "name": {
+        "en": "Sacrum",
+        "zh": "骶骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "coccyx",
+      "kind": "bone",
+      "name": {
+        "en": "Coccyx",
+        "zh": "尾骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "coccyx"
+    },
+    {
+      "id": "hip-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Hip bone",
+        "zh": "髋骨"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "ilium",
+      "kind": "bone",
+      "name": {
+        "en": "Ilium",
+        "zh": "髂骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "ischium",
+      "kind": "bone",
+      "name": {
+        "en": "Ischium",
+        "zh": "坐骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "pubis",
+      "kind": "bone",
+      "name": {
+        "en": "Pubis",
+        "zh": "耻骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "iliac-crest",
+      "kind": "landmark",
+      "name": {
+        "en": "Iliac crest",
+        "zh": "髂嵴"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "anterior-superior-iliac-spine",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior superior iliac spine",
+        "zh": "髂前上棘"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": "hip-bone",
+      "aliases": [
+        "ASIS"
+      ]
+    },
+    {
+      "id": "posterior-superior-iliac-spine",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior superior iliac spine",
+        "zh": "髂后上棘"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "hip-bone",
+      "aliases": [
+        "PSIS"
+      ]
+    },
+    {
+      "id": "posterior-inferior-iliac-spine",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior inferior iliac spine",
+        "zh": "髂后下棘"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "hip-bone",
+      "aliases": [
+        "PIIS"
+      ]
+    },
+    {
+      "id": "greater-sciatic-notch",
+      "kind": "landmark",
+      "name": {
+        "en": "Greater sciatic notch",
+        "zh": "坐骨大切迹"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "ischial-spine",
+      "kind": "landmark",
+      "name": {
+        "en": "Ischial spine",
+        "zh": "坐骨棘"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "ischial-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Ischial tuberosity",
+        "zh": "坐骨结节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "pubic-tubercle",
+      "kind": "landmark",
+      "name": {
+        "en": "Pubic tubercle",
+        "zh": "耻骨结节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "auricular-surface",
+      "kind": "landmark",
+      "name": {
+        "en": "Auricular surface",
+        "zh": "耳状面"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "iliac-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Iliac tuberosity",
+        "zh": "髂粗隆"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "hip-bone"
+    },
+    {
+      "id": "sacral-promontory",
+      "kind": "landmark",
+      "name": {
+        "en": "Sacral promontory",
+        "zh": "骶骨岬"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "ala-of-the-sacrum",
+      "kind": "landmark",
+      "name": {
+        "en": "Ala of the sacrum",
+        "zh": "骶骨翼"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "median-sacral-crest",
+      "kind": "landmark",
+      "name": {
+        "en": "Median sacral crest",
+        "zh": "骶正中嵴"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "posterior-sacral-foramina",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior sacral foramina",
+        "zh": "骶后孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "anterior-sacral-foramina",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior sacral foramina",
+        "zh": "骶前孔"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "sacral-hiatus",
+      "kind": "landmark",
+      "name": {
+        "en": "Sacral hiatus",
+        "zh": "骶管裂孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "greater-sciatic-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Greater sciatic foramen",
+        "zh": "坐骨大孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lesser-sciatic-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Lesser sciatic foramen",
+        "zh": "坐骨小孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sacroiliac-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Sacroiliac joint",
+        "zh": "骶髂关节"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pubic-symphysis",
+      "kind": "joint",
+      "name": {
+        "en": "Pubic symphysis",
+        "zh": "耻骨联合"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sacrococcygeal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Sacrococcygeal joint",
+        "zh": "骶尾关节"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-sacroiliac-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Anterior sacroiliac ligament",
+        "zh": "骶髂前韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "interosseous-sacroiliac-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Interosseous sacroiliac ligament",
+        "zh": "骶髂骨间韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "short-posterior-sacroiliac-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Short posterior sacroiliac ligament",
+        "zh": "骶髂后短韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "long-posterior-sacroiliac-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Long posterior sacroiliac ligament",
+        "zh": "骶髂后长韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sacrotuberous-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Sacrotuberous ligament",
+        "zh": "骶结节韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sacrospinous-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Sacrospinous ligament",
+        "zh": "骶棘韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "iliolumbar-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Iliolumbar ligament",
+        "zh": "髂腰韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "thoracolumbar-fascia",
+      "kind": "joint",
+      "name": {
+        "en": "Thoracolumbar fascia",
+        "zh": "胸腰筋膜"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sacral-plexus",
+      "kind": "nerve",
+      "name": {
+        "en": "Sacral plexus",
+        "zh": "骶丛"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lumbosacral-trunk",
+      "kind": "nerve",
+      "name": {
+        "en": "Lumbosacral trunk",
+        "zh": "腰骶干"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-gluteal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Superior gluteal nerve",
+        "zh": "臀上神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "inferior-gluteal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Inferior gluteal nerve",
+        "zh": "臀下神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sciatic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Sciatic nerve",
+        "zh": "坐骨神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-femoral-cutaneous-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Posterior femoral cutaneous nerve",
+        "zh": "股后皮神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pudendal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Pudendal nerve",
+        "zh": "阴部神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "nerve-to-piriformis",
+      "kind": "nerve",
+      "name": {
+        "en": "Nerve to piriformis",
+        "zh": "梨状肌神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-cluneal-nerves",
+      "kind": "nerve",
+      "name": {
+        "en": "Superior cluneal nerves",
+        "zh": "臀上皮神经"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "middle-cluneal-nerves",
+      "kind": "nerve",
+      "name": {
+        "en": "Middle cluneal nerves",
+        "zh": "臀中皮神经"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "inferior-cluneal-nerves",
+      "kind": "nerve",
+      "name": {
+        "en": "Inferior cluneal nerves",
+        "zh": "臀下皮神经"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "bl27",
+      "kind": "acupoint",
+      "name": {
+        "en": "Xiaochangshu",
+        "zh": "小肠俞"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL27"
+      ]
+    },
+    {
+      "id": "bl28",
+      "kind": "acupoint",
+      "name": {
+        "en": "Pangguangshu",
+        "zh": "膀胱俞"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL28"
+      ]
+    },
+    {
+      "id": "bl31",
+      "kind": "acupoint",
+      "name": {
+        "en": "Shangliao",
+        "zh": "上髎"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL31"
+      ]
+    },
+    {
+      "id": "bl32",
+      "kind": "acupoint",
+      "name": {
+        "en": "Ciliao",
+        "zh": "次髎"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL32"
+      ]
+    },
+    {
+      "id": "bl33",
+      "kind": "acupoint",
+      "name": {
+        "en": "Zhongliao",
+        "zh": "中髎"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL33"
+      ]
+    },
+    {
+      "id": "bl34",
+      "kind": "acupoint",
+      "name": {
+        "en": "Xialiao",
+        "zh": "下髎"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL34"
+      ]
+    },
+    {
+      "id": "bl53",
+      "kind": "acupoint",
+      "name": {
+        "en": "Baohuang",
+        "zh": "胞肓"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL53"
+      ]
+    },
+    {
+      "id": "gv2",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yaoshu",
+        "zh": "腰俞"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "GV2"
+      ]
+    }
+  ]
+}

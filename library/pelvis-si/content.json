@@ -1,0 +1,4423 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": {
+        "en": "Anatomy",
+        "zh": "解剖基础"
+      },
+      "overview": {
+        "en": "The pelvic ring and its three joints, the sacrum and coccyx, the pelvic inlet and outlet, the surfaces and ligaments of the sacroiliac joint, the sciatic foramina, the pubic symphysis, and five muscles that cross and brace the joint.",
+        "zh": "骨盆环和它的三个关节，骶骨与尾骨，骨盆上口与下口，骶髂关节的关节面和韧带，坐骨大孔与坐骨小孔，耻骨联合，以及跨过并加固骶髂关节的五块肌肉。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.1 The pelvis as a ring",
+            "zh": "1.1 骨盆是一个环"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The bony pelvis is a closed ring made of three bones: the right hip bone, the left hip bone and the sacrum. The ring has three joints. Behind, each hip bone meets the sacrum at a sacroiliac joint; in front, the two hip bones meet at the pubic symphysis. The coccyx hangs from the lower end of the sacrum and is not part of the weight-bearing ring.",
+            "zh": "骨性骨盆是由三块骨围成的闭合环：右髋骨、左髋骨和骶骨。这个环上有三个关节：后方，两侧髋骨各以一个骶髂关节与骶骨相连；前方，两块髋骨在耻骨联合处相接。尾骨挂在骶骨下端，不属于承重的骨盆环。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The ring carries the weight of the trunk to the lower limbs. Weight passes from the L5 vertebra to the base of the sacrum, across the two sacroiliac joints into the ilia, and then to the heads of the femora in standing or to the ischial tuberosities in sitting. The same ring protects the pelvic organs and gives attachment to the muscles of the trunk, the hip and the pelvic floor.",
+            "zh": "骨盆环把躯干的重量传到下肢。重量从第 5 腰椎传到骶骨底，经两侧骶髂关节进入髂骨；站立时再传到股骨头，坐位时传到坐骨结节。这个环同时保护盆腔脏器，并为躯干、髋部和盆底的肌肉提供附着。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-01"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Each hip bone is formed by the ilium, the ischium and the pubis, which fuse at the acetabulum. This chapter uses the hip bone only for the landmarks that belong to the ring: the iliac crest and its four spines, the greater sciatic notch, the ischial spine, the ischial tuberosity and the pubic tubercle. The acetabulum, the hip joint and the muscles of the thigh are described in [the hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html).",
+            "zh": "每块髋骨由髂骨、坐骨和耻骨在髋臼处愈合而成。本章只取髋骨上属于骨盆环的标志：髂嵴及其四个棘、坐骨大切迹、坐骨棘、坐骨结节和耻骨结节。髋臼、髋关节和大腿的肌肉见[髋关节一章](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "In the standing position the pelvis is tilted forward, not upright like a bowl on a table. The anterior superior iliac spine (ASIS) and the pubic tubercle of each side lie in the same coronal plane, and the plane of the pelvic inlet makes about half a right angle with the horizontal. This is the neutral position against which anterior and posterior pelvic tilt are judged in Part 3.",
+            "zh": "站立时骨盆是向前倾的，而不是像桌上的碗那样端正。同侧的髂前上棘和耻骨结节位于同一冠状面内，骨盆上口平面与水平面约成半个直角。第 3 部分判断骨盆前倾和后倾时，就以这个位置为中立位。"
+          }
+        },
+        {
+          "type": "details",
+          "open": false,
+          "summary": {
+            "en": "Bony landmarks · 16 entries",
+            "zh": "骨性标志 · 16 个条目"
+          },
+          "blocks": [
+            {
+              "type": "landmarks",
+              "ids": [
+                "iliac-crest",
+                "anterior-superior-iliac-spine",
+                "posterior-superior-iliac-spine",
+                "posterior-inferior-iliac-spine",
+                "greater-sciatic-notch",
+                "ischial-spine",
+                "ischial-tuberosity",
+                "pubic-tubercle",
+                "auricular-surface",
+                "iliac-tuberosity",
+                "sacral-promontory",
+                "ala-of-the-sacrum",
+                "median-sacral-crest",
+                "posterior-sacral-foramina",
+                "anterior-sacral-foramina",
+                "sacral-hiatus"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-dartmouth-ch31",
+            "b-kenhub-pelvis",
+            "b-tma-pelvic-girdle",
+            "b-tma-hip-bone"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.2 Sacrum and coccyx",
+            "zh": "1.2 骶骨与尾骨"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The sacrum is five sacral vertebrae fused into one wedge-shaped bone. It is wide above and narrow below, and it is also wider in front than behind in its upper part, so it sits between the two ilia like the keystone of an arch. Its upper end is the base, which carries the L5 vertebra; its lower end is the apex, which meets the coccyx.",
+            "zh": "骶骨由五块骶椎愈合成一块楔形的骨。它上宽下窄，上部又前宽后窄，像拱门的拱顶石一样嵌在两块髂骨之间。上端是骶骨底，承托第 5 腰椎；下端是骶骨尖，与尾骨相接。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-02"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The base has three parts. In the middle is the upper surface of the S1 body, whose projecting front edge is the sacral promontory. On each side is a wing of bone, the ala of the sacrum, which the lumbosacral trunk crosses on its way into the pelvis. Behind the body, a pair of superior articular processes meets the L5 vertebra; the lumbosacral joint itself is described in [the lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html).",
+            "zh": "骶骨底分三部分。中间是第 1 骶椎椎体的上面，其前缘向前突出，即骶骨岬。两侧各有一片翼状的骨，即骶骨翼，腰骶干越过它进入盆腔。椎体后方有一对上关节突与第 5 腰椎相关节；腰骶关节本身见[背部与腰椎一章](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The pelvic (anterior) surface is concave and smooth. Four transverse ridges mark the lines of fusion of the five bodies, and at the ends of the ridges four pairs of anterior sacral foramina transmit the ventral rami of the S1–S4 spinal nerves. Piriformis arises from this surface, lateral to and between the foramina.",
+            "zh": "盆面（前面）凹而光滑。四条横线是五个椎体愈合的痕迹，横线两端有四对骶前孔，S1–S4 脊神经的前支由此穿出。梨状肌起自这一面，位于骶前孔的外侧和各孔之间。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The dorsal surface is convex and rough, with five ridges. The median sacral crest in the midline is the fused spinous processes. On each side lie the intermediate sacral crest (fused articular processes) and, further out, the lateral sacral crest (fused transverse processes). Between the intermediate and lateral crests, four pairs of posterior sacral foramina transmit the dorsal rami of the S1–S4 spinal nerves.",
+            "zh": "背面凸而粗糙，有五条纵嵴。正中的骶正中嵴由棘突愈合而成；两侧依次是骶中间嵴（关节突愈合）和更外侧的骶外侧嵴（横突愈合）。骶中间嵴与骶外侧嵴之间有四对骶后孔，S1–S4 脊神经的后支由此穿出。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "At the lower end of the dorsal surface the laminae of S5, and sometimes S4, do not meet in the midline. The gap is the sacral hiatus, the lower opening of the sacral canal; the small horns of bone on each side of it are the sacral cornua. The hiatus is the bony landmark for the acupoint GV2 in Part 4.",
+            "zh": "在背面下端，第 5 骶椎（有时还有第 4 骶椎）的椎弓板没有在中线愈合，留下的缺口就是骶管裂孔，即骶管的下口；裂孔两侧的小骨角是骶角。骶管裂孔是第 4 部分腰俞穴的骨性标志。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Each lateral surface has two parts. In front is the ear-shaped auricular surface, covered with cartilage, which extends over the S1–S3 segments and forms the sacroiliac joint with the ilium. Behind it is the rough sacral tuberosity, where the interosseous sacroiliac ligament attaches.",
+            "zh": "每个外侧面分两部分。前部是耳朵形的耳状面，覆有软骨，占第 1–3 骶椎的范围，与髂骨构成骶髂关节。后部是粗糙的骶粗隆，骶髂骨间韧带附着于此。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The coccyx is the small triangular bone below the sacrum. It is usually four rudimentary vertebrae, with a range of three to five, joined to the apex of the sacrum at the sacrococcygeal joint. Gluteus maximus, coccygeus and the sacrotuberous and sacrospinous ligaments all attach to its edges, and it takes part of the load in sitting when the trunk leans back.",
+            "zh": "尾骨是骶骨下方的三角形小骨，通常由四块退化的尾椎组成（可为三到五块），在骶尾关节处与骶骨尖相连。臀大肌、尾骨肌以及骶结节韧带和骶棘韧带都附着在它的边缘。坐位躯干后仰时，尾骨也承受一部分压力。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-tma-sacrum",
+            "b-tma-coccyx",
+            "b-kenhub-pelvis",
+            "j-radiopaedia-sij"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.3 Pelvic inlet, pelvic outlet and the two pelves",
+            "zh": "1.3 骨盆上口、下口与大小骨盆"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The pelvic brim divides the pelvis into two parts. The brim runs from the sacral promontory across the ala of the sacrum, along the arcuate line of the ilium and the pectineal line of the pubis, to the pubic crest and the upper edge of the pubic symphysis. The opening it surrounds is the pelvic inlet.",
+            "zh": "骨盆缘（界线）把骨盆分成两部分。界线自骶骨岬起，越过骶骨翼，沿髂骨弓状线和耻骨梳，到耻骨嵴和耻骨联合上缘。它围成的开口就是骨盆上口。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-03"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Above the brim is the greater (false) pelvis, which is the lower part of the abdomen between the two iliac fossae. Below the brim is the lesser (true) pelvis, which contains the pelvic organs. The pelvic outlet is the lower opening of the lesser pelvis. It is bounded by the lower edge of the pubic symphysis in front, the ischiopubic rami and ischial tuberosities on each side, the sacrotuberous ligaments behind them, and the tip of the coccyx.",
+            "zh": "界线以上是大骨盆（假骨盆），即两侧髂窝之间的腹腔下部；界线以下是小骨盆（真骨盆），容纳盆腔脏器。骨盆下口是小骨盆的下方开口：前方是耻骨联合下缘，两侧是坐骨耻骨支和坐骨结节，其后是骶结节韧带，最后方是尾骨尖。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The outlet is closed by the muscles of the pelvic floor, which are described in [the chest wall, abdominal wall and pelvic floor chapter](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html). The two ischiopubic rami meet below the symphysis to form the pubic arch. The angle under the arch is nearly a right angle in women and about 60 degrees in men, which is one of the easiest differences between the female and male pelvis to see.",
+            "zh": "骨盆下口由盆底肌封闭，盆底肌见[胸壁、腹壁与盆底一章](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。两侧坐骨耻骨支在耻骨联合下方会合成耻骨弓。耻骨弓下方的夹角在女性接近直角，在男性约 60 度，这是男女骨盆最容易看出的差别之一。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-dartmouth-ch31",
+            "b-kenhub-pelvis",
+            "b-tma-pelvic-girdle"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.4 Sacroiliac joint: surfaces",
+            "zh": "1.4 骶髂关节：关节面"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The sacroiliac joint is two joints in one. Its front part is a synovial joint between the auricular surfaces of the sacrum and the ilium. Its back part is a fibrous joint (a syndesmosis), where the very strong interosseous sacroiliac ligament ties the sacral tuberosity to the iliac tuberosity. The joint is built for stability: it transfers load and allows only a very small movement.",
+            "zh": "骶髂关节其实是合在一起的两个关节。前部是骶骨耳状面与髂骨耳状面之间的滑膜关节；后部是纤维连结（韧带联合），由非常强韧的骶髂骨间韧带把骶粗隆和髂粗隆连在一起。这个关节是为稳定而生的：它传递负荷，只允许极小的活动。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-04"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The auricular surface is shaped like an ear or a letter L lying on its side, with a short upper limb and a longer lower limb, and its convexity faces forward. It lies on the S1–S3 segments. The joint plane is oblique: it runs from front-lateral to back-medial, so on a horizontal section the ilia overlap the back of the sacrum. This is why the joint line cannot be felt directly; the posterior superior iliac spine (PSIS) and the thick ligaments cover it.",
+            "zh": "耳状面的形状像耳朵，也像横放的字母 L，上支短、下支长，凸缘朝前，位于第 1–3 骶椎的范围。关节面是斜的：自前外走向后内，所以在水平断面上髂骨盖在骶骨后部的外面。因此关节线无法直接摸到，髂后上棘和厚实的韧带挡在它的后面。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The two cartilages differ. The sacral cartilage is thicker, up to about 4 mm, and is hyaline; the iliac cartilage is only 1–2 mm thick and is usually described as fibrocartilage. In a child the surfaces are flat and smooth. After puberty they develop matching ridges and grooves, and the rough cartilage adds friction, so the two surfaces interlock and resist sliding.",
+            "zh": "两侧软骨并不一样。骶骨侧软骨较厚，最厚约 4 mm，为透明软骨；髂骨侧软骨只有 1–2 mm，多数资料描述为纤维软骨。儿童期关节面平而光滑；青春期以后，两面长出互相吻合的嵴和沟，粗糙的软骨又增加了摩擦，于是两面互相嵌合，不易滑动。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Extra joints are common. An accessory sacroiliac joint, a small additional articulation between the ilium and the sacrum behind the main joint, is reported in 8–40% of people.",
+            "zh": "多余的关节并不少见。副骶髂关节是主关节后方髂骨与骶骨之间的一个小的额外关节，报道的出现率为 8–40%。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-vleeming-2012",
+            "j-statpearls-sij",
+            "j-kenhub-sij",
+            "j-radiopaedia-sij"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.5 Ligaments of the pelvic ring",
+            "zh": "1.5 骨盆环的韧带"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Ligaments, not the joint capsule, hold the sacrum between the ilia. Three groups can be learned by position: ligaments at the joint itself (anterior, interosseous and posterior sacroiliac ligaments), two long ligaments from the sacrum to the ischium (sacrotuberous and sacrospinous), and one from the lumbar spine to the ilium (iliolumbar).",
+            "zh": "把骶骨固定在两块髂骨之间的是韧带，而不是关节囊。可以按位置分三组来记：关节本身的韧带（骶髂前韧带、骨间韧带和骶髂后韧带），从骶骨到坐骨的两条长韧带（骶结节韧带和骶棘韧带），以及从腰椎到髂骨的一条韧带（髂腰韧带）。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-05"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Ligament",
+              "zh": "韧带"
+            },
+            {
+              "en": "From → to",
+              "zh": "起止"
+            },
+            {
+              "en": "What it does",
+              "zh": "作用"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Anterior sacroiliac ligament",
+                "zh": "骶髂前韧带"
+              },
+              {
+                "en": "Front of the sacrum (ala and pelvic surface) → front of the ilium next to the auricular surface",
+                "zh": "骶骨前面（骶骨翼和盆面）→ 髂骨耳状面前缘"
+              },
+              {
+                "en": "A thin thickening of the front of the joint capsule; the weakest of the group.",
+                "zh": "关节囊前部的薄层增厚，是这组里最弱的一条。"
+              }
+            ],
+            [
+              {
+                "en": "Interosseous sacroiliac ligament",
+                "zh": "骶髂骨间韧带"
+              },
+              {
+                "en": "Sacral tuberosity → iliac tuberosity, filling the space behind the synovial joint",
+                "zh": "骶粗隆 → 髂粗隆，填满滑膜关节后方的间隙"
+              },
+              {
+                "en": "The strongest ligament of the joint. It carries most of the load from the sacrum to the ilia.",
+                "zh": "关节最强的韧带，骶骨传向髂骨的负荷主要由它承担。"
+              }
+            ],
+            [
+              {
+                "en": "Short posterior sacroiliac ligament",
+                "zh": "骶髂后短韧带"
+              },
+              {
+                "en": "Back of the upper sacrum → ilium near the PSIS, with nearly horizontal fibres",
+                "zh": "骶骨上部背面 → 髂后上棘附近的髂骨，纤维近水平"
+              },
+              {
+                "en": "Covers the interosseous ligament and binds the ilium to the sacrum.",
+                "zh": "盖在骨间韧带表面，把髂骨拉向骶骨。"
+              }
+            ],
+            [
+              {
+                "en": "Long posterior sacroiliac ligament",
+                "zh": "骶髂后长韧带"
+              },
+              {
+                "en": "PSIS → lateral sacral crest at the S3–S4 level",
+                "zh": "髂后上棘 → 第 3–4 骶椎平面的骶外侧嵴"
+              },
+              {
+                "en": "Tightens in counternutation and slackens in nutation. It can be felt just below the PSIS and is often tender in pelvic girdle pain.",
+                "zh": "反点头时紧张，点头时松弛。在髂后上棘正下方可以摸到，骨盆带疼痛时这里常有压痛。"
+              }
+            ],
+            [
+              {
+                "en": "Sacrotuberous ligament",
+                "zh": "骶结节韧带"
+              },
+              {
+                "en": "PSIS, the side of the lower sacrum and the coccyx → ischial tuberosity",
+                "zh": "髂后上棘、骶骨下部外侧缘和尾骨 → 坐骨结节"
+              },
+              {
+                "en": "Resists nutation by holding the lower sacrum down toward the ischium. The long head of biceps femoris and gluteus maximus attach to it.",
+                "zh": "把骶骨下部拉向坐骨，限制点头。股二头肌长头和臀大肌都有纤维附着在它上面。"
+              }
+            ],
+            [
+              {
+                "en": "Sacrospinous ligament",
+                "zh": "骶棘韧带"
+              },
+              {
+                "en": "Side of the lower sacrum and the coccyx → ischial spine",
+                "zh": "骶骨下部外侧缘和尾骨 → 坐骨棘"
+              },
+              {
+                "en": "Resists nutation together with the sacrotuberous ligament. Coccygeus lies on its pelvic surface.",
+                "zh": "与骶结节韧带一起限制点头。尾骨肌贴在它的盆面。"
+              }
+            ],
+            [
+              {
+                "en": "Iliolumbar ligament",
+                "zh": "髂腰韧带"
+              },
+              {
+                "en": "Transverse process of the L5 vertebra, sometimes also L4 → iliac crest",
+                "zh": "第 5 腰椎横突（有时还有第 4 腰椎）→ 髂嵴"
+              },
+              {
+                "en": "Ties the lowest lumbar vertebra to the ilium; described with the lumbosacral junction in the lumbar chapter.",
+                "zh": "把最下位腰椎系在髂骨上；详见背部与腰椎一章的腰骶连结。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-vleeming-2012",
+            "j-kenhub-sij",
+            "j-statpearls-sij",
+            "j-kenhub-sacrotuberous",
+            "j-kenhub-sacrospinous"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.6 Greater and lesser sciatic foramina",
+            "zh": "1.6 坐骨大孔与坐骨小孔"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The sacrospinous and sacrotuberous ligaments turn the two sciatic notches of the hip bone into two openings. The sacrospinous ligament closes the greater sciatic notch to form the greater sciatic foramen. The sacrotuberous ligament, with the sacrospinous ligament above it, closes the lesser sciatic notch to form the lesser sciatic foramen.",
+            "zh": "骶棘韧带和骶结节韧带把髋骨的两个坐骨切迹变成两个孔。骶棘韧带封住坐骨大切迹，围成坐骨大孔；骶结节韧带和它上方的骶棘韧带一起封住坐骨小切迹，围成坐骨小孔。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-06"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The greater sciatic foramen is the door from the pelvis to the buttock, and piriformis almost fills it. Everything else that leaves is named by its position above or below piriformis. The lesser sciatic foramen is the door from the buttock to the perineum.",
+            "zh": "坐骨大孔是盆腔通向臀部的门，梨状肌几乎把它填满；其余穿出的结构都按在梨状肌上方还是下方来命名。坐骨小孔则是臀部通向会阴的门。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Opening",
+              "zh": "孔"
+            },
+            {
+              "en": "What passes through",
+              "zh": "通过的结构"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Greater sciatic foramen, above piriformis",
+                "zh": "坐骨大孔，梨状肌上方"
+              },
+              {
+                "en": "Superior gluteal nerve and superior gluteal vessels",
+                "zh": "臀上神经和臀上血管"
+              }
+            ],
+            [
+              {
+                "en": "Greater sciatic foramen, piriformis itself",
+                "zh": "坐骨大孔，梨状肌本身"
+              },
+              {
+                "en": "Piriformis, from the pelvic surface of the sacrum to the greater trochanter",
+                "zh": "梨状肌，自骶骨盆面到股骨大转子"
+              }
+            ],
+            [
+              {
+                "en": "Greater sciatic foramen, below piriformis",
+                "zh": "坐骨大孔，梨状肌下方"
+              },
+              {
+                "en": "Inferior gluteal nerve and vessels, sciatic nerve, posterior femoral cutaneous nerve, pudendal nerve and internal pudendal vessels, nerve to obturator internus, nerve to quadratus femoris",
+                "zh": "臀下神经和臀下血管、坐骨神经、股后皮神经、阴部神经和阴部内血管、闭孔内肌神经、股方肌神经"
+              }
+            ],
+            [
+              {
+                "en": "Lesser sciatic foramen",
+                "zh": "坐骨小孔"
+              },
+              {
+                "en": "Tendon of obturator internus and its nerve; pudendal nerve and internal pudendal vessels, which re-enter here after hooking around the ischial spine",
+                "zh": "闭孔内肌腱及其神经；阴部神经和阴部内血管绕过坐骨棘后由此返回"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-dartmouth-ch31",
+            "j-kenhub-sacrospinous",
+            "j-kenhub-sacrotuberous",
+            "n-kenhub-sacral-plexus"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.7 Pubic symphysis",
+            "zh": "1.7 耻骨联合"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The pubic symphysis is a cartilaginous joint (a symphysis) that closes the ring in front. The two pubic bodies are each covered with a thin layer of hyaline cartilage and are joined by a fibrocartilaginous interpubic disc. Four ligaments reinforce it: superior, inferior (the arcuate pubic ligament under the arch), anterior and posterior.",
+            "zh": "耻骨联合是软骨性连结（联合），在前方把骨盆环闭合起来。两侧耻骨体各覆一薄层透明软骨，中间由纤维软骨性的耻骨间盘相连。四条韧带加固它：耻骨上韧带、耻骨下韧带（耻骨弓下方的耻骨弓状韧带）、耻骨前韧带和耻骨后韧带。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Its movement is as small as that of the sacroiliac joints: up to about 2 mm of shift and about 1 degree of rotation. The joint space narrows with age, from about 10 mm at 3 years to 6 mm at 20 years and 3 mm at 50 years. In pregnancy the hormone relaxin loosens the ligaments of the symphysis and of the sacroiliac joints, and the whole ring becomes more mobile.",
+            "zh": "它的活动度和骶髂关节一样小：移位最多约 2 mm，旋转约 1 度。关节间隙随年龄变窄：3 岁时约 10 mm，20 岁时约 6 mm，50 岁时约 3 mm。妊娠期松弛素使耻骨联合和骶髂关节的韧带变松，整个骨盆环的活动度增大。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-kenhub-pubic-symphysis",
+            "j-radiopaedia-pubic-symphysis",
+            "j-kenhub-sij",
+            "b-kenhub-pelvis"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "1.8 Muscles that cross and brace the sacroiliac joint",
+            "zh": "1.8 跨过并加固骶髂关节的肌肉"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "No muscle exists to move the sacroiliac joint. The muscles around it cross the joint on their way to somewhere else, and when they contract they press the joint surfaces together or tighten its ligaments. Five of them are given here as short cards, written from the point of view of the pelvis.",
+            "zh": "没有哪一块肌肉是专门用来活动骶髂关节的。它周围的肌肉都是路过：它们跨过关节去别处，收缩时把关节面压紧，或者把关节的韧带拉紧。这里选五块，从骨盆的角度各写一张简短的卡片。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-07"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Each of the five is treated in full in another chapter: gluteus maximus, piriformis and biceps femoris in [the hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html), multifidus in [the lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html), and coccygeus in [the pelvic floor section](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html). Latissimus dorsi also belongs to this group through the thoracolumbar fascia. It arises from the spinous processes of T7–T12, the thoracolumbar fascia, the posterior iliac crest and the lower ribs, inserts into the intertubercular sulcus of the humerus and is supplied by the thoracodorsal nerve (C6–C8).",
+            "zh": "这五块肌肉在别的章节里都有完整的描述：臀大肌、梨状肌和股二头肌见[髋关节一章](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)，多裂肌见[背部与腰椎一章](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)，尾骨肌见[盆底部分](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。背阔肌通过胸腰筋膜也属于这一组：它起自第 7–12 胸椎棘突、胸腰筋膜、髂嵴后部和下位肋，止于肱骨结节间沟，由胸背神经（C6–C8）支配。"
+          }
+        },
+        {
+          "type": "muscles",
+          "layout": "compact",
+          "ids": [
+            "gluteus-maximus",
+            "piriformis",
+            "coccygeus",
+            "multifidus",
+            "biceps-femoris-long-head"
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "m-kenhub-gluteus-maximus",
+            "m-kenhub-piriformis",
+            "m-kenhub-coccygeus",
+            "m-kenhub-multifidus",
+            "m-kenhub-biceps-femoris",
+            "m-kenhub-latissimus",
+            "m-willard-2012",
+            "j-vleeming-2012"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "innervation",
+      "title": {
+        "en": "Innervation and nerve course",
+        "zh": "神经支配与走行"
+      },
+      "overview": {
+        "en": "The sacral nerves and how they leave the sacrum, the sacral plexus on the front of piriformis and its exits through the greater sciatic foramen, the nerve supply of the sacroiliac joint from back and front, the cluneal nerves, and the nerves of the muscles that brace the joint.",
+        "zh": "骶神经如何离开骶骨，梨状肌前面的骶丛及其经坐骨大孔的出路，骶髂关节前后两面的神经支配，臀皮神经，以及加固关节的各块肌肉的神经。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "note",
+          "className": "nerve-levels",
+          "heading": {
+            "en": "L = Lumbar; S = Sacral",
+            "zh": "L = 腰部；S = 骶部"
+          },
+          "paragraphs": [
+            {
+              "en": "L stands for lumbar and S for sacral. In an innervation label such as L4–S3, the letters and numbers name the spinal nerves that contribute fibres, not bones. Keep the bone and the nerve apart: the S1 segment of the sacrum is bone, while the S1 spinal nerve is a nerve.",
+              "zh": "L 代表腰部，S 代表骶部。神经支配里的 L4–S3 指贡献纤维的脊神经节段，不是骨。骨和神经要分开：骶骨的第 1 骶椎是骨，第 1 骶神经（S1）是神经。"
+            },
+            {
+              "en": "There are five pairs of sacral spinal nerves, S1–S5. Each one divides inside the sacral canal: its ventral ramus leaves through an anterior sacral foramen into the pelvis, and its dorsal ramus leaves through a posterior sacral foramen onto the back of the sacrum. S5 and the coccygeal nerve leave through the sacral hiatus.",
+              "zh": "骶神经共 5 对，即 S1–S5。每条骶神经在骶管内就分成两支：前支经骶前孔进入盆腔，后支经骶后孔到骶骨背面。S5 和尾神经经骶管裂孔穿出。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "2.1 Sacral plexus on the pelvic wall",
+            "zh": "2.1 盆壁上的骶丛"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The sacral plexus lies on the front of piriformis, on the posterior wall of the pelvis, directly in front of the sacroiliac joint. It is formed by the lumbosacral trunk and the ventral rami of S1–S4. The lumbosacral trunk is part of the L4 ventral ramus joined to all of the L5 ventral ramus; it crosses the ala of the sacrum to reach the pelvis.",
+            "zh": "骶丛贴在梨状肌的前面，位于盆腔后壁，正好在骶髂关节的前方。它由腰骶干和 S1–S4 的前支组成。腰骶干是 L4 前支的一部分与 L5 前支的全部合成的，越过骶骨翼进入盆腔。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-08"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Almost every branch leaves the pelvis through the greater sciatic foramen, and piriformis sorts them. Only the superior gluteal nerve passes above piriformis; the others pass below it. The table gives the branches that matter for this chapter. Their course in the buttock and thigh is followed in [the hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html), and the pudendal nerve in the perineum in [the pelvic floor section](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html).",
+            "zh": "骶丛的分支几乎都经坐骨大孔出盆腔，梨状肌给它们分了类：只有臀上神经走梨状肌上方，其余都走梨状肌下方。下表列出与本章有关的分支。它们在臀部和大腿的走行见[髋关节一章](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)，阴部神经在会阴的走行见[盆底部分](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Branch",
+              "zh": "分支"
+            },
+            {
+              "en": "Segments",
+              "zh": "节段"
+            },
+            {
+              "en": "Exit",
+              "zh": "出盆途径"
+            },
+            {
+              "en": "Supplies",
+              "zh": "支配"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Superior gluteal nerve",
+                "zh": "臀上神经"
+              },
+              "L4–S1",
+              {
+                "en": "Greater sciatic foramen, above piriformis",
+                "zh": "坐骨大孔，梨状肌上方"
+              },
+              {
+                "en": "Gluteus medius, gluteus minimus and tensor fasciae latae",
+                "zh": "臀中肌、臀小肌和阔筋膜张肌"
+              }
+            ],
+            [
+              {
+                "en": "Inferior gluteal nerve",
+                "zh": "臀下神经"
+              },
+              "L5–S2",
+              {
+                "en": "Greater sciatic foramen, below piriformis",
+                "zh": "坐骨大孔，梨状肌下方"
+              },
+              {
+                "en": "Gluteus maximus",
+                "zh": "臀大肌"
+              }
+            ],
+            [
+              {
+                "en": "Sciatic nerve",
+                "zh": "坐骨神经"
+              },
+              "L4–S3",
+              {
+                "en": "Greater sciatic foramen, below piriformis",
+                "zh": "坐骨大孔，梨状肌下方"
+              },
+              {
+                "en": "Hamstrings, and through its tibial and common fibular divisions every muscle below the knee",
+                "zh": "腘绳肌；经胫神经和腓总神经支配膝以下的全部肌肉"
+              }
+            ],
+            [
+              {
+                "en": "Posterior femoral cutaneous nerve",
+                "zh": "股后皮神经"
+              },
+              "S1–S3",
+              {
+                "en": "Greater sciatic foramen, below piriformis",
+                "zh": "坐骨大孔，梨状肌下方"
+              },
+              {
+                "en": "Skin of the back of the thigh and the lower buttock (inferior cluneal nerves)",
+                "zh": "大腿后面和臀下部的皮肤（臀下皮神经）"
+              }
+            ],
+            [
+              {
+                "en": "Pudendal nerve",
+                "zh": "阴部神经"
+              },
+              "S2–S4",
+              {
+                "en": "Out through the greater sciatic foramen, around the ischial spine, back in through the lesser sciatic foramen",
+                "zh": "经坐骨大孔出盆，绕坐骨棘，再经坐骨小孔返回"
+              },
+              {
+                "en": "Perineum, external anal and urethral sphincters",
+                "zh": "会阴、肛门外括约肌和尿道外括约肌"
+              }
+            ],
+            [
+              {
+                "en": "Nerve to piriformis",
+                "zh": "梨状肌神经"
+              },
+              "S1–S2",
+              {
+                "en": "Does not leave the pelvis",
+                "zh": "不出盆腔"
+              },
+              {
+                "en": "Piriformis",
+                "zh": "梨状肌"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "One English memory aid for the five large branches is \"Some Irish Sailor Pesters Polly\": Superior gluteal, Inferior gluteal, Sciatic, Posterior femoral cutaneous, Pudendal.",
+            "zh": "五条大分支的一个英文口诀是 Some Irish Sailor Pesters Polly，依次对应臀上神经（Superior gluteal）、臀下神经（Inferior gluteal）、坐骨神经（Sciatic）、股后皮神经（Posterior femoral cutaneous）和阴部神经（Pudendal）。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "n-kenhub-sacral-plexus",
+            "n-tma-sacral-plexus",
+            "b-dartmouth-ch31"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "2.2 Nerve supply of the sacroiliac joint",
+            "zh": "2.2 骶髂关节的神经支配"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The sacroiliac joint has no single nerve; it is supplied from the back and from the front. The back of the joint and its posterior ligaments receive twigs from the lateral branches of the dorsal rami of S1–S3, joined by the L5 dorsal ramus. The front of the joint receives branches of the L4–L5 ventral rami and, in some descriptions, the superior gluteal nerve. Reports of the exact segments range from L5 to S4.",
+            "zh": "骶髂关节没有一条专属的神经，它从后方和前方两面接受支配。关节后部和后方韧带接受 S1–S3 后支外侧支发出的小支，L5 后支也加入；关节前部接受 L4–L5 前支的分支，有的描述还包括臀上神经。各家报道的节段范围在 L5 到 S4 之间。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-09"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Two things follow from this. Pain from the joint is felt over a broad area of the buttock and can spread to the groin or thigh, because several segments carry it. And the posterior ligaments are richly supplied, so pain \"from the sacroiliac joint\" may come from the ligaments behind it and not from the joint cavity.",
+            "zh": "由此可以得出两点。第一，由于多个节段参与，骶髂关节的疼痛范围较宽，在臀部一片，还可以放散到腹股沟或大腿。第二，关节后方的韧带神经丰富，所谓“骶髂关节痛”可以来自关节后面的韧带，而不是关节腔本身。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-vleeming-2012",
+            "j-statpearls-sij",
+            "j-kenhub-sij"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "2.3 Cluneal nerves: skin over the joint",
+            "zh": "2.3 臀皮神经：关节表面的皮肤"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Three groups of cluneal nerves supply the skin of the buttock, and two of them cross the region of the sacroiliac joint. They matter because a trapped cluneal nerve gives pain in the same place as the joint.",
+            "zh": "臀部皮肤由三组臀皮神经支配，其中两组经过骶髂关节一带。它们之所以重要，是因为臀皮神经受卡压时，疼痛的位置和骶髂关节痛相同。"
+          }
+        },
+        {
+          "type": "cards",
+          "layout": "stack",
+          "cards": [
+            {
+              "heading": {
+                "en": "Superior cluneal nerves",
+                "zh": "臀上皮神经"
+              },
+              "paragraphs": [
+                {
+                  "en": "Lateral branches of lumbar dorsal rami.",
+                  "zh": "腰神经后支的外侧支。"
+                },
+                {
+                  "en": "They pierce the thoracolumbar fascia and cross the iliac crest about 70 mm from the midline to reach the skin of the upper buttock.",
+                  "zh": "它们穿出胸腰筋膜，在距后正中线约 70 mm 处越过髂嵴，分布于臀上部皮肤。"
+                }
+              ],
+              "items": []
+            },
+            {
+              "heading": {
+                "en": "Middle cluneal nerves",
+                "zh": "臀中皮神经"
+              },
+              "paragraphs": [
+                {
+                  "en": "Lateral branches of the dorsal rami of S1–S3.",
+                  "zh": "S1–S3 后支的外侧支。"
+                },
+                {
+                  "en": "They leave the posterior sacral foramina and pass under or through the long posterior sacroiliac ligament, below the PSIS, to the skin of the medial buttock. Where a nerve is trapped under the ligament, the tender point lies within about 40 mm caudal to the PSIS.",
+                  "zh": "它们出骶后孔，在髂后上棘下方从骶髂后长韧带的深面或韧带之中穿过，分布于臀内侧皮肤。神经被韧带卡压时，压痛点在髂后上棘下方约 40 mm 以内。"
+                }
+              ],
+              "items": []
+            },
+            {
+              "heading": {
+                "en": "Inferior cluneal nerves",
+                "zh": "臀下皮神经"
+              },
+              "paragraphs": [
+                {
+                  "en": "Branches of the posterior femoral cutaneous nerve (S1–S3).",
+                  "zh": "股后皮神经（S1–S3）的分支。"
+                },
+                {
+                  "en": "They curl upward around the lower edge of gluteus maximus to the skin of the lower buttock; they do not cross the joint.",
+                  "zh": "它们绕臀大肌下缘上行，分布于臀下部皮肤，不经过骶髂关节。"
+                }
+              ],
+              "items": []
+            }
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "n-aota-2016",
+            "n-kenhub-sacral-plexus"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "2.4 Nerves of the muscles in this chapter",
+            "zh": "2.4 本章肌肉的神经"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The muscles that brace the joint are supplied by three different sets of nerves: branches of the sacral plexus for the buttock and thigh muscles, dorsal rami for multifidus, and a nerve of the brachial plexus for latissimus dorsi.",
+            "zh": "加固骶髂关节的肌肉由三类神经支配：臀部和大腿的肌肉由骶丛分支支配，多裂肌由脊神经后支支配，背阔肌由臂丛的一条神经支配。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Muscle",
+              "zh": "肌肉"
+            },
+            {
+              "en": "Nerve",
+              "zh": "神经"
+            },
+            {
+              "en": "Segments",
+              "zh": "节段"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Gluteus maximus",
+                "zh": "臀大肌"
+              },
+              {
+                "en": "Inferior gluteal nerve",
+                "zh": "臀下神经"
+              },
+              "L5–S2"
+            ],
+            [
+              {
+                "en": "Piriformis",
+                "zh": "梨状肌"
+              },
+              {
+                "en": "Nerve to piriformis",
+                "zh": "梨状肌神经"
+              },
+              "S1–S2"
+            ],
+            [
+              {
+                "en": "Coccygeus",
+                "zh": "尾骨肌"
+              },
+              {
+                "en": "Ventral rami of the lower sacral nerves",
+                "zh": "下位骶神经前支"
+              },
+              {
+                "en": "S4, sometimes S5",
+                "zh": "S4，有时还有 S5"
+              }
+            ],
+            [
+              {
+                "en": "Multifidus",
+                "zh": "多裂肌"
+              },
+              {
+                "en": "Medial branches of the dorsal rami at each level",
+                "zh": "各节段脊神经后支的内侧支"
+              },
+              {
+                "en": "Segmental",
+                "zh": "按节段"
+              }
+            ],
+            [
+              {
+                "en": "Long head of biceps femoris",
+                "zh": "股二头肌长头"
+              },
+              {
+                "en": "Tibial division of the sciatic nerve",
+                "zh": "坐骨神经的胫神经部"
+              },
+              "L5–S2"
+            ],
+            [
+              {
+                "en": "Latissimus dorsi",
+                "zh": "背阔肌"
+              },
+              {
+                "en": "Thoracodorsal nerve",
+                "zh": "胸背神经"
+              },
+              "C6–C8"
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "m-kenhub-gluteus-maximus",
+            "m-kenhub-piriformis",
+            "m-kenhub-coccygeus",
+            "m-kenhub-multifidus",
+            "m-kenhub-biceps-femoris",
+            "m-kenhub-latissimus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "title": {
+        "en": "Movement and coordination",
+        "zh": "动作与配合"
+      },
+      "overview": {
+        "en": "How little the sacroiliac joint moves, nutation and counternutation and the ligaments each one tightens, form closure and force closure, the two muscle slings behind the joint, and pelvic tilt with its force couples.",
+        "zh": "骶髂关节的微小活动度，点头与反点头及各自拉紧的韧带，形闭合与力闭合，关节后方的两条肌肉链，以及骨盆倾斜和产生它的力偶。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "3.1 How much the sacroiliac joint moves",
+            "zh": "3.1 骶髂关节能动多少"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The sacroiliac joint moves, but only a little. Measured rotation is normally under about 2 degrees, with a translation of a few millimetres; one anatomy reference gives 2–4 mm. Men have about 40% less mobility than women. The joint does not have its own range of motion to train; its small movement absorbs shock and lets the ring adapt as load passes between the spine and the legs.",
+            "zh": "骶髂关节会动，但只动一点点。实测的旋转通常不到约 2 度，平移只有几毫米，有解剖资料写作 2–4 mm。男性的活动度比女性少约 40%。这个关节没有可供训练的“活动范围”；它的微小活动用来缓冲冲击，让骨盆环在脊柱与下肢之间传递负荷时略作调整。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Because the movement is so small, it cannot be judged reliably by hand. Tests that try to feel the PSIS move during standing hip flexion or forward bending have poor reliability, and guidelines do not recommend them for diagnosis. Part 4 uses pain provocation tests instead.",
+            "zh": "正因为活动度这么小，用手是判断不准的。让患者站立屈髋或向前弯腰、检查者去摸髂后上棘移动的那些试验可靠性差，指南不推荐用来诊断。第 4 部分用的是疼痛激发试验。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-vleeming-2012",
+            "j-statpearls-sij",
+            "c-pgp-guidelines-2008",
+            "c-laslett-2008"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "3.2 Nutation and counternutation",
+            "zh": "3.2 点头与反点头"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The main movement of the sacrum is a nod. In nutation the base of the sacrum tilts forward and down between the ilia, so the sacral promontory moves forward and the coccyx moves backward. Counternutation is the reverse: the promontory moves backward and up, and the coccyx moves forward.",
+            "zh": "骶骨的主要运动是“点头”。点头时骶骨底在两块髂骨之间向前下方倾，骶骨岬向前移，尾骨向后移。反点头则相反：骶骨岬向后上移，尾骨向前移。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-10"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The ligaments tell the two movements apart. Nutation tightens most of the ligaments of the joint, especially the interosseous, sacrotuberous and sacrospinous ligaments, which hold the lower sacrum from swinging backward. Counternutation tightens the long posterior sacroiliac ligament and slackens the others. Nutation is therefore the stable, load-ready position, and the sacrum moves into it as load increases.",
+            "zh": "两种运动可以靠韧带来区分。点头使关节的大多数韧带紧张，尤其是骨间韧带、骶结节韧带和骶棘韧带，它们拉住骶骨下部，不让它向后翘。反点头使骶髂后长韧带紧张，其余韧带松弛。因此点头位是稳定的、准备承重的位置，负荷增加时骶骨就向这个位置运动。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The same movement can be described from the ilium. Nutation of the sacrum equals a backward rotation of the ilia on the sacrum. In everyday movement nutation is described with bending the trunk forward and with extending the hip, and counternutation with the opposite movements.",
+            "zh": "同一运动也可以从髂骨一侧来描述：骶骨点头等于髂骨相对骶骨向后旋转。在日常动作里，资料把点头与躯干前屈、伸髋联系在一起，把反点头与相反的动作联系在一起。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-vleeming-2012",
+            "j-kenhub-sij",
+            "j-physiopedia-sij"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "3.3 Form closure and force closure",
+            "zh": "3.3 形闭合与力闭合"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Two mechanisms keep the sacrum from sliding down between the ilia under body weight. Form closure is stability from shape: the wedge of the sacrum, the oblique joint plane and the interlocking ridges and grooves. Force closure is stability from compression: muscles, fascia and ligaments press the surfaces together and raise their friction.",
+            "zh": "有两种机制使骶骨不至于在体重下从两块髂骨之间滑下去。形闭合是靠形状得到的稳定：楔形的骶骨、斜向的关节面和互相嵌合的嵴与沟。力闭合是靠压紧得到的稳定：肌肉、筋膜和韧带把两个关节面压在一起，增大它们之间的摩擦。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-11"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "A joint with perfect form closure could not move at all, so the pelvis uses both. Form closure gives a base level of stability, and force closure is turned up and down with the task. Standing on one leg, lifting or walking needs more compression than lying down. This combined arrangement is called the self-bracing (self-locking) mechanism of the pelvis.",
+            "zh": "如果形闭合做到完美，关节就完全不能动了，所以骨盆两种机制并用。形闭合提供基础的稳定，力闭合则随任务调高调低：单腿站立、提重物或行走时需要的压紧力比平卧时大。这种组合称为骨盆的自锁机制。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The muscles that raise the stiffness of the joint are the ones that cross it or pull on its ligaments and fascia: transversus abdominis, multifidus, erector spinae, gluteus maximus and biceps femoris. A pelvic belt worn just above the greater trochanters does the same thing from outside and reduces the laxity of the joint.",
+            "zh": "能提高关节刚度的肌肉，就是那些跨过关节或者牵拉其韧带和筋膜的肌肉：腹横肌、多裂肌、竖脊肌、臀大肌和股二头肌。系在股骨大转子上方的骨盆带是从外面做同一件事，可以减小关节的松弛度。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-vleeming-2012",
+            "j-physiopedia-sij"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "3.4 Two muscle slings behind the joint",
+            "zh": "3.4 关节后方的两条肌肉链"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Muscles on different bones act on the joint together when fascia or a ligament links them into a chain, called a sling. Four slings are described around the pelvis: the posterior oblique, deep longitudinal, anterior oblique and lateral slings. The first two cross the back of the sacroiliac joint.",
+            "zh": "不同骨上的肌肉如果被筋膜或韧带连成一条链，就能一起作用于关节，这样的链称为肌肉链（sling）。骨盆周围描述了四条：后斜链、深纵链、前斜链和外侧链。前两条跨过骶髂关节的后面。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Sling",
+              "zh": "肌肉链"
+            },
+            {
+              "en": "Links",
+              "zh": "组成"
+            },
+            {
+              "en": "Effect on the joint",
+              "zh": "对关节的作用"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Posterior oblique sling",
+                "zh": "后斜链"
+              },
+              {
+                "en": "Latissimus dorsi → thoracolumbar fascia → gluteus maximus of the opposite side",
+                "zh": "背阔肌 → 胸腰筋膜 → 对侧臀大肌"
+              },
+              {
+                "en": "The fibres cross the joint at a right angle, so tension in the sling compresses it. It is active in walking, when one arm and the opposite leg swing back together.",
+                "zh": "纤维垂直跨过关节，肌肉链一紧张就把关节压紧。行走时一侧上肢与对侧下肢同时后摆，这条链就在工作。"
+              }
+            ],
+            [
+              {
+                "en": "Deep longitudinal sling",
+                "zh": "深纵链"
+              },
+              {
+                "en": "Erector spinae and multifidus → thoracolumbar fascia → sacrotuberous ligament → long head of biceps femoris",
+                "zh": "竖脊肌与多裂肌 → 胸腰筋膜 → 骶结节韧带 → 股二头肌长头"
+              },
+              {
+                "en": "Biceps femoris pulls on the sacrotuberous ligament from below and tightens it, which limits nutation and stiffens the joint.",
+                "zh": "股二头肌从下方牵拉骶结节韧带使其紧张，从而限制点头并增加关节刚度。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The thoracolumbar fascia is the meeting point of both slings. Over the sacrum, between the two PSIS, its layers fuse into one thick sheet that blends with the sacrotuberous ligament below and gives origin to gluteus maximus; its structure is described in [the lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html).",
+            "zh": "胸腰筋膜是两条链的交汇处。在骶骨背面、两侧髂后上棘之间，它的各层融合成一张厚板，向下与骶结节韧带相续，并成为臀大肌的起点；它的构造见[背部与腰椎一章](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "mv-physiopedia-slings",
+            "m-willard-2012",
+            "j-vleeming-2012"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "3.5 Pelvic tilt and lumbopelvic rhythm",
+            "zh": "3.5 骨盆倾斜与腰椎-骨盆节律"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Pelvic tilt is movement of the whole pelvis on the two hip joints, not movement at the sacroiliac joints. In anterior tilt the ASIS moves forward and down and the lumbar lordosis increases. In posterior tilt the ASIS moves backward and up and the lordosis flattens. In one study of healthy adults the available range was about 13 degrees of anterior tilt and 9 degrees of posterior tilt.",
+            "zh": "骨盆倾斜是整个骨盆在两侧髋关节上的运动，不是骶髂关节的运动。前倾时髂前上棘向前下移，腰椎前凸加大；后倾时髂前上棘向后上移，腰椎前凸变平。一项健康成人的研究测得，可用范围约为前倾 13 度、后倾 9 度。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-12"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Each tilt is produced by a pair of muscle groups pulling in opposite directions on opposite ends of the pelvis (a force couple). The hip flexors pull the front of the pelvis down while the erector spinae pull the back up, giving anterior tilt. The abdominal muscles lift the pubis while gluteus maximus and the hamstrings pull the ischium down, giving posterior tilt. Tight hip flexors with weak gluteal and abdominal muscles therefore hold the pelvis in anterior tilt.",
+            "zh": "每种倾斜都由一对肌群在骨盆两端向相反方向牵拉而成（力偶）。屈髋肌把骨盆前部向下拉，竖脊肌把骨盆后部向上提，产生前倾；腹肌把耻骨向上提，臀大肌和腘绳肌把坐骨向下拉，产生后倾。所以屈髋肌紧、臀肌和腹肌弱时，骨盆就停在前倾位。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "In forward bending the lumbar spine and the pelvis move in a set order, the lumbopelvic rhythm: the lumbar spine flexes first, then the pelvis tilts forward on the hips, and the order reverses on the way up. The details are in [the lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html). For this chapter the point is that the sacroiliac joints sit between the two moving parts and transfer the load at every stage.",
+            "zh": "向前弯腰时，腰椎和骨盆按固定的顺序运动，即腰椎-骨盆节律：先是腰椎前屈，然后骨盆在髋关节上前倾；起身时顺序相反。细节见[背部与腰椎一章](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)。对本章来说，要点是骶髂关节夹在这两个运动部分之间，每个阶段都在传递负荷。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "mv-physiopedia-pelvic-tilt",
+            "mv-physiopedia-lp-rhythm",
+            "b-dartmouth-ch31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": {
+        "en": "Clinical and regional anatomy",
+        "zh": "临床与局部解剖"
+      },
+      "overview": {
+        "en": "Where sacroiliac joint pain is felt, the cluster of five provocation tests, pregnancy-related pelvic girdle pain and the active straight leg raise, other problems of the ring, eight acupoints over the sacrum, and a palpation sequence.",
+        "zh": "骶髂关节痛的位置，五项激发试验的组合，妊娠相关骨盆带疼痛与主动直腿抬高试验，骨盆环的其他问题，骶部的八个穴位，以及触诊顺序。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "4.1 Sacroiliac joint pain",
+            "zh": "4.1 骶髂关节痛"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The sacroiliac joint is the source of pain in a minority of people with low back pain. Estimates run from about 10% to 27%, and a review of studies that confirmed the source with an anaesthetic injection into the joint gives about 13% of people with persistent low back pain.",
+            "zh": "在腰痛患者里，疼痛来自骶髂关节的只占少数。估计值在约 10% 到 27% 之间；一篇综述只统计了用关节内麻醉注射确认来源的研究，得出的比例约为持续性腰痛患者的 13%。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The pain has a typical place. It is felt in the buttock just below the PSIS, in an area about 3 cm wide and 10 cm long, and the patient can usually point to it with one finger (the Fortin finger test). It can refer to the groin or thigh. Repeated movements of the lumbar spine do not make it centralise.",
+            "zh": "这种疼痛有典型的位置：在臀部、髂后上棘正下方，宽约 3 cm、长约 10 cm 的一片，患者通常能用一根手指指出来（Fortin 指征）。它可以牵涉到腹股沟或大腿。反复活动腰椎也不会使它出现向心化。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "j-statpearls-sij",
+            "c-laslett-2008",
+            "j-physiopedia-sij"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "4.2 Pain provocation tests",
+            "zh": "4.2 疼痛激发试验"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "No single test identifies the joint; a cluster of tests does. Each test loads the joint in a different direction, and a test is positive only when it reproduces the pain the patient knows. Three or more positive tests out of five make the joint a likely source, and when all are negative the joint can be set aside.",
+            "zh": "没有哪一个单项试验能确定疼痛来自骶髂关节，要靠一组试验。每个试验从不同方向给关节加载，只有诱发出患者熟悉的疼痛才算阳性。五项中三项或以上阳性，骶髂关节就很可能是疼痛来源；全部阴性时可以把它排除。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-13"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Test",
+              "zh": "试验"
+            },
+            {
+              "en": "Position and force",
+              "zh": "体位与施力"
+            },
+            {
+              "en": "Sensitivity / specificity",
+              "zh": "敏感度 / 特异度"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Distraction",
+                "zh": "分离试验"
+              },
+              {
+                "en": "Supine. The examiner presses both ASIS backward and outward, which opens the front of the joints.",
+                "zh": "仰卧。检查者把两侧髂前上棘向后外方推，使关节前部张开。"
+              },
+              "0.60 / 0.81"
+            ],
+            [
+              {
+                "en": "Compression",
+                "zh": "挤压试验"
+              },
+              {
+                "en": "Side-lying. The examiner presses down on the upper iliac crest toward the table, which squeezes the joints.",
+                "zh": "侧卧。检查者把上方的髂嵴压向床面，挤压两侧关节。"
+              },
+              "0.69 / 0.69"
+            ],
+            [
+              {
+                "en": "Thigh thrust",
+                "zh": "大腿推压试验"
+              },
+              {
+                "en": "Supine, hip flexed to 90 degrees. The examiner pushes down along the femur, which shears the ilium backward on the sacrum.",
+                "zh": "仰卧，屈髋 90 度。检查者沿股骨向下推，使髂骨相对骶骨向后剪切。"
+              },
+              "0.88 / 0.69"
+            ],
+            [
+              {
+                "en": "Sacral thrust",
+                "zh": "骶骨推压试验"
+              },
+              {
+                "en": "Prone. The examiner pushes the sacrum forward with the heel of the hand, which shears the sacrum on both ilia.",
+                "zh": "俯卧。检查者用掌根把骶骨向前推，使骶骨相对两侧髂骨剪切。"
+              },
+              "0.63 / 0.75"
+            ],
+            [
+              {
+                "en": "Gaenslen test",
+                "zh": "Gaenslen 试验"
+              },
+              {
+                "en": "Supine at the edge of the table. One hip is fully flexed and the other leg is lowered into extension, which twists the two hip bones in opposite directions.",
+                "zh": "仰卧于床边。一侧髋完全屈曲，另一侧下肢垂下后伸，使两侧髋骨向相反方向扭转。"
+              },
+              {
+                "en": "0.53 / 0.71 (right), 0.50 / 0.77 (left)",
+                "zh": "右侧 0.53 / 0.71，左侧 0.50 / 0.77"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Used together, three or more positive tests have a sensitivity of 0.91 and a specificity of 0.78 against an anaesthetic injection into the joint. Because the Gaenslen test adds little, four tests are often used, and two positive of the four gives 0.88 and 0.78. Adding the finding that the pain does not centralise raises the specificity to 0.87.",
+            "zh": "合并使用时，以关节内麻醉注射为标准，三项或以上阳性的敏感度为 0.91、特异度为 0.78。Gaenslen 试验增加的信息不多，所以常只用四项，四项中两项阳性的敏感度和特异度为 0.88 和 0.78。再加上“疼痛不出现向心化”这一条，特异度可提高到 0.87。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "c-physiopedia-cluster",
+            "c-laslett-2008"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "4.3 Pregnancy-related pelvic girdle pain",
+            "zh": "4.3 妊娠相关骨盆带疼痛"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Pelvic girdle pain is pain between the posterior iliac crest and the gluteal fold, mainly near the sacroiliac joints, with or without pain at the pubic symphysis. About 20% of pregnant women have it. The diagnosis is made after lumbar causes are excluded and the pain is reproduced by specific tests.",
+            "zh": "骨盆带疼痛是指髂嵴后部与臀沟之间的疼痛，主要在骶髂关节附近，可以伴有或不伴有耻骨联合处的疼痛。约 20% 的孕妇会出现。诊断要先排除腰椎来源，并用特定的试验把疼痛诱发出来。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The problem is one of load transfer, not of a loose joint alone. In pregnancy the ligaments of the ring soften, so stability depends more on force closure. Laxity that differs between the left and right joints is linked to about three times the risk of moderate to severe pain, more than the amount of laxity itself.",
+            "zh": "问题出在负荷传递上，而不单是关节松。妊娠期骨盆环的韧带变软，稳定更多地依赖力闭合。左右两侧关节松弛度不对称时，中重度疼痛的风险约为三倍，这比松弛的总量更有关系。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The active straight leg raise test shows this directly. The patient lies supine with the feet 20 cm apart and lifts one straight leg 20 cm off the table, then rates the difficulty from 0 (not difficult) to 5 (unable). The test is repeated while the examiner presses the two ilia together or a pelvic belt is tightened. If the leg becomes easier to lift, added compression is helping the ring transfer load.",
+            "zh": "主动直腿抬高试验可以直接看到这一点。患者仰卧，两足分开 20 cm，把一侧伸直的下肢抬离床面 20 cm，然后给困难程度打分，从 0（不困难）到 5（抬不起来）。随后由检查者把两侧髂骨向中间挤压，或者系紧骨盆带，再做一次。如果这时抬腿变轻松，说明外加的压紧力在帮助骨盆环传递负荷。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Guidelines recommend the posterior pelvic pain provocation test (the thigh thrust), the FABER test, palpation of the long posterior sacroiliac ligament and the Gaenslen test for the sacroiliac region, palpation and the modified Trendelenburg test for the symphysis, and the active straight leg raise for function. Treatment is individual exercise that trains the stabilising muscles; a pelvic belt is advised only for short periods.",
+            "zh": "指南推荐的检查有：骶髂区用骨盆后部疼痛激发试验（即大腿推压试验）、FABER 试验、骶髂后长韧带触诊和 Gaenslen 试验；耻骨联合用触诊和改良 Trendelenburg 试验；功能评估用主动直腿抬高试验。治疗以针对稳定肌群的个体化运动为主；骨盆带只建议短期使用。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "c-pgp-guidelines-2008",
+            "c-physiopedia-aslr",
+            "j-vleeming-2012"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "4.4 Other problems of the pelvic ring",
+            "zh": "4.4 骨盆环的其他问题"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Problem",
+              "zh": "问题"
+            },
+            {
+              "en": "Structure involved",
+              "zh": "累及结构"
+            },
+            {
+              "en": "Key points",
+              "zh": "要点"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Sacroiliitis",
+                "zh": "骶髂关节炎"
+              },
+              {
+                "en": "Sacroiliac joint",
+                "zh": "骶髂关节"
+              },
+              {
+                "en": "Inflammation of the joint. It is the hallmark of axial spondyloarthritis such as ankylosing spondylitis, and it can also follow infection, trauma or pregnancy. Inflammatory pain is worse after rest and eases with movement, the reverse of mechanical pain.",
+                "zh": "关节的炎症。它是中轴型脊柱关节炎（如强直性脊柱炎）的标志性表现，也可见于感染、外伤或妊娠之后。炎性疼痛休息后加重、活动后减轻，与机械性疼痛相反。"
+              }
+            ],
+            [
+              {
+                "en": "Osteitis pubis",
+                "zh": "耻骨炎"
+              },
+              {
+                "en": "Pubic symphysis and the adjacent pubic bone",
+                "zh": "耻骨联合及邻近的耻骨"
+              },
+              {
+                "en": "An overuse condition of the symphysis, seen in sports with kicking, sprinting and quick changes of direction. Pain is central over the symphysis and may spread to the groin or lower abdomen.",
+                "zh": "耻骨联合的过度使用性病变，见于需要踢球、冲刺和急转方向的运动。疼痛位于耻骨联合正中，可放散到腹股沟或下腹部。"
+              }
+            ],
+            [
+              {
+                "en": "Coccydynia",
+                "zh": "尾骨痛"
+              },
+              {
+                "en": "Coccyx and sacrococcygeal joint",
+                "zh": "尾骨和骶尾关节"
+              },
+              {
+                "en": "Pain at the tailbone that is worse in sitting and on standing up from sitting. It is about five times more common in women. A normal coccyx moves 5–20 degrees in sitting; more or less than this is linked to pain. About 90% of cases settle with conservative care.",
+                "zh": "尾骨处的疼痛，坐位和从坐位站起时加重。女性的发病率约为男性的五倍。正常尾骨在坐位时活动 5–20 度，活动过多或过少都与疼痛有关。约 90% 的病例经保守处理可以缓解。"
+              }
+            ],
+            [
+              {
+                "en": "Pelvic ring fracture",
+                "zh": "骨盆环骨折"
+              },
+              {
+                "en": "Two or more points of the ring",
+                "zh": "骨盆环上的两处或更多"
+              },
+              {
+                "en": "Classified by the direction of force: anteroposterior compression (the \"open book\" injury; a symphysis gap over 2.5 cm means the ligaments at the back of the ring have begun to tear), lateral compression and vertical shear. The main danger is bleeding from the pelvic venous plexus; a binder placed over the greater trochanters closes the ring as first aid.",
+                "zh": "按暴力方向分类：前后挤压型（“开书样”损伤，耻骨联合分离超过 2.5 cm 说明环后部的韧带已开始撕裂）、侧方挤压型和垂直剪切型。主要危险是盆腔静脉丛出血；急救时把骨盆带绑在股骨大转子平面，使骨盆环合拢。"
+              }
+            ],
+            [
+              {
+                "en": "Middle cluneal nerve entrapment",
+                "zh": "臀中皮神经卡压"
+              },
+              {
+                "en": "Middle cluneal nerves under the long posterior sacroiliac ligament",
+                "zh": "骶髂后长韧带深面的臀中皮神经"
+              },
+              {
+                "en": "Buttock pain with a tender point within about 40 mm caudal to the PSIS; it is easily taken for sacroiliac joint pain.",
+                "zh": "臀部疼痛，压痛点在髂后上棘下方约 40 mm 以内，容易被当作骶髂关节痛。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "c-statpearls-sacroiliitis",
+            "c-physiopedia-osteitis-pubis",
+            "c-statpearls-coccyx-pain",
+            "c-statpearls-pelvic-fracture",
+            "n-aota-2016"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "4.5 Acupoints over the sacrum",
+            "zh": "4.5 骶部的穴位"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Eight acupoints lie on the back of the sacrum, and all of them are located from the four posterior sacral foramina. Four points lie in the foramina themselves (BL31–BL34, together called Baliao, the \"eight bone-holes\"). Three lie lateral to a foramen at the same level: BL27 and BL28 at 1.5 cun from the midline, and BL53 at 3 cun. GV2 lies in the midline at the sacral hiatus.",
+            "zh": "骶骨背面有八个穴位，全都以四对骶后孔来定位。四个穴位正对骶后孔（上髎、次髎、中髎、下髎，合称八髎）。三个穴位在骶后孔的外侧、与之同高：小肠俞和膀胱俞距后正中线 1.5 寸，胞肓距后正中线 3 寸。腰俞在后正中线上，正对骶管裂孔。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-14"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The key to all eight is finding the second posterior sacral foramen. The standard places BL32 at the midpoint between the PSIS and the S2 spinous process, and the line joining the two PSIS crosses the midline at the S2 spinous process. From BL32, the first foramen is the depression above it, and the third and fourth are the next two depressions below. BL54, at 3 cun level with the fourth foramen, belongs to [the hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html).",
+            "zh": "找这八个穴位的关键是先找到第 2 骶后孔。标准把次髎定在髂后上棘与第 2 骶椎棘突连线的中点；两侧髂后上棘的连线与后正中线的交点就是第 2 骶椎棘突。以次髎为准，向上一个凹陷是第 1 骶后孔，向下依次两个凹陷是第 3、第 4 骶后孔。秩边在平第 4 骶后孔、旁开 3 寸处，见[髋关节一章](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)。"
+          }
+        },
+        {
+          "type": "details",
+          "open": false,
+          "summary": {
+            "en": "Acupoints · 8 entries",
+            "zh": "穴位 · 8 个条目"
+          },
+          "blocks": [
+            {
+              "type": "acupoints",
+              "ids": [
+                "bl27",
+                "bl28",
+                "bl31",
+                "bl32",
+                "bl33",
+                "bl34",
+                "bl53",
+                "gv2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "a-gbt12346-2021",
+            "b-tma-sacrum",
+            "n-aota-2016"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "4.6 Palpation sequence",
+            "zh": "4.6 触诊顺序"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The landmarks of the back of the pelvis are found in a fixed order, from the easiest bone to the deeper ligaments. The patient lies prone or stands.",
+            "zh": "骨盆后面的标志按固定的顺序来找，从最容易摸到的骨开始，再到较深的韧带。患者俯卧或站立。"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "heading": {
+                "en": "Iliac crest",
+                "zh": "髂嵴"
+              },
+              "text": {
+                "en": "Place the hands on the waist and press down onto the top of the two iliac crests. Follow each crest backward and medially until it ends.",
+                "zh": "双手叉在腰部向下压，摸到两侧髂嵴的最高处，然后沿髂嵴向后内方摸到它的末端。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Posterior superior iliac spine (PSIS)",
+                "zh": "髂后上棘"
+              },
+              "text": {
+                "en": "The crest ends at the PSIS, a blunt knob of bone under a skin dimple. Hook the thumb under it from below. The line joining the two PSIS crosses the S2 spinous process.",
+                "zh": "髂嵴的末端就是髂后上棘，是皮肤小凹下方的一个钝圆骨突。用拇指从下方向上勾住它。两侧髂后上棘的连线经过第 2 骶椎棘突。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Median sacral crest and sacral hiatus",
+                "zh": "骶正中嵴与骶管裂孔"
+              },
+              "text": {
+                "en": "Run a finger down the midline from the S2 spinous process over the bumps of the median sacral crest until the bone gives way to a small hollow between the two sacral cornua; this is the sacral hiatus, with the coccyx below it.",
+                "zh": "从第 2 骶椎棘突沿后正中线向下摸，经过骶正中嵴的几个小隆起，到骨面变成两个骶角之间的小凹陷处，就是骶管裂孔，其下方是尾骨。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Long posterior sacroiliac ligament",
+                "zh": "骶髂后长韧带"
+              },
+              "text": {
+                "en": "Return to the PSIS and move the thumb just below it. The firm band running downward toward the side of the sacrum is the long posterior sacroiliac ligament. Tenderness here is one of the recommended findings in pelvic girdle pain.",
+                "zh": "回到髂后上棘，把拇指移到它的正下方。向下走向骶骨外侧缘的那条坚韧的束带就是骶髂后长韧带。这里的压痛是骨盆带疼痛推荐检查的体征之一。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Ischial tuberosity and sacrotuberous ligament",
+                "zh": "坐骨结节与骶结节韧带"
+              },
+              "text": {
+                "en": "Find the ischial tuberosity at the lower edge of the buttock, in the gluteal fold. From its medial side press upward and medially toward the lower sacrum: the thick cord felt through gluteus maximus is the sacrotuberous ligament.",
+                "zh": "在臀部下缘、臀沟处找到坐骨结节。从它的内侧向内上方、朝骶骨下部按压：隔着臀大肌摸到的粗索就是骶结节韧带。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Front of the ring: ASIS and pubic tubercle",
+                "zh": "骨盆环前部：髂前上棘与耻骨结节"
+              },
+              "text": {
+                "en": "With the patient supine, find the ASIS at the front end of each iliac crest and the pubic tubercle on the upper edge of the pubis, a little lateral to the midline. In a neutral standing pelvis the ASIS and the pubic tubercle of one side lie in the same vertical plane.",
+                "zh": "患者仰卧，在髂嵴前端找到髂前上棘，在耻骨上缘、中线稍外侧找到耻骨结节。站立中立位时，同侧的髂前上棘和耻骨结节在同一垂直面内。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "This sequence is for learning surface anatomy. The points and landmarks in this chapter are a learning reference only and do not indicate needle depth, direction or path.",
+            "zh": "这个顺序用于学习体表解剖。本章的穴位和标志仅作学习参照，不表示进针深度、方向或路径。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-dartmouth-ch31",
+            "c-pgp-guidelines-2008",
+            "b-tma-hip-bone",
+            "b-tma-sacrum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": {
+        "en": "Review and complete answers",
+        "zh": "复习与完整答案"
+      },
+      "overview": {
+        "en": "Short memory cues first, then questions with full answers, then where the neighbouring chapters take over.",
+        "zh": "先看简记口诀，再用完整问答自测，最后是相邻章节的衔接。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "5.1 Memory cues",
+            "zh": "5.1 简记口诀"
+          }
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "The pelvic ring has three bones and three joints: two hip bones and the sacrum, joined by two sacroiliac joints behind and the pubic symphysis in front.",
+            "zh": "骨盆环有三块骨、三个关节：两块髋骨和骶骨，后方两个骶髂关节，前方一个耻骨联合。"
+          },
+          "original": "三骨三关节：两髋一骶，后有两骶髂，前有一联合。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "In nutation the promontory goes forward and the long ligaments from the sacrum to the ischium (sacrotuberous and sacrospinous) tighten; in counternutation the promontory goes back and the long posterior sacroiliac ligament tightens.",
+            "zh": "点头时骶骨岬向前，骶骨到坐骨的两条长韧带（骶结节韧带和骶棘韧带）紧张；反点头时骶骨岬向后，骶髂后长韧带紧张。"
+          },
+          "original": "点头岬向前，结节、骶棘紧；反点头岬向后，后长韧带紧。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "The five large branches of the sacral plexus are remembered in English as \"Some Irish Sailor Pesters Polly\": Superior gluteal, Inferior gluteal, Sciatic, Posterior femoral cutaneous, Pudendal. Only the superior gluteal nerve passes above piriformis.",
+            "zh": "骶丛五条大分支的英文口诀是 Some Irish Sailor Pesters Polly：臀上神经、臀下神经、坐骨神经、股后皮神经、阴部神经。只有臀上神经走梨状肌上方。"
+          },
+          "original": "骶丛五大支：臀上、臀下、坐骨、股后皮、阴部；只有臀上走梨状肌上。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "For the sacral acupoints, find the second foramen first: BL32 is midway between the PSIS and the S2 spinous process, and every other point is counted from it.",
+            "zh": "找骶部穴位先找第 2 骶后孔：次髎在髂后上棘与第 2 骶椎棘突连线的中点，其余各穴都从它数起。"
+          },
+          "original": "八髎先找次髎：髂后上棘与骶二棘突之间取中点。"
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-kenhub-pelvis",
+            "j-vleeming-2012",
+            "n-tma-sacral-plexus",
+            "a-gbt12346-2021"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "5.2 Questions with complete answers",
+            "zh": "5.2 完整问答"
+          }
+        },
+        {
+          "type": "quiz",
+          "ids": [
+            "q-ring",
+            "q-joint-type",
+            "q-nutation",
+            "q-closure",
+            "q-foramina",
+            "q-plexus",
+            "q-cluster",
+            "q-baliao"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "5.3 Where the neighbouring chapters take over",
+            "zh": "5.3 与相邻章节的衔接"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "This chapter stops at the edges of the ring. The hip joint, the gluteal muscles, the hamstrings and the course of the sciatic nerve continue in [the hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html). The lumbosacral joint, the thoracolumbar fascia, multifidus and lumbopelvic rhythm continue in [the lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html). Levator ani, the pelvic floor and the abdominal wall continue in [the chest wall, abdominal wall and pelvic floor chapter](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html).",
+            "zh": "本章写到骨盆环的边缘为止。髋关节、臀肌、腘绳肌和坐骨神经的走行接[髋关节一章](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)；腰骶关节、胸腰筋膜、多裂肌和腰椎-骨盆节律接[背部与腰椎一章](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)；肛提肌、盆底和腹壁接[胸壁、腹壁与盆底一章](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。"
+          }
+        }
+      ]
+    }
+  ],
+  "muscles": [
+    {
+      "id": "gluteus-maximus",
+      "name": {
+        "en": "Gluteus maximus",
+        "zh": "臀大肌"
+      },
+      "origin": {
+        "en": "Posterior part of the ilium behind the posterior gluteal line, the back of the sacrum and coccyx, the sacrotuberous ligament and the thoracolumbar fascia",
+        "zh": "髂骨后部（臀后线以后）、骶骨和尾骨的背面、骶结节韧带和胸腰筋膜"
+      },
+      "insertion": {
+        "en": "Iliotibial tract (most fibres) and the gluteal tuberosity of the femur",
+        "zh": "髂胫束（大部分纤维）和股骨臀肌粗隆"
+      },
+      "course": {
+        "en": "The gluteus maximus originates from the posterior ilium, the back of the sacrum and coccyx, the sacrotuberous ligament and the thoracolumbar fascia, passes downward and laterally across the back of the sacroiliac joint and the hip joint, and inserts into the iliotibial tract and the gluteal tuberosity of the femur. It is innervated by the inferior gluteal nerve (L5–S2) and contributes to hip extension and lateral rotation.",
+        "zh": "臀大肌起自髂骨后部、骶骨和尾骨的背面、骶结节韧带和胸腰筋膜，向外下方走行，跨过骶髂关节和髋关节的后面，止于髂胫束和股骨臀肌粗隆。它由臀下神经（L5–S2）支配，参与伸髋和髋外旋。"
+      },
+      "actions": {
+        "en": "At the pelvis its fibres run almost at a right angle across the sacroiliac joint, so contraction presses the ilium against the sacrum (force closure). Through the thoracolumbar fascia it works with the opposite latissimus dorsi as the posterior oblique sling. Acting on the pelvis with the hamstrings, it tilts the pelvis backward.",
+        "zh": "在骨盆处，它的纤维几乎垂直跨过骶髂关节，收缩时把髂骨压向骶骨（力闭合）。它通过胸腰筋膜与对侧背阔肌组成后斜链。它与腘绳肌一起作用于骨盆时，使骨盆后倾。"
+      },
+      "innervation": {
+        "en": "Inferior gluteal nerve, L5–S2",
+        "zh": "臀下神经，L5–S2"
+      },
+      "modelTermId": "gluteus-maximus",
+      "modelUnavailableReason": null,
+      "diagramIds": [
+        "fig-07",
+        "fig-11"
+      ],
+      "sources": [
+        "m-kenhub-gluteus-maximus",
+        "j-vleeming-2012",
+        "m-willard-2012",
+        "mv-physiopedia-slings"
+      ],
+      "color": "#a8423a",
+      "letter": "GM"
+    },
+    {
+      "id": "piriformis",
+      "name": {
+        "en": "Piriformis",
+        "zh": "梨状肌"
+      },
+      "origin": {
+        "en": "Pelvic surface of the sacrum at the S2–S4 segments, lateral to and between the anterior sacral foramina",
+        "zh": "骶骨盆面第 2–4 骶椎处，骶前孔的外侧和各孔之间"
+      },
+      "insertion": {
+        "en": "Apex of the greater trochanter of the femur",
+        "zh": "股骨大转子尖"
+      },
+      "course": {
+        "en": "The piriformis originates from the pelvic surface of the sacrum at the S2–S4 segments, passes laterally out of the pelvis through the greater sciatic foramen, crossing the front of the sacroiliac joint, and inserts onto the apex of the greater trochanter of the femur. It is innervated by the nerve to piriformis (S1–S2) and contributes to lateral rotation of the extended hip.",
+        "zh": "梨状肌起自骶骨盆面第 2–4 骶椎处，向外经坐骨大孔出盆腔，途中跨过骶髂关节的前面，止于股骨大转子尖。它由梨状肌神经（S1–S2）支配，参与伸髋位时的髋外旋。"
+      },
+      "actions": {
+        "en": "It arises from the front of the sacrum and crosses the front of the sacroiliac joint. It fills the greater sciatic foramen and is the landmark that sorts the nerves and vessels leaving the pelvis into those above and those below it. The sacral plexus lies on its pelvic surface.",
+        "zh": "它起自骶骨前面，跨过骶髂关节的前方。它填满坐骨大孔，是把出盆的神经血管分成“梨状肌上”和“梨状肌下”两组的标志。骶丛贴在它的盆面。"
+      },
+      "innervation": {
+        "en": "Nerve to piriformis, S1–S2",
+        "zh": "梨状肌神经，S1–S2"
+      },
+      "modelTermId": "piriformis",
+      "modelUnavailableReason": null,
+      "diagramIds": [
+        "fig-07",
+        "fig-06",
+        "fig-08"
+      ],
+      "sources": [
+        "m-kenhub-piriformis",
+        "n-kenhub-sacral-plexus",
+        "b-dartmouth-ch31"
+      ],
+      "color": "#365e91",
+      "letter": "P"
+    },
+    {
+      "id": "coccygeus",
+      "name": {
+        "en": "Coccygeus",
+        "zh": "尾骨肌"
+      },
+      "origin": {
+        "en": "Ischial spine and the pelvic surface of the sacrospinous ligament",
+        "zh": "坐骨棘和骶棘韧带的盆面"
+      },
+      "insertion": {
+        "en": "Lateral margin of the coccyx and of the lowest (S5) segment of the sacrum",
+        "zh": "尾骨外侧缘和骶骨最下一节（第 5 骶椎）的外侧缘"
+      },
+      "course": {
+        "en": "The coccygeus originates from the ischial spine, passes medially as a fan on the pelvic surface of the sacrospinous ligament, and inserts onto the lateral margin of the coccyx and of the S5 segment of the sacrum. It is innervated by the ventral rami of S4, sometimes with S5, and contributes to support of the pelvic organs and to pulling the coccyx forward.",
+        "zh": "尾骨肌起自坐骨棘，在骶棘韧带的盆面呈扇形向内走行，止于尾骨和第 5 骶椎的外侧缘。它由 S4（有时还有 S5）的前支支配，参与承托盆腔脏器，并把尾骨向前拉。"
+      },
+      "actions": {
+        "en": "It forms the back part of the pelvic floor behind levator ani and shares the attachments of the sacrospinous ligament, so the muscle and the ligament are one unit on the two sides of the same sheet. It pulls the coccyx forward after it has been pushed back in defecation or childbirth.",
+        "zh": "它位于肛提肌的后方，构成盆底的后部；它与骶棘韧带附着点相同，是同一片结构的肌性面和韧带面。排便或分娩时尾骨被向后推，之后由它把尾骨拉回前方。"
+      },
+      "innervation": {
+        "en": "Ventral rami of S4, sometimes S5",
+        "zh": "S4 前支，有时还有 S5"
+      },
+      "modelTermId": "coccygeus",
+      "modelUnavailableReason": null,
+      "diagramIds": [
+        "fig-07"
+      ],
+      "sources": [
+        "m-kenhub-coccygeus",
+        "j-kenhub-sacrospinous"
+      ],
+      "color": "#4f8a4a",
+      "letter": "C"
+    },
+    {
+      "id": "multifidus",
+      "name": {
+        "en": "Multifidus lumborum",
+        "zh": "腰多裂肌"
+      },
+      "origin": {
+        "en": "Back of the sacrum as low as the S4 foramen, the posterior superior iliac spine, the posterior sacroiliac ligaments, and the mammillary processes of the lumbar vertebrae",
+        "zh": "骶骨背面（下至第 4 骶后孔）、髂后上棘、骶髂后韧带，以及各腰椎的乳突"
+      },
+      "insertion": {
+        "en": "Spinous processes of the vertebrae two to five levels above",
+        "zh": "上方 2–5 个节段椎骨的棘突"
+      },
+      "course": {
+        "en": "The multifidus lumborum originates from the back of the sacrum, the posterior superior iliac spine, the posterior sacroiliac ligaments and the lumbar mammillary processes, passes upward and medially in the groove beside the spinous processes, and inserts onto the spinous processes two to five levels above. It is innervated by the medial branches of the dorsal rami and contributes to extension and segmental stability of the lumbar spine.",
+        "zh": "腰多裂肌起自骶骨背面、髂后上棘、骶髂后韧带和各腰椎乳突，在棘突旁的沟内向内上方走行，止于上方 2–5 个节段的棘突。它由脊神经后支的内侧支支配，参与腰椎后伸和节段稳定。"
+      },
+      "actions": {
+        "en": "Its lowest fibres fill the space between the sacrum and the ilium behind the joint. When they contract they swell under the thoracolumbar fascia and tighten it, which adds to force closure, and they pull the sacrum toward nutation.",
+        "zh": "它最下部的纤维填在关节后方骶骨与髂骨之间的间隙里。收缩时肌腹在胸腰筋膜下膨起，把筋膜绷紧，增加力闭合；同时把骶骨拉向点头位。"
+      },
+      "innervation": {
+        "en": "Medial branches of the dorsal rami of the spinal nerves, level by level",
+        "zh": "各节段脊神经后支的内侧支"
+      },
+      "modelTermId": "multifidus-lumborum",
+      "modelUnavailableReason": null,
+      "diagramIds": [
+        "fig-07",
+        "fig-11"
+      ],
+      "sources": [
+        "m-kenhub-multifidus",
+        "j-vleeming-2012",
+        "m-willard-2012"
+      ],
+      "color": "#6a4fa3",
+      "letter": "MF"
+    },
+    {
+      "id": "biceps-femoris-long-head",
+      "name": {
+        "en": "Long head of biceps femoris",
+        "zh": "股二头肌长头"
+      },
+      "origin": {
+        "en": "Ischial tuberosity, by a tendon shared with semitendinosus and continuous with the sacrotuberous ligament",
+        "zh": "坐骨结节，与半腱肌共用一腱，并与骶结节韧带相续"
+      },
+      "insertion": {
+        "en": "Head of the fibula",
+        "zh": "腓骨头"
+      },
+      "course": {
+        "en": "The long head of biceps femoris originates from the ischial tuberosity, passes down the back of the thigh on its lateral side, and inserts onto the head of the fibula together with the short head. It is innervated by the tibial division of the sciatic nerve (L5–S2) and contributes to hip extension and knee flexion.",
+        "zh": "股二头肌长头起自坐骨结节，沿大腿后面的外侧下行，与短头一起止于腓骨头。它由坐骨神经的胫神经部（L5–S2）支配，参与伸髋和屈膝。"
+      },
+      "actions": {
+        "en": "Part of its tendon runs straight on into the sacrotuberous ligament, so when the muscle contracts it tightens the ligament from below. This limits nutation and stiffens the sacroiliac joint; it is the lower link of the deep longitudinal sling. Acting on the pelvis, the hamstrings pull the ischium down into posterior tilt.",
+        "zh": "它的腱有一部分直接延续为骶结节韧带，所以肌肉收缩时从下方把韧带拉紧，限制点头并增加骶髂关节的刚度；它是深纵链最下面的一环。作用于骨盆时，腘绳肌把坐骨向下拉，使骨盆后倾。"
+      },
+      "innervation": {
+        "en": "Tibial division of the sciatic nerve, L5–S2",
+        "zh": "坐骨神经的胫神经部，L5–S2"
+      },
+      "modelTermId": "biceps-femoris-long-head",
+      "modelUnavailableReason": null,
+      "diagramIds": [
+        "fig-07",
+        "fig-11"
+      ],
+      "sources": [
+        "m-kenhub-biceps-femoris",
+        "j-kenhub-sacrotuberous",
+        "j-vleeming-2012",
+        "mv-physiopedia-slings"
+      ],
+      "color": "#c96f3b",
+      "letter": "BF"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "iliac-crest",
+      "name": {
+        "en": "Iliac crest",
+        "zh": "髂嵴"
+      },
+      "description": {
+        "en": "The iliac crest is the curved upper border of the ilium, running from the anterior superior iliac spine in front to the posterior superior iliac spine behind. It is felt along its whole length at the waist. The iliolumbar ligament, the thoracolumbar fascia and latissimus dorsi attach to its posterior part.",
+        "zh": "髂嵴是髂骨弯曲的上缘，前起髂前上棘，后至髂后上棘，在腰部全长都能摸到。髂腰韧带、胸腰筋膜和背阔肌附着在它的后部。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31",
+        "m-kenhub-latissimus"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01"
+      ]
+    },
+    {
+      "id": "anterior-superior-iliac-spine",
+      "name": {
+        "en": "Anterior superior iliac spine",
+        "zh": "髂前上棘"
+      },
+      "description": {
+        "en": "The anterior superior iliac spine (ASIS) is the front end of the iliac crest. In neutral standing it lies in the same coronal plane as the pubic tubercle, so its position shows whether the pelvis is tilted forward or backward. It is the hand contact for the distraction test.",
+        "zh": "髂前上棘是髂嵴的前端。站立中立位时它与耻骨结节在同一冠状面内，所以它的位置能反映骨盆是前倾还是后倾。分离试验时检查者的手就放在这里。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31",
+        "c-physiopedia-cluster"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-12"
+      ]
+    },
+    {
+      "id": "posterior-superior-iliac-spine",
+      "name": {
+        "en": "Posterior superior iliac spine",
+        "zh": "髂后上棘"
+      },
+      "description": {
+        "en": "The posterior superior iliac spine (PSIS) is the back end of the iliac crest, felt as a blunt knob under a skin dimple. The line joining the two PSIS crosses the S2 spinous process. The long posterior sacroiliac ligament and part of the sacrotuberous ligament attach to it, and sacroiliac joint pain is typically felt just below it.",
+        "zh": "髂后上棘是髂嵴的后端，是皮肤小凹下方的一个钝圆骨突。两侧髂后上棘的连线经过第 2 骶椎棘突。骶髂后长韧带和骶结节韧带的一部分附着于此，骶髂关节痛的典型位置就在它的正下方。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31",
+        "j-vleeming-2012",
+        "j-statpearls-sij",
+        "a-gbt12346-2021"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-05",
+        "fig-09",
+        "fig-14"
+      ]
+    },
+    {
+      "id": "posterior-inferior-iliac-spine",
+      "name": {
+        "en": "Posterior inferior iliac spine",
+        "zh": "髂后下棘"
+      },
+      "description": {
+        "en": "The posterior inferior iliac spine (PIIS) is the small projection below the PSIS. It marks the back end of the auricular surface of the ilium and the upper end of the greater sciatic notch.",
+        "zh": "髂后下棘是髂后上棘下方的小突起，标志着髂骨耳状面的后端和坐骨大切迹的上端。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01"
+      ]
+    },
+    {
+      "id": "greater-sciatic-notch",
+      "name": {
+        "en": "Greater sciatic notch",
+        "zh": "坐骨大切迹"
+      },
+      "description": {
+        "en": "The greater sciatic notch is the deep notch in the back edge of the hip bone between the posterior inferior iliac spine and the ischial spine. The sacrospinous ligament closes it to form the greater sciatic foramen, through which piriformis and the branches of the sacral plexus leave the pelvis.",
+        "zh": "坐骨大切迹是髋骨后缘上位于髂后下棘与坐骨棘之间的深切迹。骶棘韧带把它封成坐骨大孔，梨状肌和骶丛的分支经此出盆腔。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31",
+        "j-kenhub-sacrospinous"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-04",
+        "fig-06"
+      ]
+    },
+    {
+      "id": "ischial-spine",
+      "name": {
+        "en": "Ischial spine",
+        "zh": "坐骨棘"
+      },
+      "description": {
+        "en": "The ischial spine is the pointed projection on the back edge of the ischium that separates the greater and lesser sciatic notches. The sacrospinous ligament and coccygeus attach to it, and the pudendal nerve hooks around it on the way from the greater to the lesser sciatic foramen.",
+        "zh": "坐骨棘是坐骨后缘上的尖突，把坐骨大切迹和坐骨小切迹分开。骶棘韧带和尾骨肌附着于此；阴部神经从坐骨大孔到坐骨小孔的途中绕过它。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31",
+        "j-kenhub-sacrospinous",
+        "m-kenhub-coccygeus"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-03",
+        "fig-05",
+        "fig-06",
+        "fig-08"
+      ]
+    },
+    {
+      "id": "ischial-tuberosity",
+      "name": {
+        "en": "Ischial tuberosity",
+        "zh": "坐骨结节"
+      },
+      "description": {
+        "en": "The ischial tuberosity is the large rough lower end of the ischium, which carries the body weight in sitting. The sacrotuberous ligament ends on it, and the long head of biceps femoris arises from it in continuity with the ligament.",
+        "zh": "坐骨结节是坐骨下端粗大的隆起，坐位时承受体重。骶结节韧带止于此，股二头肌长头起于此并与韧带相续。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31",
+        "j-kenhub-sacrotuberous",
+        "m-kenhub-biceps-femoris"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-03",
+        "fig-05",
+        "fig-06",
+        "fig-10"
+      ]
+    },
+    {
+      "id": "pubic-tubercle",
+      "name": {
+        "en": "Pubic tubercle",
+        "zh": "耻骨结节"
+      },
+      "description": {
+        "en": "The pubic tubercle is the small projection at the lateral end of the pubic crest, on the upper border of the body of the pubis. In neutral standing it lies in the same coronal plane as the anterior superior iliac spine of the same side.",
+        "zh": "耻骨结节是耻骨嵴外侧端的小突起，位于耻骨体上缘。站立中立位时它与同侧髂前上棘在同一冠状面内。"
+      },
+      "sources": [
+        "b-tma-hip-bone",
+        "b-dartmouth-ch31"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01"
+      ]
+    },
+    {
+      "id": "auricular-surface",
+      "name": {
+        "en": "Auricular surface",
+        "zh": "耳状面"
+      },
+      "description": {
+        "en": "The auricular surface is the ear-shaped, cartilage-covered joint surface of the sacroiliac joint. One lies on the side of the sacrum over the S1–S3 segments and a matching one on the medial side of the ilium. After puberty the two surfaces develop ridges and grooves that fit each other.",
+        "zh": "耳状面是骶髂关节上耳朵形的、覆有软骨的关节面。骶骨外侧面第 1–3 骶椎范围内有一个，髂骨内侧面有一个与之相对。青春期以后，两个面长出互相吻合的嵴和沟。"
+      },
+      "sources": [
+        "j-vleeming-2012",
+        "j-radiopaedia-sij",
+        "b-tma-sacrum"
+      ],
+      "modelTermId": "sacrum",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-04"
+      ]
+    },
+    {
+      "id": "iliac-tuberosity",
+      "name": {
+        "en": "Iliac tuberosity",
+        "zh": "髂粗隆"
+      },
+      "description": {
+        "en": "The iliac tuberosity is the rough area of the ilium behind and above its auricular surface. The interosseous sacroiliac ligament runs from it to the sacral tuberosity and forms the fibrous back part of the sacroiliac joint.",
+        "zh": "髂粗隆是髂骨耳状面后上方的粗糙区。骶髂骨间韧带从这里连到骶粗隆，构成骶髂关节后部的纤维连结。"
+      },
+      "sources": [
+        "j-vleeming-2012",
+        "j-kenhub-sij"
+      ],
+      "modelTermId": "hip-bone",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-04"
+      ]
+    },
+    {
+      "id": "sacral-promontory",
+      "name": {
+        "en": "Sacral promontory",
+        "zh": "骶骨岬"
+      },
+      "description": {
+        "en": "The sacral promontory is the projecting front edge of the upper surface of the S1 body. It is the back point of the pelvic brim, and it is the point that moves forward and down in nutation.",
+        "zh": "骶骨岬是第 1 骶椎椎体上面向前突出的前缘。它是骨盆界线的最后点，也是点头时向前下方移动的那个点。"
+      },
+      "sources": [
+        "b-tma-sacrum",
+        "b-kenhub-pelvis",
+        "j-vleeming-2012"
+      ],
+      "modelTermId": "sacrum",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-02",
+        "fig-03",
+        "fig-04",
+        "fig-10"
+      ]
+    },
+    {
+      "id": "ala-of-the-sacrum",
+      "name": {
+        "en": "Ala of the sacrum",
+        "zh": "骶骨翼"
+      },
+      "description": {
+        "en": "The ala of the sacrum is the wing of bone on each side of the S1 body, formed by the fused transverse and costal elements. It is part of the pelvic brim, and the lumbosacral trunk crosses it to join the sacral plexus.",
+        "zh": "骶骨翼是第 1 骶椎椎体两侧的翼状骨，由横突和肋成分愈合而成。它是骨盆界线的一段，腰骶干越过它加入骶丛。"
+      },
+      "sources": [
+        "b-tma-sacrum",
+        "b-kenhub-pelvis",
+        "n-kenhub-sacral-plexus"
+      ],
+      "modelTermId": "sacrum",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-02",
+        "fig-03",
+        "fig-08"
+      ]
+    },
+    {
+      "id": "median-sacral-crest",
+      "name": {
+        "en": "Median sacral crest",
+        "zh": "骶正中嵴"
+      },
+      "description": {
+        "en": "The median sacral crest is the midline ridge on the back of the sacrum formed by the fused spinous processes of the upper sacral vertebrae. Distances to the Bladder-channel points on the sacrum are measured from it.",
+        "zh": "骶正中嵴是骶骨背面正中的纵嵴，由上位骶椎的棘突愈合而成。骶部膀胱经穴位的旁开距离从它量起。"
+      },
+      "sources": [
+        "b-tma-sacrum",
+        "b-kenhub-pelvis",
+        "a-gbt12346-2021"
+      ],
+      "modelTermId": "sacrum",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-02",
+        "fig-14"
+      ]
+    },
+    {
+      "id": "posterior-sacral-foramina",
+      "name": {
+        "en": "Posterior sacral foramina",
+        "zh": "骶后孔"
+      },
+      "description": {
+        "en": "The posterior sacral foramina are four pairs of openings on the back of the sacrum between the intermediate and lateral sacral crests. They transmit the dorsal rami of the S1–S4 spinal nerves, and the acupoints BL31–BL34 lie over them.",
+        "zh": "骶后孔是骶骨背面骶中间嵴与骶外侧嵴之间的四对孔，S1–S4 脊神经的后支由此穿出，上髎、次髎、中髎、下髎四穴正对这四对孔。"
+      },
+      "sources": [
+        "b-tma-sacrum",
+        "b-kenhub-pelvis",
+        "a-gbt12346-2021"
+      ],
+      "modelTermId": "sacrum",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-02",
+        "fig-09",
+        "fig-14"
+      ]
+    },
+    {
+      "id": "anterior-sacral-foramina",
+      "name": {
+        "en": "Anterior sacral foramina",
+        "zh": "骶前孔"
+      },
+      "description": {
+        "en": "The anterior sacral foramina are four pairs of openings on the pelvic surface of the sacrum at the ends of the transverse ridges. They transmit the ventral rami of the S1–S4 spinal nerves, which join the lumbosacral trunk to form the sacral plexus.",
+        "zh": "骶前孔是骶骨盆面横线两端的四对孔，S1–S4 脊神经的前支由此穿出，与腰骶干合成骶丛。"
+      },
+      "sources": [
+        "b-tma-sacrum",
+        "b-kenhub-pelvis",
+        "n-kenhub-sacral-plexus"
+      ],
+      "modelTermId": "sacrum",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-02",
+        "fig-08"
+      ]
+    },
+    {
+      "id": "sacral-hiatus",
+      "name": {
+        "en": "Sacral hiatus",
+        "zh": "骶管裂孔"
+      },
+      "description": {
+        "en": "The sacral hiatus is the gap at the lower end of the back of the sacrum where the laminae of S5, and sometimes S4, fail to meet. It is the lower opening of the sacral canal, lies between the two sacral cornua, and is the landmark for the acupoint GV2.",
+        "zh": "骶管裂孔是骶骨背面下端的缺口，由第 5 骶椎（有时还有第 4 骶椎）的椎弓板未愈合而成。它是骶管的下口，位于两个骶角之间，是腰俞穴的标志。"
+      },
+      "sources": [
+        "b-tma-sacrum",
+        "b-kenhub-pelvis",
+        "a-gbt12346-2021"
+      ],
+      "modelTermId": "sacrum",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone it belongs to.",
+        "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-02",
+        "fig-14"
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "fig-01",
+      "file": "figures/01-骨盆前面观与后面观.svg",
+      "alt": {
+        "en": "Bony pelvis: anterior and posterior views",
+        "zh": "骨盆：前面观与后面观"
+      },
+      "caption": {
+        "en": "Bony pelvis: anterior and posterior views",
+        "zh": "骨盆：前面观与后面观"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Iliac crest",
+            "zh": "髂嵴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Iliac fossa",
+            "zh": "髂窝"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior superior iliac spine (ASIS)",
+            "zh": "髂前上棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacroiliac joint",
+            "zh": "骶髂关节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior inferior iliac spine (AIIS)",
+            "zh": "髂前下棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Head of femur in the acetabulum",
+            "zh": "股骨头位于髋臼内"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Obturator foramen",
+            "zh": "闭孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial tuberosity",
+            "zh": "坐骨结节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "L5 vertebra",
+            "zh": "第 5 腰椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ala of the sacrum",
+            "zh": "骶骨翼"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral promontory",
+            "zh": "骶骨岬"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Arcuate line (pelvic brim)",
+            "zh": "弓状线（骨盆缘）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior pubic ramus",
+            "zh": "耻骨上支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pubic tubercle",
+            "zh": "耻骨结节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pubic symphysis",
+            "zh": "耻骨联合"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischiopubic ramus",
+            "zh": "坐骨耻骨支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior superior iliac spine (PSIS)",
+            "zh": "髂后上棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior inferior iliac spine (PIIS)",
+            "zh": "髂后下棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Greater sciatic notch",
+            "zh": "坐骨大切迹"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial spine",
+            "zh": "坐骨棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lesser sciatic notch",
+            "zh": "坐骨小切迹"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinous process of L5",
+            "zh": "第 5 腰椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior sacral foramina (S1–S4)",
+            "zh": "骶后孔（S1–S4）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Median sacral crest",
+            "zh": "骶正中嵴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral sacral crest",
+            "zh": "骶外侧嵴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral hiatus",
+            "zh": "骶管裂孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Greater trochanter of the femur",
+            "zh": "股骨大转子"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Coccyx",
+            "zh": "尾骨"
+          }
+        }
+      ],
+      "sources": [
+        "b-tma-hip-bone",
+        "b-tma-sacrum",
+        "b-dartmouth-ch31"
+      ]
+    },
+    {
+      "id": "fig-02",
+      "file": "figures/02-骶骨与尾骨.svg",
+      "alt": {
+        "en": "Sacrum and coccyx: pelvic surface and dorsal surface",
+        "zh": "骶骨与尾骨：盆面与背面"
+      },
+      "caption": {
+        "en": "Sacrum and coccyx: pelvic surface and dorsal surface",
+        "zh": "骶骨与尾骨：盆面与背面"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Base and sacral promontory",
+            "zh": "骶骨底与骶骨岬"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ala of the sacrum",
+            "zh": "骶骨翼"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Surface for the ilium (lateral part)",
+            "zh": "与髂骨相接的外侧部"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse ridges",
+            "zh": "横线"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior sacral foramina",
+            "zh": "骶前孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Apex of the sacrum",
+            "zh": "骶骨尖"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrococcygeal joint",
+            "zh": "骶尾关节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Coccyx (four fused segments)",
+            "zh": "尾骨（4 节融合）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior articular process (for L5)",
+            "zh": "上关节突（接第 5 腰椎）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral tuberosity (ligaments)",
+            "zh": "骶粗隆（韧带附着）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Median sacral crest",
+            "zh": "骶正中嵴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Intermediate sacral crest",
+            "zh": "骶中间嵴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral sacral crest",
+            "zh": "骶外侧嵴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior sacral foramina",
+            "zh": "骶后孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral hiatus",
+            "zh": "骶管裂孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral cornu",
+            "zh": "骶角"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Coccygeal cornu",
+            "zh": "尾骨角"
+          }
+        }
+      ],
+      "sources": [
+        "b-tma-sacrum",
+        "b-tma-coccyx"
+      ]
+    },
+    {
+      "id": "fig-03",
+      "file": "figures/03-骨盆上口与下口.svg",
+      "alt": {
+        "en": "Pelvic inlet and outlet: from above and in the right half of the pelvis",
+        "zh": "骨盆上口与下口：上面观与右半骨盆内侧面观"
+      },
+      "caption": {
+        "en": "Pelvic inlet and outlet: from above and in the right half of the pelvis",
+        "zh": "骨盆上口与下口：上面观与右半骨盆内侧面观"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pubic crest and symphysis",
+            "zh": "耻骨嵴与耻骨联合"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pectineal line",
+            "zh": "耻骨梳"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Iliac fossa (greater pelvis)",
+            "zh": "髂窝（大骨盆）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ala of the sacrum",
+            "zh": "骶骨翼"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral promontory",
+            "zh": "骶骨岬"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Arcuate line of the ilium",
+            "zh": "髂骨弓状线"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pelvic inlet (plane of the brim)",
+            "zh": "骨盆上口平面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pubic symphysis (cut)",
+            "zh": "耻骨联合（断面）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pelvic outlet",
+            "zh": "骨盆下口"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "L5 vertebra (cut)",
+            "zh": "第 5 腰椎（断面）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrum (cut)",
+            "zh": "骶骨（断面）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial spine",
+            "zh": "坐骨棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Tip of the coccyx",
+            "zh": "尾骨尖"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial tuberosity",
+            "zh": "坐骨结节"
+          }
+        }
+      ],
+      "sources": [
+        "b-dartmouth-ch31",
+        "b-kenhub-pelvis"
+      ]
+    },
+    {
+      "id": "fig-04",
+      "file": "figures/04-骶髂关节的关节面与水平断面.svg",
+      "alt": {
+        "en": "Sacroiliac joint: the two auricular surfaces and a horizontal section",
+        "zh": "骶髂关节：两个耳状面与水平断面"
+      },
+      "caption": {
+        "en": "Sacroiliac joint: the two auricular surfaces and a horizontal section",
+        "zh": "骶髂关节：两个耳状面与水平断面"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Auricular surface of the ilium",
+            "zh": "髂骨耳状面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Iliac tuberosity (interosseous ligament)",
+            "zh": "髂粗隆（骨间韧带附着）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Greater sciatic notch",
+            "zh": "坐骨大切迹"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Auricular surface of the sacrum (S1–S3)",
+            "zh": "骶骨耳状面（S1–S3）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral tuberosity",
+            "zh": "骶粗隆"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral promontory",
+            "zh": "骶骨岬"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "L5 vertebra",
+            "zh": "第 5 腰椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Coccyx",
+            "zh": "尾骨"
+          }
+        }
+      ],
+      "sources": [
+        "j-vleeming-2012",
+        "j-radiopaedia-sij",
+        "j-kenhub-sij"
+      ]
+    },
+    {
+      "id": "fig-05",
+      "file": "figures/05-骨盆韧带后面观.svg",
+      "alt": {
+        "en": "Ligaments of the pelvis, posterior view: superficial on the left, deep on the right",
+        "zh": "骨盆韧带后面观：左侧为浅层，右侧为深层"
+      },
+      "caption": {
+        "en": "Ligaments of the pelvis, posterior view: superficial on the left, deep on the right",
+        "zh": "骨盆韧带后面观：左侧为浅层，右侧为深层"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Iliolumbar ligament",
+            "zh": "髂腰韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior superior iliac spine",
+            "zh": "髂后上棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Long posterior sacroiliac ligament",
+            "zh": "骶髂后长韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrotuberous ligament",
+            "zh": "骶结节韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial tuberosity",
+            "zh": "坐骨结节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Short posterior sacroiliac ligament",
+            "zh": "骶髂后短韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Interosseous ligament lies deeper",
+            "zh": "骶髂骨间韧带在更深处"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Greater sciatic foramen (GSF)",
+            "zh": "坐骨大孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrospinous ligament",
+            "zh": "骶棘韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial spine",
+            "zh": "坐骨棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lesser sciatic foramen (LSF)",
+            "zh": "坐骨小孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrotuberous ligament (outline)",
+            "zh": "骶结节韧带（轮廓）"
+          }
+        }
+      ],
+      "sources": [
+        "j-vleeming-2012",
+        "j-kenhub-sij",
+        "j-kenhub-sacrotuberous",
+        "j-kenhub-sacrospinous"
+      ]
+    },
+    {
+      "id": "fig-06",
+      "file": "figures/06-右半骨盆内侧面的韧带与坐骨孔.svg",
+      "alt": {
+        "en": "Right half of the pelvis from the midline: ligaments and the two sciatic foramina",
+        "zh": "右半骨盆内侧面观：韧带与坐骨大、小孔"
+      },
+      "caption": {
+        "en": "Right half of the pelvis from the midline: ligaments and the two sciatic foramina",
+        "zh": "右半骨盆内侧面观：韧带与坐骨大、小孔"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Iliac fossa",
+            "zh": "髂窝"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior sacroiliac ligament",
+            "zh": "骶髂前韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Arcuate line",
+            "zh": "弓状线"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pubic symphysis (cut surface)",
+            "zh": "耻骨联合（断面）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Obturator foramen",
+            "zh": "闭孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial tuberosity",
+            "zh": "坐骨结节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "L5 vertebra (cut)",
+            "zh": "第 5 腰椎（断面）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrum (cut)",
+            "zh": "骶骨（断面）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Piriformis in the greater sciatic foramen",
+            "zh": "梨状肌穿过坐骨大孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Greater sciatic foramen (GSF)",
+            "zh": "坐骨大孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrospinous ligament to the ischial spine",
+            "zh": "骶棘韧带，止于坐骨棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lesser sciatic foramen (LSF)",
+            "zh": "坐骨小孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Coccyx",
+            "zh": "尾骨"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrotuberous ligament",
+            "zh": "骶结节韧带"
+          }
+        }
+      ],
+      "sources": [
+        "b-dartmouth-ch31",
+        "j-kenhub-sacrospinous",
+        "j-kenhub-sacrotuberous"
+      ]
+    },
+    {
+      "id": "fig-07",
+      "file": "figures/07-跨过骶髂关节的肌肉.svg",
+      "alt": {
+        "en": "Five muscles that cross or brace the sacroiliac joint, posterior view",
+        "zh": "跨过或加固骶髂关节的五块肌肉：后面观"
+      },
+      "caption": {
+        "en": "Five muscles that cross or brace the sacroiliac joint, posterior view",
+        "zh": "跨过或加固骶髂关节的五块肌肉：后面观"
+      },
+      "labels": [
+        {
+          "kind": "origin",
+          "muscleId": "gluteus-maximus",
+          "text": {
+            "en": "Origin: posterior ilium, sacrum, coccyx, sacrotuberous ligament",
+            "zh": "起点：髂骨后部、骶骨、尾骨、骶结节韧带"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "gluteus-maximus",
+          "text": {
+            "en": "Insertion: iliotibial tract and gluteal tuberosity",
+            "zh": "止点：髂胫束与臀肌粗隆"
+          }
+        },
+        {
+          "kind": "origin",
+          "muscleId": "piriformis",
+          "text": {
+            "en": "Origin: pelvic surface of the sacrum, S2–S4",
+            "zh": "起点：骶骨盆面，S2–S4"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "piriformis",
+          "text": {
+            "en": "Insertion: apex of the greater trochanter",
+            "zh": "止点：股骨大转子尖"
+          }
+        },
+        {
+          "kind": "origin",
+          "muscleId": "coccygeus",
+          "text": {
+            "en": "Origin: ischial spine",
+            "zh": "起点：坐骨棘"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "coccygeus",
+          "text": {
+            "en": "Insertion: side of the coccyx and the S5 segment",
+            "zh": "止点：尾骨侧缘与第 5 骶椎"
+          }
+        },
+        {
+          "kind": "origin",
+          "muscleId": "multifidus",
+          "text": {
+            "en": "Origin: back of the sacrum, PSIS, posterior sacroiliac ligament",
+            "zh": "起点：骶骨背面、髂后上棘、骶髂后韧带"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "multifidus",
+          "text": {
+            "en": "Insertion: spinous processes 2–5 levels above",
+            "zh": "止点：上方 2–5 个节段的棘突"
+          }
+        },
+        {
+          "kind": "origin",
+          "muscleId": "biceps-femoris-long-head",
+          "text": {
+            "en": "Origin: ischial tuberosity, with the sacrotuberous ligament",
+            "zh": "起点：坐骨结节，与骶结节韧带相续"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "biceps-femoris-long-head",
+          "text": {
+            "en": "Insertion: head of the fibula (below this figure)",
+            "zh": "止点：腓骨头（本图下方未画出）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Gluteus maximus",
+            "zh": "臀大肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Piriformis",
+            "zh": "梨状肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Coccygeus",
+            "zh": "尾骨肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Multifidus",
+            "zh": "多裂肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Biceps femoris, long head",
+            "zh": "股二头肌长头"
+          }
+        }
+      ],
+      "sources": [
+        "m-kenhub-gluteus-maximus",
+        "m-kenhub-piriformis",
+        "m-kenhub-coccygeus",
+        "m-kenhub-multifidus",
+        "m-kenhub-biceps-femoris"
+      ]
+    },
+    {
+      "id": "fig-08",
+      "file": "figures/08-骶丛在盆壁上的走行.svg",
+      "alt": {
+        "en": "Sacral plexus on the right pelvic wall, anterior view",
+        "zh": "骶丛在右侧盆壁上：前面观"
+      },
+      "caption": {
+        "en": "Sacral plexus on the right pelvic wall, anterior view",
+        "zh": "骶丛在右侧盆壁上：前面观"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Piriformis",
+            "zh": "梨状肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ala of the sacrum",
+            "zh": "骶骨翼"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior sacral foramina",
+            "zh": "骶前孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial spine",
+            "zh": "坐骨棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pubic symphysis",
+            "zh": "耻骨联合"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior femoral cutaneous nerve (dashed)",
+            "zh": "股后皮神经（虚线）"
+          }
+        }
+      ],
+      "sources": [
+        "n-kenhub-sacral-plexus",
+        "n-tma-sacral-plexus"
+      ]
+    },
+    {
+      "id": "fig-09",
+      "file": "figures/09-骶髂区后方的神经.svg",
+      "alt": {
+        "en": "Posterior nerves of the sacroiliac region: dorsal rami and cluneal nerves",
+        "zh": "骶髂区后方的神经：后支与臀皮神经"
+      },
+      "caption": {
+        "en": "Posterior nerves of the sacroiliac region: dorsal rami and cluneal nerves",
+        "zh": "骶髂区后方的神经：后支与臀皮神经"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Long posterior sacroiliac ligament",
+            "zh": "骶髂后长韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior superior iliac spine",
+            "zh": "髂后上棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Usual area of sacroiliac joint pain",
+            "zh": "骶髂关节痛的常见部位"
+          }
+        }
+      ],
+      "sources": [
+        "n-aota-2016",
+        "j-vleeming-2012",
+        "j-statpearls-sij"
+      ]
+    },
+    {
+      "id": "fig-10",
+      "file": "figures/10-骶骨的点头与反点头.svg",
+      "alt": {
+        "en": "Nutation and counternutation of the sacrum, right lateral view",
+        "zh": "骶骨的点头与反点头：右侧面观"
+      },
+      "caption": {
+        "en": "Nutation and counternutation of the sacrum, right lateral view",
+        "zh": "骶骨的点头与反点头：右侧面观"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Long posterior sacroiliac ligament:",
+            "zh": "骶髂后长韧带："
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrospinous ligament:",
+            "zh": "骶棘韧带："
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrotuberous ligament:",
+            "zh": "骶结节韧带："
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral promontory",
+            "zh": "骶骨岬"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ischial tuberosity",
+            "zh": "坐骨结节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Axis (schematic)",
+            "zh": "运动轴（示意）"
+          }
+        }
+      ],
+      "sources": [
+        "j-vleeming-2012",
+        "j-kenhub-sij"
+      ]
+    },
+    {
+      "id": "fig-11",
+      "file": "figures/11-形闭合与力闭合.svg",
+      "alt": {
+        "en": "Form closure and force closure of the sacroiliac joint",
+        "zh": "骶髂关节的形闭合与力闭合"
+      },
+      "caption": {
+        "en": "Form closure and force closure of the sacroiliac joint",
+        "zh": "骶髂关节的形闭合与力闭合"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Body weight on the base of the sacrum",
+            "zh": "体重压在骶骨底"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Wedge-shaped sacrum; ridged joint surfaces",
+            "zh": "楔形骶骨；关节面有嵴和沟"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Compression across the joint (force closure)",
+            "zh": "横向压紧关节（力闭合）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ground reaction through the femoral heads",
+            "zh": "经股骨头传来的地面反力"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Erector spinae and multifidus",
+            "zh": "竖脊肌与多裂肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Thoracolumbar fascia",
+            "zh": "胸腰筋膜"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Latissimus dorsi (left)",
+            "zh": "背阔肌（左）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacrotuberous ligament",
+            "zh": "骶结节韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Biceps femoris, long head",
+            "zh": "股二头肌长头"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Gluteus maximus (right)",
+            "zh": "臀大肌（右）"
+          }
+        }
+      ],
+      "sources": [
+        "j-vleeming-2012",
+        "mv-physiopedia-slings",
+        "m-willard-2012"
+      ]
+    },
+    {
+      "id": "fig-12",
+      "file": "figures/12-骨盆前倾与后倾.svg",
+      "alt": {
+        "en": "Anterior and posterior pelvic tilt, right lateral view",
+        "zh": "骨盆前倾与后倾：右侧面观"
+      },
+      "caption": {
+        "en": "Anterior and posterior pelvic tilt, right lateral view",
+        "zh": "骨盆前倾与后倾：右侧面观"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Neutral",
+            "zh": "中立位"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior tilt",
+            "zh": "前倾"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior tilt",
+            "zh": "后倾"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "ASIS",
+            "zh": "髂前上棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pubic symphysis",
+            "zh": "耻骨联合"
+          }
+        }
+      ],
+      "sources": [
+        "mv-physiopedia-pelvic-tilt",
+        "b-dartmouth-ch31"
+      ]
+    },
+    {
+      "id": "fig-13",
+      "file": "figures/13-骶髂关节的五项激发试验.svg",
+      "alt": {
+        "en": "Five pain provocation tests for the sacroiliac joint",
+        "zh": "骶髂关节的五项疼痛激发试验"
+      },
+      "caption": {
+        "en": "Five pain provocation tests for the sacroiliac joint",
+        "zh": "骶髂关节的五项疼痛激发试验"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "1 Distraction",
+            "zh": "1 分离试验"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "2 Compression",
+            "zh": "2 挤压试验"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "3 Thigh thrust",
+            "zh": "3 大腿推压试验"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "4 Sacral thrust",
+            "zh": "4 骶骨推压试验"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "5 Gaenslen test",
+            "zh": "5 Gaenslen 试验"
+          }
+        }
+      ],
+      "sources": [
+        "c-physiopedia-cluster",
+        "c-laslett-2008"
+      ]
+    },
+    {
+      "id": "fig-14",
+      "file": "figures/14-骶部穴位与局部解剖.svg",
+      "alt": {
+        "en": "Acupoints over the sacrum on the local anatomy",
+        "zh": "骶部穴位与局部解剖"
+      },
+      "caption": {
+        "en": "Acupoints over the sacrum on the local anatomy",
+        "zh": "骶部穴位与局部解剖"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior superior iliac spine",
+            "zh": "髂后上棘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Median sacral crest",
+            "zh": "骶正中嵴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sacral hiatus",
+            "zh": "骶管裂孔"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Coccyx",
+            "zh": "尾骨"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL27 Xiaochangshu",
+            "zh": "BL27 小肠俞"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL28 Pangguangshu",
+            "zh": "BL28 膀胱俞"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL31 Shangliao",
+            "zh": "BL31 上髎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL32 Ciliao",
+            "zh": "BL32 次髎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL33 Zhongliao",
+            "zh": "BL33 中髎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL34 Xialiao",
+            "zh": "BL34 下髎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL53 Baohuang",
+            "zh": "BL53 胞肓"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "GV2 Yaoshu",
+            "zh": "GV2 腰俞"
+          }
+        }
+      ],
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "q-ring",
+      "question": {
+        "en": "Which bones and joints form the pelvic ring, and how does body weight pass through it in standing and in sitting?",
+        "zh": "骨盆环由哪些骨和关节组成？站立和坐位时体重怎样通过它？"
+      },
+      "answer": {
+        "en": "The ring is the two hip bones and the sacrum, joined by the two sacroiliac joints behind and the pubic symphysis in front. Weight passes from the L5 vertebra to the base of the sacrum, across the sacroiliac joints into the ilia, and then to the femoral heads in standing or to the ischial tuberosities in sitting.",
+        "zh": "骨盆环由两块髋骨和骶骨组成，后方以两个骶髂关节、前方以耻骨联合相连。体重从第 5 腰椎传到骶骨底，经骶髂关节进入髂骨；站立时传到股骨头，坐位时传到坐骨结节。"
+      },
+      "sources": [
+        "b-kenhub-pelvis",
+        "b-tma-pelvic-girdle"
+      ]
+    },
+    {
+      "id": "q-joint-type",
+      "question": {
+        "en": "What kind of joint is the sacroiliac joint, and which ligament is its strongest?",
+        "zh": "骶髂关节属于哪种关节？最强的韧带是哪一条？"
+      },
+      "answer": {
+        "en": "It is a synovial joint in front, between the auricular surfaces of the sacrum and ilium, and a fibrous joint (syndesmosis) behind. The strongest ligament is the interosseous sacroiliac ligament, which joins the sacral tuberosity to the iliac tuberosity behind the synovial part and carries most of the load.",
+        "zh": "它前部是骶骨和髂骨耳状面之间的滑膜关节，后部是纤维连结（韧带联合）。最强的是骶髂骨间韧带，它在滑膜部后方连接骶粗隆和髂粗隆，承担大部分负荷。"
+      },
+      "sources": [
+        "j-vleeming-2012",
+        "j-kenhub-sij"
+      ]
+    },
+    {
+      "id": "q-nutation",
+      "question": {
+        "en": "Define nutation and counternutation, and name the ligaments each one tightens.",
+        "zh": "说出点头和反点头的定义，以及各自拉紧的韧带。"
+      },
+      "answer": {
+        "en": "In nutation the base of the sacrum tilts forward and down between the ilia, so the promontory moves forward and the coccyx backward; it tightens the interosseous, sacrotuberous and sacrospinous ligaments. In counternutation the promontory moves backward and up; it tightens the long posterior sacroiliac ligament and slackens the others.",
+        "zh": "点头时骶骨底在两髂骨之间向前下倾，骶骨岬向前、尾骨向后，拉紧骨间韧带、骶结节韧带和骶棘韧带。反点头时骶骨岬向后上移，拉紧骶髂后长韧带，其余韧带松弛。"
+      },
+      "sources": [
+        "j-vleeming-2012"
+      ]
+    },
+    {
+      "id": "q-closure",
+      "question": {
+        "en": "Explain form closure and force closure, and name five muscles that add force closure.",
+        "zh": "解释形闭合和力闭合，并说出五块能增加力闭合的肌肉。"
+      },
+      "answer": {
+        "en": "Form closure is stability from the shape of the joint: the wedge-shaped sacrum, the oblique joint plane and the interlocking ridges and grooves. Force closure is stability from compression by muscles, fascia and ligaments. Transversus abdominis, multifidus, erector spinae, gluteus maximus and biceps femoris all raise the stiffness of the joint.",
+        "zh": "形闭合是由关节形状带来的稳定：楔形的骶骨、斜向的关节面和互相嵌合的嵴与沟。力闭合是肌肉、筋膜和韧带把关节压紧带来的稳定。腹横肌、多裂肌、竖脊肌、臀大肌和股二头肌都能提高关节的刚度。"
+      },
+      "sources": [
+        "j-vleeming-2012"
+      ]
+    },
+    {
+      "id": "q-foramina",
+      "question": {
+        "en": "What forms the greater and lesser sciatic foramina, and which structures pass above and below piriformis?",
+        "zh": "坐骨大孔和坐骨小孔是怎样围成的？哪些结构走梨状肌上方，哪些走下方？"
+      },
+      "answer": {
+        "en": "The sacrospinous ligament closes the greater sciatic notch to form the greater sciatic foramen; the sacrotuberous and sacrospinous ligaments close the lesser sciatic notch to form the lesser sciatic foramen. Above piriformis pass the superior gluteal nerve and vessels. Below it pass the inferior gluteal nerve and vessels, the sciatic nerve, the posterior femoral cutaneous nerve, the pudendal nerve with the internal pudendal vessels, and the nerves to obturator internus and quadratus femoris.",
+        "zh": "骶棘韧带封闭坐骨大切迹成为坐骨大孔；骶结节韧带和骶棘韧带封闭坐骨小切迹成为坐骨小孔。梨状肌上方通过臀上神经和臀上血管；下方通过臀下神经和血管、坐骨神经、股后皮神经、阴部神经和阴部内血管，以及闭孔内肌神经和股方肌神经。"
+      },
+      "sources": [
+        "b-dartmouth-ch31",
+        "n-kenhub-sacral-plexus"
+      ]
+    },
+    {
+      "id": "q-plexus",
+      "question": {
+        "en": "What forms the sacral plexus, where does it lie, and what are its five large branches with their segments?",
+        "zh": "骶丛由什么组成、位于何处？五条大分支及其节段是什么？"
+      },
+      "answer": {
+        "en": "The sacral plexus is formed by the lumbosacral trunk (L4–L5) and the ventral rami of S1–S4, and it lies on the front of piriformis on the posterior pelvic wall. Its five large branches are the superior gluteal nerve (L4–S1), the inferior gluteal nerve (L5–S2), the sciatic nerve (L4–S3), the posterior femoral cutaneous nerve (S1–S3) and the pudendal nerve (S2–S4).",
+        "zh": "骶丛由腰骶干（L4–L5）和 S1–S4 前支组成，位于盆腔后壁、梨状肌的前面。五条大分支是臀上神经（L4–S1）、臀下神经（L5–S2）、坐骨神经（L4–S3）、股后皮神经（S1–S3）和阴部神经（S2–S4）。"
+      },
+      "sources": [
+        "n-kenhub-sacral-plexus",
+        "n-tma-sacral-plexus"
+      ]
+    },
+    {
+      "id": "q-cluster",
+      "question": {
+        "en": "Name the five pain provocation tests for the sacroiliac joint and state how the result is read.",
+        "zh": "说出骶髂关节的五项疼痛激发试验，并说明结果怎样判读。"
+      },
+      "answer": {
+        "en": "The tests are distraction, compression, thigh thrust, sacral thrust and the Gaenslen test. A test is positive when it reproduces the familiar pain. Three or more positive tests make the sacroiliac joint a likely source, with a sensitivity of 0.91 and a specificity of 0.78; when all tests are negative the joint is an unlikely source.",
+        "zh": "五项试验是分离试验、挤压试验、大腿推压试验、骶骨推压试验和 Gaenslen 试验。诱发出患者熟悉的疼痛为阳性。三项或以上阳性提示疼痛很可能来自骶髂关节（敏感度 0.91，特异度 0.78）；全部阴性时，疼痛不太可能来自骶髂关节。"
+      },
+      "sources": [
+        "c-physiopedia-cluster",
+        "c-laslett-2008"
+      ]
+    },
+    {
+      "id": "q-baliao",
+      "question": {
+        "en": "How are the second posterior sacral foramen and the point BL32 located, and how are the other sacral points found from it?",
+        "zh": "第 2 骶后孔和次髎怎样定位？其他骶部穴位怎样由它推出？"
+      },
+      "answer": {
+        "en": "BL32 lies in the second posterior sacral foramen, at the midpoint between the PSIS and the S2 spinous process. BL31 is the depression above it, and BL33 and BL34 are the two depressions below. BL28 and BL53 lie level with BL32 at 1.5 and 3 cun from the midline, BL27 lies level with BL31 at 1.5 cun, and GV2 lies at the sacral hiatus. These locations are a learning reference only.",
+        "zh": "次髎正对第 2 骶后孔，在髂后上棘与第 2 骶椎棘突连线的中点。上髎是它上方的凹陷，中髎、下髎是它下方的两个凹陷。膀胱俞和胞肓与次髎同高，分别旁开 1.5 寸和 3 寸；小肠俞与上髎同高，旁开 1.5 寸；腰俞正对骶管裂孔。这些定位仅作学习参照。"
+      },
+      "sources": [
+        "a-gbt12346-2021"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "j-vleeming-2012",
+      "title": "Vleeming et al. 2012, Journal of Anatomy: The sacroiliac joint: an overview of its anatomy, function and potential clinical implications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3512279/"
+    },
+    {
+      "id": "j-statpearls-sij",
+      "title": "Anatomy, Abdomen and Pelvis, Sacroiliac Joint - StatPearls - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507801/"
+    },
+    {
+      "id": "j-kenhub-sij",
+      "title": "Sacroiliac joint | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/sacroiliac-joint"
+    },
+    {
+      "id": "j-radiopaedia-sij",
+      "title": "Sacroiliac joint | Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/sacroiliac-joint"
+    },
+    {
+      "id": "j-physiopedia-sij",
+      "title": "Sacroiliac Joint - Physiopedia",
+      "url": "https://www.physio-pedia.com/Sacroiliac_joint"
+    },
+    {
+      "id": "j-kenhub-pubic-symphysis",
+      "title": "Pubic symphysis: Anatomy, structure and function | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/pubic-symphysis"
+    },
+    {
+      "id": "j-radiopaedia-pubic-symphysis",
+      "title": "Pubic symphysis | Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/pubic-symphysis"
+    },
+    {
+      "id": "j-kenhub-sacrotuberous",
+      "title": "Sacrotuberous ligament: anatomy and function | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/sacrotuberous-ligament"
+    },
+    {
+      "id": "j-kenhub-sacrospinous",
+      "title": "Sacrospinous ligament: Anatomy, attachments and function | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/sacrospinous-ligament"
+    },
+    {
+      "id": "b-dartmouth-ch31",
+      "title": "Basic Human Anatomy (Dartmouth), Chapter 31: The bones, joints and walls of the pelvis",
+      "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_6/chapter_31.html"
+    },
+    {
+      "id": "b-kenhub-pelvis",
+      "title": "Anatomy of the Pelvis: Bones, Joints, and Functions | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/the-pelvis"
+    },
+    {
+      "id": "b-tma-pelvic-girdle",
+      "title": "The Pelvic Girdle - Structure - Function - Assessment - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/pelvis/bones/pelvic-girdle/"
+    },
+    {
+      "id": "b-tma-hip-bone",
+      "title": "The Hip Bone - Ilium - Ischium - Pubis - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/pelvis/bones/hip-bone/"
+    },
+    {
+      "id": "b-tma-sacrum",
+      "title": "Sacrum Anatomy: Structure, Surfaces, Muscles, and Clinical Notes for Medical Students (TeachMeAnatomy)",
+      "url": "https://teachmeanatomy.info/pelvis/bones/sacrum/"
+    },
+    {
+      "id": "b-tma-coccyx",
+      "title": "The Coccyx - Structure - Attachments - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/pelvis/bones/coccyx/"
+    },
+    {
+      "id": "m-kenhub-gluteus-maximus",
+      "title": "Gluteus maximus muscle | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/gluteus-maximus-muscle"
+    },
+    {
+      "id": "m-kenhub-piriformis",
+      "title": "Piriformis muscle | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/piriformis-muscle"
+    },
+    {
+      "id": "m-kenhub-coccygeus",
+      "title": "Coccygeus: Origin, insertion, innervation and action | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/coccygeus-muscle"
+    },
+    {
+      "id": "m-kenhub-biceps-femoris",
+      "title": "Biceps femoris: Origin, insertion, innervation, function | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/biceps-femoris-muscle"
+    },
+    {
+      "id": "m-kenhub-multifidus",
+      "title": "Multifidus: Origin, insertion, innervation, action | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/multifidus-muscle"
+    },
+    {
+      "id": "m-kenhub-latissimus",
+      "title": "Latissimus dorsi: Origin, insertion, innervation, function | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/latissimus-dorsi-muscle"
+    },
+    {
+      "id": "m-willard-2012",
+      "title": "Willard et al. 2012, Journal of Anatomy: The thoracolumbar fascia: anatomy, function and clinical considerations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3512278"
+    },
+    {
+      "id": "n-kenhub-sacral-plexus",
+      "title": "Sacral plexus | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/sacral-plexus"
+    },
+    {
+      "id": "n-tma-sacral-plexus",
+      "title": "The Sacral Plexus - Spinal Nerves - Branches - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/lower-limb/nerves/sacral-plexus/"
+    },
+    {
+      "id": "n-aota-2016",
+      "title": "Aota 2016, World Journal of Orthopedics: Entrapment of middle cluneal nerves as an unknown cause of low back pain",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4794535/"
+    },
+    {
+      "id": "mv-physiopedia-pelvic-tilt",
+      "title": "Pelvic Tilt - Physiopedia",
+      "url": "https://www.physio-pedia.com/Pelvic_Tilt"
+    },
+    {
+      "id": "mv-physiopedia-lp-rhythm",
+      "title": "Lumbopelvic Rhythm - Physiopedia",
+      "url": "https://www.physio-pedia.com/Lumbar-pelvic_rhythm"
+    },
+    {
+      "id": "mv-physiopedia-slings",
+      "title": "Anatomy Slings and Their Relationship to Low Back Pain - Physiopedia",
+      "url": "https://www.physio-pedia.com/Anatomy_Slings_and_Their_Relationship_to_Low_Back_Pain"
+    },
+    {
+      "id": "c-physiopedia-cluster",
+      "title": "Sacroiliac Joint Special Test Cluster - Physiopedia",
+      "url": "https://www.physio-pedia.com/Sacroiliac_Joint_Special_Test_Cluster"
+    },
+    {
+      "id": "c-laslett-2008",
+      "title": "Laslett 2008, Journal of Manual and Manipulative Therapy: Evidence-based diagnosis and treatment of the painful sacroiliac joint",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2582421/"
+    },
+    {
+      "id": "c-pgp-guidelines-2008",
+      "title": "Vleeming et al. 2008, European Spine Journal: European guidelines for the diagnosis and treatment of pelvic girdle pain",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2518998/"
+    },
+    {
+      "id": "c-physiopedia-aslr",
+      "title": "Active Straight Leg Raise Test (aSLR) - Physiopedia",
+      "url": "https://www.physio-pedia.com/Active_Straight_Leg_Raise_Test_(aSLR)"
+    },
+    {
+      "id": "c-statpearls-sacroiliitis",
+      "title": "Sacroiliitis - StatPearls - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK448141/"
+    },
+    {
+      "id": "c-statpearls-coccyx-pain",
+      "title": "Coccyx Pain - StatPearls - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563139/"
+    },
+    {
+      "id": "c-statpearls-pelvic-fracture",
+      "title": "Pelvic Fracture - StatPearls - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430734/"
+    },
+    {
+      "id": "c-physiopedia-osteitis-pubis",
+      "title": "Osteitis Pubis - Physiopedia",
+      "url": "https://www.physio-pedia.com/Osteitis_Pubis"
+    },
+    {
+      "id": "a-gbt12346-2021",
+      "title": "GB/T 12346—2021 经穴名称与定位 (Nomenclature and location of meridian points)",
+      "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+    }
+  ],
+  "qa": {
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "checks": {
+      "medicalSources": false,
+      "bilingual": false,
+      "originInsertionLabels": false,
+      "modelLinks": false,
+      "layoutDesktop": false,
+      "layoutMobile": false,
+      "fullAnswers": false
+    }
+  },
+  "nerveNotation": {
+    "cervical": {
+      "en": "C denotes cervical levels.",
+      "zh": "C 表示颈部节段。"
+    },
+    "thoracic": {
+      "en": "T denotes thoracic levels.",
+      "zh": "T 表示胸部节段。"
+    },
+    "lumbar": {
+      "en": "L denotes lumbar levels.",
+      "zh": "L 表示腰部节段。"
+    },
+    "sacral": {
+      "en": "S denotes sacral levels.",
+      "zh": "S 表示骶部节段。"
+    },
+    "spinalNerveVsVertebra": {
+      "en": "A spinal nerve level identifies a nerve, whereas a vertebral level identifies a bone. Specify which is being described.",
+      "zh": "脊神经节段表示神经，椎骨节段表示骨骼；描述时应明确区分。"
+    }
+  },
+  "acupoints": [
+    {
+      "id": "bl27",
+      "code": "BL27",
+      "name": {
+        "en": "Xiaochangshu",
+        "zh": "小肠俞"
+      },
+      "location": {
+        "en": "Bladder channel. Based on GB/T 12346-2021: In the sacral region, level with the first posterior sacral foramen, 1.5 cun lateral to the median sacral crest.",
+        "zh": "足太阳膀胱经。在骶区，横平第 1 骶后孔，骶正中嵴旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the fused thoracolumbar fascia with the origin of gluteus maximus; the sacral part of multifidus and the lowest tendons of the erector spinae; then the posterior sacroiliac ligaments over the back of the sacroiliac joint.",
+        "zh": "皮肤和皮下组织；融合的胸腰筋膜及臀大肌起点；多裂肌骶部和竖脊肌最下部的腱；其深面是盖在骶髂关节后面的骶髂后韧带。"
+      },
+      "target": {
+        "en": "The muscle directly under the point is the sacral part of multifidus. No source used here names a trigger-point target for this point.",
+        "zh": "穴位正下方的肌肉是多裂肌的骶部。本章所用资料没有给出这个穴位对应的触发点。"
+      },
+      "howToFind": {
+        "en": "Find BL32 in the second posterior sacral foramen first, then move up one depression to the first foramen. BL27 lies level with it, lateral to the foramen.",
+        "zh": "先在第 2 骶后孔找到次髎，再向上一个凹陷即第 1 骶后孔。小肠俞与它同高，在骶后孔的外侧。"
+      },
+      "safety": {
+        "en": "The point lies over the posterior sacroiliac ligaments; the lateral branches of the sacral dorsal rami (middle cluneal nerves) run across this area. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "穴位位于骶髂后韧带的表面；骶神经后支的外侧支（臀中皮神经）经过这一带。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum",
+        "j-vleeming-2012",
+        "n-aota-2016"
+      ]
+    },
+    {
+      "id": "bl28",
+      "code": "BL28",
+      "name": {
+        "en": "Pangguangshu",
+        "zh": "膀胱俞"
+      },
+      "location": {
+        "en": "Bladder channel. Based on GB/T 12346-2021: In the sacral region, level with the second posterior sacral foramen, 1.5 cun lateral to the median sacral crest.",
+        "zh": "足太阳膀胱经。在骶区，横平第 2 骶后孔，骶正中嵴旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the fused thoracolumbar fascia with the origin of gluteus maximus; the sacral part of multifidus; then the long posterior sacroiliac ligament running down from the PSIS.",
+        "zh": "皮肤和皮下组织；融合的胸腰筋膜及臀大肌起点；多裂肌骶部；其深面是自髂后上棘向下走行的骶髂后长韧带。"
+      },
+      "target": {
+        "en": "The muscle directly under the point is the sacral part of multifidus. No source used here names a trigger-point target for this point.",
+        "zh": "穴位正下方的肌肉是多裂肌的骶部。本章所用资料没有给出这个穴位对应的触发点。"
+      },
+      "howToFind": {
+        "en": "BL28 is level with BL32 and the second posterior sacral foramen, lateral to the foramen.",
+        "zh": "膀胱俞与次髎、第 2 骶后孔同高，在骶后孔的外侧。"
+      },
+      "safety": {
+        "en": "The point lies over the long posterior sacroiliac ligament, under or through which the middle cluneal nerves pass. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "穴位位于骶髂后长韧带的表面，臀中皮神经从这条韧带的深面或其中穿过。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum",
+        "j-vleeming-2012",
+        "n-aota-2016"
+      ]
+    },
+    {
+      "id": "bl31",
+      "code": "BL31",
+      "name": {
+        "en": "Shangliao",
+        "zh": "上髎"
+      },
+      "location": {
+        "en": "Bladder channel. Based on GB/T 12346-2021: In the sacral region, in the first posterior sacral foramen.",
+        "zh": "足太阳膀胱经。在骶区，正对第 1 骶后孔中。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the fused thoracolumbar fascia over the sacrum, with the origin of gluteus maximus; the sacral fibres of multifidus; then the first posterior sacral foramen, which transmits the dorsal ramus of the S1 spinal nerve.",
+        "zh": "皮肤和皮下组织；骶骨背面融合的胸腰筋膜及臀大肌起点；多裂肌的骶部纤维；其深面是第 1 骶后孔，S1 脊神经的后支由此穿出。"
+      },
+      "target": {
+        "en": "The muscle directly under the point is the sacral part of multifidus. No source used here names a trigger-point target for this point.",
+        "zh": "穴位正下方的肌肉是多裂肌的骶部。本章所用资料没有给出这个穴位对应的触发点。"
+      },
+      "howToFind": {
+        "en": "Find BL32 first; BL31 is the next depression above it, a little further from the midline.",
+        "zh": "先找到次髎；上髎是它上方的一个凹陷，离中线稍远。"
+      },
+      "safety": {
+        "en": "The point lies over a posterior sacral foramen. The foramen opens into the sacral canal and, through the anterior sacral foramen in front of it, toward the pelvic cavity; the sacral nerve roots lie in this passage. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "穴位正对骶后孔。骶后孔通向骶管，并经其前方的骶前孔通向盆腔；骶神经根就在这条通道内。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum"
+      ]
+    },
+    {
+      "id": "bl32",
+      "code": "BL32",
+      "name": {
+        "en": "Ciliao",
+        "zh": "次髎"
+      },
+      "location": {
+        "en": "Bladder channel. Based on GB/T 12346-2021: In the sacral region, in the second posterior sacral foramen.",
+        "zh": "足太阳膀胱经。在骶区，正对第 2 骶后孔中。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the fused thoracolumbar fascia over the sacrum, with the origin of gluteus maximus; the sacral fibres of multifidus; then the second posterior sacral foramen, which transmits the dorsal ramus of the S2 spinal nerve.",
+        "zh": "皮肤和皮下组织；骶骨背面融合的胸腰筋膜及臀大肌起点；多裂肌的骶部纤维；其深面是第 2 骶后孔，S2 脊神经的后支由此穿出。"
+      },
+      "target": {
+        "en": "The muscle directly under the point is the sacral part of multifidus. No source used here names a trigger-point target for this point.",
+        "zh": "穴位正下方的肌肉是多裂肌的骶部。本章所用资料没有给出这个穴位对应的触发点。"
+      },
+      "howToFind": {
+        "en": "The second posterior sacral foramen lies at the midpoint between the PSIS and the S2 spinous process; the S2 spinous process is where the line joining the two PSIS crosses the midline.",
+        "zh": "第 2 骶后孔在髂后上棘与第 2 骶椎棘突连线的中点；两侧髂后上棘连线与后正中线的交点即第 2 骶椎棘突。"
+      },
+      "safety": {
+        "en": "The point lies over a posterior sacral foramen. The foramen opens into the sacral canal and, through the anterior sacral foramen in front of it, toward the pelvic cavity; the sacral nerve roots lie in this passage. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "穴位正对骶后孔。骶后孔通向骶管，并经其前方的骶前孔通向盆腔；骶神经根就在这条通道内。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum"
+      ]
+    },
+    {
+      "id": "bl33",
+      "code": "BL33",
+      "name": {
+        "en": "Zhongliao",
+        "zh": "中髎"
+      },
+      "location": {
+        "en": "Bladder channel. Based on GB/T 12346-2021: In the sacral region, in the third posterior sacral foramen.",
+        "zh": "足太阳膀胱经。在骶区，正对第 3 骶后孔中。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the fused thoracolumbar fascia over the sacrum, with the origin of gluteus maximus; the sacral fibres of multifidus; then the third posterior sacral foramen, which transmits the dorsal ramus of the S3 spinal nerve.",
+        "zh": "皮肤和皮下组织；骶骨背面融合的胸腰筋膜及臀大肌起点；多裂肌的骶部纤维；其深面是第 3 骶后孔，S3 脊神经的后支由此穿出。"
+      },
+      "target": {
+        "en": "The muscle directly under the point is the sacral part of multifidus. No source used here names a trigger-point target for this point.",
+        "zh": "穴位正下方的肌肉是多裂肌的骶部。本章所用资料没有给出这个穴位对应的触发点。"
+      },
+      "howToFind": {
+        "en": "From BL32 slide downward and slightly medially; BL33 is the first depression below it.",
+        "zh": "从次髎向内下方滑动，下方第 1 个凹陷即中髎。"
+      },
+      "safety": {
+        "en": "The point lies over a posterior sacral foramen. The foramen opens into the sacral canal and, through the anterior sacral foramen in front of it, toward the pelvic cavity; the sacral nerve roots lie in this passage. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "穴位正对骶后孔。骶后孔通向骶管，并经其前方的骶前孔通向盆腔；骶神经根就在这条通道内。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum"
+      ]
+    },
+    {
+      "id": "bl34",
+      "code": "BL34",
+      "name": {
+        "en": "Xialiao",
+        "zh": "下髎"
+      },
+      "location": {
+        "en": "Bladder channel. Based on GB/T 12346-2021: In the sacral region, in the fourth posterior sacral foramen.",
+        "zh": "足太阳膀胱经。在骶区，正对第 4 骶后孔中。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the fused thoracolumbar fascia over the sacrum, with the origin of gluteus maximus; the sacral fibres of multifidus; then the fourth posterior sacral foramen, which transmits the dorsal ramus of the S4 spinal nerve.",
+        "zh": "皮肤和皮下组织；骶骨背面融合的胸腰筋膜及臀大肌起点；多裂肌的骶部纤维；其深面是第 4 骶后孔，S4 脊神经的后支由此穿出。"
+      },
+      "target": {
+        "en": "The muscle directly under the point is the sacral part of multifidus. No source used here names a trigger-point target for this point.",
+        "zh": "穴位正下方的肌肉是多裂肌的骶部。本章所用资料没有给出这个穴位对应的触发点。"
+      },
+      "howToFind": {
+        "en": "From BL32 slide downward and slightly medially; BL34 is the second depression below it, level with the sacral hiatus.",
+        "zh": "从次髎向内下方滑动，下方第 2 个凹陷即下髎，横平骶管裂孔。"
+      },
+      "safety": {
+        "en": "The point lies over a posterior sacral foramen. The foramen opens into the sacral canal and, through the anterior sacral foramen in front of it, toward the pelvic cavity; the sacral nerve roots lie in this passage. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "穴位正对骶后孔。骶后孔通向骶管，并经其前方的骶前孔通向盆腔；骶神经根就在这条通道内。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum"
+      ]
+    },
+    {
+      "id": "bl53",
+      "code": "BL53",
+      "name": {
+        "en": "Baohuang",
+        "zh": "胞肓"
+      },
+      "location": {
+        "en": "Bladder channel. Based on GB/T 12346-2021: In the sacral region, level with the second posterior sacral foramen, 3 cun lateral to the median sacral crest.",
+        "zh": "足太阳膀胱经。在骶区，横平第 2 骶后孔，骶正中嵴旁开 3 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue with the middle cluneal nerves; gluteus maximus; then the back of the ilium.",
+        "zh": "皮肤和皮下组织，其中有臀中皮神经；臀大肌；其深面是髂骨后面。"
+      },
+      "target": {
+        "en": "The muscle under the point is gluteus maximus, which is described in the hip chapter. No source used here names a trigger-point target for this point.",
+        "zh": "穴位下方的肌肉是臀大肌，详见髋关节一章。本章所用资料没有给出这个穴位对应的触发点。"
+      },
+      "howToFind": {
+        "en": "BL53 is level with BL32 and BL28, twice as far from the midline as BL28.",
+        "zh": "胞肓与次髎、膀胱俞同高，离后正中线的距离是膀胱俞的两倍。"
+      },
+      "safety": {
+        "en": "The greater sciatic foramen, where the superior gluteal nerve and vessels leave the pelvis above piriformis, lies below the level of this point. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "坐骨大孔在这个穴位平面的下方，臀上神经和臀上血管在那里经梨状肌上方出盆腔。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum",
+        "b-dartmouth-ch31",
+        "n-aota-2016"
+      ]
+    },
+    {
+      "id": "gv2",
+      "code": "GV2",
+      "name": {
+        "en": "Yaoshu",
+        "zh": "腰俞"
+      },
+      "location": {
+        "en": "Governor Vessel. Based on GB/T 12346-2021: In the sacral region, at the sacral hiatus, on the posterior median line.",
+        "zh": "督脉。在骶区，正对骶管裂孔，后正中线上。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the ligament that closes the sacral hiatus; then the lower end of the sacral canal, where S5 and the coccygeal nerve leave.",
+        "zh": "皮肤和皮下组织；封闭骶管裂孔的韧带；其深面是骶管下端，S5 和尾神经由此穿出。"
+      },
+      "target": {
+        "en": "No muscle belly lies under this midline point; the structures beneath it are ligament and the sacral canal.",
+        "zh": "这个正中线穴位下方没有肌腹，其下是韧带和骶管。"
+      },
+      "howToFind": {
+        "en": "Run a finger down the median sacral crest until the bone gives way to a hollow between the two sacral cornua, just above the coccyx.",
+        "zh": "沿骶正中嵴向下摸，到骨面变成两个骶角之间的凹陷处，恰在尾骨上方。"
+      },
+      "safety": {
+        "en": "The hiatus is the lower opening of the sacral canal. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "骶管裂孔是骶管的下口。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "a-gbt12346-2021",
+        "b-tma-sacrum"
+      ]
+    }
+  ],
+  "page": {
+    "eyebrow": {
+      "en": "DPT study library · Pelvis and sacroiliac joint chapter",
+      "zh": "DPT 学习知识库 · 骨盆与骶髂关节章节"
+    },
+    "subtitle": {
+      "en": "The pelvic ring, the sacroiliac joints and the pubic symphysis",
+      "zh": "骨盆环、骶髂关节与耻骨联合"
+    },
+    "lead": {
+      "en": "Location → innervation → movement → clinic → review",
+      "zh": "位置 → 支配 → 动作 → 临床 → 复习"
+    },
+    "sidebarNote": {
+      "en": "The pelvic ring, the sacrum, the sacroiliac joint and its ligaments, the sacral plexus, nutation, form and force closure, five provocation tests and eight acupoints.",
+      "zh": "骨盆环、骶骨、骶髂关节及其韧带、骶丛、点头运动、形闭合与力闭合、五项激发试验和 8 个穴位。"
+    },
+    "footer": {
+      "en": "Figures are drawn on bones projected from the Z-Anatomy 3D model (CC BY-SA 4.0).",
+      "zh": "配图画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的骨骼上。"
+    }
+  },
+  "modelLinks": []
+}

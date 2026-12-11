@@ -1,0 +1,310 @@
+{
+  "_note": "AN-07: American English IPA and a respelling with the stressed syllable in capitals. 35 terms are copied from the pronunciation files of earlier chapters; 24 terms are new in this chapter and were written from general American pronunciation without opening the linked dictionary page (listed in 制作记录.md). Acupoint names carry tone-marked Hanyu Pinyin.",
+  "terms": {
+    "Gluteus maximus": [
+      "/ˈɡlutiəs ˈmæksəməs/",
+      "GLOO-tee-uhs MAK-suh-muhs",
+      "https://www.merriam-webster.com/medical/gluteus%20maximus"
+    ],
+    "Piriformis": [
+      "/ˌpɪrəˈfɔrməs/",
+      "pir-uh-FOR-muhs",
+      "https://www.merriam-webster.com/medical/piriformis"
+    ],
+    "Coccygeus": [
+      "/kɑkˈsɪdʒiəs/",
+      "kahk-SIJ-ee-uhs",
+      "https://www.merriam-webster.com/medical/coccygeus"
+    ],
+    "Multifidus lumborum": [
+      "/ˌmʌlˈtɪfədəs lʌmˈbɔrəm/",
+      "mul-TIF-uh-duhs lum-BOR-uhm",
+      "https://www.merriam-webster.com/medical/multifidus"
+    ],
+    "Long head of biceps femoris": [
+      "/lɔŋ hɛd əv ˈbaɪsɛps ˈfɛmərɪs/",
+      "LAWNG HED uhv BY-seps FEM-uh-ris",
+      "https://www.merriam-webster.com/medical/biceps%20femoris"
+    ],
+    "Latissimus dorsi": [
+      "/ləˈtɪsəməs ˈdɔrˌsaɪ/",
+      "luh-TISS-uh-muhs DOR-sye",
+      "https://www.merriam-webster.com/medical/latissimus%20dorsi"
+    ],
+    "Sacrum": [
+      "/ˈsækrəm/",
+      "SAK-ruhm",
+      "https://www.merriam-webster.com/medical/sacrum"
+    ],
+    "Coccyx": [
+      "/ˈkɑksɪks/",
+      "KAHK-siks",
+      "https://www.merriam-webster.com/medical/coccyx"
+    ],
+    "Hip bone": [
+      "/ˈhɪp ˌboʊn/",
+      "HIP-bohn",
+      "https://www.merriam-webster.com/medical/hipbone"
+    ],
+    "Ilium": [
+      "/ˈɪliəm/",
+      "IL-ee-uhm",
+      "https://www.merriam-webster.com/medical/ilium"
+    ],
+    "Ischium": [
+      "/ˈɪskiəm/",
+      "IS-kee-uhm",
+      "https://www.merriam-webster.com/medical/ischium"
+    ],
+    "Pubis": [
+      "/ˈpjubəs/",
+      "PYOO-buhs",
+      "https://www.merriam-webster.com/medical/pubis"
+    ],
+    "Iliac crest": [
+      "/ˈɪliˌæk krɛst/",
+      "IL-ee-ak KREST",
+      "https://www.merriam-webster.com/medical/iliac"
+    ],
+    "Anterior superior iliac spine": [
+      "/ænˈtɪriər səˈpɪriər ˈɪliˌæk spaɪn/",
+      "an-TEER-ee-er suh-PEER-ee-er IL-ee-ak SPYNE",
+      "https://www.merriam-webster.com/medical/iliac"
+    ],
+    "Posterior superior iliac spine": [
+      "/poʊˈstɪriər səˈpɪriər ˈɪliˌæk spaɪn/",
+      "poh-STEER-ee-er suh-PEER-ee-er IL-ee-ak SPYNE",
+      "https://www.merriam-webster.com/medical/iliac"
+    ],
+    "Posterior inferior iliac spine": [
+      "/poʊˈstɪriər ɪnˈfɪriər ˈɪliˌæk spaɪn/",
+      "poh-STEER-ee-er in-FEER-ee-er IL-ee-ak SPYNE",
+      "https://www.merriam-webster.com/medical/iliac"
+    ],
+    "Greater sciatic notch": [
+      "/ˈɡreɪtər saɪˈætɪk nɑtʃ/",
+      "GRAY-ter sy-AT-ik NAHCH",
+      "https://www.merriam-webster.com/medical/sciatic%20notch"
+    ],
+    "Ischial spine": [
+      "/ˈɪskiəl spaɪn/",
+      "IS-kee-uhl spyn",
+      "https://www.merriam-webster.com/medical/ischial"
+    ],
+    "Ischial tuberosity": [
+      "/ˈɪskiəl ˌtubəˈrɑsəti/",
+      "IS-kee-uhl too-buh-RAH-suh-tee",
+      "https://www.merriam-webster.com/medical/ischium"
+    ],
+    "Pubic tubercle": [
+      "/ˈpjubɪk ˈtubərkəl/",
+      "PYOO-bik TOO-ber-kuhl",
+      "https://www.merriam-webster.com/medical/pubic"
+    ],
+    "Auricular surface": [
+      "/ɔˈrɪkjələr ˈsɝfəs/",
+      "aw-RIK-yuh-ler SUR-fuhs",
+      "https://www.merriam-webster.com/medical/auricular"
+    ],
+    "Iliac tuberosity": [
+      "/ˈɪliˌæk ˌtubəˈrɑsəti/",
+      "IL-ee-ak too-buh-RAH-suh-tee",
+      "https://www.merriam-webster.com/medical/tuberosity"
+    ],
+    "Sacral promontory": [
+      "/ˈsækrəl ˈprɑmənˌtɔri/",
+      "SAK-ruhl PRAH-muhn-tor-ee",
+      "https://www.merriam-webster.com/medical/promontory"
+    ],
+    "Ala of the sacrum": [
+      "/ˈeɪlə əv ðə ˈsækrəm/",
+      "AY-luh uhv thuh SAK-ruhm",
+      "https://www.merriam-webster.com/medical/ala"
+    ],
+    "Median sacral crest": [
+      "/ˈmidiən ˈsækrəl ˈkrɛst/",
+      "MEE-dee-uhn SAK-ruhl KREST",
+      "https://www.merriam-webster.com/medical/sacral"
+    ],
+    "Posterior sacral foramina": [
+      "/poʊˈstɪriər ˈsækrəl fəˈræmənə/",
+      "poh-STEER-ee-er SAK-ruhl fuh-RAM-uh-nuh",
+      "https://www.merriam-webster.com/medical/foramen"
+    ],
+    "Anterior sacral foramina": [
+      "/ænˈtɪriər ˈsækrəl fəˈræmənə/",
+      "an-TEER-ee-er SAK-ruhl fuh-RAM-uh-nuh",
+      "https://www.merriam-webster.com/medical/foramen"
+    ],
+    "Sacral hiatus": [
+      "/ˈsækrəl haɪˈeɪtəs/",
+      "SAK-ruhl hy-AY-tuhs",
+      "https://www.merriam-webster.com/medical/hiatus"
+    ],
+    "Greater sciatic foramen": [
+      "/ˈɡreɪtər saɪˈætɪk fəˈreɪmən/",
+      "GRAY-ter sy-AT-ik fuh-RAY-muhn",
+      "https://www.merriam-webster.com/medical/foramen"
+    ],
+    "Lesser sciatic foramen": [
+      "/ˈlɛsər saɪˈætɪk fəˈreɪmən/",
+      "LES-er sy-AT-ik fuh-RAY-muhn",
+      "https://www.merriam-webster.com/medical/foramen"
+    ],
+    "Sacroiliac joint": [
+      "/ˌsækroʊˈɪliˌæk ˈdʒɔɪnt/",
+      "sak-roh-IL-ee-ak JOYNT",
+      "https://www.merriam-webster.com/medical/sacroiliac"
+    ],
+    "Pubic symphysis": [
+      "/ˈpjubɪk ˈsɪmfəsəs/",
+      "PYOO-bik SIM-fuh-suhs",
+      "https://www.merriam-webster.com/medical/symphysis"
+    ],
+    "Sacrococcygeal joint": [
+      "/ˌseɪkroʊkɑkˈsɪdʒiəl dʒɔɪnt/",
+      "say-kroh-kahk-SIJ-ee-uhl joynt",
+      "https://www.merriam-webster.com/medical/sacrococcygeal"
+    ],
+    "Anterior sacroiliac ligament": [
+      "/ænˈtɪriər ˌsækroʊˈɪliˌæk ˈlɪɡəmənt/",
+      "an-TEER-ee-er sak-roh-IL-ee-ak LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/sacroiliac"
+    ],
+    "Interosseous sacroiliac ligament": [
+      "/ˌɪntərˈɑsiəs ˌsækroʊˈɪliˌæk ˈlɪɡəmənt/",
+      "in-ter-AH-see-uhs sak-roh-IL-ee-ak LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/interosseous"
+    ],
+    "Short posterior sacroiliac ligament": [
+      "/ʃɔrt poʊˈstɪriər ˌsækroʊˈɪliˌæk ˈlɪɡəmənt/",
+      "SHORT poh-STEER-ee-er sak-roh-IL-ee-ak LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/sacroiliac"
+    ],
+    "Long posterior sacroiliac ligament": [
+      "/lɔŋ poʊˈstɪriər ˌsækroʊˈɪliˌæk ˈlɪɡəmənt/",
+      "LAWNG poh-STEER-ee-er sak-roh-IL-ee-ak LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/sacroiliac"
+    ],
+    "Sacrotuberous ligament": [
+      "/ˌsækroʊˈtubərəs ˈlɪɡəmənt/",
+      "sak-roh-TOO-ber-uhs LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/sacrotuberous%20ligament"
+    ],
+    "Sacrospinous ligament": [
+      "/ˌsækroʊˈspaɪnəs ˈlɪɡəmənt/",
+      "sak-roh-SPY-nuhs LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/sacrospinous%20ligament"
+    ],
+    "Iliolumbar ligament": [
+      "/ˌɪlioʊˈlʌmbər ˈlɪɡəmənt/",
+      "il-ee-oh-LUM-ber LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/iliolumbar"
+    ],
+    "Thoracolumbar fascia": [
+      "/ˌθɔrəkoʊˈlʌmbər ˈfæʃiə/",
+      "thor-uh-koh-LUM-ber FASH-ee-uh",
+      "https://www.merriam-webster.com/medical/thoracolumbar"
+    ],
+    "Sacral plexus": [
+      "/ˈsækrəl ˈplɛksəs/",
+      "SAK-ruhl PLEK-suhs",
+      "https://www.merriam-webster.com/medical/sacral"
+    ],
+    "Lumbosacral trunk": [
+      "/ˌlʌmboʊˈseɪkrəl trʌŋk/",
+      "lum-boh-SAY-kruhl TRUNK",
+      "https://www.merriam-webster.com/medical/lumbosacral"
+    ],
+    "Superior gluteal nerve": [
+      "/səˈpɪriər ˈɡlutiəl nɝv/",
+      "suh-PEER-ee-er GLOO-tee-uhl NURV",
+      "https://www.merriam-webster.com/medical/gluteal"
+    ],
+    "Inferior gluteal nerve": [
+      "/ɪnˈfɪriər ˈɡlutiəl nɝv/",
+      "in-FEER-ee-er GLOO-tee-uhl NURV",
+      "https://www.merriam-webster.com/medical/gluteal"
+    ],
+    "Sciatic nerve": [
+      "/saɪˈætɪk nɜːrv/",
+      "sy-AT-ik NURV",
+      "https://www.merriam-webster.com/medical/sciatic"
+    ],
+    "Posterior femoral cutaneous nerve": [
+      "/poʊˈstɪriər ˈfɛmərəl kjuˈteɪniəs nɝv/",
+      "poh-STEER-ee-er FEM-er-uhl kyoo-TAY-nee-uhs NURV",
+      "https://www.merriam-webster.com/medical/cutaneous"
+    ],
+    "Pudendal nerve": [
+      "/pjʊˈdɛndəl nɝv/",
+      "pyoo-DEN-duhl nurv",
+      "https://www.merriam-webster.com/medical/pudendal"
+    ],
+    "Nerve to piriformis": [
+      "/nɝv tə ˌpɪrəˈfɔrməs/",
+      "NURV tuh pir-uh-FOR-muhs",
+      "https://www.merriam-webster.com/medical/piriformis"
+    ],
+    "Superior cluneal nerves": [
+      "/səˈpɪriər ˈkluniəl ˈnɝvz/",
+      "suh-PEER-ee-er KLOO-nee-uhl NURVZ",
+      "https://kaikki.org/dictionary/English/meaning/c/cl/cluneal.html"
+    ],
+    "Middle cluneal nerves": [
+      "/ˈmɪdəl ˈkluniəl ˈnɝvz/",
+      "MID-uhl KLOO-nee-uhl NURVZ",
+      "https://kaikki.org/dictionary/English/meaning/c/cl/cluneal.html"
+    ],
+    "Inferior cluneal nerves": [
+      "/ɪnˈfɪriər ˈkluniəl ˈnɝvz/",
+      "in-FEER-ee-er KLOO-nee-uhl NURVZ",
+      "https://kaikki.org/dictionary/English/meaning/c/cl/cluneal.html"
+    ],
+    "Nutation": [
+      "/nuˈteɪʃən/",
+      "noo-TAY-shuhn",
+      "https://www.merriam-webster.com/dictionary/nutation"
+    ],
+    "Sacroiliitis": [
+      "/ˌsækroʊˌɪliˈaɪtəs/",
+      "sak-roh-il-ee-EYE-tuhs",
+      "https://www.merriam-webster.com/medical/sacroiliitis"
+    ],
+    "Coccydynia": [
+      "/ˌkɑksəˈdɪniə/",
+      "kahk-suh-DIN-ee-uh",
+      "https://www.merriam-webster.com/medical/coccydynia"
+    ],
+    "Osteitis pubis": [
+      "/ˌɑstiˈaɪtəs ˈpjubəs/",
+      "ahs-tee-EYE-tuhs PYOO-buhs",
+      "https://www.merriam-webster.com/medical/osteitis"
+    ],
+    "Erector spinae": [
+      "/ɪˈrɛktər ˈspini/",
+      "ih-REK-ter SPEE-nee",
+      "https://www.merriam-webster.com/medical/erector%20spinae"
+    ],
+    "Transversus abdominis": [
+      "/trænsˈvɝsəs əbˈdɑmənəs/",
+      "trans-VUR-suhs uhb-DAH-muh-nuhs",
+      "https://www.merriam-webster.com/medical/transversus%20abdominis"
+    ],
+    "Femur": [
+      "/ˈfimər/",
+      "FEE-mer",
+      "https://www.merriam-webster.com/medical/femur"
+    ]
+  },
+  "pinyin": {
+    "Xiaochangshu": "Xiǎochángshù",
+    "Pangguangshu": "Pángguāngshù",
+    "Shangliao": "Shàngliáo",
+    "Ciliao": "Cìliáo",
+    "Zhongliao": "Zhōngliáo",
+    "Xialiao": "Xiàliáo",
+    "Baohuang": "Bāohuāng",
+    "Yaoshu": "Yāoshù"
+  }
+}
