@@ -1,0 +1,345 @@
+{
+ "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07).",
+ "terms": {
+  "Biceps brachii": [
+   "/ˈbaɪsɛps ˈbreɪkiaɪ/",
+   "BY-seps BRAY-kee-eye",
+   "https://www.merriam-webster.com/medical/biceps"
+  ],
+  "Extensor carpi radialis longus": [
+   "/ɪkˈstɛnsər ˈkɑrpaɪ ˌreɪdiˈeɪlɪs ˈlɔŋɡəs/",
+   "ik-STEN-sur KAR-py ray-dee-AY-lis LONG-gus",
+   "https://www.merriam-webster.com/medical/carpus"
+  ],
+  "Triceps brachii": [
+   "/ˈtraɪsɛps ˈbreɪkiaɪ/",
+   "TRY-seps BRAY-kee-eye",
+   "https://www.merriam-webster.com/medical/triceps"
+  ],
+  "Flexor digitorum profundus": [
+   "/ˈflɛksər ˌdɪdʒɪˈtɔrəm proʊˈfʌndəs/",
+   "FLEK-sur dij-ih-TOR-um proh-FUN-dus",
+   "https://www.merriam-webster.com/medical/digitorum"
+  ],
+  "Abductor digiti minimi of hand": [
+   "/æbˈdʌktər ˈdɪdʒɪtaɪ ˈmɪnɪmaɪ əv hænd/",
+   "ab-DUK-ter DIJ-ih-ty MIN-ih-my uhv HAND",
+   "https://www.merriam-webster.com/medical/abductor%20digiti%20minimi"
+  ],
+  "Iliopsoas": [
+   "/ˌɪlioʊˈsoʊəs/",
+   "il-ee-oh-SOH-uhs",
+   "https://www.merriam-webster.com/medical/iliopsoas"
+  ],
+  "Quadriceps femoris": [
+   "/ˈkwɑdrəˌsɛps ˈfɛmərəs/",
+   "KWAH-druh-seps FEM-uh-ruhs",
+   "https://www.merriam-webster.com/medical/quadriceps"
+  ],
+  "Tibialis anterior": [
+   "/ˌtɪbiˈeɪlɪs ænˈtɪriər/",
+   "tib-ee-AY-lis an-TEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/tibialis"
+  ],
+  "Extensor hallucis longus": [
+   "/ɪkˈstɛnsər ˈhæljʊsɪs ˈlɔːŋɡəs/",
+   "ik-STEN-suhr HAL-yuh-sis LONG-guhs",
+   "https://www.merriam-webster.com/medical/extensor"
+  ],
+  "Gastrocnemius": [
+   "/ˌɡæstrɑːkˈniːmiəs/",
+   "gas-trok-NEE-mee-uhs",
+   "https://www.merriam-webster.com/medical/gastrocnemius"
+  ],
+  "Brachial plexus": [
+   "/ˈbreɪkiəl ˈplɛksəs/",
+   "BRAY-kee-uhl PLEK-suhs",
+   "https://www.merriam-webster.com/medical/brachial%20plexus"
+  ],
+  "Lumbar plexus": [
+   "/ˈlʌmbər ˈplɛksəs/",
+   "LUM-ber PLEK-suhs",
+   "https://www.merriam-webster.com/medical/lumbar"
+  ],
+  "Sacral plexus": [
+   "/ˈsækrəl ˈplɛksəs/",
+   "SAK-ruhl PLEK-suhs",
+   "https://www.merriam-webster.com/medical/sacral"
+  ],
+  "Dorsal scapular nerve": [
+   "/ˈdɔːrsəl ˈskæpjələr nɜːrv/",
+   "DOR-suhl SKAP-yuh-ler NURV",
+   "https://www.merriam-webster.com/dictionary/scapular"
+  ],
+  "Long thoracic nerve": [
+   "/lɔŋ θəˈræsɪk nɝv/",
+   "LAWNG thuh-RAS-ik NURV",
+   "https://www.merriam-webster.com/medical/thoracic"
+  ],
+  "Suprascapular nerve": [
+   "/ˌsuprəˈskæpjələr nɝv/",
+   "soo-pruh-SKAP-yuh-ler NURV",
+   "https://www.merriam-webster.com/medical/suprascapular"
+  ],
+  "Musculocutaneous nerve": [
+   "/ˌmʌskjəloʊkjuːˈteɪniəs nɜːrv/",
+   "mus-kyuh-loh-kyoo-TAY-nee-uhs NURV",
+   "https://www.merriam-webster.com/medical/musculocutaneous"
+  ],
+  "Axillary nerve": [
+   "/ˈæksəˌlɛri nɝv/",
+   "AK-suh-lair-ee NURV",
+   "https://www.merriam-webster.com/medical/axillary"
+  ],
+  "Radial nerve": [
+   "/ˈreɪdiəl nɜːrv/",
+   "RAY-dee-uhl NURV",
+   "https://www.merriam-webster.com/medical/radial"
+  ],
+  "Median nerve": [
+   "/ˈmiːdiən nɜːrv/",
+   "MEE-dee-uhn NURV",
+   "https://www.merriam-webster.com/medical/median"
+  ],
+  "Ulnar nerve": [
+   "/ˈʌlnər nɜːrv/",
+   "UL-nuhr NURV",
+   "https://www.merriam-webster.com/medical/ulnar"
+  ],
+  "Anterior interosseous nerve": [
+   "/ænˈtɪriər ˌɪntərˈɑːsiəs nɜːrv/",
+   "an-TEER-ee-uhr in-tuhr-OS-ee-uhs NURV",
+   "https://www.merriam-webster.com/medical/interosseous"
+  ],
+  "Posterior interosseous nerve": [
+   "/pɑːˈstɪriər ˌɪntərˈɑːsiəs nɜːrv/",
+   "pah-STEER-ee-uhr in-tuhr-OS-ee-uhs NURV",
+   "https://www.merriam-webster.com/medical/interosseous"
+  ],
+  "Iliohypogastric nerve": [
+   "/ˌɪlioʊˌhaɪpəˈɡæstrɪk nɝv/",
+   "il-ee-oh-hy-puh-GAS-trik nurv",
+   "https://www.merriam-webster.com/medical/iliohypogastric"
+  ],
+  "Ilioinguinal nerve": [
+   "/ˌɪlioʊˈɪŋɡwənəl nɝv/",
+   "il-ee-oh-ING-gwuh-nuhl nurv",
+   "https://www.merriam-webster.com/medical/ilioinguinal"
+  ],
+  "Genitofemoral nerve": [
+   "/ˌdʒɛnɪtoʊˈfɛmərəl nɜːrv/",
+   "jen-ih-toh-FEM-er-uhl NURV",
+   "https://www.merriam-webster.com/medical/genitofemoral%20nerve"
+  ],
+  "Lateral cutaneous nerve of the thigh": [
+   "/ˈlætərəl kjuːˈteɪniəs nɜːrv əv ðə θaɪ/",
+   "LAT-er-uhl kyoo-TAY-nee-uhs NURV uhv thuh THY",
+   "https://www.merriam-webster.com/dictionary/cutaneous"
+  ],
+  "Femoral nerve": [
+   "/ˈfɛmərəl nɝv/",
+   "FEM-uh-ruhl NURV",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Saphenous nerve": [
+   "/səˈfiːnəs nɜːrv/",
+   "suh-FEE-nuhs NURV",
+   "https://www.merriam-webster.com/medical/saphenous"
+  ],
+  "Obturator nerve": [
+   "/ˈɑbtjəˌreɪtər nɝv/",
+   "AHB-tyuh-ray-ter NURV",
+   "https://www.merriam-webster.com/medical/obturator"
+  ],
+  "Lumbosacral trunk": [
+   "/ˌlʌmboʊˈseɪkrəl trʌŋk/",
+   "lum-boh-SAY-kruhl TRUNGK",
+   "https://www.merriam-webster.com/dictionary/lumbosacral"
+  ],
+  "Superior gluteal nerve": [
+   "/səˈpɪriər ˈɡlutiəl nɝv/",
+   "suh-PEER-ee-er GLOO-tee-uhl NURV",
+   "https://www.merriam-webster.com/medical/gluteal"
+  ],
+  "Inferior gluteal nerve": [
+   "/ɪnˈfɪriər ˈɡlutiəl nɝv/",
+   "in-FEER-ee-er GLOO-tee-uhl NURV",
+   "https://www.merriam-webster.com/medical/gluteal"
+  ],
+  "Sciatic nerve": [
+   "/saɪˈætɪk nɜːrv/",
+   "sy-AT-ik NURV",
+   "https://www.merriam-webster.com/medical/sciatic"
+  ],
+  "Posterior cutaneous nerve of the thigh": [
+   "/pɑːˈstɪriər kjuːˈteɪniəs nɜːrv əv ðə θaɪ/",
+   "pah-STEER-ee-er kyoo-TAY-nee-uhs NURV uhv thuh THY",
+   "https://www.merriam-webster.com/dictionary/cutaneous"
+  ],
+  "Pudendal nerve": [
+   "/pjʊˈdɛndəl nɝv/",
+   "pyoo-DEN-duhl nurv",
+   "https://www.merriam-webster.com/medical/pudendal"
+  ],
+  "Tibial nerve": [
+   "/ˈtɪbiəl nɜːrv/",
+   "TIB-ee-uhl NURV",
+   "https://www.merriam-webster.com/medical/tibial"
+  ],
+  "Common fibular nerve": [
+   "/ˈkɑːmən ˈfɪbjələr nɜːrv/",
+   "KOM-uhn FIB-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Superficial fibular nerve": [
+   "/ˌsuːpərˈfɪʃəl ˈfɪbjələr nɜːrv/",
+   "soo-puhr-FISH-uhl FIB-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Deep fibular nerve": [
+   "/diːp ˈfɪbjələr nɜːrv/",
+   "DEEP FIB-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Sural nerve": [
+   "/ˈsʊrəl nɜːrv/",
+   "SUUR-uhl NURV",
+   "https://www.merriam-webster.com/medical/sural"
+  ],
+  "Clavicle": [
+   "/ˈklævɪkəl/",
+   "KLAV-ih-kuhl",
+   "https://www.merriam-webster.com/dictionary/clavicle"
+  ],
+  "Scapula": [
+   "/ˈskæpjələ/",
+   "SKAP-yuh-luh",
+   "https://www.merriam-webster.com/medical/scapula"
+  ],
+  "Humerus": [
+   "/ˈhjuːmərəs/",
+   "HYOO-muh-ruhs",
+   "https://www.merriam-webster.com/medical/humerus"
+  ],
+  "Ulna": [
+   "/ˈʌlnə/",
+   "UL-nuh",
+   "https://www.merriam-webster.com/medical/ulna"
+  ],
+  "Radius": [
+   "/ˈreɪdiəs/",
+   "RAY-dee-uhs",
+   "https://www.merriam-webster.com/medical/radius"
+  ],
+  "Hip bone": [
+   "/ˈhɪp ˌboʊn/",
+   "HIP-bohn",
+   "https://www.merriam-webster.com/medical/hipbone"
+  ],
+  "Sacrum": [
+   "/ˈsækrəm/",
+   "SAK-ruhm",
+   "https://www.merriam-webster.com/medical/sacrum"
+  ],
+  "Femur": [
+   "/ˈfimər/",
+   "FEE-mer",
+   "https://www.merriam-webster.com/medical/femur"
+  ],
+  "Tibia": [
+   "/ˈtɪbiə/",
+   "TIB-ee-uh",
+   "https://www.merriam-webster.com/medical/tibia"
+  ],
+  "Fibula": [
+   "/ˈfɪbjələ/",
+   "FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Intervertebral foramen": [
+   "/ˌɪntərˈvɜːrtəbrəl fəˈreɪmən/",
+   "in-tuhr-VUR-tuh-bruhl fuh-RAY-muhn",
+   "https://www.merriam-webster.com/medical/intervertebral%20foramen"
+  ],
+  "First rib": [
+   "/fɜːrst rɪb/",
+   "FURST RIB",
+   "https://www.merriam-webster.com/medical/rib"
+  ],
+  "Middle third of the clavicle": [
+   "/ˈmɪdəl θɜːrd əv ðə ˈklævɪkəl/",
+   "MID-uhl THURD uhv thuh KLAV-ih-kuhl",
+   "https://www.merriam-webster.com/dictionary/clavicle"
+  ],
+  "Coracoid process": [
+   "/ˈkɔrəˌkɔɪd ˈprɑsɛs/",
+   "KOR-uh-koyd PRAH-ses",
+   "https://www.merriam-webster.com/dictionary/coracoid"
+  ],
+  "Surgical neck of the humerus": [
+   "/ˈsɜːrdʒɪkəl nɛk əv ðə ˈhjuːmərəs/",
+   "SUR-jih-kuhl NEK uhv thuh HYOO-mer-uhs",
+   "https://www.merriam-webster.com/dictionary/humerus"
+  ],
+  "Radial groove": [
+   "/ˈreɪdiəl ɡruːv/",
+   "RAY-dee-uhl GROOV",
+   "https://www.merriam-webster.com/medical/radial"
+  ],
+  "Medial epicondyle of the humerus": [
+   "/ˈmiːdiəl ˌɛpɪˈkɑːndaɪl əv ðə ˈhjuːmərəs/",
+   "MEE-dee-uhl ep-ih-KON-dyl uhv thuh HYOO-mer-uhs",
+   "https://www.merriam-webster.com/dictionary/epicondyle"
+  ],
+  "Pisiform": [
+   "/ˈpaɪsɪfɔrm/",
+   "PY-sih-form",
+   "https://www.merriam-webster.com/medical/pisiform"
+  ],
+  "Transverse process of a lumbar vertebra": [
+   "/trænsˈvɜːrs ˈprɑːsɛs əv ə ˈlʌmbər ˈvɜːrtəbrə/",
+   "trans-VURS PRAH-ses uhv uh LUM-ber VUR-tuh-bruh",
+   "https://www.merriam-webster.com/dictionary/vertebra"
+  ],
+  "Anterior superior iliac spine": [
+   "/ænˈtɪriər səˈpɪriər ˈɪliˌæk spaɪn/",
+   "an-TEER-ee-er suh-PEER-ee-er IL-ee-ak SPYNE",
+   "https://www.merriam-webster.com/medical/iliac"
+  ],
+  "Greater sciatic notch": [
+   "/ˈɡreɪtər saɪˈætɪk nɑːtʃ/",
+   "GRAY-ter sy-AT-ik NOCH",
+   "https://www.merriam-webster.com/dictionary/sciatic"
+  ],
+  "Ischial spine": [
+   "/ˈɪskiəl spaɪn/",
+   "IS-kee-uhl spyn",
+   "https://www.merriam-webster.com/medical/ischial"
+  ],
+  "Obturator foramen": [
+   "/ˈɑbtjəˌreɪtər fəˈreɪmən/",
+   "AHB-tyuh-ray-ter fuh-RAY-muhn",
+   "https://www.merriam-webster.com/medical/obturator"
+  ],
+  "Neck of the fibula": [
+   "/nɛk əv ðə ˈfɪbjələ/",
+   "NEK uhv thuh FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Medial malleolus": [
+   "/ˈmiːdiəl məˈliːələs/",
+   "MEE-dee-uhl muh-LEE-uh-luhs",
+   "https://www.merriam-webster.com/medical/malleolus"
+  ]
+ },
+ "pinyin": {
+  "Quepen": "Quēpén",
+  "Jiquan": "Jíquán",
+  "Neiguan": "Nèiguān",
+  "Xiaohai": "Xiǎohǎi",
+  "Chongmen": "Chōngmén",
+  "Huantiao": "Huántiào",
+  "Weizhong": "Wěizhōng",
+  "Yanglingquan": "Yánglíngquán"
+ }
+}

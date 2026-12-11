@@ -1,0 +1,1187 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Spinal cord",
+    "zh": "脊髓"
+   },
+   {
+    "en": "Posterior root (sensory)",
+    "zh": "后根（感觉）"
+   },
+   {
+    "en": "Dorsal root ganglion",
+    "zh": "背根神经节"
+   },
+   {
+    "en": "Anterior root (motor)",
+    "zh": "前根（运动）"
+   },
+   {
+    "en": "Intervertebral foramen",
+    "zh": "椎间孔"
+   },
+   {
+    "en": "Spinal nerve",
+    "zh": "脊神经"
+   },
+   {
+    "en": "Posterior ramus: muscles and skin of the back",
+    "zh": "后支：背部的肌肉和皮肤"
+   },
+   {
+    "en": "Anterior ramus",
+    "zh": "前支"
+   },
+   {
+    "en": "Root",
+    "zh": "神经根"
+   },
+   {
+    "en": "Plexus",
+    "zh": "神经丛"
+   },
+   {
+    "en": "Peripheral nerve",
+    "zh": "周围神经"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Middle third of the clavicle",
+    "zh": "锁骨中 1/3"
+   },
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Surgical neck of the humerus",
+    "zh": "肱骨外科颈"
+   },
+   {
+    "en": "Radial groove (on the back of the shaft)",
+    "zh": "桡神经沟（在肱骨体后面）"
+   },
+   {
+    "en": "Intervertebral foramen",
+    "zh": "椎间孔"
+   },
+   {
+    "en": "First rib",
+    "zh": "第一肋"
+   },
+   {
+    "en": "Medial epicondyle of the humerus",
+    "zh": "肱骨内上髁"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   }
+  ]
+ },
+ "03": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   {
+    "en": "Neck of the fibula",
+    "zh": "腓骨颈"
+   },
+   {
+    "en": "Transverse process of a lumbar vertebra",
+    "zh": "腰椎横突"
+   },
+   {
+    "en": "Obturator foramen",
+    "zh": "闭孔"
+   },
+   {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   {
+    "en": "Greater sciatic notch",
+    "zh": "坐骨大切迹"
+   },
+   {
+    "en": "Sacrospinous ligament",
+    "zh": "骶棘韧带"
+   },
+   {
+    "en": "Ischial spine",
+    "zh": "坐骨棘"
+   },
+   {
+    "en": "Sciatic nerve",
+    "zh": "坐骨神经"
+   }
+  ]
+ },
+ "04": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Middle third of the clavicle",
+    "zh": "锁骨中 1/3"
+   },
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Axillary nerve",
+    "zh": "腋神经"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Radial nerve",
+    "zh": "桡神经"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Musculocutaneous nerve",
+    "zh": "肌皮神经"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   {
+    "en": "Scalenus medius",
+    "zh": "中斜角肌"
+   },
+   {
+    "en": "Scalenus anterior",
+    "zh": "前斜角肌"
+   },
+   {
+    "en": "Trunks: superior, middle, inferior",
+    "zh": "干：上干、中干、下干"
+   },
+   {
+    "en": "Divisions behind the clavicle",
+    "zh": "股：在锁骨后方"
+   },
+   {
+    "en": "First rib",
+    "zh": "第一肋"
+   },
+   {
+    "en": "Axillary artery",
+    "zh": "腋动脉"
+   },
+   {
+    "en": "Cords around the axillary artery",
+    "zh": "束：围绕腋动脉"
+   },
+   {
+    "en": "Roots and trunks lie in the neck between the two scalene muscles and cross the first rib.",
+    "zh": "根和干在颈部位于两块斜角肌之间，并跨过第一肋。"
+   },
+   {
+    "en": "The divisions pass behind the middle third of the clavicle.",
+    "zh": "股从锁骨中 1/3 的后方通过。"
+   },
+   {
+    "en": "The three cords lie under pectoralis minor around the axillary artery; the posterior cord (dashed) is behind it.",
+    "zh": "三个束在胸小肌深面围绕腋动脉；后束（虚线）在动脉后方。"
+   }
+  ]
+ },
+ "05": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Roots",
+    "zh": "根"
+   },
+   {
+    "en": "Between scalenus anterior and scalenus medius",
+    "zh": "前斜角肌与中斜角肌之间"
+   },
+   {
+    "en": "Trunks",
+    "zh": "干"
+   },
+   {
+    "en": "Posterior triangle of the neck, on the first rib",
+    "zh": "颈后三角，第一肋上面"
+   },
+   {
+    "en": "Divisions",
+    "zh": "股"
+   },
+   {
+    "en": "Behind the clavicle",
+    "zh": "锁骨后方"
+   },
+   {
+    "en": "Cords",
+    "zh": "束"
+   },
+   {
+    "en": "In the axilla, around the axillary artery",
+    "zh": "腋窝内，围绕腋动脉"
+   },
+   {
+    "en": "Terminal nerves",
+    "zh": "终末神经"
+   },
+   {
+    "en": "From the lower border of pectoralis minor",
+    "zh": "自胸小肌下缘起"
+   },
+   {
+    "en": "Dorsal scapular nerve (C5)",
+    "zh": "肩胛背神经（C5）"
+   },
+   {
+    "en": "Long thoracic nerve (C5–C7)",
+    "zh": "胸长神经（C5–C7）"
+   },
+   {
+    "en": "Suprascapular nerve (C5–C6)",
+    "zh": "肩胛上神经（C5–C6）"
+   },
+   {
+    "en": "Lateral pectoral nerve",
+    "zh": "胸外侧神经"
+   },
+   {
+    "en": "Subscapular and thoracodorsal nerves",
+    "zh": "肩胛下神经和胸背神经"
+   },
+   {
+    "en": "Medial pectoral nerve",
+    "zh": "胸内侧神经"
+   },
+   {
+    "en": "Superior trunk",
+    "zh": "上干"
+   },
+   {
+    "en": "Middle trunk",
+    "zh": "中干"
+   },
+   {
+    "en": "Inferior trunk",
+    "zh": "下干"
+   },
+   {
+    "en": "Lateral cord",
+    "zh": "外侧束"
+   },
+   {
+    "en": "Posterior cord",
+    "zh": "后束"
+   },
+   {
+    "en": "Medial cord",
+    "zh": "内侧束"
+   },
+   {
+    "en": "Musculocutaneous nerve (C5–C7)",
+    "zh": "肌皮神经（C5–C7）"
+   },
+   {
+    "en": "Axillary nerve (C5–C6)",
+    "zh": "腋神经（C5–C6）"
+   },
+   {
+    "en": "Radial nerve (C5–T1)",
+    "zh": "桡神经（C5–T1）"
+   },
+   {
+    "en": "Median nerve (C6–T1)",
+    "zh": "正中神经（C6–T1）"
+   },
+   {
+    "en": "Ulnar nerve (C8–T1)",
+    "zh": "尺神经（C8–T1）"
+   }
+  ]
+ },
+ "06": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Iliohypogastric nerve (L1)",
+    "zh": "髂腹下神经（L1）"
+   },
+   {
+    "en": "Ilio-inguinal nerve (L1)",
+    "zh": "髂腹股沟神经（L1）"
+   },
+   {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   {
+    "en": "Lateral cutaneous nerve of the thigh (L2–L3)",
+    "zh": "股外侧皮神经（L2–L3）"
+   },
+   {
+    "en": "Inguinal ligament",
+    "zh": "腹股沟韧带"
+   },
+   {
+    "en": "Femoral nerve (L2–L4)",
+    "zh": "股神经（L2–L4）"
+   },
+   {
+    "en": "Transverse process of a lumbar vertebra",
+    "zh": "腰椎横突"
+   },
+   {
+    "en": "Psoas major",
+    "zh": "腰大肌"
+   },
+   {
+    "en": "Genitofemoral nerve (L1–L2)",
+    "zh": "生殖股神经（L1–L2）"
+   },
+   {
+    "en": "Iliacus",
+    "zh": "髂肌"
+   },
+   {
+    "en": "Lumbosacral trunk (L4–L5)",
+    "zh": "腰骶干（L4–L5）"
+   },
+   {
+    "en": "Obturator nerve (L2–L4)",
+    "zh": "闭孔神经（L2–L4）"
+   },
+   {
+    "en": "Lateral border: iliohypogastric, ilio-inguinal, lateral cutaneous nerve of the thigh, femoral.",
+    "zh": "外侧缘：髂腹下神经、髂腹股沟神经、股外侧皮神经、股神经。"
+   },
+   {
+    "en": "Front of the muscle: genitofemoral.",
+    "zh": "肌的前面：生殖股神经。"
+   },
+   {
+    "en": "Medial border: obturator nerve and lumbosacral trunk.",
+    "zh": "内侧缘：闭孔神经和腰骶干。"
+   }
+  ]
+ },
+ "07": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Sacrospinous ligament",
+    "zh": "骶棘韧带"
+   },
+   {
+    "en": "Pudendal nerve (S2–S4)",
+    "zh": "阴部神经（S2–S4）"
+   },
+   {
+    "en": "Sacrotuberous ligament",
+    "zh": "骶结节韧带"
+   },
+   {
+    "en": "Posterior cutaneous nerve of the thigh (S1–S3)",
+    "zh": "股后皮神经（S1–S3）"
+   },
+   {
+    "en": "Greater sciatic notch",
+    "zh": "坐骨大切迹"
+   },
+   {
+    "en": "Superior gluteal nerve (L4–S1)",
+    "zh": "臀上神经（L4–S1）"
+   },
+   {
+    "en": "Piriformis",
+    "zh": "梨状肌"
+   },
+   {
+    "en": "Ischial spine",
+    "zh": "坐骨棘"
+   },
+   {
+    "en": "Inferior gluteal nerve (L5–S2)",
+    "zh": "臀下神经（L5–S2）"
+   },
+   {
+    "en": "Sciatic nerve (L4–S3)",
+    "zh": "坐骨神经（L4–S3）"
+   },
+   {
+    "en": "Above the muscle: only the superior gluteal nerve.",
+    "zh": "梨状肌上方：只有臀上神经。"
+   },
+   {
+    "en": "Below the muscle: sciatic, inferior gluteal, pudendal and posterior cutaneous nerve of the thigh.",
+    "zh": "梨状肌下方：坐骨神经、臀下神经、阴部神经和股后皮神经。"
+   },
+   {
+    "en": "The pudendal nerve then turns around the ischial spine and the sacrospinous ligament to enter the perineum.",
+    "zh": "阴部神经随后绕过坐骨棘和骶棘韧带进入会阴。"
+   }
+  ]
+ },
+ "08": {
+  "oi": [
+   {
+    "muscleId": "biceps-brachii",
+    "originEn": "coracoid process (short head); supraglenoid tubercle (long head)",
+    "originZh": "喙突（短头）；盂上结节（长头）",
+    "insertionEn": "radial tuberosity and the bicipital aponeurosis",
+    "insertionZh": "桡骨粗隆和肱二头肌腱膜"
+   },
+   {
+    "muscleId": "extensor-carpi-radialis-longus",
+    "originEn": "lateral supracondylar ridge of the humerus",
+    "originZh": "肱骨外侧髁上嵴",
+    "insertionEn": "back of the base of the second metacarpal",
+    "insertionZh": "第 2 掌骨底背面"
+   },
+   {
+    "muscleId": "triceps-brachii",
+    "originEn": "infraglenoid tubercle (long head); back of the humerus (lateral and medial heads)",
+    "originZh": "盂下结节（长头）；肱骨后面（外侧头和内侧头）",
+    "insertionEn": "olecranon of the ulna",
+    "insertionZh": "尺骨鹰嘴"
+   },
+   {
+    "muscleId": "flexor-digitorum-profundus",
+    "originEn": "front and medial side of the ulna and the interosseous membrane",
+    "originZh": "尺骨前面和内侧面及骨间膜",
+    "insertionEn": "bases of the distal phalanges of the four fingers",
+    "insertionZh": "第 2–5 指远节指骨底"
+   },
+   {
+    "muscleId": "abductor-digiti-minimi",
+    "originEn": "pisiform",
+    "originZh": "豌豆骨",
+    "insertionEn": "ulnar side of the base of the proximal phalanx of the little finger",
+    "insertionZh": "小指近节指骨底尺侧"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Biceps brachii",
+    "zh": "肱二头肌"
+   },
+   {
+    "en": "Flexor digitorum profundus",
+    "zh": "指深屈肌"
+   },
+   {
+    "en": "Abductor digiti minimi",
+    "zh": "小指展肌"
+   },
+   {
+    "en": "Triceps brachii",
+    "zh": "肱三头肌"
+   },
+   {
+    "en": "Extensor carpi radialis longus",
+    "zh": "桡侧腕长伸肌"
+   },
+   {
+    "en": "C5 elbow flexion · C6 wrist extension · C7 elbow extension",
+    "zh": "C5 屈肘 · C6 伸腕 · C7 伸肘"
+   },
+   {
+    "en": "C8 flexion of the tip of the middle finger · T1 abduction of the little finger",
+    "zh": "C8 屈中指末节 · T1 小指外展"
+   }
+  ]
+ },
+ "09": {
+  "oi": [
+   {
+    "muscleId": "iliopsoas",
+    "originEn": "lumbar vertebrae from T12 to L4 (psoas major); iliac fossa (iliacus)",
+    "originZh": "T12 至 L4 的腰椎（腰大肌）；髂窝（髂肌）",
+    "insertionEn": "lesser trochanter of the femur",
+    "insertionZh": "股骨小转子"
+   },
+   {
+    "muscleId": "quadriceps-femoris",
+    "originEn": "anterior inferior iliac spine (rectus femoris); shaft of the femur (three vasti)",
+    "originZh": "髂前下棘（股直肌）；股骨体（三块股肌）",
+    "insertionEn": "patella, then the tibial tuberosity through the patellar ligament",
+    "insertionZh": "髌骨，再经髌韧带止于胫骨粗隆"
+   },
+   {
+    "muscleId": "tibialis-anterior",
+    "originEn": "lateral condyle and lateral surface of the tibia",
+    "originZh": "胫骨外侧髁和外侧面",
+    "insertionEn": "medial cuneiform and the base of the first metatarsal",
+    "insertionZh": "内侧楔骨和第 1 跖骨底"
+   },
+   {
+    "muscleId": "extensor-hallucis-longus",
+    "originEn": "medial surface of the shaft of the fibula",
+    "originZh": "腓骨体内侧面",
+    "insertionEn": "base of the distal phalanx of the great toe",
+    "insertionZh": "踇趾远节趾骨底"
+   },
+   {
+    "muscleId": "gastrocnemius",
+    "originEn": "back of the medial and lateral femoral condyles",
+    "originZh": "股骨内、外侧髁后面",
+    "insertionEn": "back of the calcaneus through the calcaneal tendon",
+    "insertionZh": "经跟腱止于跟骨后面"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Iliopsoas",
+    "zh": "髂腰肌"
+   },
+   {
+    "en": "Quadriceps femoris",
+    "zh": "股四头肌"
+   },
+   {
+    "en": "Tibialis anterior",
+    "zh": "胫骨前肌"
+   },
+   {
+    "en": "Extensor hallucis longus",
+    "zh": "踇长伸肌"
+   },
+   {
+    "en": "Gastrocnemius",
+    "zh": "腓肠肌"
+   },
+   {
+    "en": "Calcaneal tendon",
+    "zh": "跟腱"
+   },
+   {
+    "en": "L2 hip flexion · L3 knee extension · L4 ankle dorsiflexion",
+    "zh": "L2 屈髋 · L3 伸膝 · L4 踝背屈"
+   },
+   {
+    "en": "L5 extension of the great toe · S1 ankle plantar flexion",
+    "zh": "L5 伸踇趾 · S1 踝跖屈"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Musculocutaneous nerve",
+    "zh": "肌皮神经"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Anterior interosseous nerve",
+    "zh": "骨间前神经"
+   },
+   {
+    "en": "Lateral cutaneous nerve of the forearm",
+    "zh": "前臂外侧皮神经"
+   },
+   {
+    "en": "Flexor retinaculum",
+    "zh": "屈肌支持带"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Medial epicondyle of the humerus",
+    "zh": "肱骨内上髁"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Leaves the lateral cord of the brachial plexus.",
+    "zh": "发自臂丛外侧束。"
+   },
+   {
+    "en": "Pierces coracobrachialis.",
+    "zh": "穿过喙肱肌。"
+   },
+   {
+    "en": "Runs down between biceps brachii and brachialis and supplies all three muscles.",
+    "zh": "在肱二头肌和肱肌之间下行，支配这三块肌。"
+   },
+   {
+    "en": "Continues as the lateral cutaneous nerve of the forearm.",
+    "zh": "延续为前臂外侧皮神经。"
+   },
+   {
+    "en": "Formed by one root from the lateral cord and one from the medial cord.",
+    "zh": "由外侧束和内侧束各发一根合成。"
+   },
+   {
+    "en": "Runs down the arm with the brachial artery and crosses it from lateral to medial.",
+    "zh": "伴肱动脉沿上臂下行，从外侧跨到内侧。"
+   },
+   {
+    "en": "Enters the forearm between the two heads of pronator teres and gives off the anterior interosseous nerve.",
+    "zh": "从旋前圆肌两头之间进入前臂，发出骨间前神经。"
+   },
+   {
+    "en": "Runs down the forearm between the superficial and deep finger flexors.",
+    "zh": "在指浅屈肌和指深屈肌之间沿前臂下行。"
+   },
+   {
+    "en": "Passes through the carpal tunnel, under the flexor retinaculum, into the hand.",
+    "zh": "经屈肌支持带深面的腕管入手。"
+   },
+   {
+    "en": "Leaves the medial cord of the brachial plexus.",
+    "zh": "发自臂丛内侧束。"
+   },
+   {
+    "en": "Runs down the medial side of the arm and passes to the back of it at mid-arm.",
+    "zh": "沿上臂内侧下行，在上臂中部转到后面。"
+   },
+   {
+    "en": "Passes behind the medial epicondyle in the cubital tunnel.",
+    "zh": "在内上髁后方经过肘管。"
+   },
+   {
+    "en": "Enters the forearm between the two heads of flexor carpi ulnaris and runs down under that muscle.",
+    "zh": "从尺侧腕屈肌两头之间进入前臂，在该肌深面下行。"
+   },
+   {
+    "en": "Enters the hand beside the pisiform, superficial to the flexor retinaculum.",
+    "zh": "在豌豆骨旁、屈肌支持带浅面入手。"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Radial nerve",
+    "zh": "桡神经"
+   },
+   {
+    "en": "Medial epicondyle of the humerus",
+    "zh": "肱骨内上髁"
+   },
+   {
+    "en": "Superficial branch of the radial nerve",
+    "zh": "桡神经浅支"
+   },
+   {
+    "en": "Axillary nerve",
+    "zh": "腋神经"
+   },
+   {
+    "en": "Surgical neck of the humerus",
+    "zh": "肱骨外科颈"
+   },
+   {
+    "en": "Radial groove",
+    "zh": "桡神经沟"
+   },
+   {
+    "en": "Supinator",
+    "zh": "旋后肌"
+   },
+   {
+    "en": "Deep branch, then posterior interosseous nerve",
+    "zh": "深支，延续为骨间后神经"
+   },
+   {
+    "en": "Leaves the posterior cord of the brachial plexus.",
+    "zh": "发自臂丛后束。"
+   },
+   {
+    "en": "Passes backward through the quadrangular space and winds around the surgical neck of the humerus.",
+    "zh": "向后穿四边孔，绕过肱骨外科颈。"
+   },
+   {
+    "en": "Supplies deltoid and teres minor and ends as a cutaneous nerve over the lower deltoid.",
+    "zh": "支配三角肌和小圆肌，终支为三角肌下部表面的皮神经。"
+   },
+   {
+    "en": "Continues the posterior cord behind the axillary artery and gives branches to triceps brachii.",
+    "zh": "在腋动脉后方延续自后束，发支到肱三头肌。"
+   },
+   {
+    "en": "Winds around the back of the humerus in the radial groove.",
+    "zh": "在桡神经沟内绕过肱骨后面。"
+   },
+   {
+    "en": "Pierces the lateral intermuscular septum and comes to the front of the lateral epicondyle.",
+    "zh": "穿外侧肌间隔，来到外上髁前方。"
+   },
+   {
+    "en": "Divides into a superficial branch (skin) and a deep branch (muscles).",
+    "zh": "分为浅支（皮肤）和深支（肌肉）。"
+   },
+   {
+    "en": "The deep branch passes through supinator.",
+    "zh": "深支穿过旋后肌。"
+   },
+   {
+    "en": "It continues as the posterior interosseous nerve to the extensors of the fingers and thumb.",
+    "zh": "延续为骨间后神经，支配伸指和伸拇的肌肉。"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   {
+    "en": "Femoral nerve",
+    "zh": "股神经"
+   },
+   {
+    "en": "Lateral cutaneous nerve of the thigh",
+    "zh": "股外侧皮神经"
+   },
+   {
+    "en": "Saphenous nerve",
+    "zh": "隐神经"
+   },
+   {
+    "en": "Obturator nerve",
+    "zh": "闭孔神经"
+   },
+   {
+    "en": "Inguinal ligament",
+    "zh": "腹股沟韧带"
+   },
+   {
+    "en": "Obturator foramen",
+    "zh": "闭孔"
+   },
+   {
+    "en": "Femoral artery",
+    "zh": "股动脉"
+   },
+   {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   {
+    "en": "Forms inside psoas major and leaves its lateral border.",
+    "zh": "在腰大肌内形成，从其外侧缘穿出。"
+   },
+   {
+    "en": "Passes under the inguinal ligament, lateral to the femoral artery.",
+    "zh": "在股动脉外侧，经腹股沟韧带深面进入大腿。"
+   },
+   {
+    "en": "Divides in the femoral triangle into branches to quadriceps femoris, sartorius and pectineus and to the skin of the front of the thigh.",
+    "zh": "在股三角内分支到股四头肌、缝匠肌、耻骨肌和大腿前面的皮肤。"
+   },
+   {
+    "en": "Its longest branch, the saphenous nerve, runs through the adductor canal with the femoral artery.",
+    "zh": "最长的分支隐神经伴股动脉穿过收肌管。"
+   },
+   {
+    "en": "The saphenous nerve supplies the skin of the medial leg as far as the medial malleolus.",
+    "zh": "隐神经分布于小腿内侧直到内踝的皮肤。"
+   },
+   {
+    "en": "Leaves the medial border of psoas major.",
+    "zh": "从腰大肌内侧缘穿出。"
+   },
+   {
+    "en": "Runs along the side wall of the pelvis and leaves it through the obturator canal.",
+    "zh": "沿骨盆侧壁走行，经闭膜管出骨盆。"
+   },
+   {
+    "en": "Divides into an anterior and a posterior branch, which supply the adductor muscles and a patch of skin on the medial thigh.",
+    "zh": "分为前支和后支，支配内收肌群和大腿内侧的一小片皮肤。"
+   },
+   {
+    "en": "Leaves the lateral border of psoas major and crosses iliacus.",
+    "zh": "从腰大肌外侧缘穿出，跨过髂肌。"
+   },
+   {
+    "en": "Passes under the lateral end of the inguinal ligament, just medial to the anterior superior iliac spine.",
+    "zh": "在髂前上棘内侧，从腹股沟韧带外侧端的深面穿过。"
+   },
+   {
+    "en": "Supplies the skin of the outer thigh; it has no motor fibres.",
+    "zh": "分布于大腿外侧的皮肤；不含运动纤维。"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Piriformis",
+    "zh": "梨状肌"
+   },
+   {
+    "en": "Sciatic nerve",
+    "zh": "坐骨神经"
+   },
+   {
+    "en": "Tibial nerve",
+    "zh": "胫神经"
+   },
+   {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   {
+    "en": "Flexor retinaculum of the ankle",
+    "zh": "踝屈肌支持带"
+   },
+   {
+    "en": "Superior gluteal nerve",
+    "zh": "臀上神经"
+   },
+   {
+    "en": "Common fibular nerve",
+    "zh": "腓总神经"
+   },
+   {
+    "en": "Neck of the fibula",
+    "zh": "腓骨颈"
+   },
+   {
+    "en": "Superficial fibular nerve",
+    "zh": "腓浅神经"
+   },
+   {
+    "en": "Deep fibular nerve (in front of the leg)",
+    "zh": "腓深神经（在小腿前面）"
+   },
+   {
+    "en": "Leaves the pelvis through the greater sciatic foramen, below piriformis.",
+    "zh": "经坐骨大孔、梨状肌下方出骨盆。"
+   },
+   {
+    "en": "Runs down deep to gluteus maximus, midway between the ischial tuberosity and the greater trochanter.",
+    "zh": "在臀大肌深面下行，位于坐骨结节与大转子连线的中点。"
+   },
+   {
+    "en": "Runs down the back of the thigh and supplies the hamstrings.",
+    "zh": "沿大腿后面下行，支配腘绳肌。"
+   },
+   {
+    "en": "Divides above the popliteal fossa into the tibial and the common fibular nerve.",
+    "zh": "在腘窝上方分为胫神经和腓总神经。"
+   },
+   {
+    "en": "Runs straight down the middle of the popliteal fossa.",
+    "zh": "沿腘窝正中垂直下行。"
+   },
+   {
+    "en": "Passes deep to soleus and runs down the calf, supplying its muscles.",
+    "zh": "进入比目鱼肌深面，沿小腿后面下行并支配小腿后群肌。"
+   },
+   {
+    "en": "Passes behind the medial malleolus through the tarsal tunnel, under the flexor retinaculum.",
+    "zh": "在内踝后方、屈肌支持带深面穿过踝管。"
+   },
+   {
+    "en": "Divides into the medial and lateral plantar nerves of the sole.",
+    "zh": "分为足底内侧神经和足底外侧神经。"
+   },
+   {
+    "en": "Follows the medial edge of the biceps femoris tendon along the outer side of the popliteal fossa.",
+    "zh": "沿腘窝外侧、股二头肌腱内侧缘下行。"
+   },
+   {
+    "en": "Winds around the neck of the fibula, directly on the bone.",
+    "zh": "紧贴骨面绕过腓骨颈。"
+   },
+   {
+    "en": "Divides into the superficial fibular nerve (evertors; skin of the top of the foot) and the deep fibular nerve (dorsiflexors; skin between the first two toes).",
+    "zh": "分为腓浅神经（外翻肌；足背皮肤）和腓深神经（背屈肌；第 1、2 趾之间的皮肤）。"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Lateral side of the elbow crease",
+    "zh": "肘横纹外侧"
+   },
+   {
+    "en": "Back of the proximal phalanx of the thumb",
+    "zh": "拇指近节背面"
+   },
+   {
+    "en": "Back of the proximal phalanx of the middle finger",
+    "zh": "中指近节背面"
+   },
+   {
+    "en": "Back of the proximal phalanx of the little finger",
+    "zh": "小指近节背面"
+   },
+   {
+    "en": "Medial side of the elbow crease",
+    "zh": "肘横纹内侧"
+   },
+   {
+    "en": "Front and medial thigh, midway down",
+    "zh": "大腿前内侧中部"
+   },
+   {
+    "en": "Medial femoral condyle",
+    "zh": "股骨内侧髁"
+   },
+   {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   {
+    "en": "Top of the foot at the third metatarsophalangeal joint",
+    "zh": "足背第 3 跖趾关节处"
+   },
+   {
+    "en": "Outer side of the heel",
+    "zh": "足跟外侧"
+   },
+   {
+    "en": "Midpoint of the popliteal fossa",
+    "zh": "腘窝中点"
+   },
+   {
+    "en": "Dashed ring: the point is on the back of the limb",
+    "zh": "虚线圈：该点在肢体的背面"
+   }
+  ]
+ },
+ "15": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "L5 root",
+    "zh": "L5 神经根"
+   },
+   {
+    "en": "Superior gluteal nerve",
+    "zh": "臀上神经"
+   },
+   {
+    "en": "Tibial nerve",
+    "zh": "胫神经"
+   },
+   {
+    "en": "Common fibular nerve",
+    "zh": "腓总神经"
+   },
+   {
+    "en": "Gluteus medius: hip abduction",
+    "zh": "臀中肌：髋外展"
+   },
+   {
+    "en": "Tibialis posterior: inversion of the foot",
+    "zh": "胫骨后肌：足内翻"
+   },
+   {
+    "en": "Tibialis anterior and toe extensors: dorsiflexion",
+    "zh": "胫骨前肌和伸趾肌：踝背屈、伸趾"
+   },
+   {
+    "en": "Fibularis longus and brevis: eversion",
+    "zh": "腓骨长、短肌：足外翻"
+   },
+   {
+    "en": "Lesion A: at the intervertebral foramen",
+    "zh": "病变 A：在椎间孔处"
+   },
+   {
+    "en": "Lesion B: at the neck of the fibula",
+    "zh": "病变 B：在腓骨颈处"
+   },
+   {
+    "en": "Weak: dorsiflexion, toe extension and eversion.",
+    "zh": "无力：踝背屈、伸趾和足外翻。"
+   },
+   {
+    "en": "Also weak: hip abduction and inversion.",
+    "zh": "同时无力：髋外展和足内翻。"
+   },
+   {
+    "en": "Numb: a strip down the shin to the top of the foot. Back pain is common.",
+    "zh": "麻木：沿小腿前面到足背的带状区。常伴腰痛。"
+   },
+   {
+    "en": "Strong: hip abduction and inversion.",
+    "zh": "有力：髋外展和足内翻。"
+   },
+   {
+    "en": "Numb: outer side of the leg and top of the foot.",
+    "zh": "麻木：小腿外侧和足背。"
+   },
+   {
+    "en": "Test hip abduction and inversion: weak means the root, strong means the nerve.",
+    "zh": "检查髋外展和足内翻：无力提示神经根，有力提示周围神经。"
+   },
+   {
+    "en": "Three nerves carry L5 fibres",
+    "zh": "三条神经都含 L5 的纤维"
+   }
+  ]
+ },
+ "16": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Interscalene triangle: roots and trunks of the brachial plexus",
+    "zh": "斜角肌间隙：臂丛的根和干"
+   },
+   {
+    "en": "Costoclavicular space: brachial plexus and subclavian vessels",
+    "zh": "肋锁间隙：臂丛和锁骨下血管"
+   },
+   {
+    "en": "Space under pectoralis minor: cords of the brachial plexus",
+    "zh": "胸小肌下间隙：臂丛各束"
+   },
+   {
+    "en": "Quadrangular space: axillary nerve",
+    "zh": "四边孔：腋神经"
+   },
+   {
+    "en": "Radial groove: radial nerve",
+    "zh": "桡神经沟：桡神经"
+   },
+   {
+    "en": "Supinator (radial tunnel): deep branch of the radial nerve",
+    "zh": "旋后肌（桡管）：桡神经深支"
+   },
+   {
+    "en": "Pronator teres: median nerve",
+    "zh": "旋前圆肌：正中神经"
+   },
+   {
+    "en": "Carpal tunnel: median nerve",
+    "zh": "腕管：正中神经"
+   },
+   {
+    "en": "Cubital tunnel: ulnar nerve",
+    "zh": "肘管：尺神经"
+   },
+   {
+    "en": "Ulnar canal at the wrist: ulnar nerve",
+    "zh": "腕部尺管：尺神经"
+   },
+   {
+    "en": "Lateral end of the inguinal ligament: lateral cutaneous nerve of the thigh",
+    "zh": "腹股沟韧带外侧端：股外侧皮神经"
+   },
+   {
+    "en": "Deep gluteal space: sciatic nerve",
+    "zh": "臀深间隙：坐骨神经"
+   },
+   {
+    "en": "Neck of the fibula: common fibular nerve",
+    "zh": "腓骨颈：腓总神经"
+   },
+   {
+    "en": "Tarsal tunnel: tibial nerve",
+    "zh": "踝管：胫神经"
+   }
+  ]
+ },
+ "17": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "ST12 Quepen",
+    "zh": "缺盆"
+   },
+   {
+    "en": "Over the trunks of the brachial plexus, above the clavicle",
+    "zh": "在锁骨上方、臂丛各干的表面"
+   },
+   {
+    "en": "HT1 Jiquan",
+    "zh": "极泉"
+   },
+   {
+    "en": "At the axillary artery, among the cords and their branches",
+    "zh": "在腋动脉处，位于臂丛各束及其分支之间"
+   },
+   {
+    "en": "PC6 Neiguan",
+    "zh": "内关"
+   },
+   {
+    "en": "Over the median nerve in the lower forearm",
+    "zh": "在前臂下段正中神经的表面"
+   },
+   {
+    "en": "SI8 Xiaohai",
+    "zh": "小海"
+   },
+   {
+    "en": "Over the ulnar nerve behind the medial epicondyle (on the back of the elbow)",
+    "zh": "在内上髁后方尺神经的表面（肘的后面）"
+   },
+   {
+    "en": "SP12 Chongmen",
+    "zh": "冲门"
+   },
+   {
+    "en": "Just lateral to the artery in the groin, close to the femoral nerve",
+    "zh": "在腹股沟动脉搏动处的外侧，靠近股神经"
+   },
+   {
+    "en": "GB30 Huantiao",
+    "zh": "环跳"
+   },
+   {
+    "en": "On the line from the greater trochanter to the sacral hiatus (dashed), over the sciatic nerve",
+    "zh": "在大转子至骶管裂孔的连线（虚线）上，坐骨神经的表面"
+   },
+   {
+    "en": "BL40 Weizhong",
+    "zh": "委中"
+   },
+   {
+    "en": "Over the tibial nerve in the middle of the popliteal fossa",
+    "zh": "在腘窝正中胫神经的表面"
+   },
+   {
+    "en": "GB34 Yanglingquan",
+    "zh": "阳陵泉"
+   },
+   {
+    "en": "In front of and below the head of the fibula, beside the common fibular nerve",
+    "zh": "在腓骨头前下方，紧邻腓总神经"
+   }
+  ]
+ }
+}
