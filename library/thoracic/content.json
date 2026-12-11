@@ -1,0 +1,4626 @@
+{
+  "schemaVersion": 1,
+  "page": {
+    "eyebrow": {
+      "en": "DPT study library · Thoracic spine and ribs chapter",
+      "zh": "DPT 学习知识库 · 胸椎与肋骨章节"
+    },
+    "subtitle": {
+      "en": "The back of the thoracic cage: twelve vertebrae, the rib joints, the deep muscles and the nerves that leave between them",
+      "zh": "胸廓的后部：12 块胸椎、肋骨的关节、深层肌，以及从椎骨之间发出的神经"
+    },
+    "lead": {
+      "en": "Location → innervation → movement → clinic → review",
+      "zh": "位置 → 支配 → 动作 → 临床 → 复习"
+    },
+    "sidebarNote": {
+      "en": "Twelve thoracic vertebrae and the posterior ends of the ribs, five deep muscles, the posterior rami and the sympathetic trunk, thoracic mobility, kyphosis and scoliosis, and eight acupoints of the back.",
+      "zh": "12 块胸椎和肋骨后端、5 块深层肌、胸神经后支和交感干、胸椎的活动度、后凸与侧凸，以及背部 8 个穴位。"
+    },
+    "footer": {
+      "en": "Figures are drawn on bones projected from the Z-Anatomy 3D model (CC BY-SA 4.0); muscles, nerves and ligaments are schematic.",
+      "zh": "配图画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的骨骼上；肌、神经和韧带为示意。"
+    }
+  },
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": {
+        "en": "Anatomy",
+        "zh": "解剖基础"
+      },
+      "overview": {
+        "en": "The twelve thoracic vertebrae and how T1 and T9–T12 differ, the posterior ends of the ribs, the costovertebral and costotransverse joints with their ligaments, and the deep muscles of the thoracic back: five muscles with origin, insertion, course, action and nerve.",
+        "zh": "12 块胸椎以及第 1 和第 9–12 胸椎的不同之处、肋骨的后端、肋头关节和肋横突关节及其韧带，以及胸背部的深层肌：5 块肌的起点、止点、走行、作用和神经。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Where this chapter sits",
+            "zh": "本章的范围"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "This chapter covers the back of the thoracic cage: the twelve thoracic vertebrae, the posterior ends of the ribs, the two joints that tie each rib to the spine, and the deep muscles that lie on them. The front of the cage, the intercostal muscles, the diaphragm and breathing are in the [chest wall chapter](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html). The erector spinae, multifidus, the discs and the long ligaments of the spine are in the [lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html), and C7, the first rib and the scalene muscles are in the [neck chapter](https://guiguisqwd.github.io/dpt-study/topics/cervical/reading.html).",
+            "zh": "本章讲胸廓的后部：12 块胸椎、肋骨的后端、把每根肋连到脊柱上的两个关节，以及贴在它们上面的深层肌。胸廓前部、肋间肌、膈和呼吸见[胸壁章节](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。竖脊肌、多裂肌、椎间盘和脊柱的长韧带见[腰椎章节](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)，第 7 颈椎、第 1 肋和斜角肌见[颈椎章节](https://guiguisqwd.github.io/dpt-study/topics/cervical/reading.html)。"
+          }
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Twelve vertebrae and one backward curve",
+            "zh": "12 块椎骨，一个向后的弯曲"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The thoracic spine is built for stability and breathing more than for movement. Its twelve vertebrae, T1–T12, lie between C7 and L1, and every one of them carries a pair of ribs. Together they form the thoracic kyphosis, a curve that is convex backward. On a standing lateral radiograph the curve is usually measured from the upper endplate of T4 to the lower endplate of T12, and 20–40° is the range commonly called normal, although one review found more than 40° in 65% of healthy adults.",
+            "zh": "胸椎的构造更多是为了稳定和呼吸，而不是为了活动。12 块椎骨（第 1–12 胸椎）位于第 7 颈椎和第 1 腰椎之间，每一块都连着一对肋骨。它们合起来形成胸椎后凸，即凸向后方的弯曲。在站立位侧位 X 线片上，通常从第 4 胸椎上终板量到第 12 胸椎下终板，一般把 20–40° 称为正常范围；不过有一篇综述发现 65% 的健康成人超过 40°。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-01"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The level of a thoracic vertebra is found from the scapula. With the person standing and the arms hanging, the line joining the medial ends of the two scapular spines crosses the T3 spinous process, and the line joining the two inferior angles crosses the T7 spinous process. The first rib lies about two centimetres lateral and slightly inferior to the C7 spinous process. Because the spinous processes slope downward, each transverse process is offset from the tip of its own spinous process by one finger-width at T1–T2 and T11–T12, two at T3–T4 and T9–T10, and three at T5–T8.",
+            "zh": "胸椎的序数可以借肩胛骨来定。直立、两臂下垂时，两侧肩胛冈内侧端的连线通过第 3 胸椎棘突，两侧肩胛骨下角的连线通过第 7 胸椎棘突。第 1 肋在第 7 颈椎棘突外侧约 2 厘米、略偏下。由于棘突向下倾斜，每块椎骨的横突与本椎骨棘突尖之间有一段距离：第 1–2 和第 11–12 胸椎为一横指，第 3–4 和第 9–10 胸椎为两横指，第 5–8 胸椎为三横指。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-rp-tspine",
+            "b-sp-tv",
+            "c-pp-hyper",
+            "x-gbt",
+            "v-pp-func"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "A typical thoracic vertebra",
+            "zh": "典型胸椎"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "A typical thoracic vertebra is built to carry ribs. T2–T8 are typical. The body is heart-shaped and of medium size, and each side of it carries a superior costal facet and an inferior costal facet for the heads of two ribs. The transverse process is thick, ends in a club, points backward and laterally, and carries the transverse costal facet for the tubercle of a rib. The vertebral foramen is round and narrow.",
+            "zh": "典型胸椎的构造是为了连接肋骨。第 2–8 胸椎是典型胸椎。椎体呈心形、大小居中，每侧各有一个上肋凹和一个下肋凹，接两根肋的肋头。横突粗壮，末端膨大，指向后外侧，上面有横突肋凹，接肋结节。椎孔呈圆形，较窄。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-02"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The back of the vertebra closes like roof tiles. The laminae are broad and thick and overlap the laminae below, and the spinous process is long and slopes downward over the next vertebra. The superior articular facets are nearly flat and face backward, slightly upward and laterally; the inferior facets face forward and medially. The planes of the zygapophyseal joints are therefore close to vertical, which blocks much of flexion and extension but lets one vertebra turn on the next.",
+            "zh": "椎骨的后部像屋瓦一样层层叠盖。椎弓板宽而厚，叠在下一位椎弓板上；棘突长，向下倾斜，盖在下一块椎骨后方。上关节突的关节面近乎平坦，朝向后方并略向上、向外；下关节突的关节面朝向前内侧。因此关节突关节的平面接近垂直，它限制了大部分屈伸，却允许一块椎骨在下一块上转动。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-tma-tspine",
+            "b-kh-tv",
+            "b-rp-typical",
+            "b-kh-zyg",
+            "b-sp-tv"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "The vertebrae that differ: T1 and T9–T12",
+            "zh": "不典型的胸椎：第 1 和第 9–12 胸椎"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The first and the last few thoracic vertebrae are transitional. T1 looks partly cervical and T11–T12 look partly lumbar, and the differences follow the ribs: a rib that meets one vertebra needs one whole facet, and a rib without a tubercle needs no facet on the transverse process.",
+            "zh": "最上和最下几块胸椎是过渡型的。第 1 胸椎有些像颈椎，第 11–12 胸椎有些像腰椎；这些差别都跟着肋骨走：只接一块椎骨的肋需要一个完整的关节面，没有肋结节的肋就不需要横突上的关节面。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-03"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Vertebra",
+              "zh": "椎骨"
+            },
+            {
+              "en": "Facets for the head of the rib",
+              "zh": "接肋头的关节面"
+            },
+            {
+              "en": "Other features",
+              "zh": "其他特点"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "T1",
+                "zh": "第 1 胸椎"
+              },
+              {
+                "en": "A whole facet above for the first rib and a demifacet below for the second rib.",
+                "zh": "上方是接第 1 肋的完整关节面，下方是接第 2 肋的半关节面。"
+              },
+              {
+                "en": "Spinous process thick, long and almost horizontal.",
+                "zh": "棘突粗、长，接近水平。"
+              }
+            ],
+            [
+              {
+                "en": "T2–T8",
+                "zh": "第 2–8 胸椎"
+              },
+              {
+                "en": "A demifacet above and a demifacet below on each side.",
+                "zh": "每侧上、下各一个半关节面。"
+              },
+              {
+                "en": "The typical pattern.",
+                "zh": "典型形态。"
+              }
+            ],
+            [
+              {
+                "en": "T9",
+                "zh": "第 9 胸椎"
+              },
+              {
+                "en": "The lower demifacets vary and may be missing.",
+                "zh": "下方的半关节面不恒定，可以缺如。"
+              },
+              {
+                "en": "One source counts it as typical and another as atypical.",
+                "zh": "一份资料把它算作典型胸椎，另一份算作不典型。"
+              }
+            ],
+            [
+              {
+                "en": "T10",
+                "zh": "第 10 胸椎"
+              },
+              {
+                "en": "One whole facet on each side for the tenth rib, on the body and pedicle.",
+                "zh": "每侧一个完整关节面接第 10 肋，位于椎体和椎弓根上。"
+              },
+              {
+                "en": "The last vertebra with a transverse costal facet.",
+                "zh": "最后一块有横突肋凹的椎骨。"
+              }
+            ],
+            [
+              {
+                "en": "T11",
+                "zh": "第 11 胸椎"
+              },
+              {
+                "en": "One whole facet on each pedicle.",
+                "zh": "每侧椎弓根上一个完整关节面。"
+              },
+              {
+                "en": "Transverse process very short, with no facet; spinous process short and nearly horizontal.",
+                "zh": "横突很短，没有关节面；棘突短，接近水平。"
+              }
+            ],
+            [
+              {
+                "en": "T12",
+                "zh": "第 12 胸椎"
+              },
+              {
+                "en": "One whole facet on each pedicle.",
+                "zh": "每侧椎弓根上一个完整关节面。"
+              },
+              {
+                "en": "No transverse costal facet. The inferior articular processes are convex and face laterally, as in a lumbar vertebra, and the transverse process bears three tubercles.",
+                "zh": "没有横突肋凹。下关节突隆凸、朝向外侧，与腰椎相同；横突上有三个结节。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-tma-tspine",
+            "b-kh-tv",
+            "b-rp-typical",
+            "b-kh-cv"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "The posterior end of a rib",
+            "zh": "肋骨的后端"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The posterior end of a typical rib has three parts that matter for its joints. The head is wedge-shaped, with two facets separated by a crest. The neck is a flat bar of bone. The tubercle projects backward where the neck meets the body and has an articular part for the transverse process and a rough non-articular part for a ligament. Further out, the body bends forward at the angle of the rib, and a rib is weakest just in front of that angle. The rest of the rib is described in the [chest wall chapter](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html).",
+            "zh": "典型肋骨的后端有三个部分与关节有关。肋头呈楔形，有两个关节面，中间隔着肋头嵴。肋颈是一段扁骨。肋结节在肋颈与肋体相接处向后突出，分为与横突相接的关节部和供韧带附着的粗糙的非关节部。再向外，肋体在肋角处转向前方；肋骨在肋角稍前方最薄弱。肋骨的其余部分见[胸壁章节](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Five ribs are atypical, and three of the differences show at the back. The first rib has a single facet on its head and meets T1 only. Ribs 10, 11 and 12 also have a single facet and meet one vertebra each. Ribs 11 and 12 have no neck and no tubercle, so they have no costotransverse joint.",
+            "zh": "有五根肋是不典型的，其中三处差别表现在后端。第 1 肋的肋头只有一个关节面，只接第 1 胸椎。第 10、11、12 肋的肋头也只有一个关节面，各接一块椎骨。第 11、12 肋没有肋颈和肋结节，所以没有肋横突关节。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-kh-ribs",
+            "b-tma-ribs",
+            "b-kh-cv"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Two joints behind each rib",
+            "zh": "每根肋后方的两个关节"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Each rib is tied to the spine at two synovial joints, and the line through them is the axis on which the rib turns. At the costovertebral joint the head of the rib meets the vertebral bodies. Ribs 2–9 each meet two vertebrae and the disc between them: the body of the same number and the body above. At the costotransverse joint the tubercle of the rib meets the transverse process of the same-numbered vertebra; this joint exists for ribs 1–10 only.",
+            "zh": "每根肋借两个滑膜关节连到脊柱上，两个关节的连线就是肋骨转动的轴。肋头关节（肋椎关节）是肋头与椎体相接处。第 2–9 肋各接两块椎骨及其间的椎间盘：同序数的椎体和上一位椎体。肋横突关节是肋结节与同序数椎骨的横突相接处；只有第 1–10 肋有这个关节。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-04"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Ligament",
+              "zh": "韧带"
+            },
+            {
+              "en": "From",
+              "zh": "起"
+            },
+            {
+              "en": "To",
+              "zh": "止"
+            },
+            {
+              "en": "Note",
+              "zh": "要点"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Radiate ligament of the head of the rib",
+                "zh": "肋头辐状韧带"
+              },
+              {
+                "en": "Front of the head of the rib",
+                "zh": "肋头前面"
+              },
+              {
+                "en": "The vertebra above, the disc and the vertebra of the same number, as three bands",
+                "zh": "分三束，分别连到上一位椎体、椎间盘和同序数椎体"
+              },
+              {
+                "en": "It reinforces the front of the costovertebral joint.",
+                "zh": "加强肋头关节的前面。"
+              }
+            ],
+            [
+              {
+                "en": "Intra-articular ligament",
+                "zh": "肋头关节内韧带"
+              },
+              {
+                "en": "Crest of the head of the rib",
+                "zh": "肋头嵴"
+              },
+              {
+                "en": "Intervertebral disc",
+                "zh": "椎间盘"
+              },
+              {
+                "en": "Present in ribs 2–9 only; it divides the joint into an upper and a lower compartment.",
+                "zh": "只见于第 2–9 肋；把关节腔分成上、下两部分。"
+              }
+            ],
+            [
+              {
+                "en": "Costotransverse ligament",
+                "zh": "肋横突韧带"
+              },
+              {
+                "en": "Back of the neck of the rib",
+                "zh": "肋颈后面"
+              },
+              {
+                "en": "Front of the transverse process of the same vertebra",
+                "zh": "同序数椎骨横突的前面"
+              },
+              {
+                "en": "It fills the narrow gap between neck and transverse process.",
+                "zh": "填在肋颈与横突之间的窄隙里。"
+              }
+            ],
+            [
+              {
+                "en": "Lateral costotransverse ligament",
+                "zh": "肋横突外侧韧带"
+              },
+              {
+                "en": "Tip of the transverse process",
+                "zh": "横突尖"
+              },
+              {
+                "en": "Non-articular part of the tubercle of the rib",
+                "zh": "肋结节的非关节部"
+              },
+              {
+                "en": "It lies behind the costotransverse joint.",
+                "zh": "位于肋横突关节的后方。"
+              }
+            ],
+            [
+              {
+                "en": "Superior costotransverse ligament",
+                "zh": "肋横突上韧带"
+              },
+              {
+                "en": "Upper border of the neck of the rib",
+                "zh": "肋颈上缘"
+              },
+              {
+                "en": "Lower border of the transverse process above",
+                "zh": "上一位椎骨横突的下缘"
+              },
+              {
+                "en": "It hangs each rib from the vertebra above; the first rib has none.",
+                "zh": "把每根肋悬吊在上一位椎骨上；第 1 肋没有这条韧带。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The shape of the costotransverse facets changes down the cage and so does the movement. On ribs 1–6 the facet on the tubercle is convex and fits a concave facet on the transverse process, so the neck of the rib rotates in place. On ribs 7–10 the facets are nearly flat and lie on the upper surface of the transverse process, so the rib glides. Both joints of a rib receive their nerves from the lateral branches of the posterior rami, from the level of the rib and the level above.",
+            "zh": "肋横突关节面的形状自上而下有变化，运动也随之改变。第 1–6 肋的肋结节关节面隆凸，与横突上的凹面相合，所以肋颈在原位转动。第 7–10 肋的关节面近乎平坦，位于横突的上面，所以肋骨是滑动。同一根肋的两个关节都由后支的外侧支支配，纤维来自本肋平面和上一平面。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-kh-cv",
+            "b-tma-tspine",
+            "b-kh-ribs"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Joints between the vertebrae",
+            "zh": "椎骨之间的关节"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Neighbouring thoracic vertebrae meet at three joints, as elsewhere in the spine: the intervertebral disc in front and a pair of zygapophyseal joints behind. The zygapophyseal joints are plane synovial joints with a thin, loose capsule; they guide movement and carry little weight. The thoracic discs are thinner than those of the neck and the lower back. The disc, the longitudinal ligaments and the ligamentum flavum are described in the [lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html).",
+            "zh": "相邻胸椎之间有三个关节，与脊柱其他部位相同：前方是椎间盘，后方是一对关节突关节。关节突关节是滑膜平面关节，关节囊薄而松；它引导运动，承重很少。胸段的椎间盘比颈段和腰段的薄。椎间盘、前后纵韧带和黄韧带见[腰椎章节](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "A thoracic segment is a ring, not a pair of vertebrae. From T3 to T9, one ring is made of two neighbouring vertebrae, the disc between them, and the right and left ribs with their cartilages and the sternum. It contains thirteen joints: two zygapophyseal, one intervertebral, four costovertebral, two costotransverse, two costochondral and two sternocostal.",
+            "zh": "一个胸段是一个环，而不只是两块椎骨。从第 3 到第 9 胸椎，一个环由相邻的两块椎骨、其间的椎间盘、左右两根肋及其肋软骨和胸骨组成。一个环里有 13 个关节：2 个关节突关节、1 个椎间关节、4 个肋头关节、2 个肋横突关节、2 个肋软骨结合和 2 个胸肋关节。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-kh-zyg",
+            "v-pp-func",
+            "c-pp-reason",
+            "v-pp-thorax"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Muscles of the thoracic back, layer by layer",
+            "zh": "胸背部的肌：一层一层看"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The thoracic back is covered by muscles of the shoulder girdle, and its own muscles lie deeper. The first two layers move the scapula: trapezius, whose middle and lower fibres arise from the T1–T12 spinous processes, and under it the rhomboids, from C7–T5. They are described in the [shoulder chapter](https://guiguisqwd.github.io/dpt-study/reading.html). Under the rhomboids lies serratus posterior superior, a thin sheet that runs from the spinous processes down to ribs 2–5.",
+            "zh": "胸背部的表面盖着肩带的肌，胸背部自己的肌在更深处。最浅的两层管肩胛骨：斜方肌，其中部和下部肌束起自第 1–12 胸椎棘突；其深面是菱形肌，起自第 7 颈椎至第 5 胸椎。这两块肌见[肩部章节](https://guiguisqwd.github.io/dpt-study/reading.html)。菱形肌的深面是上后锯肌，一片从棘突斜向下连到第 2–5 肋的薄肌。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Deeper still are the intrinsic back muscles, in three steps. The erector spinae forms three columns: iliocostalis laterally, longissimus in the middle and spinalis medially. Under it the transversospinal muscles run obliquely from transverse processes up to spinous processes: semispinalis thoracis crosses five to six levels, multifidus two to five, and the rotatores one or two. The rotatores are best developed in the thoracic region. Deepest of all, the levatores costarum pass from each transverse process to the rib below. Longissimus, spinalis, multifidus and the rotatores have their cards in the [lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html).",
+            "zh": "再往深处是背部的固有肌，分三步。竖脊肌分成三柱：髂肋肌在外侧，最长肌居中，棘肌在内侧。其深面是横突棘肌，从横突斜向上连到棘突：胸半棘肌跨 5–6 个椎骨，多裂肌跨 2–5 个，回旋肌跨 1–2 个。回旋肌在胸段最发达。最深处是肋提肌，从每个横突连到下一根肋。最长肌、棘肌、多裂肌和回旋肌的卡片在[腰椎章节](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)里。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-05"
+        },
+        {
+          "type": "muscles",
+          "layout": "cards",
+          "ids": [
+            "iliocostalis-thoracis",
+            "semispinalis-thoracis"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Three small muscles attach the ribs to the spine or to each other at the back. Serratus posterior superior and the levatores costarum lie outside the ribs and pull them up. The subcostales lie on the inner surface of the posterior chest wall, in the same layer as the innermost intercostals, and pull the ribs down.",
+            "zh": "有三块小肌在后方把肋骨连到脊柱上，或把肋骨彼此连起来。上后锯肌和肋提肌在肋骨的外面，向上拉肋骨。肋下肌在胸后壁的内面，与肋间最内肌同层，向下拉肋骨。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-06"
+        },
+        {
+          "type": "muscles",
+          "layout": "cards",
+          "ids": [
+            "levatores-costarum",
+            "serratus-posterior-superior",
+            "subcostales"
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "m-kh-deep",
+            "m-kh-trap",
+            "m-kh-rhomb",
+            "m-kh-serr",
+            "m-kh-ilio",
+            "m-kh-semi",
+            "m-kh-lev",
+            "m-kh-sub"
+          ]
+        },
+        {
+          "type": "details",
+          "open": false,
+          "summary": {
+            "en": "Landmarks · 14 entries",
+            "zh": "标志 · 14 个条目"
+          },
+          "blocks": [
+            {
+              "type": "landmarks",
+              "ids": [
+                "vertebral-body",
+                "superior-costal-facet",
+                "inferior-costal-facet",
+                "transverse-costal-facet",
+                "transverse-process",
+                "spinous-process",
+                "superior-articular-process",
+                "lamina",
+                "vertebral-foramen",
+                "neck-of-rib",
+                "tubercle-of-rib",
+                "angle-of-rib",
+                "inferior-angle-of-scapula",
+                "spine-of-scapula"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "innervation",
+      "title": {
+        "en": "Innervation and nerve course",
+        "zh": "神经支配与走行"
+      },
+      "overview": {
+        "en": "A thoracic spinal nerve drawn on the vertebra and rib: its posterior ramus with medial and lateral branches, where the skin branches surface, the sympathetic trunk with the three splanchnic nerves, and the cord inside the narrow thoracic canal.",
+        "zh": "画在椎骨和肋骨上的一条胸神经：后支及其内侧支和外侧支、皮支浅出的位置、交感干和三条内脏神经，以及窄椎管里的脊髓。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "note",
+          "className": "nerve-levels",
+          "heading": {
+            "en": "Reading the levels in this chapter",
+            "zh": "本章的节段写法"
+          },
+          "paragraphs": [
+            {
+              "en": "C, T, L and S name spinal levels: cervical, thoracic, lumbar and sacral. In this chapter T followed by a number can mean a bone or a nerve. \"The T7 vertebra\" and \"the T7 spinous process\" are bones; \"the posterior ramus of T7\", \"the T7 dermatome\" and \"sympathetic fibres from T5–T9\" are nerve levels.",
+              "zh": "C、T、L、S 表示脊柱的节段：颈、胸、腰、骶。本章里 T 加数字既可以指骨，也可以指神经。“第 7 胸椎”“第 7 胸椎棘突”指骨；“T7 后支”“T7 皮节”“来自 T5–T9 的交感纤维”指神经节段。"
+            },
+            {
+              "en": "The two do not line up on the surface of the back. A spinous process tip lies lower than its own vertebral body, and the skin branch of a thoracic posterior ramus reaches the skin lower still.",
+              "zh": "二者在背部体表并不对齐。棘突尖低于本椎骨的椎体，胸神经后支的皮支到达皮肤的位置还要更低。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "One thoracic spinal nerve, two rami",
+            "zh": "一条胸神经，两个分支"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Every thoracic spinal nerve divides as soon as it leaves the intervertebral foramen. The anterior and posterior roots join at the foramen, and the short nerve splits at once into a posterior ramus and an anterior ramus. The posterior ramus turns backward to the joints of the back, the deep back muscles and the skin over them. The anterior rami of T1–T11 become the intercostal nerves and that of T12 the subcostal nerve; their course round the chest wall is in the [chest wall chapter](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html).",
+            "zh": "每条胸神经一出椎间孔就分支。前根和后根在椎间孔处合并，这段很短的神经干随即分为后支和前支。后支转向后方，到背部的关节、背部深层肌和它们表面的皮肤。T1–T11 的前支成为肋间神经，T12 的前支成为肋下神经；它们绕胸壁的走行见[胸壁章节](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-07"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "heading": {
+                "en": "Roots join",
+                "zh": "前后根合并"
+              },
+              "text": {
+                "en": "The anterior (motor) and posterior (sensory) roots meet at the intervertebral foramen and form the spinal nerve.",
+                "zh": "前根（运动）和后根（感觉）在椎间孔处汇合成脊神经。"
+              }
+            },
+            {
+              "heading": {
+                "en": "The nerve divides",
+                "zh": "脊神经分支"
+              },
+              "text": {
+                "en": "Just outside the foramen it splits into a large anterior ramus and a smaller posterior ramus.",
+                "zh": "刚出椎间孔，它就分成较粗的前支和较细的后支。"
+              }
+            },
+            {
+              "heading": {
+                "en": "The posterior ramus turns backward",
+                "zh": "后支转向后方"
+              },
+              "text": {
+                "en": "It turns backward, medial to the superior costotransverse ligament, and reaches the deep back muscles.",
+                "zh": "它转向后方，从肋横突上韧带的内侧穿过，到达背部深层肌。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Medial branch",
+                "zh": "内侧支"
+              },
+              "text": {
+                "en": "The medial branch runs toward the spinous process and supplies the transversospinal muscles: semispinalis thoracis, multifidus and the rotatores.",
+                "zh": "内侧支走向棘突，支配横突棘肌：胸半棘肌、多裂肌和回旋肌。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Lateral branch",
+                "zh": "外侧支"
+              },
+              "text": {
+                "en": "The lateral branch runs through or under longissimus and supplies longissimus, iliocostalis and the levatores costarum.",
+                "zh": "外侧支穿过最长肌或走在它的深面，支配最长肌、髂肋肌和肋提肌。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Skin",
+                "zh": "皮肤"
+              },
+              "text": {
+                "en": "One of the two branches continues to the skin: usually the medial branch in the upper six thoracic nerves and the lateral branch in the lower six.",
+                "zh": "两支中有一支继续到皮肤：上六对胸神经通常是内侧支，下六对通常是外侧支。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "n-tma-cord",
+            "n-el-prami",
+            "n-wk-prami",
+            "b-kh-cv",
+            "m-kh-lev"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Posterior rami: which branch reaches the skin",
+            "zh": "后支：哪一支到皮肤"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The skin of the thoracic back is supplied in two patterns. In the upper six thoracic nerves the medial branches run between semispinalis and multifidus, pierce the rhomboids and trapezius, and reach the skin beside the spinous processes. In the lower six the medial branches end mainly in multifidus and longissimus, and the lateral branches carry the skin fibres instead: they pierce serratus posterior inferior and latissimus dorsi in line with the angles of the ribs.",
+            "zh": "胸背部皮肤的神经分布有两种方式。上六对胸神经的内侧支走在半棘肌与多裂肌之间，穿过菱形肌和斜方肌，在棘突旁到达皮肤。下六对胸神经的内侧支主要终止于多裂肌和最长肌，皮肤的纤维改由外侧支携带：外侧支在肋角连线上穿过下后锯肌和背阔肌。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-09"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The skin branches reach the surface well below the vertebra they come from. The lateral branches grow larger from above downward, and a lower branch may descend by as much as the breadth of four ribs before it becomes superficial. The lateral branch of T12 crosses the iliac crest to the skin of the buttock. A band of altered skin sensation on the back therefore points to a nerve that left the spine several centimetres higher.",
+            "zh": "皮支浅出的位置明显低于它发出的椎骨。外侧支自上而下逐渐变粗，下位的外侧支在浅出之前可以下降多达四根肋的宽度。T12 的外侧支越过髂嵴，到臀部皮肤。所以背部一条皮肤感觉异常带对应的神经，是在高出几厘米的地方离开脊柱的。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Structure",
+              "zh": "结构"
+            },
+            {
+              "en": "Nerve supply",
+              "zh": "神经支配"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Zygapophyseal joints",
+                "zh": "关节突关节"
+              },
+              {
+                "en": "Posterior rami",
+                "zh": "后支"
+              }
+            ],
+            [
+              {
+                "en": "Costovertebral and costotransverse joints",
+                "zh": "肋头关节和肋横突关节"
+              },
+              {
+                "en": "Lateral branches of the posterior rami, from the same level and the level above (C8–T11)",
+                "zh": "后支的外侧支，来自本平面和上一平面（C8–T11）"
+              }
+            ],
+            [
+              {
+                "en": "Semispinalis thoracis, multifidus, rotatores",
+                "zh": "胸半棘肌、多裂肌、回旋肌"
+              },
+              {
+                "en": "Medial branches of the posterior rami",
+                "zh": "后支的内侧支"
+              }
+            ],
+            [
+              {
+                "en": "Iliocostalis, longissimus, levatores costarum",
+                "zh": "髂肋肌、最长肌、肋提肌"
+              },
+              {
+                "en": "Lateral branches of the posterior rami; some texts describe an intermediate branch to the more medial erector spinae",
+                "zh": "后支的外侧支；有的教材另列出中间支，支配竖脊肌较内侧的部分"
+              }
+            ],
+            [
+              {
+                "en": "Serratus posterior superior, subcostales",
+                "zh": "上后锯肌、肋下肌"
+              },
+              {
+                "en": "Intercostal nerves (anterior rami); T2–T5 for serratus posterior superior",
+                "zh": "肋间神经（前支）；上后锯肌为 T2–T5"
+              }
+            ],
+            [
+              {
+                "en": "Skin beside the spinous processes, upper back",
+                "zh": "上背部棘突旁的皮肤"
+              },
+              {
+                "en": "Medial branches of the posterior rami of T1–T6",
+                "zh": "T1–T6 后支的内侧支"
+              }
+            ],
+            [
+              {
+                "en": "Skin over the rib angles, lower back",
+                "zh": "下背部肋角表面的皮肤"
+              },
+              {
+                "en": "Lateral branches of the posterior rami of T7–T12",
+                "zh": "T7–T12 后支的外侧支"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "n-wk-prami",
+            "n-el-prami",
+            "b-sp-tv",
+            "b-kh-cv",
+            "m-kh-serr",
+            "m-kh-sub"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Sympathetic trunk and splanchnic nerves",
+            "zh": "交感干与内脏神经"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "All sympathetic outflow of the body leaves the spinal cord between T1 and L2, so most of it passes the thoracic spine. The cell bodies of the preganglionic neurons lie in the lateral horn of the grey matter, usually from T1 to L2. Their axons leave through the anterior root and reach the sympathetic trunk by a white ramus communicans. Postganglionic fibres return to the spinal nerve through a grey ramus communicans, which exists at every level.",
+            "zh": "全身的交感神经传出纤维都在 T1 到 L2 之间离开脊髓，所以大部分从胸椎旁经过。节前神经元的胞体位于灰质的侧角，通常从 T1 到 L2。它们的轴突经前根离开脊髓，再经白交通支到达交感干。节后纤维经灰交通支回到脊神经；每个节段都有灰交通支。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-08"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The thoracic part of the trunk has twelve ganglia or fewer, because neighbouring ganglia fuse. The first thoracic ganglion often fuses with the inferior cervical ganglion to form the stellate ganglion. Three splanchnic nerves leave the trunk for the abdomen: the greater from T5–T9, the lesser from T10–T11 and the least from T12. They carry preganglionic sympathetic fibres and visceral afferent fibres. Sources differ on the roots of the lesser nerve, which is also given as T9–T12.",
+            "zh": "交感干胸段的神经节为 12 个或更少，因为相邻的神经节会融合。第 1 胸神经节常与颈下神经节融合成星状神经节。有三条内脏神经离开交感干进入腹部：内脏大神经来自 T5–T9，内脏小神经来自 T10–T11，内脏最小神经来自 T12。它们含交感节前纤维和内脏传入纤维。内脏小神经的根各资料说法不一，也有写 T9–T12 的。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Nerve",
+              "zh": "神经"
+            },
+            {
+              "en": "Levels",
+              "zh": "节段"
+            },
+            {
+              "en": "Ends in",
+              "zh": "终止处"
+            },
+            {
+              "en": "Region served",
+              "zh": "管辖范围"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Greater splanchnic nerve",
+                "zh": "内脏大神经"
+              },
+              {
+                "en": "T5–T9",
+                "zh": "T5–T9 节段"
+              },
+              {
+                "en": "Coeliac ganglia, after passing through the diaphragm",
+                "zh": "穿过膈后到腹腔神经节"
+              },
+              {
+                "en": "Foregut and the adrenal medulla",
+                "zh": "前肠和肾上腺髓质"
+              }
+            ],
+            [
+              {
+                "en": "Lesser splanchnic nerve",
+                "zh": "内脏小神经"
+              },
+              {
+                "en": "T10–T11",
+                "zh": "T10–T11 节段"
+              },
+              {
+                "en": "Aorticorenal or superior mesenteric ganglion",
+                "zh": "主动脉肾神经节或肠系膜上神经节"
+              },
+              {
+                "en": "Midgut",
+                "zh": "中肠"
+              }
+            ],
+            [
+              {
+                "en": "Least splanchnic nerve",
+                "zh": "内脏最小神经"
+              },
+              {
+                "en": "T12",
+                "zh": "T12 节段"
+              },
+              {
+                "en": "Renal plexus",
+                "zh": "肾丛"
+              },
+              {
+                "en": "No function is given in the source used.",
+                "zh": "所用资料没有写它的功能。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "n-el-auton",
+            "n-rp-lathorn",
+            "n-el-symp",
+            "n-wk-splanch"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "The cord inside a narrow canal",
+            "zh": "窄椎管里的脊髓"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The thoracic vertebral canal is narrow and round, and the cord inside it has little reserve. The lumbar enlargement of the cord lies behind the T11–L1 vertebrae, and the cord ends at the upper lumbar vertebrae, as the [lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html) describes. The lower two thirds of the cord depend on one large feeding artery, the artery of Adamkiewicz, which usually arises between T8 and L1 and more often on the left. The rib cage makes this region hard to break, so a fracture or dislocation here means that a large force has reached the cord.",
+            "zh": "胸段椎管窄而圆，里面的脊髓几乎没有余地。脊髓的腰膨大位于第 11 胸椎至第 1 腰椎的后方；脊髓在上腰椎处终止，见[腰椎章节](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)。脊髓的下三分之二靠一条粗大的供血动脉，即 Adamkiewicz 动脉，它通常在 T8 到 L1 之间发出，多在左侧。胸廓使这一段很难骨折，所以一旦这里发生骨折或脱位，说明有很大的外力作用到了脊髓。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The trunk dermatomes are regular bands because the thoracic nerves form no plexus. On the front, T4 lies at the nipple, T6 at the xiphoid process and T10 at the umbilicus; on the back the bands slope downward and laterally from the spine. Neighbouring dermatomes overlap, so two or three posterior roots usually have to be affected before an area is numb. The front of these bands is drawn in the [chest wall chapter](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html).",
+            "zh": "躯干的皮节是规则的带状，因为胸神经不组成神经丛。在前面，T4 平乳头，T6 平剑突，T10 平脐；在背部，皮节带从脊柱向外下方倾斜。相邻皮节互相重叠，所以通常要有两三条后根受累，一块皮肤才会麻木。这些皮节带的前面部分画在[胸壁章节](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)里。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-sp-tv",
+            "b-rp-tspine",
+            "n-tma-cord",
+            "n-kh-derm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "title": {
+        "en": "Movement and coordination",
+        "zh": "动作与配合"
+      },
+      "overview": {
+        "en": "Why the thoracic spine rotates more than it bends, how movement is shared between the segments, how much the rib cage stiffens the spine, how the ribs turn when the spine moves, and the line of pull of each deep muscle.",
+        "zh": "胸椎为什么旋转多、弯曲少，运动在各节段之间怎样分配，胸廓给脊柱增加多少刚度，脊柱活动时肋骨怎样转动，以及每块深层肌的拉力线。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Why the thoracic spine turns better than it bends",
+            "zh": "为什么胸椎转得好、弯得少"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The thoracic spine is built to rotate, and it supplies most of the rotation of the trunk. The near-vertical zygapophyseal joints block forward and backward sliding but let one vertebra turn on the next, while the ribs and sternum resist bending in every direction. One clinical source puts total thoracic rotation at 85° (±14.8°), about 80% of the axial rotation of the trunk, with 6–8° at each thoracic segment against 2–3° at each lumbar segment.",
+            "zh": "胸椎的构造适合旋转，躯干的旋转大部分来自胸椎。接近垂直的关节突关节挡住了前后方向的滑动，却允许一块椎骨在下一块上转动；肋骨和胸骨则在各个方向上限制弯曲。有一份临床资料给出胸椎总旋转度为 85°（±14.8°），约占躯干轴向旋转的 80%；每个胸段 6–8°，而每个腰段只有 2–3°。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-10"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Movement is not spread evenly along the twelve segments. Rotation is greatest high up, about 9° at T1 and falling to about 2° at T12, while flexion and extension grow from about 4° at T1 to about 12° at T12; lateral flexion is about 6–7° per segment throughout. T7–T10 supply about 74% of the sagittal movement between T1 and T12. Another source places the greatest rotation at T5–T8. In short, rotation belongs mostly to the upper and middle segments and bending to the lower ones.",
+            "zh": "运动并不是平均分配在 12 个节段上。旋转在上部最大，第 1 胸椎处约 9°，到第 12 胸椎降到约 2°；屈伸则从第 1 胸椎的约 4° 增加到第 12 胸椎的约 12°；侧屈各节段都是约 6–7°。第 7–10 胸椎提供了第 1–12 胸椎之间约 74% 的矢状面运动。另一份资料认为旋转最大的是第 5–8 胸椎。简单说，旋转主要在上、中段，屈伸主要在下段。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Movement",
+              "zh": "运动"
+            },
+            {
+              "en": "Normal range by goniometer",
+              "zh": "量角器测得的正常范围"
+            },
+            {
+              "en": "What limits it",
+              "zh": "限制因素"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Flexion",
+                "zh": "前屈"
+              },
+              {
+                "en": "20–45 degrees",
+                "zh": "20–45 度"
+              },
+              {
+                "en": "Posterior longitudinal, interspinous and supraspinous ligaments; the ribs and the direction of the joints",
+                "zh": "后纵韧带、棘间韧带和棘上韧带；肋骨和关节面的朝向"
+              }
+            ],
+            [
+              {
+                "en": "Extension",
+                "zh": "后伸"
+              },
+              {
+                "en": "25–45 degrees",
+                "zh": "25–45 度"
+              },
+              {
+                "en": "Anterior longitudinal ligament; the ribs and the direction of the joints",
+                "zh": "前纵韧带；肋骨和关节面的朝向"
+              }
+            ],
+            [
+              {
+                "en": "Lateral flexion",
+                "zh": "侧屈"
+              },
+              {
+                "en": "20–40 degrees",
+                "zh": "20–40 度"
+              },
+              {
+                "en": "Intertransverse ligaments; the ribs and the direction of the joints",
+                "zh": "横突间韧带；肋骨和关节面的朝向"
+              }
+            ],
+            [
+              {
+                "en": "Rotation",
+                "zh": "旋转"
+              },
+              {
+                "en": "35 degrees",
+                "zh": "35 度"
+              },
+              {
+                "en": "Hard to separate from lumbar rotation when measured, so the figure is less reliable",
+                "zh": "测量时难以与腰椎旋转分开，所以这个数值不太可靠"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "b-kh-zyg",
+            "v-pp-thorax",
+            "v-pp-func",
+            "b-sp-tv",
+            "b-kh-tv"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "The rib cage as a brace",
+            "zh": "胸廓是一副支架"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The rib cage stiffens the thoracic spine in every plane, and the front of the cage does most of that work. A systematic review of eleven laboratory studies found that removing the anterior rib cage, leaving rib stumps, increased the range of motion by about 20–70% in flexion and extension, 40–60% in lateral bending and 50–100% in axial rotation. Removing the whole rib cage raised axial rotation by about 130%. The authors name the connection of ribs to sternum as the main stabiliser; the costovertebral and costotransverse joints mainly steady single segments.",
+            "zh": "胸廓在各个平面上都使胸椎变硬，其中前部的作用最大。一篇系统综述汇总了 11 项实验研究，发现切除胸廓前部（保留肋骨残端）后，屈伸活动度增加约 20–70%，侧屈增加 40–60%，轴向旋转增加 50–100%。切除整个胸廓后，轴向旋转增加约 130%。作者认为肋骨与胸骨的连结是主要的稳定结构；肋头关节和肋横突关节主要稳定单个节段。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The stiffness is not uniform: rib-joint stiffness falls steadily from T2, the stiffest level, to T10, the least stiff. The first ribs, the sternum and the uppermost discs are treated as passive elements with little movement of their own, and T10–T12 stay almost still during deep breathing.",
+            "zh": "各段的刚度并不一样：肋关节的刚度从最硬的第 2 胸椎平面逐渐降到最软的第 10 胸椎平面。第 1 肋、胸骨和最上几个椎间盘被看作自身活动很小的被动结构；深呼吸时第 10–12 胸椎几乎不动。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "v-fb-ribcage",
+            "v-pp-func"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "How the ribs follow the spine",
+            "zh": "肋骨怎样跟着脊柱动"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "When the thoracic spine bends, each rib turns about the axis through its neck. In flexion the ribs rotate anteriorly: the front end of the rib travels down and the back end travels up. In extension they rotate posteriorly: the front end rises and the back end drops. At T11 and T12 the floating ribs simply spin on their single joint, and at T1–T2 the movement follows the pattern of a stiff thorax. The same axis explains the pump-handle and bucket-handle movements of breathing in the [chest wall chapter](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html).",
+            "zh": "胸椎弯曲时，每根肋绕着通过肋颈的轴转动。前屈时肋骨向前旋转：肋的前端向下、后端向上。后伸时肋骨向后旋转：前端上抬、后端下降。在第 11、12 胸椎处，浮肋只在唯一的关节上自转；第 1–2 胸椎处的运动则是胸廓僵硬时的那种方式。同一条轴也解释了呼吸时的泵柄运动和桶柄运动，见[胸壁章节](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/reading.html)。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Rotation and side bending are coupled, but not in one fixed pattern. In a laboratory study, rotating a segment produced side bending to the same side at every level tested. In living subjects the opposite coupling was more frequent in the upper segments, T1–T4, and same-side coupling in the rest. Asymmetry of the facets is normal and can change the coupling at a single segment, so a fixed rule should not be used to judge one joint.",
+            "zh": "旋转和侧屈是耦合的，但没有一个固定的模式。在一项离体研究中，使节段旋转时，所测的每个节段都伴有向同侧的侧屈。在活体上，上胸段（第 1–4 胸椎）更常见向对侧的耦合，其余节段多为同侧耦合。关节突两侧不对称是正常的，可以改变单个节段的耦合方式，所以不能拿一条固定的规则去判断某一个关节。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "v-mk-thoracic",
+            "v-pp-thorax",
+            "b-kh-cv"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "From attachment to action",
+            "zh": "从附着点到动作"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The line from origin to insertion tells what each deep muscle does. A muscle that runs straight up beside the spine extends it; one that runs obliquely from a transverse process to a spinous process higher up also turns the trunk to the opposite side; one that runs from the spine down to a rib raises that rib.",
+            "zh": "从起点到止点的连线说明了每块深层肌的作用。沿脊柱旁垂直向上走的肌使脊柱后伸；从横突斜向上连到较高位棘突的肌还使躯干转向对侧；从脊柱向下连到肋骨的肌上提这根肋。"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Muscle",
+              "zh": "肌"
+            },
+            {
+              "en": "Line of pull (origin → insertion)",
+              "zh": "拉力线（起点 → 止点）"
+            },
+            {
+              "en": "Result",
+              "zh": "结果"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Iliocostalis thoracis",
+                "zh": "胸髂肋肌"
+              },
+              {
+                "en": "Angles of ribs 7–12 → angles of ribs 1–6, vertical and far from the midline",
+                "zh": "第 7–12 肋角 → 第 1–6 肋角，垂直且远离中线"
+              },
+              {
+                "en": "Extension with both sides; strong lateral flexion to the same side with one side",
+                "zh": "两侧收缩后伸；一侧收缩向同侧侧屈，力臂大"
+              }
+            ],
+            [
+              {
+                "en": "Semispinalis thoracis",
+                "zh": "胸半棘肌"
+              },
+              {
+                "en": "Transverse processes of T6–T10 → spinous processes of C6–T4, upward and medially",
+                "zh": "第 6–10 胸椎横突 → 第 6 颈椎至第 4 胸椎棘突，向内上方"
+              },
+              {
+                "en": "Extension; rotation to the opposite side",
+                "zh": "后伸；向对侧旋转"
+              }
+            ],
+            [
+              {
+                "en": "Rotatores",
+                "zh": "回旋肌"
+              },
+              {
+                "en": "Transverse process → the vertebra one or two levels above",
+                "zh": "横突 → 上方第 1 或第 2 块椎骨"
+              },
+              {
+                "en": "Small rotation to the opposite side at one segment",
+                "zh": "单个节段向对侧的小幅旋转"
+              }
+            ],
+            [
+              {
+                "en": "Levatores costarum",
+                "zh": "肋提肌"
+              },
+              {
+                "en": "Tip of a transverse process → the rib below, downward and laterally",
+                "zh": "横突尖 → 下一根肋，向外下方"
+              },
+              {
+                "en": "Raises the rib; with the rib fixed, side-bends and rotates the vertebra",
+                "zh": "上提肋骨；肋骨固定时使椎骨侧屈和旋转"
+              }
+            ],
+            [
+              {
+                "en": "Serratus posterior superior",
+                "zh": "上后锯肌"
+              },
+              {
+                "en": "Spinous processes of C7–T3 → ribs 2–5, downward and laterally",
+                "zh": "第 7 颈椎至第 3 胸椎棘突 → 第 2–5 肋，向外下方"
+              },
+              {
+                "en": "Raises ribs 2–5",
+                "zh": "上提第 2–5 肋"
+              }
+            ],
+            [
+              {
+                "en": "Subcostales",
+                "zh": "肋下肌"
+              },
+              {
+                "en": "Inner surface of a rib → the second or third rib below",
+                "zh": "肋骨内面 → 下方第 2 或第 3 根肋"
+              },
+              {
+                "en": "Lowers the ribs in forced expiration",
+                "zh": "用力呼气时下降肋骨"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Around these deep muscles the larger groups do most of the work. The trunk is extended by the erector spinae, semispinalis thoracis and multifidus; flexed by rectus abdominis and the oblique abdominal muscles; bent sideways by the erector spinae and the obliques; and rotated by the obliques together with multifidus, semispinalis thoracis, the rotatores and the levatores costarum.",
+            "zh": "在这些深层肌周围，大肌群承担了大部分工作。躯干后伸靠竖脊肌、胸半棘肌和多裂肌；前屈靠腹直肌和腹斜肌；侧屈靠竖脊肌和腹斜肌；旋转靠腹斜肌，加上多裂肌、胸半棘肌、回旋肌和肋提肌。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "m-kh-ilio",
+            "m-el-ilio",
+            "m-kh-semi",
+            "m-kh-deep",
+            "m-kh-lev",
+            "m-kh-serr",
+            "m-kh-sub",
+            "v-pp-func"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "The thoracic spine and its neighbours",
+            "zh": "胸椎与相邻部位"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Movement of the neck and shoulder starts partly in the thoracic spine. In one study the upper thoracic spine supplied about 25% of the flexion and extension of the neck and about 10% of its rotation, and a placebo-controlled trial found that mobilising the upper thoracic spine improved pain, range of motion and function in mechanical neck pain. The scapula rests on the rib cage, so its position follows the shape of the thorax. A greater kyphosis is associated with less glenohumeral range, although one review suggests that kyphosis may not contribute to shoulder pain.",
+            "zh": "颈部和肩部的运动有一部分是从胸椎开始的。有一项研究发现，上胸段提供了颈部约 25% 的屈伸和约 10% 的旋转；一项安慰剂对照试验发现，松动上胸段可以改善机械性颈痛的疼痛、活动度和功能。肩胛骨贴在胸廓上，所以它的位置随胸廓的形状而变。后凸越大，盂肱关节活动度越小；不过有一篇综述认为后凸未必是肩痛的原因。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "v-pp-thorax"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": {
+        "en": "Clinical and regional anatomy",
+        "zh": "临床与局部解剖"
+      },
+      "overview": {
+        "en": "Screening thoracic pain, eight tests and measurements, kyphosis, vertebral fracture and scoliosis, disorders of the rib joints and segments, what is lost when a thoracic nerve or the cord is affected, and eight acupoints on the local anatomy.",
+        "zh": "胸背痛的筛查、8 项检查与测量、后凸、椎体骨折与侧弯、肋骨关节和节段的病变、胸神经或脊髓受累时的表现，以及画在局部解剖上的 8 个穴位。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Screen first: thoracic pain is often not from the spine",
+            "zh": "先筛查：胸背痛常常不是脊柱的问题"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Pain in the thoracic region needs a visceral screen before a mechanical diagnosis. About 13% of people report thoracic pain in a year, and symptomatic thoracic disc herniation is rare, about 5 in 1,000 disc herniations. Conditions that imitate spinal pain here include coronary heart disease, pneumothorax, pleuritic pain, pneumonia, lung tumours, oesophageal pain, stomach ulcers, liver and spleen conditions, herpes zoster and ankylosing spondylitis. One red flag applies to every patient: a poor response to treatment.",
+            "zh": "胸背部疼痛在下力学诊断之前，先要筛查内脏来源。每年约有 13% 的人报告胸背痛，而有症状的胸椎间盘突出很少见，约占椎间盘突出的千分之五。在这里会冒充脊柱疼痛的情况有：冠心病、气胸、胸膜性疼痛、肺炎、肺肿瘤、食管痛、胃溃疡、肝脾疾病、带状疱疹和强直性脊柱炎。有一条危险信号适用于所有病人：治疗效果差。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "c-pp-reason",
+            "c-pp-tbp"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Tests and measurements",
+            "zh": "检查与测量"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Test",
+              "zh": "检查"
+            },
+            {
+              "en": "How it is done",
+              "zh": "做法"
+            },
+            {
+              "en": "Finding and accuracy",
+              "zh": "结果与准确度"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Adam's forward bend test",
+                "zh": "Adam 前屈试验"
+              },
+              {
+                "en": "Check leg length first. The person bends forward at the waist until the back is horizontal, feet together, knees straight, arms hanging with the palms together. The examiner looks along the back from behind.",
+                "zh": "先查下肢长度。受检者自腰部前屈到背部水平，两脚并拢、膝伸直，两臂下垂、掌心相对。检查者从后方顺着背部平视。"
+              },
+              {
+                "en": "Positive when one side of the back is higher than the other; the rib hump lies on the convex side of the curve. For thoracic curves, sensitivity 92% and specificity 60%.",
+                "zh": "一侧背部高于另一侧为阳性；肋骨隆起（剃刀背）在弯曲的凸侧。对胸段侧弯，敏感度 92%，特异度 60%。"
+              }
+            ],
+            [
+              {
+                "en": "Cobb angle (scoliosis)",
+                "zh": "Cobb 角（侧弯）"
+              },
+              {
+                "en": "On a standing radiograph, the angle between the two end vertebrae, the vertebrae above and below the apex that are most tilted toward each other.",
+                "zh": "在站立位 X 线片上量两块端椎之间的夹角；端椎是顶椎上方和下方彼此倾斜最大的两块椎骨。"
+              },
+              {
+                "en": "Scoliosis is a lateral curve with a Cobb angle above 10°.",
+                "zh": "侧方弯曲的 Cobb 角大于 10° 才称为脊柱侧弯。"
+              }
+            ],
+            [
+              {
+                "en": "Cobb angle (kyphosis)",
+                "zh": "Cobb 角（后凸）"
+              },
+              {
+                "en": "On a standing lateral radiograph, the angle between the upper endplate of T4 and the lower endplate of T12.",
+                "zh": "在站立位侧位 X 线片上量第 4 胸椎上终板与第 12 胸椎下终板的夹角。"
+              },
+              {
+                "en": "About 20–40° in young adults; 40° is widely used as the cut-off, and 50° or more for age-related hyperkyphosis.",
+                "zh": "年轻成人约 20–40°；常用 40° 作界值，老年性后凸过大一般定为 50° 或以上。"
+              }
+            ],
+            [
+              {
+                "en": "Inclinometer",
+                "zh": "倾斜仪"
+              },
+              {
+                "en": "Readings are taken at C7 and at T12; the difference gives the kyphosis.",
+                "zh": "在第 7 颈椎和第 12 胸椎处各读一次，两者之差即后凸角度。"
+              },
+              {
+                "en": "Comparable to the lateral radiograph.",
+                "zh": "与侧位 X 线片的结果相当。"
+              }
+            ],
+            [
+              {
+                "en": "Occiput-to-wall distance",
+                "zh": "枕墙距"
+              },
+              {
+                "en": "The person stands with the back against a wall; the gap between the occiput and the wall is measured.",
+                "zh": "受检者背靠墙站立，量枕部与墙之间的距离。"
+              },
+              {
+                "en": "Used as an outcome measure for kyphosis; no cut-off is given in the sources used.",
+                "zh": "用作后凸的结果指标；所用资料没有给出界值。"
+              }
+            ],
+            [
+              {
+                "en": "Closed-fist percussion",
+                "zh": "握拳叩击征"
+              },
+              {
+                "en": "The examiner taps along the spine with a closed fist.",
+                "zh": "检查者握拳沿脊柱叩击。"
+              },
+              {
+                "en": "Pain suggests a vertebral fracture: sensitivity 87.5%, specificity 90%.",
+                "zh": "出现疼痛提示椎体骨折：敏感度 87.5%，特异度 90%。"
+              }
+            ],
+            [
+              {
+                "en": "Supine sign",
+                "zh": "仰卧征"
+              },
+              {
+                "en": "The person is asked to lie flat on the back.",
+                "zh": "让受检者仰卧平躺。"
+              },
+              {
+                "en": "Unable to lie flat because of spinal pain: sensitivity 81.25%, specificity 93.33% for vertebral fracture.",
+                "zh": "因脊柱疼痛不能平躺：对椎体骨折敏感度 81.25%，特异度 93.33%。"
+              }
+            ],
+            [
+              {
+                "en": "Posteroanterior pressure",
+                "zh": "后前向按压"
+              },
+              {
+                "en": "With the person prone, pressure is applied from behind over the thoracic segments and the ribs, one at a time.",
+                "zh": "受检者俯卧，从后方依次按压各胸椎节段和各肋。"
+              },
+              {
+                "en": "Local pain or stiffness at one segment or one rib; it guides the examination and has no published accuracy in the sources used.",
+                "zh": "某一节段或某一根肋出现局部疼痛或僵硬；用于指引检查，所用资料没有给出准确度。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "c-pp-adams",
+            "c-rp-scoliosis",
+            "c-pp-hyper",
+            "v-pp-func",
+            "c-pp-ovf",
+            "c-pp-ct"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "The curve: kyphosis, fracture and scoliosis",
+            "zh": "弯曲：后凸、骨折与侧弯"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-11"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "heading": {
+                "en": "Scheuermann's kyphosis",
+                "zh": "Scheuermann 后凸（休门病）"
+              },
+              "paragraphs": [
+                {
+                  "en": "A rigid kyphosis of adolescence, defined on the lateral radiograph as anterior wedging of 5° or more in three or more neighbouring vertebral bodies. It is usually diagnosed at 12–17 years, at least twice as often in boys, and the curve measures about 45–75°. Unlike a postural kyphosis it does not flatten in extension or lying down. Curves under 60° are managed with exercise and stretching, 60–80° with a brace, and surgery is considered above 75° with pain or deformity.",
+                  "zh": "青少年期的僵硬性后凸，在侧位片上的定义是：相邻 3 个或更多椎体前缘楔形变各达到 5° 或以上。多在 12–17 岁确诊，男孩至少是女孩的两倍，弯曲约 45–75°。它与姿势性后凸不同，后伸或平躺时不会变平。60° 以下用运动和牵伸处理，60–80° 用支具，超过 75° 并伴疼痛或畸形时考虑手术。"
+                }
+              ]
+            },
+            {
+              "heading": {
+                "en": "Age-related hyperkyphosis",
+                "zh": "老年性后凸过大"
+              },
+              "paragraphs": [
+                {
+                  "en": "An excessive thoracic curve affects an estimated 20–40% of adults aged 60 or older. Vertebral fractures are present in at least 40% of them, and each fracture adds about 3.8° to the curve. The curve is linked to difficulty rising from a chair, reduced vital capacity and more falls. Exercise programmes that combine stretching and strengthening reduced the curve in all nine trials of one review.",
+                  "zh": "60 岁及以上的成人中估计有 20–40% 存在胸椎后凸过大。其中至少 40% 有椎体骨折，每一处骨折使后凸增加约 3.8°。后凸过大与从椅子上起身困难、肺活量下降和跌倒增多有关。有一篇综述纳入的 9 项试验中，牵伸加力量训练的运动方案都减小了后凸。"
+                }
+              ]
+            },
+            {
+              "heading": {
+                "en": "Osteoporotic vertebral fracture",
+                "zh": "骨质疏松性椎体骨折"
+              },
+              "paragraphs": [
+                {
+                  "en": "A loss of more than 20% of the height of a vertebral body. The thoracolumbar junction, T12–L2, is affected most often, and wedge fractures occur mainly in the mid-thoracic region. Wedge fractures make up over half, followed by biconcave (about 17%) and crush (13%). Up to 70% cause no severe symptoms; the others give acute pain for 4–6 weeks, loss of height and a growing kyphosis.",
+                  "zh": "椎体高度丢失超过 20%。最常累及胸腰交界处（第 12 胸椎至第 2 腰椎），楔形骨折主要发生在胸椎中段。楔形骨折占一半以上，其次是双凹形（约 17%）和压缩形（13%）。多达 70% 没有明显症状；其余表现为持续 4–6 周的急性疼痛、身高变矮和后凸逐渐加重。"
+                }
+              ]
+            },
+            {
+              "heading": {
+                "en": "Traumatic thoracolumbar fracture",
+                "zh": "外伤性胸腰段骨折"
+              },
+              "paragraphs": [
+                {
+                  "en": "Of thoracolumbar fractures, 60–70% occur between T11 and L2, where the stiff thoracic cage meets the mobile lumbar spine. A compression fracture is stable and rarely injures nerves; burst, flexion-distraction and fracture-dislocation injuries are progressively less stable. Neurological injury accompanies 20–40% of these fractures.",
+                  "zh": "胸腰段骨折有 60–70% 发生在第 11 胸椎至第 2 腰椎之间，这里是僵硬的胸廓与活动的腰椎的交接处。压缩骨折是稳定的，很少伤及神经；爆裂骨折、屈曲牵张损伤和骨折脱位的稳定性依次变差。20–40% 的这类骨折伴有神经损伤。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-12"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Scoliosis is a sideways curve with rotation, and the rotation is what the forward bend test shows. A curve is named by its convex side: dextroscoliosis curves toward the right. About 80% of cases are idiopathic and are grouped by age into infantile, juvenile and adolescent types. A structural curve cannot be straightened on side-bending views; a compensatory curve can. Bracing is used for moderate curves in a growing child, and surgery is considered for curves over about 50°.",
+            "zh": "脊柱侧弯是伴有旋转的侧方弯曲，前屈试验看到的正是这种旋转。侧弯按凸侧命名：右侧弯（dextroscoliosis）凸向右侧。约 80% 为特发性，按年龄分为婴儿型、幼儿型和青少年型。结构性弯曲在侧屈位片上不能变直，代偿性弯曲可以变直。生长期儿童的中度侧弯用支具，超过约 50° 时考虑手术。"
+          }
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "c-pp-scheuer",
+            "c-pp-hyper",
+            "c-pp-ovf",
+            "c-pp-tsfx",
+            "c-rp-scoliosis",
+            "c-pp-adams"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "The joints and the segments",
+            "zh": "关节与节段"
+          }
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "heading": {
+                "en": "Costovertebral and costotransverse disorders",
+                "zh": "肋头关节与肋横突关节紊乱"
+              },
+              "paragraphs": [
+                {
+                  "en": "Pain in the posterior thorax that is worse on a deep breath, a cough, a sneeze or a laugh, and on trunk rotation, flexion or bending to the same side. It may spread along the rib to the front of the chest and sometimes to the shoulder. Trauma or muscle spasm can compress the joint. The differential diagnosis includes cardiac, renal, gallbladder and gastro-oesophageal disease.",
+                  "zh": "胸廓后部的疼痛，深吸气、咳嗽、打喷嚏或大笑时加重，躯干旋转、前屈或向同侧侧屈时也加重。疼痛可以沿肋骨放散到前胸，有时到肩部。外伤或肌痉挛可使关节受压。鉴别诊断包括心脏、肾、胆囊和胃食管疾病。"
+                }
+              ]
+            },
+            {
+              "heading": {
+                "en": "T4 syndrome",
+                "zh": "T4 综合征"
+              },
+              "paragraphs": [
+                {
+                  "en": "A diagnosis of exclusion with no validated criteria: glove-like paraesthesia of one or both hands, diffuse arm pain and headache, with tenderness and stiffness round the T4 vertebra. The proposed link is the sympathetic outflow of the upper thoracic segments. It is rare, and no randomised trial has tested its treatment; thoracic mobilisation and graded exercise are used.",
+                  "zh": "一种没有经过验证的诊断标准的排除性诊断：单手或双手手套样感觉异常、弥漫性上肢疼痛和头痛，第 4 胸椎周围有压痛和僵硬。推测与上胸段的交感神经传出有关。它很少见，也没有随机试验检验过治疗方法；常用胸椎松动和分级运动。"
+                }
+              ]
+            },
+            {
+              "heading": {
+                "en": "Thoracic disc herniation",
+                "zh": "胸椎间盘突出"
+              },
+              "paragraphs": [
+                {
+                  "en": "Rare; the thoracic discs are thinner than those of other regions. Three quarters occur at T8 or below, with a peak at T11–T12. A central herniation compresses the cord and gives signs of myelopathy; a lateral one gives pain in the band of one dermatome round the trunk.",
+                  "zh": "少见；胸段的椎间盘比其他部位的薄。四分之三发生在第 8 胸椎或以下，以第 11–12 胸椎最多。中央型突出压迫脊髓，出现脊髓病的体征；外侧型突出引起沿一个皮节环绕躯干的带状疼痛。"
+                }
+              ]
+            },
+            {
+              "heading": {
+                "en": "Rib fracture and rib stress fracture",
+                "zh": "肋骨骨折与肋骨应力性骨折"
+              },
+              "paragraphs": [
+                {
+                  "en": "The middle ribs break most often, usually just in front of the angle. A flail segment forms when three or more neighbouring ribs are each broken in two places, and it moves inward on inspiration. Stress fractures of ribs 5–9 occur in 6–12% of rowers, from the opposed pull of serratus anterior and the external oblique.",
+                  "zh": "中段肋骨最常骨折，通常在肋角稍前方。相邻三根或以上肋骨各有两处骨折时形成连枷段，吸气时它向内陷。6–12% 的赛艇运动员发生第 5–9 肋的应力性骨折，原因是前锯肌和腹外斜肌方向相反的牵拉。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "c-pp-ct",
+            "c-pp-t4",
+            "c-pp-reason",
+            "b-kh-ribs",
+            "b-tma-ribs"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "When a thoracic nerve or the cord is affected",
+            "zh": "胸神经或脊髓受累时的表现"
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Lesion",
+              "zh": "病变"
+            },
+            {
+              "en": "Sensory finding",
+              "zh": "感觉表现"
+            },
+            {
+              "en": "Motor or autonomic finding",
+              "zh": "运动或自主神经表现"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "One thoracic root or spinal nerve",
+                "zh": "一条胸神经根或脊神经"
+              },
+              {
+                "en": "Pain in a band round the trunk; little or no numbness, because neighbouring dermatomes overlap",
+                "zh": "环绕躯干的带状疼痛；麻木很轻或没有，因为相邻皮节互相重叠"
+              },
+              {
+                "en": "Not described in the sources used",
+                "zh": "所用资料没有描述"
+              }
+            ],
+            [
+              {
+                "en": "Herpes zoster in a thoracic ganglion",
+                "zh": "胸神经节的带状疱疹"
+              },
+              {
+                "en": "Pain, then a line of blisters in the affected dermatome; the thoracic and lumbar dermatomes are affected most often",
+                "zh": "先疼痛，后在受累皮节出现成串水疱；胸部和腰部皮节最常受累"
+              },
+              {
+                "en": "None",
+                "zh": "没有"
+              }
+            ],
+            [
+              {
+                "en": "Thoracic cord compression (central disc, fracture, tumour)",
+                "zh": "胸段脊髓受压（中央型椎间盘突出、骨折、肿瘤）"
+              },
+              {
+                "en": "The level is read from the dermatome landmarks: T4 at the nipple, T6 at the xiphoid process, T10 at the umbilicus",
+                "zh": "按皮节标志判读平面：T4 平乳头，T6 平剑突，T10 平脐"
+              },
+              {
+                "en": "Signs of myelopathy in the legs, such as clonus and hyperreflexia",
+                "zh": "下肢出现脊髓病体征，如阵挛和腱反射亢进"
+              }
+            ],
+            [
+              {
+                "en": "Lateral horn or sympathetic outflow at T1–T2",
+                "zh": "T1–T2 的侧角或交感传出"
+              },
+              {
+                "en": "None",
+                "zh": "没有"
+              },
+              {
+                "en": "Horner syndrome on the same side: partial ptosis, a small pupil and loss of sweating",
+                "zh": "同侧 Horner 综合征：上睑部分下垂、瞳孔缩小和无汗"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "n-kh-derm",
+            "c-pp-reason",
+            "c-pp-scheuer",
+            "n-rp-lathorn",
+            "c-pp-tsfx"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Acupoints of the thoracic back on the local anatomy",
+            "zh": "胸背部穴位与局部解剖"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The back-shu points of the upper back lie on one line, 1.5 cun from the midline, and each is fixed by a thoracic spinous process. The Governor Vessel points lie in the hollows between the spinous processes, and the outer Bladder line lies 3 cun out, along the medial border of the scapula. Eight points are drawn here; the lumbar back-shu points and the Jiaji points are in the [lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html). When these points are used for dry needling of the paraspinal muscles, the muscles reached are the trapezius, the rhomboids and the erector spinae, and the pleura lies under the ribs throughout.",
+            "zh": "上背部的背俞穴排在一条线上，距后正中线 1.5 寸，每个穴位都靠一个胸椎棘突来定。督脉的穴位在棘突之间的凹陷里；膀胱经外侧线在旁开 3 寸处，沿着肩胛骨内侧缘。这里画出 8 个穴位；腰部的背俞穴和夹脊穴见[腰椎章节](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)。用这些穴位对椎旁肌做干针时，针下的肌是斜方肌、菱形肌和竖脊肌；整个区域的肋骨深面都是胸膜。"
+          }
+        },
+        {
+          "type": "figure",
+          "diagramId": "fig-13"
+        },
+        {
+          "type": "acupoints",
+          "ids": [
+            "bl11",
+            "bl13",
+            "bl15",
+            "bl17",
+            "bl18",
+            "bl20",
+            "bl43",
+            "gv9"
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "heading": {
+                "en": "Find C7 and T1",
+                "zh": "找第 7 颈椎和第 1 胸椎"
+              },
+              "text": {
+                "en": "C7 is the prominent spinous process at the base of the neck; T1 is the next one below it.",
+                "zh": "第 7 颈椎是颈根部隆起的棘突；它下面的一个就是第 1 胸椎。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Mark T3",
+                "zh": "定第 3 胸椎"
+              },
+              "text": {
+                "en": "Standing, arms hanging: join the medial ends of the two scapular spines; the line crosses the T3 spinous process.",
+                "zh": "直立、两臂下垂：连接两侧肩胛冈内侧端，连线通过第 3 胸椎棘突。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Mark T7",
+                "zh": "定第 7 胸椎"
+              },
+              "text": {
+                "en": "Join the inferior angles of the two scapulae; the line crosses the T7 spinous process.",
+                "zh": "连接两侧肩胛骨下角，连线通过第 7 胸椎棘突。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Count to the level",
+                "zh": "数到所需平面"
+              },
+              "text": {
+                "en": "Count spinous processes from the nearer mark, and take the hollow below the one required.",
+                "zh": "从较近的标记开始数棘突，取所需棘突下方的凹陷。"
+              }
+            },
+            {
+              "heading": {
+                "en": "Measure sideways",
+                "zh": "向外量"
+              },
+              "text": {
+                "en": "From the midline to the medial border of the scapula is 3 cun; the back-shu line lies halfway, at 1.5 cun.",
+                "zh": "后正中线到肩胛骨内侧缘为 3 寸；背俞穴所在的线在中点，即 1.5 寸。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "x-gbt",
+            "x-who",
+            "m-kh-trap",
+            "m-kh-rhomb",
+            "x-tma-pleura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": {
+        "en": "Review and complete answers",
+        "zh": "复习与完整答案"
+      },
+      "overview": {
+        "en": "Six memory cues with full sentences, then ten questions with complete answers.",
+        "zh": "6 条记忆口诀及其完整表述，然后是 10 道带完整答案的问题。"
+      },
+      "diagramIds": [],
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Memory cues",
+            "zh": "记忆口诀"
+          }
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "With the arms hanging, the line joining the medial ends of the scapular spines crosses the T3 spinous process, and the line joining the inferior angles of the scapulae crosses the T7 spinous process.",
+            "zh": "两臂下垂时，两侧肩胛冈内侧端的连线通过第 3 胸椎棘突，两侧肩胛骨下角的连线通过第 7 胸椎棘突。"
+          },
+          "original": "肩胛冈平三，下角平七。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "The head of a typical rib meets two vertebral bodies and the disc between them, and its tubercle meets the transverse process of its own vertebra. Ribs 1, 10, 11 and 12 meet one vertebra only, and ribs 11 and 12 have no costotransverse joint.",
+            "zh": "典型肋的肋头接两个椎体及其间的椎间盘，肋结节接本椎骨的横突。第 1、10、11、12 肋只接一块椎骨，第 11、12 肋没有肋横突关节。"
+          },
+          "original": "肋头接两椎，结节接横突；一十十一十二只接一。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "The erector spinae has three columns, from lateral to medial iliocostalis, longissimus and spinalis. Deep to it the transversospinal muscles lie from superficial to deep as semispinalis, multifidus and rotatores, each crossing fewer vertebrae than the one above it.",
+            "zh": "竖脊肌分三柱，由外向内是髂肋肌、最长肌和棘肌。其深面的横突棘肌由浅入深是半棘肌、多裂肌和回旋肌，越深的跨过的椎骨越少。"
+          },
+          "original": "外髂肋，中最长，内为棘；再深半棘、多裂、回旋。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "In the upper six thoracic nerves the medial branch of the posterior ramus reaches the skin beside the spinous processes; in the lower six the lateral branch reaches the skin in line with the angles of the ribs.",
+            "zh": "上六对胸神经由后支的内侧支在棘突旁到达皮肤；下六对胸神经由后支的外侧支在肋角连线上到达皮肤。"
+          },
+          "original": "上六内侧支出皮，下六外侧支出皮。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "The greater splanchnic nerve arises from T5–T9, the lesser from T10–T11 and the least from T12. All three carry preganglionic sympathetic fibres from the thoracic trunk to the abdomen.",
+            "zh": "内脏大神经来自 T5–T9，内脏小神经来自 T10–T11，内脏最小神经来自 T12。三条都把交感节前纤维从交感干胸段带到腹部。"
+          },
+          "original": "大五到九，小十十一，最小十二。"
+        },
+        {
+          "type": "mnemonic",
+          "text": {
+            "en": "On the 1.5-cun line, BL13 Feishu lies below the T3 spinous process, BL15 Xinshu below T5, BL17 Geshu below T7, BL18 Ganshu below T9 and BL20 Pishu below T11.",
+            "zh": "在旁开 1.5 寸的线上，肺俞（BL13）在第 3 胸椎棘突下，心俞（BL15）在第 5 胸椎棘突下，膈俞（BL17）在第 7 胸椎棘突下，肝俞（BL18）在第 9 胸椎棘突下，脾俞（BL20）在第 11 胸椎棘突下。"
+          },
+          "original": "三俞肺，五俞心，七膈九肝十一脾。"
+        },
+        {
+          "type": "sources",
+          "ids": [
+            "x-gbt",
+            "b-kh-cv",
+            "m-kh-deep",
+            "n-wk-prami",
+            "n-wk-splanch"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": {
+            "en": "Questions with complete answers",
+            "zh": "问题与完整答案"
+          }
+        },
+        {
+          "type": "quiz",
+          "ids": [
+            "q-typical",
+            "q-atypical",
+            "q-rib-joints",
+            "q-layers",
+            "q-rami",
+            "q-sympathetic",
+            "q-rotation",
+            "q-scheuermann",
+            "q-adams",
+            "q-backshu"
+          ]
+        }
+      ]
+    }
+  ],
+  "muscles": [
+    {
+      "id": "iliocostalis-thoracis",
+      "name": {
+        "en": "Iliocostalis thoracis",
+        "zh": "胸髂肋肌"
+      },
+      "color": "#a8423a",
+      "letter": "IT",
+      "origin": {
+        "en": "Angles of ribs 7–12, medial to the rib insertions of iliocostalis lumborum",
+        "zh": "第 7–12 肋的肋角，位于腰髂肋肌肋骨止点的内侧"
+      },
+      "insertion": {
+        "en": "Angles of ribs 1–6 and the transverse process of the C7 vertebra",
+        "zh": "第 1–6 肋的肋角和第 7 颈椎横突"
+      },
+      "course": {
+        "en": "The iliocostalis thoracis originates from the angles of ribs 7–12, passes superiorly along the line of the rib angles as the lateral column of the erector spinae, deep to the serratus posterior muscles, and inserts onto the angles of ribs 1–6 and the transverse process of C7. It is innervated by the lateral branches of the posterior rami of the thoracic spinal nerves (no segments are given in the sources used) and contributes to extension of the thoracic spine and lateral flexion to the same side. It lies lateral to longissimus and bridges the lower six ribs to the upper six.",
+        "zh": "胸髂肋肌起自第 7–12 肋的肋角，作为竖脊肌的外侧柱沿肋角连线向上走行，位于上、下后锯肌的深面，止于第 1–6 肋的肋角和第 7 颈椎横突。它由胸神经后支的外侧支支配（所用资料没有给出节段），参与胸椎后伸和向同侧侧屈。它位于最长肌的外侧，把下六根肋和上六根肋连起来。"
+      },
+      "actions": {
+        "en": "Both sides together extend the trunk; one side alone bends the trunk to the same side. Its attachments are all on ribs, so it also holds the posterior rib cage against the spine while the trunk moves.",
+        "zh": "两侧同时收缩使躯干后伸；一侧收缩使躯干向同侧侧屈。它的附着点都在肋骨上，所以躯干活动时它还把胸廓后部稳定在脊柱旁。"
+      },
+      "innervation": {
+        "en": "Lateral branches of the posterior rami of the thoracic spinal nerves",
+        "zh": "胸神经后支的外侧支"
+      },
+      "diagramIds": [
+        "fig-05"
+      ],
+      "sources": [
+        "m-kh-ilio",
+        "m-el-ilio",
+        "m-kh-deep"
+      ],
+      "modelTermId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no mesh for this muscle yet, so there is no 3D link.",
+        "zh": "3D 模型里还没有这块肌的网格，所以没有 3D 链接。"
+      }
+    },
+    {
+      "id": "semispinalis-thoracis",
+      "name": {
+        "en": "Semispinalis thoracis",
+        "zh": "胸半棘肌"
+      },
+      "color": "#365e91",
+      "letter": "ST",
+      "origin": {
+        "en": "Transverse processes of the T6–T10 vertebrae (one source gives T6–T11)",
+        "zh": "第 6–10 胸椎横突（有一份资料写第 6–11 胸椎）"
+      },
+      "insertion": {
+        "en": "Spinous processes of the C6–T4 vertebrae",
+        "zh": "第 6 颈椎至第 4 胸椎的棘突"
+      },
+      "course": {
+        "en": "The semispinalis thoracis originates from the transverse processes of T6–T10, passes superomedially across five to six vertebral levels, medial to the erector spinae and superficial to multifidus and the rotatores, and inserts onto the spinous processes of C6–T4. It is innervated by the medial branches of the posterior rami of the thoracic spinal nerves (no segments are given in the sources used) and contributes to extension of the thoracic and lower cervical spine and rotation of the trunk to the opposite side. It is the lowest of the three semispinalis muscles and rarely acts alone.",
+        "zh": "胸半棘肌起自第 6–10 胸椎横突，向内上方斜行，跨过 5–6 个椎骨，位于竖脊肌内侧、多裂肌和回旋肌的浅面，止于第 6 颈椎至第 4 胸椎的棘突。它由胸神经后支的内侧支支配（所用资料没有给出节段），参与胸椎和下颈椎后伸，并使躯干向对侧旋转。它是三块半棘肌中最下方的一块，很少单独起作用。"
+      },
+      "actions": {
+        "en": "Both sides together extend the thoracic and cervical spine. One side alone rotates the trunk to the opposite side, because the fibres run from a transverse process up to a spinous process; one source also gives lateral flexion to the same side.",
+        "zh": "两侧同时收缩使胸椎和颈椎后伸。一侧收缩使躯干向对侧旋转，因为肌纤维从横突斜向上连到棘突；有一份资料还写了向同侧侧屈。"
+      },
+      "innervation": {
+        "en": "Medial branches of the posterior rami of the thoracic spinal nerves",
+        "zh": "胸神经后支的内侧支"
+      },
+      "diagramIds": [
+        "fig-05"
+      ],
+      "sources": [
+        "m-kh-semi",
+        "m-el-semi",
+        "m-kh-deep"
+      ],
+      "modelTermId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no mesh for this muscle yet, so there is no 3D link.",
+        "zh": "3D 模型里还没有这块肌的网格，所以没有 3D 链接。"
+      }
+    },
+    {
+      "id": "levatores-costarum",
+      "name": {
+        "en": "Levatores costarum",
+        "zh": "肋提肌"
+      },
+      "color": "#4f8a4a",
+      "letter": "LC",
+      "origin": {
+        "en": "Tips of the transverse processes of the C7–T11 vertebrae",
+        "zh": "第 7 颈椎至第 11 胸椎横突的尖端"
+      },
+      "insertion": {
+        "en": "Upper border and outer surface of the rib below, between its tubercle and angle; the lower four also send a long slip (levatores costarum longi) to the second rib below",
+        "zh": "下一肋的上缘和外面，肋结节与肋角之间；下方四块另有一束较长的肌束（肋长提肌）止于下方第 2 根肋"
+      },
+      "course": {
+        "en": "The levatores costarum originate from the tips of the transverse processes of C7–T11, pass inferolaterally as twelve small triangular muscles on each side, lateral to the rotatores and deep to longissimus, and insert onto the upper border and outer surface of the rib below, between its tubercle and angle. They are innervated by the lateral branches of the posterior rami of the spinal nerves (C8–T11 in one source, T1–T12 in another) and contribute to elevation of the ribs. Whether they take an active part in quiet inspiration is disputed.",
+        "zh": "肋提肌起自第 7 颈椎至第 11 胸椎横突的尖端，每侧 12 块三角形小肌，向外下方走行，位于回旋肌外侧、最长肌深面，止于下一肋的上缘和外面、肋结节与肋角之间。它由脊神经后支的外侧支支配（一份资料写 C8–T11，另一份写 T1–T12），参与上提肋骨。它在平静吸气时是否主动收缩，尚有争议。"
+      },
+      "actions": {
+        "en": "They raise the ribs at the costovertebral joints. With the ribs fixed, they are also said to help rotate and laterally flex the thoracic vertebrae.",
+        "zh": "在肋椎关节处上提肋骨。肋骨固定时，资料还提到它协助胸椎旋转和侧屈。"
+      },
+      "innervation": {
+        "en": "Lateral branches of the posterior rami of the spinal nerves; C8–T11 in one source, T1–T12 in another",
+        "zh": "脊神经后支的外侧支；一份资料写 C8–T11，另一份写 T1–T12"
+      },
+      "diagramIds": [
+        "fig-06"
+      ],
+      "sources": [
+        "m-kh-lev",
+        "m-el-lev",
+        "m-kh-deep"
+      ],
+      "modelTermId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no mesh for this muscle yet, so there is no 3D link.",
+        "zh": "3D 模型里还没有这块肌的网格，所以没有 3D 链接。"
+      }
+    },
+    {
+      "id": "serratus-posterior-superior",
+      "name": {
+        "en": "Serratus posterior superior",
+        "zh": "上后锯肌"
+      },
+      "color": "#9c3f6e",
+      "letter": "SP",
+      "origin": {
+        "en": "Lower end of the nuchal ligament, spinous processes of C7–T3 and the supraspinous ligaments between them",
+        "zh": "项韧带下端、第 7 颈椎至第 3 胸椎的棘突及其间的棘上韧带"
+      },
+      "insertion": {
+        "en": "Outer surfaces of ribs 2–5, just lateral to their angles, by four separate slips",
+        "zh": "第 2–5 肋的外面、肋角稍外侧，分为四个肌齿"
+      },
+      "course": {
+        "en": "The serratus posterior superior originates from the lower nuchal ligament and the spinous processes of C7–T3 as a thin tendinous sheet, passes inferolaterally deep to the rhomboids and trapezius and superficial to the erector spinae, and inserts onto ribs 2–5 just lateral to their angles. It is innervated by the second to fifth intercostal nerves (anterior rami of T2–T5) and contributes to elevation of the upper ribs in forced inspiration. It is a back muscle by position but is supplied by anterior rami, which marks it as a muscle of the chest wall.",
+        "zh": "上后锯肌以一片薄腱膜起自项韧带下部和第 7 颈椎至第 3 胸椎的棘突，在菱形肌和斜方肌的深面、竖脊肌的浅面向外下方走行，止于第 2–5 肋的肋角稍外侧。它由第 2–5 肋间神经（T2–T5 前支）支配，参与用力吸气时上提上位肋。按位置它属于背部的肌，却由前支支配，这说明它在来源上属于胸壁肌。"
+      },
+      "actions": {
+        "en": "It raises ribs 2–5 and is classed as an accessory muscle of inspiration. Its real function is still debated, and one source adds a possible role in proprioception.",
+        "zh": "上提第 2–5 肋，归为辅助吸气肌。它的实际功能仍有争议，有一份资料提到它可能参与本体感觉。"
+      },
+      "innervation": {
+        "en": "Second to fifth intercostal nerves (anterior rami of T2–T5)",
+        "zh": "第 2–5 肋间神经（T2–T5 前支）"
+      },
+      "diagramIds": [
+        "fig-06"
+      ],
+      "sources": [
+        "m-kh-serr",
+        "m-el-sps"
+      ],
+      "modelTermId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no mesh for this muscle yet, so there is no 3D link.",
+        "zh": "3D 模型里还没有这块肌的网格，所以没有 3D 链接。"
+      }
+    },
+    {
+      "id": "subcostales",
+      "name": {
+        "en": "Subcostales",
+        "zh": "肋下肌"
+      },
+      "color": "#b0652a",
+      "letter": "SC",
+      "origin": {
+        "en": "Inner surface of a rib near its angle",
+        "zh": "肋骨内面、肋角附近"
+      },
+      "insertion": {
+        "en": "Inner surface of the second or third rib below",
+        "zh": "下方第 2 或第 3 根肋的内面"
+      },
+      "course": {
+        "en": "The subcostales originate from the inner surface of a rib near its angle, pass inferomedially on the inner side of the posterior chest wall, in the same layer as the innermost intercostals and directly outside the parietal pleura, and insert onto the inner surface of the second or third rib below. They are innervated by the intercostal nerves (anterior rami of the thoracic spinal nerves; no segments are given) and contribute to depression of the ribs in forced expiration. They are best developed in the lower chest and may be absent higher up.",
+        "zh": "肋下肌起自肋骨内面的肋角附近，在胸后壁的内面向内下方走行，与肋间最内肌同层，紧贴壁层胸膜的外面，止于下方第 2 或第 3 根肋的内面。它由肋间神经（胸神经前支，资料没有给出节段）支配，参与用力呼气时下降肋骨。它在胸廓下部最发达，上部可以缺如。"
+      },
+      "actions": {
+        "en": "They depress the ribs in forced expiration and stiffen the posterior intercostal spaces. Each slip crosses two or three intercostal spaces, unlike an intercostal muscle, which fills one.",
+        "zh": "用力呼气时下降肋骨，并使后部的肋间隙保持紧张。每束跨过两到三个肋间隙，而肋间肌只占一个肋间隙。"
+      },
+      "innervation": {
+        "en": "Intercostal nerves (anterior rami of the thoracic spinal nerves)",
+        "zh": "肋间神经（胸神经前支）"
+      },
+      "diagramIds": [
+        "fig-06"
+      ],
+      "sources": [
+        "m-kh-sub"
+      ],
+      "modelTermId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no mesh for this muscle yet, so there is no 3D link.",
+        "zh": "3D 模型里还没有这块肌的网格，所以没有 3D 链接。"
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "vertebral-body",
+      "name": {
+        "en": "Vertebral body",
+        "zh": "椎体"
+      },
+      "description": {
+        "en": "The body of a thoracic vertebra is heart-shaped and of medium size, larger than a cervical body and smaller than a lumbar one. Its sides carry the costal facets for the heads of the ribs.",
+        "zh": "胸椎的椎体呈心形，大小居中，比颈椎椎体大、比腰椎椎体小。椎体两侧有与肋头相接的肋凹。"
+      },
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-rp-typical"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02"
+      ]
+    },
+    {
+      "id": "superior-costal-facet",
+      "name": {
+        "en": "Superior costal facet",
+        "zh": "上肋凹"
+      },
+      "description": {
+        "en": "The facet on the upper part of the side of the body. It meets the head of the rib of the same number; on T2–T9 it is a demifacet, half of a socket completed by the vertebra above.",
+        "zh": "椎体侧面上部的关节面，与同序数肋的肋头相接；在第 2–9 胸椎上它是半关节面，与上一位椎骨合成一个关节窝。"
+      },
+      "sources": [
+        "b-tma-tspine",
+        "b-rp-typical",
+        "b-kh-cv"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02",
+        "fig-03"
+      ]
+    },
+    {
+      "id": "inferior-costal-facet",
+      "name": {
+        "en": "Inferior costal facet",
+        "zh": "下肋凹"
+      },
+      "description": {
+        "en": "The facet on the lower part of the side of the body. It meets the head of the rib below: the inferior costal facet of T5 meets the sixth rib.",
+        "zh": "椎体侧面下部的关节面，与下一位肋的肋头相接：第 5 胸椎的下肋凹接第 6 肋。"
+      },
+      "sources": [
+        "b-rp-typical",
+        "b-kh-cv"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02",
+        "fig-03"
+      ]
+    },
+    {
+      "id": "transverse-costal-facet",
+      "name": {
+        "en": "Transverse costal facet",
+        "zh": "横突肋凹"
+      },
+      "description": {
+        "en": "The small concave facet on the front of the tip of the transverse process, for the tubercle of the rib of the same number. It is present on T1–T10 and absent on T11 and T12.",
+        "zh": "横突尖端前面的小凹面，与同序数肋的肋结节相接。见于第 1–10 胸椎，第 11、12 胸椎没有。"
+      },
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-kh-cv"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02",
+        "fig-04"
+      ]
+    },
+    {
+      "id": "transverse-process",
+      "name": {
+        "en": "Transverse process",
+        "zh": "横突"
+      },
+      "description": {
+        "en": "Thick and strong with a clubbed end, directed backward and laterally. Levatores costarum arise from its tip and semispinalis thoracis from the processes of T6–T10.",
+        "zh": "粗壮，末端膨大，指向后外侧。肋提肌起自横突尖，胸半棘肌起自第 6–10 胸椎的横突。"
+      },
+      "sources": [
+        "b-kh-tv",
+        "m-kh-lev",
+        "m-kh-semi"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02",
+        "fig-05"
+      ]
+    },
+    {
+      "id": "spinous-process",
+      "name": {
+        "en": "Spinous process",
+        "zh": "棘突"
+      },
+      "description": {
+        "en": "Long and sloping downward, so its tip lies lower than the body of its own vertebra. The spinous processes of T1 and T11 are almost horizontal.",
+        "zh": "长而向下倾斜，所以棘突尖低于本椎骨的椎体。第 1 和第 11 胸椎的棘突接近水平。"
+      },
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-rp-typical"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-02"
+      ]
+    },
+    {
+      "id": "superior-articular-process",
+      "name": {
+        "en": "Superior articular process",
+        "zh": "上关节突"
+      },
+      "description": {
+        "en": "It rises from the junction of pedicle and lamina. Its facet is nearly flat and faces backward, slightly upward and laterally, so the joint plane is close to vertical.",
+        "zh": "从椎弓根与椎弓板相接处向上伸出。它的关节面近乎平坦，朝向后方并略向上、向外，所以关节平面接近垂直。"
+      },
+      "sources": [
+        "b-kh-tv",
+        "b-rp-typical",
+        "b-kh-zyg"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02"
+      ]
+    },
+    {
+      "id": "lamina",
+      "name": {
+        "en": "Lamina",
+        "zh": "椎弓板"
+      },
+      "description": {
+        "en": "Broad and thick, and overlapping the lamina below like roof tiles. Together with the sloping spinous processes the laminae close the back of the vertebral canal.",
+        "zh": "宽而厚，像屋瓦一样叠在下一位椎弓板上。椎弓板与倾斜的棘突一起封闭椎管的后壁。"
+      },
+      "sources": [
+        "b-kh-tv"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02"
+      ]
+    },
+    {
+      "id": "vertebral-foramen",
+      "name": {
+        "en": "Vertebral foramen",
+        "zh": "椎孔"
+      },
+      "description": {
+        "en": "Roughly circular. The thoracic vertebral canal is narrow, which leaves little spare room round the spinal cord.",
+        "zh": "大致呈圆形。胸段椎管较窄，脊髓周围的余地很小。"
+      },
+      "sources": [
+        "b-sp-tv",
+        "b-rp-tspine"
+      ],
+      "modelTermId": "vertebra-t6",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-02"
+      ]
+    },
+    {
+      "id": "neck-of-rib",
+      "name": {
+        "en": "Neck of the rib",
+        "zh": "肋颈"
+      },
+      "description": {
+        "en": "The flat piece of bone between the head and the tubercle. The costotransverse ligament runs from its back to the front of the transverse process, and the superior costotransverse ligament from its upper border to the transverse process above. Ribs 11 and 12 have no neck.",
+        "zh": "肋头与肋结节之间的一段扁骨。肋横突韧带从肋颈后面连到横突前面，肋横突上韧带从肋颈上缘连到上一位横突。第 11、12 肋没有肋颈。"
+      },
+      "sources": [
+        "b-kh-ribs",
+        "b-tma-ribs",
+        "b-kh-cv"
+      ],
+      "modelTermId": "seventh-rib",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-04"
+      ]
+    },
+    {
+      "id": "tubercle-of-rib",
+      "name": {
+        "en": "Tubercle of the rib",
+        "zh": "肋结节"
+      },
+      "description": {
+        "en": "It projects backward where the neck meets the body and has two parts: an articular part for the transverse process and a non-articular part for the lateral costotransverse ligament. Ribs 11 and 12 have no tubercle.",
+        "zh": "在肋颈与肋体相接处向后突出，分两部分：关节部与横突相接，非关节部供肋横突外侧韧带附着。第 11、12 肋没有肋结节。"
+      },
+      "sources": [
+        "b-kh-ribs",
+        "b-kh-cv"
+      ],
+      "modelTermId": "seventh-rib",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-04"
+      ]
+    },
+    {
+      "id": "angle-of-rib",
+      "name": {
+        "en": "Angle of the rib",
+        "zh": "肋角"
+      },
+      "description": {
+        "en": "The bend where the body of the rib turns forward. Iliocostalis attaches along the line of the angles, serratus posterior superior just lateral to them, and a rib is weakest just in front of its angle.",
+        "zh": "肋体转向前方的弯曲处。髂肋肌沿肋角连线附着，上后锯肌附着在肋角稍外侧；肋骨在肋角稍前方最薄弱。"
+      },
+      "sources": [
+        "b-kh-ribs",
+        "m-kh-ilio",
+        "m-kh-serr"
+      ],
+      "modelTermId": "seventh-rib",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-05"
+      ]
+    },
+    {
+      "id": "inferior-angle-of-scapula",
+      "name": {
+        "en": "Inferior angle of the scapula",
+        "zh": "肩胛骨下角"
+      },
+      "description": {
+        "en": "A surface guide to T7: with the person standing and the arms hanging, the line joining the two inferior angles crosses the midline at the T7 spinous process.",
+        "zh": "第 7 胸椎的体表标志：直立、两臂下垂时，两侧肩胛骨下角的连线与后正中线相交于第 7 胸椎棘突。"
+      },
+      "sources": [
+        "x-gbt",
+        "v-pp-func",
+        "x-who"
+      ],
+      "modelTermId": "scapula",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-13"
+      ]
+    },
+    {
+      "id": "spine-of-scapula",
+      "name": {
+        "en": "Spine of the scapula",
+        "zh": "肩胛冈"
+      },
+      "description": {
+        "en": "A surface guide to T3: with the person standing and the arms hanging, the line joining the medial ends of the two scapular spines crosses the midline at the T3 spinous process.",
+        "zh": "第 3 胸椎的体表标志：直立、两臂下垂时，两侧肩胛冈内侧端的连线与后正中线相交于第 3 胸椎棘突。"
+      },
+      "sources": [
+        "x-gbt",
+        "v-pp-func"
+      ],
+      "modelTermId": "scapula",
+      "viewerLandmarkId": null,
+      "modelUnavailableReason": {
+        "en": "The 3D model has no separate marker for this landmark; the link opens the bone that carries it.",
+        "zh": "3D 模型没有这个标志的单独标记；链接打开它所在的骨。"
+      },
+      "diagramIds": [
+        "fig-01",
+        "fig-13"
+      ]
+    }
+  ],
+  "acupoints": [
+    {
+      "id": "bl11",
+      "code": "BL11",
+      "name": {
+        "en": "Dazhu",
+        "zh": "大杼"
+      },
+      "location": {
+        "en": "Bladder Meridian of Foot-Taiyang. WHO 2008 places it in the upper back region, at the same level as the inferior border of the spinous process of the first thoracic vertebra (T1), 1.5 B-cun lateral to the posterior median line; GB/T 12346-2021 gives the same location.",
+        "zh": "足太阳膀胱经。在背部，第 1 胸椎棘突下，后正中线旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; trapezius, then rhomboid minor (from C7 and T1) and the thin sheet of serratus posterior superior (from C7–T3); the erector spinae with the transversospinal muscles deeper and nearer the midline; then the ribs, the intercostal muscles and, directly inside them, the parietal pleura and lung. Which erector spinae column lies exactly under the 1.5-cun line is not given in the sources used here.",
+        "zh": "皮肤和皮下组织；斜方肌，其深面是小菱形肌（起自第 7 颈椎和第 1 胸椎）和上后锯肌的薄腱膜（起自第 7 颈椎至第 3 胸椎）；竖脊肌，更深、更靠近中线处是横突棘肌；再向深面是肋骨、肋间肌，肋间肌内面紧贴壁层胸膜和肺。旁开 1.5 寸线下方具体是竖脊肌的哪一柱，本章所用资料没有给出。"
+      },
+      "target": {
+        "en": "The muscles under this paraspinal band are trapezius, rhomboid minor, serratus posterior superior and the upper erector spinae. No source used here assigns a named trigger point to this acupoint.",
+        "zh": "这一椎旁区域深面的肌是斜方肌、小菱形肌、上后锯肌和竖脊肌上部。本章所用资料没有把某个具体触发点对应到这个穴位。"
+      },
+      "howToFind": {
+        "en": "Find C7, then step down one spinous process to T1 and take the hollow below it. Measure 1.5 cun to the side: half of the 3 cun that the national standard assigns from the posterior median line to the medial border of the scapula.",
+        "zh": "先找第 7 颈椎，向下数一个棘突即第 1 胸椎，取其下方的凹陷。向外量 1.5 寸：国家标准规定后正中线到肩胛骨内侧缘为 3 寸，1.5 寸是它的一半。"
+      },
+      "safety": {
+        "en": "The parietal pleura and lung lie directly inside the ribs and intercostal muscles at this level, and the apex of the lung rises above the level of the first rib into the root of the neck. A pneumothorax is air in the pleural space, with chest pain, shortness of breath and asymmetrical chest expansion. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "在这一平面，壁层胸膜和肺就在肋骨和肋间肌的内面，肺尖高出第 1 肋平面、伸入颈根部。气胸指胸膜腔内进入气体，表现为胸痛、气短和两侧胸廓扩张不对称。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-deep",
+        "x-tma-pleura",
+        "x-tma-lungs",
+        "m-kh-serr"
+      ]
+    },
+    {
+      "id": "bl13",
+      "code": "BL13",
+      "name": {
+        "en": "Feishu",
+        "zh": "肺俞"
+      },
+      "location": {
+        "en": "Bladder Meridian of Foot-Taiyang. WHO 2008 places it in the upper back region, at the same level as the inferior border of the spinous process of the third thoracic vertebra (T3), 1.5 B-cun lateral to the posterior median line; GB/T 12346-2021 gives the same location.",
+        "zh": "足太阳膀胱经。在背部，第 3 胸椎棘突下，后正中线旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; trapezius, then rhomboid major (from T2–T5) and serratus posterior superior on its way to ribs 2–5; the erector spinae with the transversospinal muscles deeper and nearer the midline; then the ribs, the intercostal muscles and, directly inside them, the parietal pleura and lung. Which erector spinae column lies exactly under the 1.5-cun line is not given in the sources used here.",
+        "zh": "皮肤和皮下组织；斜方肌，其深面是大菱形肌（起自第 2–5 胸椎）和走向第 2–5 肋的上后锯肌；竖脊肌，更深、更靠近中线处是横突棘肌；再向深面是肋骨、肋间肌，肋间肌内面紧贴壁层胸膜和肺。旁开 1.5 寸线下方具体是竖脊肌的哪一柱，本章所用资料没有给出。"
+      },
+      "target": {
+        "en": "The muscles under this paraspinal band are trapezius, rhomboid major, serratus posterior superior and the erector spinae. No source used here assigns a named trigger point to this acupoint.",
+        "zh": "这一椎旁区域深面的肌是斜方肌、大菱形肌、上后锯肌和竖脊肌。本章所用资料没有把某个具体触发点对应到这个穴位。"
+      },
+      "howToFind": {
+        "en": "With the person standing and the arms hanging, the line joining the medial ends of the two scapular spines crosses the midline at the T3 spinous process; take the level just below it. Measure 1.5 cun to the side: half of the 3 cun that the national standard assigns from the posterior median line to the medial border of the scapula.",
+        "zh": "直立、两臂下垂时，两侧肩胛冈内侧端的连线与后正中线相交于第 3 胸椎棘突；取其下缘水平。向外量 1.5 寸：国家标准规定后正中线到肩胛骨内侧缘为 3 寸，1.5 寸是它的一半。"
+      },
+      "safety": {
+        "en": "The parietal pleura and lung lie directly inside the ribs and intercostal muscles at this level. A pneumothorax is air in the pleural space, with chest pain, shortness of breath and asymmetrical chest expansion. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "在这一平面，壁层胸膜和肺就在肋骨和肋间肌的内面。气胸指胸膜腔内进入气体，表现为胸痛、气短和两侧胸廓扩张不对称。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-deep",
+        "x-tma-pleura",
+        "m-kh-serr"
+      ]
+    },
+    {
+      "id": "bl15",
+      "code": "BL15",
+      "name": {
+        "en": "Xinshu",
+        "zh": "心俞"
+      },
+      "location": {
+        "en": "Bladder Meridian of Foot-Taiyang. WHO 2008 places it in the upper back region, at the same level as the inferior border of the spinous process of the fifth thoracic vertebra (T5), 1.5 B-cun lateral to the posterior median line; GB/T 12346-2021 gives the same location.",
+        "zh": "足太阳膀胱经。在背部，第 5 胸椎棘突下，后正中线旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; trapezius, then the lower part of rhomboid major (from T2–T5); the erector spinae with the transversospinal muscles deeper and nearer the midline; then the ribs, the intercostal muscles and, directly inside them, the parietal pleura and lung. Which erector spinae column lies exactly under the 1.5-cun line is not given in the sources used here.",
+        "zh": "皮肤和皮下组织；斜方肌，其深面是大菱形肌下部（起自第 2–5 胸椎）；竖脊肌，更深、更靠近中线处是横突棘肌；再向深面是肋骨、肋间肌，肋间肌内面紧贴壁层胸膜和肺。旁开 1.5 寸线下方具体是竖脊肌的哪一柱，本章所用资料没有给出。"
+      },
+      "target": {
+        "en": "The muscles under this paraspinal band are trapezius, rhomboid major and the erector spinae. No source used here assigns a named trigger point to this acupoint.",
+        "zh": "这一椎旁区域深面的肌是斜方肌、大菱形肌和竖脊肌。本章所用资料没有把某个具体触发点对应到这个穴位。"
+      },
+      "howToFind": {
+        "en": "Count down two spinous processes from T3 (the line of the scapular spines), or up two from T7 (the line of the inferior angles of the scapulae). Measure 1.5 cun to the side: half of the 3 cun that the national standard assigns from the posterior median line to the medial border of the scapula.",
+        "zh": "从第 3 胸椎（肩胛冈连线）向下数两个棘突，或从第 7 胸椎（肩胛骨下角连线）向上数两个。向外量 1.5 寸：国家标准规定后正中线到肩胛骨内侧缘为 3 寸，1.5 寸是它的一半。"
+      },
+      "safety": {
+        "en": "The parietal pleura and lung lie directly inside the ribs and intercostal muscles at this level. A pneumothorax is air in the pleural space, with chest pain, shortness of breath and asymmetrical chest expansion. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "在这一平面，壁层胸膜和肺就在肋骨和肋间肌的内面。气胸指胸膜腔内进入气体，表现为胸痛、气短和两侧胸廓扩张不对称。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-deep",
+        "x-tma-pleura"
+      ]
+    },
+    {
+      "id": "bl17",
+      "code": "BL17",
+      "name": {
+        "en": "Geshu",
+        "zh": "膈俞"
+      },
+      "location": {
+        "en": "Bladder Meridian of Foot-Taiyang. WHO 2008 places it in the upper back region, at the same level as the inferior border of the spinous process of the seventh thoracic vertebra (T7), 1.5 B-cun lateral to the posterior median line; GB/T 12346-2021 gives the same location.",
+        "zh": "足太阳膀胱经。在背部，第 7 胸椎棘突下，后正中线旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the lower fibres of trapezius, which arise from the T4–T12 spinous processes; the erector spinae with the transversospinal muscles deeper and nearer the midline; then the ribs, the intercostal muscles and, directly inside them, the parietal pleura and lung. Which erector spinae column lies exactly under the 1.5-cun line is not given in the sources used here.",
+        "zh": "皮肤和皮下组织；斜方肌下部肌束（起自第 4–12 胸椎棘突）；竖脊肌，更深、更靠近中线处是横突棘肌；再向深面是肋骨、肋间肌，肋间肌内面紧贴壁层胸膜和肺。旁开 1.5 寸线下方具体是竖脊肌的哪一柱，本章所用资料没有给出。"
+      },
+      "target": {
+        "en": "The muscles under this paraspinal band are the lower trapezius and the erector spinae. No source used here assigns a named trigger point to this acupoint.",
+        "zh": "这一椎旁区域深面的肌是斜方肌下部和竖脊肌。本章所用资料没有把某个具体触发点对应到这个穴位。"
+      },
+      "howToFind": {
+        "en": "With the person standing and the arms hanging, the line joining the inferior angles of the two scapulae crosses the midline at the T7 spinous process; take the level just below it. GV9 lies on the midline at the same level. Measure 1.5 cun to the side: half of the 3 cun that the national standard assigns from the posterior median line to the medial border of the scapula.",
+        "zh": "直立、两臂下垂时，两侧肩胛骨下角的连线与后正中线相交于第 7 胸椎棘突；取其下缘水平。至阳在同一水平的后正中线上。向外量 1.5 寸：国家标准规定后正中线到肩胛骨内侧缘为 3 寸，1.5 寸是它的一半。"
+      },
+      "safety": {
+        "en": "The parietal pleura and lung lie directly inside the ribs and intercostal muscles at this level. A pneumothorax is air in the pleural space, with chest pain, shortness of breath and asymmetrical chest expansion. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "在这一平面，壁层胸膜和肺就在肋骨和肋间肌的内面。气胸指胸膜腔内进入气体，表现为胸痛、气短和两侧胸廓扩张不对称。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-deep",
+        "x-tma-pleura"
+      ]
+    },
+    {
+      "id": "bl18",
+      "code": "BL18",
+      "name": {
+        "en": "Ganshu",
+        "zh": "肝俞"
+      },
+      "location": {
+        "en": "Bladder Meridian of Foot-Taiyang. WHO 2008 places it in the upper back region, at the same level as the inferior border of the spinous process of the ninth thoracic vertebra (T9), 1.5 B-cun lateral to the posterior median line; GB/T 12346-2021 gives the same location.",
+        "zh": "足太阳膀胱经。在背部，第 9 胸椎棘突下，后正中线旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the lower fibres of trapezius, which arise as far down as the T12 spinous process; the erector spinae with the transversospinal muscles deeper and nearer the midline; then the ribs, the intercostal muscles and, directly inside them, the parietal pleura and lung. Which erector spinae column lies exactly under the 1.5-cun line is not given in the sources used here.",
+        "zh": "皮肤和皮下组织；斜方肌下部肌束（起点向下可到第 12 胸椎棘突）；竖脊肌，更深、更靠近中线处是横突棘肌；再向深面是肋骨、肋间肌，肋间肌内面紧贴壁层胸膜和肺。旁开 1.5 寸线下方具体是竖脊肌的哪一柱，本章所用资料没有给出。"
+      },
+      "target": {
+        "en": "The muscles under this paraspinal band are the lower trapezius and the erector spinae. No source used here assigns a named trigger point to this acupoint.",
+        "zh": "这一椎旁区域深面的肌是斜方肌下部和竖脊肌。本章所用资料没有把某个具体触发点对应到这个穴位。"
+      },
+      "howToFind": {
+        "en": "Count down two spinous processes from T7 (the line of the inferior angles of the scapulae). Measure 1.5 cun to the side: half of the 3 cun that the national standard assigns from the posterior median line to the medial border of the scapula.",
+        "zh": "从第 7 胸椎（肩胛骨下角连线）向下数两个棘突。向外量 1.5 寸：国家标准规定后正中线到肩胛骨内侧缘为 3 寸，1.5 寸是它的一半。"
+      },
+      "safety": {
+        "en": "The parietal pleura and lung lie directly inside the ribs and intercostal muscles at this level. A pneumothorax is air in the pleural space, with chest pain, shortness of breath and asymmetrical chest expansion. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "在这一平面，壁层胸膜和肺就在肋骨和肋间肌的内面。气胸指胸膜腔内进入气体，表现为胸痛、气短和两侧胸廓扩张不对称。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-deep",
+        "x-tma-pleura"
+      ]
+    },
+    {
+      "id": "bl20",
+      "code": "BL20",
+      "name": {
+        "en": "Pishu",
+        "zh": "脾俞"
+      },
+      "location": {
+        "en": "Bladder Meridian of Foot-Taiyang. WHO 2008 places it in the upper back region, at the same level as the inferior border of the spinous process of the 11th thoracic vertebra (T11), 1.5 B-cun lateral to the posterior median line; GB/T 12346-2021 gives the same location.",
+        "zh": "足太阳膀胱经。在背部，第 11 胸椎棘突下，后正中线旁开 1.5 寸。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the lowest fibres of trapezius, latissimus dorsi, and deep to it serratus posterior inferior (from T11–L2 to ribs 9–12); the erector spinae with the transversospinal muscles deeper and nearer the midline; then the ribs, the intercostal muscles and, directly inside them, the parietal pleura and lung. Which erector spinae column lies exactly under the 1.5-cun line is not given in the sources used here.",
+        "zh": "皮肤和皮下组织；斜方肌最下部肌束、背阔肌，以及背阔肌深面的下后锯肌（从第 11 胸椎至第 2 腰椎连到第 9–12 肋）；竖脊肌，更深、更靠近中线处是横突棘肌；再向深面是肋骨、肋间肌，肋间肌内面紧贴壁层胸膜和肺。旁开 1.5 寸线下方具体是竖脊肌的哪一柱，本章所用资料没有给出。"
+      },
+      "target": {
+        "en": "The muscles under this paraspinal band are latissimus dorsi, serratus posterior inferior and the erector spinae. No source used here assigns a named trigger point to this acupoint.",
+        "zh": "这一椎旁区域深面的肌是背阔肌、下后锯肌和竖脊肌。本章所用资料没有把某个具体触发点对应到这个穴位。"
+      },
+      "howToFind": {
+        "en": "Find T12 first (the lowest vertebra that carries a rib), then step up one spinous process to T11; or count down four from T7. Measure 1.5 cun to the side: half of the 3 cun that the national standard assigns from the posterior median line to the medial border of the scapula.",
+        "zh": "先找第 12 胸椎（最下一个连着肋骨的椎骨），向上数一个棘突即第 11 胸椎；或从第 7 胸椎向下数四个。向外量 1.5 寸：国家标准规定后正中线到肩胛骨内侧缘为 3 寸，1.5 寸是它的一半。"
+      },
+      "safety": {
+        "en": "The parietal pleura and lung lie directly inside the ribs and intercostal muscles at this level. A pneumothorax is air in the pleural space, with chest pain, shortness of breath and asymmetrical chest expansion. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "在这一平面，壁层胸膜和肺就在肋骨和肋间肌的内面。气胸指胸膜腔内进入气体，表现为胸痛、气短和两侧胸廓扩张不对称。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-deep",
+        "x-tma-pleura",
+        "m-kh-serr"
+      ]
+    },
+    {
+      "id": "bl43",
+      "code": "BL43",
+      "name": {
+        "en": "Gaohuang",
+        "zh": "膏肓"
+      },
+      "location": {
+        "en": "Bladder Meridian of Foot-Taiyang. WHO 2008 places it in the upper back region, at the same level as the inferior border of the spinous process of the fourth thoracic vertebra (T4), 3 B-cun lateral to the posterior median line; GB/T 12346-2021 gives the same location. Note in both standards: BL43 and BL14 lie at the same level, below the T4 spinous process.",
+        "zh": "足太阳膀胱经。在背部，第 4 胸椎棘突下，后正中线旁开 3 寸。注：本穴与内侧的厥阴俞（BL14）均位于第 4 胸椎棘突下水平。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; trapezius; rhomboid major near its insertion on the medial border of the scapula; the lateral part of the erector spinae (iliocostalis runs along the line of the rib angles); then the ribs and intercostal muscles and, directly inside them, the parietal pleura and lung.",
+        "zh": "皮肤和皮下组织；斜方肌；大菱形肌靠近肩胛骨内侧缘止点处；竖脊肌的外侧部（髂肋肌沿肋角连线走行）；再向深面是肋骨和肋间肌，肋间肌内面紧贴壁层胸膜和肺。"
+      },
+      "target": {
+        "en": "The muscles here are trapezius, rhomboid major and iliocostalis thoracis. Overuse of serratus posterior superior is described as scapulocostal syndrome, with pain along the medial border of the scapula; no source used here assigns a named trigger point to BL43.",
+        "zh": "此处的肌是斜方肌、大菱形肌和胸髂肋肌。上后锯肌过度使用被称为肩胛肋骨综合征，表现为沿肩胛骨内侧缘的疼痛；本章所用资料没有把某个具体触发点对应到膏肓。"
+      },
+      "howToFind": {
+        "en": "Find T4 by stepping down one spinous process from T3 (the line of the scapular spines). The 3-cun line is the medial border of the scapula with the arms hanging, so the point lies beside that border at the T4 level; drawing the shoulders forward moves the scapula away and opens the area.",
+        "zh": "从第 3 胸椎（肩胛冈连线）向下数一个棘突即第 4 胸椎。两臂下垂时，旁开 3 寸线就是肩胛骨内侧缘，所以本穴在第 4 胸椎水平、肩胛骨内侧缘旁；两肩前伸可使肩胛骨外移，把这一区域露出来。"
+      },
+      "safety": {
+        "en": "The parietal pleura and lung lie directly inside the ribs and intercostal muscles at this level, and less muscle covers the ribs here than beside the spinous processes. A pneumothorax is air in the pleural space, with chest pain, shortness of breath and asymmetrical chest expansion. This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "在这一平面，壁层胸膜和肺就在肋骨和肋间肌的内面，而且这里覆盖在肋骨外面的肌比棘突旁薄。气胸指胸膜腔内进入气体，表现为胸痛、气短和两侧胸廓扩张不对称。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-ilio",
+        "m-kh-serr",
+        "x-tma-pleura"
+      ]
+    },
+    {
+      "id": "gv9",
+      "code": "GV9",
+      "name": {
+        "en": "Zhiyang",
+        "zh": "至阳"
+      },
+      "location": {
+        "en": "Governor Vessel. Translation of GB/T 12346-2021: in the upper back, in the depression below the spinous process of the seventh thoracic vertebra, on the posterior median line. Note: in the sitting position, the point is best located with the elbows clasped and the shoulders spread.",
+        "zh": "督脉。在背部，第 7 胸椎棘突下凹陷中，后正中线上。注：坐位时，宜抱肘展肩取该穴。"
+      },
+      "layers": {
+        "en": "Skin and subcutaneous tissue; the supraspinous ligament; the interspinous ligament between the T7 and T8 spinous processes; then the ligamentum flavum and the vertebral canal. The thoracic canal is narrow, and the spinal cord fills much of it at this level.",
+        "zh": "皮肤和皮下组织；棘上韧带；第 7、8 胸椎棘突之间的棘间韧带；再向深面是黄韧带和椎管。胸段椎管较窄，这一平面的脊髓占去椎管的大部分。"
+      },
+      "target": {
+        "en": "No muscle belly lies under this midline point; the nearest muscles are the transversospinal muscles in the groove on each side of the spinous processes. No trigger-point target is given for it in the sources used here.",
+        "zh": "这个正中线穴位下方没有肌腹；最近的肌是棘突两侧沟内的横突棘肌。本章所用资料没有给出它对应的触发点。"
+      },
+      "howToFind": {
+        "en": "With the person standing and the arms hanging, the line joining the inferior angles of the two scapulae crosses the midline at the T7 spinous process. Thoracic spinous processes slope downward and overlap, so the depression below T7 is felt best with the trunk bent slightly forward.",
+        "zh": "直立、两臂下垂时，两侧肩胛骨下角的连线与后正中线相交于第 7 胸椎棘突。胸椎棘突向下倾斜、互相重叠，躯干略前屈时更容易摸到第 7 胸椎棘突下的凹陷。"
+      },
+      "safety": {
+        "en": "The vertebral canal and spinal cord lie deep to the ligaments on the midline, and the spinal cord continues down to the upper lumbar vertebrae (L2 in the source used here). This is a learning reference only and does not indicate needle depth, direction or path.",
+        "zh": "正中线上，韧带的深面就是椎管和脊髓；脊髓向下一直延续到上腰椎（所用资料写第 2 腰椎）。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "modelPointId": null,
+      "sources": [
+        "x-gbt",
+        "b-tma-tspine",
+        "b-sp-tv",
+        "n-tma-cord",
+        "m-kh-deep"
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "fig-01",
+      "file": "figures/01-胸椎与肋骨后面观及体表标志.svg",
+      "alt": {
+        "en": "Thoracic spine and ribs from behind, with the surface guides to T3 and T7",
+        "zh": "胸椎与肋骨后面观，以及第 3、第 7 胸椎的体表标志"
+      },
+      "caption": {
+        "en": "Thoracic spine and ribs from behind, with the surface guides to T3 and T7",
+        "zh": "胸椎与肋骨后面观，以及第 3、第 7 胸椎的体表标志"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "C7 spinous process",
+            "zh": "第 7 颈椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T1 spinous process",
+            "zh": "第 1 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T3 spinous process",
+            "zh": "第 3 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T7 spinous process",
+            "zh": "第 7 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T12 spinous process",
+            "zh": "第 12 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Twelfth rib",
+            "zh": "第 12 肋"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse process of T5",
+            "zh": "第 5 胸椎横突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Angle of the rib",
+            "zh": "肋角"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "First rib",
+            "zh": "第 1 肋"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spine of the scapula (medial end)",
+            "zh": "肩胛冈（内侧端）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Medial border of the scapula",
+            "zh": "肩胛骨内侧缘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Inferior angle of the scapula",
+            "zh": "肩胛骨下角"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Costotransverse joint",
+            "zh": "肋横突关节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Floating ribs (11 and 12)",
+            "zh": "浮肋（第 11、12 肋）"
+          }
+        }
+      ],
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-kh-ribs",
+        "x-gbt"
+      ]
+    },
+    {
+      "id": "fig-02",
+      "file": "figures/02-典型胸椎.svg",
+      "alt": {
+        "en": "A typical thoracic vertebra (T6): superior and right lateral views",
+        "zh": "典型胸椎（第 6 胸椎）：上面观与右侧面观"
+      },
+      "caption": {
+        "en": "A typical thoracic vertebra (T6): superior and right lateral views",
+        "zh": "典型胸椎（第 6 胸椎）：上面观与右侧面观"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Vertebral body (heart-shaped)",
+            "zh": "椎体（心形）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior costal facet",
+            "zh": "上肋凹"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Pedicle",
+            "zh": "椎弓根"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse process",
+            "zh": "横突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse costal facet",
+            "zh": "横突肋凹"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinous process",
+            "zh": "棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Vertebral foramen (round, narrow)",
+            "zh": "椎孔（圆而窄）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior articular facet",
+            "zh": "上关节面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lamina",
+            "zh": "椎弓板"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior costal facet (rib 6)",
+            "zh": "上肋凹（接第 6 肋）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Inferior costal facet (rib 7)",
+            "zh": "下肋凹（接第 7 肋）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Vertebral body",
+            "zh": "椎体"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior articular process",
+            "zh": "上关节突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinous process (slopes downward)",
+            "zh": "棘突（向下倾斜）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Inferior articular process",
+            "zh": "下关节突"
+          }
+        }
+      ],
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-rp-typical"
+      ]
+    },
+    {
+      "id": "fig-03",
+      "file": "figures/03-胸椎侧面观后凸与各节段肋凹.svg",
+      "alt": {
+        "en": "Thoracic column from the right: the kyphosis and the costal facets level by level",
+        "zh": "胸椎右侧面观：后凸与各节段的肋凹"
+      },
+      "caption": {
+        "en": "Thoracic column from the right: the kyphosis and the costal facets level by level",
+        "zh": "胸椎右侧面观：后凸与各节段的肋凹"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T1: a whole facet for rib 1 above, a demifacet for rib 2 below",
+            "zh": "第 1 胸椎：上方是接第 1 肋的完整关节面，下方是接第 2 肋的半关节面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Upper endplate of T4",
+            "zh": "第 4 胸椎上终板"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T2–T9: a demifacet above and a demifacet below",
+            "zh": "第 2–9 胸椎：上、下各一个半关节面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "A rib head sits across two vertebrae and the disc",
+            "zh": "一个肋头跨在两块椎骨和椎间盘上"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T10: one whole facet for rib 10",
+            "zh": "第 10 胸椎：一个接第 10 肋的完整关节面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T11 and T12: one whole facet on the pedicle",
+            "zh": "第 11、12 胸椎：椎弓根上一个完整关节面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lower endplate of T12",
+            "zh": "第 12 胸椎下终板"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse costal facet (T1–T10)",
+            "zh": "横突肋凹（第 1–10 胸椎）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinous processes slope downward",
+            "zh": "棘突向下倾斜"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "No transverse costal facet on T11 and T12",
+            "zh": "第 11、12 胸椎没有横突肋凹"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "C7",
+            "zh": "第 7 颈椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "L1",
+            "zh": "第 1 腰椎"
+          }
+        }
+      ],
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-kh-cv",
+        "c-pp-hyper"
+      ]
+    },
+    {
+      "id": "fig-04",
+      "file": "figures/04-肋头关节与肋横突关节的韧带.svg",
+      "alt": {
+        "en": "Costovertebral and costotransverse joints with their ligaments",
+        "zh": "肋头关节、肋横突关节及其韧带"
+      },
+      "caption": {
+        "en": "Costovertebral and costotransverse joints with their ligaments",
+        "zh": "肋头关节、肋横突关节及其韧带"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Vertebral body of T7",
+            "zh": "第 7 胸椎椎体"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Costovertebral joint (head of the rib)",
+            "zh": "肋头关节（肋椎关节）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Costotransverse joint",
+            "zh": "肋横突关节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse process",
+            "zh": "横突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Radiate ligament (three bands)",
+            "zh": "肋头辐状韧带（三束）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Neck of the rib",
+            "zh": "肋颈"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Tubercle of the rib",
+            "zh": "肋结节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Costotransverse ligament",
+            "zh": "肋横突韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral costotransverse ligament",
+            "zh": "肋横突外侧韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Radiate ligament",
+            "zh": "肋头辐状韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Intra-articular ligament (crest of the head to the disc)",
+            "zh": "肋头关节内韧带（肋头嵴到椎间盘）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Disc",
+            "zh": "椎间盘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Neck of rib 7",
+            "zh": "第 7 肋肋颈"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior costotransverse ligament",
+            "zh": "肋横突上韧带"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Neck of rib 7 (behind the process)",
+            "zh": "第 7 肋肋颈（在横突后方被遮住的部分）"
+          }
+        }
+      ],
+      "sources": [
+        "b-kh-cv",
+        "b-tma-tspine"
+      ]
+    },
+    {
+      "id": "fig-05",
+      "file": "figures/05-胸髂肋肌与胸半棘肌起止点.svg",
+      "alt": {
+        "en": "Iliocostalis thoracis and semispinalis thoracis: origin and insertion",
+        "zh": "胸髂肋肌与胸半棘肌：起点和止点"
+      },
+      "caption": {
+        "en": "Iliocostalis thoracis and semispinalis thoracis: origin and insertion",
+        "zh": "胸髂肋肌与胸半棘肌：起点和止点"
+      },
+      "labels": [
+        {
+          "kind": "origin",
+          "muscleId": "iliocostalis-thoracis",
+          "text": {
+            "en": "Origin: angles of ribs 7–12",
+            "zh": "起点：第 7–12 肋的肋角"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "iliocostalis-thoracis",
+          "text": {
+            "en": "Insertion: angles of ribs 1–6; transverse process of C7",
+            "zh": "止点：第 1–6 肋的肋角；第 7 颈椎横突"
+          }
+        },
+        {
+          "kind": "origin",
+          "muscleId": "semispinalis-thoracis",
+          "text": {
+            "en": "Origin: transverse processes of T6–T10",
+            "zh": "起点：第 6–10 胸椎横突"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "semispinalis-thoracis",
+          "text": {
+            "en": "Insertion: spinous processes of C6–T4",
+            "zh": "止点：第 6 颈椎至第 4 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinous processes of C6–T4",
+            "zh": "第 6 颈椎至第 4 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Semispinalis thoracis",
+            "zh": "胸半棘肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse processes of T6–T10",
+            "zh": "第 6–10 胸椎横突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse process of C7",
+            "zh": "第 7 颈椎横突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Angles of ribs 1–6",
+            "zh": "第 1–6 肋肋角"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Iliocostalis thoracis",
+            "zh": "胸髂肋肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Angles of ribs 7–12",
+            "zh": "第 7–12 肋肋角"
+          }
+        }
+      ],
+      "sources": [
+        "m-kh-ilio",
+        "m-el-ilio",
+        "m-kh-semi",
+        "m-el-semi"
+      ]
+    },
+    {
+      "id": "fig-06",
+      "file": "figures/06-肋提肌上后锯肌与肋下肌起止点.svg",
+      "alt": {
+        "en": "Levatores costarum, serratus posterior superior and subcostales: origin and insertion",
+        "zh": "肋提肌、上后锯肌与肋下肌：起点和止点"
+      },
+      "caption": {
+        "en": "Levatores costarum, serratus posterior superior and subcostales: origin and insertion",
+        "zh": "肋提肌、上后锯肌与肋下肌：起点和止点"
+      },
+      "labels": [
+        {
+          "kind": "origin",
+          "muscleId": "levatores-costarum",
+          "text": {
+            "en": "Origin: tips of the transverse processes of C7–T11",
+            "zh": "起点：第 7 颈椎至第 11 胸椎横突尖"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "levatores-costarum",
+          "text": {
+            "en": "Insertion: rib below, between its tubercle and angle",
+            "zh": "止点：下一肋的肋结节与肋角之间"
+          }
+        },
+        {
+          "kind": "origin",
+          "muscleId": "serratus-posterior-superior",
+          "text": {
+            "en": "Origin: nuchal ligament; spinous processes of C7–T3",
+            "zh": "起点：项韧带；第 7 颈椎至第 3 胸椎棘突"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "serratus-posterior-superior",
+          "text": {
+            "en": "Insertion: ribs 2–5, just lateral to their angles",
+            "zh": "止点：第 2–5 肋，肋角稍外侧"
+          }
+        },
+        {
+          "kind": "origin",
+          "muscleId": "subcostales",
+          "text": {
+            "en": "Origin: inner surface of a rib near its angle",
+            "zh": "起点：肋骨内面，肋角附近"
+          }
+        },
+        {
+          "kind": "insertion",
+          "muscleId": "subcostales",
+          "text": {
+            "en": "Insertion: inner surface of the second or third rib below",
+            "zh": "止点：下方第 2 或第 3 根肋的内面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinous processes of C7–T3",
+            "zh": "第 7 颈椎至第 3 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Serratus posterior superior",
+            "zh": "上后锯肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Ribs 2–5, lateral to the angles",
+            "zh": "第 2–5 肋、肋角外侧"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse process tips",
+            "zh": "横突尖"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Levatores costarum",
+            "zh": "肋提肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Rib below each process",
+            "zh": "横突下方的一根肋"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Subcostales",
+            "zh": "肋下肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Vertebral bodies",
+            "zh": "椎体"
+          }
+        }
+      ],
+      "sources": [
+        "m-kh-lev",
+        "m-el-lev",
+        "m-kh-serr",
+        "m-el-sps",
+        "m-kh-sub"
+      ]
+    },
+    {
+      "id": "fig-07",
+      "file": "figures/07-胸神经的根、前后支及分支.svg",
+      "alt": {
+        "en": "One thoracic spinal nerve at T7: roots, rami and their branches",
+        "zh": "第 7 胸椎平面的一条胸神经：根、前后支及其分支"
+      },
+      "caption": {
+        "en": "One thoracic spinal nerve at T7: roots, rami and their branches",
+        "zh": "第 7 胸椎平面的一条胸神经：根、前后支及其分支"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Vertebral body of T7",
+            "zh": "第 7 胸椎椎体"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Head of rib 7",
+            "zh": "第 7 肋肋头"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinal cord",
+            "zh": "脊髓"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transverse process",
+            "zh": "横突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Erector spinae",
+            "zh": "竖脊肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Transversospinal muscles",
+            "zh": "横突棘肌"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sympathetic ganglion",
+            "zh": "交感干神经节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Rami communicantes",
+            "zh": "交通支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior root",
+            "zh": "前根"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior ramus (intercostal nerve)",
+            "zh": "前支（肋间神经）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior root and spinal ganglion",
+            "zh": "后根与脊神经节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior ramus",
+            "zh": "后支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral branch",
+            "zh": "外侧支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Medial branch",
+            "zh": "内侧支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Cutaneous branch",
+            "zh": "皮支"
+          }
+        }
+      ],
+      "sources": [
+        "n-el-prami",
+        "n-wk-prami",
+        "m-kh-deep"
+      ]
+    },
+    {
+      "id": "fig-08",
+      "file": "figures/08-胸交感干与内脏神经.svg",
+      "alt": {
+        "en": "Thoracic sympathetic trunk and the three splanchnic nerves",
+        "zh": "胸交感干与三条内脏神经"
+      },
+      "caption": {
+        "en": "Thoracic sympathetic trunk and the three splanchnic nerves",
+        "zh": "胸交感干与三条内脏神经"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "First thoracic ganglion",
+            "zh": "第 1 胸神经节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Sympathetic trunk",
+            "zh": "交感干"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Thoracic ganglion",
+            "zh": "胸神经节"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Diaphragm (level schematic)",
+            "zh": "膈（高度为示意）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Greater splanchnic nerve (T5–T9)",
+            "zh": "内脏大神经（T5–T9）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lesser splanchnic nerve (T10–T11)",
+            "zh": "内脏小神经（T10–T11）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Least splanchnic nerve (T12)",
+            "zh": "内脏最下神经（T12）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Head of a rib",
+            "zh": "肋头"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral horn (T1–L2)",
+            "zh": "侧角（T1–L2）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Spinal cord",
+            "zh": "脊髓"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior ramus",
+            "zh": "后支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior ramus",
+            "zh": "前支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Splanchnic nerve",
+            "zh": "内脏神经"
+          }
+        }
+      ],
+      "sources": [
+        "n-el-symp",
+        "n-el-auton",
+        "n-rp-lathorn",
+        "n-wk-splanch"
+      ]
+    },
+    {
+      "id": "fig-09",
+      "file": "figures/09-胸神经后支的皮支.svg",
+      "alt": {
+        "en": "Skin branches of the thoracic posterior rami",
+        "zh": "胸神经后支的皮支"
+      },
+      "caption": {
+        "en": "Skin branches of the thoracic posterior rami",
+        "zh": "胸神经后支的皮支"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Medial branches of T1–T6",
+            "zh": "第 1–6 胸神经后支的内侧支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "reach the skin beside the spinous processes",
+            "zh": "在棘突旁到达皮肤"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral branches of T7–T12",
+            "zh": "第 7–12 胸神经后支的外侧支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "reach the skin near the line of the rib angles",
+            "zh": "在肋角连线附近到达皮肤"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral branch of T12",
+            "zh": "第 12 胸神经后支的外侧支"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "crosses the iliac crest to the buttock",
+            "zh": "越过髂嵴到臀部皮肤"
+          }
+        }
+      ],
+      "sources": [
+        "n-el-prami",
+        "n-wk-prami"
+      ]
+    },
+    {
+      "id": "fig-10",
+      "file": "figures/10-胸椎运动与肋骨转动.svg",
+      "alt": {
+        "en": "Thoracic movement: joint direction, share by segment, and the ribs",
+        "zh": "胸椎的运动：关节面方向、各节段的份额与肋骨"
+      },
+      "caption": {
+        "en": "Thoracic movement: joint direction, share by segment, and the ribs",
+        "zh": "胸椎的运动：关节面方向、各节段的份额与肋骨"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Superior articular facets",
+            "zh": "上关节面"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Turning centre in the body",
+            "zh": "旋转中心在椎体内"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Flexion and extension: about 4° to about 12°",
+            "zh": "屈伸：约 4° 到约 12°"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Rotation: about 9° to about 2°",
+            "zh": "旋转：约 9° 到约 2°"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lateral flexion: about 6–7° throughout",
+            "zh": "侧屈：各节段约 6–7°"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Axis through the neck of the rib",
+            "zh": "通过肋颈的轴"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Front end moves down",
+            "zh": "前端下降"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Front end moves up",
+            "zh": "前端上升"
+          }
+        }
+      ],
+      "sources": [
+        "v-pp-func",
+        "v-mk-thoracic",
+        "b-kh-zyg"
+      ]
+    },
+    {
+      "id": "fig-11",
+      "file": "figures/11-后凸与椎体骨折.svg",
+      "alt": {
+        "en": "Kyphosis and vertebral fractures: where they occur and what the vertebra looks like",
+        "zh": "后凸与椎体骨折：好发部位与椎体形态"
+      },
+      "caption": {
+        "en": "Kyphosis and vertebral fractures: where they occur and what the vertebra looks like",
+        "zh": "后凸与椎体骨折：好发部位与椎体形态"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Mid-thoracic region",
+            "zh": "胸椎中段"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "osteoporotic wedge fractures",
+            "zh": "骨质疏松性楔形骨折多见"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T11–L2",
+            "zh": "第 11 胸椎至第 2 腰椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "60–70% of traumatic fractures",
+            "zh": "外伤性骨折的 60–70%"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "T12–L2",
+            "zh": "第 12 胸椎至第 2 腰椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "osteoporotic fractures most often",
+            "zh": "骨质疏松性骨折最常见"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Anterior wedging of 5° or more",
+            "zh": "椎体前缘楔形变 5° 或以上"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "in three or more neighbouring bodies",
+            "zh": "相邻三个或更多椎体"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Normal body",
+            "zh": "正常椎体"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Wedge: over half",
+            "zh": "楔形：一半以上"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Biconcave: about 17%",
+            "zh": "双凹形：约 17%"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Crush: about 13%",
+            "zh": "压缩形：约 13%"
+          }
+        }
+      ],
+      "sources": [
+        "c-pp-scheuer",
+        "c-pp-ovf",
+        "c-pp-tsfx",
+        "c-pp-hyper"
+      ]
+    },
+    {
+      "id": "fig-12",
+      "file": "figures/12-脊柱侧凸Cobb角与前屈试验.svg",
+      "alt": {
+        "en": "Scoliosis: the Cobb angle and Adam's forward bend test",
+        "zh": "脊柱侧凸：Cobb 角与 Adam 前屈试验"
+      },
+      "caption": {
+        "en": "Scoliosis: the Cobb angle and Adam's forward bend test",
+        "zh": "脊柱侧凸：Cobb 角与 Adam 前屈试验"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Upper end vertebra",
+            "zh": "上端椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lower end vertebra",
+            "zh": "下端椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Cobb angle",
+            "zh": "Cobb 角"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "above 10°: scoliosis",
+            "zh": "大于 10°：脊柱侧凸"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Apex of the curve",
+            "zh": "侧凸的顶椎"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Convex to the right:",
+            "zh": "凸向右侧："
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "dextroscoliosis",
+            "zh": "右侧凸"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Rib hump on the convex side",
+            "zh": "凸侧的肋骨隆起（剃刀背）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Lower side: concave side",
+            "zh": "较低的一侧：凹侧"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Horizontal reference",
+            "zh": "水平参考线"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Head, hanging forward",
+            "zh": "头（自然下垂）"
+          }
+        }
+      ],
+      "sources": [
+        "c-pp-adams",
+        "c-rp-scoliosis"
+      ]
+    },
+    {
+      "id": "fig-13",
+      "file": "figures/13-背部穴位与骨性标志.svg",
+      "alt": {
+        "en": "Eight acupoints of the thoracic back on the bones",
+        "zh": "背部八个穴位与骨性标志"
+      },
+      "caption": {
+        "en": "Eight acupoints of the thoracic back on the bones",
+        "zh": "背部八个穴位与骨性标志"
+      },
+      "labels": [
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL11 Dazhu (below T1)",
+            "zh": "大杼（第 1 胸椎棘突下）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL13 Feishu (below T3)",
+            "zh": "肺俞（第 3 胸椎棘突下）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL43 Gaohuang (below T4, 3 cun)",
+            "zh": "膏肓（第 4 胸椎棘突下，旁开 3 寸）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL15 Xinshu (below T5)",
+            "zh": "心俞（第 5 胸椎棘突下）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL17 Geshu (below T7)",
+            "zh": "膈俞（第 7 胸椎棘突下）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL18 Ganshu (below T9)",
+            "zh": "肝俞（第 9 胸椎棘突下）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "BL20 Pishu (below T11)",
+            "zh": "脾俞（第 11 胸椎棘突下）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "GV9 Zhiyang (below T7, on the midline)",
+            "zh": "至阳（第 7 胸椎棘突下，后正中线上）"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Line of the scapular spines: T3",
+            "zh": "两侧肩胛冈内侧端连线：第 3 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Line of the inferior angles: T7",
+            "zh": "两侧肩胛骨下角连线：第 7 胸椎棘突"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "1.5 cun line",
+            "zh": "旁开 1.5 寸线"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "3 cun line: medial border of the scapula",
+            "zh": "旁开 3 寸线：肩胛骨内侧缘"
+          }
+        },
+        {
+          "kind": "structure",
+          "text": {
+            "en": "Posterior median line",
+            "zh": "后正中线"
+          }
+        }
+      ],
+      "sources": [
+        "x-gbt",
+        "x-who"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "q-typical",
+      "question": {
+        "en": "Describe a typical thoracic vertebra and say which feature explains why the thoracic spine rotates more easily than it flexes.",
+        "zh": "描述典型胸椎，并说明哪个特征解释了胸椎旋转比屈伸容易。"
+      },
+      "answer": {
+        "en": "A typical thoracic vertebra (T2–T8) has a heart-shaped body with a superior and an inferior costal facet on each side, a thick transverse process with a transverse costal facet, broad overlapping laminae, a long spinous process that slopes downward and a round, narrow vertebral foramen. Its articular facets are nearly flat and stand close to vertical: the superior facets face backward and the inferior facets forward. These joint planes block sliding in flexion and extension but allow one vertebra to turn on the next.",
+        "zh": "典型胸椎（第 2–8 胸椎）的椎体呈心形，每侧有一个上肋凹和一个下肋凹；横突粗壮，上有横突肋凹；椎弓板宽而互相叠盖；棘突长而向下倾斜；椎孔圆而窄。它的关节突关节面近乎平坦，接近垂直：上关节面朝后，下关节面朝前。这样的关节平面挡住了屈伸时的滑动，却允许一块椎骨在下一块上转动。"
+      },
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-rp-typical",
+        "b-kh-zyg"
+      ]
+    },
+    {
+      "id": "q-atypical",
+      "question": {
+        "en": "How do T1, T10, T11 and T12 differ from the typical pattern?",
+        "zh": "第 1、10、11、12 胸椎与典型胸椎有什么不同？"
+      },
+      "answer": {
+        "en": "T1 has a whole facet for the first rib and a demifacet below for the second, and its spinous process is thick and almost horizontal. T10 has one whole facet on each side for the tenth rib. T11 and T12 each have one whole facet on the pedicle and no facet on the transverse process, because ribs 11 and 12 have no tubercle. T12 is also lumbar below: its inferior articular processes are convex and face laterally.",
+        "zh": "第 1 胸椎有一个接第 1 肋的完整关节面，下方有一个接第 2 肋的半关节面，棘突粗而接近水平。第 10 胸椎每侧有一个接第 10 肋的完整关节面。第 11、12 胸椎各在椎弓根上有一个完整关节面，横突上没有关节面，因为第 11、12 肋没有肋结节。第 12 胸椎的下半部分像腰椎：下关节突隆凸，朝向外侧。"
+      },
+      "sources": [
+        "b-tma-tspine",
+        "b-kh-tv",
+        "b-kh-cv"
+      ]
+    },
+    {
+      "id": "q-rib-joints",
+      "question": {
+        "en": "Name the two joints between a typical rib and the spine, and the ligaments of each.",
+        "zh": "说出典型肋与脊柱之间的两个关节，以及各自的韧带。"
+      },
+      "answer": {
+        "en": "The costovertebral joint lies between the head of the rib and the bodies of two vertebrae with the disc between them. It is strengthened in front by the radiate ligament, which has three bands, and divided inside by the intra-articular ligament from the crest of the head to the disc. The costotransverse joint lies between the tubercle of the rib and the transverse process of the same-numbered vertebra. It is held by the costotransverse ligament from the neck of the rib, the lateral costotransverse ligament from the tip of the transverse process to the tubercle, and the superior costotransverse ligament from the neck of the rib to the transverse process above.",
+        "zh": "肋头关节（肋椎关节）位于肋头与两个椎体及其间的椎间盘之间。前面有分成三束的肋头辐状韧带加强，关节内有肋头关节内韧带从肋头嵴连到椎间盘，把关节分成两部分。肋横突关节位于肋结节与同序数椎骨的横突之间。固定它的有：从肋颈发出的肋横突韧带，从横突尖连到肋结节的肋横突外侧韧带，以及从肋颈连到上一位横突的肋横突上韧带。"
+      },
+      "sources": [
+        "b-kh-cv",
+        "b-tma-tspine"
+      ]
+    },
+    {
+      "id": "q-layers",
+      "question": {
+        "en": "List the muscle layers of the upper thoracic back from the skin to the ribs, beside the T3 spinous process.",
+        "zh": "由皮肤到肋骨，列出第 3 胸椎棘突旁上背部的各层肌。"
+      },
+      "answer": {
+        "en": "Under the skin lies trapezius, and under it rhomboid major, which arises from the T2–T5 spinous processes. Deep to the rhomboid is the thin serratus posterior superior, on its way from the C7–T3 spinous processes to ribs 2–5. Next comes the erector spinae, with spinalis medially, longissimus in the middle and iliocostalis laterally. Deep to the erector spinae are the transversospinal muscles, semispinalis, multifidus and the rotatores, and deepest the levatores costarum on the ribs. Inside the ribs and intercostal muscles lie the parietal pleura and the lung.",
+        "zh": "皮下是斜方肌，其深面是起自第 2–5 胸椎棘突的大菱形肌。菱形肌的深面是薄薄的上后锯肌，它从第 7 颈椎至第 3 胸椎棘突走向第 2–5 肋。再往深是竖脊肌：内侧是棘肌，中间是最长肌，外侧是髂肋肌。竖脊肌的深面是横突棘肌（半棘肌、多裂肌、回旋肌），最深处是贴在肋骨上的肋提肌。肋骨和肋间肌的内面就是壁层胸膜和肺。"
+      },
+      "sources": [
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-serr",
+        "m-kh-deep",
+        "x-tma-pleura"
+      ]
+    },
+    {
+      "id": "q-rami",
+      "question": {
+        "en": "What do the medial and lateral branches of a thoracic posterior ramus supply, and which of them reaches the skin?",
+        "zh": "胸神经后支的内侧支和外侧支各支配什么？哪一支到皮肤？"
+      },
+      "answer": {
+        "en": "The medial branch supplies the transversospinal muscles, that is semispinalis thoracis, multifidus and the rotatores. The lateral branch supplies longissimus, iliocostalis and the levatores costarum, and the joints of the ribs with the spine. In the upper six thoracic nerves the medial branch continues to the skin beside the spinous processes. In the lower six the lateral branch carries the skin fibres and surfaces in line with the rib angles, often several ribs lower than its origin.",
+        "zh": "内侧支支配横突棘肌，即胸半棘肌、多裂肌和回旋肌。外侧支支配最长肌、髂肋肌和肋提肌，以及肋骨与脊柱之间的关节。上六对胸神经的内侧支继续走到棘突旁的皮肤。下六对胸神经由外侧支携带皮肤纤维，在肋角连线上浅出，浅出处常比发出处低几根肋。"
+      },
+      "sources": [
+        "n-wk-prami",
+        "n-el-prami",
+        "b-kh-cv",
+        "m-kh-lev"
+      ]
+    },
+    {
+      "id": "q-sympathetic",
+      "question": {
+        "en": "Trace a sympathetic fibre from the spinal cord to the coeliac ganglion.",
+        "zh": "说出一条交感纤维从脊髓到腹腔神经节的路径。"
+      },
+      "answer": {
+        "en": "The preganglionic neuron lies in the lateral horn of the cord between T5 and T9. Its axon leaves through the anterior root, enters the spinal nerve and passes through a white ramus communicans to the sympathetic trunk. It does not synapse there. It leaves the trunk in the greater splanchnic nerve, passes through the diaphragm and synapses in the coeliac ganglion; the postganglionic fibres then follow the arteries to the foregut.",
+        "zh": "节前神经元位于 T5–T9 脊髓的侧角。它的轴突经前根离开脊髓，进入脊神经，再经白交通支到交感干。它在交感干内不换元，而是随内脏大神经离开交感干，穿过膈，在腹腔神经节换元；节后纤维再沿动脉走到前肠。"
+      },
+      "sources": [
+        "n-el-auton",
+        "n-rp-lathorn",
+        "n-wk-splanch"
+      ]
+    },
+    {
+      "id": "q-rotation",
+      "question": {
+        "en": "How much does the rib cage add to the stiffness of the thoracic spine, and which part of it matters most?",
+        "zh": "胸廓给胸椎增加了多少刚度？哪一部分最重要？"
+      },
+      "answer": {
+        "en": "In laboratory studies, removing the anterior rib cage increased the range of motion of the thoracic spine by about 20–70% in flexion and extension, 40–60% in lateral bending and 50–100% in axial rotation, and removing the whole rib cage increased axial rotation by about 130%. The connection of the ribs to the sternum is the main stabiliser, and the costovertebral and costotransverse joints mainly steady single segments. The spine and rib cage therefore work as one unit.",
+        "zh": "在实验研究中，切除胸廓前部后，胸椎的屈伸活动度增加约 20–70%，侧屈增加 40–60%，轴向旋转增加 50–100%；切除整个胸廓后轴向旋转增加约 130%。肋骨与胸骨的连结是主要的稳定结构，肋头关节和肋横突关节主要稳定单个节段。所以脊柱和胸廓是作为一个整体工作的。"
+      },
+      "sources": [
+        "v-fb-ribcage"
+      ]
+    },
+    {
+      "id": "q-scheuermann",
+      "question": {
+        "en": "How is Scheuermann's kyphosis told apart from a postural kyphosis?",
+        "zh": "怎样区分 Scheuermann 后凸和姿势性后凸？"
+      },
+      "answer": {
+        "en": "Scheuermann's kyphosis is rigid: the curve does not flatten when the person extends the spine or lies down, whereas a postural kyphosis is flexible. On the lateral radiograph it shows anterior wedging of 5° or more in three or more neighbouring vertebral bodies, often with irregular endplates and Schmorl nodes. It appears between 12 and 17 years, more often in boys, and tight hamstrings and pectoral muscles are common findings.",
+        "zh": "Scheuermann 后凸是僵硬的：后伸脊柱或平躺时弯曲不会变平，而姿势性后凸是柔软的。在侧位片上，相邻 3 个或更多椎体前缘楔形变各达到 5° 或以上，常伴有终板不规则和 Schmorl 结节。它出现在 12–17 岁，男孩多见，常有腘绳肌和胸肌紧张。"
+      },
+      "sources": [
+        "c-pp-scheuer"
+      ]
+    },
+    {
+      "id": "q-adams",
+      "question": {
+        "en": "Describe Adam's forward bend test and what a positive result means.",
+        "zh": "描述 Adam 前屈试验，并说明阳性的含义。"
+      },
+      "answer": {
+        "en": "After leg length has been checked, the person stands with the feet together and the knees straight and bends forward at the waist until the back is horizontal, with the arms hanging and the palms together. The examiner looks along the back from behind. The test is positive when one side of the back stands higher than the other; this rib hump lies on the convex side of a scoliosis. A positive test needs a standing radiograph, on which scoliosis is defined as a Cobb angle above 10°.",
+        "zh": "先检查下肢长度，然后受检者两脚并拢、膝伸直站立，自腰部前屈到背部水平，两臂下垂、掌心相对。检查者从后方顺着背部平视。一侧背部高于另一侧为阳性；这个肋骨隆起位于侧弯的凸侧。阳性者需要拍站立位 X 线片；在片上，Cobb 角大于 10° 才诊断为脊柱侧弯。"
+      },
+      "sources": [
+        "c-pp-adams",
+        "c-rp-scoliosis"
+      ]
+    },
+    {
+      "id": "q-backshu",
+      "question": {
+        "en": "Locate BL13 Feishu and name the structures under it from the skin inward.",
+        "zh": "给肺俞（BL13）定位，并由浅入深说出它下面的结构。"
+      },
+      "answer": {
+        "en": "BL13 lies in the upper back, level with the lower border of the T3 spinous process and 1.5 cun lateral to the posterior median line. T3 is found where the line joining the medial ends of the scapular spines crosses the midline, and 1.5 cun is half the distance from the midline to the medial border of the scapula. Under the point lie the skin, trapezius, rhomboid major, serratus posterior superior, the erector spinae and the transversospinal muscles, then the ribs and intercostal muscles with the parietal pleura and lung directly inside them. This is a learning reference and does not indicate needle depth, direction or path.",
+        "zh": "肺俞在上背部，平第 3 胸椎棘突下缘，后正中线旁开 1.5 寸。第 3 胸椎在两侧肩胛冈内侧端连线与后正中线的交点处；1.5 寸是后正中线到肩胛骨内侧缘距离的一半。穴位下方依次是皮肤、斜方肌、大菱形肌、上后锯肌、竖脊肌和横突棘肌，再往里是肋骨和肋间肌，其内面紧贴壁层胸膜和肺。此处仅作学习参照，不表示进针深度、方向或路径。"
+      },
+      "sources": [
+        "x-gbt",
+        "x-who",
+        "m-kh-trap",
+        "m-kh-rhomb",
+        "m-kh-serr",
+        "m-kh-deep",
+        "x-tma-pleura"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "b-tma-tspine",
+      "title": "The Thoracic Spine - Features - Joints - Ligaments - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/thorax/bones/thoracic-spine/"
+    },
+    {
+      "id": "b-kh-tv",
+      "title": "Thoracic vertebrae: Anatomy, function and definition | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/thoracic-vertebrae"
+    },
+    {
+      "id": "b-rp-typical",
+      "title": "Typical thoracic vertebrae | Radiopaedia",
+      "url": "https://images.radiopaedia.org/articles/typical-thoracic-vertebrae?lang=us"
+    },
+    {
+      "id": "b-rp-tspine",
+      "title": "Thoracic spine | Radiopaedia",
+      "url": "https://radiopaedia.org/articles/thoracic-spine?lang=gb"
+    },
+    {
+      "id": "b-sp-tv",
+      "title": "Anatomy, Back, Thoracic Vertebrae | StatPearls",
+      "url": "https://www.statpearls.com/point-of-care/32138"
+    },
+    {
+      "id": "b-kh-zyg",
+      "title": "Zygapophyseal joints: Anatomy and function | Kenhub",
+      "url": "https://kenhub.com/en/library/anatomy/zygapophyseal-joints"
+    },
+    {
+      "id": "b-kh-cv",
+      "title": "Costovertebral and costotransverse joints: Anatomy | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/costovertebral-joints"
+    },
+    {
+      "id": "b-kh-ribs",
+      "title": "Ribs: Anatomy, ligaments and clinical notes | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/the-ribs"
+    },
+    {
+      "id": "b-tma-ribs",
+      "title": "The Ribs - Rib Cage - Articulations - Fracture - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/thorax/bones/ribcage/"
+    },
+    {
+      "id": "m-kh-deep",
+      "title": "Deep back muscles: Anatomy, innervation and functions | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/intrinsic-back-muscles"
+    },
+    {
+      "id": "m-kh-ilio",
+      "title": "Iliocostalis muscle: Attachments, innervation and function | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/iliocostalis-muscle"
+    },
+    {
+      "id": "m-el-ilio",
+      "title": "Iliocostalis Thoracis Muscle | Complete Anatomy",
+      "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-back/iliocostalis-thoracis-muscle/23569"
+    },
+    {
+      "id": "m-kh-semi",
+      "title": "Semispinalis thoracis muscle: Attachments, innervation, action | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-thoracis-muscle"
+    },
+    {
+      "id": "m-el-semi",
+      "title": "Semispinalis Thoracis Muscle | Complete Anatomy",
+      "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-back/semispinalis-thoracis-muscle/18584"
+    },
+    {
+      "id": "m-kh-lev",
+      "title": "Levatores costarum muscles: Origin, insertion, action | Kenhub",
+      "url": "https://kenhub.com/en/library/anatomy/levatores-costarum-muscles"
+    },
+    {
+      "id": "m-el-lev",
+      "title": "Levatores Costarum (Left) | Complete Anatomy",
+      "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-thorax/levatores-costarum-left/22376"
+    },
+    {
+      "id": "m-kh-serr",
+      "title": "Serratus posterior muscles: Anatomy, function, innervation | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/serratus-posterior-muscles"
+    },
+    {
+      "id": "m-el-sps",
+      "title": "Serratus Posterior Superior Muscle | Complete Anatomy",
+      "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-back/serratus-posterior-superior-muscle/18672"
+    },
+    {
+      "id": "m-kh-sub",
+      "title": "Subcostal muscles: Origin, insertion, innervation, action | Kenhub",
+      "url": "https://kenhub.com/en/library/anatomy/subcostal-muscles"
+    },
+    {
+      "id": "m-kh-rhomb",
+      "title": "Rhomboid muscles: Origin, insertion, innervation, action | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/rhomboid-muscles"
+    },
+    {
+      "id": "m-kh-trap",
+      "title": "Trapezius muscle: Anatomy, origins, insertions, actions | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/trapezius-muscle"
+    },
+    {
+      "id": "n-tma-cord",
+      "title": "The Spinal Cord - Meninges - Vasculature - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/back/nerves/spinal-cord/"
+    },
+    {
+      "id": "n-el-prami",
+      "title": "Posterior Rami of Thoracic Spinal Nerves (Left) | Complete Anatomy",
+      "url": "https://www.elsevier.com/resources/anatomy/nervous-system/peripheral-nervous-system/posterior-rami-of-thoracic-spinal-nerves-left/22283"
+    },
+    {
+      "id": "n-wk-prami",
+      "title": "Posterior branches of thoracic nerves | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Posterior_branches_of_thoracic_nerves"
+    },
+    {
+      "id": "n-el-symp",
+      "title": "Sympathetic Trunk (Thoracic; Left) | Complete Anatomy",
+      "url": "https://www.elsevier.com/resources/anatomy/nervous-system/peripheral-nervous-system/sympathetic-trunk-thoracic-left/20142"
+    },
+    {
+      "id": "n-el-auton",
+      "title": "Thoracolumbar Part of Autonomic Division | Complete Anatomy",
+      "url": "https://www.elsevier.com/resources/anatomy/nervous-system/peripheral-nervous-system/thoracolumbar-part-of-autonomic-division/21036"
+    },
+    {
+      "id": "n-rp-lathorn",
+      "title": "Lateral horn | Radiopaedia",
+      "url": "https://radiopaedia.org/articles/lateral-horn?lang=gb"
+    },
+    {
+      "id": "n-wk-splanch",
+      "title": "Thoracic splanchnic nerves | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thoracic_splanchnic_nerves"
+    },
+    {
+      "id": "n-kh-derm",
+      "title": "Dermatomes: Anatomy and dermatome map | Kenhub",
+      "url": "https://www.kenhub.com/en/library/anatomy/dermatomes"
+    },
+    {
+      "id": "v-pp-func",
+      "title": "Functional Anatomy of the Thoracic Spine and Rib Cage - Physiopedia",
+      "url": "https://www.physio-pedia.com/Functional_Anatomy_of_the_Thoracic_Spine_and_Rib_Cage"
+    },
+    {
+      "id": "v-pp-thorax",
+      "title": "Anatomy, Biomechanics and Regional Interdependence of the Thorax - Physiopedia",
+      "url": "https://www.physio-pedia.com/Anatomy,_Biomechanics_and_Regional_Interdependence_of_the_Thorax"
+    },
+    {
+      "id": "v-mk-thoracic",
+      "title": "Thoracic spine (Chapter Ten) | Musculoskeletal Key",
+      "url": "https://musculoskeletalkey.com/thoracic-spine-5/"
+    },
+    {
+      "id": "v-fb-ribcage",
+      "title": "Liebsch C, Wilke H-J. How Does the Rib Cage Affect the Biomechanical Properties of the Thoracic Spine? A Systematic Literature Review. Front Bioeng Biotechnol 2022;10:904539",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9240654"
+    },
+    {
+      "id": "c-pp-reason",
+      "title": "Clinical Reasoning and Pathologies of the Thoracic Spine - Physiopedia",
+      "url": "https://physio-pedia.com/Clinical_Reasoning_and_Pathologies_of_the_Thoracic_Spine"
+    },
+    {
+      "id": "c-pp-tbp",
+      "title": "Thoracic Back Pain - Physiopedia",
+      "url": "https://www.physio-pedia.com/Thoracic_Back_Pain"
+    },
+    {
+      "id": "c-pp-scheuer",
+      "title": "Scheuermann's Kyphosis - Physiopedia",
+      "url": "https://www.physio-pedia.com/Scheuermann's_Kyphosis"
+    },
+    {
+      "id": "c-pp-hyper",
+      "title": "Thoracic Hyperkyphosis - Physiopedia",
+      "url": "https://www.physio-pedia.com/Thoracic_Hyperkyphosis"
+    },
+    {
+      "id": "c-pp-adams",
+      "title": "Adam's forward bend test - Physiopedia",
+      "url": "https://www.physio-pedia.com/adam's_forward_bend_test"
+    },
+    {
+      "id": "c-rp-scoliosis",
+      "title": "Scoliosis | Radiopaedia",
+      "url": "https://radiopaedia.org/articles/scoliosis?lang=us"
+    },
+    {
+      "id": "c-pp-ovf",
+      "title": "Osteoporotic Vertebral Fractures - Physiopedia",
+      "url": "https://www.physio-pedia.com/Osteoporotic_Vertebral_Fractures"
+    },
+    {
+      "id": "c-pp-tsfx",
+      "title": "Thoracic Spine Fracture - Physiopedia",
+      "url": "https://www.physio-pedia.com/Thoracic_Spine_Fracture?lang=en"
+    },
+    {
+      "id": "c-pp-ct",
+      "title": "Costotransverse Disorders - Physiopedia",
+      "url": "https://physio-pedia.com/Costotransverse_Disorders"
+    },
+    {
+      "id": "c-pp-t4",
+      "title": "T4 Syndrome - Physiopedia",
+      "url": "https://www.physio-pedia.com/T4_Syndrome"
+    },
+    {
+      "id": "x-gbt",
+      "title": "GB/T 12346—2021 经穴名称与定位 (Nomenclature and location of meridian points)",
+      "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+    },
+    {
+      "id": "x-who",
+      "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008)",
+      "url": "https://www.medbox.org/index.php/dl/627a4de115110145a1723f64"
+    },
+    {
+      "id": "x-tma-pleura",
+      "title": "The Pleurae - Visceral - Parietal - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/thorax/organs/pleurae/"
+    },
+    {
+      "id": "x-tma-lungs",
+      "title": "Lung Anatomy | Structure, Vasculature & Nerve Supply - TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/thorax/organs/lungs/"
+    }
+  ],
+  "modelLinks": [
+    {
+      "en": "first rib",
+      "term": "first-rib"
+    },
+    {
+      "en": "twelfth rib",
+      "term": "twelfth-rib"
+    },
+    {
+      "en": "scapula",
+      "term": "scapula"
+    }
+  ],
+  "nerveNotation": {
+    "cervical": {
+      "en": "C denotes cervical levels.",
+      "zh": "C 表示颈部节段。"
+    },
+    "thoracic": {
+      "en": "T denotes thoracic levels.",
+      "zh": "T 表示胸部节段。"
+    },
+    "lumbar": {
+      "en": "L denotes lumbar levels.",
+      "zh": "L 表示腰部节段。"
+    },
+    "sacral": {
+      "en": "S denotes sacral levels.",
+      "zh": "S 表示骶部节段。"
+    },
+    "spinalNerveVsVertebra": {
+      "en": "A spinal nerve level identifies a nerve, whereas a vertebral level identifies a bone. Specify which is being described.",
+      "zh": "脊神经节段表示神经，椎骨节段表示骨骼；描述时应明确区分。"
+    }
+  },
+  "qa": {
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "checks": {
+      "medicalSources": false,
+      "bilingual": false,
+      "originInsertionLabels": false,
+      "modelLinks": false,
+      "layoutDesktop": false,
+      "layoutMobile": false,
+      "fullAnswers": false
+    }
+  }
+}
