@@ -2,6 +2,45 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-11",
+   "day": null,
+   "week": 9,
+   "chapter": "thorax-abdomen",
+   "kind": "supplement",
+   "out": "2026-12-11-第9周-躯干壁五项检查与泵柄桶柄运动和核心圆筒",
+   "title": {
+    "zh": "检查操作：躯干壁五项检查 · 口述：泵柄与桶柄、核心圆筒",
+    "en": "Five trunk wall examinations · say it aloud: pump handle, bucket handle and the core cylinder"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "检查评估/腹部/腹壁体征",
+     "检查评估/胸廓/胸廓扩张度",
+     "检查评估/腹部/腹直肌间距",
+     "检查评估/鉴别诊断与红旗征",
+     "神经科学/皮节与肌节",
+     "神经科学/周围神经/肋间神经",
+     "循证方法学/诊断准确性",
+     "循证方法学/测量信度",
+     "运动学/生物力学/胸廓/运动平面与轴",
+     "运动学/生物力学/核心/腹内压"
+    ],
+    "horizontal": [
+     "特殊检查",
+     "敏感度与特异度",
+     "结构→检查链",
+     "来源不一致",
+     "体位示意图",
+     "口述练习"
+    ]
+   },
+   "figures": 8,
+   "path": "daily/2026-12-11/index.html",
+   "md": "daily/2026-12-11/2026-12-11-第9周-躯干壁五项检查与泵柄桶柄运动和核心圆筒.md"
+  },
+  {
    "date": "2026-12-10",
    "day": null,
    "week": 9,

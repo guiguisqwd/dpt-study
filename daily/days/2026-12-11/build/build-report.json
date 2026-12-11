@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "out": "2026-12-11-第9周-躯干壁五项检查与泵柄桶柄运动和核心圆筒",
+  "chapters": 2,
+  "figure_occurrences": 8,
+  "figures": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08"
+  ],
+  "model_links": [
+    "pectoralis-major",
+    "serratus-anterior"
+  ],
+  "html_bytes": 1140533
+}

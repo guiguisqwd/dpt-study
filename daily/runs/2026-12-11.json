@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-11",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-11T02:10:10+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 9,
+      "chapter": "thorax-abdomen",
+      "entries": [
+       [
+        "N-7",
+        [
+         "Beevor sign",
+         "Carnett sign",
+         "Superficial abdominal reflex",
+         "Chest expansion measurement",
+         "Inter-rectus distance palpation"
+        ],
+        [
+         "F-1"
+        ]
+       ],
+       [
+        "O-6",
+        [
+         "Pump-handle and bucket-handle movement 泵柄与桶柄运动",
+         "Core cylinder and intra-abdominal pressure 核心圆筒与腹内压"
+        ],
+        [
+         "F-12"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-11T02:53:06+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-11/content.json",
+      "figures": "daily/days/2026-12-11/figures.py",
+      "fingerprint": "c02c108b59039654"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-11T09:03:13+00:00",
+     "evidence": {
+      "svgs": [
+       "01-Beevor征.svg",
+       "02-Carnett征.svg",
+       "03-腹壁浅反射.svg",
+       "04-胸廓扩张度测量.svg",
+       "05-腹直肌间距的指宽触诊.svg",
+       "06-五项检查的准确性与信度.svg",
+       "07-泵柄与桶柄运动.svg",
+       "08-核心圆筒-四面壁与咳嗽.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-11T09:03:13+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-11T09:03:13+00:00",
+     "evidence": {
+      "date": "2026-12-11",
+      "out": "2026-12-11-第9周-躯干壁五项检查与泵柄桶柄运动和核心圆筒",
+      "chapters": 2,
+      "figure_occurrences": 8,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05",
+       "06",
+       "07",
+       "08"
+      ],
+      "model_links": [
+       "pectoralis-major",
+       "serratus-anterior"
+      ],
+      "html_bytes": 1140533
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-11T09:03:24+00:00",
+     "evidence": {
+      "figures": 8,
+      "say_buttons": 82,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 51
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-11T09:03:48+00:00",
+     "evidence": {
+      "viewed": 51,
+      "notes": "Read all 51 screenshots of the first render (top, mobile-top, 25 pages of chapter 01, 12 of chapter 02, every figure part), then re-read the five that changed after the fixes (figure-03, chapter-new-trunk-wall-tests-8 and -9, chapter-consolidate-rib-movement-core-11 and -12). Checked: English first in headings, goals, key terms, paragraphs, pitfalls, captions, tables, check questions, take-homes and the sources note; Chinese matches the English; nothing cut off on desktop or at 390 px mobile wid",
+      "fixed": [
+       "Figure 03: the blue leader for 'Normal: the umbilicus moves toward the stroked quadrant' touched the tip of the upper-right red stroke arrow; moved that label down (and the umbilicus label below it) so the leader passes clear of the arrowhead.",
+       "Sources note at the end of chapter 02 rendered Chinese before English (G-01); swapped it to English first, as in earlier packs."
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-11T09:03:48+00:00",
+     "evidence": {
+      "entries": 21,
+      "learned_acupoints": 24,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-11/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-11T09:03:48+00:00",
+     "evidence": {
+      "cards": 53,
+      "acupoints": 36,
+      "muscles": 17,
+      "due_on_2026-12-11": 0
+     }
+    }
+   },
+   "started": "2026-12-11T02:10:10+00:00",
+   "fingerprint": "57de7e5c252288ad"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-11T02:10:10+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T02:10:10+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-11T02:53:06+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T02:53:07+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T02:53:07+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T02:53:07+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T02:53:17+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T02:53:17+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-11T09:00:47+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:00:47+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:00:47+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:01:01+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:01:01+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-11T09:03:13+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:03:13+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:03:13+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:03:24+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:03:24+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-11T09:03:48+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:03:48+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-11T09:03:48+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 9,
+ "chapter": "thorax-abdomen",
+ "out": "2026-12-11-第9周-躯干壁五项检查与泵柄桶柄运动和核心圆筒"
+}

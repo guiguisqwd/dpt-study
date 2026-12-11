@@ -645,3 +645,24 @@
 {"date": "2026-12-10", "at": "2026-12-10T05:22:13+00:00", "phase": "evening", "step": "site", "status": "done"}
 {"date": "2026-12-10", "at": "2026-12-10T05:22:13+00:00", "phase": "evening", "step": "cards", "status": "done"}
 {"date": "2026-12-10", "at": "2026-12-10T05:22:15+00:00", "phase": "evening", "step": "publish", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T02:10:10+00:00", "phase": "evening", "step": "plan", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T02:10:10+00:00", "phase": "evening", "step": "author", "status": "waiting"}
+{"date": "2026-12-11", "at": "2026-12-11T02:53:06+00:00", "phase": "evening", "step": "author", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T02:53:07+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T02:53:07+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T02:53:07+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T02:53:17+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T02:53:17+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-11", "at": "2026-12-11T09:00:47+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:00:47+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:00:47+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:01:01+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:01:01+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:13+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:13+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:13+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:24+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:24+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:48+00:00", "phase": "evening", "step": "visual_review", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:48+00:00", "phase": "evening", "step": "site", "status": "done"}
+{"date": "2026-12-11", "at": "2026-12-11T09:03:48+00:00", "phase": "evening", "step": "cards", "status": "done"}
