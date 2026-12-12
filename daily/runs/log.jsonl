@@ -667,3 +667,19 @@
 {"date": "2026-12-11", "at": "2026-12-11T09:03:48+00:00", "phase": "evening", "step": "site", "status": "done"}
 {"date": "2026-12-11", "at": "2026-12-11T09:03:48+00:00", "phase": "evening", "step": "cards", "status": "done"}
 {"date": "2026-12-11", "at": "2026-12-11T09:03:51+00:00", "phase": "evening", "step": "publish", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T02:10:17+00:00", "phase": "evening", "step": "plan", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T02:10:18+00:00", "phase": "evening", "step": "author", "status": "waiting"}
+{"date": "2026-12-12", "at": "2026-12-12T02:36:41+00:00", "phase": "evening", "step": "author", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T02:36:41+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T02:36:41+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T02:36:41+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T02:36:46+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T02:36:46+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-12", "at": "2026-12-12T06:53:20+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T06:53:20+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T06:53:20+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T06:53:25+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T06:53:25+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-12", "at": "2026-12-12T06:54:21+00:00", "phase": "evening", "step": "visual_review", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T06:54:21+00:00", "phase": "evening", "step": "site", "status": "done"}
+{"date": "2026-12-12", "at": "2026-12-12T06:54:21+00:00", "phase": "evening", "step": "cards", "status": "done"}
