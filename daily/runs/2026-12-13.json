@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-13",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-13T02:10:17+00:00",
+     "evidence": {
+      "kind": "chapter_day",
+      "week": 10,
+      "chapter": "tmj",
+      "entries": []
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-13T02:10:17+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-13/content.json",
+      "figures": "daily/days/2026-12-13/figures.py",
+      "fingerprint": "9183bc4442cbcb91"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-13T02:10:17+00:00",
+     "evidence": {
+      "svgs": []
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-13T02:10:17+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-13T02:10:17+00:00",
+     "evidence": {
+      "date": "2026-12-13",
+      "out": "2026-12-13-第10周-章节日-头面部与颞下颌关节",
+      "chapters": 1,
+      "figure_occurrences": 0,
+      "figures": [],
+      "model_links": [],
+      "html_bytes": 42936
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-13T02:10:20+00:00",
+     "evidence": {
+      "figures": 0,
+      "say_buttons": 0,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 4
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-13T02:10:44+00:00",
+     "evidence": {
+      "viewed": 4,
+      "notes": "Read all 4 screenshots. Top (desktop and mobile): title 本周章节：头面部与颞下颌关节 with English after it, week 10 Sunday, the today line and the three plan blocks render; nothing cut off at 390 px. Chapter 1: goals render EN then ZH; the chapter link opens 头面部与颞下颌关节 Head, face and TMJ (library/tmj, status published); the week table lists Monday 12-14 to Saturday 12-19 with content, items and forms matching plan/weeks.json week 10 (N-1 four acupoints + O-1 four jaw muscles; N-2 TMD + O-2 landmarks; N-4 close",
+      "fixed": []
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-13T02:10:45+00:00",
+     "evidence": {
+      "entries": 23,
+      "learned_acupoints": 24,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-13/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-13T02:10:45+00:00",
+     "evidence": {
+      "cards": 53,
+      "acupoints": 36,
+      "muscles": 17,
+      "due_on_2026-12-13": 0
+     }
+    }
+   },
+   "started": "2026-12-13T02:10:17+00:00",
+   "fingerprint": "9183bc4442cbcb91"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-13T02:10:17+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:17+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:17+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:17+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:17+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:20+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:20+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-13T02:10:44+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:45+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-13T02:10:45+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "chapter_day",
+ "week": 10,
+ "chapter": "tmj",
+ "out": "2026-12-13-第10周-章节日-头面部与颞下颌关节"
+}

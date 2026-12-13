@@ -2,6 +2,31 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-13",
+   "day": null,
+   "week": 10,
+   "chapter": "tmj",
+   "kind": "chapter_day",
+   "out": "2026-12-13-第10周-章节日-头面部与颞下颌关节",
+   "title": {
+    "zh": "本周章节：头面部与颞下颌关节",
+    "en": "This week's chapter: Head, face and TMJ"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "每周章节"
+    ]
+   },
+   "figures": 0,
+   "path": "daily/2026-12-13/index.html",
+   "md": "daily/2026-12-13/2026-12-13-第10周-章节日-头面部与颞下颌关节.md"
+  },
+  {
    "date": "2026-12-12",
    "day": null,
    "week": 9,
