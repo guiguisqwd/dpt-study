@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-14",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-14T02:10:28+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 10,
+      "chapter": "tmj",
+      "entries": [
+       [
+        "N-1",
+        [
+         "ST5 大迎 · 足阳明胃经",
+         "GB3 上关 · 足少阳胆经",
+         "GB14 阳白 · 足少阳胆经",
+         "LI20 迎香 · 手阳明大肠经"
+        ],
+        [
+         "F-1"
+        ]
+       ],
+       [
+        "O-1",
+        [
+         "Masseter",
+         "Temporalis",
+         "Medial pterygoid",
+         "Lateral pterygoid"
+        ],
+        [
+         "F-6",
+         "F-7"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-14T02:39:51+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-14/content.json",
+      "figures": "daily/days/2026-12-14/figures.py",
+      "fingerprint": "12cf67364f08ca35"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-14T04:45:20+00:00",
+     "evidence": {
+      "svgs": [
+       "01-大迎上关阳白迎香-叠加图.svg",
+       "02-四穴深面层次示意.svg",
+       "03-颞肌与咬肌起点与止点-章节图.svg",
+       "04-翼外肌与翼内肌起点与止点-章节图.svg",
+       "05-下颌神经分支-章节图.svg",
+       "06-下颌运动肌的拉力方向-章节图.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-14T04:45:20+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-14T04:45:20+00:00",
+     "evidence": {
+      "date": "2026-12-14",
+      "out": "2026-12-14-第10周-面部四穴与四块咀嚼肌",
+      "chapters": 2,
+      "figure_occurrences": 6,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05",
+       "06"
+      ],
+      "model_links": [],
+      "html_bytes": 568487
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-14T04:45:25+00:00",
+     "evidence": {
+      "figures": 6,
+      "say_buttons": 83,
+      "mobile_scroll_width": 390,
+      "flashcards": 10,
+      "views": 32
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-14T05:06:44+00:00",
+     "evidence": {
+      "viewed": 32,
+      "notes": "Viewed all 32 screenshots after the last content change (fact-check rounds 1-6). Page top and mobile top: title, study plan, chapter nav and mode switch render; English first throughout. Chapter 1: goals, 23 key-term chips with respelling and IPA, figure 01 (anterior and right lateral panels: GB14 on the pupil line 1 cun above the eyebrow, LI20 beside the midpoint of the lateral border of the ala in the drawn nasolabial groove, GB3 directly above ST7 over the zygomatic arch, ST5 in front of mass",
+      "fixed": [
+       "Figure 01: moved the 'Frontalis' label so its leader is visible and ends on the muscle",
+       "Figure 02: relaid as 1300 x 1540 with the LI20 heading on two lines so it no longer runs into the GB3 footer",
+       "Figure 02: rewrote the GB3, GB14 and LI20 layer rows to match the fact-checked text (Spiriev plane, Kenhub conflicts on the supraorbital nerve and artery, loose areolar layer, lip elevators spelled out, levator anguli oris as its own deeper row)",
+       "Figures 03-06 captions: added notes on the chapter figures' drawing defects, since library/ figures are not edited from the daily pack"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-14T05:06:44+00:00",
+     "evidence": {
+      "entries": 24,
+      "learned_acupoints": 28,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-14/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-14T05:06:44+00:00",
+     "evidence": {
+      "cards": 57,
+      "acupoints": 40,
+      "muscles": 17,
+      "due_on_2026-12-14": 16
+     }
+    }
+   },
+   "started": "2026-12-14T02:10:28+00:00",
+   "fingerprint": "b2cc04c9fba35a5f"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-14T02:10:28+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T02:10:29+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-14T02:39:51+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T02:39:51+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T02:39:51+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T02:39:51+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T02:39:57+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T02:39:57+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-14T03:07:40+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:07:40+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:07:40+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:07:46+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:07:46+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-14T03:34:41+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:34:41+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:34:41+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:34:47+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:34:47+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-14T03:56:46+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:56:46+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:56:46+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:56:52+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T03:56:52+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-14T04:19:49+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:19:49+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:19:49+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:19:55+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:19:55+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-14T04:45:20+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:45:20+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:45:20+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:45:25+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T04:45:25+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-14T05:06:44+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T05:06:44+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-14T05:06:44+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 10,
+ "chapter": "tmj",
+ "out": "2026-12-14-第10周-面部四穴与四块咀嚼肌"
+}

@@ -1,0 +1,29 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-14/build/2026-12-14-第10周-面部四穴与四块咀嚼肌.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-acupoints",
+    "consolidate-muscles-of-mastication"
+  ],
+  "figures": 6,
+  "say_buttons": 83,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/chapter-new-acupoints.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/chapter-consolidate-muscles-of-mastication.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/figure-05.png",
+    "/home/claude/dpt-study/daily/days/2026-12-14/build/qa/figure-06.png"
+  ],
+  "flashcards": 10
+}
