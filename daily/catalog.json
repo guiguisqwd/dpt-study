@@ -2,6 +2,43 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-15",
+   "day": null,
+   "week": 10,
+   "chapter": "tmj",
+   "kind": "supplement",
+   "out": "2026-12-15-第10周-颞下颌关节紊乱与下颌骨和颞骨标志",
+   "title": {
+    "zh": "颞下颌关节紊乱：从检查到治疗 · 下颌骨、颞骨与颧弓的骨性标志",
+    "en": "Temporomandibular disorder, from assessment to treatment · bony landmarks of the mandible, temporal bone and zygomatic arch"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "病理学/头面部/颞下颌关节紊乱",
+     "检查评估/头面部/颞下颌关节",
+     "检查评估/鉴别诊断与红旗征",
+     "康复干预/头面部/颞下颌关节紊乱",
+     "循证方法学/临床指南与系统综述",
+     "中医针灸对照/针刺与干针证据",
+     "解剖学/头面部/下颌骨/骨性标志",
+     "解剖学/头面部/颞骨/骨性标志"
+    ],
+    "horizontal": [
+     "结构→病理→干预链",
+     "特殊检查",
+     "学术争议",
+     "来源不一致",
+     "看图标注",
+     "体表定位/骨性标志"
+    ]
+   },
+   "figures": 3,
+   "path": "daily/2026-12-15/index.html",
+   "md": "daily/2026-12-15/2026-12-15-第10周-颞下颌关节紊乱与下颌骨和颞骨标志.md"
+  },
+  {
    "date": "2026-12-14",
    "day": null,
    "week": 10,

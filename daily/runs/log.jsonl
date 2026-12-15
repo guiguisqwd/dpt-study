@@ -732,3 +732,49 @@
 {"date": "2026-12-14", "at": "2026-12-14T05:06:44+00:00", "phase": "evening", "step": "site", "status": "done"}
 {"date": "2026-12-14", "at": "2026-12-14T05:06:44+00:00", "phase": "evening", "step": "cards", "status": "done"}
 {"date": "2026-12-14", "at": "2026-12-14T05:06:47+00:00", "phase": "evening", "step": "publish", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T02:10:09+00:00", "phase": "evening", "step": "plan", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T02:10:10+00:00", "phase": "evening", "step": "author", "status": "waiting"}
+{"date": "2026-12-15", "at": "2026-12-15T03:10:56+00:00", "phase": "evening", "step": "author", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:10:56+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:10:56+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:10:56+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:11:02+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:11:02+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T03:55:17+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:55:17+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:55:17+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:55:24+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T03:55:24+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T04:28:12+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:28:12+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:28:12+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:28:19+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:28:19+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T04:54:47+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:54:47+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:54:47+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:54:54+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T04:54:54+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T05:19:40+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:19:40+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:19:40+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:19:46+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:19:46+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T05:32:27+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:32:27+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:32:27+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:32:34+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:32:34+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T05:47:36+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:47:36+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:47:36+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:47:44+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:47:44+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T05:55:57+00:00", "phase": "evening", "step": "figures", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:55:57+00:00", "phase": "evening", "step": "validate", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:55:57+00:00", "phase": "evening", "step": "build", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:56:04+00:00", "phase": "evening", "step": "qa", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:56:04+00:00", "phase": "evening", "step": "visual_review", "status": "waiting", "error": "['no visual-review.json newer than qa.json']"}
+{"date": "2026-12-15", "at": "2026-12-15T05:56:21+00:00", "phase": "evening", "step": "visual_review", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:56:21+00:00", "phase": "evening", "step": "site", "status": "done"}
+{"date": "2026-12-15", "at": "2026-12-15T05:56:21+00:00", "phase": "evening", "step": "cards", "status": "done"}
