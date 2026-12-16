@@ -1,0 +1,683 @@
+{
+ "date": "2026-12-16",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-16T02:10:10+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 10,
+      "chapter": "tmj",
+      "entries": [
+       [
+        "N-4",
+        [
+         "Disc displacement without reduction (closed lock) 不可复性关节盘移位（闭锁）案例"
+        ],
+        [
+         "F-3",
+         "F-4"
+        ]
+       ],
+       [
+        "O-4",
+        [
+         "Mandibular nerve",
+         "Facial nerve"
+        ],
+        [
+         "F-8",
+         "F-11"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-16T02:54:39+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-16/content.json",
+      "figures": "daily/days/2026-12-16/figures.py",
+      "fingerprint": "1002866c5a7b0c54"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-16T13:54:12+00:00",
+     "evidence": {
+      "svgs": [
+       "01-关节盘移位可复性与不可复性-重画.svg",
+       "02-闭锁病例张口度与时间线.svg",
+       "03-下颌神经分支树.svg",
+       "04-下颌神经颞下窝分支-重画.svg",
+       "05-面神经走行与终末支-重画.svg",
+       "06-三叉神经与C2-C3皮肤分布-重画.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-16T13:54:12+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-16T13:54:12+00:00",
+     "evidence": {
+      "date": "2026-12-16",
+      "out": "2026-12-16-第10周-闭锁案例与下颌神经和面神经",
+      "chapters": 2,
+      "figure_occurrences": 6,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05",
+       "06"
+      ],
+      "model_links": [],
+      "html_bytes": 499799
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-16T13:54:22+00:00",
+     "evidence": {
+      "figures": 6,
+      "say_buttons": 141,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 48
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-16T13:54:53+00:00",
+     "evidence": {
+      "viewed": 48,
+      "notes": "All 48 screenshots were opened one by one: four readers took 12 each, and a second reader checked every reported issue against the image, content.json and figures.py. After the fixes below, the rebuilt figure-01, figure-02-2 and case pages 2, 3 and 22 were read again. Labels are readable, leaders end on the structures they name and do not cross, English comes first in the body, nothing is cut off, and the figures match their captions. Left as they are, because they come from the shared engine an",
+      "fixed": [
+       "Figure 01: the 'Condyle' leader now ends on the condyle and passes below the external acoustic meatus; the end of the 'Retrodiscal tissue under load' leader is lower in the pink wedge, clear of the disc leader.",
+       "Figure 01: redrawn on a 1000 px canvas like the other figures (the chapter figure is 1900 px wide, so its labels showed at about 7 px on the page); the 'Click' label moved below the temporal bone with a leader to the click strokes, instead of straddling the bone outline. The caption says so.",
+       "Figure 02: the default footer replaced with the figure's own; in the timeline the Day 0 text is wrapped narrower so its Chinese no longer runs into the Day 10 Chinese; the figure is 20 px taller so the Day 0 text clears the footer.",
+       "Figure 04: the nerve to mylohyoid starts on the inferior alveolar nerve above the foramen; the chorda tympani joins the lingual nerve; number tags moved so the leaders do not cross.",
+       "Figure 05: the cervical branch added; the dashed course runs to the stylomastoid foramen; the note split into whole sentences."
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-16T13:54:53+00:00",
+     "evidence": {
+      "entries": 26,
+      "learned_acupoints": 28,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-16/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-16T13:54:53+00:00",
+     "evidence": {
+      "cards": 57,
+      "acupoints": 40,
+      "muscles": 17,
+      "due_on_2026-12-16": 0
+     }
+    }
+   },
+   "started": "2026-12-16T02:10:10+00:00",
+   "fingerprint": "2c43470b23306e50"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-16T02:10:10+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T02:10:10+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T02:54:39+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T02:54:39+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T02:54:39+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T02:54:40+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T02:54:47+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T02:54:47+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T03:43:53+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T03:43:53+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T03:43:53+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T03:44:00+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T03:44:00+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T04:16:21+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:16:21+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:16:21+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:16:29+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:16:29+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T04:50:48+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:50:48+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:50:48+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:50:55+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "failed"
+  },
+  {
+   "at": "2026-12-16T04:51:02+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:51:02+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:51:02+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:51:10+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T04:51:10+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T05:23:59+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T05:23:59+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T05:23:59+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T05:24:06+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T05:24:06+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T07:26:25+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:26:25+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:26:25+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:26:34+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:26:34+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T07:57:07+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:57:07+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:57:07+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:57:16+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T07:57:16+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T08:24:06+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:24:06+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:24:06+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:24:15+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:24:15+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T08:58:01+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:58:01+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:58:01+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:58:10+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T08:58:10+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T09:23:48+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:23:48+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:23:48+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:23:57+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:23:57+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T09:47:41+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:47:41+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:47:41+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:47:51+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T09:47:51+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T10:15:19+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T10:15:19+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T10:15:20+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T10:15:29+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T10:15:29+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T12:15:52+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:15:52+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:15:53+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:16:02+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:16:02+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T12:44:08+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:44:08+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:44:08+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:44:18+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T12:44:18+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T13:10:54+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:10:54+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:10:54+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:11:04+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:11:04+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T13:54:12+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:54:12+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:54:12+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:54:22+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:54:22+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-16T13:54:53+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:54:53+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-16T13:54:53+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 10,
+ "chapter": "tmj",
+ "out": "2026-12-16-第10周-闭锁案例与下颌神经和面神经"
+}

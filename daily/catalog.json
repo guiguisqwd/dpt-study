@@ -2,6 +2,44 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-16",
+   "day": null,
+   "week": 10,
+   "chapter": "tmj",
+   "kind": "supplement",
+   "out": "2026-12-16-第10周-闭锁案例与下颌神经和面神经",
+   "title": {
+    "zh": "不可复性关节盘移位（闭锁）案例 · 下颌神经与面神经",
+    "en": "A case of disc displacement without reduction (closed lock) · the mandibular nerve and the facial nerve"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "病理学/头面部/颞下颌关节/关节盘移位",
+     "检查评估/头面部/颞下颌关节",
+     "检查评估/鉴别诊断与红旗征",
+     "康复干预/头面部/颞下颌关节紊乱",
+     "循证方法学/自然病程与队列研究",
+     "检查评估/问诊与病史采集",
+     "解剖学/头面部/神经/下颌神经",
+     "解剖学/头面部/神经/面神经"
+    ],
+    "horizontal": [
+     "结构→病理→干预链",
+     "教学案例(SOAP)",
+     "英文临床沟通",
+     "学术争议",
+     "来源不一致",
+     "记忆法",
+     "神经支配/脑神经"
+    ]
+   },
+   "figures": 6,
+   "path": "daily/2026-12-16/index.html",
+   "md": "daily/2026-12-16/2026-12-16-第10周-闭锁案例与下颌神经和面神经.md"
+  },
+  {
    "date": "2026-12-15",
    "day": null,
    "week": 10,
