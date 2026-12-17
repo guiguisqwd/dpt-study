@@ -1,0 +1,129 @@
+{
+ "schema": "dpt-daily-paper/1",
+ "id": "schiffman-2014-dc-tmd",
+ "note": {
+  "en": "N-5 paper record for the head, face and TMJ chapter (week 10), based on the full text of the NIH author manuscript on PubMed Central, read through a tool that quotes only short passages; long sentences were read in pieces, and no quotation rests on the tool's own summary. Tables 2 and 3 are images and could not be read. Not checked: the journal's typeset version, the Consortium website and the Validation Project reports.",
+  "zh": "头面部与颞下颌关节章节第 10 周的 N-5 论文记录；依据 PubMed Central 上 NIH 作者稿的全文，用一个只能引用短段落的工具阅读，长句是分段读完的，引文没有一处依靠工具自己的概括。表 2 和表 3 是图片，无法读取。未核对：期刊排版版、联盟网站和验证项目的报告。"
+ },
+ "chapter": "tmj",
+ "paper": {
+  "id": "schiffman-2014-dc-tmd",
+  "citation": "Schiffman E, Ohrbach R, Truelove E, Look J, Anderson G, Goulet JP, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications: Recommendations of the International RDC/TMD Consortium Network and Orofacial Pain Special Interest Group. J Oral Facial Pain Headache 2014;28(1):6-27.",
+  "doi": "10.11607/jop.1151",
+  "title": {
+   "en": "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications: Recommendations of the International RDC/TMD Consortium Network and Orofacial Pain Special Interest Group",
+   "zh": "用于临床和研究的颞下颌关节紊乱诊断标准（DC/TMD）：国际 RDC/TMD 联盟网络和口面部疼痛特别兴趣小组的建议"
+  },
+  "byline": "Schiffman E et al. (34 authors) · J Oral Facial Pain Headache 2014;28(1):6-27",
+  "question": {
+   "en": "Which diagnostic criteria for temporomandibular disorders (TMD) should replace the Research Diagnostic Criteria (RDC/TMD) of 1992, in the clinic as well as in research, and how valid and reliable are the new physical diagnoses? The authors' aim: 'The aims of this article are to present the evidence-based new Axis I and Axis II DC/TMD to be used in both clinical and research settings'. Axis I gives the physical diagnosis; Axis II assesses pain intensity, pain-related disability and psychosocial status. The reason for asking, from the Abstract: the original Axis I algorithms 'have been demonstrated to be reliable', but 'the Validation Project determined that the RDC/TMD Axis I validity was below the target sensitivity of ≥ 0.70 and specificity of ≥ 0.95.'",
+   "zh": "颞下颌关节紊乱（TMD）应当用什么诊断标准来取代 1992 年的研究用诊断标准（RDC/TMD），既用于研究也用于临床？新的躯体诊断效度和信度如何？作者的目的：“本文旨在介绍可用于临床和研究的、有证据支持的新 DC/TMD 第一轴和第二轴”。第一轴给出躯体诊断；第二轴评估疼痛强度、疼痛导致的功能障碍和心理社会状况。提出这个问题的原因（摘要）：原来的第一轴诊断算法“已证明可靠”，但“验证项目发现 RDC/TMD 第一轴的效度低于目标值，即敏感度 ≥ 0.70、特异度 ≥ 0.95”。"
+  },
+  "design": {
+   "en": "Not a trial and not a single study: a consensus report with 34 authors from the International RDC/TMD Consortium Network and the Orofacial Pain Special Interest Group, built on a diagnostic accuracy dataset. Three steps, from Table 1 and Materials and Methods. (1) The Validation Project (2001–2008), a multisite study funded by the US National Institute of Dental and Craniofacial Research, tested the 1992 criteria against a reference standard and revised them. (2) From 2008 to 2012 symposia and workshops (Toronto 2008, Miami 2009, Barcelona 2010, San Diego 2011, field trials at six sites in 2011–2012) changed the algorithms: in the Abstract's words, a panel of experts 'modified the revised RDC/TMD Axis I algorithms by using comprehensive searches of published TMD diagnostic literature followed by review and consensus via a formal structured process.' Materials and Methods adds that 'An ad-hoc Taxonomy Committee was appointed by the workshop participants', charged with 'finalizing the workshop recommendations', and that the recommendations were then 'reviewed by the workshop participants for feedback and approval'; no named consensus method (such as Delphi or voting) is given. (3) In 2013 the final algorithms were tested for validity on the Validation Project dataset and for inter-examiner reliability on data from the TMJ Impact Project, its follow-up study; 'Generalized estimating equations (GEE) were employed for validity and reliability estimates across multiple examiners'. Funding: NIH/NIDCR grants U01-DE013331, U01-DE017018 and U01-DE019784, with workshop support from the International Association for Dental Research and other bodies; 'The authors report no conflicts of interest related to this study.' Reading level (AN-33): this record is based on the full text of the NIH author manuscript on PubMed Central (PMC4478082, 'Author manuscript; available in PMC: 2015 Jun 24'), read through a tool that quotes only short passages, so long sentences were read in pieces; no quotation in this record rests on the tool's own summary. Tables 2 and 3 (the diagnostic criteria with their own sensitivity and specificity) are images on PMC and could not be read. The journal's typeset version, the Consortium website (examination specifications, decision trees) and the Validation Project's own reports were not opened.",
+   "zh": "这不是试验，也不是单项研究，而是一份共识报告，作者 34 人，来自国际 RDC/TMD 联盟网络和口面部疼痛特别兴趣小组，依据的是一个诊断准确性数据集。按表 1 和方法部分，分三步。（1）验证项目（2001–2008）：美国国家牙科与颅面研究所资助的多中心研究，用参考标准检验 1992 年的标准并加以修订。（2）2008 至 2012 年间的研讨会和工作坊（2008 年多伦多、2009 年迈阿密、2010 年巴塞罗那、2011 年圣迭戈，以及 2011–2012 年在六个地点的现场试用）修改了诊断算法：用摘要的话说，一个专家小组“通过全面检索已发表的 TMD 诊断文献，再经正式的结构化流程审阅并达成共识，修改了修订版 RDC/TMD 第一轴算法”。方法部分补充说，“工作坊参与者任命了一个临时分类委员会”，负责“最后确定工作坊的建议”，这些建议随后“由工作坊参与者审阅，以征求反馈并批准”；论文没有写明具体的共识方法（如德尔菲法或投票）。（3）2013 年，用验证项目数据集检验最终算法的效度，用其后续研究 TMJ Impact Project 的数据检验检查者间信度；“多名检查者的效度和信度估计采用广义估计方程（GEE）”。资助：美国 NIH/NIDCR 的 U01-DE013331、U01-DE017018 和 U01-DE019784，工作坊由国际牙科研究协会等机构支持；“作者声明与本研究无利益冲突。”阅读层级（AN-33）：本记录依据 PubMed Central 上的 NIH 作者稿全文（PMC4478082，“作者稿；2015 年 6 月 24 日起在 PMC 可读”），用一个只能引用短段落的工具阅读，所以长句是分段读完的；本记录的引文没有一处依靠工具自己的概括。表 2 和表 3（各项诊断标准及其敏感度和特异度）在 PMC 上是图片，无法读取。期刊排版版、联盟网站（检查细则、决策树）和验证项目本身的报告都没有打开。"
+  },
+  "population": {
+   "en": "Validity: 'a dataset of 705 participants who were classified, based on reference standard diagnoses, into 614 TMD cases and 91 controls'. 'Reference standard diagnoses were established by consensus between two TMD and orofacial pain experts at each of three study sites using a comprehensive history, physical examination, and imaging studies' (panoramic radiograph, MRI of both joints and CT). The paper does not name the three sites or describe how the participants were recruited; it refers to the Validation Project reports (its references 25–27): 'A description of the study methods as well as the demographics and clinical characteristics of the sample are available'. Reliability: 'examination data collected from 46 patients by the 6 examiners who are implementing the TMJ Impact Project'. That sample held few joint disorders: disc displacement with reduction with intermittent locking 'was rare (4 of 92 TMJs)', and there were 'no cases of DD without reduction with limited opening' '(all measurements for vertical interincisal opening were > 40 mm)'.",
+   "zh": "效度：“一个 705 人的数据集，按参考标准诊断分为 614 名 TMD 病例和 91 名对照”。“参考标准诊断由三个研究点各两名 TMD 和口面部疼痛专家，依据全面的病史、体格检查和影像检查，经协商一致确定”（全景片、双侧关节 MRI 和 CT）。论文没有写出三个研究点的名称，也没有说明受试者怎样招募；它请读者参看验证项目的报告（文献 25–27）：“研究方法以及样本的人口学和临床特征的描述”可在其中找到。信度：“由实施 TMJ Impact Project 的 6 名检查者对 46 名患者收集的检查数据”。这个样本里关节内紊乱很少：可复性关节盘移位伴间歇性绞锁“很少见（92 个关节中 4 个）”，而且“没有不可复性关节盘移位伴张口受限的病例”（“所有垂直切牙间张口度测量值都 > 40 mm”）。"
+  },
+  "methods": {
+   "en": "Index test: the new Axis I protocol, a short Symptom Questionnaire for the history plus a standardised examination, combined by a diagnostic algorithm for each of the 12 common TMD (arthralgia, myalgia and its three types, four disc displacements, degenerative joint disease, subluxation and headache attributed to TMD). Key changes from 1992 (Tables 5 and 6): every pain diagnosis needs pain 'modified ... by jaw function, movement, or parafunction' in the history and 'familiar pain' on examination ('pain that is like or similar to the pain that the patient has been experiencing'); 'The palpation pressure for myalgia is 1 kg for 2 seconds', raised to 5 seconds to tell its three types apart; a click counts if detected on 1 of 3 opening and closing cycles (2 of 3 before); crepitus may be fine or coarse; for disc displacement without reduction 'an assisted opening measurement (including the amount of vertical incisal overlap) of &lt; 40 mm yields the subtype of \"with limited opening,\"'. The history criterion for disc displacement without reduction is unchanged (Table 6 ticks it for both RDC/TMD and DC/TMD): 'Ever have jaw lock or catch so that it would not open all the way' and 'interfered with eating'. A self-report TMD Pain Screener comes first: it is 'used to assess for the presence of any pain-related TMD' ('sensitivity and specificity ≥ 0.95', cited to its reference 46), and 'A positive screen is followed by further evaluation to arrive at the specific TMD pain-related diagnoses.' Axis II: a screening set of 41 questions (PHQ-4, Graded Chronic Pain Scale, an 8-item Jaw Functional Limitation Scale, Oral Behaviors Checklist) plus a pain drawing, and a comprehensive set of 81 questions (Table 7: Graded Chronic Pain Scale, the 20-item jaw scale in place of the 8-item one, PHQ-9 and GAD-7 in place of PHQ-4, PHQ-15 and the Oral Behaviors Checklist, plus the pain drawing). Printed cut-offs: PHQ-4 '> 6' warrants observation and '> 9' further assessment or referral; a characteristic pain intensity of '≥ 50/100' is 'high intensity'. Outcomes: the sensitivity and specificity of each Axis I algorithm against the reference standard, with 95% confidence limits, judged against targets set beforehand ('Acceptable validity was defined a priori as sensitivity ≥ 0.70 and specificity ≥ 0.95.'), and inter-examiner reliability as kappa. The paper does not label any outcome primary or secondary; validity against the targets is what decides whether a criterion is called valid, and the paper sets no target for kappa.",
+   "zh": "被评价的检查（指标检验）：新的第一轴流程，即一份用于病史的简短症状问卷加一套标准化检查，按诊断算法得出 12 种常见 TMD 的诊断（关节痛、肌痛及其三个类型、四种关节盘移位、退行性关节病、半脱位和 TMD 所致头痛）。与 1992 年相比的主要改动（表 5 和表 6）：每个疼痛诊断都要求病史中疼痛“随下颌功能、运动或副功能而改变”，检查时引出“熟悉的疼痛”（“与患者一直以来的疼痛相同或相似的疼痛”）；“肌痛的触压力为 1 kg，持续 2 秒”，区分肌痛的三个类型时延长到 5 秒；弹响只需在 3 次开闭口中出现 1 次（原来要 2 次）；摩擦音细的粗的都算；对不可复性关节盘移位，“辅助张口测量值（包括垂直覆咬合）&lt; 40 mm 属于‘伴张口受限’亚型”。不可复性关节盘移位的病史标准没有改动（表 6 在 RDC/TMD 和 DC/TMD 两栏都打了勾）：“曾经下颌卡住或绊住，以致张不到最大”，并且“影响进食”。先用一份自填的 TMD 疼痛筛查问卷：它“用于评估是否存在任何疼痛相关的 TMD”（“敏感度和特异度 ≥ 0.95”，出处为文献 46），“筛查阳性之后要进一步评估，以得出具体的 TMD 疼痛相关诊断”。第二轴：筛查组 41 题（PHQ-4、分级慢性疼痛量表、8 项下颌功能受限量表、口腔行为检查表）加一张疼痛分布图；全面组 81 题（表 7：分级慢性疼痛量表、以 20 项下颌功能受限量表代替 8 项版、以 PHQ-9 和 GAD-7 代替 PHQ-4、PHQ-15 和口腔行为检查表，另加疼痛分布图）。印出的界值：PHQ-4“> 6”需观察，“> 9”需进一步评估或转诊；特征性疼痛强度“≥ 50/100”为“高强度”。结局：每个第一轴算法相对参考标准的敏感度和特异度及其 95% 置信限，与事先设定的目标值比较（“可接受的效度事先定义为敏感度 ≥ 0.70、特异度 ≥ 0.95”），以及以 kappa 表示的检查者间信度。论文没有把任何结局标为主要或次要结局；判定一条标准是否“有效”的依据是效度是否达到目标值，论文没有为 kappa 设目标值。"
+  },
+  "results": {
+   "en": "Validity, as printed (estimate with 95% confidence limits; targets sensitivity 0.70, specificity 0.95). Pain-related TMD: myalgia sensitivity 0.90 (0.87, 0.94), specificity 0.99 (0.97, 1.00); myofascial pain with referral 0.86 (0.79, 0.94) and 0.98 (0.97, 0.99); arthralgia 0.89 (0.84, 0.92) and 0.98 (0.95, 0.99). Joint disorders: disc displacement (DD) without reduction with limited opening 0.80 (0.63, 0.90) and 0.97 (0.95, 0.98); DD with reduction 0.34 (0.28, 0.41) and 0.92 (0.89, 0.94); DD with reduction with intermittent locking 0.38 (0.24, 0.54) and 0.98 (0.96, 0.99); DD without reduction without limited opening 0.54 (0.44, 0.62) and 0.79 (0.74, 0.83); degenerative joint disease (clinical criteria) 0.55 (0.47, 0.62) and 0.61 (0.56, 0.65). In the authors' words: 'excellent validity was confirmed for DD without reduction with limited opening' and 'The validity for the other disc displacements was inadequate'. For the TMD Pain Screener the paper gives 'sensitivity and specificity ≥ 0.95', citing its reference 46; it gives no confidence limits for it. The running text gives no values for headache attributed to TMD (it says only that its diagnostic algorithm 'has been previously published') or for subluxation; they may be in the image-only Tables 2 and 3. Local myalgia and myofascial pain, the other two types of myalgia, have no validity values: their criterion validity 'has not been established' (see Limitations). As printed, the targets appear as '≥ 0.70' and '≥ 0.95' in the Abstract and Materials and Methods and as 'sensitivity ≥ 70% and specificity ≥ 95%' in the Results, and the Discussion gives the closed-lock values as 'sensitivity 80%; specificity 97%'. On interval widths the Results say: 'The total width of all confidence intervals was &lt; 0.20, except for disc displacement with reduction with intermittent locking for which the total interval was 0.30.' Table 4 on PMC prints 'Sublaxation' and 'Ostronecrosis' (for subluxation and osteonecrosis). Inter-examiner reliability (kappa with 95% confidence limits): myalgia 0.94 (0.83, 1.00), myofascial pain with referral 0.85 (0.55, 1.00), arthralgia 0.86 (0.75, 0.97), DD with reduction 0.58 (0.33, 0.84), DD without reduction without limited opening 0.84 ('manifested an excellent kappa of 0.84, although the confidence limits were wide (0.38, 1.00)'), degenerative joint disease 0.33 (0.01, 0.65), crepitus 0.3 (0.00, 0.61). For the joint diagnoses the authors add that detection of intracapsular diagnoses, 'based only on clinical signs and symptoms, was too low for most reliability estimates to be credible' (see Limitations). The Abstract gives 'sensitivity ≥ 0.86, specificity ≥ 0.98' for 'the most common pain-related TMD' and says that inter-examiner reliability 'for the clinical assessment associated with the validated DC/TMD criteria for pain-related TMD' 'is excellent (kappa ≥ 0.85)'. Our reading: the Abstract does not name the diagnoses, but these floors match the three pain diagnoses with values above; Table 2, which carries the same name, is an image, and the Results say it also presents the criteria for local myalgia and myofascial pain 'for completeness'. The readable text gives no predictive values or likelihood ratios (Tables 2 and 3 were not read).",
+   "zh": "效度，照原文（估计值及 95% 置信限；目标值敏感度 0.70、特异度 0.95）。疼痛相关的 TMD：肌痛敏感度 0.90（0.87, 0.94），特异度 0.99（0.97, 1.00）；伴牵涉痛的肌筋膜痛 0.86（0.79, 0.94）和 0.98（0.97, 0.99）；关节痛 0.89（0.84, 0.92）和 0.98（0.95, 0.99）。关节内紊乱：不可复性关节盘移位（DD）伴张口受限 0.80（0.63, 0.90）和 0.97（0.95, 0.98）；可复性 DD 0.34（0.28, 0.41）和 0.92（0.89, 0.94）；可复性 DD 伴间歇性绞锁 0.38（0.24, 0.54）和 0.98（0.96, 0.99）；不可复性 DD 不伴张口受限 0.54（0.44, 0.62）和 0.79（0.74, 0.83）；退行性关节病（临床标准）0.55（0.47, 0.62）和 0.61（0.56, 0.65）。作者原话：“不可复性 DD 伴张口受限的效度确认为优秀”，“其他关节盘移位的效度不足”。对 TMD 疼痛筛查问卷，论文给出“敏感度和特异度 ≥ 0.95”，出处标为它的文献 46，没有给置信限。正文没有给出 TMD 所致头痛（只说它的诊断算法“已经发表”）和半脱位的数值，可能在只有图片的表 2 和表 3 里。肌痛的另外两个类型，局部肌痛和肌筋膜痛，没有效度数值：它们的效标效度“尚未确立”（见“局限”）。原文写法：摘要和方法部分把目标值写成“≥ 0.70”和“≥ 0.95”，结果部分写成“敏感度 ≥ 70%、特异度 ≥ 95%”；讨论部分把闭锁的数值写成“敏感度 80%；特异度 97%”。关于区间宽度，结果部分说：“所有置信区间的总宽度都 &lt; 0.20，只有可复性关节盘移位伴间歇性绞锁例外，其总区间为 0.30。”PMC 上的表 4 印作“Sublaxation”和“Ostronecrosis”（即 subluxation 和 osteonecrosis）。检查者间信度（kappa 及 95% 置信限）：肌痛 0.94（0.83, 1.00），伴牵涉痛的肌筋膜痛 0.85（0.55, 1.00），关节痛 0.86（0.75, 0.97），可复性 DD 0.58（0.33, 0.84），不可复性 DD 不伴张口受限 0.84（“表现出优秀的 kappa 0.84，但置信限很宽（0.38, 1.00）”），退行性关节病 0.33（0.01, 0.65），摩擦音 0.3（0.00, 0.61）。对关节内诊断，作者补充说，仅凭临床体征和症状检出的关节囊内诊断太少，“大多数信度估计不可信”（见“局限”）。摘要给“最常见的疼痛相关 TMD”的数值是“敏感度 ≥ 0.86，特异度 ≥ 0.98”，并说“与经验证的 DC/TMD 疼痛相关 TMD 标准相关的临床评估”的检查者间信度“优秀（kappa ≥ 0.85）”。我们的解读：摘要没有写明是哪些诊断，但这些下限与上面给出数值的三个疼痛诊断相符；同名的表 2 是图片，结果部分说它“为完整起见”也列出了局部肌痛和肌筋膜痛的标准。可读的正文没有给出预测值或似然比（表 2 和表 3 没有读到）。"
+  },
+  "limitations": {
+   "en": "The authors' own: 'The low sensitivity for the diagnostic algorithms for DD and DJD suggests these criteria be limited to providing provisional diagnoses', and MRI is required for a definitive diagnosis of DD and CT for degenerative joint disease. The one exception, DD without reduction with limited opening, has its own caveat: 'the criteria for DD without reduction with limited opening have not been assessed in subjects with other causes of limited opening such as adhesions, coronoid hyperplasia, or muscle contracture.' For the less common TMD in the expanded taxonomy (Table 4), 'Although these criteria have content validity, their criterion validity has not been assessed'. For two of the common pain diagnoses the paper says: 'Although the diagnostic criteria for local myalgia and myofascial pain, as types of myalgia, have content validity, the criterion validity has not been established.' On reliability, the authors write that detection of intracapsular diagnoses, 'based only on clinical signs and symptoms, was too low for most reliability estimates to be credible', because these diagnoses were uncommon in 'the convenience sample used for this reliability study'; the paper reports that this sample held no case of DD without reduction with limited opening, so that diagnosis has no reliability estimate here. The paper has no separate limitations section. Future Directions says the protocol 'has limitations': 'It is now recognized that TMD are a heterogenous group with manifestations well beyond the signs and symptoms associated with the current Axis I diagnoses', and 'TMD are frequently associated with complaints indicating one or more other persistent pain conditions.' The same section says the protocol 'needs to be further tested and periodically reassessed' and encourages the wider TMD community to develop assessment tools 'for use in children and adolescents' and to validate the DC/TMD 'in diverse settings'. With each refinement of the algorithms, the Validation Project team 'used the available dataset and reference standards from that project to document new estimates of diagnostic validity'. Our reading, not the authors': the paper describes no separate test sample, so the estimates may be optimistic in a new sample; the sample had far more cases than controls (614 against 91); and for the pain diagnoses the reference standard rests on a history and examination, since imaging does not show pain (Table 1 mentions 'reference standard examiners', but the paper does not say who they were or whether they were blinded to the index test).",
+   "zh": "作者自己指出的：“DD 和退行性关节病诊断算法的敏感度低，说明这些标准只能给出初步诊断”，DD 的确定诊断需要 MRI，退行性关节病需要 CT。唯一的例外，不可复性 DD 伴张口受限，也有它的保留：“不可复性 DD 伴张口受限的标准尚未在因其他原因（如粘连、冠突增生或肌挛缩）张口受限的受试者中评估。”对扩展分类（表 4）中较少见的 TMD，“这些标准虽有内容效度，但效标效度尚未评估”。对两个常见的疼痛诊断，论文说：“局部肌痛和肌筋膜痛作为肌痛的类型，其诊断标准虽有内容效度，但效标效度尚未确立。”关于信度，作者写道，仅凭临床体征和症状检出的关节囊内诊断太少，“大多数信度估计不可信”，因为这类诊断在“这项信度研究所用的方便样本”中很少；论文报告这个样本里没有不可复性 DD 伴张口受限的病例，所以这一诊断在本文中没有信度估计。论文没有单独的局限性一节。“未来方向”一节说这个流程“有其局限”：“现在已经认识到，TMD 是一组异质性的疾病，其表现远远超出与现有第一轴诊断相关的体征和症状”，而且“TMD 常伴有提示一种或多种其他持续性疼痛状况的主诉”。该节还说这个流程“需要进一步检验并定期重新评估”，并鼓励更广泛的 TMD 学界开发“用于儿童和青少年”的评估工具，并在“多种场景”中验证 DC/TMD。算法每修订一次，验证项目团队都“用该项目现有的数据集和参考标准记录新的诊断效度估计”。我们的解读，不是作者的：论文没有描述另外的检验样本，所以换一个样本时这些估计可能偏高；样本中病例远多于对照（614 对 91）；对疼痛诊断来说，参考标准依靠的是病史和检查，因为影像显示不出疼痛（表 1 提到“参考标准检查者”，但论文没有说明他们是谁、是否对被评价的检查设盲）。"
+  },
+  "applicability": {
+   "en": "The Abstract concludes: 'The recommended evidence-based new DC/TMD protocol is appropriate for use in both clinical and research settings.' For a physiotherapist the paper supplies a shared language and a protocol 'intended for use within any clinical setting'. Pain diagnoses (myalgia, arthralgia) can be made from the history and examination, provided the provoked pain is familiar. A closed lock with limited opening can be named clinically as a working diagnosis; the other disc displacements and degenerative joint disease named by examination alone are provisional, and a negative examination does not rule them out. Imaging: 'Although the validity data identifies the need for imaging to obtain a definitive TMJ-related diagnosis, imaging should not be used routinely but rather considered when it is important to a specific patient or a research question' (Conclusion), and for disc displacement the authors base 'the need for a definitive DD diagnosis, and thus the indication to use imaging' on 'whether the information gained will change the patient's treatment plan or prognosis.' Screening: 'The Axis I TMD Pain Screener is recommended for all patients in any clinical setting'; for Axis II, the screening set's 'use is recommended when triage indicates a pain disorder is present, and their use should be considered mandatory in cases of persistent pain lasting 6 months or longer or in the presence of prior unsuccessful treatment(s).' Our reading: the validity numbers come from three research sites with an expert reference standard; the reliability numbers come from a convenience sample of 46 patients examined by 6 examiners in the TMJ Impact Project, the Validation Project's follow-up study, and the paper does not say where or at how many sites; the paper reports no testing in primary care. The authors themselves note that other causes of limited opening were not assessed and, in Future Directions, encourage work on assessment tools for children and adolescents and on validation in diverse settings (see Limitations).",
+   "zh": "摘要的结论：“推荐的、有证据支持的新 DC/TMD 流程适用于临床和研究。”对物理治疗师来说，这篇论文提供了一套共同语言，以及一个“可用于任何临床场景”的流程。疼痛诊断（肌痛、关节痛）可以凭病史和检查作出，前提是诱发的疼痛是患者熟悉的疼痛。伴张口受限的闭锁可以在临床上作为工作诊断；仅凭检查得出的其他关节盘移位和退行性关节病只是初步诊断，检查阴性也不能排除。影像：“虽然效度数据表明确定颞下颌关节相关诊断需要影像，但影像不应常规使用，而应在对具体患者或研究问题重要时才考虑”（结论），对关节盘移位，作者说是否需要确定诊断、从而是否需要做影像，取决于“所得信息是否会改变患者的治疗计划或预后”。筛查：“第一轴 TMD 疼痛筛查问卷推荐用于任何临床场景的所有患者”；第二轴方面，筛查组“在分诊提示存在疼痛性疾病时推荐使用，对持续 6 个月或以上的疼痛，或以往治疗无效的情况，应视为必须使用”。我们的解读：效度数字来自三个有专家参考标准的研究点；信度数字来自验证项目的后续研究 TMJ Impact Project 中由 6 名检查者检查的 46 名患者的方便样本，论文没有说明在哪里、在几个研究点收集；论文没有报告在基层医疗中的检验。作者自己指出其他原因造成的张口受限没有评估过，并在“未来方向”中鼓励开发用于儿童和青少年的评估工具、在多种场景中验证（见“局限”）。"
+  },
+  "terms": [
+   {
+    "term": {
+     "en": "Sensitivity",
+     "zh": "敏感度"
+    },
+    "explanation": {
+     "en": "Of the people who have the disorder by the reference standard, the share whom the criteria call positive. A sensitivity of 0.34 means the criteria miss about two in three.",
+     "zh": "按参考标准确实有这种疾病的人中，被标准判为阳性的比例。敏感度 0.34 表示大约每三人漏掉两人。"
+    }
+   },
+   {
+    "term": {
+     "en": "Specificity",
+     "zh": "特异度"
+    },
+    "explanation": {
+     "en": "Of the people who do not have the disorder by the reference standard, the share whom the criteria call negative.",
+     "zh": "按参考标准没有这种疾病的人中，被标准判为阴性的比例。"
+    }
+   },
+   {
+    "term": {
+     "en": "Reference standard",
+     "zh": "参考标准"
+    },
+    "explanation": {
+     "en": "The best available way of deciding who really has the disorder, against which the test is judged. Here, two experts at each site agreeing on a diagnosis from a full history, examination and imaging.",
+     "zh": "用来判定谁真正患病、并据此评价被检验方法的最佳方法。本文是每个研究点两名专家依据完整病史、检查和影像协商一致的诊断。"
+    }
+   },
+   {
+    "term": {
+     "en": "Familiar pain",
+     "zh": "熟悉的疼痛"
+    },
+    "explanation": {
+     "en": "Pain brought on by the examiner that the patient recognises as like or similar to the pain they came with. A provoked pain counts towards a DC/TMD pain diagnosis only if it is familiar.",
+     "zh": "检查者诱发的、患者认得出与自己就诊时的疼痛相同或相似的疼痛。只有熟悉的疼痛才计入 DC/TMD 的疼痛诊断。"
+    }
+   },
+   {
+    "term": {
+     "en": "Axis I and Axis II",
+     "zh": "第一轴与第二轴"
+    },
+    "explanation": {
+     "en": "Axis I: the physical diagnosis (pain disorders and joint disorders). Axis II: pain intensity, pain-related disability, psychological distress, jaw function and oral habits.",
+     "zh": "第一轴：躯体诊断（疼痛性疾病和关节疾病）。第二轴：疼痛强度、疼痛导致的功能障碍、心理困扰、下颌功能和口腔习惯。"
+    }
+   },
+   {
+    "term": {
+     "en": "Provisional diagnosis",
+     "zh": "初步诊断"
+    },
+    "explanation": {
+     "en": "A working diagnosis that still needs confirmation. In the paper, the history leads to a provisional diagnosis that the examination confirms or refutes, and disc displacement and degenerative joint disease diagnosed by examination without imaging stay provisional until imaging confirms them; the exception is disc displacement without reduction with limited opening, for which 'the clinical evaluation may be sufficient for the initial working diagnosis'.",
+     "zh": "仍需确认的工作诊断。论文中，病史先得出初步诊断，再由检查确认或排除；不做影像、仅凭检查得出的关节盘移位和退行性关节病诊断，在影像确认之前都是初步诊断，但不可复性关节盘移位伴张口受限除外，论文说这一诊断“临床评估可能足以作出初始工作诊断”。"
+    }
+   },
+   {
+    "term": {
+     "en": "Kappa",
+     "zh": "kappa 系数"
+    },
+    "explanation": {
+     "en": "A measure of how well two examiners agree beyond what chance alone would give; 1 is perfect agreement. A wide confidence interval means the estimate is uncertain.",
+     "zh": "衡量两名检查者在机会一致之外的一致程度；1 表示完全一致。置信区间宽说明估计不确定。"
+    }
+   }
+  ],
+  "sources": [
+   "pmc-schiffman-2014"
+  ]
+ },
+ "sources": [
+  {
+   "id": "pmc-schiffman-2014",
+   "title": "Schiffman E et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications. PubMed Central, author manuscript PMC4478082",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478082/"
+  }
+ ]
+}

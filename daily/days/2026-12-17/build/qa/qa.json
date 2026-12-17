@@ -1,0 +1,26 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-17/build/2026-12-17-第10周-DC-TMD论文精读与颞下颌关节.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-paper-dc-tmd",
+    "consolidate-tmj-joint"
+  ],
+  "figures": 3,
+  "say_buttons": 100,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-17/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-17/build/qa/chapter-new-paper-dc-tmd.png",
+    "/home/claude/dpt-study/daily/days/2026-12-17/build/qa/chapter-consolidate-tmj-joint.png",
+    "/home/claude/dpt-study/daily/days/2026-12-17/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-17/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-17/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-17/build/qa/figure-03.png"
+  ],
+  "flashcards": 0
+}

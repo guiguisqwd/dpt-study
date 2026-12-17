@@ -2,6 +2,40 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-17",
+   "day": null,
+   "week": 10,
+   "chapter": "tmj",
+   "kind": "supplement",
+   "out": "2026-12-17-第10周-DC-TMD论文精读与颞下颌关节",
+   "title": {
+    "zh": "论文精读：颞下颌关节紊乱诊断标准（DC/TMD）· 颞下颌关节的关节盘、韧带与运动",
+    "en": "Reading the DC/TMD paper (diagnostic criteria for temporomandibular disorders) · the temporomandibular joint, its disc, ligaments and movements"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "循证方法学/诊断准确性研究",
+     "循证方法学/信度与效度",
+     "检查评估/头面部/颞下颌关节",
+     "病理学/头面部/颞下颌关节/关节盘移位",
+     "解剖学/头面部/颞下颌关节",
+     "运动学/生物力学/头面部/颞下颌关节"
+    ],
+    "horizontal": [
+     "论文精读",
+     "敏感度与特异度",
+     "来源不一致",
+     "看图标注",
+     "结构→病理→干预链"
+    ]
+   },
+   "figures": 3,
+   "path": "daily/2026-12-17/index.html",
+   "md": "daily/2026-12-17/2026-12-17-第10周-DC-TMD论文精读与颞下颌关节.md"
+  },
+  {
    "date": "2026-12-16",
    "day": null,
    "week": 10,
