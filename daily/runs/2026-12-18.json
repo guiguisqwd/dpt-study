@@ -1,0 +1,442 @@
+{
+ "date": "2026-12-18",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-18T02:10:19+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 10,
+      "chapter": "tmj",
+      "entries": [
+       [
+        "N-7",
+        [
+         "Mouth opening measurement",
+         "Opening path observation",
+         "Joint palpation through the ear",
+         "Masseter and temporalis palpation",
+         "Trigeminal nerve screen",
+         "Facial nerve screen"
+        ],
+        [
+         "F-1"
+        ]
+       ],
+       [
+        "O-6",
+        [
+         "Rotation then translation 张口先转动后滑动",
+         "Lateral excursion 侧方运动"
+        ],
+        [
+         "F-12"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-18T03:04:59+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-18/content.json",
+      "figures": "daily/days/2026-12-18/figures.py",
+      "fingerprint": "df0b1ceea5ff4ef3"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-19T19:22:44+00:00",
+     "evidence": {
+      "svgs": [
+       "01-张口度测量步骤.svg",
+       "02-张口轨迹观察.svg",
+       "03-颞下颌关节触诊.svg",
+       "04-咬肌和颞肌触诊.svg",
+       "05-三叉神经筛查.svg",
+       "06-面神经筛查.svg",
+       "07-六项检查的准确性与信度.svg",
+       "08-张口两阶段-重画.svg",
+       "09-侧方运动-上面观.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-19T19:22:44+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-19T19:22:44+00:00",
+     "evidence": {
+      "date": "2026-12-18",
+      "out": "2026-12-18-第10周-下颌与脑神经六项检查与张口两阶段",
+      "chapters": 2,
+      "figure_occurrences": 9,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04",
+       "05",
+       "06",
+       "07",
+       "08",
+       "09"
+      ],
+      "model_links": [],
+      "html_bytes": 685990
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-19T19:22:58+00:00",
+     "evidence": {
+      "figures": 9,
+      "say_buttons": 154,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 65
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-19T19:24:16+00:00",
+     "evidence": {
+      "viewed": 65,
+      "notes": "Read every screenshot with the Read tool on the build after fact-check round 5 (all 65: top, mobile top, 34 views of chapter 01, 12 of chapter 02, both halves of figures 01-08 and figure 09). After the round 6 and round 7 fixes the new screenshots were pixel-diffed against that set, and all 43 changed views were read again in their final form (chapter 01 views 6, 12 and 17-34, all 12 views of chapter 02, figures 01-2, 03-1, 05, 06, 07, 08 and 09; most chapter changes are text reflow and font ras",
+      "fixed": [
+       "Figure 01 D: lower central incisor was retroclined; now proclined (rotated +22 degrees) with the gum moved back over the root",
+       "Figure 01 D: 'Lower central incisor' label moved above the lower gum (it overlapped the gum edge) and its leader shortened into the crown",
+       "Figure 03 C: the patient's left little finger had its nail on the nose side (pad backward); both nails now on the ear side, pads forward",
+       "Figure 07: the Chinese note no longer leaves an opening bracket at a line end (wrap rule in cardn)",
+       "Figure 08: added a key swatch for the fine brown dashes (front of the capsule); panel B key and footer say grey dashes = closed position",
+       "Figure 08 caption (EN and ZH) names both dashed lines",
+       "Text rounds 5-6: opening-path numbers cell, Bell phenomenon sentence, Vilanova 2015 group sizes, 'pain on palpation mostly agreed a little less well' wording in the summary, figure 07 note and take-home"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-19T19:24:17+00:00",
+     "evidence": {
+      "entries": 28,
+      "learned_acupoints": 28,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-18/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-19T19:24:17+00:00",
+     "evidence": {
+      "cards": 57,
+      "acupoints": 40,
+      "muscles": 17,
+      "due_on_2026-12-18": 0
+     }
+    }
+   },
+   "started": "2026-12-18T02:10:19+00:00",
+   "fingerprint": "4b1a410d7efd7ab7"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-18T02:10:19+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T02:10:20+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-18T03:04:59+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T03:04:59+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T03:04:59+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "failed"
+  },
+  {
+   "at": "2026-12-18T03:07:37+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T03:07:37+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T03:07:38+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T03:07:47+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T03:07:47+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-18T04:13:00+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T04:13:00+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T04:13:00+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T04:13:10+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T04:13:10+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-18T05:09:51+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:09:51+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:09:51+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:10:01+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:10:01+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-18T05:47:14+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:47:14+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:47:14+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:47:27+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T05:47:27+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-18T07:52:47+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T07:52:47+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T07:52:47+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T07:53:00+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T07:53:00+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-18T08:30:11+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T08:30:11+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T08:30:11+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T08:30:23+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-18T08:30:23+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-19T19:04:38+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:04:39+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:04:39+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:04:58+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:04:58+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-19T19:22:44+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:22:44+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:22:44+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:22:58+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:22:58+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-19T19:24:16+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:24:17+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:24:17+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 10,
+ "chapter": "tmj",
+ "out": "2026-12-18-第10周-下颌与脑神经六项检查与张口两阶段"
+}

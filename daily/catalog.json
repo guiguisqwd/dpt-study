@@ -2,6 +2,45 @@
  "schema": "dpt-daily-catalog/1",
  "entries": [
   {
+   "date": "2026-12-18",
+   "day": null,
+   "week": 10,
+   "chapter": "tmj",
+   "kind": "supplement",
+   "out": "2026-12-18-第10周-下颌与脑神经六项检查与张口两阶段",
+   "title": {
+    "zh": "下颌与两条脑神经的六项检查：做法、阳性与数字 · 口述：张口两阶段与侧方运动",
+    "en": "Six examination procedures for the jaw and the trigeminal and facial nerves · aloud: opening in two stages and lateral excursion"
+   },
+   "acupoints": [],
+   "muscles": [],
+   "tags": {
+    "vertical": [
+     "检查评估/头面部/颞下颌关节",
+     "检查评估/头面部/张口度与张口轨迹",
+     "检查评估/头面部/咀嚼肌触诊",
+     "检查评估/神经/脑神经筛查",
+     "检查评估/鉴别诊断与红旗征",
+     "神经科学/周围神经/三叉神经",
+     "神经科学/周围神经/面神经",
+     "循证方法学/诊断准确性",
+     "循证方法学/测量信度",
+     "运动学/生物力学/头面部/颞下颌关节"
+    ],
+    "horizontal": [
+     "特殊检查",
+     "敏感度与特异度",
+     "结构→检查链",
+     "来源不一致",
+     "步骤示意图",
+     "口述练习"
+    ]
+   },
+   "figures": 9,
+   "path": "daily/2026-12-18/index.html",
+   "md": "daily/2026-12-18/2026-12-18-第10周-下颌与脑神经六项检查与张口两阶段.md"
+  },
+  {
    "date": "2026-12-17",
    "day": null,
    "week": 10,
