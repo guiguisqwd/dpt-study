@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-19",
+ "phases": {
+  "evening": {
+   "steps": {
+    "plan": {
+     "status": "done",
+     "at": "2026-12-19T19:26:21+00:00",
+     "evidence": {
+      "kind": "supplement",
+      "week": 10,
+      "chapter": "tmj",
+      "entries": [
+       [
+        "quiz",
+        [
+         "本周新旧混合小测"
+        ],
+        [
+         "F-6"
+        ]
+       ],
+       [
+        "review",
+        [
+         "跨周间隔复习"
+        ],
+        [
+         "F-10"
+        ]
+       ]
+      ]
+     }
+    },
+    "author": {
+     "status": "done",
+     "at": "2026-12-19T20:00:34+00:00",
+     "evidence": {
+      "content": "daily/days/2026-12-19/content.json",
+      "figures": "daily/days/2026-12-19/figures.py",
+      "fingerprint": "e63f9d95eeaeb5d1"
+     }
+    },
+    "figures": {
+     "status": "done",
+     "at": "2026-12-20T01:10:35+00:00",
+     "evidence": {
+      "svgs": [
+       "01-面部七穴-编号自测.svg",
+       "02-下颌骨标志-编号自测.svg",
+       "03-下颌神经颞下窝分支-编号自测.svg",
+       "04-颞下颌关节与韧带-编号自测.svg"
+      ]
+     }
+    },
+    "validate": {
+     "status": "done",
+     "at": "2026-12-20T01:10:35+00:00",
+     "evidence": "schema dpt-daily-pack/2: 0 problems"
+    },
+    "build": {
+     "status": "done",
+     "at": "2026-12-20T01:10:35+00:00",
+     "evidence": {
+      "date": "2026-12-19",
+      "out": "2026-12-19-第10周-本周小测与间隔复习",
+      "chapters": 2,
+      "figure_occurrences": 4,
+      "figures": [
+       "01",
+       "02",
+       "03",
+       "04"
+      ],
+      "model_links": [],
+      "html_bytes": 403716
+     }
+    },
+    "qa": {
+     "status": "done",
+     "at": "2026-12-20T01:10:41+00:00",
+     "evidence": {
+      "figures": 4,
+      "say_buttons": 37,
+      "mobile_scroll_width": 390,
+      "flashcards": 0,
+      "views": 29
+     }
+    },
+    "visual_review": {
+     "status": "done",
+     "at": "2026-12-20T01:11:22+00:00",
+     "evidence": {
+      "viewed": 29,
+      "notes": "Read all 29 screenshots after the round-6 build. Top and mobile headers show the title, the 38-item count and the three-step plan. The key-terms panel above the quiz now has 25 terms; the eight terms that would fill Part 2 blanks (Frontalis, Facial artery, Chorda tympani, Otic ganglion, Fibrocartilage, Retrodiscal tissue, Rotation, Translation) render in a pronunciation table after Part 4, with stress, IPA and dictionary links. Parts 1 to 4 render question first, English before Chinese, answers ",
+      "fixed": [
+       "Fact-check rounds 1-6 (30, 9, 5, 15, 3, 3 findings): wrong Kenhub page, missing source names and 'our reading' marks, figure questions that gave away labels, ST4 tones, and earlier options or answers that gave away later blanks, all fixed in content.json",
+       "Figure 03 note no longer says 'below the foramen ovale', which gave away label 4",
+       "Key terms that completed Part 2 blanks moved from the panel above the quiz to a pronunciation table after it"
+      ]
+     }
+    },
+    "site": {
+     "status": "done",
+     "at": "2026-12-20T01:11:23+00:00",
+     "evidence": {
+      "entries": 29,
+      "learned_acupoints": 28,
+      "learned_muscles": 21,
+      "page": "site/public/daily/2026-12-19/index.html"
+     }
+    },
+    "cards": {
+     "status": "done",
+     "at": "2026-12-20T01:11:23+00:00",
+     "evidence": {
+      "cards": 57,
+      "acupoints": 40,
+      "muscles": 17,
+      "due_on_2026-12-19": 0
+     }
+    }
+   },
+   "started": "2026-12-19T19:26:21+00:00",
+   "fingerprint": "ef4df548b7c4542d"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-19T19:26:21+00:00",
+   "phase": "evening",
+   "step": "plan",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T19:26:21+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-19T20:00:34+00:00",
+   "phase": "evening",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:00:34+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:00:34+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:00:34+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:00:41+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:00:41+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-19T20:24:22+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:24:22+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:24:23+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:24:29+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:24:29+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-19T20:42:55+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:42:55+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:42:55+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:43:02+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T20:43:02+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-19T21:01:16+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T21:01:16+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T21:01:16+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T21:01:23+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-19T21:01:23+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-20T00:30:14+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:30:14+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:30:14+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:30:20+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:30:20+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-20T00:47:21+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:47:21+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:47:21+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:47:27+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T00:47:27+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-20T01:10:35+00:00",
+   "phase": "evening",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T01:10:35+00:00",
+   "phase": "evening",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T01:10:35+00:00",
+   "phase": "evening",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T01:10:41+00:00",
+   "phase": "evening",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T01:10:41+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-20T01:11:22+00:00",
+   "phase": "evening",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T01:11:23+00:00",
+   "phase": "evening",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-20T01:11:23+00:00",
+   "phase": "evening",
+   "step": "cards",
+   "status": "done"
+  }
+ ],
+ "kind": "supplement",
+ "week": 10,
+ "chapter": "tmj",
+ "out": "2026-12-19-第10周-本周小测与间隔复习"
+}
