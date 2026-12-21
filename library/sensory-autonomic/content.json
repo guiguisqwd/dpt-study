@@ -1,0 +1,5697 @@
+{
+ "schemaVersion": 1,
+ "sections": [
+  {
+   "id": "anatomy",
+   "title": {
+    "en": "Anatomy",
+    "zh": "解剖基础"
+   },
+   "overview": {
+    "en": "The receptor organs of sight, hearing and balance and the layout of the autonomic nervous system: the eyeball and orbit, the seven muscles of the orbit with their origins and insertions, the external, middle and inner ear with the two muscles of the middle ear, and where the sympathetic and parasympathetic neurons lie.",
+    "zh": "视觉、听觉和平衡觉的感受器官，以及自主神经系统的布局：眼球与眼眶，眶内七块肌肉的起止点，外耳、中耳和内耳及中耳的两块肌肉，交感和副交感神经元的位置。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.1 Three receptor organs and one visceral motor system",
+      "zh": "1.1 三个感受器官和一套内脏运动系统"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "This chapter covers three special senses and the autonomic nervous system. The eye turns light into nerve signals, the cochlea does the same for sound, and the vestibular organs report how the head moves and tilts. The autonomic system is the motor supply of smooth muscle, heart muscle and glands. The four meet constantly in practice: the pupil and the lens are driven by autonomic fibres, and gaze is held steady by a reflex from the inner ear to the eye muscles.",
+      "zh": "本章讲三种特殊感觉和自主神经系统。眼把光变成神经信号，耳蜗把声音变成神经信号，前庭器官报告头怎样转动和倾斜。自主神经系统是平滑肌、心肌和腺体的运动支配。四者在实际中紧密相连：瞳孔和晶状体由自主神经纤维控制，注视的稳定靠内耳到眼肌的反射维持。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The receptor organs and their muscles are described first. The pathways into the brain and the autonomic outflow follow in part 2, the reflexes in part 3, and bedside tests in part 4. The brainstem nuclei of the cranial nerves, the cortex and the spinal cord have their own chapters; here they appear only as stations on a pathway.",
+      "zh": "先讲感受器官和它们的肌肉。入脑的通路和自主神经的传出放在第 2 部分，反射放在第 3 部分，床旁检查放在第 4 部分。脑神经的脑干核团、大脑皮质和脊髓各有专章，本章只把它们当作通路上的站点。"
+     }
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.2 The eyeball",
+      "zh": "1.2 眼球"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The eyeball has three layers. The outer fibrous layer is the sclera and the cornea; the middle vascular layer is the choroid, the ciliary body and the iris; the inner layer is the retina. The sclera is the white of the eye, makes up about 85% of the fibrous layer and receives the extraocular muscles. The cornea is the transparent front window and bends incoming light.",
+      "zh": "眼球壁分三层：外层纤维膜是巩膜和角膜；中层血管膜是脉络膜、睫状体和虹膜；内层是视网膜。巩膜就是眼白，约占纤维膜的 85%，眼外肌附着在上面。角膜是前方透明的窗，使入射光折射。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-01"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The ciliary body holds the ciliary muscle, and the lens hangs from it by zonular fibres. When the ciliary muscle contracts, the tension in the fibres changes and the lens changes shape. The iris is a ring of smooth muscle around the pupil and sits between the cornea and the lens. Both muscles are under autonomic control.",
+      "zh": "睫状体内有睫状肌，晶状体靠睫状小带悬挂在睫状体上。睫状肌收缩时小带的张力改变，晶状体随之变形。虹膜是围绕瞳孔的一圈平滑肌，位于角膜和晶状体之间。这两处肌肉都受自主神经控制。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The retina has a pigmented outer layer and a neural inner layer that contains the photoreceptors. The macula is the central, heavily pigmented area; the fovea centralis in its centre has the highest density of light-detecting cells and gives sharp vision. The optic disc is where the optic nerve leaves the eye. It has no photoreceptors and produces the physiological blind spot. The fovea lies about 4 mm lateral to the optic disc.",
+      "zh": "视网膜分外层的色素层和内层的神经层，感光细胞在神经层。黄斑是中央色素最浓的区域；黄斑中心的中央凹感光细胞密度最高，负责精细视觉。视神经盘是视神经离开眼球的地方，没有感光细胞，形成生理盲点。中央凹位于视神经盘外侧约 4 毫米处。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Part",
+       "zh": "部位"
+      },
+      {
+       "en": "Position",
+       "zh": "位置"
+      },
+      {
+       "en": "What it does",
+       "zh": "作用"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Cornea",
+        "zh": "角膜"
+       },
+       {
+        "en": "Front of the fibrous layer",
+        "zh": "纤维膜前部"
+       },
+       {
+        "en": "Transparent; refracts incoming light",
+        "zh": "透明；折射入射光"
+       }
+      ],
+      [
+       {
+        "en": "Aqueous humour",
+        "zh": "房水"
+       },
+       {
+        "en": "Anterior chamber (cornea to iris) and posterior chamber (iris to ciliary processes)",
+        "zh": "前房（角膜到虹膜）和后房（虹膜到睫状突）"
+       },
+       {
+        "en": "Nourishes the front of the eye; drains through the trabecular meshwork at the base of the cornea, and blocked drainage can cause glaucoma",
+        "zh": "营养眼球前部；经角膜基部的小梁网流出，流出受阻可引起青光眼"
+       }
+      ],
+      [
+       {
+        "en": "Lens",
+        "zh": "晶状体"
+       },
+       {
+        "en": "Behind the pupil, in front of the vitreous body",
+        "zh": "瞳孔后方、玻璃体前方"
+       },
+       {
+        "en": "Changes shape to change its refractive power; clouding with age is a cataract",
+        "zh": "改变形状以改变屈光力；随年龄变混浊即白内障"
+       }
+      ],
+      [
+       {
+        "en": "Vitreous body",
+        "zh": "玻璃体"
+       },
+       {
+        "en": "Fills the posterior segment",
+        "zh": "充满眼球后段"
+       },
+       {
+        "en": "Transparent gel that supports the lens and holds the retina in place",
+        "zh": "透明胶状体，支撑晶状体并使视网膜贴附"
+       }
+      ],
+      [
+       {
+        "en": "Choroid",
+        "zh": "脉络膜"
+       },
+       {
+        "en": "Between sclera and retina",
+        "zh": "巩膜与视网膜之间"
+       },
+       {
+        "en": "Vessels that nourish the outer retina",
+        "zh": "血管丰富，营养视网膜外层"
+       }
+      ],
+      [
+       {
+        "en": "Retina",
+        "zh": "视网膜"
+       },
+       {
+        "en": "Inner layer",
+        "zh": "内层"
+       },
+       {
+        "en": "Photoreceptors turn light into nerve signals",
+        "zh": "感光细胞把光变成神经信号"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Blood reaches the eye mainly through the ophthalmic artery, a branch of the internal carotid artery. Its central retinal artery supplies the inner retina, and its occlusion causes rapid loss of vision. A swollen optic disc (papilloedema) is a sign of raised pressure inside the skull, because that pressure is transmitted along the sheath of the optic nerve.",
+      "zh": "眼球的血液主要来自眼动脉，它是颈内动脉的分支。其中的视网膜中央动脉供应视网膜内层，阻塞后视力迅速丧失。视神经盘水肿（视乳头水肿）是颅内压升高的体征，因为颅内压沿视神经鞘传到眼底。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "e-tma-eyeball",
+      "p-kenhub-visual-pathway"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.3 The orbit and its openings",
+      "zh": "1.3 眼眶及其开口"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The orbit is a four-sided bony pyramid with its apex at the optic canal and its base on the face. The medial wall and the floor are the weakest walls: in a blowout fracture the contents herniate into the ethmoid sinus or the maxillary sinus. The orbit holds the eyeball, the extraocular muscles, the optic nerve, the nerves of the eye muscles, the ophthalmic vessels and fat.",
+      "zh": "眼眶是四面的骨性锥体，尖在视神经管，底朝向面部。内侧壁和眶底最薄弱：爆裂性骨折时眶内容物疝入筛窦或上颌窦。眶内有眼球、眼外肌、视神经、眼肌的神经、眼血管和脂肪。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Wall or opening",
+       "zh": "壁或开口"
+      },
+      {
+       "en": "Bones or position",
+       "zh": "构成或位置"
+      },
+      {
+       "en": "Contents or note",
+       "zh": "通过的结构或说明"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Roof",
+        "zh": "眶顶"
+       },
+       {
+        "en": "Frontal bone and lesser wing of the sphenoid bone",
+        "zh": "额骨和蝶骨小翼"
+       },
+       {
+        "en": "Levator palpebrae superioris runs beneath it",
+        "zh": "上睑提肌在其下方走行"
+       }
+      ],
+      [
+       {
+        "en": "Floor",
+        "zh": "眶底"
+       },
+       {
+        "en": "Maxilla, palatine and zygomatic bone",
+        "zh": "上颌骨、腭骨和颧骨"
+       },
+       {
+        "en": "Maxillary sinus below; inferior oblique arises from its front",
+        "zh": "下方为上颌窦；下斜肌起于其前部"
+       }
+      ],
+      [
+       {
+        "en": "Medial wall",
+        "zh": "内侧壁"
+       },
+       {
+        "en": "Ethmoid, maxilla, lacrimal and sphenoid bone",
+        "zh": "筛骨、上颌骨、泪骨和蝶骨"
+       },
+       {
+        "en": "Ethmoid sinus behind it",
+        "zh": "后方为筛窦"
+       }
+      ],
+      [
+       {
+        "en": "Lateral wall",
+        "zh": "外侧壁"
+       },
+       {
+        "en": "Zygomatic bone and greater wing of the sphenoid bone",
+        "zh": "颧骨和蝶骨大翼"
+       },
+       {
+        "en": "Lateral rectus runs along it",
+        "zh": "外直肌沿其走行"
+       }
+      ],
+      [
+       {
+        "en": "Optic canal",
+        "zh": "视神经管"
+       },
+       {
+        "en": "Apex of the orbit",
+        "zh": "眶尖"
+       },
+       {
+        "en": "Optic nerve and ophthalmic artery",
+        "zh": "视神经和眼动脉"
+       }
+      ],
+      [
+       {
+        "en": "Superior orbital fissure",
+        "zh": "眶上裂"
+       },
+       {
+        "en": "Lateral to the optic canal",
+        "zh": "视神经管外侧"
+       },
+       {
+        "en": "Oculomotor nerve (CN III), trochlear nerve (CN IV), abducens nerve (CN VI); lacrimal, frontal and nasociliary nerves; superior ophthalmic vein",
+        "zh": "动眼神经（CN III）、滑车神经（CN IV）、展神经（CN VI）；泪腺神经、额神经和鼻睫神经；眼上静脉"
+       }
+      ],
+      [
+       {
+        "en": "Inferior orbital fissure",
+        "zh": "眶下裂"
+       },
+       {
+        "en": "Between lateral wall and floor",
+        "zh": "外侧壁与眶底之间"
+       },
+       {
+        "en": "Zygomatic branch of the maxillary nerve, inferior ophthalmic vein, sympathetic nerves",
+        "zh": "上颌神经的颧支、眼下静脉、交感神经"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "landmarks",
+     "ids": [
+      "optic-canal",
+      "superior-orbital-fissure",
+      "inferior-orbital-fissure",
+      "frontal-notch"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "e-tma-orbit"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.4 The extraocular muscles",
+      "zh": "1.4 眼外肌"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Seven muscles lie in the orbit: one lifts the eyelid and six move the eye. The four rectus muscles start from the common tendinous ring, a ring of fibrous tissue around the optic canal, and run straight forward to the front half of the sclera. The two oblique muscles reach the back half of the sclera from the front and medial side, so their pull is opposite in the vertical direction to that of the rectus muscle of the same name.",
+      "zh": "眶内有七块肌肉：一块上提眼睑，六块转动眼球。四条直肌起自总腱环（围绕视神经管的一圈纤维组织），直向前走行，止于巩膜前半部。两条斜肌从前内侧到达巩膜后半部，所以它们在垂直方向上的拉力与同名直肌相反。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-02"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The superior oblique is the only muscle that uses a pulley. Its tendon passes through the trochlea, a loop at the upper medial corner of the orbital rim, and turns back to the eye. The inferior oblique is the only one that starts at the front of the orbit, from the floor on the maxilla.",
+      "zh": "上斜肌是唯一用滑车的肌肉：肌腱穿过滑车（眶缘内上角的一个环）后折回眼球。下斜肌是唯一从眶前部起始的肌肉，起自眶底的上颌骨。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three cranial nerves supply the seven muscles. The trochlear nerve (CN IV) supplies the superior oblique, the abducens nerve (CN VI) supplies the lateral rectus, and the oculomotor nerve (CN III) supplies all the others. The Chinese memory line for this is given in part 5.",
+      "zh": "七块肌肉由三条脑神经支配：滑车神经（CN IV）支配上斜肌，展神经（CN VI）支配外直肌，其余都由动眼神经（CN III）支配。对应的中文口诀见第 5 部分。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "levator-palpebrae-superioris",
+      "superior-rectus",
+      "inferior-rectus",
+      "medial-rectus",
+      "lateral-rectus",
+      "superior-oblique",
+      "inferior-oblique"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "e-tma-eom",
+      "e-kenhub-eom"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.5 The external and middle ear",
+      "zh": "1.5 外耳和中耳"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The external ear collects sound and the middle ear passes it on as movement of three small bones. The auricle is cartilage except for the lobule; the tragus is the small flap in front of the opening. The external acoustic meatus runs an S-shaped course to the tympanic membrane, with cartilage in its outer third and temporal bone in its inner two thirds.",
+      "zh": "外耳收集声音，中耳把声音变成三块小骨的运动向内传递。耳廓除耳垂外都是软骨；耳屏是外耳道口前方的小突起。外耳道呈 S 形通向鼓膜，外三分之一为软骨，内三分之二为颞骨。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-03"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The middle ear is an air-filled space in the temporal bone between the tympanic membrane and the lateral wall of the inner ear. The malleus, the incus and the stapes form a chain across it: the handle of the malleus is attached to the tympanic membrane, the incus links the malleus to the stapes, and the base of the stapes fits into the oval window. The stapes is the smallest bone in the body.",
+      "zh": "中耳是颞骨内的含气腔，位于鼓膜和内耳外侧壁之间。锤骨、砧骨和镫骨连成一条听骨链横跨其中：锤骨柄附着在鼓膜上，砧骨连接锤骨和镫骨，镫骨底嵌入前庭窗。镫骨是人体最小的骨。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three neighbours explain the clinical problems of the middle ear. The auditory tube opens in its anterior wall and connects it with the nasopharynx; it equalises pressure but also lets infection climb in, more easily in children, whose tube is shorter and straighter. The mastoid air cells open into it from behind. The facial nerve bulges into its medial wall.",
+      "zh": "中耳的三个邻居解释了它的临床问题。咽鼓管开口于前壁，连通鼻咽部；它平衡气压，也让感染上行，儿童的咽鼓管短而直，更容易发生。乳突小房从后方与它相通。面神经在它的内侧壁上形成隆起。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two muscles guard the chain. The stapedius pulls on the stapes and the tensor tympani pulls on the malleus. Both contract in response to loud sound and reduce the vibration that reaches the inner ear; this is the acoustic reflex.",
+      "zh": "两块肌肉保护听骨链：镫骨肌拉镫骨，鼓膜张肌拉锤骨。两者遇强声都收缩，减少传到内耳的振动，这就是声反射。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "stapedius",
+      "tensor-tympani"
+     ]
+    },
+    {
+     "type": "landmarks",
+     "ids": [
+      "external-acoustic-meatus",
+      "mastoid-process",
+      "pyramidal-eminence",
+      "oval-window",
+      "round-window",
+      "petrous-part-of-the-temporal-bone",
+      "internal-acoustic-meatus"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "r-tma-external-ear",
+      "r-tma-middle-ear",
+      "r-kenhub-stapedius",
+      "r-kenhub-tensor-tympani"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.6 The inner ear",
+      "zh": "1.6 内耳"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The inner ear is a set of fluid-filled tubes inside the petrous part of the temporal bone. The bony labyrinth is the cavity in the bone: the cochlea in front, the vestibule in the middle and three semicircular canals behind. It contains perilymph. The membranous labyrinth is a closed system of ducts and sacs that floats inside it and contains endolymph.",
+      "zh": "内耳是颞骨岩部内一套充满液体的管道。骨迷路是骨内的腔隙：前方是耳蜗，中间是前庭，后方是三个半规管，内含外淋巴。膜迷路是悬浮在骨迷路内的封闭管囊系统，内含内淋巴。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-04"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cochlea makes about two and three-quarter turns around a bony core, the modiolus. The cochlear duct runs along it between two perilymph channels: the scala vestibuli above, continuous with the vestibule, and the scala tympani below, which ends at the round window. The organ of Corti sits on the basilar membrane, the floor of the cochlear duct, and holds the hair cells for hearing. The position of the activated hair cells along the membrane codes the pitch of a sound.",
+      "zh": "耳蜗围绕骨性蜗轴盘绕约两圈又四分之三。蜗管沿蜗轴走行，夹在两条外淋巴通道之间：上方是与前庭相通的前庭阶，下方是止于蜗窗的鼓阶。螺旋器（科蒂器）位于蜗管的底即基底膜上，内有听觉毛细胞。被激活的毛细胞在基底膜上的位置表示声音的音调。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vestibular part has five receptor organs on each side. Each semicircular duct has a swelling, the ampulla, that contains a ridge of hair cells capped by a gelatinous cupula; rotation of the head moves the endolymph and bends the cupula. The utricle and the saccule each contain a patch of hair cells, the macula, covered by a gelatinous membrane loaded with calcium carbonate crystals, the otoconia; linear acceleration and gravity drag the crystals and bend the hair cells.",
+      "zh": "前庭部分每侧有五个感受器。每个半规管有一个膨大即壶腹，里面有一条毛细胞嵴，上面盖着胶状的壶腹帽；头转动时内淋巴流动，使壶腹帽弯曲。椭圆囊和球囊各有一片毛细胞即囊斑，上面覆盖着载有碳酸钙晶体（耳石）的胶状膜；直线加速度和重力拖动耳石，使毛细胞弯曲。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Receptor organ",
+       "zh": "感受器"
+      },
+      {
+       "en": "Where it lies",
+       "zh": "位置"
+      },
+      {
+       "en": "What it senses",
+       "zh": "感受什么"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Organ of Corti",
+        "zh": "螺旋器"
+       },
+       {
+        "en": "Cochlear duct, on the basilar membrane",
+        "zh": "蜗管内，基底膜上"
+       },
+       {
+        "en": "Sound",
+        "zh": "声音"
+       }
+      ],
+      [
+       {
+        "en": "Anterior, posterior and lateral semicircular canals",
+        "zh": "前、后、外半规管"
+       },
+       {
+        "en": "Three ducts at near right angles; the anterior and posterior canals stand about 45 degrees from the sagittal plane, the lateral canal is tilted up about 30 degrees",
+        "zh": "三管近乎互相垂直；前、后半规管与矢状面约成 45 度，外半规管前端上抬约 30 度"
+       },
+       {
+        "en": "Angular acceleration (rotation of the head)",
+        "zh": "角加速度（头的转动）"
+       }
+      ],
+      [
+       {
+        "en": "Utricle",
+        "zh": "椭圆囊"
+       },
+       {
+        "en": "Vestibule; macula on its floor",
+        "zh": "前庭内；囊斑在底壁"
+       },
+       {
+        "en": "Linear acceleration in the horizontal plane and head tilt",
+        "zh": "水平方向的直线加速度和头的倾斜"
+       }
+      ],
+      [
+       {
+        "en": "Saccule",
+        "zh": "球囊"
+       },
+       {
+        "en": "Vestibule; macula on its medial wall",
+        "zh": "前庭内；囊斑在内侧壁"
+       },
+       {
+        "en": "Linear acceleration up and down",
+        "zh": "上下方向的直线加速度"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Each hair cell carries 70 to 100 stereocilia that step up in height toward one tall kinocilium. Bending toward the kinocilium increases the firing of the nerve fibre, and bending away decreases it. A canal on one side works with a partner on the other side that lies in the same plane, such as the right anterior canal with the left posterior canal, so the brain compares the two ears for every head movement.",
+      "zh": "每个毛细胞有 70 到 100 根静纤毛，向一根最长的动纤毛逐级升高。纤毛向动纤毛方向弯曲时神经纤维放电增加，背离时减少。一侧的半规管与对侧同一平面内的半规管配对，例如右前半规管与左后半规管，所以每次头部运动大脑都在比较两耳的信号。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Excess endolymph distends the membranous labyrinth in Ménière disease, which shows as attacks of vertigo, low-pitched tinnitus and hearing loss. The blood supply is the labyrinthine artery, usually a branch of the anterior inferior cerebellar artery.",
+      "zh": "梅尼埃病时内淋巴过多，膜迷路扩张，表现为发作性眩晕、低调耳鸣和听力下降。内耳的血供来自迷路动脉，通常是小脑下前动脉的分支。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "r-tma-inner-ear",
+      "r-kenhub-cochlea",
+      "v-physio-vestibular",
+      "p-tma-cn8"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.7 The plan of the autonomic nervous system",
+      "zh": "1.7 自主神经系统的总体结构"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Every autonomic pathway from the central nervous system to an organ has two neurons in series. The preganglionic neuron has its cell body in the brainstem or the spinal cord; the postganglionic neuron has its cell body in a ganglion outside it. The two divisions differ in where these cell bodies lie.",
+      "zh": "从中枢神经系统到器官的每条自主神经通路都由两级神经元串联而成。节前神经元的胞体在脑干或脊髓；节后神经元的胞体在中枢以外的神经节。两个分部的区别就在这些胞体的位置。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Feature",
+       "zh": "特点"
+      },
+      {
+       "en": "Sympathetic division",
+       "zh": "交感部"
+      },
+      {
+       "en": "Parasympathetic division",
+       "zh": "副交感部"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Preganglionic cell bodies",
+        "zh": "节前神经元胞体"
+       },
+       {
+        "en": "Lateral horn (intermediolateral column) of spinal cord segments T1 to L2 or L3",
+        "zh": "脊髓 T1 至 L2 或 L3 节段的侧角（中间外侧柱）"
+       },
+       {
+        "en": "Brainstem nuclei of cranial nerves III, VII, IX and X, and sacral spinal cord segments S2 to S4",
+        "zh": "脑干内第 III、VII、IX、X 对脑神经的核团，以及脊髓 S2 至 S4 节段"
+       }
+      ],
+      [
+       {
+        "en": "Ganglia",
+        "zh": "神经节"
+       },
+       {
+        "en": "Close to the spine: the sympathetic trunk beside the vertebral bodies and prevertebral ganglia around the branches of the abdominal aorta",
+        "zh": "靠近脊柱：椎体两旁的交感干，以及腹主动脉分支周围的椎前神经节"
+       },
+       {
+        "en": "Close to or inside the organ; postganglionic fibres are only 1 or 2 mm long",
+        "zh": "靠近器官或在器官壁内；节后纤维只有 1 至 2 毫米长"
+       }
+      ],
+      [
+       {
+        "en": "Transmitter at the organ",
+        "zh": "作用于器官的递质"
+       },
+       {
+        "en": "Norepinephrine for most fibres; acetylcholine for sweat glands and the muscles that raise hairs",
+        "zh": "大多数纤维为去甲肾上腺素；汗腺和立毛肌为乙酰胆碱"
+       },
+       {
+        "en": "Acetylcholine",
+        "zh": "乙酰胆碱"
+       }
+      ],
+      [
+       {
+        "en": "Reach",
+        "zh": "分布范围"
+       },
+       {
+        "en": "The whole body, including skin and vessels of the limbs",
+        "zh": "全身，包括四肢的皮肤和血管"
+       },
+       {
+        "en": "Head, thoracic, abdominal and pelvic organs; the vagus nerve carries about 75% of all parasympathetic fibres",
+        "zh": "头部和胸、腹、盆腔器官；迷走神经携带约 75% 的副交感纤维"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "All preganglionic fibres of both divisions release acetylcholine. The upper sacral limit of the parasympathetic outflow is given as S2 to S4 by anatomical sources and as S2 and S3 by one clinical manual.",
+      "zh": "两部的节前纤维都释放乙酰胆碱。副交感骶部传出的范围，解剖学资料写作 S2 至 S4，有一部临床手册写作 S2 和 S3。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-kenhub-sympathetic",
+      "a-msd-ans",
+      "a-wiki-trunk",
+      "a-kenhub-pelvic-splanchnic"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "innervation",
+   "title": {
+    "en": "Innervation and nerve course",
+    "zh": "神经支配与走行"
+   },
+   "overview": {
+    "en": "The pathways drawn station by station: the visual pathway from retina to occipital cortex and the pupillary light reflex, the auditory pathway to the temporal cortex, the vestibular nerve and its three outputs, and the sympathetic and parasympathetic outflow from spinal cord and brainstem to the organs, with the nerve of every muscle in this chapter.",
+    "zh": "逐站画出的通路：从视网膜到枕叶皮质的视觉通路和瞳孔对光反射，到颞叶皮质的听觉通路，前庭神经及其三条去路，从脊髓和脑干到器官的交感和副交感传出，以及本章每块肌肉的支配神经。"
+   },
+   "blocks": [
+    {
+     "type": "note",
+     "heading": {
+      "en": "C = Cervical; T = Thoracic; L = Lumbar; S = Sacral; CN = Cranial nerve",
+      "zh": "C = 颈部；T = 胸部；L = 腰部；S = 骶部；CN = 脑神经"
+     },
+     "paragraphs": [
+      {
+       "en": "C stands for cervical, T for thoracic, L for lumbar and S for sacral. In this chapter T1–L2 and S2–S4 name spinal cord segments, the levels of the cord that hold the autonomic cell bodies and send out the fibres. They are not vertebrae: the T1 vertebra is a bone, while the T1 segment is a slice of spinal cord with its pair of spinal nerves.",
+       "zh": "C 代表颈部，T 代表胸部，L 代表腰部，S 代表骶部。本章的 T1–L2 和 S2–S4 指脊髓节段，即含有自主神经元胞体并发出纤维的脊髓平面，不是椎骨：第 1 胸椎是骨，T1 节段是一段脊髓及其一对脊神经。"
+      },
+      {
+       "en": "Because the adult spinal cord is shorter than the vertebral column, a cord segment lies higher than the vertebra of the same number. The sacral segments S2–S4, for example, lie in the lowest part of the cord, far above the sacrum.",
+       "zh": "成人脊髓比脊柱短，所以脊髓节段的位置高于同序数的椎骨。例如骶髓 S2–S4 节段位于脊髓最下端，远在骶骨上方。"
+      },
+      {
+       "en": "CN with a Roman numeral names a cranial nerve: CN II is the optic nerve, CN III the oculomotor nerve, CN VII the facial nerve, CN VIII the vestibulocochlear nerve, CN IX the glossopharyngeal nerve and CN X the vagus nerve.",
+       "zh": "CN 加罗马数字表示脑神经：CN II 是视神经，CN III 是动眼神经，CN VII 是面神经，CN VIII 是前庭蜗神经，CN IX 是舌咽神经，CN X 是迷走神经。"
+      }
+     ],
+     "className": "nerve-levels"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.1 The visual pathway",
+      "zh": "2.1 视觉通路"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The visual pathway runs from the retina to the occipital lobe in four neurons, and half of its fibres cross at the optic chiasm. In the retina the photoreceptors pass the signal to bipolar cells and these to ganglion cells. About one million ganglion cell axons gather at the optic disc and form the optic nerve (CN II), which leaves the orbit through the optic canal.",
+      "zh": "视觉通路从视网膜到枕叶共四级神经元，其中一半纤维在视交叉处交叉。在视网膜内，感光细胞把信号传给双极细胞，再传给节细胞。约一百万条节细胞轴突在视神经盘汇集成视神经（CN II），经视神经管出眶。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-05"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Retina",
+        "zh": "视网膜"
+       },
+       "text": {
+        "en": "The image on the retina is reversed. Light from the left half of the visual field falls on the nasal retina of the left eye and the temporal retina of the right eye; light from the upper field falls on the lower retina.",
+        "zh": "视网膜上的像是倒置的。来自左半视野的光落在左眼的鼻侧视网膜和右眼的颞侧视网膜上；来自上方视野的光落在视网膜下部。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Optic nerve",
+        "zh": "视神经"
+       },
+       "text": {
+        "en": "Each optic nerve carries everything one eye sees. It is about 35 to 55 mm long and its fibres are myelinated by oligodendrocytes, so it is a tract of the central nervous system.",
+        "zh": "每条视神经携带一只眼看到的全部信息。它长约 35 至 55 毫米，纤维由少突胶质细胞形成髓鞘，所以它属于中枢神经系统的纤维束。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Optic chiasm",
+        "zh": "视交叉"
+       },
+       "text": {
+        "en": "The fibres from the nasal half of each retina cross to the other side; the fibres from the temporal half stay on their own side.",
+        "zh": "来自两眼鼻侧半视网膜的纤维交叉到对侧；来自颞侧半视网膜的纤维留在同侧。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Optic tract",
+        "zh": "视束"
+       },
+       "text": {
+        "en": "Behind the chiasm each optic tract carries the opposite half of the visual field from both eyes. It curves around the cerebral peduncle to the thalamus.",
+        "zh": "视交叉以后，每条视束携带来自双眼的对侧半视野信息，绕过大脑脚到达丘脑。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Lateral geniculate nucleus",
+        "zh": "外侧膝状体"
+       },
+       "text": {
+        "en": "The ganglion cell axons end in the lateral geniculate nucleus of the thalamus, which has six layers. Crossed fibres end in layers 1, 4 and 6 and uncrossed fibres in layers 2, 3 and 5.",
+        "zh": "节细胞轴突止于丘脑的外侧膝状体。它有六层：交叉纤维止于第 1、4、6 层，不交叉纤维止于第 2、3、5 层。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Optic radiation",
+        "zh": "视辐射"
+       },
+       "text": {
+        "en": "The optic radiation runs from the lateral geniculate nucleus to the cortex in two bundles. The lower bundle, Meyer loop, swings forward through the white matter of the temporal lobe and carries the opposite upper quadrant of the field; the upper bundle passes through the back of the internal capsule and carries the opposite lower quadrant.",
+        "zh": "视辐射从外侧膝状体到皮质，分两束。下束即迈耶袢，向前绕经颞叶白质，携带对侧上象限视野；上束经内囊后部走行，携带对侧下象限视野。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Primary visual cortex",
+        "zh": "初级视皮质"
+       },
+       "text": {
+        "en": "The primary visual cortex (Brodmann area 17) lies along the calcarine sulcus of the occipital lobe. Meyer loop ends on the lower bank in the lingual gyrus and the upper bundle on the upper bank in the cuneus; fibres from the macula end at the back of the area.",
+        "zh": "初级视皮质（布罗德曼 17 区）位于枕叶距状沟两岸。迈耶袢止于下岸的舌回，上束止于上岸的楔叶；黄斑纤维止于该区的后部。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-kenhub-visual-pathway",
+      "e-tma-orbit"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.2 The pupillary light reflex",
+      "zh": "2.2 瞳孔对光反射"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Light in one eye constricts both pupils, because the reflex centre in the midbrain sends its output to both sides. About 1% of ganglion cells contain their own light pigment and send their axons to the pretectal nucleus of the midbrain instead of the lateral geniculate nucleus. This branch of the pathway leaves the optic tract before the thalamus, so the reflex does not need the visual cortex.",
+      "zh": "光照一只眼，两侧瞳孔都缩小，因为中脑的反射中枢向两侧发出传出信号。约 1% 的节细胞自身含有感光色素，轴突不去外侧膝状体，而去中脑的顶盖前核。这条分支在到达丘脑之前离开视束，所以对光反射不需要视皮质。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-06",
+     "size": "medium"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Afferent limb",
+        "zh": "传入支"
+       },
+       "text": {
+        "en": "Retinal ganglion cells, the optic nerve, the optic chiasm and the optic tract carry the signal to the pretectal nucleus in the upper midbrain.",
+        "zh": "视网膜节细胞、视神经、视交叉和视束把信号送到中脑上部的顶盖前核。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Centre",
+        "zh": "中枢"
+       },
+       "text": {
+        "en": "Each pretectal nucleus projects to the Edinger–Westphal nucleus of both sides.",
+        "zh": "每侧顶盖前核向两侧的动眼神经副核（Edinger–Westphal 核）投射。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Efferent limb",
+        "zh": "传出支"
+       },
+       "text": {
+        "en": "Preganglionic parasympathetic fibres leave the Edinger–Westphal nucleus in the oculomotor nerve (CN III) and synapse in the ciliary ganglion in the orbit. Postganglionic fibres run in the short ciliary nerves to the sphincter pupillae.",
+        "zh": "副交感节前纤维自动眼神经副核发出，随动眼神经（CN III）走行，在眶内的睫状神经节换元。节后纤维经睫状短神经到瞳孔括约肌。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The response of the lit eye is the direct response and that of the other eye is the consensual response. The same efferent limb also drives the ciliary muscle, which is used when the eye focuses on a near object (part 3).",
+      "zh": "受光照的眼的反应叫直接对光反射，另一只眼的反应叫间接（交感性）对光反射。同一传出支也支配睫状肌，看近物调焦时使用（见第 3 部分）。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-wiki-light-reflex",
+      "p-kenhub-visual-pathway",
+      "a-tma-head-parasympathetic"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.3 The auditory pathway",
+      "zh": "2.3 听觉通路"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Sound from each ear reaches the cortex of both sides, because the pathway crosses partly at several levels of the brainstem. The first neurons have their cell bodies in the spiral ganglion inside the cochlea. Their axons form the cochlear nerve, which joins the vestibular nerve in the internal acoustic meatus as the vestibulocochlear nerve (CN VIII), crosses about 1 cm of the cranial cavity and enters the brainstem at the cerebellopontine angle.",
+      "zh": "每只耳的声音都到达两侧皮质，因为通路在脑干的几个平面上部分交叉。第一级神经元的胞体在耳蜗内的螺旋神经节，轴突组成蜗神经，在内耳道与前庭神经合成前庭蜗神经（CN VIII），在颅腔内走行约 1 厘米，于脑桥小脑角入脑干。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-07"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Cochlear nuclei",
+        "zh": "蜗神经核"
+       },
+       "text": {
+        "en": "Each cochlear nerve fibre divides to end in the ventral and the dorsal cochlear nuclei of the same side, at the junction of the pons and medulla.",
+        "zh": "每条蜗神经纤维分叉，止于同侧的蜗腹侧核和蜗背侧核，位于脑桥和延髓交界处。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Trapezoid body and superior olivary nucleus",
+        "zh": "斜方体和上橄榄核"
+       },
+       "text": {
+        "en": "Most fibres from the ventral nucleus cross in the trapezoid body to the superior olivary nucleus of the other side; some end in the superior olivary nucleus of the same side. This is the first place where signals from the two ears meet.",
+        "zh": "蜗腹侧核的大部分纤维经斜方体交叉到对侧上橄榄核，一部分止于同侧上橄榄核。这是两耳信号第一次汇合的地方。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Lateral lemniscus",
+        "zh": "外侧丘系"
+       },
+       "text": {
+        "en": "The lateral lemniscus is the ascending tract of the pathway. It carries crossed and uncrossed fibres from the cochlear nuclei and the superior olivary nuclei, so each side carries both ears.",
+        "zh": "外侧丘系是这条通路的上行纤维束，携带来自蜗神经核和上橄榄核的交叉和不交叉纤维，所以每侧都含有双耳的信息。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Inferior colliculus",
+        "zh": "下丘"
+       },
+       "text": {
+        "en": "All ascending auditory fibres converge on the inferior colliculus of the midbrain.",
+        "zh": "所有上行听觉纤维都汇聚到中脑的下丘。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Medial geniculate body",
+        "zh": "内侧膝状体"
+       },
+       "text": {
+        "en": "The inferior colliculus projects to the medial geniculate body of the thalamus on the same side, which refines the signal and exchanges fibres with the cortex.",
+        "zh": "下丘投射到同侧丘脑的内侧膝状体；它对信号进行加工，并与皮质有往返联系。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Primary auditory cortex",
+        "zh": "初级听皮质"
+       },
+       "text": {
+        "en": "The primary auditory cortex lies in the superior temporal gyrus, just under the lateral fissure, and is arranged by pitch.",
+        "zh": "初级听皮质位于颞上回、外侧裂的下方，按音调排列。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "This double representation has a practical result: a lesion above the cochlear nuclei rarely causes serious deafness in one ear. Hearing loss in one ear points to the ear itself or to the nerve.",
+      "zh": "这种双侧代表有一个实际后果：蜗神经核以上的病变很少造成一侧耳的严重耳聋。一侧听力下降提示病变在耳本身或在神经。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-tma-auditory",
+      "p-tma-cn8"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.4 The vestibular pathway",
+      "zh": "2.4 前庭通路"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vestibular nerve reports to the brainstem and the cerebellum, and its output goes mainly to motor systems. The first neurons have their cell bodies in the vestibular ganglion in the internal acoustic meatus. Its superior division serves the utricle and the anterior and lateral semicircular ducts; its inferior division serves the saccule and the posterior duct.",
+      "zh": "前庭神经向脑干和小脑报告，输出主要到运动系统。第一级神经元的胞体在内耳道内的前庭神经节。前庭神经上部分布于椭圆囊和前、外半规管；下部分布于球囊和后半规管。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The nerve enters the brainstem at the junction of the pons and medulla. Most fibres end in the four vestibular nuclei (superior, inferior, medial and lateral), and the rest go directly to the cerebellum. The nuclei also receive visual, proprioceptive and touch signals. Their output takes three main routes.",
+      "zh": "前庭神经在脑桥和延髓交界处入脑干。大部分纤维止于四个前庭核（上核、下核、内侧核和外侧核），其余直接进入小脑。前庭核还接受视觉、本体感觉和触觉信号。它们的输出主要有三条去路。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "To the eye muscle nuclei",
+        "zh": "到眼肌核团"
+       },
+       "paragraphs": [
+        {
+         "en": "Fibres to the abducens and oculomotor nuclei, linked by the medial longitudinal fasciculus, turn the eyes against the movement of the head. This is the vestibulo-ocular reflex.",
+         "zh": "到展神经核和动眼神经核的纤维，经内侧纵束相连，使眼球向头部运动的反方向转动，即前庭眼反射。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "To the spinal cord",
+        "zh": "到脊髓"
+       },
+       "paragraphs": [
+        {
+         "en": "The medial and lateral vestibulospinal tracts act on the muscles of the neck, trunk and limbs and keep the body upright when it is disturbed. This is the vestibulospinal reflex.",
+         "zh": "前庭脊髓内侧束和外侧束作用于颈部、躯干和四肢的肌肉，在身体受到干扰时保持直立，即前庭脊髓反射。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "To and from the cerebellum",
+        "zh": "与小脑的往返联系"
+       },
+       "paragraphs": [
+        {
+         "en": "The vestibulocerebellum, the flocculonodular lobe with part of the vermis, monitors vestibular performance and adjusts the strength of both reflexes.",
+         "zh": "前庭小脑（绒球小结叶和部分蚓部）监测前庭功能，调整两种反射的强度。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-physio-vestibular",
+      "p-tma-cn8",
+      "r-tma-inner-ear",
+      "v-wiki-vor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.5 The sympathetic outflow",
+      "zh": "2.5 交感神经的传出"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "All sympathetic fibres leave the spinal cord between T1 and L2 or L3 and are then distributed to the whole body by the sympathetic trunk. The preganglionic axon leaves the lateral horn through the anterior root, enters the spinal nerve and passes to the trunk in a white ramus communicans, which is myelinated.",
+      "zh": "所有交感纤维都从 T1 至 L2 或 L3 之间离开脊髓，再由交感干分布到全身。节前轴突自侧角经前根出脊髓，进入脊神经，再经有髓鞘的白交通支进入交感干。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-08"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The sympathetic trunk is a chain of ganglia on each side of the vertebral bodies from the base of the skull to the coccyx, where the two trunks meet in a single ganglion. Once in the trunk, a preganglionic fibre has three choices.",
+      "zh": "交感干是椎体两旁的一串神经节，从颅底延伸到尾骨，两侧交感干在尾骨前合成一个神经节。节前纤维进入交感干后有三条去路。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "stack",
+     "cards": [
+      {
+       "heading": {
+        "en": "Synapse in the trunk and return to a spinal nerve",
+        "zh": "在交感干内换元，返回脊神经"
+       },
+       "paragraphs": [
+        {
+         "en": "The postganglionic fibre rejoins the spinal nerve through a grey ramus communicans, which is unmyelinated, and travels with it to the vessels, sweat glands and hair muscles of the body wall and limbs. Fibres climb or descend in the trunk first, so every spinal nerve receives a grey ramus although only T1 to L2 give white rami.",
+         "zh": "节后纤维经无髓鞘的灰交通支返回脊神经，随它到达躯干壁和四肢的血管、汗腺和立毛肌。纤维先在交感干内上行或下行，所以虽然只有 T1 至 L2 发出白交通支，每条脊神经都接受灰交通支。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Ascend to the cervical ganglia",
+        "zh": "上行到颈部神经节"
+       },
+       "paragraphs": [
+        {
+         "en": "Fibres for the head arise from T1 to T6 and climb to the superior cervical ganglion in front of the C1–C4 vertebrae, the middle cervical ganglion at C6 and the inferior cervical ganglion at C7, which is often fused with the first thoracic ganglion. Postganglionic fibres follow the carotid arteries to the eye, the glands and the vessels of the head, and cardiac branches descend to the heart.",
+         "zh": "到头部的纤维起自 T1 至 T6，上行到位于第 1–4 颈椎前方的颈上神经节、平第 6 颈椎的颈中神经节和平第 7 颈椎的颈下神经节（后者常与第 1 胸神经节融合）。节后纤维沿颈动脉到达眼、腺体和头部血管，心支下行到心脏。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Pass through as a splanchnic nerve",
+        "zh": "穿过交感干成为内脏神经"
+       },
+       "paragraphs": [
+        {
+         "en": "Fibres for the abdominal and pelvic organs pass through the trunk without a synapse and form splanchnic nerves, which end in the prevertebral ganglia around the branches of the abdominal aorta. Fibres to the adrenal medulla end directly on its cells, which release epinephrine into the blood.",
+         "zh": "到腹腔和盆腔器官的纤维不换元穿过交感干，组成内脏神经，止于腹主动脉分支周围的椎前神经节。到肾上腺髓质的纤维直接止于髓质细胞，后者把肾上腺素释放入血。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Splanchnic nerve",
+       "zh": "内脏神经"
+      },
+      {
+       "en": "Spinal cord segments",
+       "zh": "脊髓节段"
+      },
+      {
+       "en": "Ends in",
+       "zh": "止于"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Greater splanchnic nerve",
+        "zh": "内脏大神经"
+       },
+       {
+        "en": "About T5–T9 or T10",
+        "zh": "约 T5–T9 或 T10"
+       },
+       {
+        "en": "Celiac ganglia",
+        "zh": "腹腔神经节"
+       }
+      ],
+      [
+       {
+        "en": "Lesser splanchnic nerve",
+        "zh": "内脏小神经"
+       },
+       "T10–T11",
+       {
+        "en": "Superior mesenteric and aorticorenal ganglia",
+        "zh": "肠系膜上神经节和主动脉肾神经节"
+       }
+      ],
+      [
+       {
+        "en": "Least splanchnic nerve",
+        "zh": "内脏最小神经"
+       },
+       "T12",
+       {
+        "en": "Renal plexus",
+        "zh": "肾丛"
+       }
+      ],
+      [
+       {
+        "en": "Lumbar splanchnic nerves",
+        "zh": "腰内脏神经"
+       },
+       "L1–L2",
+       {
+        "en": "Inferior mesenteric ganglia and the hypogastric plexuses",
+        "zh": "肠系膜下神经节和腹下丛"
+       }
+      ],
+      [
+       {
+        "en": "Sacral splanchnic nerves",
+        "zh": "骶内脏神经"
+       },
+       {
+        "en": "From the sacral part of the trunk",
+        "zh": "发自交感干骶部"
+       },
+       {
+        "en": "Inferior hypogastric plexus, for the pelvic organs",
+        "zh": "下腹下丛，分布于盆腔器官"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-kenhub-sympathetic",
+      "a-tma-head-sympathetic",
+      "a-wiki-trunk",
+      "a-wiki-splanchnic"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.6 The parasympathetic outflow",
+      "zh": "2.6 副交感神经的传出"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Parasympathetic fibres leave the central nervous system in four cranial nerves and in the pelvic splanchnic nerves. In the head there are four small ganglia; the postganglionic fibres of two of them finish the journey on branches of the trigeminal nerve.",
+      "zh": "副交感纤维经四对脑神经和盆内脏神经离开中枢神经系统。头部有四个小神经节，其中两个的节后纤维借三叉神经的分支走完最后一段路。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Ganglion",
+       "zh": "神经节"
+      },
+      {
+       "en": "Preganglionic source",
+       "zh": "节前纤维来源"
+      },
+      {
+       "en": "Target",
+       "zh": "支配对象"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Ciliary ganglion, in the orbit between the lateral rectus and the optic nerve",
+        "zh": "睫状神经节，位于眶内外直肌和视神经之间"
+       },
+       {
+        "en": "Edinger–Westphal nucleus, in the oculomotor nerve (CN III)",
+        "zh": "动眼神经副核，经动眼神经（CN III）"
+       },
+       {
+        "en": "Sphincter pupillae and ciliary muscle",
+        "zh": "瞳孔括约肌和睫状肌"
+       }
+      ],
+      [
+       {
+        "en": "Pterygopalatine ganglion, in the pterygopalatine fossa",
+        "zh": "翼腭神经节，位于翼腭窝"
+       },
+       {
+        "en": "Superior salivatory nucleus, in the facial nerve (CN VII) through the greater petrosal nerve",
+        "zh": "上泌涎核，经面神经（CN VII）的岩大神经"
+       },
+       {
+        "en": "Lacrimal gland; glands of the nose and palate",
+        "zh": "泪腺；鼻腔和腭的腺体"
+       }
+      ],
+      [
+       {
+        "en": "Submandibular ganglion, hanging from the lingual nerve",
+        "zh": "下颌下神经节，悬于舌神经下方"
+       },
+       {
+        "en": "Superior salivatory nucleus, in the facial nerve (CN VII) through the chorda tympani",
+        "zh": "上泌涎核，经面神经（CN VII）的鼓索"
+       },
+       {
+        "en": "Submandibular and sublingual glands",
+        "zh": "下颌下腺和舌下腺"
+       }
+      ],
+      [
+       {
+        "en": "Otic ganglion, below the foramen ovale",
+        "zh": "耳神经节，位于卵圆孔下方"
+       },
+       {
+        "en": "Inferior salivatory nucleus, in the glossopharyngeal nerve (CN IX) through the lesser petrosal nerve",
+        "zh": "下泌涎核，经舌咽神经（CN IX）的岩小神经"
+       },
+       {
+        "en": "Parotid gland",
+        "zh": "腮腺"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vagus nerve (CN X) carries the parasympathetic supply of the heart, the lungs and the gut; its ganglia lie in the walls of the organs. The pelvic splanchnic nerves arise from the anterior rami of S2–S4, pass through the anterior sacral foramina and join the inferior hypogastric plexus. They supply the descending and sigmoid colon, the rectum, the bladder and the erectile tissue.",
+      "zh": "迷走神经（CN X）负责心、肺和消化道的副交感支配，其神经节位于器官壁内。盆内脏神经起自 S2–S4 前支，经骶前孔穿出，加入下腹下丛，分布于降结肠、乙状结肠、直肠、膀胱和勃起组织。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The names are easy to confuse. The sacral splanchnic nerves are sympathetic and come from the trunk; the pelvic splanchnic nerves are parasympathetic and come from the sacral spinal nerves.",
+      "zh": "这两个名称容易混淆：骶内脏神经是交感神经，发自交感干；盆内脏神经是副交感神经，发自骶神经。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-tma-head-parasympathetic",
+      "a-msd-ans",
+      "a-kenhub-pelvic-splanchnic",
+      "a-wiki-splanchnic"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.7 Nerve supply of the muscles in this chapter",
+      "zh": "2.7 本章肌肉的神经支配"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Muscle",
+       "zh": "肌肉"
+      },
+      {
+       "en": "Nerve",
+       "zh": "神经"
+      },
+      {
+       "en": "Type",
+       "zh": "类型"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Levator palpebrae superioris, superior rectus",
+        "zh": "上睑提肌、上直肌"
+       },
+       {
+        "en": "Oculomotor nerve (CN III), superior branch",
+        "zh": "动眼神经（CN III）上支"
+       },
+       {
+        "en": "Skeletal muscle",
+        "zh": "骨骼肌"
+       }
+      ],
+      [
+       {
+        "en": "Medial rectus, inferior rectus, inferior oblique",
+        "zh": "内直肌、下直肌、下斜肌"
+       },
+       {
+        "en": "Oculomotor nerve (CN III), inferior branch",
+        "zh": "动眼神经（CN III）下支"
+       },
+       {
+        "en": "Skeletal muscle",
+        "zh": "骨骼肌"
+       }
+      ],
+      [
+       {
+        "en": "Superior oblique",
+        "zh": "上斜肌"
+       },
+       {
+        "en": "Trochlear nerve (CN IV)",
+        "zh": "滑车神经（CN IV）"
+       },
+       {
+        "en": "Skeletal muscle",
+        "zh": "骨骼肌"
+       }
+      ],
+      [
+       {
+        "en": "Lateral rectus",
+        "zh": "外直肌"
+       },
+       {
+        "en": "Abducens nerve (CN VI)",
+        "zh": "展神经（CN VI）"
+       },
+       {
+        "en": "Skeletal muscle",
+        "zh": "骨骼肌"
+       }
+      ],
+      [
+       {
+        "en": "Stapedius",
+        "zh": "镫骨肌"
+       },
+       {
+        "en": "Facial nerve (CN VII)",
+        "zh": "面神经（CN VII）"
+       },
+       {
+        "en": "Skeletal muscle",
+        "zh": "骨骼肌"
+       }
+      ],
+      [
+       {
+        "en": "Tensor tympani",
+        "zh": "鼓膜张肌"
+       },
+       {
+        "en": "Mandibular nerve (CN V3)",
+        "zh": "下颌神经（CN V3）"
+       },
+       {
+        "en": "Skeletal muscle",
+        "zh": "骨骼肌"
+       }
+      ],
+      [
+       {
+        "en": "Sphincter pupillae, ciliary muscle",
+        "zh": "瞳孔括约肌、睫状肌"
+       },
+       {
+        "en": "Parasympathetic: CN III, ciliary ganglion, short ciliary nerves",
+        "zh": "副交感：动眼神经、睫状神经节、睫状短神经"
+       },
+       {
+        "en": "Smooth muscle",
+        "zh": "平滑肌"
+       }
+      ],
+      [
+       {
+        "en": "Dilator pupillae, superior tarsal muscle",
+        "zh": "瞳孔开大肌、上睑板肌"
+       },
+       {
+        "en": "Sympathetic: upper thoracic segments (T1–T6), superior cervical ganglion, internal carotid plexus",
+        "zh": "交感：上胸段（T1–T6）、颈上神经节、颈内动脉丛"
+       },
+       {
+        "en": "Smooth muscle",
+        "zh": "平滑肌"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "e-kenhub-eom",
+      "e-tma-eom",
+      "r-kenhub-stapedius",
+      "r-kenhub-tensor-tympani",
+      "a-tma-head-sympathetic",
+      "a-tma-head-parasympathetic"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-05",
+    "fig-06",
+    "fig-07",
+    "fig-08"
+   ]
+  },
+  {
+   "id": "movement",
+   "title": {
+    "en": "Movement and coordination",
+    "zh": "动作与配合"
+   },
+   "overview": {
+    "en": "How the structures work together: the actions of the eye muscles from their attachments, the three-neuron vestibulo-ocular reflex, balance from three senses, the near response of lens and pupil, the mechanical chain of hearing, the opposite effects of the two autonomic divisions and the baroreflex that keeps blood pressure steady on standing.",
+    "zh": "这些结构怎样配合：从附着点推出眼肌的动作，三级神经元的前庭眼反射，三种感觉参与的平衡，晶状体和瞳孔的近反射，听觉的机械传导链，自主神经两部的相反作用，以及站立时稳定血压的压力感受器反射。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.1 From attachment to eye movement",
+      "zh": "3.1 从附着点到眼球运动"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Each eye muscle turns the eye toward its own insertion, and its action changes with the direction of gaze. The eye rotates about three axes: left and right (adduction and abduction), up and down (elevation and depression) and around the line of sight (medial and lateral rotation, also called intorsion and extorsion). The medial and lateral rectus lie in the horizontal plane and each has one action.",
+      "zh": "每块眼肌都把眼球转向它自己的止点，而且动作随注视方向改变。眼球绕三条轴转动：左右（内收和外展）、上下（上转和下转）以及绕视轴（内旋和外旋）。内直肌和外直肌位于水平面内，各只有一个动作。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-10"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Muscle",
+       "zh": "肌肉"
+      },
+      {
+       "en": "Looking straight ahead",
+       "zh": "平视前方时"
+      },
+      {
+       "en": "Position where it acts as a pure elevator or depressor",
+       "zh": "作为单纯上转肌或下转肌起作用的位置"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Superior rectus",
+        "zh": "上直肌"
+       },
+       {
+        "en": "Elevation, adduction, medial rotation",
+        "zh": "上转、内收、内旋"
+       },
+       {
+        "en": "Eye abducted: elevation",
+        "zh": "眼球外展：上转"
+       }
+      ],
+      [
+       {
+        "en": "Inferior rectus",
+        "zh": "下直肌"
+       },
+       {
+        "en": "Depression, adduction, lateral rotation",
+        "zh": "下转、内收、外旋"
+       },
+       {
+        "en": "Eye abducted: depression",
+        "zh": "眼球外展：下转"
+       }
+      ],
+      [
+       {
+        "en": "Superior oblique",
+        "zh": "上斜肌"
+       },
+       {
+        "en": "Medial rotation, depression, abduction",
+        "zh": "内旋、下转、外展"
+       },
+       {
+        "en": "Eye adducted: depression",
+        "zh": "眼球内收：下转"
+       }
+      ],
+      [
+       {
+        "en": "Inferior oblique",
+        "zh": "下斜肌"
+       },
+       {
+        "en": "Lateral rotation, elevation, abduction",
+        "zh": "外旋、上转、外展"
+       },
+       {
+        "en": "Eye adducted: elevation",
+        "zh": "眼球内收：上转"
+       }
+      ],
+      [
+       {
+        "en": "Medial rectus",
+        "zh": "内直肌"
+       },
+       {
+        "en": "Adduction",
+        "zh": "内收"
+       },
+       {
+        "en": "Not applicable",
+        "zh": "不适用"
+       }
+      ],
+      [
+       {
+        "en": "Lateral rectus",
+        "zh": "外直肌"
+       },
+       {
+        "en": "Abduction",
+        "zh": "外展"
+       },
+       {
+        "en": "Not applicable",
+        "zh": "不适用"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The reason is geometry. The orbit points forward and outward, so the superior and inferior rectus run obliquely to the line of sight when the eye looks straight ahead; turning the eye outward lines it up with them. The oblique muscles reach the eye from the front and medial side, so turning the eye inward lines it up with their tendons. This is why the examiner asks the patient to follow a finger along a letter H: each end of the H isolates one muscle.",
+      "zh": "原因在几何关系。眼眶朝向前外方，平视时上、下直肌与视轴斜交；眼球外展后就与它们对齐。斜肌从前内侧到达眼球，眼球内收后才与它们的肌腱对齐。所以检查时让病人的眼睛跟着手指走一个 H 形：H 的每个端点单独检查一块肌肉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The two eyes always move as a pair. To look to the right, the right lateral rectus and the left medial rectus contract together while their antagonists relax. To look at a near object, both medial recti contract and the eyes converge.",
+      "zh": "两眼总是成对运动。向右看时，右眼外直肌和左眼内直肌同时收缩，各自的拮抗肌放松。看近物时，两侧内直肌同时收缩，双眼会聚。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "e-kenhub-eom",
+      "e-tma-eom",
+      "p-wiki-accommodation",
+      "v-wiki-vor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.2 The vestibulo-ocular reflex",
+      "zh": "3.2 前庭眼反射"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vestibulo-ocular reflex turns the eyes exactly as far as the head turns, in the opposite direction, so the image stays still on the retina. It works in the dark and is one of the fastest reflexes in the body: the eyes follow the head with a delay of less than 10 milliseconds. Its gain, eye movement divided by head movement, is close to 1.",
+      "zh": "前庭眼反射使眼球向头转动的反方向转动同样的角度，使视网膜上的像保持不动。它在黑暗中也起作用，是人体最快的反射之一：眼球跟随头部的延迟不到 10 毫秒。它的增益（眼球转动角度除以头转动角度）接近 1。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-09"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "For a horizontal head turn the reflex needs only three neurons. The example is a head turn to the right.",
+      "zh": "水平转头时，这个反射只需要三级神经元。下面以头向右转为例。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "stages",
+     "cards": [
+      {
+       "heading": {
+        "en": "Canal and vestibular nerve",
+        "zh": "半规管和前庭神经"
+       },
+       "paragraphs": [
+        {
+         "en": "The right lateral semicircular canal is excited and the left one is inhibited. Fibres of the right vestibular nerve fire faster and excite the right vestibular nuclei.",
+         "zh": "右侧外半规管兴奋，左侧外半规管抑制。右侧前庭神经纤维放电增快，兴奋右侧前庭核。"
+        }
+       ],
+       "label": "1"
+      },
+      {
+       "heading": {
+        "en": "Vestibular nuclei to the abducens nucleus",
+        "zh": "前庭核到展神经核"
+       },
+       "paragraphs": [
+        {
+         "en": "Neurons of the right vestibular nuclei cross the midline and excite the left abducens nucleus. Other vestibular neurons inhibit the abducens nucleus of the same side.",
+         "zh": "右侧前庭核的神经元越过中线，兴奋左侧展神经核。另一些前庭神经元抑制同侧展神经核。"
+        }
+       ],
+       "label": "2"
+      },
+      {
+       "heading": {
+        "en": "Motor neurons to the muscles",
+        "zh": "运动神经元到肌肉"
+       },
+       "paragraphs": [
+        {
+         "en": "The left abducens nucleus drives the left lateral rectus through the abducens nerve. It also sends fibres through the medial longitudinal fasciculus to the right oculomotor nucleus, which drives the right medial rectus. Both eyes turn left.",
+         "zh": "左侧展神经核经展神经驱动左眼外直肌，同时经内侧纵束发纤维到右侧动眼神经核，后者驱动右眼内直肌。两眼一起向左转。"
+        }
+       ],
+       "label": "3"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The gain is kept accurate by motor learning. When the reflex is too weak or too strong, for example with new glasses, the image slips on the retina, and the vestibulocerebellum resets the gain. When one vestibular nerve fails, the eyes can no longer keep up with a quick head turn toward that side, and the patient makes a visible catch-up eye movement. This is the basis of the head impulse test in part 4.",
+      "zh": "增益靠运动学习保持准确。反射过弱或过强时（例如换了新眼镜），像在视网膜上滑动，前庭小脑会重新调整增益。一侧前庭神经失去功能时，头快速转向这一侧，眼球跟不上，病人会出现一次看得见的追赶性眼球运动。这就是第 4 部分甩头试验的原理。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-wiki-vor",
+      "v-physio-vestibular"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.3 Balance: three senses and two reflexes",
+      "zh": "3.3 平衡：三种感觉和两种反射"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Standing balance uses three sources of information, and the brain changes how much it trusts each one. Vision reports the position and movement of the surroundings. The vestibular system reports the orientation and acceleration of the head. The somatosensory system reports joint position, muscle length and the contact of the feet with the ground.",
+      "zh": "站立平衡用三种信息来源，大脑会调整对每一种的信任程度。视觉报告周围环境的位置和运动；前庭系统报告头的方位和加速度；躯体感觉系统报告关节位置、肌肉长度和足与地面的接触。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "On an unstable surface the signal from the feet becomes less reliable, and the brain relies more on vision and the vestibular system. With the eyes closed on such a surface, only the vestibular system is left. This reweighting is why a patient with vestibular loss may stand well on a firm floor with the eyes open and fall on foam with the eyes closed.",
+      "zh": "在不稳定的支撑面上，来自足部的信号不再可靠，大脑更多地依靠视觉和前庭系统。在这种支撑面上再闭眼，就只剩下前庭系统。这种重新加权解释了为什么前庭功能丧失的病人睁眼站在硬地面上很稳，闭眼站在海绵垫上却会跌倒。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vestibulospinal reflex turns this information into muscle action through the medial and lateral vestibulospinal tracts; a push from behind, for example, is answered by extension of the head, trunk and limbs. Small disturbances on a firm surface are corrected at the ankles, larger ones or a narrow surface at the hips, and a step is taken when the centre of mass moves beyond the base of support.",
+      "zh": "前庭脊髓反射经前庭脊髓内侧束和外侧束把这些信息变成肌肉动作，例如从后面被推一下时，头、躯干和四肢伸展来对抗。硬地面上的小干扰靠踝部纠正，较大的干扰或狭窄的支撑面靠髋部纠正，重心移出支撑面时就迈一步。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-physio-balance",
+      "v-physio-vestibular"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.4 The near response",
+      "zh": "3.4 近反射"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Looking at a near object triggers three movements together: the eyes converge, the lenses thicken and the pupils constrict. Unlike the light reflex, this response starts in the cortex. The visual cortex judges that the image is out of focus and signals the oculomotor complex of both sides.",
+      "zh": "看近物时三个动作同时发生：双眼会聚、晶状体变厚、瞳孔缩小。与对光反射不同，这个反应从皮质开始：视皮质判断像没有对准焦点，向两侧的动眼神经核群发出信号。"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Convergence",
+        "zh": "会聚"
+       },
+       "text": {
+        "en": "Motor neurons of the oculomotor nerve contract both medial recti, and the lateral recti relax.",
+        "zh": "动眼神经的运动神经元使两侧内直肌收缩，外直肌放松。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Accommodation",
+        "zh": "调节"
+       },
+       "text": {
+        "en": "Parasympathetic fibres from the Edinger–Westphal nucleus reach the ciliary muscle through the ciliary ganglion and the short ciliary nerves. The muscle contracts, the zonular fibres slacken, and the lens becomes more spherical and bends light more strongly.",
+        "zh": "来自动眼神经副核的副交感纤维经睫状神经节和睫状短神经到达睫状肌。睫状肌收缩，睫状小带松弛，晶状体变得更凸，屈光力增强。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Pupil constriction",
+        "zh": "瞳孔缩小"
+       },
+       "text": {
+        "en": "The same parasympathetic route contracts the sphincter pupillae.",
+        "zh": "同一条副交感通路使瞳孔括约肌收缩。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-wiki-accommodation",
+      "e-tma-eyeball"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.5 Hearing: from air to fluid",
+      "zh": "3.5 听觉：从空气到液体"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Hearing begins as a chain of mechanical steps. Sound moves the tympanic membrane, the three ossicles carry the movement to the oval window, and the base of the stapes sets the perilymph of the scala vestibuli in motion. The wave moves the basilar membrane and bends the hair cells of the organ of Corti. How far the membrane moves codes loudness, and which hair cells are activated codes pitch.",
+      "zh": "听觉从一连串机械步骤开始。声音使鼓膜振动，三块听小骨把振动传到前庭窗，镫骨底推动前庭阶的外淋巴。波动使基底膜运动，螺旋器的毛细胞弯曲。基底膜运动的幅度表示响度，被激活的毛细胞的位置表示音调。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two routes can bring sound to the cochlea. Air conduction uses the external ear and the ossicles; bone conduction shakes the cochlea directly through the skull. Air conduction is normally the better route, and the tuning-fork tests in part 4 compare the two.",
+      "zh": "声音到达耳蜗有两条路。气导经外耳和听小骨；骨导经颅骨直接振动耳蜗。正常时气导是更好的途径，第 4 部分的音叉试验就是比较这两条路。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "r-tma-middle-ear",
+      "r-tma-inner-ear",
+      "p-tma-cn8",
+      "h-wiki-rinne"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.6 What the two autonomic divisions do",
+      "zh": "3.6 自主神经两部的作用"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The sympathetic division prepares the body for effort and the parasympathetic division runs it at rest. Most organs receive both, and the two usually pull in opposite directions.",
+      "zh": "交感部让身体为用力做准备，副交感部在安静时维持身体运转。大多数器官同时接受两者支配，两者的作用通常相反。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Organ",
+       "zh": "器官"
+      },
+      {
+       "en": "Sympathetic",
+       "zh": "交感"
+      },
+      {
+       "en": "Parasympathetic",
+       "zh": "副交感"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pupil",
+        "zh": "瞳孔"
+       },
+       {
+        "en": "Dilates (dilator pupillae)",
+        "zh": "扩大（瞳孔开大肌）"
+       },
+       {
+        "en": "Constricts (sphincter pupillae)",
+        "zh": "缩小（瞳孔括约肌）"
+       }
+      ],
+      [
+       {
+        "en": "Lens",
+        "zh": "晶状体"
+       },
+       {
+        "en": "No direct action listed",
+        "zh": "资料未列出直接作用"
+       },
+       {
+        "en": "Thickens for near vision (ciliary muscle)",
+        "zh": "变厚以看近物（睫状肌）"
+       }
+      ],
+      [
+       {
+        "en": "Tear and salivary glands",
+        "zh": "泪腺和唾液腺"
+       },
+       {
+        "en": "Less secretion",
+        "zh": "分泌减少"
+       },
+       {
+        "en": "More secretion",
+        "zh": "分泌增加"
+       }
+      ],
+      [
+       {
+        "en": "Heart",
+        "zh": "心脏"
+       },
+       {
+        "en": "Faster rate, stronger contraction",
+        "zh": "心率加快、收缩增强"
+       },
+       {
+        "en": "Slower rate",
+        "zh": "心率减慢"
+       }
+      ],
+      [
+       {
+        "en": "Blood vessels",
+        "zh": "血管"
+       },
+       {
+        "en": "Constriction",
+        "zh": "收缩"
+       },
+       {
+        "en": "Dilation in erectile tissue",
+        "zh": "勃起组织的血管扩张"
+       }
+      ],
+      [
+       {
+        "en": "Bronchi",
+        "zh": "支气管"
+       },
+       {
+        "en": "Dilation",
+        "zh": "扩张"
+       },
+       {
+        "en": "Not listed in the sources used",
+        "zh": "所用资料未列出"
+       }
+      ],
+      [
+       {
+        "en": "Gut",
+        "zh": "消化道"
+       },
+       {
+        "en": "Less movement; sphincters contract",
+        "zh": "蠕动减少；括约肌收缩"
+       },
+       {
+        "en": "More secretion and movement; bowel emptying",
+        "zh": "分泌和蠕动增加；排便"
+       }
+      ],
+      [
+       {
+        "en": "Bladder",
+        "zh": "膀胱"
+       },
+       {
+        "en": "Internal sphincter contracts (storage)",
+        "zh": "尿道内括约肌收缩（储尿）"
+       },
+       {
+        "en": "Bladder wall contracts (emptying)",
+        "zh": "膀胱壁收缩（排尿）"
+       }
+      ],
+      [
+       {
+        "en": "Skin",
+        "zh": "皮肤"
+       },
+       {
+        "en": "Sweating, raised hairs, vasoconstriction",
+        "zh": "出汗、立毛、血管收缩"
+       },
+       {
+        "en": "Not listed in the sources used",
+        "zh": "所用资料未列出"
+       }
+      ],
+      [
+       {
+        "en": "Genital organs",
+        "zh": "生殖器官"
+       },
+       {
+        "en": "Ejaculation",
+        "zh": "射精"
+       },
+       {
+        "en": "Erection",
+        "zh": "勃起"
+       }
+      ],
+      [
+       {
+        "en": "Adrenal medulla",
+        "zh": "肾上腺髓质"
+       },
+       {
+        "en": "Releases epinephrine",
+        "zh": "释放肾上腺素"
+       },
+       {
+        "en": "Not listed in the sources used",
+        "zh": "所用资料未列出"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-kenhub-sympathetic",
+      "a-msd-ans",
+      "a-kenhub-pelvic-splanchnic",
+      "a-tma-head-parasympathetic"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.7 The baroreflex: standing up without fainting",
+      "zh": "3.7 压力感受器反射：站起来而不晕倒"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The baroreflex holds blood pressure steady from one heartbeat to the next and is the reason standing up does not cause fainting. Stretch receptors in the carotid sinus and the aortic arch fire faster when pressure rises. Their fibres travel in the glossopharyngeal nerve (CN IX) and the vagus nerve (CN X) to the solitary nucleus in the medulla.",
+      "zh": "压力感受器反射逐搏稳定血压，站起来不会晕倒就靠它。颈动脉窦和主动脉弓的牵张感受器在血压升高时放电增快，纤维经舌咽神经（CN IX）和迷走神经（CN X）到达延髓的孤束核。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "Pressure rises",
+        "zh": "血压升高"
+       },
+       "paragraphs": [
+        {
+         "en": "The solitary nucleus excites vagal neurons that slow the heart. Through a relay in the lower medulla it also inhibits the neurons that drive the sympathetic cells of the lateral horn, so vessels relax.",
+         "zh": "孤束核兴奋使心率减慢的迷走神经元，并经延髓下部的中继抑制驱动侧角交感神经元的细胞，血管舒张。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Pressure falls, as on standing",
+        "zh": "血压下降，例如站起时"
+       },
+       "paragraphs": [
+        {
+         "en": "The receptors fire less. The brake on the sympathetic drive is released, vessels constrict and the heart beats faster and harder, while vagal slowing is withdrawn. The reflex acts within fractions of a second.",
+         "zh": "感受器放电减少。对交感驱动的抑制解除，血管收缩，心跳加快加强，同时迷走神经的减慢作用撤除。这个反射在不到一秒内起效。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The efferent half of this reflex runs down the spinal cord to the T1–L2 lateral horn. A spinal cord injury above that outflow therefore cuts the brain off from the vessels of the lower body; part 4 shows the two results, low pressure on standing and uncontrolled high pressure during autonomic dysreflexia.",
+      "zh": "这个反射的传出部分沿脊髓下行到 T1–L2 侧角。因此交感传出平面以上的脊髓损伤会切断大脑对下半身血管的控制；第 4 部分讲两种后果：站立时血压过低，以及自主神经反射异常时血压失控升高。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-wiki-baroreflex",
+      "a-physio-ad",
+      "a-physio-oh"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-10",
+    "fig-09"
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": {
+    "en": "Clinical and regional anatomy",
+    "zh": "临床与局部解剖"
+   },
+   "overview": {
+    "en": "Bedside findings explained by the anatomy: visual field defects by lesion site, the pupil and eyelid signs of nerve lesions and Horner syndrome, positional vertigo and the HINTS examination, tuning-fork tests of hearing, autonomic dysreflexia and orthostatic hypotension, and eight acupoints around the eye and ear with their local anatomy.",
+    "zh": "用解剖解释床旁表现：按病变部位区分的视野缺损，神经损伤和霍纳综合征的瞳孔与眼睑体征，位置性眩晕和 HINTS 检查，听力的音叉试验，自主神经反射异常和直立性低血压，以及眼周、耳周八个穴位及其局部解剖。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.1 Visual field defects locate the lesion",
+      "zh": "4.1 用视野缺损定位病变"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The shape of a visual field defect tells where the pathway is damaged. The rule has three parts: a lesion in front of the chiasm affects one eye, a lesion of the chiasm affects the outer half of both fields, and a lesion behind the chiasm affects the same half of the field in both eyes, on the side opposite the lesion.",
+      "zh": "视野缺损的形状说明通路在哪里受损。规律有三条：视交叉以前的病变只影响一只眼；视交叉的病变影响两眼视野的外侧半；视交叉以后的病变影响两眼同一侧的半视野，在病变的对侧。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-11"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Lesion site",
+       "zh": "病变部位"
+      },
+      {
+       "en": "Field defect",
+       "zh": "视野缺损"
+      },
+      {
+       "en": "Common causes named in the sources",
+       "zh": "资料列出的常见原因"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Optic nerve",
+        "zh": "视神经"
+       },
+       {
+        "en": "Loss in one eye only, often a central scotoma; the other eye is normal",
+        "zh": "只有一只眼缺损，常为中心暗点；另一只眼正常"
+       },
+       {
+        "en": "Optic neuritis, ischaemia or compression of the nerve",
+        "zh": "视神经炎、视神经缺血或受压"
+       }
+      ],
+      [
+       {
+        "en": "Optic chiasm",
+        "zh": "视交叉"
+       },
+       {
+        "en": "Bitemporal hemianopia: the outer half of both fields, with a border on the vertical midline",
+        "zh": "双颞侧偏盲：两眼视野的外侧半缺损，边界在垂直中线"
+       },
+       {
+        "en": "Pituitary adenoma, meningioma, craniopharyngioma, aneurysm",
+        "zh": "垂体腺瘤、脑膜瘤、颅咽管瘤、动脉瘤"
+       }
+      ],
+      [
+       {
+        "en": "Optic tract",
+        "zh": "视束"
+       },
+       {
+        "en": "Homonymous hemianopia of the opposite side, unequal in the two eyes (incongruous)",
+        "zh": "对侧同向偏盲，两眼缺损范围不一致"
+       },
+       {
+        "en": "Stroke, tumour",
+        "zh": "卒中、肿瘤"
+       }
+      ],
+      [
+       {
+        "en": "Meyer loop in the temporal lobe",
+        "zh": "颞叶内的迈耶袢"
+       },
+       {
+        "en": "Loss of the opposite upper quadrant in both eyes",
+        "zh": "两眼对侧上象限缺损"
+       },
+       {
+        "en": "Stroke, tumour",
+        "zh": "卒中、肿瘤"
+       }
+      ],
+      [
+       {
+        "en": "Optic radiation or visual cortex",
+        "zh": "视辐射或视皮质"
+       },
+       {
+        "en": "Homonymous hemianopia of the opposite side, equal in the two eyes (congruous)",
+        "zh": "对侧同向偏盲，两眼缺损范围一致"
+       },
+       {
+        "en": "Stroke, tumour; migraine gives a transient form",
+        "zh": "卒中、肿瘤；偏头痛可引起一过性的同向偏盲"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The further back the lesion lies, the more alike the defects of the two eyes become.",
+      "zh": "病变越靠后，两眼的缺损越一致。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-msd-optic-pathway",
+      "p-umich-lesions",
+      "p-kenhub-visual-pathway"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.2 Pupils and eyelids",
+      "zh": "4.2 瞳孔和眼睑"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Comparing the direct and the consensual light response separates a lesion of the optic nerve from a lesion of the oculomotor nerve. In an afferent lesion neither pupil constricts when the bad eye is lit, and both constrict when the good eye is lit. In an efferent lesion the pupil of the bad eye stays large whichever eye is lit, while the other pupil reacts normally.",
+      "zh": "比较直接和间接对光反射，可以区分视神经病变和动眼神经病变。传入支病变时，照患眼两侧瞳孔都不缩小，照健眼两侧都缩小。传出支病变时，无论照哪只眼，患眼瞳孔都不缩小，而对侧瞳孔反应正常。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Finding",
+       "zh": "表现"
+      },
+      {
+       "en": "Left optic nerve lesion (afferent)",
+       "zh": "左侧视神经病变（传入支）"
+      },
+      {
+       "en": "Left oculomotor nerve lesion (efferent)",
+       "zh": "左侧动眼神经病变（传出支）"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Light in the left eye: left pupil",
+        "zh": "照左眼：左瞳孔"
+       },
+       {
+        "en": "Does not constrict",
+        "zh": "不缩小"
+       },
+       {
+        "en": "Does not constrict",
+        "zh": "不缩小"
+       }
+      ],
+      [
+       {
+        "en": "Light in the left eye: right pupil",
+        "zh": "照左眼：右瞳孔"
+       },
+       {
+        "en": "Does not constrict",
+        "zh": "不缩小"
+       },
+       {
+        "en": "Constricts",
+        "zh": "缩小"
+       }
+      ],
+      [
+       {
+        "en": "Light in the right eye: right pupil",
+        "zh": "照右眼：右瞳孔"
+       },
+       {
+        "en": "Constricts",
+        "zh": "缩小"
+       },
+       {
+        "en": "Constricts",
+        "zh": "缩小"
+       }
+      ],
+      [
+       {
+        "en": "Light in the right eye: left pupil",
+        "zh": "照右眼：左瞳孔"
+       },
+       {
+        "en": "Constricts",
+        "zh": "缩小"
+       },
+       {
+        "en": "Does not constrict",
+        "zh": "不缩小"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three nerve lesions give three recognisable eyes. A complete oculomotor nerve lesion leaves the eye turned down and out, with a drooping lid. A trochlear nerve lesion shows little at rest, but the patient sees double and tilts the head away from the weak side. An abducens nerve lesion leaves the eye turned inward.",
+      "zh": "三种神经损伤有三种可辨认的眼位。动眼神经完全损伤时，眼球偏向外下方，上睑下垂。滑车神经损伤时静止眼位改变不明显，但病人有复视，头偏向健侧。展神经损伤时眼球偏向内侧。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Horner syndrome is the sign of an interrupted sympathetic supply to the head: a partial droop of the upper lid from the superior tarsal muscle, a small pupil from the dilator pupillae and reduced sweating on the same side of the face. The pathway runs from the hypothalamus down to the upper thoracic cord, up the sympathetic trunk to the superior cervical ganglion and along the internal carotid artery to the eye. Causes therefore range from a brainstem stroke or a spinal cord lesion to a tumour at the apex of the lung or a dissection of the carotid artery.",
+      "zh": "霍纳综合征是头部交感神经支配中断的体征：上睑板肌瘫痪引起上睑部分下垂，瞳孔开大肌瘫痪引起瞳孔缩小，同侧面部出汗减少。通路从下丘脑下行到上胸段脊髓，沿交感干上行到颈上神经节，再沿颈内动脉到眼。所以病因从脑干卒中、脊髓病变，到肺尖肿瘤、颈动脉夹层都有可能。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-wiki-light-reflex",
+      "e-tma-eom",
+      "a-tma-head-sympathetic",
+      "a-msd-horner"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.3 Dizziness: peripheral or central",
+      "zh": "4.3 头晕：外周性还是中枢性"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Benign paroxysmal positional vertigo is the most common cause of vertigo and can be treated at the bedside. Otoconia break loose from the macula and enter a semicircular canal, where they move the endolymph whenever the head changes position. The posterior canal is involved in about 90% of cases. The attack is a spinning sensation that starts with a change of head position and usually lasts less than a minute.",
+      "zh": "良性阵发性位置性眩晕是眩晕最常见的原因，可以在床旁治疗。耳石从囊斑脱落进入半规管，头位改变时带动内淋巴流动。约 90% 的病例是后半规管受累。发作表现为头位改变引起的旋转感，通常持续不到一分钟。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Test or manoeuvre",
+       "zh": "检查或手法"
+      },
+      {
+       "en": "How it is done",
+       "zh": "做法"
+      },
+      {
+       "en": "Finding or aim",
+       "zh": "表现或目的"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Dix–Hallpike test",
+        "zh": "迪克斯–霍尔派克试验"
+       },
+       {
+        "en": "Sitting, head turned 45 degrees to the tested side; the patient is taken quickly to lying with the head about 30 degrees below the trunk",
+        "zh": "坐位，头转向被检侧 45 度；迅速躺下，头低于躯干约 30 度"
+       },
+       {
+        "en": "Posterior canal: vertigo with nystagmus that beats upward and twists toward the lower ear, starts after 5 to 10 seconds, lasts 5 to 30 seconds and fades on repetition",
+        "zh": "后半规管：眩晕伴眼震，眼震向上并向下方的耳扭转，潜伏期 5 至 10 秒，持续 5 至 30 秒，重复检查时减弱"
+       }
+      ],
+      [
+       {
+        "en": "Supine roll test",
+        "zh": "仰卧滚转试验"
+       },
+       {
+        "en": "Lying with the neck flexed 20 to 30 degrees; the head is turned quickly about 45 degrees to each side and held for 30 seconds",
+        "zh": "仰卧，颈前屈 20 至 30 度；头迅速向每侧转约 45 度，各保持 30 秒"
+       },
+       {
+        "en": "Lateral canal: nystagmus or symptoms; the stronger side is taken as the affected side",
+        "zh": "外半规管：出现眼震或症状；症状较重的一侧视为患侧"
+       }
+      ],
+      [
+       {
+        "en": "Epley manoeuvre",
+        "zh": "埃普利手法"
+       },
+       {
+        "en": "From the Dix–Hallpike position on the affected side (30 seconds), the head is turned 90 degrees to the other side (20 seconds), the body is rolled a further 90 degrees onto that side (20 seconds), and the patient sits up",
+        "zh": "从患侧的迪克斯–霍尔派克位开始（30 秒），头向对侧转 90 度（20 秒），身体再向该侧滚转 90 度成侧卧（20 秒），然后坐起"
+       },
+       {
+        "en": "Moves the otoconia around the posterior canal and back into the utricle; one to three sessions may be needed",
+        "zh": "使耳石沿后半规管移回椭圆囊；可能需要一到三次治疗"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The HINTS examination is used for the opposite problem: a patient with continuous vertigo, nystagmus and nausea, in whom a stroke must be separated from an inflamed vestibular nerve. It has three parts, and a result that looks reassuring in an ordinary examination is the worrying one here.",
+      "zh": "HINTS 检查用于另一种情况：病人持续眩晕、眼震、恶心，需要区分卒中和前庭神经炎。它有三项，其中一项在普通检查里看似正常的结果，在这里反而令人担心。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Part",
+       "zh": "项目"
+      },
+      {
+       "en": "Peripheral pattern (vestibular neuritis)",
+       "zh": "外周性表现（前庭神经炎）"
+      },
+      {
+       "en": "Central pattern (stroke)",
+       "zh": "中枢性表现（卒中）"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Head impulse test: the head is turned quickly a small way while the patient looks at the examiner's nose",
+        "zh": "甩头试验：病人注视检查者的鼻子，头被快速小幅转动"
+       },
+       {
+        "en": "Abnormal: the eyes are dragged off the target and jump back",
+        "zh": "异常：眼球被带离目标，再跳回"
+       },
+       {
+        "en": "Normal: the eyes stay on the target",
+        "zh": "正常：眼球一直停在目标上"
+       }
+      ],
+      [
+       {
+        "en": "Nystagmus",
+        "zh": "眼震"
+       },
+       {
+        "en": "None, or beating in one direction only",
+        "zh": "没有，或只向一个方向"
+       },
+       {
+        "en": "Changes direction with gaze, or vertical",
+        "zh": "随注视方向改变，或为垂直性"
+       }
+      ],
+      [
+       {
+        "en": "Test of skew: one eye is covered and uncovered",
+        "zh": "眼位偏斜试验：遮盖一只眼再去掉遮盖"
+       },
+       {
+        "en": "The uncovered eye stays on the target",
+        "zh": "去掉遮盖后眼球仍停在目标上"
+       },
+       {
+        "en": "The uncovered eye has drifted and moves back to the target",
+        "zh": "去掉遮盖后眼球已偏离，再移回目标"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "If all three parts show the peripheral pattern, vestibular neuritis is the likely cause; any central finding calls for urgent referral and imaging. One study reported 100% sensitivity and 96% specificity of the examination for stroke. The head impulse test is not done when the neck is painful or stiff.",
+      "zh": "三项都是外周性表现时，前庭神经炎的可能性最大；只要有一项中枢性表现，就要紧急转诊和影像检查。有一项研究报告这套检查诊断卒中的敏感度为 100%，特异度为 96%。颈部疼痛或活动受限时不做甩头试验。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-physio-bppv",
+      "v-physio-hints",
+      "p-tma-cn8"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.4 Hearing loss: conductive or sensorineural",
+      "zh": "4.4 听力下降：传导性还是感音神经性"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two tuning-fork tests separate a fault in the conducting chain from a fault in the cochlea or nerve. In the Rinne test a vibrating 512 Hz fork is held on the mastoid process until the patient no longer hears it and is then moved to 1 to 2 cm from the ear canal. In the Weber test the fork is placed on the midline of the forehead or the top of the head and the patient says in which ear it sounds louder.",
+      "zh": "两个音叉试验可以区分传导链的故障和耳蜗或神经的故障。林纳试验把振动的 512 赫兹音叉放在乳突上，到病人听不见时移到距外耳道口 1 至 2 厘米处。韦伯试验把音叉放在前额或头顶的中线上，让病人说哪一侧耳听到的声音更响。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Condition",
+       "zh": "情况"
+      },
+      {
+       "en": "Rinne test on the affected ear",
+       "zh": "患耳的林纳试验"
+      },
+      {
+       "en": "Weber test",
+       "zh": "韦伯试验"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Normal hearing",
+        "zh": "听力正常"
+       },
+       {
+        "en": "Air conduction better than bone conduction (called positive)",
+        "zh": "气导优于骨导（称为阳性）"
+       },
+       {
+        "en": "Heard equally in both ears",
+        "zh": "两耳一样响"
+       }
+      ],
+      [
+       {
+        "en": "Conductive loss in one ear",
+        "zh": "一侧传导性听力下降"
+       },
+       {
+        "en": "Bone conduction better than air conduction (negative)",
+        "zh": "骨导优于气导（阴性）"
+       },
+       {
+        "en": "Louder in the affected ear",
+        "zh": "患耳更响"
+       }
+      ],
+      [
+       {
+        "en": "Sensorineural loss in one ear",
+        "zh": "一侧感音神经性听力下降"
+       },
+       {
+        "en": "Air conduction still better, but both are reduced (positive)",
+        "zh": "气导仍优于骨导，但两者都减弱（阳性）"
+       },
+       {
+        "en": "Louder in the normal ear",
+        "zh": "健耳更响"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "These are screening tests. In a severe one-sided sensorineural loss the good ear hears the fork through the skull and the Rinne result is falsely negative, so any abnormal result is followed by formal audiometry. Because the central auditory pathway is represented on both sides, one-sided deafness points to the ear or the vestibulocochlear nerve, and such a nerve lesion usually affects balance too.",
+      "zh": "这两项都是筛查。一侧严重感音神经性聋时，健耳经颅骨听到音叉，林纳试验出现假阴性，所以任何异常结果都要做正式的听力测定。由于中枢听觉通路是双侧代表，一侧耳聋提示病变在耳或前庭蜗神经；这种神经病变通常也影响平衡。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "h-wiki-rinne",
+      "h-wiki-weber",
+      "p-tma-auditory"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.5 Autonomic failure after spinal cord injury",
+      "zh": "4.5 脊髓损伤后的自主神经障碍"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Autonomic dysreflexia is a medical emergency that a physical therapist may be the first to see. It occurs after a spinal cord injury at or above T6 and is uncommon below T10. A painful or irritating stimulus below the injury, most often a full bladder (75% to 85% of episodes) and next a loaded bowel, sets off a mass sympathetic discharge from the cord below the lesion.",
+      "zh": "自主神经反射异常是一种急症，物理治疗师可能是第一个发现的人。它发生在 T6 或以上的脊髓损伤之后，T10 以下少见。损伤平面以下的疼痛或刺激性刺激（最常见是膀胱充盈，占 75% 至 85%，其次是粪便嵌塞）引起损伤平面以下脊髓的交感神经大量放电。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-12"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vessels of the lower two thirds of the body constrict and blood pressure climbs. The baroreceptors detect the rise and the brainstem responds through the vagus nerve, but its inhibiting signal cannot pass the injury. The result is a split picture: above the lesion a slow pulse, flushing, sweating and a pounding headache; below it cool, pale skin. An episode is defined as a rise in systolic pressure of 20 to 40 mmHg above the patient's usual value.",
+      "zh": "下三分之二身体的血管收缩，血压上升。压力感受器感知到血压升高，脑干经迷走神经作出反应，但抑制信号无法通过损伤平面。结果出现上下分离的表现：损伤平面以上心率减慢、面部潮红、出汗、搏动性头痛；平面以下皮肤发凉、苍白。发作的定义是收缩压比病人平时的数值升高 20 至 40 毫米汞柱。"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Sit the patient up",
+        "zh": "让病人坐起"
+       },
+       "text": {
+        "en": "Sit the patient upright with the legs hanging down. Do not lay the patient flat.",
+        "zh": "让病人坐直，双腿下垂。不要让病人平躺。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Call for help",
+        "zh": "呼叫帮助"
+       },
+       "text": {
+        "en": "Notify the nurse or physician at once.",
+        "zh": "立即通知护士或医生。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Look for the cause",
+        "zh": "寻找诱因"
+       },
+       "text": {
+        "en": "Check the catheter for kinks or a full bag, loosen tight clothing and devices, and look for any other noxious stimulus below the injury.",
+        "zh": "检查导尿管有没有打折、尿袋是否已满，松开过紧的衣物和器具，寻找损伤平面以下的其他伤害性刺激。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Monitor",
+        "zh": "监测"
+       },
+       "text": {
+        "en": "Measure blood pressure at least every 5 minutes. A systolic pressure that stays at or above 150 mmHg must be reported to the medical staff immediately.",
+        "zh": "至少每 5 分钟测一次血压。收缩压持续在 150 毫米汞柱或以上时要立即报告医务人员。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Orthostatic hypotension is the opposite failure. It is a fall of at least 20 mmHg systolic or 10 mmHg diastolic within three minutes of standing, measured after five minutes of lying. Neurogenic causes include Parkinson disease and diabetic neuropathy; others are volume loss and drugs. Before standing a patient, use calf pumps and static thigh and buttock contractions, sit on the edge of the bed for 30 seconds, rise slowly, and consider compression garments.",
+      "zh": "直立性低血压是相反的障碍：平卧 5 分钟后站起，3 分钟内收缩压下降至少 20 毫米汞柱或舒张压下降至少 10 毫米汞柱。神经源性原因包括帕金森病和糖尿病神经病变，其他原因有血容量不足和药物。让病人站起之前，先做踝泵和大腿、臀部的静力收缩，在床边坐 30 秒，缓慢站起，并考虑使用加压衣物。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-physio-ad",
+      "a-physio-oh",
+      "a-wiki-baroreflex",
+      "a-msd-ans"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.6 Acupoints around the eye and ear",
+      "zh": "4.6 眼周和耳周的穴位"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four points lie on the rim of the orbit and four around the opening of the ear. The eye points are found from the bony rim: BL1 at the inner corner, BL2 at the frontal notch, ST1 between the eyeball and the lower rim, and GB1 just outside the lateral rim. The eyeball itself lies immediately inside the rim at all four.",
+      "zh": "四个穴位在眶缘，四个在耳孔周围。眼周的穴位都从骨性眶缘找：睛明（BL1）在目内眦，攒竹（BL2）在额切迹，承泣（ST1）在眼球和眶下缘之间，瞳子髎（GB1）在眶外侧缘外面。这四个穴位的眶缘内侧紧邻眼球。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-13"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The three points in front of the ear, TE21, SI19 and GB2, lie in one vertical line between the tragus and the condyle of the mandible and are found with the mouth slightly open. TE17 lies behind the ear lobe in front of the mastoid process, where the facial nerve leaves the skull. The external acoustic meatus lies between these points, and the middle and inner ear lie deep in the temporal bone medial to it.",
+      "zh": "耳前三穴耳门（TE21）、听宫（SI19）和听会（GB2）在耳屏和下颌骨髁突之间排成一条竖线，微张口取穴。翳风（TE17）在耳垂后方、乳突前方，面神经在这里出颅。外耳道位于这些穴位之间，中耳和内耳在它内侧的颞骨深部。"
+     }
+    },
+    {
+     "type": "acupoints",
+     "ids": [
+      "bl1",
+      "bl2",
+      "st1",
+      "gb1",
+      "te21",
+      "si19",
+      "gb2",
+      "te17"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The depth diagrams and the 3D viewer are learning references without clinical calibration and do not indicate needle depth, direction or path.",
+      "zh": "层次图和 3D 模型只是学习参照，没有经过临床校准，不表示进针深度、方向或路径。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "x-gbt12346-2021",
+      "x-who2008",
+      "e-tma-orbit",
+      "r-tma-external-ear"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-11",
+    "fig-12",
+    "fig-13"
+   ]
+  },
+  {
+   "id": "review",
+   "title": {
+    "en": "Review and complete answers",
+    "zh": "复习与完整答案"
+   },
+   "overview": {
+    "en": "Five memory cues with their full wording and seven questions with complete answers on the eye muscles, the visual pathway, the light reflex, the vestibulo-ocular reflex, positional vertigo, the autonomic outflow and autonomic dysreflexia.",
+    "zh": "五条口诀及其完整表述，七道完整问答：眼肌、视觉通路、对光反射、前庭眼反射、位置性眩晕、自主神经传出和自主神经反射异常。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.1 Compact memory cues",
+      "zh": "5.1 简记口诀"
+     }
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The abducens nerve (CN VI) supplies the lateral rectus, the trochlear nerve (CN IV) supplies the superior oblique, and the oculomotor nerve (CN III) supplies all the other eye muscles; the English cue is \"LR6 SO4, the rest 3\".",
+      "zh": "展神经（CN VI）支配外直肌，滑车神经（CN IV）支配上斜肌，其余眼肌都由动眼神经（CN III）支配；英文口诀是 LR6 SO4, the rest 3。"
+     },
+     "original": "外直六，上斜四，其余眼肌都归三。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The lateral geniculate nucleus relays vision and the medial geniculate body relays hearing; the English cue is \"light goes to lateral, music goes to medial\".",
+      "zh": "外侧膝状体中继视觉，内侧膝状体中继听觉；英文口诀是 light goes to lateral, music goes to medial。"
+     },
+     "original": "外膝视，内膝听。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "A lesion in front of the optic chiasm affects one eye, a lesion of the chiasm causes bitemporal hemianopia, and a lesion behind the chiasm causes a homonymous hemianopia of the opposite side.",
+      "zh": "视交叉以前的病变只影响一只眼，视交叉的病变引起双颞侧偏盲，视交叉以后的病变引起对侧同向偏盲。"
+     },
+     "original": "交叉前，单眼盲；交叉处，双颞盲；交叉后，对侧同向盲。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The sympathetic outflow is thoracolumbar (T1 to L2) and the parasympathetic outflow is craniosacral (cranial nerves III, VII, IX and X and S2 to S4); the sympathetic division serves effort and the parasympathetic division serves rest.",
+      "zh": "交感神经从胸腰段（T1 至 L2）发出，副交感神经从脑干和骶段（第 III、VII、IX、X 对脑神经和 S2 至 S4）发出；交感部负责应急，副交感部负责休整。"
+     },
+     "original": "交感胸腰出，副交感颅骶出；交感管应急，副交感管休整。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "In the Weber test, sound heard louder in the affected ear indicates a conductive loss, and sound heard louder in the normal ear indicates a sensorineural loss.",
+      "zh": "韦伯试验中，声音偏向患耳提示传导性听力下降，偏向健耳提示感音神经性听力下降。"
+     },
+     "original": "韦伯偏患是传导，偏健是感音。"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "e-tma-eom",
+      "p-tma-auditory",
+      "p-msd-optic-pathway",
+      "a-msd-ans",
+      "h-wiki-weber"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.2 Questions with complete answers",
+      "zh": "5.2 完整问答"
+     }
+    },
+    {
+     "type": "quiz",
+     "ids": [
+      "q-eye-muscles",
+      "q-visual-pathway",
+      "q-light-reflex",
+      "q-vor",
+      "q-bppv",
+      "q-autonomic-outflow",
+      "q-autonomic-dysreflexia"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.3 Where the neighbouring chapters take over",
+      "zh": "5.3 与相邻章节的分工"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The nuclei and course of the oculomotor, trochlear, abducens, facial and vestibulocochlear nerves belong to the brainstem and cranial nerve chapter; the visual and auditory cortex to the cerebrum chapter; the cerebellar control of balance to the basal ganglia and cerebellum chapter; and the spinal cord pathways and bladder control after cord injury to the spinal cord chapter. The muscles of the face and the temporomandibular joint next to the ear points are in the head, face and temporomandibular joint chapter.",
+      "zh": "动眼神经、滑车神经、展神经、面神经和前庭蜗神经的核团与走行归脑干与脑神经一章；视皮质和听皮质归大脑一章；小脑对平衡的控制归基底节与小脑一章；脊髓传导束和脊髓损伤后的膀胱控制归脊髓一章。耳周穴位旁边的面部肌肉和颞下颌关节见头面部与颞下颌关节一章。"
+     }
+    }
+   ],
+   "diagramIds": []
+  }
+ ],
+ "muscles": [
+  {
+   "id": "levator-palpebrae-superioris",
+   "name": {
+    "en": "Levator palpebrae superioris",
+    "zh": "上睑提肌"
+   },
+   "origin": {
+    "en": "Lesser wing of the sphenoid bone, immediately above the optic canal",
+    "zh": "蝶骨小翼，紧靠视神经管上方"
+   },
+   "insertion": {
+    "en": "Superior tarsal plate of the upper eyelid",
+    "zh": "上睑的上睑板"
+   },
+   "course": {
+    "en": "The levator palpebrae superioris originates from the lesser wing of the sphenoid bone just above the optic canal, passes forward under the roof of the orbit above the superior rectus, and inserts onto the superior tarsal plate of the upper eyelid. It is innervated by the oculomotor nerve (CN III) and contributes to elevation of the upper eyelid.",
+    "zh": "上睑提肌起自蝶骨小翼、视神经管的正上方，在眶顶下方、上直肌的上面向前走行，止于上睑的上睑板。它由动眼神经（CN III）支配，参与上提上睑。"
+   },
+   "actions": {
+    "en": "It lifts and retracts the upper eyelid. A small smooth-muscle part attached to it, the superior tarsal muscle, is driven by sympathetic fibres from the superior cervical ganglion, so the eyelid has two motor supplies: loss of CN III gives a complete droop, and loss of the sympathetic supply gives only a partial droop.",
+    "zh": "它上提并后缩上睑。附着在它上面的一小部分平滑肌叫上睑板肌，由来自颈上神经节的交感纤维支配，所以上睑有两套运动支配：动眼神经损伤时上睑完全下垂，交感神经损伤时只是部分下垂。"
+   },
+   "innervation": {
+    "en": "Oculomotor nerve (CN III); the superior tarsal muscle receives sympathetic fibres",
+    "zh": "动眼神经（CN III）；上睑板肌接受交感纤维"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom",
+    "a-tma-head-sympathetic"
+   ],
+   "color": "#8a6d3b",
+   "letter": "LP"
+  },
+  {
+   "id": "superior-rectus",
+   "name": {
+    "en": "Superior rectus",
+    "zh": "上直肌"
+   },
+   "origin": {
+    "en": "Superior part of the common tendinous ring",
+    "zh": "总腱环上部"
+   },
+   "insertion": {
+    "en": "Superior and anterior surface of the sclera",
+    "zh": "巩膜前上面"
+   },
+   "course": {
+    "en": "The superior rectus originates from the superior part of the common tendinous ring, passes forward above the eyeball and below the levator palpebrae superioris, and inserts onto the superior and anterior surface of the sclera. It is innervated by the superior branch of the oculomotor nerve (CN III) and contributes to elevation of the eyeball.",
+    "zh": "上直肌起自总腱环上部，在眼球上方、上睑提肌下方向前走行，止于巩膜的前上面。它由动眼神经（CN III）上支支配，参与眼球上转。"
+   },
+   "actions": {
+    "en": "Its main action is elevation; it also adducts the eye and rotates it medially (intorsion). When the eye is abducted, its pull is almost pure elevation, which is the position used to test it.",
+    "zh": "主要动作是上转，同时使眼球内收和内旋。眼球外展时，它的拉力几乎是单纯的上转，检查这块肌肉就用这个位置。"
+   },
+   "innervation": {
+    "en": "Oculomotor nerve (CN III), superior branch",
+    "zh": "动眼神经（CN III）上支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-10"
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom"
+   ],
+   "color": "#b94334",
+   "letter": "SR"
+  },
+  {
+   "id": "inferior-rectus",
+   "name": {
+    "en": "Inferior rectus",
+    "zh": "下直肌"
+   },
+   "origin": {
+    "en": "Inferior part of the common tendinous ring",
+    "zh": "总腱环下部"
+   },
+   "insertion": {
+    "en": "Inferior and anterior surface of the sclera",
+    "zh": "巩膜前下面"
+   },
+   "course": {
+    "en": "The inferior rectus originates from the inferior part of the common tendinous ring, passes forward below the eyeball along the floor of the orbit, and inserts onto the inferior and anterior surface of the sclera. It is innervated by the inferior branch of the oculomotor nerve (CN III) and contributes to depression of the eyeball.",
+    "zh": "下直肌起自总腱环下部，沿眶底在眼球下方向前走行，止于巩膜的前下面。它由动眼神经（CN III）下支支配，参与眼球下转。"
+   },
+   "actions": {
+    "en": "Its main action is depression; it also adducts the eye and rotates it laterally (extorsion). When the eye is abducted, its pull is almost pure depression.",
+    "zh": "主要动作是下转，同时使眼球内收和外旋。眼球外展时，它的拉力几乎是单纯的下转。"
+   },
+   "innervation": {
+    "en": "Oculomotor nerve (CN III), inferior branch",
+    "zh": "动眼神经（CN III）下支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-10"
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom"
+   ],
+   "color": "#365e91",
+   "letter": "IR"
+  },
+  {
+   "id": "medial-rectus",
+   "name": {
+    "en": "Medial rectus",
+    "zh": "内直肌"
+   },
+   "origin": {
+    "en": "Medial part of the common tendinous ring",
+    "zh": "总腱环内侧部"
+   },
+   "insertion": {
+    "en": "Anteromedial surface of the sclera, behind the corneoscleral junction",
+    "zh": "巩膜前内侧面，角巩膜缘后方"
+   },
+   "course": {
+    "en": "The medial rectus originates from the medial part of the common tendinous ring, passes forward along the medial wall of the orbit, and inserts onto the anteromedial surface of the sclera. It is innervated by the inferior branch of the oculomotor nerve (CN III) and contributes to adduction of the eyeball.",
+    "zh": "内直肌起自总腱环内侧部，沿眶内侧壁向前走行，止于巩膜的前内侧面。它由动眼神经（CN III）下支支配，参与眼球内收。"
+   },
+   "actions": {
+    "en": "It adducts the eye. Both medial recti contract together when the eyes converge on a near object, and one medial rectus works with the opposite lateral rectus when both eyes look to one side.",
+    "zh": "它使眼球内收。看近物时两侧内直肌同时收缩，使双眼会聚；双眼向一侧注视时，一侧内直肌与对侧外直肌配合。"
+   },
+   "innervation": {
+    "en": "Oculomotor nerve (CN III), inferior branch",
+    "zh": "动眼神经（CN III）下支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-10"
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom",
+    "p-wiki-accommodation",
+    "v-wiki-vor"
+   ],
+   "color": "#4f8a4a",
+   "letter": "MR"
+  },
+  {
+   "id": "lateral-rectus",
+   "name": {
+    "en": "Lateral rectus",
+    "zh": "外直肌"
+   },
+   "origin": {
+    "en": "Lateral part of the common tendinous ring",
+    "zh": "总腱环外侧部"
+   },
+   "insertion": {
+    "en": "Anterolateral surface of the sclera",
+    "zh": "巩膜前外侧面"
+   },
+   "course": {
+    "en": "The lateral rectus originates from the lateral part of the common tendinous ring, passes forward along the lateral wall of the orbit, and inserts onto the anterolateral surface of the sclera. It is innervated by the abducens nerve (CN VI) and contributes to abduction of the eyeball.",
+    "zh": "外直肌起自总腱环外侧部，沿眶外侧壁向前走行，止于巩膜的前外侧面。它由展神经（CN VI）支配，参与眼球外展。"
+   },
+   "actions": {
+    "en": "It abducts the eye. When it is paralysed, the resting tone of the medial rectus pulls the eye inward.",
+    "zh": "它使眼球外展。外直肌瘫痪时，内直肌的静息张力把眼球拉向内侧。"
+   },
+   "innervation": {
+    "en": "Abducens nerve (CN VI)",
+    "zh": "展神经（CN VI）"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-10"
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom"
+   ],
+   "color": "#7a5aa6",
+   "letter": "LR"
+  },
+  {
+   "id": "superior-oblique",
+   "name": {
+    "en": "Superior oblique",
+    "zh": "上斜肌"
+   },
+   "origin": {
+    "en": "Body of the sphenoid bone (one source lists the common tendinous ring)",
+    "zh": "蝶骨体（有资料写作总腱环）"
+   },
+   "insertion": {
+    "en": "Posterior, superior and lateral surface of the sclera, behind the insertion of the superior rectus",
+    "zh": "巩膜后上外侧面，上直肌止点的后方"
+   },
+   "course": {
+    "en": "The superior oblique originates from the body of the sphenoid bone, passes forward along the upper medial wall of the orbit to the trochlea, where its tendon turns backward and laterally under the superior rectus, and inserts onto the posterior, superior and lateral surface of the sclera. It is innervated by the trochlear nerve (CN IV) and contributes to depression, abduction and medial rotation of the eyeball.",
+    "zh": "上斜肌起自蝶骨体，沿眶内侧壁上部向前走行到滑车，肌腱在这里折向后外，从上直肌下方穿过，止于巩膜的后上外侧面。它由滑车神经（CN IV）支配，参与眼球下转、外展和内旋。"
+   },
+   "actions": {
+    "en": "Because the tendon reaches the eye from the front, the muscle pulls the back of the eye up and forward: it rotates the eye medially (intorsion), depresses it and abducts it. When the eye is adducted, its pull is mainly depression, which is the position used to test it.",
+    "zh": "因为肌腱从前方到达眼球，这块肌肉把眼球后部向前上方拉：使眼球内旋、下转和外展。眼球内收时，它的拉力主要是下转，检查这块肌肉就用这个位置。"
+   },
+   "innervation": {
+    "en": "Trochlear nerve (CN IV)",
+    "zh": "滑车神经（CN IV）"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-10"
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom"
+   ],
+   "color": "#c98a2b",
+   "letter": "SO"
+  },
+  {
+   "id": "inferior-oblique",
+   "name": {
+    "en": "Inferior oblique",
+    "zh": "下斜肌"
+   },
+   "origin": {
+    "en": "Anterior part of the floor of the orbit, on the orbital surface of the maxilla",
+    "zh": "眶底前部，上颌骨眶面"
+   },
+   "insertion": {
+    "en": "Posterior, inferior and lateral surface of the sclera, behind the insertion of the lateral rectus",
+    "zh": "巩膜后下外侧面，外直肌止点的后方"
+   },
+   "course": {
+    "en": "The inferior oblique originates from the anterior part of the floor of the orbit on the maxilla, passes laterally and backward below the inferior rectus, and inserts onto the posterior, inferior and lateral surface of the sclera. It is innervated by the inferior branch of the oculomotor nerve (CN III) and contributes to elevation, abduction and lateral rotation of the eyeball.",
+    "zh": "下斜肌起自眶底前部的上颌骨，在下直肌下方向后外走行，止于巩膜的后下外侧面。它由动眼神经（CN III）下支支配，参与眼球上转、外展和外旋。"
+   },
+   "actions": {
+    "en": "It is the only extraocular muscle that does not start at the back of the orbit. It rotates the eye laterally (extorsion), elevates it and abducts it. When the eye is adducted, its pull is mainly elevation.",
+    "zh": "它是唯一不从眶后部起始的眼外肌。它使眼球外旋、上转和外展。眼球内收时，它的拉力主要是上转。"
+   },
+   "innervation": {
+    "en": "Oculomotor nerve (CN III), inferior branch",
+    "zh": "动眼神经（CN III）下支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-10"
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom"
+   ],
+   "color": "#2b6c7c",
+   "letter": "IO"
+  },
+  {
+   "id": "stapedius",
+   "name": {
+    "en": "Stapedius",
+    "zh": "镫骨肌"
+   },
+   "origin": {
+    "en": "Pyramidal eminence, a small elevation of the temporal bone on the posterior wall of the tympanic cavity",
+    "zh": "锥隆起，鼓室后壁上颞骨的一个小隆起"
+   },
+   "insertion": {
+    "en": "Neck of the stapes",
+    "zh": "镫骨颈"
+   },
+   "course": {
+    "en": "The stapedius originates from the pyramidal eminence on the posterior wall of the tympanic cavity, passes forward as a short tendon, and inserts onto the neck of the stapes. It is innervated by the nerve to stapedius, a branch of the facial nerve (CN VII), and contributes to damping of the movement of the stapes.",
+    "zh": "镫骨肌起自鼓室后壁的锥隆起，以一条短腱向前走行，止于镫骨颈。它由面神经（CN VII）的分支镫骨肌神经支配，参与抑制镫骨的振动。"
+   },
+   "actions": {
+    "en": "It contracts in response to loud sound (the acoustic reflex), stiffens the chain of ossicles and reduces the vibration passed to the cochlea. When the facial nerve is injured above this branch, ordinary sounds seem too loud (hyperacusis).",
+    "zh": "遇到强声时它反射性收缩（声反射），使听骨链变僵硬，减少传到耳蜗的振动。面神经在这条分支以上受损时，普通声音听起来过响（听觉过敏）。"
+   },
+   "innervation": {
+    "en": "Nerve to stapedius, from the facial nerve (CN VII)",
+    "zh": "镫骨肌神经，来自面神经（CN VII）"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ],
+   "sources": [
+    "r-kenhub-stapedius",
+    "r-tma-middle-ear"
+   ],
+   "color": "#a0527a",
+   "letter": "St"
+  },
+  {
+   "id": "tensor-tympani",
+   "name": {
+    "en": "Tensor tympani",
+    "zh": "鼓膜张肌"
+   },
+   "origin": {
+    "en": "Cartilaginous part of the auditory tube, the adjacent greater wing of the sphenoid bone and its own bony canal in the petrous part of the temporal bone",
+    "zh": "咽鼓管软骨部、邻近的蝶骨大翼，以及颞骨岩部内它自己的骨管"
+   },
+   "insertion": {
+    "en": "Upper part of the handle of the malleus, on its medial side",
+    "zh": "锤骨柄上部内侧面"
+   },
+   "course": {
+    "en": "The tensor tympani originates from the cartilaginous part of the auditory tube, the greater wing of the sphenoid bone and its own bony canal, passes backward in that canal above the auditory tube, turns laterally around a small bony pulley, and inserts onto the upper part of the handle of the malleus. It is innervated by a branch of the mandibular nerve (CN V3) and contributes to tensing of the tympanic membrane.",
+    "zh": "鼓膜张肌起自咽鼓管软骨部、蝶骨大翼和它自己的骨管，在咽鼓管上方的骨管内向后走行，肌腱绕过一个小骨性滑车转向外侧，止于锤骨柄上部。它由下颌神经（CN V3）的分支支配，参与拉紧鼓膜。"
+   },
+   "actions": {
+    "en": "It pulls the handle of the malleus medially, tenses the tympanic membrane and reduces the size of its vibrations. With stapedius it protects the inner ear from loud sound.",
+    "zh": "它把锤骨柄拉向内侧，使鼓膜紧张、振幅减小。它和镫骨肌一起保护内耳不受强声损伤。"
+   },
+   "innervation": {
+    "en": "Nerve to medial pterygoid, a branch of the mandibular nerve (CN V3)",
+    "zh": "翼内肌神经，下颌神经（CN V3）的分支"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this muscle; the link is left out.",
+    "zh": "3D 模型没有这块肌肉的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ],
+   "sources": [
+    "r-kenhub-tensor-tympani",
+    "r-tma-middle-ear"
+   ],
+   "color": "#5b8fd1",
+   "letter": "TT"
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "optic-canal",
+   "name": {
+    "en": "Optic canal",
+    "zh": "视神经管"
+   },
+   "description": {
+    "en": "The optic canal opens at the apex of the orbit, in the lesser wing of the sphenoid bone. It carries the optic nerve and the ophthalmic artery. The common tendinous ring surrounds its orbital opening, so the four rectus muscles start around the nerve.",
+    "zh": "视神经管开口于眶尖，位于蝶骨小翼内，有视神经和眼动脉通过。总腱环围绕它的眶口，所以四条直肌都在视神经周围起始。"
+   },
+   "sources": [
+    "e-tma-orbit",
+    "e-tma-eom"
+   ],
+   "modelTermId": "sphenoid-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the whole bone; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个标志没有单独标记；链接打开它所在的骨。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ]
+  },
+  {
+   "id": "superior-orbital-fissure",
+   "name": {
+    "en": "Superior orbital fissure",
+    "zh": "眶上裂"
+   },
+   "description": {
+    "en": "The superior orbital fissure is the gap at the back of the orbit lateral to the optic canal. It carries the oculomotor (CN III), trochlear (CN IV) and abducens (CN VI) nerves, the lacrimal, frontal and nasociliary nerves, and the superior ophthalmic vein. Every motor nerve of the eye muscles enters the orbit here.",
+    "zh": "眶上裂是眶后部、视神经管外侧的裂隙，有动眼神经（CN III）、滑车神经（CN IV）、展神经（CN VI）、泪腺神经、额神经、鼻睫神经和眼上静脉通过。支配眼肌的运动神经都从这里入眶。"
+   },
+   "sources": [
+    "e-tma-orbit"
+   ],
+   "modelTermId": "sphenoid-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the whole bone; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个标志没有单独标记；链接打开它所在的骨。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ]
+  },
+  {
+   "id": "inferior-orbital-fissure",
+   "name": {
+    "en": "Inferior orbital fissure",
+    "zh": "眶下裂"
+   },
+   "description": {
+    "en": "The inferior orbital fissure lies between the lateral wall and the floor of the orbit. It carries the zygomatic branch of the maxillary nerve, the inferior ophthalmic vein and sympathetic nerves.",
+    "zh": "眶下裂位于眶外侧壁与眶底之间，有上颌神经的颧支、眼下静脉和交感神经通过。"
+   },
+   "sources": [
+    "e-tma-orbit"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The fissure is a gap between several bones; the 3D model has no marker for it.",
+    "zh": "眶下裂是几块骨之间的裂隙，3D 模型没有它的标记。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ]
+  },
+  {
+   "id": "frontal-notch",
+   "name": {
+    "en": "Frontal notch",
+    "zh": "额切迹"
+   },
+   "description": {
+    "en": "The frontal notch is a small depression in the upper rim of the orbit at the medial end of the eyebrow. It can often be felt directly above the inner corner of the eye and is the bony guide to BL2.",
+    "zh": "额切迹是眶上缘的一个小凹陷，位于眉头处，常可在目内眦正上方摸到，是攒竹（BL2）的骨性标志。"
+   },
+   "sources": [
+    "x-who2008",
+    "x-gbt12346-2021"
+   ],
+   "modelTermId": "frontal-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the whole bone; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个标志没有单独标记；链接打开它所在的骨。"
+   },
+   "diagramIds": [
+    "fig-13"
+   ]
+  },
+  {
+   "id": "petrous-part-of-the-temporal-bone",
+   "name": {
+    "en": "Petrous part of the temporal bone",
+    "zh": "颞骨岩部"
+   },
+   "description": {
+    "en": "The petrous part of the temporal bone is the dense wedge of bone that holds the inner ear. A thin plate of it roofs the middle ear and separates it from the middle cranial fossa.",
+    "zh": "颞骨岩部是容纳内耳的致密楔形骨块。它的一层薄骨板构成中耳的顶，把中耳与颅中窝隔开。"
+   },
+   "sources": [
+    "r-tma-inner-ear",
+    "r-tma-middle-ear"
+   ],
+   "modelTermId": "temporal-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the whole bone; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个标志没有单独标记；链接打开它所在的骨。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ]
+  },
+  {
+   "id": "external-acoustic-meatus",
+   "name": {
+    "en": "External acoustic meatus",
+    "zh": "外耳道"
+   },
+   "description": {
+    "en": "The external acoustic meatus is the S-shaped tube from the concha of the auricle to the tympanic membrane. Its outer third is cartilage and its inner two thirds are temporal bone.",
+    "zh": "外耳道是从耳甲到鼓膜的 S 形管道，外三分之一为软骨，内三分之二为颞骨。"
+   },
+   "sources": [
+    "r-tma-external-ear"
+   ],
+   "modelTermId": "temporal-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the whole bone; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个标志没有单独标记；链接打开它所在的骨。"
+   },
+   "diagramIds": [
+    "fig-03",
+    "fig-13"
+   ]
+  },
+  {
+   "id": "internal-acoustic-meatus",
+   "name": {
+    "en": "Internal acoustic meatus",
+    "zh": "内耳道"
+   },
+   "description": {
+    "en": "The internal acoustic meatus is the canal in the temporal bone medial to the inner ear. The vestibulocochlear nerve (CN VIII) passes through it and divides into the vestibular and cochlear nerves in its outer end; the facial nerve (CN VII) runs through it as well.",
+    "zh": "内耳道是内耳内侧、颞骨内的管道。前庭蜗神经（CN VIII）从中通过，在其外侧端分为前庭神经和蜗神经；面神经（CN VII）也从这里经过。"
+   },
+   "sources": [
+    "r-tma-inner-ear",
+    "p-tma-cn8",
+    "p-tma-auditory"
+   ],
+   "modelTermId": "temporal-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the whole bone; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个标志没有单独标记；链接打开它所在的骨。"
+   },
+   "diagramIds": [
+    "fig-03",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "mastoid-process",
+   "name": {
+    "en": "Mastoid process",
+    "zh": "乳突"
+   },
+   "description": {
+    "en": "The mastoid process is the rounded projection of the temporal bone behind the ear lobe. It contains the mastoid air cells, which connect with the middle ear through the mastoid antrum, so a middle-ear infection can spread into it. The Rinne test starts with the tuning fork on this bone.",
+    "zh": "乳突是耳垂后方颞骨的圆形突起，内有乳突小房，经乳突窦与中耳相通，所以中耳感染可以蔓延到这里。林纳试验先把音叉放在这块骨上。"
+   },
+   "sources": [
+    "r-tma-middle-ear",
+    "h-wiki-rinne"
+   ],
+   "modelTermId": "temporal-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the whole bone; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个标志没有单独标记；链接打开它所在的骨。"
+   },
+   "diagramIds": [
+    "fig-13"
+   ]
+  },
+  {
+   "id": "oval-window",
+   "name": {
+    "en": "Oval window",
+    "zh": "前庭窗"
+   },
+   "description": {
+    "en": "The oval window is the membrane-covered opening between the middle ear and the vestibule of the inner ear. The base of the stapes fits into it and passes the vibration to the perilymph.",
+    "zh": "前庭窗是中耳与内耳前庭之间有膜覆盖的开口。镫骨底嵌在这里，把振动传给外淋巴。"
+   },
+   "sources": [
+    "r-tma-inner-ear",
+    "r-tma-middle-ear"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this structure; the link is left out.",
+    "zh": "3D 模型没有这个结构的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ]
+  },
+  {
+   "id": "round-window",
+   "name": {
+    "en": "Round window",
+    "zh": "蜗窗"
+   },
+   "description": {
+    "en": "The round window is the second membrane-covered opening of the inner ear. It closes the end of the scala tympani below the oval window.",
+    "zh": "蜗窗是内耳另一个有膜覆盖的开口，位于前庭窗下方，封闭鼓阶的末端。"
+   },
+   "sources": [
+    "r-tma-inner-ear"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this structure; the link is left out.",
+    "zh": "3D 模型没有这个结构的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ]
+  },
+  {
+   "id": "pyramidal-eminence",
+   "name": {
+    "en": "Pyramidal eminence",
+    "zh": "锥隆起"
+   },
+   "description": {
+    "en": "The pyramidal eminence is a small hollow elevation of the temporal bone on the posterior wall of the tympanic cavity. The stapedius arises from it.",
+    "zh": "锥隆起是鼓室后壁上颞骨的一个中空小隆起，镫骨肌从这里起始。"
+   },
+   "sources": [
+    "r-kenhub-stapedius"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model has no mesh for this structure; the link is left out.",
+    "zh": "3D 模型没有这个结构的网格，不设链接。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "fig-01",
+   "file": "figures/01-眼球水平切面.svg",
+   "alt": {
+    "en": "Right eyeball in horizontal section, seen from above",
+    "zh": "右眼球水平切面，上面观"
+   },
+   "caption": {
+    "en": "Right eyeball in horizontal section, seen from above",
+    "zh": "右眼球水平切面，上面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior chamber (aqueous humour)",
+      "zh": "前房（房水）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cornea",
+      "zh": "角膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pupil",
+      "zh": "瞳孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Iris",
+      "zh": "虹膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior chamber",
+      "zh": "后房"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ciliary body and zonular fibres",
+      "zh": "睫状体和睫状小带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lens",
+      "zh": "晶状体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sclera",
+      "zh": "巩膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Choroid",
+      "zh": "脉络膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Retina",
+      "zh": "视网膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fovea centralis, in the macula",
+      "zh": "黄斑中央凹"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Optic disc (blind spot)",
+      "zh": "视神经盘（生理盲点）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Optic nerve (CN II)",
+      "zh": "视神经（CN II）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vitreous body",
+      "zh": "玻璃体"
+     }
+    }
+   ],
+   "sources": [
+    "e-tma-eyeball"
+   ]
+  },
+  {
+   "id": "fig-02",
+   "file": "figures/02-眼眶肌肉起点与止点.svg",
+   "alt": {
+    "en": "Muscles of the right orbit with their origins and insertions, from above and from the lateral side",
+    "zh": "右眼眶的肌肉及其起点和止点，上面观和外侧面观"
+   },
+   "caption": {
+    "en": "Muscles of the right orbit with their origins and insertions, from above and from the lateral side",
+    "zh": "右眼眶的肌肉及其起点和止点，上面观和外侧面观"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "levator-palpebrae-superioris",
+     "text": {
+      "en": "Origin: lesser wing of the sphenoid bone, above the optic canal",
+      "zh": "起点：蝶骨小翼，视神经管上方"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "levator-palpebrae-superioris",
+     "text": {
+      "en": "Insertion: superior tarsal plate of the upper eyelid",
+      "zh": "止点：上睑的上睑板"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "superior-rectus",
+     "text": {
+      "en": "Origin: common tendinous ring, superior part",
+      "zh": "起点：总腱环上部"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "superior-rectus",
+     "text": {
+      "en": "Insertion: sclera, anterior superior surface",
+      "zh": "止点：巩膜前上面"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "inferior-rectus",
+     "text": {
+      "en": "Origin: common tendinous ring, inferior part",
+      "zh": "起点：总腱环下部"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "inferior-rectus",
+     "text": {
+      "en": "Insertion: sclera, anterior inferior surface",
+      "zh": "止点：巩膜前下面"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "medial-rectus",
+     "text": {
+      "en": "Origin: common tendinous ring, medial part",
+      "zh": "起点：总腱环内侧部"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "medial-rectus",
+     "text": {
+      "en": "Insertion: sclera, anteromedial surface",
+      "zh": "止点：巩膜前内侧面"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "lateral-rectus",
+     "text": {
+      "en": "Origin: common tendinous ring, lateral part",
+      "zh": "起点：总腱环外侧部"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "lateral-rectus",
+     "text": {
+      "en": "Insertion: sclera, anterolateral surface",
+      "zh": "止点：巩膜前外侧面"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "superior-oblique",
+     "text": {
+      "en": "Origin: body of the sphenoid bone",
+      "zh": "起点：蝶骨体"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "superior-oblique",
+     "text": {
+      "en": "Insertion: through the trochlea to the sclera, posterior superior lateral surface",
+      "zh": "止点：经滑车止于巩膜后上外侧面"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "inferior-oblique",
+     "text": {
+      "en": "Origin: floor of the orbit on the maxilla",
+      "zh": "起点：眶底的上颌骨"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "inferior-oblique",
+     "text": {
+      "en": "Insertion: sclera, posterior inferior lateral surface",
+      "zh": "止点：巩膜后下外侧面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trochlea",
+      "zh": "滑车"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cornea",
+      "zh": "角膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior oblique (below)",
+      "zh": "下斜肌（在下方）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Optic nerve (CN II)",
+      "zh": "视神经（CN II）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior orbital fissure",
+      "zh": "眶下裂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior orbital fissure",
+      "zh": "眶上裂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Common tendinous ring around the optic canal",
+      "zh": "围绕视神经管的总腱环"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "SO tendon coming from the trochlea on the medial side",
+      "zh": "上斜肌腱，来自内侧的滑车"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Floor of the orbit (maxilla)",
+      "zh": "眶底（上颌骨）"
+     }
+    }
+   ],
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom",
+    "e-tma-orbit"
+   ]
+  },
+  {
+   "id": "fig-03",
+   "file": "figures/03-外耳中耳与内耳.svg",
+   "alt": {
+    "en": "Right ear in coronal section: external, middle and inner ear, with stapedius and tensor tympani",
+    "zh": "右耳冠状切面：外耳、中耳和内耳，以及镫骨肌和鼓膜张肌"
+   },
+   "caption": {
+    "en": "Right ear in coronal section: external, middle and inner ear, with stapedius and tensor tympani",
+    "zh": "右耳冠状切面：外耳、中耳和内耳，以及镫骨肌和鼓膜张肌"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "stapedius",
+     "text": {
+      "en": "Origin: pyramidal eminence of the tympanic cavity",
+      "zh": "起点：鼓室的锥隆起"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "stapedius",
+     "text": {
+      "en": "Insertion: neck of the stapes",
+      "zh": "止点：镫骨颈"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "tensor-tympani",
+     "text": {
+      "en": "Origin: auditory tube, greater wing of the sphenoid bone and its own bony canal",
+      "zh": "起点：咽鼓管、蝶骨大翼和它自己的骨管"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "tensor-tympani",
+     "text": {
+      "en": "Insertion: handle of the malleus",
+      "zh": "止点：锤骨柄"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External ear",
+      "zh": "外耳"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle ear",
+      "zh": "中耳"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inner ear, in the petrous part of the temporal bone",
+      "zh": "内耳，位于颞骨岩部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Auricle",
+      "zh": "耳廓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External acoustic meatus (outer third cartilage, inner two thirds bone)",
+      "zh": "外耳道（外三分之一软骨，内三分之二骨）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tympanic membrane",
+      "zh": "鼓膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Malleus",
+      "zh": "锤骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Incus",
+      "zh": "砧骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Stapes, in the oval window",
+      "zh": "镫骨，嵌在前庭窗"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Semicircular canals",
+      "zh": "半规管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vestibule",
+      "zh": "前庭"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal acoustic meatus",
+      "zh": "内耳道"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vestibulocochlear nerve (CN VIII)",
+      "zh": "前庭蜗神经（CN VIII）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cochlea",
+      "zh": "耳蜗"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Round window",
+      "zh": "蜗窗"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Auditory tube, to the nasopharynx",
+      "zh": "咽鼓管，通向鼻咽部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pyramidal eminence",
+      "zh": "锥隆起"
+     }
+    }
+   ],
+   "sources": [
+    "r-tma-external-ear",
+    "r-tma-middle-ear",
+    "r-tma-inner-ear",
+    "r-kenhub-stapedius",
+    "r-kenhub-tensor-tympani"
+   ]
+  },
+  {
+   "id": "fig-04",
+   "file": "figures/04-膜迷路与感受器.svg",
+   "alt": {
+    "en": "Membranous labyrinth of the right ear and its receptors, lateral view",
+    "zh": "右耳膜迷路及其感受器，外侧面观"
+   },
+   "caption": {
+    "en": "Membranous labyrinth of the right ear and its receptors, lateral view",
+    "zh": "右耳膜迷路及其感受器，外侧面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cochlear duct, with the organ of Corti",
+      "zh": "蜗管，内有螺旋器"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Saccule and its macula",
+      "zh": "球囊及其囊斑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cochlear nerve",
+      "zh": "蜗神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vestibulocochlear nerve (CN VIII), to the brainstem",
+      "zh": "前庭蜗神经（CN VIII），入脑干"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior semicircular duct",
+      "zh": "前半规管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ampulla with its crista",
+      "zh": "壶腹及壶腹嵴"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral semicircular duct",
+      "zh": "外半规管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior semicircular duct",
+      "zh": "后半规管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Utricle and its macula",
+      "zh": "椭圆囊及其囊斑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vestibular ganglion: superior and inferior divisions",
+      "zh": "前庭神经节：上部和下部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cupula",
+      "zh": "壶腹帽"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Endolymph flow bends the cupula",
+      "zh": "内淋巴流动使壶腹帽弯曲"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Otoconia on a gelatinous membrane",
+      "zh": "胶状膜上的耳石"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Gravity and linear acceleration drag it",
+      "zh": "重力和直线加速度拖动耳石膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Kinocilium",
+      "zh": "动纤毛"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Bending toward it: more firing",
+      "zh": "向动纤毛弯曲：放电增加"
+     }
+    }
+   ],
+   "sources": [
+    "r-tma-inner-ear",
+    "r-kenhub-cochlea",
+    "v-physio-vestibular",
+    "p-tma-cn8"
+   ]
+  },
+  {
+   "id": "fig-05",
+   "file": "figures/05-视觉通路.svg",
+   "alt": {
+    "en": "Visual pathway seen from above, from the retina to the visual cortex",
+    "zh": "视觉通路上面观，从视网膜到视皮质"
+   },
+   "caption": {
+    "en": "Visual pathway seen from above, from the retina to the visual cortex",
+    "zh": "视觉通路上面观，从视网膜到视皮质"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "1 Retina: nasal half and temporal half",
+      "zh": "1 视网膜：鼻侧半和颞侧半"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "2 Optic nerve (CN II)",
+      "zh": "2 视神经（CN II）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "3 Optic chiasm: nasal fibres cross",
+      "zh": "3 视交叉：鼻侧纤维交叉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "4 Optic tract",
+      "zh": "4 视束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "5 Lateral geniculate nucleus",
+      "zh": "5 外侧膝状体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "6 Optic radiation",
+      "zh": "6 视辐射"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "7 Primary visual cortex",
+      "zh": "7 初级视皮质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Meyer loop: upper quadrant of the opposite field",
+      "zh": "迈耶袢：对侧上象限视野"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper bundle: lower quadrant of the opposite field",
+      "zh": "上束：对侧下象限视野"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Calcarine sulcus of the occipital lobe",
+      "zh": "枕叶距状沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right half of the brain carries the left visual field",
+      "zh": "右侧大脑携带左侧视野"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left half of the brain carries the right visual field",
+      "zh": "左侧大脑携带右侧视野"
+     }
+    }
+   ],
+   "sources": [
+    "p-kenhub-visual-pathway",
+    "p-msd-optic-pathway"
+   ]
+  },
+  {
+   "id": "fig-06",
+   "file": "figures/06-瞳孔对光反射.svg",
+   "alt": {
+    "en": "Pupillary light reflex: light in the left eye constricts both pupils",
+    "zh": "瞳孔对光反射：光照左眼，两侧瞳孔都缩小"
+   },
+   "caption": {
+    "en": "Pupillary light reflex: light in the left eye constricts both pupils",
+    "zh": "瞳孔对光反射：光照左眼，两侧瞳孔都缩小"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "1 Optic nerve (CN II): afferent limb",
+      "zh": "1 视神经（CN II）：传入支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "2 Optic chiasm and both optic tracts",
+      "zh": "2 视交叉和两侧视束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "3 Pretectal nucleus",
+      "zh": "3 顶盖前核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "4 Edinger–Westphal nucleus, both sides",
+      "zh": "4 动眼神经副核，两侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "7 Sphincter pupillae: both pupils constrict",
+      "zh": "7 瞳孔括约肌：两侧瞳孔缩小"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "6 Ciliary ganglion and short ciliary nerves",
+      "zh": "6 睫状神经节和睫状短神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "5 Oculomotor nerve (CN III): efferent limb",
+      "zh": "5 动眼神经（CN III）：传出支"
+     }
+    }
+   ],
+   "sources": [
+    "p-wiki-light-reflex"
+   ]
+  },
+  {
+   "id": "fig-07",
+   "file": "figures/07-听觉通路.svg",
+   "alt": {
+    "en": "Auditory pathway from the right cochlea, seen from the front",
+    "zh": "右耳蜗的听觉通路，前面观"
+   },
+   "caption": {
+    "en": "Auditory pathway from the right cochlea, seen from the front",
+    "zh": "右耳蜗的听觉通路，前面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "7 Primary auditory cortex, superior temporal gyrus",
+      "zh": "7 初级听皮质，颞上回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "6 Medial geniculate body",
+      "zh": "6 内侧膝状体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "5 Inferior colliculus",
+      "zh": "5 下丘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "4 Lateral lemniscus",
+      "zh": "4 外侧丘系"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "2 Cochlear nuclei, dorsal and ventral",
+      "zh": "2 蜗神经核（背侧核和腹侧核）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "1 Cochlea, spiral ganglion and cochlear nerve (CN VIII)",
+      "zh": "1 耳蜗、螺旋神经节和蜗神经（CN VIII）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Both sides carry signals from the right ear above this level",
+      "zh": "这一平面以上，两侧都携带右耳的信号"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "3 Superior olivary nucleus",
+      "zh": "3 上橄榄核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trapezoid body: crossing fibres",
+      "zh": "斜方体：交叉纤维"
+     }
+    }
+   ],
+   "sources": [
+    "p-tma-auditory",
+    "p-tma-cn8"
+   ]
+  },
+  {
+   "id": "fig-08",
+   "file": "figures/08-自主神经的传出.svg",
+   "alt": {
+    "en": "Autonomic outflow: sympathetic from T1–L2 and parasympathetic from four cranial nerves and S2–S4",
+    "zh": "自主神经的传出：交感来自 T1–L2，副交感来自四对脑神经和 S2–S4"
+   },
+   "caption": {
+    "en": "Autonomic outflow: sympathetic from T1–L2 and parasympathetic from four cranial nerves and S2–S4",
+    "zh": "自主神经的传出：交感来自 T1–L2，副交感来自四对脑神经和 S2–S4"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Eye: dilator pupillae, superior tarsal muscle",
+      "zh": "眼：瞳孔开大肌、上睑板肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Glands and vessels of the head",
+      "zh": "头部的腺体和血管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Heart and lungs",
+      "zh": "心和肺"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Stomach, liver, small intestine",
+      "zh": "胃、肝、小肠"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adrenal medulla (no ganglion)",
+      "zh": "肾上腺髓质（不经神经节）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Kidney, colon",
+      "zh": "肾、结肠"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Bladder, genital organs",
+      "zh": "膀胱、生殖器官"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin and vessels of trunk and limbs",
+      "zh": "躯干和四肢的皮肤与血管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior cervical ganglion",
+      "zh": "颈上神经节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sympathetic trunk",
+      "zh": "交感干"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Greater splanchnic nerve",
+      "zh": "内脏大神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Celiac ganglion",
+      "zh": "腹腔神经节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior mesenteric ganglion",
+      "zh": "肠系膜上神经节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior mesenteric ganglion",
+      "zh": "肠系膜下神经节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Eye: sphincter pupillae, ciliary muscle",
+      "zh": "眼：瞳孔括约肌、睫状肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lacrimal, nasal and salivary glands",
+      "zh": "泪腺、鼻腺和唾液腺"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Colon as far as the transverse colon",
+      "zh": "结肠，至横结肠"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Descending and sigmoid colon, rectum",
+      "zh": "降结肠、乙状结肠、直肠"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Bladder, erectile tissue",
+      "zh": "膀胱、勃起组织"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vagus nerve (CN X)",
+      "zh": "迷走神经（CN X）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pelvic splanchnic nerves (S2–S4)",
+      "zh": "盆内脏神经（S2–S4）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ciliary, pterygopalatine, submandibular and otic ganglia",
+      "zh": "睫状、翼腭、下颌下和耳神经节"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-sympathetic",
+    "a-wiki-trunk",
+    "a-wiki-splanchnic",
+    "a-tma-head-parasympathetic",
+    "a-kenhub-pelvic-splanchnic",
+    "a-msd-ans"
+   ]
+  },
+  {
+   "id": "fig-09",
+   "file": "figures/09-前庭眼反射的三级神经元.svg",
+   "alt": {
+    "en": "Vestibulo-ocular reflex for a head turn to the right, seen from above",
+    "zh": "头向右转时的前庭眼反射，上面观"
+   },
+   "caption": {
+    "en": "Vestibulo-ocular reflex for a head turn to the right, seen from above",
+    "zh": "头向右转时的前庭眼反射，上面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left lateral rectus contracts",
+      "zh": "左眼外直肌收缩"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Abducens nerve (CN VI)",
+      "zh": "展神经（CN VI）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left abducens nucleus",
+      "zh": "左侧展神经核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left lateral semicircular canal: inhibited",
+      "zh": "左侧外半规管：抑制"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right medial rectus contracts",
+      "zh": "右眼内直肌收缩"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Oculomotor nerve (CN III)",
+      "zh": "动眼神经（CN III）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right oculomotor nucleus",
+      "zh": "右侧动眼神经核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial longitudinal fasciculus",
+      "zh": "内侧纵束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right vestibular nuclei",
+      "zh": "右侧前庭核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right vestibular nerve: fires faster",
+      "zh": "右侧前庭神经：放电增快"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right lateral semicircular canal: excited",
+      "zh": "右侧外半规管：兴奋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Excited pathway, three neurons",
+      "zh": "兴奋的通路，三级神经元"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inhibition of the abducens nucleus of the same side",
+      "zh": "对同侧展神经核的抑制"
+     }
+    }
+   ],
+   "sources": [
+    "v-wiki-vor",
+    "v-physio-vestibular"
+   ]
+  },
+  {
+   "id": "fig-10",
+   "file": "figures/10-眼外肌的动作.svg",
+   "alt": {
+    "en": "Actions of the muscles of the right eye and the H test, seen from the front",
+    "zh": "右眼各肌的动作和 H 形检查，前面观"
+   },
+   "caption": {
+    "en": "Actions of the muscles of the right eye and the H test, seen from the front",
+    "zh": "右眼各肌的动作和 H 形检查，前面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior rectus: elevation, adduction, medial rotation",
+      "zh": "上直肌：上转、内收、内旋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior rectus: depression, adduction, lateral rotation",
+      "zh": "下直肌：下转、内收、外旋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial rectus: adduction",
+      "zh": "内直肌：内收"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral rectus: abduction",
+      "zh": "外直肌：外展"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior oblique: medial rotation, depression, abduction",
+      "zh": "上斜肌：内旋、下转、外展"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior oblique: lateral rotation, elevation, abduction",
+      "zh": "下斜肌：外旋、上转、外展"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pull on the cornea when the eye looks straight ahead",
+      "zh": "平视时各肌把角膜拉向哪里"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "H test: the gaze position that isolates each muscle",
+      "zh": "H 形检查：单独检查每块肌肉的注视位置"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Eye abducted (looking out)",
+      "zh": "眼球外展（向外看）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Eye adducted (looking toward the nose)",
+      "zh": "眼球内收（向鼻侧看）"
+     }
+    }
+   ],
+   "sources": [
+    "e-kenhub-eom",
+    "e-tma-eom"
+   ]
+  },
+  {
+   "id": "fig-11",
+   "file": "figures/11-视野缺损与病变部位.svg",
+   "alt": {
+    "en": "Visual field defects by lesion site",
+    "zh": "按病变部位区分的视野缺损"
+   },
+   "caption": {
+    "en": "Visual field defects by lesion site",
+    "zh": "按病变部位区分的视野缺损"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "A Left optic nerve: loss in the left eye only",
+      "zh": "A 左侧视神经：只有左眼缺损"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "B Optic chiasm: bitemporal hemianopia",
+      "zh": "B 视交叉：双颞侧偏盲"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "C Right optic tract: left homonymous hemianopia",
+      "zh": "C 右侧视束：左侧同向偏盲"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "D Right Meyer loop: left upper quadrant loss",
+      "zh": "D 右侧迈耶袢：左上象限缺损"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "E Right visual cortex: left homonymous hemianopia",
+      "zh": "E 右侧视皮质：左侧同向偏盲"
+     }
+    }
+   ],
+   "sources": [
+    "p-umich-lesions",
+    "p-msd-optic-pathway",
+    "p-kenhub-visual-pathway"
+   ]
+  },
+  {
+   "id": "fig-12",
+   "file": "figures/12-自主神经反射异常的机制.svg",
+   "alt": {
+    "en": "Mechanism of autonomic dysreflexia after a spinal cord injury at or above T6",
+    "zh": "T6 或以上脊髓损伤后自主神经反射异常的机制"
+   },
+   "caption": {
+    "en": "Mechanism of autonomic dysreflexia after a spinal cord injury at or above T6",
+    "zh": "T6 或以上脊髓损伤后自主神经反射异常的机制"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinal cord injury at or above T6",
+      "zh": "T6 或以上的脊髓损伤"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inhibiting signal cannot pass the injury",
+      "zh": "抑制信号无法通过损伤平面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Noxious stimulus below the injury",
+      "zh": "损伤平面以下的伤害性刺激"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mass sympathetic discharge",
+      "zh": "交感神经大量放电"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vessels below the injury constrict",
+      "zh": "损伤平面以下的血管收缩"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Baroreceptors detect the rise",
+      "zh": "压力感受器感知血压升高"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vagus nerve slows the heart",
+      "zh": "迷走神经使心率减慢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Above the injury",
+      "zh": "损伤平面以上"
+     }
+    }
+   ],
+   "sources": [
+    "a-physio-ad",
+    "a-wiki-baroreflex"
+   ]
+  },
+  {
+   "id": "fig-13",
+   "file": "figures/13-眼周与耳周穴位.svg",
+   "alt": {
+    "en": "Acupoints around the eye and the ear, anterior and right lateral views",
+    "zh": "眼周和耳周的穴位，前面观和右侧面观"
+   },
+   "caption": {
+    "en": "Acupoints around the eye and the ear, anterior and right lateral views",
+    "zh": "眼周和耳周的穴位，前面观和右侧面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Frontal notch",
+      "zh": "额切迹"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral orbital margin",
+      "zh": "眶外侧缘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Infraorbital margin",
+      "zh": "眶下缘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mastoid process",
+      "zh": "乳突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Condylar process of the mandible",
+      "zh": "下颌骨髁突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "BL1 Jingming: above and medial to the inner canthus",
+      "zh": "BL1 睛明：目内眦内上方"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "BL2 Cuanzhu: medial end of the eyebrow, at the frontal notch",
+      "zh": "BL2 攒竹：眉头，额切迹处"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "ST1 Chengqi: between the eyeball and the infraorbital margin",
+      "zh": "ST1 承泣：眼球与眶下缘之间"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GB1 Tongziliao: lateral to the outer canthus",
+      "zh": "GB1 瞳子髎：目外眦外侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "TE21 Ermen: in front of the supratragic notch",
+      "zh": "TE21 耳门：耳屏上切迹前"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "SI19 Tinggong: in front of the middle of the tragus",
+      "zh": "SI19 听宫：耳屏正中前"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GB2 Tinghui: in front of the intertragic notch",
+      "zh": "GB2 听会：耳屏间切迹前"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "TE17 Yifeng: behind the ear lobe, in front of the mastoid process",
+      "zh": "TE17 翳风：耳垂后方，乳突前方"
+     }
+    }
+   ],
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "q-eye-muscles",
+   "question": {
+    "en": "Name the six muscles that move the eye with their nerves, and explain why the superior oblique is tested with the eye turned inward.",
+    "zh": "说出转动眼球的六块肌肉及其神经，并解释为什么检查上斜肌时要让眼球内收。"
+   },
+   "answer": {
+    "en": "The four rectus muscles arise from the common tendinous ring around the optic canal and insert onto the front half of the sclera; the superior oblique arises from the body of the sphenoid bone and reaches the eye through the trochlea; the inferior oblique arises from the floor of the orbit on the maxilla. The trochlear nerve (CN IV) supplies the superior oblique, the abducens nerve (CN VI) supplies the lateral rectus, and the oculomotor nerve (CN III) supplies the other four and the levator palpebrae superioris. The tendon of the superior oblique reaches the eye from the front and medial side, so when the eye is adducted the tendon lines up with the line of sight and the muscle acts as a depressor; looking down and in therefore isolates it.",
+    "zh": "四条直肌起自围绕视神经管的总腱环，止于巩膜前半部；上斜肌起自蝶骨体，经滑车到达眼球；下斜肌起自眶底的上颌骨。滑车神经（CN IV）支配上斜肌，展神经（CN VI）支配外直肌，动眼神经（CN III）支配其余四块和上睑提肌。上斜肌的肌腱从前内侧到达眼球，所以眼球内收时肌腱与视轴对齐，这块肌肉起下转作用；因此向内下方看可以单独检查它。"
+   },
+   "sources": [
+    "e-tma-eom",
+    "e-kenhub-eom"
+   ]
+  },
+  {
+   "id": "q-visual-pathway",
+   "question": {
+    "en": "Trace the visual pathway from the retina to the cortex and give the field defect produced by a lesion of the optic nerve, the optic chiasm and the optic tract.",
+    "zh": "描述从视网膜到皮质的视觉通路，并说出视神经、视交叉和视束病变各引起什么视野缺损。"
+   },
+   "answer": {
+    "en": "Photoreceptors signal through bipolar cells to ganglion cells, whose axons form the optic nerve and leave the orbit through the optic canal. At the optic chiasm the fibres from the nasal half of each retina cross. Each optic tract then carries the opposite half of the visual field to the lateral geniculate nucleus of the thalamus, and the optic radiation continues to the primary visual cortex along the calcarine sulcus; its lower bundle, Meyer loop, passes through the temporal lobe and carries the opposite upper quadrant. An optic nerve lesion affects one eye only. A chiasm lesion, such as a pituitary adenoma, gives bitemporal hemianopia. An optic tract lesion gives a homonymous hemianopia of the opposite side.",
+    "zh": "感光细胞经双极细胞把信号传给节细胞，节细胞轴突组成视神经，经视神经管出眶。在视交叉，来自两眼鼻侧半视网膜的纤维交叉。此后每条视束把对侧半视野的信息带到丘脑外侧膝状体，再经视辐射到达距状沟两岸的初级视皮质；视辐射的下束即迈耶袢经过颞叶，携带对侧上象限视野。视神经病变只影响一只眼；视交叉病变（如垂体腺瘤）引起双颞侧偏盲；视束病变引起对侧同向偏盲。"
+   },
+   "sources": [
+    "p-kenhub-visual-pathway",
+    "p-msd-optic-pathway",
+    "p-umich-lesions"
+   ]
+  },
+  {
+   "id": "q-light-reflex",
+   "question": {
+    "en": "Describe the pupillary light reflex and explain how it separates an optic nerve lesion from an oculomotor nerve lesion.",
+    "zh": "描述瞳孔对光反射，并解释怎样用它区分视神经病变和动眼神经病变。"
+   },
+   "answer": {
+    "en": "The afferent limb is the retinal ganglion cells and the optic nerve, chiasm and tract to the pretectal nucleus of the midbrain. Each pretectal nucleus projects to the Edinger–Westphal nucleus of both sides. The efferent limb is parasympathetic: fibres run in the oculomotor nerve to the ciliary ganglion and then in the short ciliary nerves to the sphincter pupillae. Because the output is bilateral, light in one eye constricts both pupils. With an optic nerve lesion, light in the affected eye constricts neither pupil, but light in the good eye constricts both. With an oculomotor nerve lesion, the pupil on the affected side does not constrict whichever eye is lit, and the other pupil reacts normally.",
+    "zh": "传入支是视网膜节细胞和视神经、视交叉、视束，到达中脑顶盖前核。每侧顶盖前核向两侧的动眼神经副核投射。传出支是副交感纤维：随动眼神经到睫状神经节，再经睫状短神经到瞳孔括约肌。因为输出是双侧的，光照一只眼两侧瞳孔都缩小。视神经病变时，照患眼两侧瞳孔都不缩小，照健眼两侧都缩小。动眼神经病变时，无论照哪只眼，患侧瞳孔都不缩小，对侧瞳孔反应正常。"
+   },
+   "sources": [
+    "p-wiki-light-reflex",
+    "a-tma-head-parasympathetic"
+   ]
+  },
+  {
+   "id": "q-vor",
+   "question": {
+    "en": "Describe the three-neuron arc of the vestibulo-ocular reflex for a head turn to the right, and say what the head impulse test shows.",
+    "zh": "描述头向右转时前庭眼反射的三级神经元反射弧，并说明甩头试验能看出什么。"
+   },
+   "answer": {
+    "en": "A head turn to the right excites the right lateral semicircular canal. The first neuron, in the right vestibular nerve, excites the right vestibular nuclei. The second neuron crosses to the left abducens nucleus. The third neurons are the motor neurons: the left abducens nucleus drives the left lateral rectus and, through the medial longitudinal fasciculus, the right oculomotor nucleus, which drives the right medial rectus. Both eyes turn left by the same angle, so gaze stays on the target. In the head impulse test the head is turned quickly while the patient looks at a target; if the vestibular nerve on the side of the turn has failed, the eyes are dragged with the head and make a visible jump back to the target.",
+    "zh": "头向右转使右侧外半规管兴奋。第一级神经元在右侧前庭神经内，兴奋右侧前庭核。第二级神经元交叉到左侧展神经核。第三级是运动神经元：左侧展神经核驱动左眼外直肌，并经内侧纵束驱动右侧动眼神经核，后者驱动右眼内直肌。两眼向左转动同样的角度，所以注视点不变。甩头试验中，病人注视目标，头被快速转动；如果转向一侧的前庭神经失去功能，眼球被头带走，再出现一次看得见的回跳。"
+   },
+   "sources": [
+    "v-wiki-vor",
+    "v-physio-hints",
+    "v-physio-vestibular"
+   ]
+  },
+  {
+   "id": "q-bppv",
+   "question": {
+    "en": "What causes benign paroxysmal positional vertigo, and how is the posterior canal form tested and treated?",
+    "zh": "良性阵发性位置性眩晕的原因是什么？后半规管型怎样检查和治疗？"
+   },
+   "answer": {
+    "en": "Otoconia, the calcium carbonate crystals of the macula, come loose and enter a semicircular canal, most often the posterior canal. When the head changes position they move the endolymph and bend the cupula, which gives a brief spinning sensation. In the Dix–Hallpike test the head is turned 45 degrees to the tested side and the patient is taken quickly from sitting to lying with the head about 30 degrees below the trunk; a positive test is vertigo with upbeating, twisting nystagmus after a delay of 5 to 10 seconds that lasts less than a minute. The Epley manoeuvre treats it by moving the head through a set series of positions that carries the crystals around the canal and back into the utricle.",
+    "zh": "囊斑上的碳酸钙晶体（耳石）脱落进入半规管，最常见的是后半规管。头位改变时耳石带动内淋巴、使壶腹帽弯曲，引起短暂的旋转感。迪克斯–霍尔派克试验：头转向被检侧 45 度，迅速从坐位躺下，头低于躯干约 30 度；阳性表现为延迟 5 至 10 秒后出现眩晕和向上扭转的眼震，持续不到一分钟。埃普利手法通过一系列固定的头位，使耳石沿半规管移回椭圆囊。"
+   },
+   "sources": [
+    "v-physio-bppv",
+    "v-physio-vestibular",
+    "p-tma-cn8"
+   ]
+  },
+  {
+   "id": "q-autonomic-outflow",
+   "question": {
+    "en": "Compare the sympathetic and parasympathetic divisions: where the preganglionic neurons lie, where the ganglia lie, and what each does to the pupil, the heart and the bladder.",
+    "zh": "比较交感部和副交感部：节前神经元在哪里，神经节在哪里，各自对瞳孔、心脏和膀胱有什么作用。"
+   },
+   "answer": {
+    "en": "Sympathetic preganglionic neurons lie in the lateral horn of spinal cord segments T1 to L2 or L3. Their fibres reach the sympathetic trunk through white rami communicantes and synapse in the trunk or in the prevertebral ganglia, close to the spine. Parasympathetic preganglionic neurons lie in the brainstem nuclei of cranial nerves III, VII, IX and X and in sacral segments S2 to S4, and their ganglia lie close to or inside the organs. The sympathetic division dilates the pupil, speeds and strengthens the heart and contracts the internal sphincter of the bladder; the parasympathetic division constricts the pupil, slows the heart and contracts the bladder wall to empty it.",
+    "zh": "交感节前神经元位于脊髓 T1 至 L2 或 L3 节段的侧角，纤维经白交通支进入交感干，在交感干或椎前神经节换元，神经节靠近脊柱。副交感节前神经元位于第 III、VII、IX、X 对脑神经的脑干核团和骶髓 S2 至 S4 节段，神经节靠近器官或在器官壁内。交感部使瞳孔扩大、心跳加快加强、尿道内括约肌收缩；副交感部使瞳孔缩小、心跳减慢、膀胱壁收缩排尿。"
+   },
+   "sources": [
+    "a-kenhub-sympathetic",
+    "a-msd-ans",
+    "a-tma-head-parasympathetic",
+    "a-kenhub-pelvic-splanchnic"
+   ]
+  },
+  {
+   "id": "q-autonomic-dysreflexia",
+   "question": {
+    "en": "A patient with a T4 spinal cord injury develops a pounding headache and a flushed, sweating face during treatment. What is happening, and what do you do first?",
+    "zh": "一位 T4 脊髓损伤的病人在治疗中出现搏动性头痛，面部潮红、出汗。发生了什么？首先做什么？"
+   },
+   "answer": {
+    "en": "This is autonomic dysreflexia, which occurs with injuries at or above T6. A noxious stimulus below the injury, most often a distended bladder, triggers a mass sympathetic discharge from the isolated cord; the vessels of the lower body constrict and blood pressure rises sharply. The baroreflex slows the heart through the vagus nerve, but its inhibiting signal cannot pass the injury, so the pressure stays high. Sit the patient upright with the legs down, call the nurse or physician, check the catheter and remove tight clothing or any other stimulus below the injury, and measure blood pressure at least every five minutes. Do not lay the patient flat.",
+    "zh": "这是自主神经反射异常，见于 T6 或以上的脊髓损伤。损伤平面以下的伤害性刺激（最常见是膀胱充盈）引起与脑失去联系的脊髓交感神经大量放电，下半身血管收缩，血压急剧升高。压力感受器反射经迷走神经使心率减慢，但抑制信号无法通过损伤平面，所以血压居高不下。让病人坐直、双腿下垂，呼叫护士或医生，检查导尿管，松开过紧的衣物并去除损伤平面以下的其他刺激，至少每 5 分钟测一次血压。不要让病人平躺。"
+   },
+   "sources": [
+    "a-physio-ad",
+    "a-wiki-baroreflex"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "e-tma-eyeball",
+   "title": "The Eyeball | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/organs/eye/eyeball/"
+  },
+  {
+   "id": "e-tma-orbit",
+   "title": "The Bony Orbit | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/organs/eye/bony-orbit/"
+  },
+  {
+   "id": "e-tma-eom",
+   "title": "The Extraocular Muscles | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/organs/eye/extraocular-muscles/"
+  },
+  {
+   "id": "e-kenhub-eom",
+   "title": "Muscles of the orbit | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/muscles-of-the-orbit"
+  },
+  {
+   "id": "r-tma-external-ear",
+   "title": "The External Ear | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/organs/ear/external-ear/"
+  },
+  {
+   "id": "r-tma-middle-ear",
+   "title": "The Middle Ear | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/organs/ear/middle-ear/"
+  },
+  {
+   "id": "r-tma-inner-ear",
+   "title": "The Inner Ear | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/organs/ear/inner-ear/"
+  },
+  {
+   "id": "r-kenhub-stapedius",
+   "title": "Stapedius muscle | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/stapedius-muscle"
+  },
+  {
+   "id": "r-kenhub-tensor-tympani",
+   "title": "Tensor tympani muscle | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/tensor-tympani-muscle"
+  },
+  {
+   "id": "r-kenhub-cochlea",
+   "title": "Cochlea | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/cochlea"
+  },
+  {
+   "id": "p-kenhub-visual-pathway",
+   "title": "The visual pathway | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/the-visual-pathway"
+  },
+  {
+   "id": "p-msd-optic-pathway",
+   "title": "The Optic Pathway | MSD Manual Professional Edition",
+   "url": "https://www.msdmanuals.com/professional/eye-disorders/optic-nerve-disorders/the-optic-pathway"
+  },
+  {
+   "id": "p-umich-lesions",
+   "title": "Visual Pathway Lesions | The Eyes Have It, University of Michigan Kellogg Eye Center",
+   "url": "https://public.websites.umich.edu/~aeyeskec/theeyeshaveit/anatomy/visual_pathway_lesions.html"
+  },
+  {
+   "id": "p-wiki-light-reflex",
+   "title": "Pupillary light reflex | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pupillary_light_reflex"
+  },
+  {
+   "id": "p-wiki-accommodation",
+   "title": "Accommodation reflex | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Accommodation_reflex"
+  },
+  {
+   "id": "p-tma-auditory",
+   "title": "The Auditory Pathway | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/pathways/auditory-pathway/"
+  },
+  {
+   "id": "p-tma-cn8",
+   "title": "The Vestibulocochlear Nerve (CN VIII) | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/cranial-nerves/vestibulocochlear/"
+  },
+  {
+   "id": "v-physio-vestibular",
+   "title": "Vestibular System | Physiopedia",
+   "url": "https://www.physio-pedia.com/Vestibular_System"
+  },
+  {
+   "id": "v-wiki-vor",
+   "title": "Vestibulo-ocular reflex | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vestibulo-ocular_reflex"
+  },
+  {
+   "id": "v-physio-bppv",
+   "title": "Benign Positional Paroxysmal Vertigo (BPPV) | Physiopedia",
+   "url": "https://www.physio-pedia.com/Benign_Positional_Paroxysmal_Vertigo_(BPPV)"
+  },
+  {
+   "id": "v-physio-hints",
+   "title": "HINTS Exam | Physiopedia",
+   "url": "https://www.physio-pedia.com/HINTS_Exam"
+  },
+  {
+   "id": "v-physio-balance",
+   "title": "Balance | Physiopedia",
+   "url": "https://www.physio-pedia.com/Balance"
+  },
+  {
+   "id": "h-wiki-rinne",
+   "title": "Rinne test | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rinne_test"
+  },
+  {
+   "id": "h-wiki-weber",
+   "title": "Weber test | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Weber_test"
+  },
+  {
+   "id": "a-kenhub-sympathetic",
+   "title": "Sympathetic nervous system | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/sympathetic-nervous-system"
+  },
+  {
+   "id": "a-tma-head-sympathetic",
+   "title": "Sympathetic Innervation to the Head and Neck | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/nerves/sympathetic/"
+  },
+  {
+   "id": "a-tma-head-parasympathetic",
+   "title": "Parasympathetic Innervation to the Head and Neck | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/nerves/parasympathetic/"
+  },
+  {
+   "id": "a-kenhub-pelvic-splanchnic",
+   "title": "Pelvic splanchnic nerves | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/pelvic-splanchnic-nerves"
+  },
+  {
+   "id": "a-wiki-splanchnic",
+   "title": "Splanchnic nerves | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Splanchnic_nerves"
+  },
+  {
+   "id": "a-wiki-trunk",
+   "title": "Sympathetic trunk | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sympathetic_trunk"
+  },
+  {
+   "id": "a-msd-ans",
+   "title": "Overview of the Autonomic Nervous System | MSD Manual Professional Edition",
+   "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system"
+  },
+  {
+   "id": "a-msd-horner",
+   "title": "Horner Syndrome | MSD Manual Professional Edition",
+   "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/horner-syndrome"
+  },
+  {
+   "id": "a-wiki-baroreflex",
+   "title": "Baroreflex | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Baroreflex"
+  },
+  {
+   "id": "a-physio-ad",
+   "title": "Autonomic Dysreflexia | Physiopedia",
+   "url": "https://www.physio-pedia.com/Autonomic_Dysreflexia"
+  },
+  {
+   "id": "a-physio-oh",
+   "title": "Orthostatic Hypotension | Physiopedia",
+   "url": "https://www.physio-pedia.com/Orthostatic_Hypotension"
+  },
+  {
+   "id": "x-gbt12346-2021",
+   "title": "GB/T 12346-2021 Nomenclature and location of meridian points (Chinese national standard, text in Chinese)",
+   "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+  },
+  {
+   "id": "x-who2008",
+   "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region",
+   "url": "https://medbox.org/dl/627a4de115110145a1723f64"
+  },
+  {
+   "id": "t-n-kenhub-auriculotemporal",
+   "title": "Auriculotemporal nerve anatomy: branches and innervation | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/auriculotemporal-nerve"
+  },
+  {
+   "id": "t-j-tma-tmj",
+   "title": "The Temporomandibular Joint - Structure - Function - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/joints/temporomandibular/"
+  },
+  {
+   "id": "t-j-radiopaedia-tmj",
+   "title": "Temporomandibular joint | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/tmj?lang=gb"
+  },
+  {
+   "id": "t-c-statpearls-tmd",
+   "title": "Temporomandibular Syndrome | StatPearls",
+   "url": "https://www.statpearls.com/point-of-care/29937"
+  },
+  {
+   "id": "t-n-tma-facial",
+   "title": "Facial Nerve Anatomy (CN VII) | Course & Functions - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/cranial-nerves/facial-nerve/"
+  },
+  {
+   "id": "t-n-kenhub-facial",
+   "title": "Facial nerve: Origin, function, branches and anatomy | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/the-facial-nerve"
+  },
+  {
+   "id": "t-b-tma-temporal",
+   "title": "The Temporal Bone - Parts - Fractures - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/osteology/temporal-bone/"
+  },
+  {
+   "id": "t-s-kenhub-digastric",
+   "title": "Digastric: Origin, insertion, innervation and action | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/digastric-muscle"
+  },
+  {
+   "id": "t-n-statpearls-facial-palsy",
+   "title": "Facial Nerve Palsy | StatPearls",
+   "url": "https://statpearls.com/sp/al/13/21555/"
+  }
+ ],
+ "nerveNotation": {
+  "cranial": {
+   "en": "CN denotes a cranial nerve, numbered with a Roman numeral: CN II is the optic nerve, CN III the oculomotor nerve and CN VIII the vestibulocochlear nerve.",
+   "zh": "CN 表示脑神经，用罗马数字编号：CN II 是视神经，CN III 是动眼神经，CN VIII 是前庭蜗神经。"
+  },
+  "cervical": {
+   "en": "C denotes cervical spinal cord segments; C8 appears in this chapter with the sympathetic supply of the eye.",
+   "zh": "C 表示颈部脊髓节段；本章在眼的交感支配中出现 C8。"
+  },
+  "thoracic": {
+   "en": "T denotes thoracic spinal cord segments; the sympathetic outflow leaves the cord from T1 to L2.",
+   "zh": "T 表示胸部脊髓节段；交感神经从 T1 至 L2 离开脊髓。"
+  },
+  "lumbar": {
+   "en": "L denotes lumbar spinal cord segments; L1 and L2 are the lowest segments with sympathetic outflow.",
+   "zh": "L 表示腰部脊髓节段；L1 和 L2 是有交感传出的最低节段。"
+  },
+  "sacral": {
+   "en": "S denotes sacral spinal cord segments; S2–S4 give the pelvic parasympathetic outflow.",
+   "zh": "S 表示骶部脊髓节段；S2–S4 发出盆部的副交感纤维。"
+  },
+  "spinalNerveVsVertebra": {
+   "en": "A spinal nerve level identifies a nerve, whereas a vertebral level identifies a bone. Specify which is being described.",
+   "zh": "脊神经节段表示神经，椎骨节段表示骨骼；描述时应明确区分。"
+  }
+ },
+ "qa": {
+  "reviewedBy": "",
+  "reviewedOn": "",
+  "checks": {
+   "medicalSources": false,
+   "bilingual": false,
+   "originInsertionLabels": false,
+   "modelLinks": false,
+   "layoutDesktop": false,
+   "layoutMobile": false,
+   "fullAnswers": false
+  }
+ },
+ "acupoints": [
+  {
+   "id": "bl1",
+   "code": "BL1",
+   "name": {
+    "en": "Jingming",
+    "zh": "睛明"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. Translation of GB/T 12346-2021: On the face, in the depression of the medial wall of the orbit, superior and medial to the inner canthus. Note: with the eye closed, in the depression 0.1 cun superior and medial to the inner canthus.",
+    "zh": "足太阳膀胱经。在面部，目内眦内上方眶内侧壁凹陷中。注：闭目，在目内眦内上方 0.1 寸的凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and thin subcutaneous tissue of the inner corner of the eye; the medial wall of the orbit, formed by the maxilla, lacrimal, ethmoid and sphenoid bones; and, inside the orbit, the medial rectus running along this wall with the eyeball lateral to it.",
+    "zh": "目内眦处的皮肤和薄层皮下组织；由上颌骨、泪骨、筛骨和蝶骨构成的眶内侧壁；眶内沿此壁走行的内直肌，眼球在其外侧。"
+   },
+   "target": {
+    "en": "No source used here names a muscle or trigger-point target. The medial rectus lies deep to the point inside the orbit.",
+    "zh": "本章所用资料没有给出对应的肌肉或触发点。眶内深面是内直肌。"
+   },
+   "howToFind": {
+    "en": "Ask the person to close the eye. Place a fingertip in the small hollow just above and medial to the inner canthus, against the bony medial rim of the orbit. BL2 is directly above it at the medial end of the eyebrow.",
+    "zh": "让对方闭眼，指尖放在目内眦稍内上方的小凹陷里，贴着眶内侧缘的骨面。攒竹（BL2）在它正上方的眉头处。"
+   },
+   "safety": {
+    "en": "The eyeball is immediately lateral to the point, and the medial wall of the orbit is one of its two weakest walls, with the ethmoid sinus behind it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "眼球紧贴在穴位外侧；眶内侧壁是眶最薄弱的两个壁之一，后面是筛窦。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "e-tma-orbit",
+    "e-tma-eom"
+   ]
+  },
+  {
+   "id": "bl2",
+   "code": "BL2",
+   "name": {
+    "en": "Cuanzhu",
+    "zh": "攒竹"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. Translation of GB/T 12346-2021: On the face, in the depression at the medial end of the eyebrow, at the frontal notch. Note: a depression, the frontal notch, can be felt at the edge of the eyebrow directly above BL1.",
+    "zh": "足太阳膀胱经。在面部，眉头凹陷中，额切迹处。注：沿睛明（BL1）直上至眉头边缘可触及一凹陷，即额切迹处。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue of the medial eyebrow; the muscles of the eyebrow and eyelid that cover the upper orbital rim; and the frontal bone at the frontal notch, one of the small openings of the upper rim that carry small nerves and vessels to the forehead.",
+    "zh": "眉头处的皮肤和皮下组织；覆盖眶上缘的眉部和眼睑肌肉；额切迹处的额骨。额切迹是眶上缘的小开口之一，有细小的神经和血管经此到前额。"
+   },
+   "target": {
+    "en": "No source used here names a muscle or trigger-point target for this point.",
+    "zh": "本章所用资料没有给出这个穴位对应的肌肉或触发点。"
+   },
+   "howToFind": {
+    "en": "Slide a fingertip straight up from BL1 to the lower edge of the medial end of the eyebrow and feel for the small notch in the bony rim.",
+    "zh": "指尖从睛明（BL1）直向上滑到眉头下缘，在骨缘上摸到一个小切迹。"
+   },
+   "safety": {
+    "en": "The point lies on the bony rim; the eyeball is below and behind it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "穴位在骨缘上，眼球在它的后下方。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "e-tma-orbit"
+   ]
+  },
+  {
+   "id": "st1",
+   "code": "ST1",
+   "name": {
+    "en": "Chengqi",
+    "zh": "承泣"
+   },
+   "location": {
+    "en": "Stomach Meridian of Foot-Yangming. Translation of GB/T 12346-2021: On the face, between the eyeball and the infraorbital margin, directly inferior to the pupil.",
+    "zh": "足阳明胃经。在面部，眼球与眶下缘之间，瞳孔直下。"
+   },
+   "layers": {
+    "en": "Skin of the lower eyelid; the lower rim and floor of the orbit, formed by the maxilla, zygomatic and palatine bones; and, inside the orbit, the inferior oblique, which arises from the front of the floor, with the inferior rectus running back along the floor below the eyeball.",
+    "zh": "下睑皮肤；由上颌骨、颧骨和腭骨构成的眶下缘和眶底；眶内有起自眶底前部的下斜肌，下直肌沿眶底在眼球下方向后走行。"
+   },
+   "target": {
+    "en": "No source used here names a muscle or trigger-point target. The inferior oblique and inferior rectus lie deep to the point inside the orbit.",
+    "zh": "本章所用资料没有给出对应的肌肉或触发点。眶内深面是下斜肌和下直肌。"
+   },
+   "howToFind": {
+    "en": "With the person looking straight ahead, find the lower bony rim of the orbit directly below the pupil. The point is just above the rim, between the rim and the eyeball.",
+    "zh": "让对方平视前方，在瞳孔正下方摸到眶下缘。穴位就在骨缘上方、骨缘与眼球之间。"
+   },
+   "safety": {
+    "en": "The eyeball is directly above the point, and the floor of the orbit is one of its two weakest walls, with the maxillary sinus below it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "眼球就在穴位上方；眶底是眶最薄弱的两个壁之一，下面是上颌窦。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "e-tma-orbit",
+    "e-tma-eom"
+   ]
+  },
+  {
+   "id": "gb1",
+   "code": "GB1",
+   "name": {
+    "en": "Tongziliao",
+    "zh": "瞳子髎"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. Translation of GB/T 12346-2021: On the head, in the depression 0.5 cun lateral to the outer canthus.",
+    "zh": "足少阳胆经。在头部，目外眦外侧 0.5 寸凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue lateral to the outer corner of the eye, and the lateral rim of the orbit, formed by the zygomatic bone. Behind the rim, the lateral wall of the orbit (zygomatic bone and greater wing of the sphenoid) separates the lateral rectus from the temple.",
+    "zh": "目外眦外侧的皮肤和皮下组织，以及由颧骨构成的眶外侧缘。骨缘后方，眶外侧壁（颧骨和蝶骨大翼）把外直肌与颞部隔开。"
+   },
+   "target": {
+    "en": "No source used here names a muscle or trigger-point target for this point.",
+    "zh": "本章所用资料没有给出这个穴位对应的肌肉或触发点。"
+   },
+   "howToFind": {
+    "en": "Follow the outer corner of the eye sideways until the fingertip drops off the lateral rim of the orbit into a shallow hollow.",
+    "zh": "从目外眦向外侧摸，指尖越过眶外侧缘后落入一个浅凹陷。"
+   },
+   "safety": {
+    "en": "The point is outside the bony orbit; the eyeball lies medial to the rim. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "穴位在骨性眼眶之外，眼球在骨缘内侧。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "e-tma-orbit"
+   ]
+  },
+  {
+   "id": "te21",
+   "code": "TE21",
+   "name": {
+    "en": "Ermen",
+    "zh": "耳门"
+   },
+   "location": {
+    "en": "Triple Energizer Meridian of Hand-Shaoyang. Translation of GB/T 12346-2021: On the face, in the depression between the supratragic notch and the condylar process of the mandible. Note: with the mouth slightly open, in the depression in front of the supratragic notch, directly above SI19.",
+    "zh": "手少阳三焦经。在面部，耳屏上切迹与下颌骨髁突之间的凹陷中。注：微张口，耳屏上切迹前的凹陷中，听宫（SI19）直上。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the superficial temporal artery and vein and the auriculotemporal nerve; the upper edge of the parotid gland; and the upper back part of the capsule of the temporomandibular joint, at the root of the zygomatic arch.",
+    "zh": "皮肤和皮下组织；颞浅动、静脉和耳颞神经；腮腺上缘；颞下颌关节囊的后上部，位于颧弓根部。"
+   },
+   "target": {
+    "en": "The upper posterior side of the temporomandibular joint. No muscle belly lies under this point.",
+    "zh": "颞下颌关节的后上方。本穴下方没有肌腹。"
+   },
+   "howToFind": {
+    "en": "Find SI19 in front of the middle of the tragus, then move the fingertip up to the small notch between the top of the tragus and the rim of the ear. With the mouth slightly open the point is the hollow just in front of that notch.",
+    "zh": "先在耳屏正中前方找到听宫，再把指尖上移到耳屏上端与耳轮之间的小切迹。微张口时，这个切迹前方的凹陷就是本穴。"
+   },
+   "safety": {
+    "en": "The superficial temporal artery and vein and the auriculotemporal nerve run through this hollow. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "颞浅动、静脉和耳颞神经从这个凹陷经过。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "t-n-kenhub-auriculotemporal",
+    "t-j-tma-tmj",
+    "t-j-radiopaedia-tmj"
+   ]
+  },
+  {
+   "id": "si19",
+   "code": "SI19",
+   "name": {
+    "en": "Tinggong",
+    "zh": "听宫"
+   },
+   "location": {
+    "en": "Small Intestine Meridian of Hand-Taiyang. WHO 2008: On the face, in the depression between the anterior border of the centre of the tragus and the posterior border of the condylar process of the mandible. GB/T 12346-2021 adds a note: with the mouth slightly open, in the depression in front of the middle of the tragus, between TE21 and GB2.",
+    "zh": "手太阳小肠经。在面部，耳屏正中与下颌骨髁突之间的凹陷中。注：微张口，耳屏正中前缘凹陷中，在耳门（TE21）与听会（GB2）之间。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the upper part of the parotid gland; the superficial temporal artery and vein with the auriculotemporal nerve, which climb in front of the ear; and the back of the capsule of the temporomandibular joint with the retrodiscal tissue behind the condyle.",
+    "zh": "皮肤和皮下组织；腮腺上部；在耳前上行的颞浅动、静脉和耳颞神经；颞下颌关节囊后部，以及髁突后方的盘后组织。"
+   },
+   "target": {
+    "en": "The posterior side of the temporomandibular joint. Pressing just in front of the tragus while the mouth opens and closes is the standard way to palpate the joint; no muscle belly lies under this point.",
+    "zh": "颞下颌关节的后方。在耳屏前方按压并让对方开闭口，是触诊这个关节的常规方法；本穴下方没有肌腹。"
+   },
+   "howToFind": {
+    "en": "Place a fingertip just in front of the middle of the tragus and ask the person to open the mouth slightly. The condyle slides forward and a hollow opens under the finger. TE21 is directly above it, in front of the notch above the tragus, and GB2 directly below, in front of the notch below the tragus.",
+    "zh": "把指尖放在耳屏正中的前方，让对方微微张口。髁突向前滑动，指下出现凹陷。耳门（TE21）在它正上方、耳屏上切迹前；听会（GB2）在它正下方、耳屏间切迹前。"
+   },
+   "safety": {
+    "en": "The superficial temporal vessels and the auriculotemporal nerve run through this hollow, and the facial nerve crosses the parotid gland just below and in front of it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "颞浅血管和耳颞神经从这个凹陷经过，面神经在其前下方穿过腮腺。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "t-n-kenhub-auriculotemporal",
+    "t-j-tma-tmj",
+    "t-j-radiopaedia-tmj",
+    "t-c-statpearls-tmd"
+   ]
+  },
+  {
+   "id": "gb2",
+   "code": "GB2",
+   "name": {
+    "en": "Tinghui",
+    "zh": "听会"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. Translation of GB/T 12346-2021: On the face, in the depression between the intertragic notch and the condylar process of the mandible. Note: with the mouth slightly open, in the depression in front of the intertragic notch, directly below SI19.",
+    "zh": "足少阳胆经。在面部，耳屏间切迹与下颌骨髁突之间的凹陷中。注：微张口，耳屏间切迹前方的凹陷中。听宫（SI19）直下。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the parotid gland, which fills the space between the ear and the back edge of the ramus; within the gland, from superficial to deep, the branches of the facial nerve, the retromandibular vein and the external carotid artery; and the back of the neck of the mandible.",
+    "zh": "皮肤和皮下组织；腮腺，填在耳与下颌支后缘之间；腺体内由浅入深依次为面神经分支、下颌后静脉和颈外动脉；下颌颈的后面。"
+   },
+   "target": {
+    "en": "The lower posterior side of the temporomandibular joint and the neck of the mandible. No muscle belly lies under this point.",
+    "zh": "颞下颌关节的后下方和下颌颈。本穴下方没有肌腹。"
+   },
+   "howToFind": {
+    "en": "Find SI19 in front of the middle of the tragus, then move the fingertip down to the notch at the lower end of the tragus (the intertragic notch). With the mouth slightly open the point is the hollow just in front of that notch.",
+    "zh": "先在耳屏正中前方找到听宫，再把指尖下移到耳屏下端的切迹（耳屏间切迹）。微张口时，这个切迹前方的凹陷就是本穴。"
+   },
+   "safety": {
+    "en": "The facial nerve divides inside the parotid gland at this level, with the retromandibular vein and the external carotid artery deep to it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "面神经在这一平面的腮腺内分支，其深面为下颌后静脉和颈外动脉。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "t-n-tma-facial",
+    "t-n-kenhub-facial",
+    "t-j-tma-tmj"
+   ]
+  },
+  {
+   "id": "te17",
+   "code": "TE17",
+   "name": {
+    "en": "Yifeng",
+    "zh": "翳风"
+   },
+   "location": {
+    "en": "Triple Energizer Meridian of Hand-Shaoyang. Translation of GB/T 12346-2021: In the neck region, posterior to the ear lobe, in the depression anterior to the inferior end of the mastoid process.",
+    "zh": "手少阳三焦经。在颈部，耳垂后方，乳突下端前方凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue, supplied here by cervical nerves (C2–C3) and not by the trigeminal nerve; the back of the parotid gland; the gap between the mastoid process behind and the ramus of the mandible in front; and, deep in the gap, the styloid process with the facial nerve leaving the stylomastoid foramen just behind it. The posterior belly of digastric arises from the medial side of the mastoid process nearby.",
+    "zh": "皮肤和皮下组织，这里的皮肤由颈神经（C2–C3）而不是三叉神经支配；腮腺后部；后方乳突与前方下颌支之间的间隙；间隙深处为茎突，面神经就在茎突后方的茎乳孔出颅。二腹肌后腹起自附近的乳突内侧。"
+   },
+   "target": {
+    "en": "The place where the facial nerve leaves the skull and enters the parotid gland. No muscle belly is the target here.",
+    "zh": "面神经出颅并进入腮腺的地方。这里没有作为目标的肌腹。"
+   },
+   "howToFind": {
+    "en": "Fold the ear lobe back against the neck. Behind it, feel the rounded tip of the mastoid process and the back edge of the ramus of the mandible in front. The point is the hollow between them, level with the lower end of the mastoid process; it deepens when the mouth opens.",
+    "zh": "把耳垂向后贴在颈部。在耳垂后方摸到圆钝的乳突尖，前方摸到下颌支后缘。两者之间、平乳突下端的凹陷就是本穴；张口时凹陷加深。"
+   },
+   "safety": {
+    "en": "The trunk of the facial nerve lies deep in this hollow as it leaves the stylomastoid foramen; the external carotid artery and the retromandibular vein run in the parotid gland in front of it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "面神经主干出茎乳孔后就在这个凹陷的深处；颈外动脉和下颌后静脉走在其前方的腮腺内。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "t-n-tma-facial",
+    "t-n-kenhub-facial",
+    "t-b-tma-temporal",
+    "t-s-kenhub-digastric",
+    "t-n-statpearls-facial-palsy"
+   ]
+  }
+ ],
+ "page": {
+  "eyebrow": {
+   "en": "DPT study library · Sensory systems and autonomic nervous system chapter",
+   "zh": "DPT 学习知识库 · 感觉系统与自主神经章节"
+  },
+  "subtitle": {
+   "en": "Sight, hearing, balance and the nerves that run the organs",
+   "zh": "视觉、听觉、平衡与管理内脏的神经"
+  },
+  "lead": {
+   "en": "Organs → pathways → reflexes → clinic → review",
+   "zh": "器官 → 通路 → 反射 → 临床 → 复习"
+  },
+  "sidebarNote": {
+   "en": "The eye and ear with nine small muscles, the visual, auditory and vestibular pathways, the sympathetic and parasympathetic outflow, bedside tests and eight acupoints.",
+   "zh": "眼和耳及 9 块小肌肉，视觉、听觉和前庭通路，交感和副交感的传出，床旁检查和 8 个穴位。"
+  },
+  "footer": {
+   "en": "Figures are schematic drawings; figure 13 is drawn on bones projected from the Z-Anatomy 3D model (CC BY-SA 4.0).",
+   "zh": "配图为示意图；图 13 画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的骨骼上。"
+  }
+ },
+ "modelLinks": []
+}
