@@ -1,0 +1,363 @@
+{
+ "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07).",
+ "unchecked": "Dictionary pages were not opened from the authoring environment, so the links and transcriptions have not been checked against the dictionary audio (see 制作记录.md).",
+ "terms": {
+  "Occipital bone": [
+   "/ɑːkˈsɪpɪtəl boʊn/",
+   "ahk-SIP-ih-tuhl bohn",
+   "https://www.merriam-webster.com/dictionary/occipital%20bone"
+  ],
+  "Temporal bone": [
+   "/ˈtempərəl boʊn/",
+   "TEM-puh-ruhl bohn",
+   "https://www.merriam-webster.com/dictionary/temporal%20bone"
+  ],
+  "Sphenoid bone": [
+   "/ˈsfiːnɔɪd boʊn/",
+   "SFEE-noyd bohn",
+   "https://www.merriam-webster.com/dictionary/sphenoid"
+  ],
+  "Parietal bone": [
+   "/pəˈraɪətəl boʊn/",
+   "puh-RY-uh-tuhl bohn",
+   "https://www.merriam-webster.com/dictionary/parietal%20bone"
+  ],
+  "Frontal bone": [
+   "/ˈfrʌntəl boʊn/",
+   "FRUHN-tuhl bohn",
+   "https://www.merriam-webster.com/dictionary/frontal%20bone"
+  ],
+  "Atlas": [
+   "/ˈætləs/",
+   "AT-luhs",
+   "https://www.merriam-webster.com/dictionary/atlas"
+  ],
+  "Axis": [
+   "/ˈæksɪs/",
+   "AK-sis",
+   "https://www.merriam-webster.com/dictionary/axis"
+  ],
+  "Sternocleidomastoid": [
+   "/ˌstɜːrnoʊˌklaɪdoʊˈmæstɔɪd/",
+   "stur-noh-kly-doh-MAS-toyd",
+   "https://www.merriam-webster.com/medical/sternocleidomastoid"
+  ],
+  "Scalenus anterior": [
+   "/skeɪˈliːnəs ænˈtɪriər/",
+   "skay-LEE-nuhs an-TEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/scalenus"
+  ],
+  "Suboccipital triangle": [
+   "/ˌsʌbɑːkˈsɪpɪtəl ˈtraɪæŋɡəl/",
+   "sub-ahk-SIP-ih-tuhl TRY-ang-guhl",
+   "https://www.merriam-webster.com/dictionary/suboccipital"
+  ],
+  "Pterion": [
+   "/ˈtɪriɑːn/",
+   "TEER-ee-ahn",
+   "https://www.merriam-webster.com/medical/pterion"
+  ],
+  "Foramen spinosum": [
+   "/fəˈreɪmən spaɪˈnoʊsəm/",
+   "fuh-RAY-muhn spy-NOH-suhm",
+   "https://www.merriam-webster.com/medical/foramen%20spinosum"
+  ],
+  "Carotid canal": [
+   "/kəˈrɑːtɪd kəˈnæl/",
+   "kuh-RAH-tid kuh-NAL",
+   "https://www.merriam-webster.com/medical/carotid%20canal"
+  ],
+  "Jugular foramen": [
+   "/ˈdʒʌɡjələr fəˈreɪmən/",
+   "JUG-yuh-luhr fuh-RAY-muhn",
+   "https://www.merriam-webster.com/medical/jugular%20foramen"
+  ],
+  "Foramen magnum": [
+   "/fəˈreɪmən ˈmæɡnəm/",
+   "fuh-RAY-muhn MAG-nuhm",
+   "https://www.merriam-webster.com/dictionary/foramen%20magnum"
+  ],
+  "Transverse foramen": [
+   "/trænsˈvɜːrs fəˈreɪmən/",
+   "trans-VURS fuh-RAY-muhn",
+   "https://www.merriam-webster.com/dictionary/foramen"
+  ],
+  "Groove for the vertebral artery": [
+   "/ɡruːv fər ðə ˈvɜːrtəbrəl ˈɑːrtəri/",
+   "groov fur thuh VUR-tuh-bruhl AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/vertebral"
+  ],
+  "Internal occipital protuberance": [
+   "/ɪnˈtɜːrnəl ɑːkˈsɪpɪtəl proʊˈtuːbərəns/",
+   "in-TUR-nuhl ahk-SIP-ih-tuhl proh-TOO-buh-ruhns",
+   "https://www.merriam-webster.com/dictionary/protuberance"
+  ],
+  "Sella turcica": [
+   "/ˌselə ˈtɜːrsɪkə/",
+   "SEL-uh TUR-sih-kuh",
+   "https://www.merriam-webster.com/dictionary/sella%20turcica"
+  ],
+  "Dura mater": [
+   "/ˌdʊrə ˈmeɪtər/",
+   "DOOR-uh MAY-tuhr",
+   "https://www.merriam-webster.com/dictionary/dura%20mater"
+  ],
+  "Arachnoid mater": [
+   "/əˈræknɔɪd ˈmeɪtər/",
+   "uh-RAK-noyd MAY-tuhr",
+   "https://www.merriam-webster.com/dictionary/arachnoid"
+  ],
+  "Pia mater": [
+   "/ˌpaɪə ˈmeɪtər/",
+   "PY-uh MAY-tuhr",
+   "https://www.merriam-webster.com/dictionary/pia%20mater"
+  ],
+  "Epidural space": [
+   "/ˌepɪˈdʊrəl speɪs/",
+   "ep-ih-DOOR-uhl spays",
+   "https://www.merriam-webster.com/dictionary/epidural"
+  ],
+  "Subdural space": [
+   "/sʌbˈdʊrəl speɪs/",
+   "sub-DOOR-uhl spays",
+   "https://www.merriam-webster.com/dictionary/subdural"
+  ],
+  "Subarachnoid space": [
+   "/ˌsʌbəˈræknɔɪd speɪs/",
+   "sub-uh-RAK-noyd spays",
+   "https://www.merriam-webster.com/dictionary/subarachnoid"
+  ],
+  "Falx cerebri": [
+   "/ˌfælks ˈserəbraɪ/",
+   "falks SER-uh-bry",
+   "https://www.merriam-webster.com/medical/falx%20cerebri"
+  ],
+  "Tentorium cerebelli": [
+   "/tenˈtɔːriəm ˌserəˈbelaɪ/",
+   "ten-TOR-ee-uhm ser-uh-BEL-eye",
+   "https://www.merriam-webster.com/medical/tentorium%20cerebelli"
+  ],
+  "Tentorial notch": [
+   "/tenˈtɔːriəl nɑːtʃ/",
+   "ten-TOR-ee-uhl nahch",
+   "https://www.merriam-webster.com/medical/tentorial"
+  ],
+  "Superior sagittal sinus": [
+   "/suːˈpɪriər ˈsædʒɪtəl ˈsaɪnəs/",
+   "soo-PEER-ee-uhr SAJ-ih-tuhl SY-nuhs",
+   "https://www.merriam-webster.com/dictionary/sagittal"
+  ],
+  "Inferior sagittal sinus": [
+   "/ɪnˈfɪriər ˈsædʒɪtəl ˈsaɪnəs/",
+   "in-FEER-ee-uhr SAJ-ih-tuhl SY-nuhs",
+   "https://www.merriam-webster.com/dictionary/sagittal"
+  ],
+  "Straight sinus": [
+   "/streɪt ˈsaɪnəs/",
+   "strayt SY-nuhs",
+   "https://www.merriam-webster.com/dictionary/sinus"
+  ],
+  "Confluence of sinuses": [
+   "/ˈkɑːnfluːəns əv ˈsaɪnəsɪz/",
+   "KAHN-floo-uhns uhv SY-nuh-siz",
+   "https://www.merriam-webster.com/dictionary/confluence"
+  ],
+  "Transverse sinus": [
+   "/trænsˈvɜːrs ˈsaɪnəs/",
+   "trans-VURS SY-nuhs",
+   "https://www.merriam-webster.com/dictionary/transverse"
+  ],
+  "Sigmoid sinus": [
+   "/ˈsɪɡmɔɪd ˈsaɪnəs/",
+   "SIG-moyd SY-nuhs",
+   "https://www.merriam-webster.com/dictionary/sigmoid"
+  ],
+  "Cavernous sinus": [
+   "/ˈkævərnəs ˈsaɪnəs/",
+   "KAV-uhr-nuhs SY-nuhs",
+   "https://www.merriam-webster.com/dictionary/cavernous%20sinus"
+  ],
+  "Internal jugular vein": [
+   "/ɪnˈtɜːrnəl ˈdʒʌɡjələr veɪn/",
+   "in-TUR-nuhl JUG-yuh-luhr vayn",
+   "https://www.merriam-webster.com/dictionary/jugular%20vein"
+  ],
+  "Great cerebral vein": [
+   "/ɡreɪt səˈriːbrəl veɪn/",
+   "grayt suh-REE-bruhl vayn",
+   "https://www.merriam-webster.com/dictionary/cerebral"
+  ],
+  "Lateral ventricle": [
+   "/ˈlætərəl ˈventrɪkəl/",
+   "LAT-uh-ruhl VEN-trih-kuhl",
+   "https://www.merriam-webster.com/dictionary/lateral%20ventricle"
+  ],
+  "Third ventricle": [
+   "/θɜːrd ˈventrɪkəl/",
+   "thurd VEN-trih-kuhl",
+   "https://www.merriam-webster.com/dictionary/third%20ventricle"
+  ],
+  "Fourth ventricle": [
+   "/fɔːrθ ˈventrɪkəl/",
+   "forth VEN-trih-kuhl",
+   "https://www.merriam-webster.com/dictionary/fourth%20ventricle"
+  ],
+  "Interventricular foramen": [
+   "/ˌɪntərvenˈtrɪkjələr fəˈreɪmən/",
+   "in-tuhr-ven-TRIK-yuh-luhr fuh-RAY-muhn",
+   "https://www.merriam-webster.com/medical/interventricular%20foramen"
+  ],
+  "Cerebral aqueduct": [
+   "/səˈriːbrəl ˈækwɪdʌkt/",
+   "suh-REE-bruhl AK-wih-dukt",
+   "https://www.merriam-webster.com/dictionary/aqueduct"
+  ],
+  "Choroid plexus": [
+   "/ˈkɔːrɔɪd ˈpleksəs/",
+   "KOR-oyd PLEK-suhs",
+   "https://www.merriam-webster.com/dictionary/choroid%20plexus"
+  ],
+  "Arachnoid granulations": [
+   "/əˈræknɔɪd ˌɡrænjəˈleɪʃənz/",
+   "uh-RAK-noyd gran-yuh-LAY-shuhnz",
+   "https://www.merriam-webster.com/dictionary/granulation"
+  ],
+  "Cerebrospinal fluid": [
+   "/səˌriːbroʊˈspaɪnəl ˈfluːɪd/",
+   "suh-ree-broh-SPY-nuhl FLOO-id",
+   "https://www.merriam-webster.com/dictionary/cerebrospinal%20fluid"
+  ],
+  "Common carotid artery": [
+   "/ˈkɑːmən kəˈrɑːtɪd ˈɑːrtəri/",
+   "KAH-muhn kuh-RAH-tid AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/carotid"
+  ],
+  "Carotid sinus": [
+   "/kəˈrɑːtɪd ˈsaɪnəs/",
+   "kuh-RAH-tid SY-nuhs",
+   "https://www.merriam-webster.com/dictionary/carotid%20sinus"
+  ],
+  "Internal carotid artery": [
+   "/ɪnˈtɜːrnəl kəˈrɑːtɪd ˈɑːrtəri/",
+   "in-TUR-nuhl kuh-RAH-tid AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/internal%20carotid%20artery"
+  ],
+  "External carotid artery": [
+   "/ɪkˈstɜːrnəl kəˈrɑːtɪd ˈɑːrtəri/",
+   "ik-STUR-nuhl kuh-RAH-tid AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/external%20carotid%20artery"
+  ],
+  "Vertebral artery": [
+   "/ˈvɜːrtəbrəl ˈɑːrtəri/",
+   "VUR-tuh-bruhl AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/vertebral%20artery"
+  ],
+  "Basilar artery": [
+   "/ˈbæsɪlər ˈɑːrtəri/",
+   "BAS-ih-luhr AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/basilar%20artery"
+  ],
+  "Circle of Willis": [
+   "/ˈsɜːrkəl əv ˈwɪlɪs/",
+   "SUR-kuhl uhv WIL-is",
+   "https://www.merriam-webster.com/dictionary/circle%20of%20Willis"
+  ],
+  "Anterior cerebral artery": [
+   "/ænˈtɪriər səˈriːbrəl ˈɑːrtəri/",
+   "an-TEER-ee-uhr suh-REE-bruhl AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/cerebral"
+  ],
+  "Middle cerebral artery": [
+   "/ˈmɪdəl səˈriːbrəl ˈɑːrtəri/",
+   "MID-uhl suh-REE-bruhl AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/cerebral"
+  ],
+  "Posterior cerebral artery": [
+   "/pɑːˈstɪriər səˈriːbrəl ˈɑːrtəri/",
+   "pah-STEER-ee-uhr suh-REE-bruhl AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/cerebral"
+  ],
+  "Anterior communicating artery": [
+   "/ænˈtɪriər kəˈmjuːnɪkeɪtɪŋ ˈɑːrtəri/",
+   "an-TEER-ee-uhr kuh-MYOO-nih-kay-ting AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/communicate"
+  ],
+  "Posterior communicating artery": [
+   "/pɑːˈstɪriər kəˈmjuːnɪkeɪtɪŋ ˈɑːrtəri/",
+   "pah-STEER-ee-uhr kuh-MYOO-nih-kay-ting AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/communicate"
+  ],
+  "Middle meningeal artery": [
+   "/ˈmɪdəl məˈnɪndʒiəl ˈɑːrtəri/",
+   "MID-uhl muh-NIN-jee-uhl AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/meningeal"
+  ],
+  "Lenticulostriate arteries": [
+   "/lenˌtɪkjəloʊˈstraɪeɪt ˈɑːrtəriz/",
+   "len-tik-yuh-loh-STRY-ayt AR-tuh-reez",
+   "https://www.merriam-webster.com/medical/lenticulostriate"
+  ],
+  "Posterior inferior cerebellar artery": [
+   "/pɑːˈstɪriər ɪnˈfɪriər ˌserəˈbelər ˈɑːrtəri/",
+   "pah-STEER-ee-uhr in-FEER-ee-uhr ser-uh-BEL-uhr AR-tuh-ree",
+   "https://www.merriam-webster.com/dictionary/cerebellar"
+  ],
+  "Internal capsule": [
+   "/ɪnˈtɜːrnəl ˈkæpsəl/",
+   "in-TUR-nuhl KAP-suhl",
+   "https://www.merriam-webster.com/medical/internal%20capsule"
+  ],
+  "Trigeminal nerve": [
+   "/traɪˈdʒemɪnəl nɜːrv/",
+   "try-JEM-ih-nuhl nurv",
+   "https://www.merriam-webster.com/dictionary/trigeminal%20nerve"
+  ],
+  "Ophthalmic nerve": [
+   "/ɑːfˈθælmɪk nɜːrv/",
+   "ahf-THAL-mik nurv",
+   "https://www.merriam-webster.com/dictionary/ophthalmic%20nerve"
+  ],
+  "Maxillary nerve": [
+   "/ˈmæksəleri nɜːrv/",
+   "MAK-suh-ler-ee nurv",
+   "https://www.merriam-webster.com/dictionary/maxillary%20nerve"
+  ],
+  "Mandibular nerve": [
+   "/mænˈdɪbjələr nɜːrv/",
+   "man-DIB-yuh-luhr nurv",
+   "https://www.merriam-webster.com/dictionary/mandibular%20nerve"
+  ],
+  "Tentorial nerve": [
+   "/tenˈtɔːriəl nɜːrv/",
+   "ten-TOR-ee-uhl nurv",
+   "https://www.merriam-webster.com/medical/tentorial"
+  ],
+  "Oculomotor nerve": [
+   "/ˌɑːkjəloʊˈmoʊtər nɜːrv/",
+   "ahk-yuh-loh-MOH-tuhr nurv",
+   "https://www.merriam-webster.com/dictionary/oculomotor%20nerve"
+  ],
+  "Abducens nerve": [
+   "/æbˈduːsenz nɜːrv/",
+   "ab-DOO-senz nurv",
+   "https://www.merriam-webster.com/dictionary/abducens%20nerve"
+  ],
+  "Glossopharyngeal nerve": [
+   "/ˌɡlɑːsoʊfəˈrɪndʒiəl nɜːrv/",
+   "glah-soh-fuh-RIN-jee-uhl nurv",
+   "https://www.merriam-webster.com/dictionary/glossopharyngeal%20nerve"
+  ],
+  "Vagus nerve": [
+   "/ˈveɪɡəs nɜːrv/",
+   "VAY-guhs nurv",
+   "https://www.merriam-webster.com/dictionary/vagus%20nerve"
+  ]
+ },
+ "pinyin": {
+  "Renying": "Rényíng",
+  "Fengchi": "Fēngchí",
+  "Tianzhu": "Tiānzhù",
+  "Fengfu": "Fēngfǔ",
+  "Yamen": "Yǎmén"
+ }
+}
