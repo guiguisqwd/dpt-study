@@ -1,0 +1,284 @@
+{
+  "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07).",
+  "unchecked": "Dictionary pages could not be opened from the authoring environment. Seven entries (Conus medullaris, Cauda equina, Dorsal root ganglion, Vertebral canal, Intervertebral foramen, Sacrum, Coccyx) are copied from other chapters of this library; all the others were written for this chapter and neither the transcriptions nor the links have been checked against the dictionary (see 制作记录.md).",
+  "terms": {
+    "Vertebra C7": [
+      "/ˈvɜːrtəbrə ˌsiː ˈsɛvən/",
+      "VUR-tuh-bruh see SEV-uhn",
+      "https://www.merriam-webster.com/medical/vertebra"
+    ],
+    "Vertebra L1": [
+      "/ˈvɜːrtəbrə ˌɛl ˈwʌn/",
+      "VUR-tuh-bruh el WUN",
+      "https://www.merriam-webster.com/medical/vertebra"
+    ],
+    "Vertebra L2": [
+      "/ˈvɜːrtəbrə ˌɛl ˈtuː/",
+      "VUR-tuh-bruh el TOO",
+      "https://www.merriam-webster.com/medical/vertebra"
+    ],
+    "Vertebra L4": [
+      "/ˈvɜːrtəbrə ˌɛl ˈfɔːr/",
+      "VUR-tuh-bruh el FOR",
+      "https://www.merriam-webster.com/medical/vertebra"
+    ],
+    "Sacrum": [
+      "/ˈsækrəm/",
+      "SAK-ruhm",
+      "https://www.merriam-webster.com/medical/sacrum"
+    ],
+    "Coccyx": [
+      "/ˈkɑksɪks/",
+      "KAHK-siks",
+      "https://www.merriam-webster.com/medical/coccyx"
+    ],
+    "Foramen magnum": [
+      "/fəˈreɪmən ˈmæɡnəm/",
+      "fuh-RAY-muhn MAG-nuhm",
+      "https://www.merriam-webster.com/medical/foramen%20magnum"
+    ],
+    "Vertebral canal": [
+      "/ˌvɝˈtibrəl kəˈnæl/",
+      "vur-TEE-bruhl kuh-NAL",
+      "https://www.merriam-webster.com/medical/vertebral"
+    ],
+    "Intervertebral foramen": [
+      "/ˌɪntərˈvɜːrtəbrəl fəˈreɪmən/",
+      "in-tuhr-VUR-tuh-bruhl fuh-RAY-muhn",
+      "https://www.merriam-webster.com/medical/intervertebral%20foramen"
+    ],
+    "C7 spinous process": [
+      "/ˌsiː ˈsɛvən ˈspaɪnəs ˈprɑsɛs/",
+      "see SEV-uhn SPY-nuhs PRAH-ses",
+      "https://www.merriam-webster.com/medical/spinous"
+    ],
+    "L2 spinous process": [
+      "/ˌɛl ˈtuː ˈspaɪnəs ˈprɑsɛs/",
+      "el TOO SPY-nuhs PRAH-ses",
+      "https://www.merriam-webster.com/medical/spinous"
+    ],
+    "L4 spinous process": [
+      "/ˌɛl ˈfɔːr ˈspaɪnəs ˈprɑsɛs/",
+      "el FOR SPY-nuhs PRAH-ses",
+      "https://www.merriam-webster.com/medical/spinous"
+    ],
+    "Sacral hiatus": [
+      "/ˈseɪkrəl haɪˈeɪtəs/",
+      "SAY-kruhl hy-AY-tuhs",
+      "https://www.merriam-webster.com/medical/hiatus"
+    ],
+    "Conus medullaris": [
+      "/ˈkoʊnəs ˌmɛdəlˈɛrəs/",
+      "KOH-nuhs med-uhl-AIR-uhs",
+      "https://www.merriam-webster.com/medical/conus%20medullaris"
+    ],
+    "Cauda equina": [
+      "/ˈkaʊdə ɛkˈwinə/",
+      "KOW-duh ek-WEE-nuh",
+      "https://www.merriam-webster.com/medical/cauda%20equina"
+    ],
+    "Filum terminale": [
+      "/ˈfaɪləm ˌtɜːrmɪˈneɪli/",
+      "FY-luhm tur-mi-NAY-lee",
+      "https://www.merriam-webster.com/medical/filum%20terminale"
+    ],
+    "Cervical enlargement": [
+      "/ˈsɜːrvɪkəl ɪnˈlɑːrdʒmənt/",
+      "SUR-vi-kuhl in-LARJ-muhnt",
+      "https://www.merriam-webster.com/medical/cervical"
+    ],
+    "Lumbosacral enlargement": [
+      "/ˌlʌmboʊˈseɪkrəl ɪnˈlɑːrdʒmənt/",
+      "lum-boh-SAY-kruhl in-LARJ-muhnt",
+      "https://www.merriam-webster.com/medical/lumbosacral"
+    ],
+    "Dorsal root ganglion": [
+      "/ˈdɔrsəl ˈrut ˈɡæŋɡliən/",
+      "DOR-suhl ROOT GANG-glee-uhn",
+      "https://www.merriam-webster.com/medical/ganglion"
+    ],
+    "Posterior horn": [
+      "/pɑːˈstɪriər ˈhɔːrn/",
+      "pah-STEER-ee-uhr HORN",
+      "https://www.merriam-webster.com/medical/posterior%20horn"
+    ],
+    "Anterior horn": [
+      "/ænˈtɪriər ˈhɔːrn/",
+      "an-TEER-ee-uhr HORN",
+      "https://www.merriam-webster.com/medical/anterior%20horn"
+    ],
+    "Lateral horn": [
+      "/ˈlætərəl ˈhɔːrn/",
+      "LAT-uh-ruhl HORN",
+      "https://www.merriam-webster.com/dictionary/lateral"
+    ],
+    "Substantia gelatinosa": [
+      "/səbˈstænʃiə dʒəˌlætɪˈnoʊsə/",
+      "suhb-STAN-shee-uh juh-lat-i-NOH-suh",
+      "https://www.merriam-webster.com/medical/substantia%20gelatinosa"
+    ],
+    "Nucleus proprius": [
+      "/ˈnuːkliəs ˈproʊpriəs/",
+      "NOO-klee-uhs PROH-pree-uhs",
+      "https://www.merriam-webster.com/medical/nucleus"
+    ],
+    "Clarke's nucleus": [
+      "/ˈklɑːrks ˈnuːkliəs/",
+      "KLARKS NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/Clarke's%20column"
+    ],
+    "Intermediolateral nucleus": [
+      "/ˌɪntərˌmiːdioʊˈlætərəl ˈnuːkliəs/",
+      "in-tuhr-mee-dee-oh-LAT-uh-ruhl NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/intermediolateral"
+    ],
+    "Central canal": [
+      "/ˈsɛntrəl kəˈnæl/",
+      "SEN-truhl kuh-NAL",
+      "https://www.merriam-webster.com/medical/central%20canal"
+    ],
+    "Anterior white commissure": [
+      "/ænˈtɪriər ˈwaɪt ˈkɑːmɪʃʊr/",
+      "an-TEER-ee-uhr WYT KAH-mi-shoor",
+      "https://www.merriam-webster.com/medical/commissure"
+    ],
+    "Dura mater": [
+      "/ˈdʊrə ˈmeɪtər/",
+      "DOOR-uh MAY-tuhr",
+      "https://www.merriam-webster.com/medical/dura%20mater"
+    ],
+    "Arachnoid mater": [
+      "/əˈræknɔɪd ˈmeɪtər/",
+      "uh-RAK-noyd MAY-tuhr",
+      "https://www.merriam-webster.com/medical/arachnoid"
+    ],
+    "Pia mater": [
+      "/ˈpaɪə ˈmeɪtər/",
+      "PY-uh MAY-tuhr",
+      "https://www.merriam-webster.com/medical/pia%20mater"
+    ],
+    "Denticulate ligament": [
+      "/dɛnˈtɪkjələt ˈlɪɡəmənt/",
+      "den-TIK-yuh-luht LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/denticulate%20ligament"
+    ],
+    "Epidural space": [
+      "/ˌɛpɪˈdʊrəl ˈspeɪs/",
+      "ep-i-DOOR-uhl SPAYS",
+      "https://www.merriam-webster.com/medical/epidural"
+    ],
+    "Subarachnoid space": [
+      "/ˌsʌbəˈræknɔɪd ˈspeɪs/",
+      "sub-uh-RAK-noyd SPAYS",
+      "https://www.merriam-webster.com/medical/subarachnoid%20space"
+    ],
+    "Lumbar cistern": [
+      "/ˈlʌmbər ˈsɪstərn/",
+      "LUM-buhr SIS-tuhrn",
+      "https://www.merriam-webster.com/medical/cistern"
+    ],
+    "Anterior spinal artery": [
+      "/ænˈtɪriər ˈspaɪnəl ˈɑːrtəri/",
+      "an-TEER-ee-uhr SPY-nuhl AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/anterior%20spinal%20artery"
+    ],
+    "Posterior spinal artery": [
+      "/pɑːˈstɪriər ˈspaɪnəl ˈɑːrtəri/",
+      "pah-STEER-ee-uhr SPY-nuhl AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/posterior%20spinal%20artery"
+    ],
+    "Artery of Adamkiewicz": [
+      "/ˈɑːrtəri əv ˌædəmˈkjeɪvɪtʃ/",
+      "AR-tuh-ree uhv ad-uhm-KYAY-vich",
+      "https://www.merriam-webster.com/medical/artery"
+    ],
+    "Dorsal root": [
+      "/ˈdɔːrsəl ˈruːt/",
+      "DOR-suhl ROOT",
+      "https://www.merriam-webster.com/medical/dorsal%20root"
+    ],
+    "Ventral root": [
+      "/ˈvɛntrəl ˈruːt/",
+      "VEN-truhl ROOT",
+      "https://www.merriam-webster.com/medical/ventral%20root"
+    ],
+    "Spinal nerve": [
+      "/ˈspaɪnəl ˈnɜːrv/",
+      "SPY-nuhl NURV",
+      "https://www.merriam-webster.com/medical/spinal%20nerve"
+    ],
+    "Fasciculus gracilis": [
+      "/fəˈsɪkjələs ˈɡræsɪlɪs/",
+      "fuh-SIK-yuh-luhs GRAS-i-lis",
+      "https://www.merriam-webster.com/medical/fasciculus%20gracilis"
+    ],
+    "Fasciculus cuneatus": [
+      "/fəˈsɪkjələs ˌkjuːniˈeɪtəs/",
+      "fuh-SIK-yuh-luhs kyoo-nee-AY-tuhs",
+      "https://www.merriam-webster.com/medical/fasciculus%20cuneatus"
+    ],
+    "Medial lemniscus": [
+      "/ˈmiːdiəl lɛmˈnɪskəs/",
+      "MEE-dee-uhl lem-NIS-kuhs",
+      "https://www.merriam-webster.com/medical/medial%20lemniscus"
+    ],
+    "Lissauer's tract": [
+      "/ˈlɪsaʊərz ˈtrækt/",
+      "LIS-ow-uhrz TRAKT",
+      "https://www.merriam-webster.com/medical/tract"
+    ],
+    "Spinothalamic tract": [
+      "/ˌspaɪnoʊθəˈlæmɪk ˈtrækt/",
+      "spy-noh-thuh-LAM-ik TRAKT",
+      "https://www.merriam-webster.com/medical/spinothalamic"
+    ],
+    "Posterior spinocerebellar tract": [
+      "/pɑːˈstɪriər ˌspaɪnoʊˌsɛrəˈbɛlər ˈtrækt/",
+      "pah-STEER-ee-uhr spy-noh-ser-uh-BEL-uhr TRAKT",
+      "https://www.merriam-webster.com/medical/spinocerebellar"
+    ],
+    "Anterior spinocerebellar tract": [
+      "/ænˈtɪriər ˌspaɪnoʊˌsɛrəˈbɛlər ˈtrækt/",
+      "an-TEER-ee-uhr spy-noh-ser-uh-BEL-uhr TRAKT",
+      "https://www.merriam-webster.com/medical/spinocerebellar"
+    ],
+    "Lateral corticospinal tract": [
+      "/ˈlætərəl ˌkɔːrtɪkoʊˈspaɪnəl ˈtrækt/",
+      "LAT-uh-ruhl kor-ti-koh-SPY-nuhl TRAKT",
+      "https://www.merriam-webster.com/medical/corticospinal"
+    ],
+    "Anterior corticospinal tract": [
+      "/ænˈtɪriər ˌkɔːrtɪkoʊˈspaɪnəl ˈtrækt/",
+      "an-TEER-ee-uhr kor-ti-koh-SPY-nuhl TRAKT",
+      "https://www.merriam-webster.com/medical/corticospinal"
+    ],
+    "Rubrospinal tract": [
+      "/ˌruːbroʊˈspaɪnəl ˈtrækt/",
+      "roo-broh-SPY-nuhl TRAKT",
+      "https://www.merriam-webster.com/medical/rubrospinal"
+    ],
+    "Reticulospinal tract": [
+      "/rɪˌtɪkjəloʊˈspaɪnəl ˈtrækt/",
+      "ri-tik-yuh-loh-SPY-nuhl TRAKT",
+      "https://www.merriam-webster.com/medical/reticulospinal%20tract"
+    ],
+    "Vestibulospinal tract": [
+      "/vɛˌstɪbjəloʊˈspaɪnəl ˈtrækt/",
+      "ves-tib-yuh-loh-SPY-nuhl TRAKT",
+      "https://www.merriam-webster.com/medical/vestibulospinal"
+    ],
+    "Tectospinal tract": [
+      "/ˌtɛktoʊˈspaɪnəl ˈtrækt/",
+      "tek-toh-SPY-nuhl TRAKT",
+      "https://www.merriam-webster.com/medical/tectospinal"
+    ]
+  },
+  "pinyin": {
+    "Fengfu": "Fēngfǔ",
+    "Yamen": "Yǎmén",
+    "Dazhui": "Dàzhuī",
+    "Mingmen": "Mìngmén",
+    "Yaoyangguan": "Yāoyángguān",
+    "Yaoshu": "Yāoshū"
+  }
+}
