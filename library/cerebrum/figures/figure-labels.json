@@ -1,0 +1,1062 @@
+{
+ "01": {
+  "labels": [
+   {
+    "en": "Frontal lobe",
+    "zh": "额叶"
+   },
+   {
+    "en": "Parietal lobe",
+    "zh": "顶叶"
+   },
+   {
+    "en": "Temporal lobe",
+    "zh": "颞叶"
+   },
+   {
+    "en": "Occipital",
+    "zh": "枕叶"
+   },
+   {
+    "en": "Central sulcus",
+    "zh": "中央沟"
+   },
+   {
+    "en": "Precentral gyrus",
+    "zh": "中央前回"
+   },
+   {
+    "en": "Postcentral gyrus",
+    "zh": "中央后回"
+   },
+   {
+    "en": "Lateral sulcus",
+    "zh": "外侧沟"
+   },
+   {
+    "en": "Cerebellum",
+    "zh": "小脑"
+   },
+   {
+    "en": "Brainstem",
+    "zh": "脑干"
+   },
+   {
+    "en": "Parietal",
+    "zh": "顶叶"
+   },
+   {
+    "en": "Occipital lobe",
+    "zh": "枕叶"
+   },
+   {
+    "en": "Parieto-occipital",
+    "zh": "顶枕沟"
+   },
+   {
+    "en": "Calcarine sulcus",
+    "zh": "距状沟"
+   },
+   {
+    "en": "Cingulate gyrus",
+    "zh": "扣带回（边缘叶）"
+   },
+   {
+    "en": "Corpus callosum",
+    "zh": "胼胝体"
+   },
+   {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   {
+    "en": "Hypothalamus",
+    "zh": "下丘脑"
+   },
+   {
+    "en": "Temporal lobe (medial part)",
+    "zh": "颞叶（内侧部）"
+   }
+  ]
+ },
+ "02": {
+  "labels": [
+   {
+    "en": "Superior frontal gyrus",
+    "zh": "额上回"
+   },
+   {
+    "en": "Middle frontal gyrus",
+    "zh": "额中回"
+   },
+   {
+    "en": "Inferior frontal gyrus: opercular part",
+    "zh": "额下回：岛盖部"
+   },
+   {
+    "en": "Inferior frontal gyrus: triangular part",
+    "zh": "额下回：三角部"
+   },
+   {
+    "en": "Inferior frontal gyrus: orbital part",
+    "zh": "额下回：眶部"
+   },
+   {
+    "en": "Orbital gyri",
+    "zh": "眶回"
+   },
+   {
+    "en": "Temporal pole",
+    "zh": "颞极"
+   },
+   {
+    "en": "Superior parietal lobule",
+    "zh": "顶上小叶"
+   },
+   {
+    "en": "Postcentral gyrus",
+    "zh": "中央后回"
+   },
+   {
+    "en": "Angular gyrus",
+    "zh": "角回"
+   },
+   {
+    "en": "Supramarginal gyrus",
+    "zh": "缘上回"
+   },
+   {
+    "en": "Occipital gyri",
+    "zh": "枕回"
+   },
+   {
+    "en": "Occipital pole",
+    "zh": "枕极"
+   },
+   {
+    "en": "Inferior temporal gyrus",
+    "zh": "颞下回"
+   },
+   {
+    "en": "Cerebellum",
+    "zh": "小脑"
+   },
+   {
+    "en": "Central sulcus",
+    "zh": "中央沟"
+   },
+   {
+    "en": "Precentral gyrus",
+    "zh": "中央前回"
+   },
+   {
+    "en": "Lateral sulcus (Sylvian fissure)",
+    "zh": "外侧沟（西尔维厄斯裂）"
+   },
+   {
+    "en": "Superior temporal gyrus",
+    "zh": "颞上回"
+   },
+   {
+    "en": "Middle temporal gyrus",
+    "zh": "颞中回"
+   },
+   {
+    "en": "Subcentral gyrus",
+    "zh": "中央下回"
+   }
+  ]
+ },
+ "03": {
+  "labels": [
+   {
+    "en": "Superior frontal gyrus (medial part)",
+    "zh": "额上回（内侧部）"
+   },
+   {
+    "en": "Cingulate gyrus",
+    "zh": "扣带回"
+   },
+   {
+    "en": "Septum pellucidum",
+    "zh": "透明隔"
+   },
+   {
+    "en": "Corpus callosum: genu",
+    "zh": "胼胝体膝"
+   },
+   {
+    "en": "Corpus callosum: rostrum",
+    "zh": "胼胝体嘴"
+   },
+   {
+    "en": "Hypothalamus",
+    "zh": "下丘脑"
+   },
+   {
+    "en": "Optic chiasm",
+    "zh": "视交叉"
+   },
+   {
+    "en": "Pituitary gland",
+    "zh": "垂体"
+   },
+   {
+    "en": "Pons",
+    "zh": "脑桥"
+   },
+   {
+    "en": "Paracentral lobule",
+    "zh": "中央旁小叶"
+   },
+   {
+    "en": "Precuneus",
+    "zh": "楔前叶"
+   },
+   {
+    "en": "Parieto-occipital sulcus",
+    "zh": "顶枕沟"
+   },
+   {
+    "en": "Cuneus",
+    "zh": "楔叶"
+   },
+   {
+    "en": "Calcarine sulcus",
+    "zh": "距状沟"
+   },
+   {
+    "en": "Lingual gyrus",
+    "zh": "舌回"
+   },
+   {
+    "en": "Fourth ventricle",
+    "zh": "第四脑室"
+   },
+   {
+    "en": "Cerebellum",
+    "zh": "小脑"
+   },
+   {
+    "en": "Corpus callosum: body",
+    "zh": "胼胝体干"
+   },
+   {
+    "en": "Fornix",
+    "zh": "穹窿"
+   },
+   {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   {
+    "en": "Pineal gland",
+    "zh": "松果体"
+   },
+   {
+    "en": "Corpus callosum: splenium",
+    "zh": "胼胝体压部"
+   },
+   {
+    "en": "Mammillary body",
+    "zh": "乳头体"
+   },
+   {
+    "en": "Midbrain",
+    "zh": "中脑"
+   },
+   {
+    "en": "Parahippocampal gyrus",
+    "zh": "海马旁回"
+   }
+  ]
+ },
+ "04": {
+  "labels": [
+   {
+    "en": "Supplementary motor area (medial area 6)",
+    "zh": "辅助运动区（6 区内侧部）"
+   },
+   {
+    "en": "Primary visual cortex (calcarine banks)",
+    "zh": "初级视皮质（距状沟两岸）"
+   },
+   {
+    "en": "Paracentral lobule: leg and foot",
+    "zh": "中央旁小叶：下肢和足的代表区"
+   },
+   {
+    "en": "Primary auditory cortex (41, 42) lies inside the lateral sulcus",
+    "zh": "初级听皮质（41、42 区）在外侧沟内"
+   },
+   {
+    "en": "Primary motor cortex (4): precentral gyrus",
+    "zh": "初级运动皮质（4 区）：中央前回"
+   },
+   {
+    "en": "Premotor cortex and supplementary motor area (6)",
+    "zh": "运动前皮质与辅助运动区（6 区）"
+   },
+   {
+    "en": "Frontal eye field (8)",
+    "zh": "额叶眼区（8 区）"
+   },
+   {
+    "en": "Broca area (44, 45): inferior frontal gyrus",
+    "zh": "Broca 区（44、45 区）：额下回"
+   },
+   {
+    "en": "Primary somatosensory cortex (3, 1, 2): postcentral gyrus",
+    "zh": "初级躯体感觉皮质（3、1、2 区）：中央后回"
+   },
+   {
+    "en": "Somatosensory association cortex (5, 7)",
+    "zh": "躯体感觉联合皮质（5、7 区）"
+   },
+   {
+    "en": "Supramarginal (40) and angular (39) gyri",
+    "zh": "缘上回（40 区）与角回（39 区）"
+   },
+   {
+    "en": "Wernicke area (posterior 22)",
+    "zh": "Wernicke 区（22 区后部）"
+   },
+   {
+    "en": "Primary visual cortex (17)",
+    "zh": "初级视皮质（17 区）"
+   },
+   {
+    "en": "Visual association cortex (18, 19)",
+    "zh": "视觉联合皮质（18、19 区）"
+   }
+  ]
+ },
+ "05": {
+  "labels": [
+   {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   {
+    "en": "Corpus callosum",
+    "zh": "胼胝体"
+   },
+   {
+    "en": "Pons",
+    "zh": "脑桥"
+   },
+   {
+    "en": "Midbrain",
+    "zh": "中脑"
+   },
+   {
+    "en": "Septum pellucidum",
+    "zh": "透明隔"
+   },
+   {
+    "en": "Fornix",
+    "zh": "穹窿"
+   },
+   {
+    "en": "Interventricular foramen (in front of the thalamus)",
+    "zh": "室间孔（丘脑前方）"
+   },
+   {
+    "en": "Hypothalamus",
+    "zh": "下丘脑"
+   },
+   {
+    "en": "Subthalamus (lateral to this plane)",
+    "zh": "底丘脑（位于此切面外侧）"
+   },
+   {
+    "en": "Pineal gland (epithalamus)",
+    "zh": "松果体（上丘脑）"
+   },
+   {
+    "en": "Mammillary body",
+    "zh": "乳头体"
+   },
+   {
+    "en": "Optic chiasm",
+    "zh": "视交叉"
+   },
+   {
+    "en": "Cerebral aqueduct",
+    "zh": "中脑水管"
+   },
+   {
+    "en": "Infundibulum (pituitary stalk)",
+    "zh": "漏斗（垂体柄）"
+   },
+   {
+    "en": "Pituitary gland: anterior and posterior lobes",
+    "zh": "垂体：前叶与后叶"
+   },
+   {
+    "en": "Hypothalamic sulcus: border between thalamus and hypothalamus on the wall of the third ventricle",
+    "zh": "下丘脑沟：第三脑室侧壁上丘脑与下丘脑的分界"
+   },
+   {
+    "en": "Nuclei of the thalamus (schematic)",
+    "zh": "丘脑核团（示意）"
+   },
+   {
+    "en": "Anterior",
+    "zh": "前核"
+   },
+   {
+    "en": "Medial dorsal",
+    "zh": "背内侧核"
+   },
+   {
+    "en": "Ventral anterior",
+    "zh": "腹前核"
+   },
+   {
+    "en": "Ventral lateral",
+    "zh": "腹外侧核"
+   },
+   {
+    "en": "Ventral posterolateral",
+    "zh": "腹后外侧核"
+   },
+   {
+    "en": "Ventral posteromedial",
+    "zh": "腹后内侧核"
+   },
+   {
+    "en": "Lateral dorsal",
+    "zh": "背外侧核"
+   },
+   {
+    "en": "Lateral posterior",
+    "zh": "后外侧核"
+   },
+   {
+    "en": "Pulvinar",
+    "zh": "丘脑枕"
+   },
+   {
+    "en": "Centromedian (intralaminar)",
+    "zh": "中央中核（板内核）"
+   },
+   {
+    "en": "Lateral geniculate body",
+    "zh": "外侧膝状体"
+   },
+   {
+    "en": "Medial geniculate body",
+    "zh": "内侧膝状体"
+   },
+   {
+    "en": "Reticular nucleus (lateral shell)",
+    "zh": "网状核（外侧薄壳）"
+   },
+   {
+    "en": "White band: internal medullary lamina",
+    "zh": "内髓板"
+   }
+  ]
+ },
+ "06": {
+  "labels": [
+   {
+    "en": "Head of the caudate nucleus",
+    "zh": "尾状核头"
+   },
+   {
+    "en": "Anterior limb of the internal capsule",
+    "zh": "内囊前肢"
+   },
+   {
+    "en": "Genu of the internal capsule",
+    "zh": "内囊膝"
+   },
+   {
+    "en": "Putamen",
+    "zh": "壳"
+   },
+   {
+    "en": "Globus pallidus",
+    "zh": "苍白球"
+   },
+   {
+    "en": "Posterior limb of the internal capsule",
+    "zh": "内囊后肢"
+   },
+   {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   {
+    "en": "Retrolentiform part of the internal capsule",
+    "zh": "内囊豆状核后部"
+   },
+   {
+    "en": "Lateral ventricle (posterior part)",
+    "zh": "侧脑室（后部）"
+   },
+   {
+    "en": "White matter of the hemisphere",
+    "zh": "半球白质"
+   },
+   {
+    "en": "Corpus callosum (genu)",
+    "zh": "胼胝体（膝）"
+   },
+   {
+    "en": "Cerebral cortex (grey matter)",
+    "zh": "大脑皮质（灰质）"
+   },
+   {
+    "en": "Lateral ventricle (anterior horn)",
+    "zh": "侧脑室（前角）"
+   },
+   {
+    "en": "Septum pellucidum",
+    "zh": "透明隔"
+   },
+   {
+    "en": "Lentiform nucleus = putamen + globus pallidus",
+    "zh": "豆状核 = 壳 + 苍白球"
+   },
+   {
+    "en": "Third ventricle",
+    "zh": "第三脑室"
+   },
+   {
+    "en": "Corpus callosum (splenium)",
+    "zh": "胼胝体（压部）"
+   }
+  ]
+ },
+ "07": {
+  "labels": [
+   {
+    "en": "Anterior limb",
+    "zh": "前肢"
+   },
+   {
+    "en": "Genu",
+    "zh": "膝"
+   },
+   {
+    "en": "Posterior limb: motor part",
+    "zh": "后肢：运动部分"
+   },
+   {
+    "en": "Posterior limb: sensory part",
+    "zh": "后肢：感觉部分"
+   },
+   {
+    "en": "Retrolentiform and sublentiform parts",
+    "zh": "豆状核后部与豆状核下部"
+   },
+   {
+    "en": "Arteries (supply varies between people)",
+    "zh": "供血动脉（个体间有差异）"
+   }
+  ]
+ },
+ "08": {
+  "labels": [
+   {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   {
+    "en": "Facial nucleus",
+    "zh": "面神经核"
+   },
+   {
+    "en": "Corticonuclear fibres to both sides",
+    "zh": "皮质核束到两侧"
+   },
+   {
+    "en": "Lateral corticospinal tract (crossed, about 90%)",
+    "zh": "皮质脊髓侧束（已交叉，约 90%）"
+   },
+   {
+    "en": "Anterior corticospinal tract (uncrossed, about 10%)",
+    "zh": "皮质脊髓前束（未交叉，约 10%）"
+   },
+   {
+    "en": "Face area",
+    "zh": "面部代表区"
+   },
+   {
+    "en": "Arm and hand area",
+    "zh": "上肢和手代表区"
+   },
+   {
+    "en": "Leg area (medial surface)",
+    "zh": "下肢代表区（内侧面）"
+   },
+   {
+    "en": "Motor cortex",
+    "zh": "运动皮质"
+   },
+   {
+    "en": "Corona radiata",
+    "zh": "放射冠"
+   },
+   {
+    "en": "Posterior limb of the internal capsule",
+    "zh": "内囊后肢"
+   },
+   {
+    "en": "Base of the cerebral peduncle (midbrain)",
+    "zh": "大脑脚底（中脑）"
+   },
+   {
+    "en": "Basilar part of the pons",
+    "zh": "脑桥基底部"
+   },
+   {
+    "en": "Pyramid of the medulla",
+    "zh": "延髓锥体"
+   },
+   {
+    "en": "Pyramidal decussation",
+    "zh": "锥体交叉"
+   },
+   {
+    "en": "Corticonuclear fibres",
+    "zh": "皮质核束"
+   }
+  ]
+ },
+ "09": {
+  "labels": [
+   {
+    "en": "Thalamus (deep to the surface)",
+    "zh": "丘脑（位于深部）"
+   },
+   {
+    "en": "VPL and VPM: body and face sensation",
+    "zh": "腹后外侧核与腹后内侧核：躯体与面部感觉"
+   },
+   {
+    "en": "VA and VL: movement",
+    "zh": "腹前核与腹外侧核：运动"
+   },
+   {
+    "en": "Lateral geniculate body: vision",
+    "zh": "外侧膝状体：视觉"
+   },
+   {
+    "en": "Medial geniculate body: hearing",
+    "zh": "内侧膝状体：听觉"
+   },
+   {
+    "en": "Medial dorsal nucleus: planning and emotion",
+    "zh": "背内侧核：计划与情绪"
+   },
+   {
+    "en": "Pulvinar and lateral posterior nucleus: attention",
+    "zh": "丘脑枕与后外侧核：注意"
+   },
+   {
+    "en": "Anterior nucleus: memory",
+    "zh": "前核：记忆"
+   }
+  ]
+ },
+ "10": {
+  "labels": [
+   {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   {
+    "en": "Toes and foot",
+    "zh": "足趾和足"
+   },
+   {
+    "en": "Knee",
+    "zh": "膝"
+   },
+   {
+    "en": "Hip",
+    "zh": "髋"
+   },
+   {
+    "en": "Trunk",
+    "zh": "躯干"
+   },
+   {
+    "en": "Shoulder",
+    "zh": "肩"
+   },
+   {
+    "en": "Elbow",
+    "zh": "肘"
+   },
+   {
+    "en": "Wrist",
+    "zh": "腕"
+   },
+   {
+    "en": "Hand",
+    "zh": "手"
+   },
+   {
+    "en": "Fingers",
+    "zh": "手指"
+   },
+   {
+    "en": "Thumb",
+    "zh": "拇指"
+   },
+   {
+    "en": "Eye and brow",
+    "zh": "眼和眉"
+   },
+   {
+    "en": "Face",
+    "zh": "面部"
+   },
+   {
+    "en": "Lips",
+    "zh": "唇"
+   },
+   {
+    "en": "Tongue",
+    "zh": "舌"
+   },
+   {
+    "en": "Lower limb: medial surface and upper edge",
+    "zh": "下肢：内侧面和上缘"
+   },
+   {
+    "en": "Trunk: top of the hemisphere",
+    "zh": "躯干：半球顶部"
+   },
+   {
+    "en": "Upper limb: upper convexity",
+    "zh": "上肢：外侧面上部"
+   },
+   {
+    "en": "Face and tongue: lower convexity",
+    "zh": "面部和舌：外侧面下部"
+   },
+   {
+    "en": "Order",
+    "zh": "顺序"
+   },
+   {
+    "en": "Size",
+    "zh": "大小"
+   },
+   {
+    "en": "Side",
+    "zh": "侧别"
+   },
+   {
+    "en": "Reading a lesion",
+    "zh": "看病灶"
+   }
+  ]
+ },
+ "11": {
+  "labels": [
+   {
+    "en": "Prefrontal cortex",
+    "zh": "前额叶皮质"
+   },
+   {
+    "en": "Basal ganglia loop",
+    "zh": "基底节环路"
+   },
+   {
+    "en": "Cerebellar loop",
+    "zh": "小脑环路"
+   },
+   {
+    "en": "Thalamus: VA, VL",
+    "zh": "丘脑：腹前核、腹外侧核"
+   },
+   {
+    "en": "Posterior parietal cortex: where",
+    "zh": "顶叶后部皮质：在哪里"
+   },
+   {
+    "en": "Prefrontal cortex: whether and what",
+    "zh": "前额叶皮质：做不做、做什么"
+   },
+   {
+    "en": "Premotor and supplementary motor areas: how",
+    "zh": "运动前区与辅助运动区：怎么做"
+   },
+   {
+    "en": "Primary motor cortex: go",
+    "zh": "初级运动皮质：执行"
+   },
+   {
+    "en": "Corticospinal and corticonuclear fibres",
+    "zh": "皮质脊髓束与皮质核束"
+   },
+   {
+    "en": "Loops through the thalamus",
+    "zh": "经丘脑的环路"
+   }
+  ]
+ },
+ "12": {
+  "labels": [
+   {
+    "en": "Coronal section",
+    "zh": "冠状切面"
+   },
+   {
+    "en": "Corpus callosum fibres",
+    "zh": "胼胝体纤维"
+   },
+   {
+    "en": "Corona radiata",
+    "zh": "放射冠"
+   },
+   {
+    "en": "Internal capsule",
+    "zh": "内囊"
+   },
+   {
+    "en": "Lateral surface",
+    "zh": "外侧面"
+   },
+   {
+    "en": "Language comprehension area (Wernicke)",
+    "zh": "语言理解区（Wernicke 区）"
+   },
+   {
+    "en": "Speech production area (Broca)",
+    "zh": "语言表达区（Broca 区）"
+   },
+   {
+    "en": "Arcuate fasciculus",
+    "zh": "弓状束"
+   },
+   {
+    "en": "Short association (U) fibres",
+    "zh": "短联络纤维（U 形纤维）"
+   },
+   {
+    "en": "Commissural fibres",
+    "zh": "连合纤维"
+   },
+   {
+    "en": "Projection fibres",
+    "zh": "投射纤维"
+   },
+   {
+    "en": "Association fibres",
+    "zh": "联络纤维"
+   }
+  ]
+ },
+ "13": {
+  "labels": [
+   {
+    "en": "Cortex (lateral surface)",
+    "zh": "皮质（外侧面）"
+   },
+   {
+    "en": "Deep structures (horizontal section)",
+    "zh": "深部结构（水平切面）"
+   },
+   {
+    "en": "Caudate",
+    "zh": "尾状核"
+   },
+   {
+    "en": "Lentiform",
+    "zh": "豆状核"
+   },
+   {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   {
+    "en": "Cortical pattern",
+    "zh": "皮质型"
+   },
+   {
+    "en": "Lacunar pattern",
+    "zh": "腔隙型"
+   },
+   {
+    "en": "Precentral gyrus",
+    "zh": "中央前回"
+   },
+   {
+    "en": "Postcentral gyrus",
+    "zh": "中央后回"
+   },
+   {
+    "en": "Inferior frontal gyrus, dominant side (Broca)",
+    "zh": "优势侧额下回（Broca 区）"
+   },
+   {
+    "en": "Superior temporal gyrus, dominant (Wernicke)",
+    "zh": "优势侧颞上回后部（Wernicke 区）"
+   },
+   {
+    "en": "Inferior parietal lobule, usually right",
+    "zh": "顶下小叶（多为右侧）"
+   },
+   {
+    "en": "Occipital lobe",
+    "zh": "枕叶"
+   },
+   {
+    "en": "Posterior limb of the internal capsule",
+    "zh": "内囊后肢"
+   },
+   {
+    "en": "Ventral posterior nucleus of the thalamus",
+    "zh": "丘脑腹后核"
+   }
+  ]
+ },
+ "14": {
+  "labels": [
+   {
+    "en": "Right hemisphere",
+    "zh": "右半球"
+   },
+   {
+    "en": "Left hemisphere",
+    "zh": "左半球"
+   },
+   {
+    "en": "Face area of the motor cortex",
+    "zh": "运动皮质面部代表区"
+   },
+   {
+    "en": "Upper-face cells",
+    "zh": "上半面部神经元"
+   },
+   {
+    "en": "Lower-face cells",
+    "zh": "下半面部神经元"
+   },
+   {
+    "en": "Facial nuclei in the pons",
+    "zh": "脑桥的面神经核"
+   },
+   {
+    "en": "Forehead, eye closure",
+    "zh": "额部、闭眼"
+   },
+   {
+    "en": "Mouth, cheek",
+    "zh": "口、颊"
+   },
+   {
+    "en": "Patient's right",
+    "zh": "患者右侧"
+   },
+   {
+    "en": "Patient's left",
+    "zh": "患者左侧"
+   },
+   {
+    "en": "Right facial nerve",
+    "zh": "右面神经"
+   },
+   {
+    "en": "Left facial nerve",
+    "zh": "左面神经"
+   },
+   {
+    "en": "Lesion A: central (upper motor neuron)",
+    "zh": "病灶 A：中枢性（上运动神经元）"
+   },
+   {
+    "en": "Lesion B: peripheral (lower motor neuron)",
+    "zh": "病灶 B：周围性（下运动神经元）"
+   },
+   {
+    "en": "At the bedside",
+    "zh": "床旁检查"
+   },
+   {
+    "en": "Fibres from the right hemisphere",
+    "zh": "来自右半球的纤维"
+   },
+   {
+    "en": "Fibres from the left hemisphere",
+    "zh": "来自左半球的纤维"
+   }
+  ]
+ },
+ "15": {
+  "labels": [
+   {
+    "en": "Right side",
+    "zh": "右侧面"
+   },
+   {
+    "en": "Precentral gyrus",
+    "zh": "中央前回"
+   },
+   {
+    "en": "Postcentral gyrus",
+    "zh": "中央后回"
+   },
+   {
+    "en": "External occipital protuberance",
+    "zh": "枕外隆凸"
+   },
+   {
+    "en": "Glabella",
+    "zh": "眉间"
+   },
+   {
+    "en": "Anterior hairline (3 cun above the glabella)",
+    "zh": "前发际（眉间上 3 寸）"
+   },
+   {
+    "en": "Top of the head (front is up)",
+    "zh": "顶面（前方在上）"
+   },
+   {
+    "en": "MS6: from 1 cun in front of GV20 to GB6",
+    "zh": "MS6（顶颞前斜线）：百会前 1 寸至悬厘"
+   },
+   {
+    "en": "MS7: from GV20 to GB7",
+    "zh": "MS7（顶颞后斜线）：百会至曲鬓"
+   },
+   {
+    "en": "Shenting",
+    "zh": "神庭"
+   },
+   {
+    "en": "Qianding",
+    "zh": "前顶"
+   },
+   {
+    "en": "Baihui",
+    "zh": "百会"
+   },
+   {
+    "en": "Naohu",
+    "zh": "脑户"
+   },
+   {
+    "en": "Touwei",
+    "zh": "头维"
+   },
+   {
+    "en": "Xuanli",
+    "zh": "悬厘"
+   },
+   {
+    "en": "Qubin",
+    "zh": "曲鬓"
+   }
+  ]
+ }
+}
