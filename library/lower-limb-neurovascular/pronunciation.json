@@ -1,0 +1,335 @@
+{
+ "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07).",
+ "terms": {
+  "Sartorius": [
+   "/sɑrˈtɔriəs/",
+   "sar-TOR-ee-us",
+   "https://www.merriam-webster.com/medical/sartorius"
+  ],
+  "Pectineus": [
+   "/pɛkˈtɪniəs/",
+   "pek-TIN-ee-us",
+   "https://www.merriam-webster.com/medical/pectineus"
+  ],
+  "Adductor longus": [
+   "/əˈdʌktər ˈlɔŋɡəs/",
+   "uh-DUK-tur LONG-gus",
+   "https://www.merriam-webster.com/medical/adductor"
+  ],
+  "Adductor magnus": [
+   "/əˈdʌktər ˈmæɡnəs/",
+   "uh-DUK-tur MAG-nus",
+   "https://www.merriam-webster.com/medical/adductor"
+  ],
+  "Hip bone": [
+   "/hɪp boʊn/",
+   "HIP bohn",
+   "https://www.merriam-webster.com/dictionary/hip"
+  ],
+  "Femur": [
+   "/ˈfimər/",
+   "FEE-mur",
+   "https://www.merriam-webster.com/medical/femur"
+  ],
+  "Patella": [
+   "/pəˈtɛlə/",
+   "puh-TEL-uh",
+   "https://www.merriam-webster.com/medical/patella"
+  ],
+  "Tibia": [
+   "/ˈtɪbiə/",
+   "TIB-ee-uh",
+   "https://www.merriam-webster.com/medical/tibia"
+  ],
+  "Fibula": [
+   "/ˈfɪbjələ/",
+   "FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Talus": [
+   "/ˈteɪləs/",
+   "TAY-lus",
+   "https://www.merriam-webster.com/medical/talus"
+  ],
+  "Calcaneus": [
+   "/kælˈkeɪniəs/",
+   "kal-KAY-nee-us",
+   "https://www.merriam-webster.com/medical/calcaneus"
+  ],
+  "Anterior superior iliac spine": [
+   "/ænˈtɪriər suˈpɪriər ˈɪliæk spaɪn/",
+   "an-TEER-ee-ur soo-PEER-ee-ur IL-ee-ak spyn",
+   "https://www.merriam-webster.com/medical/iliac"
+  ],
+  "Pubic tubercle": [
+   "/ˈpjubɪk ˈtubərkəl/",
+   "PYOO-bik TOO-bur-kul",
+   "https://www.merriam-webster.com/medical/pubic"
+  ],
+  "Pubic symphysis": [
+   "/ˈpjubɪk ˈsɪmfəsɪs/",
+   "PYOO-bik SIM-fuh-sis",
+   "https://www.merriam-webster.com/medical/pubic"
+  ],
+  "Inguinal ligament": [
+   "/ˈɪŋɡwənəl ˈlɪɡəmənt/",
+   "ING-gwuh-nul LIG-uh-munt",
+   "https://www.merriam-webster.com/medical/inguinal"
+  ],
+  "Mid-inguinal point": [
+   "/ˌmɪdˈɪŋɡwənəl pɔɪnt/",
+   "mid-ING-gwuh-nul poynt",
+   "https://www.merriam-webster.com/medical/inguinal"
+  ],
+  "Adductor tubercle": [
+   "/əˈdʌktər ˈtubərkəl/",
+   "uh-DUK-tur TOO-bur-kul",
+   "https://www.merriam-webster.com/medical/adductor"
+  ],
+  "Popliteal surface of the femur": [
+   "/ˌpɑpləˈtiəl ˈsɜrfəs əv ðə ˈfimər/",
+   "pop-luh-TEE-ul SUR-fus uv thuh FEE-mur",
+   "https://www.merriam-webster.com/medical/popliteal"
+  ],
+  "Head of the fibula": [
+   "/hɛd əv ðə ˈfɪbjələ/",
+   "hed uv thuh FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Neck of the fibula": [
+   "/nɛk əv ðə ˈfɪbjələ/",
+   "nek uv thuh FIB-yuh-luh",
+   "https://www.merriam-webster.com/medical/fibula"
+  ],
+  "Soleal line": [
+   "/ˈsoʊliəl laɪn/",
+   "SOH-lee-ul lyn",
+   "https://www.merriam-webster.com/medical/soleus"
+  ],
+  "Medial malleolus": [
+   "/ˈmidiəl məˈliələs/",
+   "MEE-dee-ul muh-LEE-uh-lus",
+   "https://www.merriam-webster.com/medical/malleolus"
+  ],
+  "Lateral malleolus": [
+   "/ˈlætərəl məˈliələs/",
+   "LAT-uh-rul muh-LEE-uh-lus",
+   "https://www.merriam-webster.com/medical/malleolus"
+  ],
+  "Sustentaculum tali": [
+   "/ˌsʌstɛnˈtækjələm ˈteɪlaɪ/",
+   "sus-ten-TAK-yuh-lum TAY-ly",
+   "https://www.merriam-webster.com/medical/sustentaculum%20tali"
+  ],
+  "Femoral triangle": [
+   "/ˈfɛmərəl ˈtraɪæŋɡəl/",
+   "FEM-uh-rul TRY-ang-gul",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Femoral sheath": [
+   "/ˈfɛmərəl ʃiθ/",
+   "FEM-uh-rul sheeth",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Femoral canal": [
+   "/ˈfɛmərəl kəˈnæl/",
+   "FEM-uh-rul kuh-NAL",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Adductor canal": [
+   "/əˈdʌktər kəˈnæl/",
+   "uh-DUK-tur kuh-NAL",
+   "https://www.merriam-webster.com/medical/adductor"
+  ],
+  "Adductor hiatus": [
+   "/əˈdʌktər haɪˈeɪtəs/",
+   "uh-DUK-tur hy-AY-tus",
+   "https://www.merriam-webster.com/medical/adductor"
+  ],
+  "Popliteal fossa": [
+   "/ˌpɑpləˈtiəl ˈfɑsə/",
+   "pop-luh-TEE-ul FAH-suh",
+   "https://www.merriam-webster.com/medical/popliteal"
+  ],
+  "Anterior compartment of the leg": [
+   "/ænˈtɪriər kəmˈpɑrtmənt əv ðə lɛɡ/",
+   "an-TEER-ee-ur kum-PART-munt uv thuh leg",
+   "https://www.merriam-webster.com/dictionary/compartment"
+  ],
+  "Lateral compartment of the leg": [
+   "/ˈlætərəl kəmˈpɑrtmənt əv ðə lɛɡ/",
+   "LAT-uh-rul kum-PART-munt uv thuh leg",
+   "https://www.merriam-webster.com/dictionary/compartment"
+  ],
+  "Posterior compartment of the leg": [
+   "/pɑˈstɪriər kəmˈpɑrtmənt əv ðə lɛɡ/",
+   "pah-STEER-ee-ur kum-PART-munt uv thuh leg",
+   "https://www.merriam-webster.com/dictionary/compartment"
+  ],
+  "Tarsal tunnel": [
+   "/ˈtɑrsəl ˈtʌnəl/",
+   "TAR-sul TUN-ul",
+   "https://www.merriam-webster.com/medical/tarsal"
+  ],
+  "Flexor retinaculum": [
+   "/ˈflɛksər ˌrɛtəˈnækjələm/",
+   "FLEK-sur ret-uh-NAK-yuh-lum",
+   "https://www.merriam-webster.com/medical/flexor"
+  ],
+  "Femoral artery": [
+   "/ˈfɛmərəl ˈɑrtəri/",
+   "FEM-uh-rul AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Deep artery of the thigh": [
+   "/dip ˈɑrtəri əv ðə θaɪ/",
+   "deep AR-tuh-ree uv thuh thy",
+   "https://www.merriam-webster.com/medical/artery"
+  ],
+  "Popliteal artery": [
+   "/ˌpɑpləˈtiəl ˈɑrtəri/",
+   "pop-luh-TEE-ul AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/popliteal"
+  ],
+  "Anterior tibial artery": [
+   "/ænˈtɪriər ˈtɪbiəl ˈɑrtəri/",
+   "an-TEER-ee-ur TIB-ee-ul AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/tibial"
+  ],
+  "Posterior tibial artery": [
+   "/pɑˈstɪriər ˈtɪbiəl ˈɑrtəri/",
+   "pah-STEER-ee-ur TIB-ee-ul AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/tibial"
+  ],
+  "Fibular artery": [
+   "/ˈfɪbjələr ˈɑrtəri/",
+   "FIB-yuh-lur AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Dorsalis pedis artery": [
+   "/dɔrˈseɪlɪs ˈpɛdɪs ˈɑrtəri/",
+   "dor-SAY-lis PED-is AR-tuh-ree",
+   "https://www.merriam-webster.com/medical/dorsalis%20pedis"
+  ],
+  "Femoral vein": [
+   "/ˈfɛmərəl veɪn/",
+   "FEM-uh-rul vayn",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Popliteal vein": [
+   "/ˌpɑpləˈtiəl veɪn/",
+   "pop-luh-TEE-ul vayn",
+   "https://www.merriam-webster.com/medical/popliteal"
+  ],
+  "Great saphenous vein": [
+   "/ɡreɪt səˈfinəs veɪn/",
+   "grayt suh-FEE-nus vayn",
+   "https://www.merriam-webster.com/medical/saphenous"
+  ],
+  "Small saphenous vein": [
+   "/smɔl səˈfinəs veɪn/",
+   "smawl suh-FEE-nus vayn",
+   "https://www.merriam-webster.com/medical/saphenous"
+  ],
+  "Perforating veins": [
+   "/ˈpɜrfəˌreɪtɪŋ veɪnz/",
+   "PUR-fuh-ray-ting vaynz",
+   "https://www.merriam-webster.com/medical/perforate"
+  ],
+  "Superficial inguinal lymph nodes": [
+   "/ˌsupərˈfɪʃəl ˈɪŋɡwənəl lɪmf noʊdz/",
+   "soo-pur-FISH-ul ING-gwuh-nul limf nohdz",
+   "https://www.merriam-webster.com/medical/inguinal"
+  ],
+  "Popliteal lymph nodes": [
+   "/ˌpɑpləˈtiəl lɪmf noʊdz/",
+   "pop-luh-TEE-ul limf nohdz",
+   "https://www.merriam-webster.com/medical/popliteal"
+  ],
+  "Cruciate anastomosis": [
+   "/ˈkruʃiˌeɪt əˌnæstəˈmoʊsɪs/",
+   "KROO-shee-ayt uh-nas-tuh-MOH-sis",
+   "https://www.merriam-webster.com/medical/cruciate"
+  ],
+  "Genicular anastomosis": [
+   "/dʒəˈnɪkjələr əˌnæstəˈmoʊsɪs/",
+   "juh-NIK-yuh-lur uh-nas-tuh-MOH-sis",
+   "https://www.merriam-webster.com/medical/genicular"
+  ],
+  "Femoral nerve": [
+   "/ˈfɛmərəl nɜrv/",
+   "FEM-uh-rul nurv",
+   "https://www.merriam-webster.com/medical/femoral"
+  ],
+  "Saphenous nerve": [
+   "/səˈfinəs nɜrv/",
+   "suh-FEE-nus nurv",
+   "https://www.merriam-webster.com/medical/saphenous"
+  ],
+  "Obturator nerve": [
+   "/ˈɑbtəˌreɪtər nɜrv/",
+   "OB-tuh-ray-tur nurv",
+   "https://www.merriam-webster.com/medical/obturator"
+  ],
+  "Sciatic nerve": [
+   "/saɪˈætɪk nɜrv/",
+   "sy-AT-ik nurv",
+   "https://www.merriam-webster.com/medical/sciatic"
+  ],
+  "Tibial nerve": [
+   "/ˈtɪbiəl nɜrv/",
+   "TIB-ee-ul nurv",
+   "https://www.merriam-webster.com/medical/tibial"
+  ],
+  "Common fibular nerve": [
+   "/ˈkɑmən ˈfɪbjələr nɜrv/",
+   "KOM-un FIB-yuh-lur nurv",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Deep fibular nerve": [
+   "/dip ˈfɪbjələr nɜrv/",
+   "deep FIB-yuh-lur nurv",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Superficial fibular nerve": [
+   "/ˌsupərˈfɪʃəl ˈfɪbjələr nɜrv/",
+   "soo-pur-FISH-ul FIB-yuh-lur nurv",
+   "https://www.merriam-webster.com/medical/fibular"
+  ],
+  "Sural nerve": [
+   "/ˈsʊrəl nɜrv/",
+   "SUUR-ul nurv",
+   "https://www.merriam-webster.com/medical/sural"
+  ],
+  "Lateral cutaneous nerve of the thigh": [
+   "/ˈlætərəl kjuˈteɪniəs nɜrv əv ðə θaɪ/",
+   "LAT-uh-rul kyoo-TAY-nee-us nurv uv thuh thy",
+   "https://www.merriam-webster.com/medical/cutaneous"
+  ],
+  "Posterior cutaneous nerve of the thigh": [
+   "/pɑˈstɪriər kjuˈteɪniəs nɜrv əv ðə θaɪ/",
+   "pah-STEER-ee-ur kyoo-TAY-nee-us nurv uv thuh thy",
+   "https://www.merriam-webster.com/medical/cutaneous"
+  ],
+  "Medial plantar nerve": [
+   "/ˈmidiəl ˈplæntər nɜrv/",
+   "MEE-dee-ul PLAN-tur nurv",
+   "https://www.merriam-webster.com/medical/plantar"
+  ],
+  "Lateral plantar nerve": [
+   "/ˈlætərəl ˈplæntər nɜrv/",
+   "LAT-uh-rul PLAN-tur nurv",
+   "https://www.merriam-webster.com/medical/plantar"
+  ]
+ },
+ "pinyin": {
+  "Chongmen": "Chōngmén",
+  "Jimen": "Jīmén",
+  "Weizhong": "Wěizhōng",
+  "Taixi": "Tàixī",
+  "Chongyang": "Chōngyáng",
+  "Taichong": "Tàichōng",
+  "Sanyinjiao": "Sānyīnjiāo",
+  "Kunlun": "Kūnlún"
+ }
+}
