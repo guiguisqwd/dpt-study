@@ -1,0 +1,330 @@
+{
+ "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07).",
+ "terms": {
+  "Trapezius": [
+   "/trəˈpiːziəs/",
+   "truh-PEE-zee-uhs",
+   "https://www.merriam-webster.com/medical/trapezius"
+  ],
+  "Levator scapulae": [
+   "/lɪˈveɪtər ˈskæpjəliː/",
+   "lih-VAY-tuhr SKAP-yuh-lee",
+   "https://www.merriam-webster.com/medical/levator%20scapulae"
+  ],
+  "Rhomboid minor": [
+   "/ˈrɑːmbɔɪd ˈmaɪnər/",
+   "ROM-boyd MY-nuhr",
+   "https://www.merriam-webster.com/medical/rhomboid"
+  ],
+  "Rhomboid major": [
+   "/ˈrɑːmbɔɪd ˈmeɪdʒər/",
+   "ROM-boyd MAY-juhr",
+   "https://www.merriam-webster.com/medical/rhomboid"
+  ],
+  "Serratus anterior": [
+   "/sɛˈreɪtəs ænˈtɪriər/",
+   "seh-RAY-tuhs an-TEER-ee-uhr",
+   "https://www.merriam-webster.com/medical/serratus"
+  ],
+  "Pectoralis minor": [
+   "/ˌpɛktəˈreɪlɪs ˈmaɪnər/",
+   "pek-tuh-RAY-lis MY-nuhr",
+   "https://www.merriam-webster.com/medical/pectoralis"
+  ],
+  "Subclavius": [
+   "/sʌbˈkleɪviəs/",
+   "sub-KLAY-vee-uhs",
+   "https://www.merriam-webster.com/medical/subclavius"
+  ],
+  "Pectoralis major": [
+   "/ˌpɛktəˈreɪlɪs ˈmeɪdʒər/",
+   "pek-tuh-RAY-lis MAY-juhr",
+   "https://www.merriam-webster.com/medical/pectoralis"
+  ],
+  "Latissimus dorsi": [
+   "/ləˈtɪsɪməs ˈdɔːrsaɪ/",
+   "luh-TIS-ih-muhs DOR-sy",
+   "https://www.merriam-webster.com/medical/latissimus%20dorsi"
+  ],
+  "Clavicle": [
+   "/ˈklævɪkəl/",
+   "KLAV-ih-kuhl",
+   "https://www.merriam-webster.com/medical/clavicle"
+  ],
+  "Scapula": [
+   "/ˈskæpjələ/",
+   "SKAP-yuh-luh",
+   "https://www.merriam-webster.com/medical/scapula"
+  ],
+  "Manubrium": [
+   "/məˈnuːbriəm/",
+   "muh-NOO-bree-uhm",
+   "https://www.merriam-webster.com/medical/manubrium"
+  ],
+  "First rib": [
+   "/fɜːrst rɪb/",
+   "FURST RIB",
+   "https://www.merriam-webster.com/dictionary/rib"
+  ],
+  "Humerus": [
+   "/ˈhjuːmərəs/",
+   "HYOO-muh-ruhs",
+   "https://www.merriam-webster.com/medical/humerus"
+  ],
+  "Sternoclavicular joint": [
+   "/ˌstɜːrnoʊkləˈvɪkjələr dʒɔɪnt/",
+   "stur-noh-kluh-VIK-yuh-luhr JOYNT",
+   "https://www.merriam-webster.com/medical/sternoclavicular"
+  ],
+  "Acromioclavicular joint": [
+   "/əˌkroʊmioʊkləˈvɪkjələr dʒɔɪnt/",
+   "uh-kroh-mee-oh-kluh-VIK-yuh-luhr JOYNT",
+   "https://www.merriam-webster.com/medical/acromioclavicular"
+  ],
+  "Scapulothoracic joint": [
+   "/ˌskæpjəloʊθəˈræsɪk dʒɔɪnt/",
+   "skap-yuh-loh-thuh-RAS-ik JOYNT",
+   "https://www.merriam-webster.com/medical/thoracic"
+  ],
+  "Articular disc": [
+   "/ɑːrˈtɪkjələr dɪsk/",
+   "ar-TIK-yuh-luhr DISK",
+   "https://www.merriam-webster.com/medical/articular"
+  ],
+  "Anterior sternoclavicular ligament": [
+   "/ænˈtɪriər ˌstɜːrnoʊkləˈvɪkjələr ˈlɪɡəmənt/",
+   "an-TEER-ee-uhr stur-noh-kluh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/sternoclavicular"
+  ],
+  "Posterior sternoclavicular ligament": [
+   "/pɑːˈstɪriər ˌstɜːrnoʊkləˈvɪkjələr ˈlɪɡəmənt/",
+   "pah-STEER-ee-uhr stur-noh-kluh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/sternoclavicular"
+  ],
+  "Interclavicular ligament": [
+   "/ˌɪntərkləˈvɪkjələr ˈlɪɡəmənt/",
+   "in-tuhr-kluh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/interclavicular"
+  ],
+  "Costoclavicular ligament": [
+   "/ˌkɑːstoʊkləˈvɪkjələr ˈlɪɡəmənt/",
+   "kos-toh-kluh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/costoclavicular"
+  ],
+  "Acromioclavicular ligament": [
+   "/əˌkroʊmioʊkləˈvɪkjələr ˈlɪɡəmənt/",
+   "uh-kroh-mee-oh-kluh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/acromioclavicular"
+  ],
+  "Coracoclavicular ligament": [
+   "/ˌkɔːrəkoʊkləˈvɪkjələr ˈlɪɡəmənt/",
+   "kor-uh-koh-kluh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/coracoclavicular"
+  ],
+  "Conoid ligament": [
+   "/ˈkoʊnɔɪd ˈlɪɡəmənt/",
+   "KOH-noyd LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/conoid"
+  ],
+  "Trapezoid ligament": [
+   "/ˈtræpəzɔɪd ˈlɪɡəmənt/",
+   "TRAP-uh-zoyd LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/trapezoid"
+  ],
+  "Nuchal ligament": [
+   "/ˈnuːkəl ˈlɪɡəmənt/",
+   "NOO-kuhl LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/nuchal"
+  ],
+  "Accessory nerve": [
+   "/əkˈsɛsəri nɜːrv/",
+   "uhk-SES-uh-ree NURV",
+   "https://www.merriam-webster.com/medical/accessory%20nerve"
+  ],
+  "Cervical plexus": [
+   "/ˈsɜːrvɪkəl ˈplɛksəs/",
+   "SUR-vih-kuhl PLEK-suhs",
+   "https://www.merriam-webster.com/medical/cervical%20plexus"
+  ],
+  "Brachial plexus": [
+   "/ˈbreɪkiəl ˈplɛksəs/",
+   "BRAY-kee-uhl PLEK-suhs",
+   "https://www.merriam-webster.com/medical/brachial%20plexus"
+  ],
+  "Dorsal scapular nerve": [
+   "/ˈdɔːrsəl ˈskæpjələr nɜːrv/",
+   "DOR-suhl SKAP-yuh-luhr NURV",
+   "https://www.merriam-webster.com/medical/scapular"
+  ],
+  "Long thoracic nerve": [
+   "/lɔːŋ θəˈræsɪk nɜːrv/",
+   "LAWNG thuh-RAS-ik NURV",
+   "https://www.merriam-webster.com/medical/long%20thoracic%20nerve"
+  ],
+  "Thoracodorsal nerve": [
+   "/ˌθɔːrəkoʊˈdɔːrsəl nɜːrv/",
+   "thor-uh-koh-DOR-suhl NURV",
+   "https://www.merriam-webster.com/medical/thoracodorsal"
+  ],
+  "Lateral pectoral nerve": [
+   "/ˈlætərəl ˈpɛktərəl nɜːrv/",
+   "LAT-uh-ruhl PEK-tuh-ruhl NURV",
+   "https://www.merriam-webster.com/medical/pectoral"
+  ],
+  "Medial pectoral nerve": [
+   "/ˈmiːdiəl ˈpɛktərəl nɜːrv/",
+   "MEE-dee-uhl PEK-tuh-ruhl NURV",
+   "https://www.merriam-webster.com/medical/pectoral"
+  ],
+  "Nerve to subclavius": [
+   "/nɜːrv tə sʌbˈkleɪviəs/",
+   "NURV tuh sub-KLAY-vee-uhs",
+   "https://www.merriam-webster.com/medical/subclavius"
+  ],
+  "Sternal end of the clavicle": [
+   "/ˈstɜːrnəl ɛnd əv ðə ˈklævɪkəl/",
+   "STUR-nuhl END uhv thuh KLAV-ih-kuhl",
+   "https://www.merriam-webster.com/medical/sternal"
+  ],
+  "Acromial end of the clavicle": [
+   "/əˈkroʊmiəl ɛnd əv ðə ˈklævɪkəl/",
+   "uh-KROH-mee-uhl END uhv thuh KLAV-ih-kuhl",
+   "https://www.merriam-webster.com/medical/acromial"
+  ],
+  "Conoid tubercle": [
+   "/ˈkoʊnɔɪd ˈtuːbərkəl/",
+   "KOH-noyd TOO-buhr-kuhl",
+   "https://www.merriam-webster.com/medical/conoid"
+  ],
+  "Trapezoid line": [
+   "/ˈtræpəzɔɪd laɪn/",
+   "TRAP-uh-zoyd LYN",
+   "https://www.merriam-webster.com/medical/trapezoid"
+  ],
+  "Subclavian groove": [
+   "/sʌbˈkleɪviən ɡruːv/",
+   "sub-KLAY-vee-uhn GROOV",
+   "https://www.merriam-webster.com/medical/subclavian"
+  ],
+  "Impression for the costoclavicular ligament": [
+   "/ɪmˈprɛʃən fər ðə ˌkɑːstoʊkləˈvɪkjələr ˈlɪɡəmənt/",
+   "im-PRESH-uhn fuhr thuh kos-toh-kluh-VIK-yuh-luhr LIG-uh-muhnt",
+   "https://www.merriam-webster.com/medical/costoclavicular"
+  ],
+  "Clavicular notch of the manubrium": [
+   "/kləˈvɪkjələr nɑːtʃ əv ðə məˈnuːbriəm/",
+   "kluh-VIK-yuh-luhr NOCH uhv thuh muh-NOO-bree-uhm",
+   "https://www.merriam-webster.com/medical/clavicular"
+  ],
+  "Jugular notch": [
+   "/ˈdʒʌɡjələr nɑːtʃ/",
+   "JUG-yuh-luhr NOCH",
+   "https://www.merriam-webster.com/medical/jugular%20notch"
+  ],
+  "Acromion": [
+   "/əˈkroʊmiɑːn/",
+   "uh-KROH-mee-on",
+   "https://www.merriam-webster.com/medical/acromion"
+  ],
+  "Coracoid process": [
+   "/ˈkɔːrəkɔɪd ˈprɑːsɛs/",
+   "KOR-uh-koyd PROS-es",
+   "https://www.merriam-webster.com/medical/coracoid%20process"
+  ],
+  "Spine of the scapula": [
+   "/spaɪn əv ðə ˈskæpjələ/",
+   "SPYN uhv thuh SKAP-yuh-luh",
+   "https://www.merriam-webster.com/medical/scapula"
+  ],
+  "Root of the spine of the scapula": [
+   "/ruːt əv ðə spaɪn əv ðə ˈskæpjələ/",
+   "ROOT uhv thuh SPYN uhv thuh SKAP-yuh-luh",
+   "https://www.merriam-webster.com/medical/scapula"
+  ],
+  "Superior angle of the scapula": [
+   "/suːˈpɪriər ˈæŋɡəl əv ðə ˈskæpjələ/",
+   "soo-PEER-ee-uhr ANG-guhl uhv thuh SKAP-yuh-luh",
+   "https://www.merriam-webster.com/medical/scapula"
+  ],
+  "Inferior angle of the scapula": [
+   "/ɪnˈfɪriər ˈæŋɡəl əv ðə ˈskæpjələ/",
+   "in-FEER-ee-uhr ANG-guhl uhv thuh SKAP-yuh-luh",
+   "https://www.merriam-webster.com/medical/scapula"
+  ],
+  "Medial border of the scapula": [
+   "/ˈmiːdiəl ˈbɔːrdər əv ðə ˈskæpjələ/",
+   "MEE-dee-uhl BOR-duhr uhv thuh SKAP-yuh-luh",
+   "https://www.merriam-webster.com/medical/scapula"
+  ],
+  "External occipital protuberance": [
+   "/ɪkˈstɜːrnəl ɑːkˈsɪpɪtəl proʊˈtuːbərəns/",
+   "ik-STUR-nuhl ok-SIP-ih-tuhl proh-TOO-buh-ruhns",
+   "https://www.merriam-webster.com/medical/occipital"
+  ],
+  "Superior nuchal line": [
+   "/suːˈpɪriər ˈnuːkəl laɪn/",
+   "soo-PEER-ee-uhr NOO-kuhl LYN",
+   "https://www.merriam-webster.com/medical/nuchal"
+  ],
+  "Intertubercular sulcus": [
+   "/ˌɪntərtuːˈbɜːrkjələr ˈsʌlkəs/",
+   "in-tuhr-too-BUR-kyuh-luhr SUL-kuhs",
+   "https://www.merriam-webster.com/medical/intertubercular"
+  ],
+  "Crest of the greater tubercle": [
+   "/krɛst əv ðə ˈɡreɪtər ˈtuːbərkəl/",
+   "KREST uhv thuh GRAY-tuhr TOO-buhr-kuhl",
+   "https://www.merriam-webster.com/medical/tubercle"
+  ],
+  "Scapulohumeral rhythm": [
+   "/ˌskæpjəloʊˈhjuːmərəl ˈrɪðəm/",
+   "skap-yuh-loh-HYOO-muh-ruhl RITH-uhm",
+   "https://www.merriam-webster.com/medical/scapulohumeral"
+  ],
+  "Protraction": [
+   "/proʊˈtrækʃən/",
+   "proh-TRAK-shuhn",
+   "https://www.merriam-webster.com/medical/protraction"
+  ],
+  "Retraction": [
+   "/rɪˈtrækʃən/",
+   "rih-TRAK-shuhn",
+   "https://www.merriam-webster.com/medical/retraction"
+  ],
+  "Scapular dyskinesis": [
+   "/ˈskæpjələr ˌdɪskɪˈniːsɪs/",
+   "SKAP-yuh-luhr dis-kih-NEE-sis",
+   "https://www.merriam-webster.com/medical/dyskinesia"
+  ],
+  "Ansa pectoralis": [
+   "/ˈænsə ˌpɛktəˈreɪlɪs/",
+   "AN-suh pek-tuh-RAY-lis",
+   "https://www.merriam-webster.com/medical/ansa"
+  ],
+  "Clavipectoral fascia": [
+   "/ˌklævɪˈpɛktərəl ˈfæʃə/",
+   "klav-ih-PEK-tuh-ruhl FASH-uh",
+   "https://www.merriam-webster.com/medical/fascia"
+  ],
+  "Sternocleidomastoid": [
+   "/ˌstɜːrnoʊˌklaɪdoʊˈmæstɔɪd/",
+   "stur-noh-kly-doh-MAS-toyd",
+   "https://www.merriam-webster.com/medical/sternocleidomastoid"
+  ],
+  "Posterior triangle of the neck": [
+   "/pɑːˈstɪriər ˈtraɪæŋɡəl əv ðə nɛk/",
+   "pah-STEER-ee-uhr TRY-ang-guhl uhv thuh NEK",
+   "https://www.merriam-webster.com/medical/posterior%20triangle"
+  ]
+ },
+ "pinyin": {
+  "Jianjing": "Jiānjǐng",
+  "Tianliao": "Tiānliáo",
+  "Quyuan": "Qūyuán",
+  "Jianwaishu": "Jiānwàishū",
+  "Gaohuang": "Gāohuāng",
+  "Jugu": "Jùgǔ",
+  "Yunmen": "Yúnmén",
+  "Zhongfu": "Zhōngfǔ"
+ }
+}
