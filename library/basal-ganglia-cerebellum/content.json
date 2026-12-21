@@ -1,0 +1,5116 @@
+{
+ "schemaVersion": 1,
+ "sections": [
+  {
+   "id": "anatomy",
+   "title": {
+    "en": "Anatomy",
+    "zh": "解剖基础"
+   },
+   "overview": {
+    "en": "Where the basal ganglia and the cerebellum sit, what each nucleus, lobe and peduncle is called, and how their parts are grouped. Sixteen structure cards give position, relations and connections.",
+    "zh": "基底节和小脑各在哪里，每个核团、每个叶和每对小脑脚叫什么，各部分怎样归类。16 张结构卡片写明位置、毗邻和联系。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.1 Two side loops of the motor system",
+      "zh": "1.1 运动系统的两个旁路"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The basal ganglia and the cerebellum do not start movements; they adjust what the cortex and the descending pathways send. The basal ganglia form a feedback circuit: they receive input from the cerebral cortex and return it to the cortex through the thalamus. The cerebellum modifies the motor commands of the descending pathways so that movements are accurate and well timed.",
+      "zh": "基底节和小脑都不发起运动，而是修正大脑皮质和下行通路发出的指令。基底节是一个反馈回路：接受大脑皮质的输入，再经丘脑返回皮质。小脑调整下行通路的运动指令，使动作准确、时机恰当。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "\"Basal ganglia\" is a traditional name. A ganglion lies outside the central nervous system, so \"basal nuclei\" is the more accurate term; both are in use. The nuclei are grouped by function, not by position: they are spread through the forebrain, the diencephalon and the midbrain.",
+      "zh": "“基底节”是沿用的旧名。神经节位于中枢神经系统之外，所以“基底核”更准确，两种叫法都在用。这些核团按功能归为一组，并不集中在一处：它们分布在前脑、间脑和中脑。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cerebellum takes up about 10% of the volume of the brain but holds more than half of its neurons.",
+      "zh": "小脑约占脑体积的 10%，却含有全脑一半以上的神经元。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "tma-bg",
+      "uth-bg",
+      "uth-cb"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.2 Basal ganglia: the nuclei and their group names",
+      "zh": "1.2 基底节：核团与归类名称"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Five nuclei make up the basal ganglia: the caudate nucleus, the putamen, the globus pallidus, the subthalamic nucleus and the substantia nigra. The first three lie deep in each cerebral hemisphere; the subthalamic nucleus belongs to the diencephalon and the substantia nigra to the midbrain. The group names below overlap, so learn them as a table.",
+      "zh": "基底节由五个核团组成：尾状核、壳核、苍白球、底丘脑核和黑质。前三个位于大脑半球深部；底丘脑核属于间脑，黑质属于中脑。下面的归类名称互相重叠，适合按表格记。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Group name",
+       "zh": "归类名称"
+      },
+      {
+       "en": "What it contains",
+       "zh": "包括什么"
+      },
+      {
+       "en": "Why the name matters",
+       "zh": "为什么要记"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Striatum (dorsal striatum, neostriatum)",
+        "zh": "纹状体（背侧纹状体、新纹状体）"
+       },
+       {
+        "en": "Caudate nucleus + putamen",
+        "zh": "尾状核 + 壳核"
+       },
+       {
+        "en": "The input side: the only part of the basal ganglia that receives direct input from the cerebral cortex",
+        "zh": "输入端：基底节中唯一直接接受大脑皮质输入的部分"
+       }
+      ],
+      [
+       {
+        "en": "Ventral striatum",
+        "zh": "腹侧纹状体"
+       },
+       {
+        "en": "Nucleus accumbens + olfactory tubercle",
+        "zh": "伏隔核 + 嗅结节"
+       },
+       {
+        "en": "Limbic input; part of the reward circuit",
+        "zh": "接受边缘系统输入，属于奖赏回路"
+       }
+      ],
+      [
+       {
+        "en": "Lentiform (lenticular) nucleus",
+        "zh": "豆状核"
+       },
+       {
+        "en": "Putamen + globus pallidus",
+        "zh": "壳核 + 苍白球"
+       },
+       {
+        "en": "A shape name: the two together look like a lens or bean on sections, but they do different jobs",
+        "zh": "按形状起的名字：两者合起来在切面上像透镜或豆子，但功能不同"
+       }
+      ],
+      [
+       {
+        "en": "Corpus striatum",
+        "zh": "纹状体复合体（corpus striatum）"
+       },
+       {
+        "en": "Striatum + globus pallidus",
+        "zh": "纹状体 + 苍白球"
+       },
+       {
+        "en": "The whole forebrain part of the basal ganglia",
+        "zh": "基底节位于前脑的全部"
+       }
+      ],
+      [
+       {
+        "en": "Input nuclei",
+        "zh": "输入核"
+       },
+       {
+        "en": "Caudate nucleus, putamen, nucleus accumbens",
+        "zh": "尾状核、壳核、伏隔核"
+       },
+       {
+        "en": "Receive from cortex, thalamus and substantia nigra",
+        "zh": "接受皮质、丘脑和黑质的传入"
+       }
+      ],
+      [
+       {
+        "en": "Intrinsic nuclei",
+        "zh": "中间核"
+       },
+       {
+        "en": "External segment of the globus pallidus (GPe), subthalamic nucleus (STN), substantia nigra pars compacta (SNc)",
+        "zh": "苍白球外侧部（GPe）、底丘脑核（STN）、黑质致密部（SNc）"
+       },
+       {
+        "en": "Relay and modulate between input and output",
+        "zh": "在输入与输出之间中继和调节"
+       }
+      ],
+      [
+       {
+        "en": "Output nuclei",
+        "zh": "输出核"
+       },
+       {
+        "en": "Internal segment of the globus pallidus (GPi), substantia nigra pars reticulata (SNr)",
+        "zh": "苍白球内侧部（GPi）、黑质网状部（SNr）"
+       },
+       {
+        "en": "Send inhibitory (GABA) output to the thalamus and brainstem",
+        "zh": "向丘脑和脑干发出抑制性（GABA）输出"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "tma-bg",
+      "kenhub-bg",
+      "uth-bg",
+      "lanciego-2012"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.3 Basal ganglia: position and relations",
+      "zh": "1.3 基底节：位置与毗邻"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-01"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The caudate nucleus is C-shaped and follows the lateral ventricle. Its head forms part of the lateral wall of the ventricle in front of the thalamus, its body arches back over the thalamus, and its tail runs forward in the roof of the inferior horn into the temporal lobe, where it ends next to the amygdala. Rostrally the head is continuous with the putamen; the nucleus accumbens lies where the two meet.",
+      "zh": "尾状核呈 C 形，沿侧脑室走行。头部在丘脑前方构成侧脑室外侧壁的一部分，体部向后弓形越过丘脑，尾部在侧脑室下角的顶壁内向前进入颞叶，止于杏仁体旁。头部在前端与壳核相连，伏隔核就在两者相接处。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-02"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "From lateral to medial on a coronal or horizontal section the order is: insula, extreme capsule, claustrum, external capsule, putamen, external segment of the globus pallidus (GPe), internal segment (GPi), internal capsule, thalamus. The lateral medullary lamina separates the putamen from the GPe and the medial medullary lamina separates the GPe from the GPi; one of the pages opened names the lamina between putamen and globus pallidus differently.",
+      "zh": "在冠状或水平切面上，从外到内依次是：岛叶、最外囊、屏状核、外囊、壳核、苍白球外侧部（GPe）、苍白球内侧部（GPi）、内囊、丘脑。外髓板把壳核与 GPe 隔开，内髓板把 GPe 与 GPi 隔开；打开的资料中有一处对壳核与苍白球之间那层髓板的叫法不同。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-03"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The internal capsule is the sheet of white matter that runs between these nuclei. It separates the caudate nucleus from the putamen and from the globus pallidus, and it lies against the superior and medial surfaces of the globus pallidus. On a horizontal section the head of the caudate and the thalamus are medial to it and the lentiform nucleus is lateral to it.",
+      "zh": "内囊是穿行于这些核团之间的白质板。它把尾状核与壳核、苍白球隔开，并贴着苍白球的上面和内侧面。在水平切面上，尾状核头和丘脑在内囊内侧，豆状核在内囊外侧。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The subthalamic nucleus is a small biconvex nucleus at the junction of the diencephalon and the midbrain. It lies below the thalamus, just above the substantia nigra, and ventrolateral to the red nucleus. The substantia nigra lies in the midbrain between the cerebral peduncle and the tegmentum; its pars compacta looks dark because its dopamine neurons contain neuromelanin.",
+      "zh": "底丘脑核是一个小的双凸透镜形核团，位于间脑与中脑交界处：在丘脑下方、黑质正上方、红核的腹外侧。黑质位于中脑，在大脑脚与被盖之间；致密部的多巴胺神经元含神经黑色素，所以颜色深。"
+     }
+    },
+    {
+     "type": "details",
+     "open": true,
+     "summary": {
+      "en": "Structure cards: basal ganglia · 7 entries",
+      "zh": "结构卡片：基底节 · 7 个条目"
+     },
+     "blocks": [
+      {
+       "type": "landmarks",
+       "ids": [
+        "caudate-nucleus",
+        "putamen",
+        "globus-pallidus",
+        "subthalamic-nucleus",
+        "substantia-nigra",
+        "internal-capsule",
+        "nucleus-accumbens"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "tma-bg",
+      "kenhub-bg",
+      "lanciego-2012"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.4 Cerebellum: position, lobes and fissures",
+      "zh": "1.4 小脑：位置、分叶与裂"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cerebellum lies in the posterior cranial fossa, below the occipital and temporal lobes and behind the pons. The tentorium cerebelli, a fold of dura mater, separates it from the cerebrum, and the fourth ventricle separates it from the pons. It has two hemispheres joined in the midline by the narrow vermis, a surface of grey cortex, white matter beneath, and four deep nuclei on each side buried in the white matter.",
+      "zh": "小脑位于颅后窝，在枕叶和颞叶下方、脑桥后方。小脑幕（硬脑膜皱襞）把它与大脑隔开，第四脑室把它与脑桥隔开。小脑有两个半球，中线上由狭窄的小脑蚓相连；表面是灰质皮质，深面是白质，白质内每侧埋着四个深部核。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-04"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two fissures divide the cerebellum into three lobes. The primary fissure separates the anterior lobe from the posterior lobe, and the posterolateral fissure separates the small flocculonodular lobe (the nodule of the vermis plus the flocculus on each side) from the rest. The horizontal fissure is a third landmark: it divides the superior from the inferior surface of each hemisphere and marks a border between arterial territories, but it does not separate lobes.",
+      "zh": "两条裂把小脑分成三个叶。原裂分开前叶和后叶；后外侧裂把小的绒球小结叶（蚓部的小结加上两侧的绒球）与其余部分分开。水平裂是第三个标志：它分开每侧半球的上面和下面，也是动脉供血区的一条界线，但不是叶的分界。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-05"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Each lobule of the vermis has a matching lobule in the hemisphere. From front to back over the top and round to the underside the vermis parts are the lingula, central lobule, culmen, declive, folium, tuber, pyramid, uvula and nodule; their hemisphere partners are listed in the table. The cerebellar tonsil is the hemisphere lobule beside the uvula, the lowest and most medial part of each hemisphere next to the medulla.",
+      "zh": "蚓部的每个小叶在半球上都有对应的小叶。蚓部从前向后越过上面再绕到下面，依次是小舌、中央小叶、山顶、山坡、蚓叶、蚓结节、蚓锥体、蚓垂和小结；它们在半球上的对应部分见下表。小脑扁桃体是与蚓垂相对应的半球小叶，是每侧半球最低、最靠内的部分，紧邻延髓。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Lobe",
+       "zh": "叶"
+      },
+      {
+       "en": "Vermis part",
+       "zh": "蚓部"
+      },
+      {
+       "en": "Hemisphere part",
+       "zh": "半球部"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Anterior lobe",
+        "zh": "前叶"
+       },
+       {
+        "en": "Lingula",
+        "zh": "小舌"
+       },
+       {
+        "en": "Wing of the lingula",
+        "zh": "小舌翼"
+       }
+      ],
+      [
+       {
+        "en": "Anterior lobe",
+        "zh": "前叶"
+       },
+       {
+        "en": "Central lobule",
+        "zh": "中央小叶"
+       },
+       {
+        "en": "Wing of the central lobule",
+        "zh": "中央小叶翼"
+       }
+      ],
+      [
+       {
+        "en": "Anterior lobe",
+        "zh": "前叶"
+       },
+       {
+        "en": "Culmen",
+        "zh": "山顶"
+       },
+       {
+        "en": "Quadrangular lobule",
+        "zh": "方形小叶"
+       }
+      ],
+      [
+       {
+        "en": "Posterior lobe",
+        "zh": "后叶"
+       },
+       {
+        "en": "Declive",
+        "zh": "山坡"
+       },
+       {
+        "en": "Simple lobule",
+        "zh": "单小叶"
+       }
+      ],
+      [
+       {
+        "en": "Posterior lobe",
+        "zh": "后叶"
+       },
+       {
+        "en": "Folium",
+        "zh": "蚓叶"
+       },
+       {
+        "en": "Superior semilunar lobule",
+        "zh": "上半月小叶"
+       }
+      ],
+      [
+       {
+        "en": "Posterior lobe",
+        "zh": "后叶"
+       },
+       {
+        "en": "Tuber",
+        "zh": "蚓结节"
+       },
+       {
+        "en": "Inferior semilunar lobule",
+        "zh": "下半月小叶"
+       }
+      ],
+      [
+       {
+        "en": "Posterior lobe",
+        "zh": "后叶"
+       },
+       {
+        "en": "Pyramid",
+        "zh": "蚓锥体"
+       },
+       {
+        "en": "Biventral lobule",
+        "zh": "二腹小叶"
+       }
+      ],
+      [
+       {
+        "en": "Posterior lobe",
+        "zh": "后叶"
+       },
+       {
+        "en": "Uvula",
+        "zh": "蚓垂"
+       },
+       {
+        "en": "Tonsil",
+        "zh": "小脑扁桃体"
+       }
+      ],
+      [
+       {
+        "en": "Flocculonodular lobe",
+        "zh": "绒球小结叶"
+       },
+       {
+        "en": "Nodule",
+        "zh": "小结"
+       },
+       {
+        "en": "Flocculus",
+        "zh": "绒球"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The pairing of vermis and hemisphere lobules is from one source; the assignment of each row to a lobe follows from the positions of the primary and posterolateral fissures and was not listed lobule by lobule on the pages opened.",
+      "zh": "蚓部与半球小叶的对应关系出自一处资料；每一行归入哪个叶，是按原裂和后外侧裂的位置推出的，打开的网页没有逐个小叶列出。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "tma-cb",
+      "radio-cb",
+      "uth-cb",
+      "physio-cb"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.5 Three zones and three functional divisions",
+      "zh": "1.5 三个纵区与三个功能分部"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Lobes run across the cerebellum; zones run front to back. On each side there are three zones: the vermis in the midline, the intermediate (paravermal) zone beside it, and the lateral hemisphere. Nothing on the surface marks the border between the intermediate zone and the lateral hemisphere. Each zone sends its output to its own deep nucleus, and the three functional divisions are built from zones and lobes together.",
+      "zh": "叶是横向划分的，纵区是前后向划分的。每侧有三个纵区：中线的蚓部、其旁的中间区（旁蚓部）和外侧半球。中间区与外侧半球之间在表面上没有分界标志。每个纵区把输出送到各自的深部核；三个功能分部就是由纵区和叶组合而成。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Functional division",
+       "zh": "功能分部"
+      },
+      {
+       "en": "Cortex",
+       "zh": "皮质部分"
+      },
+      {
+       "en": "Main input",
+       "zh": "主要传入"
+      },
+      {
+       "en": "Deep nucleus",
+       "zh": "深部核"
+      },
+      {
+       "en": "Main job",
+       "zh": "主要功能"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Vestibulocerebellum",
+        "zh": "前庭小脑"
+       },
+       {
+        "en": "Flocculonodular lobe",
+        "zh": "绒球小结叶"
+       },
+       {
+        "en": "Vestibular nuclei and vestibular nerve",
+        "zh": "前庭核和前庭神经"
+       },
+       {
+        "en": "Vestibular nuclei (in the brainstem; they act as its deep nucleus)",
+        "zh": "前庭核（在脑干，相当于它的深部核）"
+       },
+       {
+        "en": "Balance and eye reflexes, especially keeping the eyes on a target",
+        "zh": "平衡和眼反射，尤其是注视目标"
+       }
+      ],
+      [
+       {
+        "en": "Spinocerebellum",
+        "zh": "脊髓小脑"
+       },
+       {
+        "en": "Vermis and intermediate zones",
+        "zh": "蚓部和中间区"
+       },
+       {
+        "en": "Spinocerebellar tracts (proprioception)",
+        "zh": "脊髓小脑束（本体感觉）"
+       },
+       {
+        "en": "Fastigial nucleus (vermis); interposed nuclei = emboliform + globose (intermediate zone)",
+        "zh": "顶核（蚓部）；中间核 = 栓状核 + 球状核（中间区）"
+       },
+       {
+        "en": "Correcting ongoing movement of the trunk and limbs",
+        "zh": "纠正躯干和四肢正在进行的动作"
+       }
+      ],
+      [
+       {
+        "en": "Cerebrocerebellum",
+        "zh": "大脑小脑"
+       },
+       {
+        "en": "Lateral hemispheres",
+        "zh": "外侧半球"
+       },
+       {
+        "en": "Cerebral cortex through the pontine nuclei",
+        "zh": "大脑皮质经脑桥核"
+       },
+       {
+        "en": "Dentate nucleus",
+        "zh": "齿状核"
+       },
+       {
+        "en": "Planning and timing of movement, motor learning",
+        "zh": "动作的计划与时序、运动学习"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Sources draw the spinocerebellum slightly differently: some describe it as the vermis and intermediate zones, others as the anterior lobe with the vermis. The nucleus pairing is the same in all of them.",
+      "zh": "各资料对脊髓小脑范围的画法略有不同：有的写蚓部和中间区，有的写前叶加蚓部。深部核的对应关系各处一致。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "tma-cb",
+      "uth-cb",
+      "physio-cb",
+      "uw-rehab551"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.6 Deep nuclei and the three peduncles",
+      "zh": "1.6 深部核与三对小脑脚"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-06"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The deep cerebellar nuclei are the only output of the cerebellum, apart from the fibers that the flocculonodular lobe sends straight to the vestibular nuclei. From lateral to medial they are the dentate, emboliform, globose and fastigial nuclei. The dentate is the largest and the only one easily seen on a cut brain.",
+      "zh": "除了绒球小结叶直接发到前庭核的纤维外，小脑深部核是小脑唯一的输出。从外到内依次是齿状核、栓状核、球状核和顶核。齿状核最大，也是切开的脑标本上唯一容易看到的深部核。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three peduncles on each side attach the cerebellum to the brainstem. The superior peduncle joins it to the midbrain, the middle peduncle to the pons and the inferior peduncle to the medulla. The middle peduncle is the only one visible without dissection; the superior lies rostral to it and the inferior caudal to it. Section 2 lists what each one carries.",
+      "zh": "每侧有三对小脑脚把小脑连到脑干：上脚连中脑，中脚连脑桥，下脚连延髓。不用解剖就能看到的只有小脑中脚；上脚在它的头侧，下脚在它的尾侧。各脚所含的纤维见第 2 部分。"
+     }
+    },
+    {
+     "type": "details",
+     "open": true,
+     "summary": {
+      "en": "Structure cards: cerebellum · 9 entries",
+      "zh": "结构卡片：小脑 · 9 个条目"
+     },
+     "blocks": [
+      {
+       "type": "landmarks",
+       "ids": [
+        "vermis",
+        "flocculonodular-lobe",
+        "cerebellar-tonsil",
+        "dentate-nucleus",
+        "interposed-nuclei",
+        "fastigial-nucleus",
+        "superior-cerebellar-peduncle",
+        "middle-cerebellar-peduncle",
+        "inferior-cerebellar-peduncle"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-cb",
+      "tma-cb",
+      "uw-rehab551",
+      "radio-scp",
+      "radio-mcp",
+      "radio-icp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.7 Cerebellar cortex: one circuit repeated everywhere",
+      "zh": "1.7 小脑皮质：处处重复的同一个回路"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-07"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cerebellar cortex has three layers: the granule cell layer deepest, the single row of Purkinje cells, and the molecular layer on the surface. Two kinds of fiber bring input. Mossy fibers come from the pontine nuclei, the spinal cord, the reticular formation and the vestibular nuclei; they excite granule cells, whose axons rise and split into parallel fibers, and each parallel fiber contacts hundreds of Purkinje cells. Climbing fibers come only from the inferior olive, and each Purkinje cell receives just one.",
+      "zh": "小脑皮质分三层：最深的颗粒细胞层、单排的浦肯野细胞层和表面的分子层。传入纤维有两种。苔藓纤维来自脑桥核、脊髓、网状结构和前庭核，它们兴奋颗粒细胞；颗粒细胞的轴突上行后分叉成平行纤维，每条平行纤维接触数百个浦肯野细胞。攀缘纤维只来自下橄榄核，每个浦肯野细胞只接受一条攀缘纤维。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Purkinje cells are the only output of the cortex, and they inhibit the deep nuclei. Mossy and climbing fibers also send branches to the deep nuclei, which excite them. The output of a deep nucleus is therefore its excitatory drive shaped by Purkinje inhibition. Golgi, basket and stellate cells are the inhibitory interneurons of the cortex.",
+      "zh": "浦肯野细胞是小脑皮质唯一的输出，对深部核起抑制作用。苔藓纤维和攀缘纤维也发出分支到深部核，起兴奋作用。所以深部核的输出等于兴奋性驱动经浦肯野细胞抑制“雕刻”后的结果。高尔基细胞、篮状细胞和星形细胞是皮质内的抑制性中间神经元。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-cb",
+      "physio-cb",
+      "uw-rehab551"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03",
+    "fig-04",
+    "fig-05",
+    "fig-06",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "innervation",
+   "title": {
+    "en": "Connections and blood supply",
+    "zh": "联系与血供"
+   },
+   "navTitle": {
+    "en": "Connections",
+    "zh": "联系与血供"
+   },
+   "overview": {
+    "en": "What goes in and what comes out: the three pathways through the basal ganglia and the role of dopamine, the fibers in each cerebellar peduncle, the spinocerebellar tracts and their spinal levels, the output of each deep nucleus, and the arteries of both regions.",
+    "zh": "进什么、出什么：穿过基底节的三条通路和多巴胺的作用，每对小脑脚里的纤维，脊髓小脑束及其脊髓节段，每个深部核的输出，以及两个区域的动脉。"
+   },
+   "blocks": [
+    {
+     "type": "note",
+     "heading": {
+      "en": "C = Cervical; T = Thoracic; L = Lumbar; S = Sacral",
+      "zh": "C = 颈部；T = 胸部；L = 腰部；S = 骶部"
+     },
+     "paragraphs": [
+      {
+       "en": "In this section the letters name spinal cord segments, not vertebrae. \"Clarke's column, C8 to L2 or L3\" means the grey matter of those cord segments. A cord segment lies higher than the vertebra with the same number, because the cord is shorter than the vertebral column.",
+       "zh": "本部分里这些字母指脊髓节段，不是椎骨。“Clarke 柱，C8 至 L2 或 L3”指的是这些脊髓节段的灰质。脊髓比脊柱短，所以某个脊髓节段的位置高于同序数的椎骨。"
+      },
+      {
+       "en": "GPe and GPi are the external and internal segments of the globus pallidus; STN is the subthalamic nucleus; SNc and SNr are the pars compacta and pars reticulata of the substantia nigra; VA and VL are the ventral anterior and ventrolateral nuclei of the thalamus.",
+       "zh": "GPe 和 GPi 是苍白球外侧部和内侧部；STN 是底丘脑核；SNc 和 SNr 是黑质致密部和网状部；VA 和 VL 是丘脑腹前核和腹外侧核。"
+      }
+     ],
+     "className": "nerve-levels"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.1 Basal ganglia: input, output and three pathways",
+      "zh": "2.1 基底节：传入、传出与三条通路"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Input enters through the striatum and output leaves through the GPi and SNr. The striatum receives excitatory (glutamate) fibers from the whole cerebral cortex and from the centromedian and parafascicular nuclei of the thalamus, and dopamine fibers from the SNc. The GPi and SNr are inhibitory (GABA) and fire continuously: at rest they hold the thalamus under tonic inhibition. The GPi projects to the VA, VL and intralaminar nuclei of the thalamus; the SNr projects to VA/VL and to the superior colliculus.",
+      "zh": "传入经纹状体进入，传出经 GPi 和 SNr 发出。纹状体接受来自整个大脑皮质以及丘脑中央中核、束旁核的兴奋性（谷氨酸）纤维，还接受 SNc 的多巴胺纤维。GPi 和 SNr 是抑制性的（GABA），而且持续放电：静息时它们对丘脑保持紧张性抑制。GPi 投射到丘脑的腹前核、腹外侧核和板内核；SNr 投射到腹前核、腹外侧核和上丘。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-08"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three routes link input to output. They differ in the number of inhibitory steps, and that number decides the sign of the result: two inhibitions in a row release the target (disinhibition).",
+      "zh": "从输入到输出有三条路线。它们的差别在于抑制性环节的数目，这个数目决定了最终效应的正负：连续两次抑制等于释放靶点（去抑制）。"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Direct pathway: releases movement",
+        "zh": "直接通路：放行动作"
+       },
+       "text": {
+        "en": "Cortex excites the striatum; striatal neurons inhibit the GPi and SNr; the thalamus is released from inhibition and excites the cortex. Net effect: more thalamocortical drive.",
+        "zh": "皮质兴奋纹状体；纹状体神经元抑制 GPi 和 SNr；丘脑被解除抑制，转而兴奋皮质。净效应：丘脑对皮质的驱动增强。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Indirect pathway: holds movement back",
+        "zh": "间接通路：压住动作"
+       },
+       "text": {
+        "en": "Cortex excites the striatum; striatal neurons inhibit the GPe; the GPe then stops inhibiting the STN; the STN excites the GPi and SNr; the thalamus is inhibited more. Net effect: less thalamocortical drive.",
+        "zh": "皮质兴奋纹状体；纹状体神经元抑制 GPe；GPe 不再抑制 STN；STN 兴奋 GPi 和 SNr；丘脑受到更强的抑制。净效应：丘脑对皮质的驱动减弱。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Hyperdirect pathway: the fast brake",
+        "zh": "超直接通路：快速刹车"
+       },
+       "text": {
+        "en": "Cortex excites the STN directly, bypassing the striatum; the STN excites the GPi and SNr. This reaches the output nuclei sooner than the other two routes. Net effect: fast, broad inhibition of the thalamus.",
+        "zh": "皮质绕过纹状体直接兴奋 STN；STN 兴奋 GPi 和 SNr。这条路线比另外两条更早到达输出核。净效应：快速而广泛地抑制丘脑。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-bg",
+      "kenhub-bg",
+      "lanciego-2012",
+      "tma-bg"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.2 Dopamine and the two kinds of striatal neuron",
+      "zh": "2.2 多巴胺与两类纹状体神经元"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Dopamine from the SNc pushes both pathways toward movement. About 90% of striatal neurons are medium spiny projection neurons, and they come in two kinds. Neurons with D1 receptors project to the GPi and SNr (direct pathway) and contain substance P and dynorphin; dopamine excites them. Neurons with D2 receptors project to the GPe (indirect pathway) and contain enkephalin; dopamine inhibits them. So dopamine strengthens the pathway that releases movement and weakens the one that holds it back.",
+      "zh": "SNc 的多巴胺把两条通路都推向“动”。纹状体约 90% 的神经元是中等多棘投射神经元，分两类。带 D1 受体的神经元投射到 GPi 和 SNr（直接通路），含 P 物质和强啡肽，多巴胺使它们兴奋。带 D2 受体的神经元投射到 GPe（间接通路），含脑啡肽，多巴胺使它们受抑制。所以多巴胺加强放行动作的通路，削弱压住动作的通路。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "This clean split is a teaching model. The 2012 review used here notes that the D1/D2 segregation is still disputed and that the GPe is more than a simple relay.",
+      "zh": "这种截然的划分是教学模型。本章引用的 2012 年综述指出，D1 与 D2 的分离仍有争议，GPe 也不只是一个简单的中继站。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-bg",
+      "lanciego-2012"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.3 Output bundles and parallel loops",
+      "zh": "2.3 输出纤维束与并行回路"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "GPi fibers reach the thalamus by two routes around the internal capsule. Fibers from the lateral part of the GPi form the ansa lenticularis, which loops around the capsule; fibers from the medial part pass through the capsule as the lenticular fasciculus. The two join and arch over the subthalamic nucleus as the thalamic fasciculus to enter the thalamus.",
+      "zh": "GPi 的纤维经两条路线越过内囊到达丘脑。来自 GPi 外侧份的纤维组成豆状袢（ansa lenticularis），绕过内囊；来自内侧份的纤维穿过内囊，称豆状束（lenticular fasciculus）。两者汇合后成为丘脑束，弓形越过底丘脑核进入丘脑。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The circuit is repeated as parallel loops that stay largely separate: a motor loop through the putamen, an associative loop through the caudate nucleus with prefrontal cortex, and a limbic loop through the ventral striatum. An eye-movement circuit runs from the frontal eye field through the caudate to the SNr, which normally holds the superior colliculus under tonic inhibition and releases it for a saccade.",
+      "zh": "这个回路以多条并行回路的形式重复出现，彼此大体分开：经壳核的运动回路、经尾状核并与前额叶皮质相连的联络回路、经腹侧纹状体的边缘回路。眼动回路从额叶眼区经尾状核到 SNr；SNr 平时对上丘保持紧张性抑制，扫视时才放开。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "lanciego-2012",
+      "kenhub-bg",
+      "tma-bg",
+      "uth-bg"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.4 Cerebellum: what each peduncle carries",
+      "zh": "2.4 小脑：每对小脑脚里有什么"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In short: the superior peduncle is mainly the way out, the middle peduncle is only a way in, and the inferior peduncle carries both.",
+      "zh": "一句话：上脚主要是出路，中脚只是进路，下脚进出都有。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Peduncle",
+       "zh": "小脑脚"
+      },
+      {
+       "en": "Joins the cerebellum to",
+       "zh": "连接到"
+      },
+      {
+       "en": "Afferent fibers (in)",
+       "zh": "传入纤维"
+      },
+      {
+       "en": "Efferent fibers (out)",
+       "zh": "传出纤维"
+      },
+      {
+       "en": "Artery",
+       "zh": "动脉"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Superior cerebellar peduncle (brachium conjunctivum)",
+        "zh": "小脑上脚（结合臂）"
+       },
+       {
+        "en": "Midbrain",
+        "zh": "中脑"
+       },
+       {
+        "en": "Anterior spinocerebellar tract",
+        "zh": "脊髓小脑前束"
+       },
+       {
+        "en": "Cerebellothalamic and cerebellorubral fibers from the dentate and interposed nuclei; they cross in the midbrain at the level of the inferior colliculi",
+        "zh": "齿状核和中间核发出的小脑丘脑纤维、小脑红核纤维；在中脑下丘平面交叉"
+       },
+       {
+        "en": "Superior cerebellar artery",
+        "zh": "小脑上动脉"
+       }
+      ],
+      [
+       {
+        "en": "Middle cerebellar peduncle (brachium pontis)",
+        "zh": "小脑中脚（脑桥臂）"
+       },
+       {
+        "en": "Pons",
+        "zh": "脑桥"
+       },
+       {
+        "en": "Pontocerebellar fibers from the contralateral pontine nuclei (corticopontocerebellar pathway)",
+        "zh": "起自对侧脑桥核的脑桥小脑纤维（皮质脑桥小脑通路）"
+       },
+       {
+        "en": "None",
+        "zh": "无"
+       },
+       {
+        "en": "Anterior inferior cerebellar artery and superior cerebellar artery",
+        "zh": "小脑前下动脉和小脑上动脉"
+       }
+      ],
+      [
+       {
+        "en": "Inferior cerebellar peduncle (restiform and juxtarestiform bodies)",
+        "zh": "小脑下脚（绳状体和旁绳状体）"
+       },
+       {
+        "en": "Medulla",
+        "zh": "延髓"
+       },
+       {
+        "en": "Posterior spinocerebellar tract, cuneocerebellar tract, olivocerebellar (climbing) fibers, vestibulocerebellar and reticulocerebellar fibers, trigeminocerebellar fibers",
+        "zh": "脊髓小脑后束、楔小脑束、橄榄小脑纤维（攀缘纤维）、前庭小脑纤维、网状小脑纤维、三叉小脑纤维"
+       },
+       {
+        "en": "Cerebellovestibular fibers",
+        "zh": "小脑前庭纤维"
+       },
+       {
+        "en": "Mainly the posterior inferior cerebellar artery",
+        "zh": "主要是小脑后下动脉"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-cb",
+      "radio-scp",
+      "radio-mcp",
+      "radio-icp",
+      "kenhub-cb-paths",
+      "physio-cb"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.5 Spinocerebellar tracts: unconscious proprioception",
+      "zh": "2.5 脊髓小脑束：非意识性本体感觉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The spinocerebellar tracts tell the cerebellum, without reaching consciousness, what the muscles and joints are doing; the result always arrives on the same side as the limb. The posterior (dorsal) tract serves the lower limb and trunk. Its cells are in the dorsal nucleus of Clarke (thoracic nucleus); their axons do not cross, ascend in the lateral funiculus and enter through the inferior peduncle.",
+      "zh": "脊髓小脑束把肌肉和关节的状态告诉小脑，这些信息不进入意识；信息最终总是到达与肢体同侧的小脑。后束（背侧束）负责下肢和躯干：其胞体在 Clarke 背核（胸核），轴突不交叉，在外侧索上行，经小脑下脚进入小脑。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Clarke's nucleus exists only in part of the cord: one page gives C8 to L3, another the twelve thoracic and first two lumbar segments. Fibers that enter below it first climb in the gracile fasciculus to reach it. For the upper limb and neck there is no Clarke's nucleus at cervical levels: the fibers climb in the cuneate fasciculus, synapse in the lower medulla and continue as the cuneocerebellar tract through the inferior peduncle.",
+      "zh": "Clarke 核只存在于脊髓的一段：一处资料写 C8 至 L3，另一处写全部 12 个胸节和上 2 个腰节。从它下方进入的纤维先在薄束内上行到达此核。上肢和颈部没有对应的 Clarke 核：纤维在楔束内上行，在延髓下部换元，成为楔小脑束，经小脑下脚进入。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The anterior (ventral) tract arises from spinal border cells in the lumbar and sacral cord. Its axons cross at once, ascend, enter through the superior peduncle and cross again inside the cerebellum, so they too end on the side they started from.",
+      "zh": "前束（腹侧束）起自腰骶髓的脊髓边缘细胞。轴突立即交叉后上行，经小脑上脚进入小脑，在小脑内再交叉一次，所以最终仍止于起始的一侧。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Tract",
+       "zh": "纤维束"
+      },
+      {
+       "en": "Body part",
+       "zh": "身体部位"
+      },
+      {
+       "en": "Cells of origin",
+       "zh": "起始细胞"
+      },
+      {
+       "en": "Crossing",
+       "zh": "交叉"
+      },
+      {
+       "en": "Peduncle",
+       "zh": "小脑脚"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Posterior spinocerebellar tract",
+        "zh": "脊髓小脑后束"
+       },
+       {
+        "en": "Lower limb and trunk",
+        "zh": "下肢和躯干"
+       },
+       {
+        "en": "Clarke's nucleus (about C8–L2 or L3 cord segments)",
+        "zh": "Clarke 核（约 C8–L2 或 L3 脊髓节段）"
+       },
+       {
+        "en": "None",
+        "zh": "不交叉"
+       },
+       {
+        "en": "Inferior",
+        "zh": "下脚"
+       }
+      ],
+      [
+       {
+        "en": "Cuneocerebellar tract",
+        "zh": "楔小脑束"
+       },
+       {
+        "en": "Upper limb and neck",
+        "zh": "上肢和颈部"
+       },
+       {
+        "en": "Relay in the lower medulla",
+        "zh": "延髓下部的中继核"
+       },
+       {
+        "en": "None",
+        "zh": "不交叉"
+       },
+       {
+        "en": "Inferior",
+        "zh": "下脚"
+       }
+      ],
+      [
+       {
+        "en": "Anterior spinocerebellar tract",
+        "zh": "脊髓小脑前束"
+       },
+       {
+        "en": "Lower limb",
+        "zh": "下肢"
+       },
+       {
+        "en": "Spinal border cells (lumbar and sacral cord; one page gives L5–T12)",
+        "zh": "脊髓边缘细胞（腰骶髓；一处资料写 L5–T12）"
+       },
+       {
+        "en": "Twice",
+        "zh": "交叉两次"
+       },
+       {
+        "en": "Superior",
+        "zh": "上脚"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-lab3-sct",
+      "radio-sct",
+      "kenhub-cb-paths",
+      "radio-icp",
+      "radio-scp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.6 The cortical loop and the double crossing",
+      "zh": "2.6 皮质回路与两次交叉"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-09"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Each cerebellar hemisphere works with the opposite cerebral hemisphere and therefore with its own side of the body. Follow the numbers in the figure.",
+      "zh": "每侧小脑半球与对侧大脑半球合作，因此管的是自己这一侧的身体。按图中的编号看。"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "1. Cortex to pons",
+        "zh": "1. 皮质到脑桥"
+       },
+       "text": {
+        "en": "Fibers from the cerebral cortex descend to the pontine nuclei of the same side.",
+        "zh": "大脑皮质的纤维下行到同侧的脑桥核。"
+       }
+      },
+      {
+       "heading": {
+        "en": "2. First crossing: pons to cerebellum",
+        "zh": "2. 第一次交叉：脑桥到小脑"
+       },
+       "text": {
+        "en": "Pontocerebellar fibers cross the midline and enter the opposite cerebellar hemisphere through the middle peduncle as mossy fibers.",
+        "zh": "脑桥小脑纤维越过中线，作为苔藓纤维经小脑中脚进入对侧小脑半球。"
+       }
+      },
+      {
+       "heading": {
+        "en": "3. Cortex of the hemisphere to the dentate nucleus",
+        "zh": "3. 半球皮质到齿状核"
+       },
+       "text": {
+        "en": "Purkinje cells of the lateral hemisphere project to the dentate nucleus of the same side.",
+        "zh": "外侧半球的浦肯野细胞投射到同侧齿状核。"
+       }
+      },
+      {
+       "heading": {
+        "en": "4. Second crossing: superior peduncle",
+        "zh": "4. 第二次交叉：小脑上脚"
+       },
+       "text": {
+        "en": "Dentate axons leave in the superior peduncle and cross in the midbrain to the opposite red nucleus and VL thalamus.",
+        "zh": "齿状核的轴突经小脑上脚离开，在中脑交叉到对侧红核和丘脑腹外侧核。"
+       }
+      },
+      {
+       "heading": {
+        "en": "5. Thalamus to motor cortex",
+        "zh": "5. 丘脑到运动皮质"
+       },
+       "text": {
+        "en": "The VL nucleus projects to the motor cortex, the same hemisphere that started the loop.",
+        "zh": "腹外侧核投射到运动皮质，也就是发起这条回路的那侧半球。"
+       }
+      },
+      {
+       "heading": {
+        "en": "6. Third crossing: corticospinal tract",
+        "zh": "6. 第三次交叉：皮质脊髓束"
+       },
+       "text": {
+        "en": "The corticospinal tract from that cortex crosses to the other side of the body, which is the side of the cerebellar hemisphere in step 2. The rubrospinal tract crosses in the same way just below the red nucleus.",
+        "zh": "这侧皮质发出的皮质脊髓束交叉到对侧身体，也就是第 2 步那侧小脑半球所在的一侧。红核脊髓束离开红核后同样立即交叉。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The page that describes step 6 gives it for the rubrospinal tract; the corticospinal crossing is the same reasoning applied to the cortical route and is standard teaching. One page names the ventral anterior nucleus as the thalamic target of cerebellar output; the others name the ventrolateral nucleus.",
+      "zh": "讲第 6 步的那处资料说的是红核脊髓束；皮质脊髓束的交叉是把同样的推理用在皮质这条路线上，属于常规教学内容。有一处资料把小脑输出的丘脑靶点写成腹前核，其余资料写腹外侧核。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Deep nucleus",
+       "zh": "深部核"
+      },
+      {
+       "en": "Receives from",
+       "zh": "接受"
+      },
+      {
+       "en": "Projects to",
+       "zh": "投射到"
+      },
+      {
+       "en": "Acts through",
+       "zh": "经由"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Fastigial nucleus",
+        "zh": "顶核"
+       },
+       {
+        "en": "Vermis",
+        "zh": "蚓部"
+       },
+       {
+        "en": "Vestibular nuclei and reticular formation",
+        "zh": "前庭核和网状结构"
+       },
+       {
+        "en": "Vestibulospinal and reticulospinal tracts",
+        "zh": "前庭脊髓束和网状脊髓束"
+       }
+      ],
+      [
+       {
+        "en": "Interposed nuclei (emboliform and globose)",
+        "zh": "中间核（栓状核和球状核）"
+       },
+       {
+        "en": "Intermediate zone",
+        "zh": "中间区"
+       },
+       {
+        "en": "Contralateral red nucleus",
+        "zh": "对侧红核"
+       },
+       {
+        "en": "Rubrospinal tract",
+        "zh": "红核脊髓束"
+       }
+      ],
+      [
+       {
+        "en": "Dentate nucleus",
+        "zh": "齿状核"
+       },
+       {
+        "en": "Lateral hemisphere",
+        "zh": "外侧半球"
+       },
+       {
+        "en": "Contralateral red nucleus and VL thalamus",
+        "zh": "对侧红核和丘脑腹外侧核"
+       },
+       {
+        "en": "Motor cortex and the corticospinal tract",
+        "zh": "运动皮质和皮质脊髓束"
+       }
+      ],
+      [
+       {
+        "en": "Vestibular nuclei (in the brainstem)",
+        "zh": "前庭核（在脑干）"
+       },
+       {
+        "en": "Flocculonodular lobe",
+        "zh": "绒球小结叶"
+       },
+       {
+        "en": "Motor nuclei of the brainstem and spinal cord",
+        "zh": "脑干和脊髓的运动核"
+       },
+       {
+        "en": "Vestibulospinal tracts and eye-movement nuclei",
+        "zh": "前庭脊髓束和眼动核"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-cb",
+      "radio-mcp",
+      "radio-scp",
+      "kenhub-cb-paths",
+      "uw-rehab551"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.7 Blood supply",
+      "zh": "2.7 血供"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-10"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The basal ganglia are fed by small perforating arteries from the base of the brain. The lateral lenticulostriate arteries, penetrating branches of the middle cerebral artery, supply most of the striatum and lentiform nucleus, with the lateral putamen as their core territory. The medial lenticulostriate arteries arise from the A1 segment of the anterior cerebral artery and supply the globus pallidus, the medial putamen and the anterior limb of the internal capsule.",
+      "zh": "基底节由脑底发出的小穿支动脉供血。外侧豆纹动脉是大脑中动脉的穿支，供应纹状体和豆状核的大部分，核心区域是壳核外侧份。内侧豆纹动脉起自大脑前动脉 A1 段，供应苍白球、壳核内侧份和内囊前肢。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The recurrent artery of Heubner is the largest of the medial group. In about 90% of people it arises at or just beyond the junction of A1 and A2, then doubles back along A1. It supplies the head of the caudate nucleus, the medial part of the globus pallidus and the anterior limb of the internal capsule. The anterior choroidal artery supplies part of the posterior limb. The subthalamic nucleus and substantia nigra, further back, are supplied by branches of the posterior cerebral and posterior communicating arteries.",
+      "zh": "Heubner 返动脉是内侧组中最大的一支。约 90% 的人起自 A1 与 A2 交界处或紧邻其远侧，然后沿 A1 折返。它供应尾状核头、苍白球内侧份和内囊前肢。脉络丛前动脉供应内囊后肢的一部分。位置靠后的底丘脑核和黑质由大脑后动脉和后交通动脉的分支供血。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three paired arteries from the vertebrobasilar system supply the cerebellum. Their names describe their territories.",
+      "zh": "小脑由椎基底动脉系统的三对动脉供血，名称就说明了供血区。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Artery",
+       "zh": "动脉"
+      },
+      {
+       "en": "Arises from",
+       "zh": "起自"
+      },
+      {
+       "en": "Territory",
+       "zh": "供血区"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Superior cerebellar artery (SCA)",
+        "zh": "小脑上动脉（SCA）"
+       },
+       {
+        "en": "Distal basilar artery",
+        "zh": "基底动脉远端"
+       },
+       {
+        "en": "Superior surface of the hemisphere down to the horizontal fissure, superior vermis, dentate nucleus, most of the cerebellar white matter, superior and middle peduncles",
+        "zh": "半球上面直到水平裂、蚓部上份、齿状核、小脑白质的大部分、小脑上脚和中脚"
+       }
+      ],
+      [
+       {
+        "en": "Anterior inferior cerebellar artery (AICA)",
+        "zh": "小脑前下动脉（AICA）"
+       },
+       {
+        "en": "Proximal basilar artery",
+        "zh": "基底动脉近端"
+       },
+       {
+        "en": "Variable; usually the middle peduncle, inferolateral pons, flocculus and the anteroinferior surface",
+        "zh": "变异大；通常为小脑中脚、脑桥下外侧部、绒球和小脑前下面"
+       }
+      ],
+      [
+       {
+        "en": "Posterior inferior cerebellar artery (PICA)",
+        "zh": "小脑后下动脉（PICA）"
+       },
+       {
+        "en": "Distal vertebral artery",
+        "zh": "椎动脉远端"
+       },
+       {
+        "en": "Variable; usually the posteroinferior hemisphere up to the horizontal fissure, inferior vermis and inferior peduncle; its territory can include the lateral medulla",
+        "zh": "变异大；通常为半球后下部直到水平裂、蚓部下份和小脑下脚；供血区可包括延髓外侧部"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The PICA varies most: in about 18% of people it arises below the foramen magnum, in about 10% from the basilar artery, and in about 2% it is absent on both sides. Veins drain in three groups: a superior group to the great cerebral vein, an anterior group to the petrosal sinuses and a posterior group to the transverse sinus.",
+      "zh": "PICA 的变异最多：约 18% 起自枕骨大孔以下，约 10% 起自基底动脉，约 2% 双侧缺如。静脉分三组回流：上组注入大脑大静脉，前组注入岩窦，后组注入横窦。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "tma-bg",
+      "radio-territories",
+      "radio-heubner",
+      "radio-cb",
+      "tma-cb",
+      "radio-pica"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-08",
+    "fig-09",
+    "fig-10"
+   ]
+  },
+  {
+   "id": "movement",
+   "title": {
+    "en": "Movement and coordination",
+    "zh": "动作与配合"
+   },
+   "overview": {
+    "en": "How the two circuits shape a movement: the basal ganglia as a gate that releases one motor program and holds back the others, the cerebellum as the corrector of timing, force and error, and a side-by-side comparison of the two.",
+    "zh": "两个回路怎样塑造一个动作：基底节像闸门，放行一个运动程序、压住其余的；小脑纠正时序、力量和误差；最后把两者并排比较。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.1 Basal ganglia: a brake that is released",
+      "zh": "3.1 基底节：一个被松开的刹车"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The basal ganglia act as a gate on the motor programs of the cortex. At rest the GPi and SNr fire continuously and keep the thalamus inhibited, like a brake that is always on. To move, the direct pathway silences the part of the GPi that covers the wanted program, so that one thalamic channel is released. At the same time the indirect pathway raises GPi output around it and holds competing programs back.",
+      "zh": "基底节是皮质运动程序的闸门。静息时 GPi 和 SNr 持续放电，使丘脑处于抑制状态，就像一直踩着的刹车。要动的时候，直接通路让 GPi 中对应目标程序的那一部分安静下来，于是丘脑的这一条通道被放开；同时间接通路提高周围 GPi 的输出，把相互竞争的程序压住。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The hyperdirect pathway is the quickest of the three, because the cortex reaches the subthalamic nucleus without passing through the striatum. One description gives it the role of stopping or ending movement. The basal ganglia are thought to enable well-practiced motor acts and to gate the start of voluntary movement; they do the same for thought and motivation through the associative and limbic loops.",
+      "zh": "超直接通路是三条中最快的，因为皮质不经纹状体就到达底丘脑核。有资料把它的作用描述为停止或终止动作。一般认为基底节使熟练的动作得以执行，并控制随意运动的启动；通过联络回路和边缘回路，它对思维和动机也起同样的作用。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-bg",
+      "tma-bg",
+      "kenhub-bg",
+      "physio-bg"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.2 When the balance tips",
+      "zh": "3.2 平衡偏向一侧时"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-11"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Too little movement and too much movement are the two directions in which the circuit fails. In Parkinson's disease the dopamine neurons of the SNc are lost. Without dopamine the direct pathway is weaker and the indirect pathway stronger; the subthalamic nucleus becomes overactive, drives the GPi and SNr harder, and the thalamus is over-inhibited. The result is slowness or absence of movement.",
+      "zh": "动得太少和动得太多，是这个回路出问题的两个方向。帕金森病时 SNc 的多巴胺神经元丢失。没有多巴胺，直接通路减弱、间接通路增强；底丘脑核过度活跃，更强地驱动 GPi 和 SNr，丘脑被过度抑制。结果是动作缓慢或不能启动。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In Huntington's disease the striatal neurons of the indirect pathway are lost first. The brake on unwanted programs fails, the balance tips toward the direct pathway, and involuntary dance-like movements (chorea) appear. A lesion near the subthalamic nucleus has a similar effect: GPi firing falls, the thalamus is under-inhibited, and violent flinging movements of the opposite limbs (hemiballismus) follow.",
+      "zh": "亨廷顿病时最先丢失的是间接通路的纹状体神经元。对多余程序的刹车失灵，平衡偏向直接通路，出现不自主的舞蹈样动作（舞蹈症）。底丘脑核附近的病变有类似的效果：GPi 放电减少，丘脑抑制不足，对侧肢体出现剧烈的投掷样动作（偏身投掷症）。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The model has known limits. It does not explain parkinsonian rigidity or tremor. It predicts that a lesion of the GPi should cause involuntary movements, yet surgical lesions of the GPi abolish them; and lesions of the subthalamic nucleus or GPi improve patients with Parkinson's disease instead of harming their movement. Use the model to remember the direction of each disorder, not as a full account.",
+      "zh": "这个模型有已知的局限。它解释不了帕金森病的肌强直和震颤。按模型推测，损毁 GPi 应该引起不自主运动，而实际上手术损毁 GPi 反而消除不自主运动；损毁底丘脑核或 GPi 也使帕金森病患者好转，而不是让运动变差。可以用这个模型记住每种疾病的方向，但它不是完整的解释。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-bg",
+      "lanciego-2012",
+      "kenhub-bg",
+      "physio-bg"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.3 Cerebellum: correcting timing, force and error",
+      "zh": "3.3 小脑：纠正时序、力量和误差"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cerebellum compares the movement that was ordered with the movement that is happening and corrects the difference. It receives a copy of the plan from the cortex through the pons and reports of the actual movement from the spinal cord and vestibular system, and it sends corrections to the descending pathways. Damage produces errors in the rate, range, direction and force of movement, not paralysis.",
+      "zh": "小脑把“下达的动作”和“实际发生的动作”作比较，并纠正两者的差别。它经脑桥从皮质得到计划的副本，从脊髓和前庭系统得到实际动作的报告，再把修正信号发给下行通路。小脑损害造成的是动作速率、幅度、方向和力量上的误差，而不是瘫痪。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four jobs are usually listed: keeping balance and posture, coordinating the timing and force of different muscle groups, motor learning, and some cognitive functions such as language. One proposal is that it works as a feedback controller for slow movements and as a feedforward controller for fast ones, which are over before feedback can arrive.",
+      "zh": "通常列出四项功能：维持平衡和姿势；协调不同肌群的时序和力量；运动学习；以及语言等部分认知功能。有一种观点认为，小脑对慢动作起反馈控制作用，对快动作起前馈控制作用，因为快动作在反馈到达之前就已经结束。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Division",
+       "zh": "分部"
+      },
+      {
+       "en": "What it controls",
+       "zh": "管什么"
+      },
+      {
+       "en": "Descending route",
+       "zh": "下行途径"
+      },
+      {
+       "en": "Typical loss",
+       "zh": "损害后的典型表现"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Vestibulocerebellum (flocculonodular lobe)",
+        "zh": "前庭小脑（绒球小结叶）"
+       },
+       {
+        "en": "Balance; eye reflexes that keep gaze on a target",
+        "zh": "平衡；使目光停在目标上的眼反射"
+       },
+       {
+        "en": "Vestibular nuclei and vestibulospinal tracts",
+        "zh": "前庭核和前庭脊髓束"
+       },
+       {
+        "en": "Loss of balance, wide-based gait, nystagmus, vertigo",
+        "zh": "平衡丧失、步基增宽、眼球震颤、眩晕"
+       }
+      ],
+      [
+       {
+        "en": "Spinocerebellum: vermis",
+        "zh": "脊髓小脑：蚓部"
+       },
+       {
+        "en": "Trunk and proximal muscles during stance and gait",
+        "zh": "站立和行走时的躯干与近端肌"
+       },
+       {
+        "en": "Fastigial nucleus to vestibulospinal and reticulospinal tracts",
+        "zh": "顶核到前庭脊髓束和网状脊髓束"
+       },
+       {
+        "en": "Truncal ataxia, unsteady gait, titubation",
+        "zh": "躯干共济失调、步态不稳、躯干或头部摆动"
+       }
+      ],
+      [
+       {
+        "en": "Spinocerebellum: intermediate zone",
+        "zh": "脊髓小脑：中间区"
+       },
+       {
+        "en": "Ongoing limb movement, corrected against proprioception",
+        "zh": "正在进行的肢体动作，按本体感觉修正"
+       },
+       {
+        "en": "Interposed nuclei to the red nucleus and rubrospinal tract",
+        "zh": "中间核到红核和红核脊髓束"
+       },
+       {
+        "en": "Limb (appendicular) ataxia",
+        "zh": "肢体共济失调"
+       }
+      ],
+      [
+       {
+        "en": "Cerebrocerebellum (lateral hemisphere)",
+        "zh": "大脑小脑（外侧半球）"
+       },
+       {
+        "en": "Planning and timing of skilled, visually guided movement; motor learning",
+        "zh": "熟练动作和视觉引导动作的计划与时序；运动学习"
+       },
+       {
+        "en": "Dentate nucleus to VL thalamus and motor cortex",
+        "zh": "齿状核到丘脑腹外侧核和运动皮质"
+       },
+       {
+        "en": "Dysmetria, decomposed movement, intention tremor, dysarthria, loss of fine skill",
+        "zh": "辨距不良、动作分解、意向性震颤、构音障碍、精细技能下降"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-cb",
+      "tma-cb",
+      "uw-rehab551",
+      "litfl-neuro101",
+      "physio-cb"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.4 Motor learning: the climbing fiber as teacher",
+      "zh": "3.4 运动学习：攀缘纤维当“老师”"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cerebellum learns from error. A Purkinje cell fires about 70 times a second, driven mostly by parallel fibers. Its single climbing fiber fires only about once a second, but each time it makes about 300 synapses on that cell and produces a calcium spike. The current view is that the climbing fiber signals an error and that the calcium entry changes the strength of the parallel-fiber synapses active at that moment, so the same error is smaller next time.",
+      "zh": "小脑从误差中学习。浦肯野细胞每秒放电约 70 次，主要由平行纤维驱动。它那一条攀缘纤维每秒只放电约 1 次，但每次在这个细胞上形成约 300 个突触并引起一次钙锋电位。目前的看法是：攀缘纤维传递误差信号，钙内流改变当时正在活动的平行纤维突触的强度，于是下次同样的误差会变小。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two experiments show this in people and animals with cerebellar damage: the gain of the vestibulo-ocular reflex no longer adapts to new lenses, and aim does not adjust to prism glasses that shift the visual field.",
+      "zh": "有两个实验在小脑受损的人和动物身上显示了这一点：前庭眼反射的增益不再随新镜片而调整；戴上使视野偏移的棱镜后，瞄准动作不再适应。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-cb"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.5 The two circuits side by side",
+      "zh": "3.5 两个回路并排比较"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Feature",
+       "zh": "比较项"
+      },
+      {
+       "en": "Basal ganglia",
+       "zh": "基底节"
+      },
+      {
+       "en": "Cerebellum",
+       "zh": "小脑"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Main input",
+        "zh": "主要传入"
+       },
+       {
+        "en": "Cerebral cortex to the striatum",
+        "zh": "大脑皮质到纹状体"
+       },
+       {
+        "en": "Cerebral cortex through the pons; spinal cord; vestibular system",
+        "zh": "大脑皮质经脑桥；脊髓；前庭系统"
+       }
+      ],
+      [
+       {
+        "en": "Output cells",
+        "zh": "输出细胞"
+       },
+       {
+        "en": "GPi and SNr, inhibitory",
+        "zh": "GPi 和 SNr，抑制性"
+       },
+       {
+        "en": "Deep nuclei, excitatory, shaped by inhibitory Purkinje cells",
+        "zh": "深部核，兴奋性，受抑制性浦肯野细胞调节"
+       }
+      ],
+      [
+       {
+        "en": "Route back to cortex",
+        "zh": "返回皮质的途径"
+       },
+       {
+        "en": "VA and VL nuclei of the thalamus",
+        "zh": "丘脑腹前核和腹外侧核"
+       },
+       {
+        "en": "VL nucleus of the thalamus",
+        "zh": "丘脑腹外侧核"
+       }
+      ],
+      [
+       {
+        "en": "Direct path to the spinal cord",
+        "zh": "是否直接到脊髓"
+       },
+       {
+        "en": "None",
+        "zh": "没有"
+       },
+       {
+        "en": "None; it acts through vestibulo-, reticulo-, rubro- and corticospinal tracts",
+        "zh": "没有；经前庭脊髓束、网状脊髓束、红核脊髓束和皮质脊髓束起作用"
+       }
+      ],
+      [
+       {
+        "en": "Side of the signs after a one-sided lesion",
+        "zh": "单侧病变后体征在哪一侧"
+       },
+       {
+        "en": "Opposite side of the body",
+        "zh": "对侧身体"
+       },
+       {
+        "en": "Same side of the body",
+        "zh": "同侧身体"
+       }
+      ],
+      [
+       {
+        "en": "Job in one line",
+        "zh": "一句话功能"
+       },
+       {
+        "en": "Selects and releases a movement; suppresses the rest",
+        "zh": "选择并放行一个动作，压住其余的"
+       },
+       {
+        "en": "Corrects timing, force and error; learns from mistakes",
+        "zh": "纠正时序、力量和误差；从错误中学习"
+       }
+      ],
+      [
+       {
+        "en": "Tremor",
+        "zh": "震颤"
+       },
+       {
+        "en": "At rest",
+        "zh": "静止时出现"
+       },
+       {
+        "en": "During movement, growing near the target (intention tremor)",
+        "zh": "动作中出现，接近目标时加重（意向性震颤）"
+       }
+      ],
+      [
+       {
+        "en": "Muscle tone",
+        "zh": "肌张力"
+       },
+       {
+        "en": "Raised: rigidity",
+        "zh": "增高：肌强直"
+       },
+       {
+        "en": "Lowered: hypotonia",
+        "zh": "降低：肌张力低下"
+       }
+      ],
+      [
+       {
+        "en": "Speed and size of movement",
+        "zh": "动作的速度和幅度"
+       },
+       {
+        "en": "Too little (bradykinesia) or too much (chorea, ballism)",
+        "zh": "太少（运动迟缓）或太多（舞蹈症、投掷症）"
+       },
+       {
+        "en": "Normal amount, wrong aim and timing (ataxia)",
+        "zh": "量正常，但方向和时序不准（共济失调）"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "\"Opposite side\" for the basal ganglia rests on two statements in the pages opened: hemiballismus follows a contralateral lesion, and blocking the recurrent artery of Heubner can cause hemichorea on the opposite side.",
+      "zh": "基底节“对侧”这一条依据打开的资料中的两句话：偏身投掷症由对侧病变引起；Heubner 返动脉闭塞可引起对侧偏身舞蹈症。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-bg",
+      "uth-cb",
+      "physio-bg",
+      "radio-heubner",
+      "physio-cb",
+      "litfl-neuro101",
+      "physio-ataxia"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-11"
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": {
+    "en": "Clinical and regional anatomy",
+    "zh": "临床与局部解剖"
+   },
+   "overview": {
+    "en": "Bedside tests, cerebellar signs by region, the main basal ganglia disorders, what a physical therapist measures, and five acupoints at the back of the head drawn over the posterior cranial fossa.",
+    "zh": "床旁检查、按部位区分的小脑体征、主要的基底节疾病、物理治疗师测量什么，以及画在颅后窝上的五个枕项部穴位。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.1 Bedside tests",
+      "zh": "4.1 床旁检查"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Cerebellar tests look for errors of aim and timing during movement; basal ganglia tests look at tone, tremor at rest, speed and balance reactions. The first five rows are coordination tests, the next four belong to the parkinsonian examination, and the last two are timed functional tests.",
+      "zh": "小脑检查找的是动作中方向和时序的误差；基底节检查看的是肌张力、静止时的震颤、速度和平衡反应。前五行是协调检查，接下来四行属于帕金森综合征的检查，最后两行是计时的功能测试。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Test",
+       "zh": "检查"
+      },
+      {
+       "en": "How it is done",
+       "zh": "做法"
+      },
+      {
+       "en": "What a positive result shows",
+       "zh": "阳性说明什么"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Finger-to-nose (nose-finger) test",
+        "zh": "指鼻试验"
+       },
+       {
+        "en": "The person touches their own nose and then the examiner's finger, back and forth. Named on the pages opened without a step-by-step description; the wording here is the usual teaching form.",
+        "zh": "受检者用手指交替触自己的鼻尖和检查者的手指。打开的网页只提到名称，没有逐步描述；这里是通常的教学写法。"
+       },
+       {
+        "en": "Intention tremor: the oscillation grows at the end of the movement. Dysmetria: the finger overshoots (hypermetria) or undershoots (hypometria) the target",
+        "zh": "意向性震颤：动作末段摆动幅度加大。辨距不良：手指越过目标（辨距过度）或够不到目标（辨距不足）"
+       }
+      ],
+      [
+       {
+        "en": "Finger chase",
+        "zh": "手指追踪试验"
+       },
+       {
+        "en": "The person follows the examiner's moving finger with their own. Named on the pages opened without a step-by-step description; the wording here is the usual teaching form.",
+        "zh": "受检者用手指追随检查者移动的手指。打开的网页只提到名称，没有逐步描述；这里是通常的教学写法。"
+       },
+       {
+        "en": "Dysmetria of the arm",
+        "zh": "上肢辨距不良"
+       }
+      ],
+      [
+       {
+        "en": "Heel-to-shin (heel-shin slide)",
+        "zh": "跟膝胫试验"
+       },
+       {
+        "en": "The heel is placed on the opposite knee and slid down the shin. Named on the pages opened without a step-by-step description; the wording here is the usual teaching form.",
+        "zh": "把足跟放到对侧膝上，再沿胫骨向下滑。打开的网页只提到名称，没有逐步描述；这里是通常的教学写法。"
+       },
+       {
+        "en": "Intention tremor and ataxia of the leg",
+        "zh": "下肢的意向性震颤和共济失调"
+       }
+      ],
+      [
+       {
+        "en": "Rapid alternating movements",
+        "zh": "快速轮替动作"
+       },
+       {
+        "en": "Rapidly alternating hand movements, or tapping the index finger on the thumb crease",
+        "zh": "双手做快速轮替动作，或用示指快速叩击拇指横纹"
+       },
+       {
+        "en": "Dysdiadochokinesia: the movements are slow and irregular",
+        "zh": "轮替运动障碍：动作慢而不规则"
+       }
+      ],
+      [
+       {
+        "en": "Romberg test with gait observation",
+        "zh": "Romberg 试验与步态观察"
+       },
+       {
+        "en": "Standing and walking are compared with and without visual cues",
+        "zh": "比较有、无视觉线索时的站立和行走"
+       },
+       {
+        "en": "Cerebellar gait ataxia is wide-based and stays the same without vision; a clear worsening when vision is removed (positive Romberg sign) points to a sensory or vestibular cause",
+        "zh": "小脑性共济失调步态的步基宽，去掉视觉后不变；去掉视觉后明显加重（Romberg 征阳性）提示感觉性或前庭性原因"
+       }
+      ],
+      [
+       {
+        "en": "Observation at rest",
+        "zh": "静止时观察"
+       },
+       {
+        "en": "The hands are watched while they rest",
+        "zh": "观察放松状态下的双手"
+       },
+       {
+        "en": "Rest tremor of about 4–8 Hz, often \"pill-rolling\", in parkinsonism",
+        "zh": "帕金森综合征的静止性震颤，约 4–8 Hz，常呈“搓丸样”"
+       }
+      ],
+      [
+       {
+        "en": "Passive movement of a limb",
+        "zh": "被动活动肢体"
+       },
+       {
+        "en": "The examiner moves a relaxed joint through its range",
+        "zh": "检查者被动活动放松的关节"
+       },
+       {
+        "en": "Rigidity: steady resistance (lead-pipe) or resistance that gives way in steps (cogwheel)",
+        "zh": "肌强直：均匀的阻力（铅管样），或一顿一顿的阻力（齿轮样）"
+       }
+      ],
+      [
+       {
+        "en": "Pull test",
+        "zh": "后拉试验"
+       },
+       {
+        "en": "The examiner gives a sharp pull backward on the standing person",
+        "zh": "检查者在受检者站立时突然向后拉"
+       },
+       {
+        "en": "Postural instability: a tendency to fall backward (retropulsion); it appears later in Parkinson's disease",
+        "zh": "姿势不稳：有向后倒的倾向（后冲）；在帕金森病较晚期出现"
+       }
+      ],
+      [
+       {
+        "en": "Gait observation",
+        "zh": "步态观察"
+       },
+       {
+        "en": "Walking, turning and passing a doorway are watched",
+        "zh": "观察行走、转身和通过门口"
+       },
+       {
+        "en": "Parkinsonian gait: small slow steps, flexed posture, reduced arm swing (more on one side), festination (ever faster, ever smaller steps) and freezing at a doorframe or a passerby",
+        "zh": "帕金森步态：小而慢的步子、屈曲姿势、摆臂减少（一侧更明显）、慌张步态（越走越快、步子越来越小），以及在门框或有人经过时冻结"
+       }
+      ],
+      [
+       {
+        "en": "Timed Up and Go (TUG)",
+        "zh": "计时起立行走测试（TUG）"
+       },
+       {
+        "en": "Rise from a chair, walk, turn, return and sit, timed; it can be recorded on video",
+        "zh": "从椅子上站起、行走、转身、返回坐下并计时；可以录像"
+       },
+       {
+        "en": "Slowness of transfers and gait; the turn can provoke freezing of gait",
+        "zh": "转移和行走缓慢；转身可诱发冻结步态"
+       }
+      ],
+      [
+       {
+        "en": "30-second chair stand test",
+        "zh": "30 秒坐站测试"
+       },
+       {
+        "en": "Count the sit-to-stand repetitions completed in 30 seconds",
+        "zh": "数 30 秒内完成的坐站次数"
+       },
+       {
+        "en": "Reduced leg strength and transfer ability",
+        "zh": "下肢力量和转移能力下降"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "physio-ataxia",
+      "physio-sara",
+      "litfl-neuro101",
+      "statpearls-pd",
+      "physio-pd-clinical",
+      "physio-pd-assess"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.2 Cerebellar signs by region",
+      "zh": "4.2 按部位看小脑体征"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-12"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The side and the region of a cerebellar lesion can be read from the signs. A lesion of one hemisphere gives signs in the limbs of the same side, because the pathways cross twice. A midline lesion affects the trunk and gait on both sides. The mnemonic DANISH collects the signs: dysdiadochokinesia and dysmetria, ataxia, nystagmus, intention tremor, slurred or scanning speech, hypotonia.",
+      "zh": "从体征可以判断小脑病变在哪一侧、哪个部位。一侧半球的病变引起同侧肢体的体征，因为通路交叉两次。中线病变影响躯干和步态，两侧都受累。口诀 DANISH 概括了这些体征：轮替运动障碍和辨距不良、共济失调、眼球震颤、意向性震颤、言语含糊或吟诗样言语、肌张力低下。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "stack",
+     "cards": [
+      {
+       "heading": {
+        "en": "Midline: vermis and flocculonodular lobe",
+        "zh": "中线：蚓部和绒球小结叶"
+       },
+       "items": [
+        {
+         "en": "Signs: wide-based unsteady gait, truncal instability with swaying of the body when sitting or standing, titubation, nystagmus and vertigo. The limbs may test nearly normal on the bed.",
+         "zh": "体征：步基宽而不稳的步态；坐或站时身体摇晃的躯干不稳；躯干或头部摆动；眼球震颤和眩晕。在床上检查四肢可以接近正常。"
+        },
+        {
+         "en": "Why: the vermis and fastigial nucleus control trunk and proximal muscles through the vestibulospinal and reticulospinal tracts; the flocculonodular lobe serves balance and eye reflexes.",
+         "zh": "原因：蚓部和顶核经前庭脊髓束和网状脊髓束控制躯干和近端肌；绒球小结叶负责平衡和眼反射。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Hemisphere: intermediate and lateral zones",
+        "zh": "半球：中间区和外侧区"
+       },
+       "items": [
+        {
+         "en": "Signs on the same side: limb ataxia, dysmetria, intention tremor, dysdiadochokinesia and decomposition of movement (a reach broken into separate joint movements); dysarthria; decreased tone with pendular stretch reflexes.",
+         "zh": "同侧体征：肢体共济失调、辨距不良、意向性震颤、轮替运动障碍和动作分解（一次够取被拆成各关节的分步动作）；构音障碍；肌张力降低，牵张反射呈钟摆样。"
+        },
+        {
+         "en": "Why: the interposed and dentate nuclei project through the superior peduncle to the opposite red nucleus and thalamus, and the tracts they drive cross back.",
+         "zh": "原因：中间核和齿状核经小脑上脚投射到对侧红核和丘脑，它们驱动的下行束又交叉回来。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Anterior superior vermis: alcoholic cerebellar degeneration",
+        "zh": "蚓部前上部：酒精性小脑变性"
+       },
+       "items": [
+        {
+         "en": "Signs: gait ataxia is the main feature, with truncal instability, coarse tremor, nystagmus and ataxia of the legs; the arms are affected only in severe cases.",
+         "zh": "体征：以步态共济失调为主，伴躯干不稳、粗大震颤、眼球震颤和下肢共济失调；只有严重时才累及上肢。"
+        },
+        {
+         "en": "Pathology: loss of Purkinje cells, first in the lingula, central lobule, culmen and declive; the white matter beneath is preserved.",
+         "zh": "病理：浦肯野细胞丢失，最先见于小舌、中央小叶、山顶和山坡；其下的白质保留。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Cerebellar infarct",
+        "zh": "小脑梗死"
+       },
+       "items": [
+        {
+         "en": "How it presents: nausea, vomiting, dizziness, unsteadiness and headache, with incoordination, ataxia and horizontal nystagmus on examination. Cerebellar infarcts are about 2% of cerebral infarcts. In PICA infarcts vertigo, nausea and truncal ataxia are the most common features, and signs of lateral medullary infarction coexist in about 30%.",
+         "zh": "表现：恶心、呕吐、头晕、站立不稳和头痛；查体有动作不协调、共济失调和水平性眼球震颤。小脑梗死约占脑梗死的 2%。PICA 梗死最常见的是眩晕、恶心和躯干共济失调，约 30% 同时有延髓外侧梗死的体征。"
+        },
+        {
+         "en": "Why it is dangerous: swelling peaks at about 3 days in a closed fossa. It can compress the fourth ventricle (hydrocephalus) and the brainstem, and push the tonsils through the foramen magnum. Mortality is higher than for infarcts in other territories.",
+         "zh": "危险所在：水肿约在第 3 天达到高峰，而颅后窝空间封闭。水肿可压迫第四脑室（脑积水）和脑干，并把小脑扁桃体挤过枕骨大孔。死亡率高于其他供血区的梗死。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "physio-cb",
+      "physio-ataxia",
+      "uth-cb",
+      "litfl-neuro101",
+      "radio-acd",
+      "radio-cb-infarct",
+      "radio-pica",
+      "radio-tonsillar",
+      "radio-mcp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.3 Basal ganglia disorders",
+      "zh": "4.3 基底节疾病"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "stack",
+     "cards": [
+      {
+       "heading": {
+        "en": "Parkinson's disease",
+        "zh": "帕金森病"
+       },
+       "items": [
+        {
+         "en": "Structure: loss of dopamine neurons, most marked in the substantia nigra pars compacta, with Lewy bodies (inclusions of alpha-synuclein) in surviving neurons. By the time of diagnosis more than 50% and up to 80% of these neurons have degenerated.",
+         "zh": "结构：多巴胺神经元丢失，以黑质致密部最明显；存活的神经元内有路易体（α-突触核蛋白包涵体）。到确诊时，这些神经元已有 50% 以上、最多 80% 变性。"
+        },
+        {
+         "en": "Signs: bradykinesia is the core feature, combined with rest tremor, rigidity or both; postural instability develops later. Non-motor features such as loss of smell, constipation, REM sleep behavior disorder and depression can come 15 to 20 years before the motor signs.",
+         "zh": "体征：运动迟缓是核心，合并静止性震颤、肌强直之一或两者；姿势不稳较晚出现。嗅觉减退、便秘、快速眼动睡眠行为障碍和抑郁等非运动症状可比运动症状早 15 至 20 年。"
+        },
+        {
+         "en": "Staging (Hoehn and Yahr): 1, one side only; 2, both sides or midline, balance intact; 3, impaired postural reflexes, physically independent; 4, severely disabling but still able to walk or stand unassisted; 5, confined to bed or wheelchair unless aided.",
+         "zh": "分期（Hoehn-Yahr）：1 期只累及一侧；2 期累及双侧或中线，平衡未受损；3 期姿势反射受损，生活可自理；4 期严重残疾，但仍能独自行走或站立；5 期无人帮助时只能卧床或坐轮椅。"
+        },
+        {
+         "en": "Treatment in outline: oral levodopa with carbidopa is the most effective treatment for the motor symptoms; deep brain stimulation targets the subthalamic nucleus, the internal segment of the globus pallidus or the thalamus.",
+         "zh": "治疗概要：口服左旋多巴加卡比多巴是对运动症状最有效的治疗；脑深部电刺激的靶点是底丘脑核、苍白球内侧部或丘脑。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Huntington's disease",
+        "zh": "亨廷顿病"
+       },
+       "items": [
+        {
+         "en": "Structure: degeneration of the GABA neurons of the striatum with atrophy of the head of the caudate nucleus; the anterior horn of the lateral ventricle enlarges.",
+         "zh": "结构：纹状体 GABA 能神经元变性，尾状核头萎缩；侧脑室前角扩大。"
+        },
+        {
+         "en": "Features: autosomal dominant, caused by a CAG repeat expansion in the huntingtin gene; onset usually at 30 to 50 years; chorea, cognitive decline and psychiatric changes.",
+         "zh": "特点：常染色体显性遗传，由亨廷顿蛋白基因的 CAG 重复扩增引起；多在 30 至 50 岁起病；表现为舞蹈症、认知下降和精神改变。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Hemiballismus",
+        "zh": "偏身投掷症"
+       },
+       "items": [
+        {
+         "en": "Structure: typically a lesion in or near the subthalamic nucleus on the opposite side.",
+         "zh": "结构：典型病变在对侧底丘脑核或其附近。"
+        },
+        {
+         "en": "Features: large-amplitude flinging movements of a whole limb or of the limbs on one side; the outlook is generally good.",
+         "zh": "特点：一个肢体或一侧肢体大幅度的投掷样动作；预后一般较好。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Other movement disorders named after the sign",
+        "zh": "按体征命名的其他运动障碍"
+       },
+       "items": [
+        {
+         "en": "Dystonia: involuntary sustained muscle contractions. Chorea, ballism and athetosis: irregular, involuntary, jerky movements. Tics, as in Tourette syndrome, are linked to faulty inhibition in the sensorimotor loop.",
+         "zh": "肌张力障碍：不自主的持续性肌肉收缩。舞蹈症、投掷症和手足徐动症：都是不规则、急促的不自主运动。抽动（如 Tourette 综合征）与感觉运动回路的抑制功能异常有关。"
+        },
+        {
+         "en": "Wilson's disease: copper accumulates in the basal ganglia, especially the putamen.",
+         "zh": "肝豆状核变性（Wilson 病）：铜沉积于基底节，尤其是壳核。"
+        },
+        {
+         "en": "Infarct of the recurrent artery of Heubner: weakness of the opposite face and arm, dysarthria or hemichorea.",
+         "zh": "Heubner 返动脉梗死：对侧面部和上肢无力、构音障碍或偏身舞蹈症。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "statpearls-pd",
+      "physio-pd-clinical",
+      "kenhub-bg",
+      "physio-bg",
+      "uw-rehab551",
+      "radio-heubner"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.4 What a physical therapist measures",
+      "zh": "4.4 物理治疗师测量什么"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In ataxia the standard impairment scale is the Scale for the Assessment and Rating of Ataxia (SARA). It has eight items: gait (0–8), stance (0–6), sitting (0–4), speech disturbance (0–6), finger chase (0–4), nose-finger test (0–4), fast alternating hand movements (0–4) and heel-shin slide (0–4). The four limb items are tested on both sides and averaged. The total runs from 0 (no ataxia) to 40 (most severe). The Berg Balance Scale is used with it for balance.",
+      "zh": "共济失调的常用损伤量表是共济失调评定量表（SARA）。共 8 项：步态（0–8）、站立（0–6）、坐位（0–4）、言语障碍（0–6）、手指追踪（0–4）、指鼻试验（0–4）、快速轮替手部动作（0–4）和跟膝胫滑动（0–4）。四个肢体项目两侧都测，取平均值。总分从 0（无共济失调）到 40（最严重）。平衡方面常同时用 Berg 平衡量表。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Rehabilitation for ataxia combines restorative and compensatory approaches. Practice of dynamic tasks that challenge stability matters most, and higher training intensity goes with larger gains. Walking aids are chosen case by case because they can get in the way of a sideways protective step. Falls are common: in one small study (13 people) 84% fell at least once in a year.",
+      "zh": "共济失调的康复把恢复性方法和代偿性方法结合起来。最重要的是练习挑战稳定性的动态任务，训练强度越高收益越大。助行器要个别选择，因为它可能妨碍向侧方的保护性跨步。跌倒很常见：一项小样本研究（13 人）中，84% 的人一年内至少跌倒一次。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In Parkinson's disease the therapist assesses gait (continuous slowness and episodic problems), freezing of gait, festination, balance and falls, transfers, physical capacity and posture. Freezing is \"an episodic absence or marked reduction of forward progression of the feet despite the intention to walk\", and it is assessed mainly from what the person and the family describe, with a falls and freezing diary. Between 30% and 70% of people with Parkinson's disease fall. Tools named for this assessment are the Timed Up and Go, the 30-second chair stand test and item 13 of Part II of the MDS-UPDRS.",
+      "zh": "帕金森病时，治疗师评估步态（持续性的缓慢和发作性的问题）、冻结步态、慌张步态、平衡与跌倒、转移、体能和姿势。冻结步态是指“虽然想走，双脚向前的移动却发作性地消失或明显减少”；评估主要依据患者和家属的描述，并配合跌倒与冻结日记。30% 至 70% 的帕金森病患者会跌倒。这项评估中提到的工具有计时起立行走测试、30 秒坐站测试和 MDS-UPDRS 第二部分第 13 项。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "physio-sara",
+      "physio-ataxia",
+      "physio-pd-assess"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.5 Acupoints over the posterior cranial fossa",
+      "zh": "4.5 颅后窝表面的穴位"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two rows of acupoints at the back of the head mark the upper and lower limits of the cerebellum on the surface. The upper row lies level with the upper border of the external occipital protuberance: Naohu (GV17) on the midline, Yuzhen (BL9) 1.3 cun to each side and Naokong (GB19) directly above Fengchi. The tip of the protuberance, the inion, is the surface marking of the internal attachment of the tentorium cerebelli, so this row lies at about the level of the roof of the posterior fossa.",
+      "zh": "枕后部的两排穴位在体表上标出了小脑的上界和下界。上排平对枕外隆凸上缘：正中线上的脑户（GV17）、两侧旁开 1.3 寸的玉枕（BL9）和风池直上的脑空（GB19）。枕外隆凸的尖端（枕外隆凸点）是小脑幕在颅内附着处的体表标志，所以这一排大致平对颅后窝的顶。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-13"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The lower row lies under the edge of the occipital bone: Fengfu (GV16) on the midline directly below the protuberance and Fengchi (GB20) on each side, level with it. The cerebellum lies under the tentorium in the posterior fossa, so it sits behind the occipital squama between the two rows; this placement is an inference from the landmark above, not a statement found on one page. Deep to the lower row the cerebellar tonsils and the medulla lie just above the foramen magnum.",
+      "zh": "下排在枕骨下缘之下：正中线上、枕外隆凸直下的风府（GV16）和两侧与它平齐的风池（GB20）。小脑位于小脑幕之下的颅后窝内，所以它在枕鳞深面、两排穴位之间；这个对应关系是由上面的体表标志推出的，不是某一处资料的原话。下排的深面，小脑扁桃体和延髓正位于枕骨大孔上方。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The layer descriptions and the figure are learning references only. They are not clinically calibrated and do not indicate needle depth, direction or path. Model gap: the 3D model has no markers for these acupoints. None of the pages opened assigns a trigger point or dry-needling target to these five points.",
+      "zh": "层次描述和配图只作学习参照，没有临床校准，不表示进针深度、方向或路径。模型缺项：3D 模型没有这些穴位的标记。打开的资料没有把触发点或干针目标对应到这五个穴位。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Scalp acupuncture schools also name stimulation areas for these disorders. One review of Chinese scalp acupuncture selects a \"Chorea and Tremor Area\" for tremor or limb spasm and a \"Balance Area\" for loss of balance, dizziness or vertigo. The part of that review that could be opened did not give their locations, so they are not drawn here.",
+      "zh": "头针流派也为这类疾病命名了刺激区。一篇关于中国头针的综述在震颤或肢体痉挛时选“舞蹈震颤控制区”，在平衡障碍、头晕或眩晕时选“平衡区”。能打开的那部分综述没有写出它们的定位，所以本章没有画。"
+     }
+    },
+    {
+     "type": "details",
+     "open": false,
+     "summary": {
+      "en": "Acupoints · 5 entries",
+      "zh": "穴位 · 5 个条目"
+     },
+     "blocks": [
+      {
+       "type": "acupoints",
+       "ids": [
+        "gv17",
+        "bl9",
+        "gb19",
+        "gv16",
+        "gb20"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-gbt12346-2021",
+      "a-who2008",
+      "radio-inion",
+      "tma-cb",
+      "tma-occipital",
+      "tma-scalp",
+      "radio-tonsillar",
+      "hao-2012-scalp"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-12",
+    "fig-13"
+   ]
+  },
+  {
+   "id": "review",
+   "title": {
+    "en": "Review and complete answers",
+    "zh": "复习与完整答案"
+   },
+   "overview": {
+    "en": "Short memory cues first, then seven questions with complete answers.",
+    "zh": "先看简记口诀，再用七道完整问答自测。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.1 Compact memory cues",
+      "zh": "5.1 简记口诀"
+     }
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The direct pathway releases a movement, the indirect pathway holds movements back, and the hyperdirect pathway is the fast brake from the cortex straight to the subthalamic nucleus.",
+      "zh": "直接通路放行动作，间接通路压住动作，超直接通路是皮质直达底丘脑核的快速刹车。"
+     },
+     "original": "直接放行，间接刹车，超直接急刹。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Dopamine excites D1 neurons of the direct pathway and inhibits D2 neurons of the indirect pathway, so both effects favor movement; losing dopamine slows movement.",
+      "zh": "多巴胺兴奋直接通路的 D1 神经元、抑制间接通路的 D2 神经元，两种作用都有利于运动；失去多巴胺，动作就变慢。"
+     },
+     "original": "多巴胺两头帮：D1 促直接，D2 抑间接；多巴一少，动作就慢。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "From lateral to medial the deep cerebellar nuclei are the dentate, emboliform, globose and fastigial nuclei; the English mnemonic is \"Don't Eat Greasy Food\".",
+      "zh": "小脑深部核从外到内依次是齿状核、栓状核、球状核和顶核；英文口诀是 Don't Eat Greasy Food。"
+     },
+     "original": "深核外到内：齿、栓、球、顶。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The superior cerebellar peduncle is mainly the way out, the middle peduncle is only a way in, and the inferior peduncle carries fibers both in and out.",
+      "zh": "小脑上脚主要是出路，中脚只是进路，下脚进出都有。"
+     },
+     "original": "上脚出，中脚入，下脚有出也有入。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "A one-sided cerebellar lesion gives signs on the same side of the body; a one-sided basal ganglia lesion gives signs on the opposite side.",
+      "zh": "单侧小脑病变的体征在同侧身体；单侧基底节病变的体征在对侧身体。"
+     },
+     "original": "小脑同侧，基底节对侧。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Rest tremor with rigidity and slowness points to the basal ganglia; intention tremor with low tone and poor aim points to the cerebellum.",
+      "zh": "静止性震颤伴肌强直和动作缓慢提示基底节；意向性震颤伴肌张力低和辨距不良提示小脑。"
+     },
+     "original": "静止抖、僵、慢，看基底节；动作抖、软、偏，看小脑。"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "uth-bg",
+      "uth-cb",
+      "tma-cb",
+      "physio-cb",
+      "litfl-neuro101"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.2 Questions with complete answers",
+      "zh": "5.2 完整问答"
+     }
+    },
+    {
+     "type": "quiz",
+     "ids": [
+      "q-bg-names",
+      "q-pathways",
+      "q-parkinson",
+      "q-cb-divisions",
+      "q-peduncles",
+      "q-same-side",
+      "q-compare"
+     ]
+    }
+   ],
+   "diagramIds": []
+  }
+ ],
+ "muscles": [],
+ "landmarks": [
+  {
+   "id": "caudate-nucleus",
+   "name": {
+    "en": "Caudate nucleus",
+    "zh": "尾状核"
+   },
+   "description": {
+    "en": "Position: a C-shaped nucleus with a head, body and tail that follows the lateral ventricle; it lies anterior to the thalamus and medial to the internal capsule. Connections: an input nucleus; it receives mainly from association areas of the cortex and its loop returns to prefrontal areas. Clinical: the head of the caudate atrophies in Huntington's disease, which enlarges the anterior horn of the lateral ventricle.",
+    "zh": "位置：C 形核团，分头、体、尾，沿侧脑室走行；位于丘脑前方、内囊内侧。联系：属于输入核，主要接受皮质联络区的传入，其回路返回前额叶。临床：亨廷顿病时尾状核头萎缩，侧脑室前角因此扩大。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03"
+   ],
+   "sources": [
+    "kenhub-bg",
+    "tma-bg",
+    "uw-rehab551"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "putamen",
+   "name": {
+    "en": "Putamen",
+    "zh": "壳核"
+   },
+   "description": {
+    "en": "Position: the most lateral nucleus of the basal ganglia, lateral to the globus pallidus and medial to the external capsule; it forms the outer part of the lentiform nucleus. Connections: an input nucleus; it receives almost only motor and somatosensory cortex and projects back toward motor areas, so it is the striatal part of the motor loop. Clinical: copper deposits here in Wilson's disease.",
+    "zh": "位置：基底节最靠外的核团，在苍白球外侧、外囊内侧，构成豆状核的外侧部。联系：属于输入核，几乎只接受运动和躯体感觉皮质的传入，再投射回运动区，是运动回路中的纹状体部分。临床：肝豆状核变性（Wilson 病）时铜沉积于此。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03"
+   ],
+   "sources": [
+    "kenhub-bg",
+    "tma-bg"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "globus-pallidus",
+   "name": {
+    "en": "Globus pallidus",
+    "zh": "苍白球"
+   },
+   "description": {
+    "en": "Position: medial to the putamen, the inner part of the lentiform nucleus; the medial medullary lamina divides it into an external segment (GPe) and an internal segment (GPi). The internal capsule lies against its superior and medial surfaces. Connections: both segments are GABAergic. The GPe belongs to the indirect pathway and connects back and forth with the subthalamic nucleus; the GPi is an output nucleus to the thalamus. Clinical: the GPi is one target of deep brain stimulation in Parkinson's disease.",
+    "zh": "位置：在壳核内侧，是豆状核的内侧部；内髓板把它分成外侧部（GPe）和内侧部（GPi）。内囊贴着它的上面和内侧面。联系：两部都是 GABA 能神经元。GPe 属于间接通路，与底丘脑核往返联系；GPi 是通向丘脑的输出核。临床：GPi 是帕金森病脑深部电刺激的靶点之一。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-03"
+   ],
+   "sources": [
+    "kenhub-bg",
+    "tma-bg",
+    "lanciego-2012",
+    "statpearls-pd"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "subthalamic-nucleus",
+   "name": {
+    "en": "Subthalamic nucleus",
+    "zh": "底丘脑核"
+   },
+   "description": {
+    "en": "Position: a small biconvex nucleus below the thalamus, directly above the substantia nigra and ventrolateral to the red nucleus. Connections: its neurons are glutamatergic, the only purely excitatory link inside the basal ganglia; it receives from the GPe and directly from the cortex (hyperdirect pathway) and excites the GPi and SNr. Clinical: a lesion near it gives hemiballismus on the opposite side; it is the main target of deep brain stimulation in Parkinson's disease.",
+    "zh": "位置：小的双凸透镜形核团，在丘脑下方、黑质正上方、红核腹外侧。联系：神经元为谷氨酸能，是基底节内部唯一纯兴奋性的环节；接受 GPe 的传入和皮质的直接传入（超直接通路），兴奋 GPi 和 SNr。临床：其附近的病变引起对侧偏身投掷症；它是帕金森病脑深部电刺激的主要靶点。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ],
+   "sources": [
+    "kenhub-bg",
+    "tma-bg",
+    "uth-bg",
+    "lanciego-2012",
+    "physio-bg"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "substantia-nigra",
+   "name": {
+    "en": "Substantia nigra",
+    "zh": "黑质"
+   },
+   "description": {
+    "en": "Position: in the midbrain between the cerebral peduncle and the tegmentum. Parts: the dorsal pars compacta (SNc) has densely packed, melanin-containing dopamine neurons that project to the striatum (nigrostriatal pathway); the ventral pars reticulata (SNr) is an output nucleus like the GPi and projects to the thalamus and the superior colliculus. Clinical: loss of SNc dopamine neurons causes Parkinson's disease.",
+    "zh": "位置：在中脑，大脑脚与被盖之间。分部：背侧的致密部（SNc）神经元密集、含黑色素，是多巴胺神经元，投射到纹状体（黑质纹状体通路）；腹侧的网状部（SNr）与 GPi 一样是输出核，投射到丘脑和上丘。临床：SNc 多巴胺神经元丢失引起帕金森病。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ],
+   "sources": [
+    "kenhub-bg",
+    "tma-bg",
+    "uth-bg"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "internal-capsule",
+   "name": {
+    "en": "Internal capsule",
+    "zh": "内囊"
+   },
+   "description": {
+    "en": "Position: the sheet of white matter between the caudate nucleus and thalamus medially and the lentiform nucleus laterally. Relations: it separates the caudate from the putamen and the globus pallidus, and output fibers of the GPi cross it or loop around it to reach the thalamus. Blood supply: the anterior limb is supplied by medial lenticulostriate branches and the recurrent artery of Heubner, the posterior limb in part by the anterior choroidal artery.",
+    "zh": "位置：一层白质板，内侧是尾状核和丘脑，外侧是豆状核。毗邻：把尾状核与壳核、苍白球隔开；GPi 的输出纤维穿过或绕过内囊到达丘脑。血供：前肢由内侧豆纹动脉和 Heubner 返动脉供血，后肢部分由脉络丛前动脉供血。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-03"
+   ],
+   "sources": [
+    "kenhub-bg",
+    "tma-bg",
+    "lanciego-2012",
+    "radio-territories",
+    "radio-heubner"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "nucleus-accumbens",
+   "name": {
+    "en": "Nucleus accumbens",
+    "zh": "伏隔核"
+   },
+   "description": {
+    "en": "Position: in the rostral forebrain where the head of the caudate and the putamen meet, below the caudate head. Connections: with the olfactory tubercle it forms the ventral striatum, which receives limbic input; it belongs to the reward circuit and not to the control of movement.",
+    "zh": "位置：在前脑前部、尾状核头与壳核相接处，尾状核头的下方。联系：与嗅结节一起组成腹侧纹状体，接受边缘系统的传入；属于奖赏回路，不参与运动调控。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-01"
+   ],
+   "sources": [
+    "kenhub-bg",
+    "tma-bg"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "vermis",
+   "name": {
+    "en": "Vermis",
+    "zh": "小脑蚓"
+   },
+   "description": {
+    "en": "Position: the narrow midline strip that joins the two hemispheres. Connections: with the intermediate zones it forms the spinocerebellum; its Purkinje cells project to the fastigial nucleus, which projects to the vestibular nuclei and the reticular formation. Function: control of the trunk and proximal muscles. Clinical: midline damage gives an unsteady, wide-based gait and truncal ataxia; chronic alcohol excess affects the anterior superior vermis first.",
+    "zh": "位置：连接两侧半球的中线窄带。联系：与中间区一起组成脊髓小脑；其浦肯野细胞投射到顶核，顶核再投射到前庭核和网状结构。功能：控制躯干和近端肌。临床：中线损害表现为步态不稳、步基增宽和躯干共济失调；长期过量饮酒最先累及蚓部前上部。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-04",
+    "fig-05",
+    "fig-12"
+   ],
+   "sources": [
+    "tma-cb",
+    "uth-cb",
+    "litfl-neuro101",
+    "radio-acd"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "flocculonodular-lobe",
+   "name": {
+    "en": "Flocculonodular lobe",
+    "zh": "绒球小结叶"
+   },
+   "description": {
+    "en": "Position: the nodule of the vermis and the flocculus of each hemisphere, set off from the rest by the posterolateral fissure; it faces the brainstem on the underside. Connections: receives vestibular input and projects straight back to the vestibular nuclei. Function: balance and eye reflexes. Clinical: damage gives nystagmus, vertigo and loss of equilibrium.",
+    "zh": "位置：蚓部的小结和两侧半球的绒球，由后外侧裂与其余部分分开；位于小脑下面，朝向脑干。联系：接受前庭传入，直接投射回前庭核。功能：平衡和眼反射。临床：损害后出现眼球震颤、眩晕和平衡障碍。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-04",
+    "fig-05",
+    "fig-12"
+   ],
+   "sources": [
+    "tma-cb",
+    "uth-cb",
+    "litfl-neuro101"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "cerebellar-tonsil",
+   "name": {
+    "en": "Cerebellar tonsil",
+    "zh": "小脑扁桃体"
+   },
+   "description": {
+    "en": "Position: the hemisphere lobule paired with the uvula, low and medial on the inferior surface beside the medulla, just above the foramen magnum. Clinical: when intracranial pressure is markedly raised the tonsils are pushed down through the foramen magnum (tonsillar herniation, \"coning\") and press the brainstem against the clivus, which threatens the respiratory and cardiac centers.",
+    "zh": "位置：与蚓垂相对应的半球小叶，在小脑下面低而靠内，紧邻延髓，正位于枕骨大孔上方。临床：颅内压明显升高时，扁桃体被向下挤过枕骨大孔（小脑扁桃体疝，俗称“脑疝压迫”），把脑干压向斜坡，威胁呼吸和心血管中枢。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-04",
+    "fig-05",
+    "fig-13"
+   ],
+   "sources": [
+    "radio-cb",
+    "radio-tonsillar"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "dentate-nucleus",
+   "name": {
+    "en": "Dentate nucleus",
+    "zh": "齿状核"
+   },
+   "description": {
+    "en": "Position: the largest and most lateral deep nucleus, in the white matter of each hemisphere. Connections: receives from the lateral hemisphere (cerebrocerebellum); its axons leave in the superior cerebellar peduncle, cross in the midbrain and end in the contralateral red nucleus and ventrolateral (VL) thalamus, which projects to the motor cortex. Blood supply: superior cerebellar artery.",
+    "zh": "位置：最大、最靠外的深部核，位于每侧半球的白质内。联系：接受外侧半球（大脑小脑）的传入；轴突经小脑上脚离开，在中脑交叉，止于对侧红核和丘脑腹外侧核（VL），后者再投射到运动皮质。血供：小脑上动脉。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-09"
+   ],
+   "sources": [
+    "uth-cb",
+    "tma-cb",
+    "radio-cb"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "interposed-nuclei",
+   "name": {
+    "en": "Interposed nuclei",
+    "zh": "中间核"
+   },
+   "description": {
+    "en": "Position: the emboliform nucleus and the globose nucleus, between the dentate and the fastigial nuclei. Connections: receive from the intermediate zone of the spinocerebellum and project through the superior cerebellar peduncle to the contralateral red nucleus, the origin of the rubrospinal tract. Function: correction of ongoing limb movement.",
+    "zh": "位置：栓状核和球状核，在齿状核与顶核之间。联系：接受脊髓小脑中间区的传入，经小脑上脚投射到对侧红核（红核脊髓束的起点）。功能：纠正正在进行的肢体动作。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-06"
+   ],
+   "sources": [
+    "uth-cb",
+    "physio-cb"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "fastigial-nucleus",
+   "name": {
+    "en": "Fastigial nucleus",
+    "zh": "顶核"
+   },
+   "description": {
+    "en": "Position: the most medial deep nucleus, beside the midline in the roof of the fourth ventricle. Connections: receives from the vermis and projects to the vestibular nuclei and the reticular formation, so it acts through the vestibulospinal and reticulospinal tracts. Function: posture, balance and gait.",
+    "zh": "位置：最靠内的深部核，在第四脑室顶、中线旁。联系：接受蚓部的传入，投射到前庭核和网状结构，因此经前庭脊髓束和网状脊髓束起作用。功能：姿势、平衡和步态。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-06"
+   ],
+   "sources": [
+    "uth-cb",
+    "physio-cb"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "superior-cerebellar-peduncle",
+   "name": {
+    "en": "Superior cerebellar peduncle",
+    "zh": "小脑上脚"
+   },
+   "description": {
+    "en": "Other name: brachium conjunctivum. Connects the cerebellum with the midbrain; the thin superior medullary velum stretches between the two peduncles. Fibers: mainly efferent (cerebellothalamic and cerebellorubral fibers from the deep nuclei), plus the afferent anterior spinocerebellar tract. The peduncles cross in the ventral midbrain at the level of the inferior colliculi. Blood supply: superior cerebellar artery.",
+    "zh": "别名：结合臂。连接小脑与中脑；薄的上髓帆张在左右小脑上脚之间。纤维：以传出为主（深部核发出的小脑丘脑纤维和小脑红核纤维），另有传入的脊髓小脑前束。两侧上脚在中脑腹侧、下丘平面交叉。血供：小脑上动脉。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-09"
+   ],
+   "sources": [
+    "radio-scp",
+    "uth-cb"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "middle-cerebellar-peduncle",
+   "name": {
+    "en": "Middle cerebellar peduncle",
+    "zh": "小脑中脚"
+   },
+   "description": {
+    "en": "Other name: brachium pontis. Connects the cerebellum with the pons and is the largest input route. Fibers: afferent only; they arise in the contralateral pontine nuclei and carry the corticopontocerebellar pathway. Blood supply: anterior inferior cerebellar artery and superior cerebellar artery. Clinical: a lesion gives signs on the same side.",
+    "zh": "别名：脑桥臂。连接小脑与脑桥，是最大的传入通道。纤维：全为传入，起自对侧脑桥核，传导皮质脑桥小脑通路。血供：小脑前下动脉和小脑上动脉。临床：损害后体征在同侧。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-09"
+   ],
+   "sources": [
+    "radio-mcp",
+    "uth-cb"
+   ],
+   "viewerLandmarkId": null
+  },
+  {
+   "id": "inferior-cerebellar-peduncle",
+   "name": {
+    "en": "Inferior cerebellar peduncle",
+    "zh": "小脑下脚"
+   },
+   "description": {
+    "en": "Parts: a large restiform body and a small juxtarestiform body. Connects the cerebellum with the medulla. Fibers: afferent posterior spinocerebellar, cuneocerebellar, olivocerebellar, vestibulocerebellar and reticulocerebellar fibers; efferent cerebellovestibular fibers. Blood supply: mainly the posterior inferior cerebellar artery.",
+    "zh": "分部：大的绳状体和小的旁绳状体。连接小脑与延髓。纤维：传入的有脊髓小脑后束、楔小脑束、橄榄小脑纤维、前庭小脑纤维和网状小脑纤维；传出的有小脑前庭纤维。血供：主要是小脑后下动脉。"
+   },
+   "modelTermId": null,
+   "modelUnavailableReason": {
+    "en": "Model gap: the bundled 3D model contains bones and muscles only; it has no brain structures.",
+    "zh": "模型缺项：自带的 3D 模型只有骨骼和肌肉，没有脑的结构。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-09"
+   ],
+   "sources": [
+    "radio-icp",
+    "uth-cb"
+   ],
+   "viewerLandmarkId": null
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "fig-01",
+   "file": "figures/01-基底节外侧面观.svg",
+   "alt": {
+    "en": "Basal ganglia inside the right hemisphere: lateral view",
+    "zh": "右侧大脑半球内的基底节：外侧面观"
+   },
+   "caption": {
+    "en": "Basal ganglia inside the right hemisphere: lateral view",
+    "zh": "右侧大脑半球内的基底节：外侧面观"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus: body",
+      "zh": "尾状核体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus: head",
+      "zh": "尾状核头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Putamen (lateral, in front)",
+      "zh": "壳核（在外侧，位于最前面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Globus pallidus (medial to the putamen)",
+      "zh": "苍白球（在壳核内侧）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nucleus accumbens (below the caudate head)",
+      "zh": "伏隔核（在尾状核头下方）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Amygdala (at the end of the tail)",
+      "zh": "杏仁体（在尾状核尾的末端）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle",
+      "zh": "侧脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus: tail",
+      "zh": "尾状核尾"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellum",
+      "zh": "小脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons",
+      "zh": "脑桥"
+     }
+    }
+   ],
+   "sources": [
+    "tma-bg",
+    "kenhub-bg",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-02",
+   "file": "figures/02-冠状切面豆状核与丘脑.svg",
+   "alt": {
+    "en": "Coronal section through the lentiform nucleus and thalamus",
+    "zh": "经豆状核和丘脑的冠状切面"
+   },
+   "caption": {
+    "en": "Coronal section through the lentiform nucleus and thalamus",
+    "zh": "经豆状核和丘脑的冠状切面"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum",
+      "zh": "胼胝体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus (body)",
+      "zh": "尾状核（体）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle",
+      "zh": "侧脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Insula",
+      "zh": "岛叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Putamen",
+      "zh": "壳核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Globus pallidus, external segment (GPe)",
+      "zh": "苍白球外侧部（GPe）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Globus pallidus, internal segment (GPi)",
+      "zh": "苍白球内侧部（GPi）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subthalamic nucleus (STN), schematic",
+      "zh": "底丘脑核（STN），示意"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Substantia nigra, schematic",
+      "zh": "黑质，示意"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebral cortex",
+      "zh": "大脑皮质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal capsule",
+      "zh": "内囊"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Third ventricle",
+      "zh": "第三脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Red nucleus",
+      "zh": "红核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebral peduncle",
+      "zh": "大脑脚"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons",
+      "zh": "脑桥"
+     }
+    }
+   ],
+   "sources": [
+    "tma-bg",
+    "kenhub-bg",
+    "lanciego-2012",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-03",
+   "file": "figures/03-水平切面内囊与基底节.svg",
+   "alt": {
+    "en": "Horizontal section: the internal capsule between the nuclei",
+    "zh": "水平切面：核团之间的内囊"
+   },
+   "caption": {
+    "en": "Horizontal section: the internal capsule between the nuclei",
+    "zh": "水平切面：核团之间的内囊"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus (head)",
+      "zh": "尾状核（头）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal capsule, anterior limb",
+      "zh": "内囊前肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Putamen",
+      "zh": "壳核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Globus pallidus",
+      "zh": "苍白球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal capsule, posterior limb",
+      "zh": "内囊后肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus (tail)",
+      "zh": "尾状核（尾）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Frontal lobe",
+      "zh": "额叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Insula",
+      "zh": "岛叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Third ventricle",
+      "zh": "第三脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle (atrium)",
+      "zh": "侧脑室（三角区）"
+     }
+    }
+   ],
+   "sources": [
+    "tma-bg",
+    "kenhub-bg",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-04",
+   "file": "figures/04-小脑上面观与下面观.svg",
+   "alt": {
+    "en": "Cerebellum from above and from below: lobes, fissures and zones",
+    "zh": "小脑上面观和下面观：分叶、裂和纵区"
+   },
+   "caption": {
+    "en": "Cerebellum from above and from below: lobes, fissures and zones",
+    "zh": "小脑上面观和下面观：分叶、裂和纵区"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vermis",
+      "zh": "蚓部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Intermediate zone",
+      "zh": "中间区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral hemisphere",
+      "zh": "外侧半球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior lobe",
+      "zh": "前叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary fissure",
+      "zh": "原裂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior lobe",
+      "zh": "后叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior semilunar lobule",
+      "zh": "上半月小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Culmen (vermis)",
+      "zh": "山顶（蚓部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Quadrangular lobule",
+      "zh": "方形小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Declive (vermis)",
+      "zh": "山坡（蚓部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Simple lobule",
+      "zh": "单小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Folium (vermis)",
+      "zh": "蚓叶（蚓部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flocculus",
+      "zh": "绒球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterolateral fissure",
+      "zh": "后外侧裂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Biventral lobule",
+      "zh": "二腹小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior semilunar lobule",
+      "zh": "下半月小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Horizontal fissure (at the rim)",
+      "zh": "水平裂（在边缘）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Brainstem (cut)",
+      "zh": "脑干（切面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nodule (vermis)",
+      "zh": "小结（蚓部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tonsil",
+      "zh": "小脑扁桃体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Uvula (vermis)",
+      "zh": "蚓垂（蚓部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pyramid (vermis)",
+      "zh": "蚓锥体（蚓部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tuber (vermis)",
+      "zh": "蚓结节（蚓部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flocculonodular lobe = nodule + both flocculi",
+      "zh": "绒球小结叶 = 小结 + 两侧绒球"
+     }
+    }
+   ],
+   "sources": [
+    "tma-cb",
+    "radio-cb",
+    "uth-cb",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-05",
+   "file": "figures/05-小脑正中矢状切面.svg",
+   "alt": {
+    "en": "Midsagittal section: the vermis, the fourth ventricle and the brainstem",
+    "zh": "正中矢状切面：蚓部、第四脑室和脑干"
+   },
+   "caption": {
+    "en": "Midsagittal section: the vermis, the fourth ventricle and the brainstem",
+    "zh": "正中矢状切面：蚓部、第四脑室和脑干"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Declive",
+      "zh": "山坡"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Folium",
+      "zh": "蚓叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tuber",
+      "zh": "蚓结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pyramid",
+      "zh": "蚓锥体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Uvula",
+      "zh": "蚓垂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tonsil (beside the midline, dashed)",
+      "zh": "小脑扁桃体（在正中线旁，虚线）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital bone",
+      "zh": "枕骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Foramen magnum",
+      "zh": "枕骨大孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary fissure",
+      "zh": "原裂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Culmen",
+      "zh": "山顶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Central lobule",
+      "zh": "中央小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lingula",
+      "zh": "小舌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Midbrain",
+      "zh": "中脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fourth ventricle",
+      "zh": "第四脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons",
+      "zh": "脑桥"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nodule",
+      "zh": "小结"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterolateral fissure",
+      "zh": "后外侧裂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medulla oblongata",
+      "zh": "延髓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior lobe",
+      "zh": "前叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior lobe",
+      "zh": "后叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flocculonodular lobe",
+      "zh": "绒球小结叶"
+     }
+    }
+   ],
+   "sources": [
+    "radio-cb",
+    "tma-cb",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-06",
+   "file": "figures/06-小脑深部核团与小脑脚.svg",
+   "alt": {
+    "en": "Deep cerebellar nuclei and the three peduncles",
+    "zh": "小脑深部核团与三对小脑脚"
+   },
+   "caption": {
+    "en": "Deep cerebellar nuclei and the three peduncles",
+    "zh": "小脑深部核团与三对小脑脚"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vermis",
+      "zh": "蚓部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral hemisphere",
+      "zh": "外侧半球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dentate nucleus",
+      "zh": "齿状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Emboliform nucleus",
+      "zh": "栓状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons",
+      "zh": "脑桥"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fourth ventricle",
+      "zh": "第四脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fastigial nucleus",
+      "zh": "顶核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Globose nucleus",
+      "zh": "球状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellar hemisphere",
+      "zh": "小脑半球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior peduncle: to the midbrain",
+      "zh": "小脑上脚：连中脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Midbrain",
+      "zh": "中脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle peduncle: to the pons",
+      "zh": "小脑中脚：连脑桥"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior peduncle: to the medulla",
+      "zh": "小脑下脚：连延髓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medulla oblongata",
+      "zh": "延髓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellum (outline)",
+      "zh": "小脑（轮廓）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep nuclei",
+      "zh": "深部核团"
+     }
+    }
+   ],
+   "sources": [
+    "uth-cb",
+    "tma-cb",
+    "uw-rehab551",
+    "radio-scp",
+    "radio-mcp",
+    "radio-icp",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-07",
+   "file": "figures/07-小脑皮质回路.svg",
+   "alt": {
+    "en": "Cerebellar cortex: one circuit repeated everywhere",
+    "zh": "小脑皮质：到处重复的同一个回路"
+   },
+   "caption": {
+    "en": "Cerebellar cortex: one circuit repeated everywhere",
+    "zh": "小脑皮质：到处重复的同一个回路"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep cerebellar nucleus",
+      "zh": "小脑深部核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior olive",
+      "zh": "下橄榄核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons, spinal cord, vestibular nuclei",
+      "zh": "脑桥、脊髓、前庭神经核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Output of the cerebellum",
+      "zh": "小脑的输出"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Molecular layer",
+      "zh": "分子层"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Purkinje cell layer",
+      "zh": "浦肯野细胞层"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Granule cell layer",
+      "zh": "颗粒细胞层"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "White matter",
+      "zh": "白质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Climbing fiber: one per Purkinje cell",
+      "zh": "攀缘纤维：每个浦肯野细胞只有一条"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parallel fibers",
+      "zh": "平行纤维"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Stellate cell",
+      "zh": "星状细胞"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Basket cell",
+      "zh": "篮状细胞"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Purkinje cell (inhibitory)",
+      "zh": "浦肯野细胞（抑制性）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Golgi cell",
+      "zh": "高尔基细胞"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Granule cell",
+      "zh": "颗粒细胞"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mossy fiber",
+      "zh": "苔藓纤维"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Excitatory",
+      "zh": "兴奋性"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inhibitory",
+      "zh": "抑制性"
+     }
+    }
+   ],
+   "sources": [
+    "uth-cb",
+    "physio-cb",
+    "uw-rehab551"
+   ]
+  },
+  {
+   "id": "fig-08",
+   "file": "figures/08-基底节三条通路.svg",
+   "alt": {
+    "en": "Basal ganglia circuit: direct, indirect and hyperdirect pathways",
+    "zh": "基底节回路：直接、间接和超直接通路"
+   },
+   "caption": {
+    "en": "Basal ganglia circuit: direct, indirect and hyperdirect pathways",
+    "zh": "基底节回路：直接、间接和超直接通路"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Striatum",
+      "zh": "纹状体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebral cortex",
+      "zh": "大脑皮质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "D2 neurons",
+      "zh": "D2 型神经元"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "D1 neurons",
+      "zh": "D1 型神经元"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GPe",
+      "zh": "苍白球外侧部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "STN",
+      "zh": "底丘脑核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GPi / SNr",
+      "zh": "苍白球内侧部 / 黑质网状部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus (VA, VL)",
+      "zh": "丘脑（腹前核、腹外侧核）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "SNc",
+      "zh": "黑质致密部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Direct",
+      "zh": "直接通路"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Indirect",
+      "zh": "间接通路"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hyperdirect",
+      "zh": "超直接通路"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "excites D1, inhibits D2",
+      "zh": "兴奋 D1，抑制 D2"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Excitatory (glutamate)",
+      "zh": "兴奋性（谷氨酸）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inhibitory (GABA)",
+      "zh": "抑制性（GABA）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dopamine",
+      "zh": "多巴胺"
+     }
+    }
+   ],
+   "sources": [
+    "uth-bg",
+    "kenhub-bg",
+    "lanciego-2012",
+    "tma-bg"
+   ]
+  },
+  {
+   "id": "fig-09",
+   "file": "figures/09-小脑环路与交叉.svg",
+   "alt": {
+    "en": "The cerebellar loop: why one hemisphere serves its own side of the body",
+    "zh": "小脑环路：为什么一侧小脑半球管同侧身体"
+   },
+   "caption": {
+    "en": "The cerebellar loop: why one hemisphere serves its own side of the body",
+    "zh": "小脑环路：为什么一侧小脑半球管同侧身体"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Midline",
+      "zh": "正中线"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "LEFT side of the brain",
+      "zh": "脑的左侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "RIGHT side",
+      "zh": "右侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left motor cortex",
+      "zh": "左侧运动皮质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "VL thalamus",
+      "zh": "丘脑腹外侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Red nucleus",
+      "zh": "红核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pontine nuclei",
+      "zh": "脑桥核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dentate nucleus",
+      "zh": "齿状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right cerebellar hemisphere",
+      "zh": "右侧小脑半球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right spinal cord: right arm and leg",
+      "zh": "右侧脊髓：右侧上下肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corticospinal tract",
+      "zh": "皮质脊髓束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pyramidal decussation",
+      "zh": "锥体交叉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle peduncle",
+      "zh": "小脑中脚"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior peduncle",
+      "zh": "小脑上脚"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior spinocerebellar tract",
+      "zh": "脊髓小脑后束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "(does not cross)",
+      "zh": "（不交叉）"
+     }
+    }
+   ],
+   "sources": [
+    "uth-cb",
+    "radio-mcp",
+    "radio-scp",
+    "kenhub-cb-paths",
+    "radio-sct"
+   ]
+  },
+  {
+   "id": "fig-10",
+   "file": "figures/10-基底节与小脑的血供.svg",
+   "alt": {
+    "en": "Blood supply of the basal ganglia and the cerebellum",
+    "zh": "基底节和小脑的血供"
+   },
+   "caption": {
+    "en": "Blood supply of the basal ganglia and the cerebellum",
+    "zh": "基底节和小脑的血供"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus",
+      "zh": "尾状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Putamen",
+      "zh": "壳核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral lenticulostriate arteries",
+      "zh": "外侧豆纹动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle cerebral artery (MCA)",
+      "zh": "大脑中动脉（MCA）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal carotid artery",
+      "zh": "颈内动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Globus pallidus",
+      "zh": "苍白球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Recurrent artery of Heubner",
+      "zh": "Heubner 返动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial lenticulostriate arteries",
+      "zh": "内侧豆纹动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior cerebral artery (A1)",
+      "zh": "大脑前动脉（A1 段）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior cerebellar artery (SCA)",
+      "zh": "小脑上动脉（SCA）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Basilar artery",
+      "zh": "基底动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior inferior cerebellar artery (AICA)",
+      "zh": "小脑下前动脉（AICA）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flocculus",
+      "zh": "绒球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior inferior cerebellar artery (PICA)",
+      "zh": "小脑下后动脉（PICA）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery",
+      "zh": "椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "SCA territory: superior surface",
+      "zh": "SCA 供血区：上面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Horizontal fissure",
+      "zh": "水平裂"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "PICA territory: posteroinferior surface",
+      "zh": "PICA 供血区：后下面"
+     }
+    }
+   ],
+   "sources": [
+    "tma-bg",
+    "radio-territories",
+    "radio-heubner",
+    "radio-cb",
+    "tma-cb",
+    "radio-pica",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-11",
+   "file": "figures/11-回路的三种状态.svg",
+   "alt": {
+    "en": "The circuit in three states: normal, Parkinson's disease, Huntington's disease",
+    "zh": "回路的三种状态：正常、帕金森病、亨廷顿病"
+   },
+   "caption": {
+    "en": "The circuit in three states: normal, Parkinson's disease, Huntington's disease",
+    "zh": "回路的三种状态：正常、帕金森病、亨廷顿病"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Normal",
+      "zh": "正常"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Direct and indirect pathways",
+      "zh": "直接通路和间接通路"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "are in balance.",
+      "zh": "保持平衡。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parkinson's disease",
+      "zh": "帕金森病"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dopamine neurons of the SNc are lost.",
+      "zh": "黑质致密部的多巴胺神经元丢失。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GPi/SNr overactive, thalamus held down:",
+      "zh": "GPi/SNr 过度活跃，丘脑被压住："
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "too little movement.",
+      "zh": "动作过少。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Huntington's disease",
+      "zh": "亨廷顿病"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Indirect-pathway (D2) neurons are lost first.",
+      "zh": "间接通路（D2 型）神经元先丢失。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GPi/SNr underactive, thalamus released:",
+      "zh": "GPi/SNr 活动不足，丘脑被放开："
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "too much movement (chorea).",
+      "zh": "动作过多（舞蹈样动作）。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Excitatory",
+      "zh": "兴奋性"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inhibitory",
+      "zh": "抑制性"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dopamine",
+      "zh": "多巴胺"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thick line: more active. Thin dashed line: less active.",
+      "zh": "粗线：活动增强。细虚线：活动减弱。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thal. = thalamus",
+      "zh": "Thal. = 丘脑"
+     }
+    }
+   ],
+   "sources": [
+    "uth-bg",
+    "lanciego-2012",
+    "kenhub-bg"
+   ]
+  },
+  {
+   "id": "fig-12",
+   "file": "figures/12-小脑体征分区.svg",
+   "alt": {
+    "en": "Cerebellar signs by region",
+    "zh": "按部位区分的小脑体征"
+   },
+   "caption": {
+    "en": "Cerebellar signs by region",
+    "zh": "按部位区分的小脑体征"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flocculonodular lobe (on the underside)",
+      "zh": "绒球小结叶（在下面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vermis → fastigial nucleus",
+      "zh": "蚓部 → 顶核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Intermediate zone → interposed nuclei",
+      "zh": "中间区 → 中间核（栓状核、球状核）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral hemisphere → dentate nucleus",
+      "zh": "外侧半球 → 齿状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flocculonodular lobe → vestibular nuclei",
+      "zh": "绒球小结叶 → 前庭神经核"
+     }
+    }
+   ],
+   "sources": [
+    "uth-cb",
+    "physio-cb",
+    "physio-ataxia",
+    "litfl-neuro101",
+    "z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-13",
+   "file": "figures/13-枕项部穴位与颅后窝.svg",
+   "alt": {
+    "en": "Five acupoints at the back of the head, over the posterior cranial fossa",
+    "zh": "枕项部的五个穴位与颅后窝"
+   },
+   "caption": {
+    "en": "Five acupoints at the back of the head, over the posterior cranial fossa",
+    "zh": "枕项部的五个穴位与颅后窝"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GV17 Naohu",
+      "zh": "GV17 脑户"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "BL9 Yuzhen",
+      "zh": "BL9 玉枕"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GB19 Naokong",
+      "zh": "GB19 脑空"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GB20 Fengchi",
+      "zh": "GB20 风池"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GV16 Fengfu",
+      "zh": "GV16 风府"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Atlas (C1)",
+      "zh": "寰椎（C1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parietal bone",
+      "zh": "顶骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital bone",
+      "zh": "枕骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper border of the protuberance",
+      "zh": "枕外隆凸上缘水平"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External occipital protuberance",
+      "zh": "枕外隆凸"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellum (inside the skull, dashed)",
+      "zh": "小脑（在颅内，虚线）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mastoid process",
+      "zh": "乳突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Axis (C2)",
+      "zh": "枢椎（C2）"
+     }
+    }
+   ],
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "radio-inion",
+    "tma-occipital",
+    "z-anatomy"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "q-bg-names",
+   "question": {
+    "en": "Which nuclei make up the striatum, the lentiform nucleus and the corpus striatum, and which nuclei are the input and output nuclei of the basal ganglia?",
+    "zh": "纹状体、豆状核和 corpus striatum 各由哪些核团组成？基底节的输入核和输出核分别是哪些？"
+   },
+   "answer": {
+    "en": "The striatum is the caudate nucleus plus the putamen. The lentiform nucleus is the putamen plus the globus pallidus, named for its lens shape. The corpus striatum is the striatum plus the globus pallidus. The input nuclei are the caudate nucleus, the putamen and the nucleus accumbens; they are the only part that receives direct input from the cerebral cortex. The output nuclei are the internal segment of the globus pallidus and the substantia nigra pars reticulata, both inhibitory. The external segment of the globus pallidus, the subthalamic nucleus and the substantia nigra pars compacta are intrinsic nuclei between input and output.",
+    "zh": "纹状体是尾状核加壳核。豆状核是壳核加苍白球，因形似透镜而得名。corpus striatum 是纹状体加苍白球。输入核是尾状核、壳核和伏隔核，它们是唯一直接接受大脑皮质传入的部分。输出核是苍白球内侧部和黑质网状部，都是抑制性的。苍白球外侧部、底丘脑核和黑质致密部是位于输入与输出之间的中间核。"
+   },
+   "sources": [
+    "tma-bg",
+    "kenhub-bg",
+    "uth-bg",
+    "lanciego-2012"
+   ]
+  },
+  {
+   "id": "q-pathways",
+   "question": {
+    "en": "Trace the direct, indirect and hyperdirect pathways and give the net effect of each on the thalamus and cortex.",
+    "zh": "说出直接、间接和超直接通路的走行，以及每条通路对丘脑和皮质的净效应。"
+   },
+   "answer": {
+    "en": "In the direct pathway the cortex excites the striatum, striatal neurons inhibit the internal segment of the globus pallidus and the substantia nigra pars reticulata, and the thalamus is released from their inhibition, so the cortex is excited and movement is facilitated. In the indirect pathway striatal neurons inhibit the external segment of the globus pallidus, which stops inhibiting the subthalamic nucleus; the subthalamic nucleus excites the output nuclei, the thalamus is inhibited more and movement is suppressed. In the hyperdirect pathway the cortex excites the subthalamic nucleus directly, without the striatum, and so inhibits the thalamus quickly.",
+    "zh": "直接通路：皮质兴奋纹状体，纹状体神经元抑制苍白球内侧部和黑质网状部，丘脑被解除抑制，于是皮质被兴奋，动作得到易化。间接通路：纹状体神经元抑制苍白球外侧部，后者不再抑制底丘脑核；底丘脑核兴奋输出核，丘脑受到更强的抑制，动作被压制。超直接通路：皮质不经纹状体直接兴奋底丘脑核，因而很快抑制丘脑。"
+   },
+   "sources": [
+    "uth-bg",
+    "kenhub-bg",
+    "lanciego-2012"
+   ]
+  },
+  {
+   "id": "q-parkinson",
+   "question": {
+    "en": "Explain with the circuit why loss of dopamine slows movement in Parkinson's disease, and name two things the model does not explain.",
+    "zh": "用回路解释帕金森病时多巴胺丢失为什么使动作变慢，并说出这个模型解释不了的两点。"
+   },
+   "answer": {
+    "en": "Dopamine from the substantia nigra pars compacta normally excites the D1 neurons of the direct pathway and inhibits the D2 neurons of the indirect pathway. When the dopamine neurons are lost, the direct pathway weakens and the indirect pathway strengthens. The subthalamic nucleus becomes overactive and drives the output nuclei harder, the thalamus is over-inhibited, and the cortex receives less drive, so movement is slow or does not start. The model does not explain rigidity or tremor, and it wrongly predicts that lesions of the internal pallidum or subthalamic nucleus would make movement worse, whereas they help patients.",
+    "zh": "黑质致密部的多巴胺平时兴奋直接通路的 D1 神经元、抑制间接通路的 D2 神经元。多巴胺神经元丢失后，直接通路减弱、间接通路增强。底丘脑核过度活跃，更强地驱动输出核，丘脑被过度抑制，皮质得到的驱动减少，所以动作缓慢或不能启动。这个模型解释不了肌强直和震颤；它还错误地预测损毁苍白球内侧部或底丘脑核会使运动变差，而实际上这样做对患者有帮助。"
+   },
+   "sources": [
+    "uth-bg",
+    "lanciego-2012"
+   ]
+  },
+  {
+   "id": "q-cb-divisions",
+   "question": {
+    "en": "Name the three functional divisions of the cerebellum with their cortex, deep nucleus and job.",
+    "zh": "说出小脑的三个功能分部，以及各自的皮质部分、深部核和功能。"
+   },
+   "answer": {
+    "en": "The vestibulocerebellum is the flocculonodular lobe; it receives vestibular input, projects straight to the vestibular nuclei, and controls balance and eye reflexes. The spinocerebellum is the vermis and the intermediate zones; it receives the spinocerebellar tracts, the vermis projects to the fastigial nucleus and the intermediate zone to the interposed nuclei (emboliform and globose), and it corrects ongoing movement of the trunk and limbs. The cerebrocerebellum is the lateral hemispheres; it receives the cerebral cortex through the pontine nuclei, projects to the dentate nucleus, and serves the planning and timing of movement and motor learning.",
+    "zh": "前庭小脑是绒球小结叶，接受前庭传入，直接投射到前庭核，管平衡和眼反射。脊髓小脑是蚓部和中间区，接受脊髓小脑束；蚓部投射到顶核，中间区投射到中间核（栓状核和球状核），负责纠正躯干和四肢正在进行的动作。大脑小脑是外侧半球，经脑桥核接受大脑皮质的传入，投射到齿状核，负责动作的计划与时序以及运动学习。"
+   },
+   "sources": [
+    "tma-cb",
+    "uth-cb",
+    "physio-cb"
+   ]
+  },
+  {
+   "id": "q-peduncles",
+   "question": {
+    "en": "For each cerebellar peduncle, give the part of the brainstem it joins and its main fibers.",
+    "zh": "说出每对小脑脚连接脑干的哪一部分，以及它的主要纤维。"
+   },
+   "answer": {
+    "en": "The superior cerebellar peduncle joins the midbrain. It is mainly efferent: cerebellothalamic and cerebellorubral fibers from the dentate and interposed nuclei, which cross in the midbrain at the level of the inferior colliculi; its afferent is the anterior spinocerebellar tract. The middle cerebellar peduncle joins the pons and is purely afferent: pontocerebellar fibers from the opposite pontine nuclei. The inferior cerebellar peduncle joins the medulla and carries both: afferent posterior spinocerebellar, cuneocerebellar, olivocerebellar and vestibulocerebellar fibers, and efferent cerebellovestibular fibers.",
+    "zh": "小脑上脚连中脑，以传出为主：齿状核和中间核发出的小脑丘脑纤维和小脑红核纤维，在中脑下丘平面交叉；传入的是脊髓小脑前束。小脑中脚连脑桥，全是传入：来自对侧脑桥核的脑桥小脑纤维。小脑下脚连延髓，进出都有：传入的有脊髓小脑后束、楔小脑束、橄榄小脑纤维和前庭小脑纤维，传出的有小脑前庭纤维。"
+   },
+   "sources": [
+    "uth-cb",
+    "radio-scp",
+    "radio-mcp",
+    "radio-icp"
+   ]
+  },
+  {
+   "id": "q-same-side",
+   "question": {
+    "en": "Why does a lesion of the right cerebellar hemisphere cause ataxia of the right arm and leg?",
+    "zh": "为什么右侧小脑半球的病变引起右侧上下肢的共济失调？"
+   },
+   "answer": {
+    "en": "Because the pathway crosses twice. The output of the right hemisphere leaves the dentate and interposed nuclei in the right superior cerebellar peduncle and crosses in the midbrain to the left red nucleus and the left ventrolateral thalamus, which projects to the left motor cortex. The rubrospinal tract crosses back just below the red nucleus, and the corticospinal tract from the left cortex also crosses to the right side of the body. Two crossings bring the influence of the right hemisphere back to the right limbs. The inputs are same-sided too: the posterior spinocerebellar tract does not cross and the anterior tract crosses twice.",
+    "zh": "因为通路交叉两次。右侧半球的输出从齿状核和中间核经右侧小脑上脚发出，在中脑交叉到左侧红核和左侧丘脑腹外侧核，后者投射到左侧运动皮质。红核脊髓束离开红核后立即交叉回来；左侧皮质发出的皮质脊髓束也交叉到右侧身体。两次交叉使右侧半球的影响回到右侧肢体。传入也在同侧：脊髓小脑后束不交叉，前束交叉两次。"
+   },
+   "sources": [
+    "uth-cb",
+    "radio-mcp",
+    "radio-sct"
+   ]
+  },
+  {
+   "id": "q-compare",
+   "question": {
+    "en": "A patient has a tremor. Which findings point to the basal ganglia and which to the cerebellum?",
+    "zh": "一位患者有震颤。哪些表现提示基底节，哪些提示小脑？"
+   },
+   "answer": {
+    "en": "A tremor that is present at rest, at about 4 to 8 Hz and often pill-rolling, together with rigidity on passive movement (lead-pipe or cogwheel), slow small movements, reduced arm swing, festination and a tendency to fall backward on the pull test, points to parkinsonism and the basal ganglia. A tremor that appears during movement and grows as the finger nears its target, together with overshoot or undershoot, slow irregular alternating movements, low tone with pendular reflexes, nystagmus, slurred speech and a wide-based gait, points to the cerebellum, on the same side as the affected limb.",
+    "zh": "静止时出现的震颤（约 4 至 8 Hz，常呈搓丸样），伴被动活动时的肌强直（铅管样或齿轮样）、动作慢而小、摆臂减少、慌张步态，以及后拉试验时有向后倒的倾向，提示帕金森综合征和基底节。动作中出现、手指接近目标时加重的震颤，伴越过或够不到目标、轮替动作慢而不规则、肌张力低和钟摆样反射、眼球震颤、言语含糊和步基增宽，提示小脑，病变在受累肢体的同侧。"
+   },
+   "sources": [
+    "litfl-neuro101",
+    "statpearls-pd",
+    "physio-ataxia",
+    "physio-pd-clinical",
+    "physio-cb"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "uth-bg",
+   "title": "Knierim J. Basal Ganglia (Section 3, Chapter 4). Neuroscience Online, UTHealth Houston",
+   "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+  },
+  {
+   "id": "uth-cb",
+   "title": "Knierim J. Cerebellum (Section 3, Chapter 5). Neuroscience Online, UTHealth Houston",
+   "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter05.html"
+  },
+  {
+   "id": "tma-bg",
+   "title": "The Basal Ganglia - Direct - Indirect - Nuclei - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/structures/basal-ganglia/"
+  },
+  {
+   "id": "tma-cb",
+   "title": "The Cerebellum - Structure - Position - Vasculature - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/structures/cerebellum/"
+  },
+  {
+   "id": "kenhub-bg",
+   "title": "Basal ganglia: Gross anatomy and function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/basal-ganglia"
+  },
+  {
+   "id": "lanciego-2012",
+   "title": "Lanciego JL, Luquin N, Obeso JA. Functional Neuroanatomy of the Basal Ganglia. Cold Spring Harb Perspect Med. 2012;2(12):a009621",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543080/"
+  },
+  {
+   "id": "physio-bg",
+   "title": "Basal Ganglia - Physiopedia",
+   "url": "https://www.physio-pedia.com/Basal_Ganglia"
+  },
+  {
+   "id": "physio-cb",
+   "title": "Cerebellum - Physiopedia",
+   "url": "https://www.physio-pedia.com/Cerebellum"
+  },
+  {
+   "id": "radio-cb",
+   "title": "Cerebellum | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/cerebellum"
+  },
+  {
+   "id": "kenhub-cb-paths",
+   "title": "Afferent and efferent pathways of the cerebellum | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/afferent-and-efferent-pathways-of-the-cerebellum"
+  },
+  {
+   "id": "radio-icp",
+   "title": "Inferior cerebellar peduncle | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/inferior-cerebellar-peduncles?lang=gb"
+  },
+  {
+   "id": "radio-mcp",
+   "title": "Middle cerebellar peduncle | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/54695"
+  },
+  {
+   "id": "radio-scp",
+   "title": "Superior cerebellar peduncle | Radiopaedia",
+   "url": "https://images.radiopaedia.org/articles/superior-cerebellar-peduncle"
+  },
+  {
+   "id": "radio-territories",
+   "title": "Brain arterial vascular territories | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/1085"
+  },
+  {
+   "id": "radio-heubner",
+   "title": "Recurrent artery of Heubner | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/recurrent-artery-of-heubner-1"
+  },
+  {
+   "id": "physio-pd-clinical",
+   "title": "Parkinson's - Clinical Presentation - Physiopedia",
+   "url": "https://www.physio-pedia.com/Parkinson%27s_-_Clinical_Presentation"
+  },
+  {
+   "id": "physio-pd-assess",
+   "title": "Parkinson's - Physiotherapy Referral and Assessment - Physiopedia",
+   "url": "https://www.physio-pedia.com/Parkinson%27s_-_Physiotherapy_Referral_and_Assessment"
+  },
+  {
+   "id": "statpearls-pd",
+   "title": "Parkinson Disease | StatPearls",
+   "url": "https://www.statpearls.com/point-of-care/26674"
+  },
+  {
+   "id": "uth-lab3-sct",
+   "title": "Lab 3: Somatosensory, Viscerosensory and Spinocerebellar Pathways. Neuroanatomy Online, UTHealth Houston",
+   "url": "https://nba.uth.tmc.edu/neuroanatomy/L3/Lab03p17_index.html"
+  },
+  {
+   "id": "radio-sct",
+   "title": "Spinocerebellar tracts | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/47499"
+  },
+  {
+   "id": "radio-cb-infarct",
+   "title": "Cerebellar infarct | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/cerebellar-infarct"
+  },
+  {
+   "id": "radio-pica",
+   "title": "Posterior inferior cerebellar artery infarct | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/19247"
+  },
+  {
+   "id": "physio-sara",
+   "title": "Scale for the Assessment and Rating of Ataxia (SARA) - Physiopedia",
+   "url": "https://www.physio-pedia.com/Scale_for_the_Assessment_and_Rating_of_Ataxia_%28SARA%29"
+  },
+  {
+   "id": "radio-inion",
+   "title": "Inion | Radiopaedia",
+   "url": "https://www.radiopaedia.org/articles/inion"
+  },
+  {
+   "id": "hao-2012-scalp",
+   "title": "Hao JJ, Hao LL. Review of Clinical Applications of Scalp Acupuncture for Paralysis. Glob Adv Health Med. 2012;1(1):102-121",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3833481"
+  },
+  {
+   "id": "radio-acd",
+   "title": "Alcoholic cerebellar degeneration | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/80325"
+  },
+  {
+   "id": "uw-rehab551",
+   "title": "Lab Week 5: Basal Ganglia and Cerebellum. Rehab 551 Lab (University of Washington Pressbooks)",
+   "url": "https://uw.pressbooks.pub/rehab551/chapter/lab-week-7-basal-ganglia-and-cerebellum/"
+  },
+  {
+   "id": "litfl-neuro101",
+   "title": "Coni R. Neuro 101: Cerebellum and Basal Ganglia. LITFL",
+   "url": "https://litfl.com/neuro-101-cerebellum-and-basal-ganglia/"
+  },
+  {
+   "id": "radio-tonsillar",
+   "title": "Tonsillar herniation | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/tonsillar-herniation"
+  },
+  {
+   "id": "physio-ataxia",
+   "title": "Ataxia - Physiopedia",
+   "url": "https://www.physio-pedia.com/Ataxia"
+  },
+  {
+   "id": "tma-scalp",
+   "title": "The Scalp - Layers - Innervation - Blood Supply - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/areas/scalp/"
+  },
+  {
+   "id": "tma-occipital",
+   "title": "The Occipital Bone - Landmarks - Attachments - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/osteology/occipital-bone/"
+  },
+  {
+   "id": "a-gbt12346-2021",
+   "title": "GB/T 12346-2021 经穴名称与定位 Nomenclature and location of meridian points",
+   "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+  },
+  {
+   "id": "a-who2008",
+   "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008)",
+   "url": "https://medbox.org/dl/627a4de115110145a1723f64"
+  },
+  {
+   "id": "z-anatomy",
+   "title": "Z-Anatomy: Models of human anatomy (Startup.blend, CC BY-SA 4.0), source of the projected outlines",
+   "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+  },
+  {
+   "id": "cx-kenhub-craniovertebral",
+   "title": "Craniovertebral joints and ligaments | Kenhub",
+   "url": "https://www.kenhub.com/en/study/craniovertebral-ligaments-and-joints"
+  },
+  {
+   "id": "cx-tma-suboccipital",
+   "title": "Suboccipital Muscles - Attachments - Actions - Innervation - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+  },
+  {
+   "id": "cx-kenhub-rcp-minor",
+   "title": "Rectus capitis posterior minor: Origin, insertion, action | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/rectus-capitis-posterior-minor-muscle"
+  },
+  {
+   "id": "cx-tma-cervical-spine",
+   "title": "The Cervical Spine - Features - Joints - Ligaments - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/bones/cervical-spine/"
+  },
+  {
+   "id": "cx-kenhub-splenius-capitis",
+   "title": "Splenius capitis: Origin, insertion, actions, innervation | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle"
+  },
+  {
+   "id": "cx-radiopaedia-gon",
+   "title": "Greater occipital nerve | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/greater-occipital-nerve"
+  },
+  {
+   "id": "cx-radiopaedia-vertebral-artery",
+   "title": "Vertebral artery | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/4858"
+  }
+ ],
+ "qa": {
+  "reviewedBy": "",
+  "reviewedOn": "",
+  "checks": {
+   "medicalSources": false,
+   "bilingual": false,
+   "originInsertionLabels": false,
+   "modelLinks": false,
+   "layoutDesktop": false,
+   "layoutMobile": false,
+   "fullAnswers": false
+  }
+ },
+ "acupoints": [
+  {
+   "id": "gv17",
+   "code": "GV17",
+   "name": {
+    "en": "Naohu",
+    "zh": "脑户"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the head, in the depression at the upper border of the external occipital protuberance. Note: in the depression where the posterior median line meets the upper border of the external occipital protuberance; level with BL9.",
+    "zh": "督脉。在头部，枕外隆凸的上缘凹陷中。注：后正中线与枕外隆凸的上缘交点处的凹陷中。横平玉枕（BL9）。"
+   },
+   "layers": {
+    "en": "Skin; dense connective tissue with the branches of the occipital artery and the greater occipital nerve; the epicranial aponeurosis and the occipital belly of occipitofrontalis, which attaches along the superior nuchal line; loose areolar tissue; periosteum; then the squamous part of the occipital bone. Inside the skull at about this level lie the internal occipital protuberance, with the groove for the superior sagittal sinus above it and the grooves for the transverse sinuses to each side, and the attachment of the tentorium cerebelli.",
+    "zh": "皮肤；致密结缔组织层，内有枕动脉和枕大神经的分支；帽状腱膜和枕额肌枕腹（沿上项线附着）；疏松结缔组织；骨膜；其下是枕骨鳞部。颅内大致在这个平面有枕内隆凸，其上方是上矢状窦沟，两侧是横窦沟，小脑幕也附着于此。"
+   },
+   "target": {
+    "en": "The point lies over bone in the midline; the nuchal ligament and the trapezius attach to the protuberance just below it.",
+    "zh": "本穴在中线上，深面是骨；项韧带和斜方肌附着于其下方的枕外隆凸。"
+   },
+   "howToFind": {
+    "en": "Run a finger up the midline of the back of the neck to the bony bump of the external occipital protuberance; the point is in the small hollow at its upper edge.",
+    "zh": "手指沿项后正中线向上摸到枕外隆凸这个骨性隆起，本穴在它上缘的小凹陷中。"
+   },
+   "safety": {
+    "en": "Bone separates the point from the dural venous sinuses and the tentorium. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "本穴与硬脑膜静脉窦、小脑幕之间隔着颅骨。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "tma-scalp",
+    "tma-occipital",
+    "radio-inion"
+   ]
+  },
+  {
+   "id": "bl9",
+   "code": "BL9",
+   "name": {
+    "en": "Yuzhen",
+    "zh": "玉枕"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. WHO 2008: On the head, at the same level as the superior border of the external occipital protuberance, 1.3 B-cun lateral to the posterior median line. Note: at the intersection of the vertical line of the lateral border of the trapezius muscle and the horizontal line of the superior border of the external occipital protuberance; at the same level as GV17.",
+    "zh": "足太阳膀胱经。在头部，横平枕外隆凸上缘，后发际正中旁开 1.3 寸。注：斜方肌外侧缘直上与枕外隆凸上缘水平线的交点，横平脑户（GV17）。"
+   },
+   "layers": {
+    "en": "Skin; dense connective tissue with the branches of the occipital artery and the greater occipital nerve; the epicranial aponeurosis and the occipital belly of occipitofrontalis, which attaches along the superior nuchal line; loose areolar tissue; periosteum; then the squamous part of the occipital bone.",
+    "zh": "皮肤；致密结缔组织层，内有枕动脉和枕大神经的分支；帽状腱膜和枕额肌枕腹（沿上项线附着）；疏松结缔组织；骨膜；其下是枕骨鳞部。"
+   },
+   "target": {
+    "en": "The point lies over the occipital belly of occipitofrontalis and the bone beneath; the greater occipital nerve supplies the skin here.",
+    "zh": "本穴位于枕额肌枕腹及其深面的骨表面；此处皮肤由枕大神经支配。"
+   },
+   "howToFind": {
+    "en": "Find GV17 at the upper edge of the external occipital protuberance, then move sideways to the line that continues the lateral border of the trapezius upward.",
+    "zh": "先在枕外隆凸上缘取脑户，再向外移到斜方肌外侧缘向上延伸的直线上。"
+   },
+   "safety": {
+    "en": "The point is on the scalp over bone. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "本穴在头皮上，深面是颅骨。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "tma-scalp",
+    "tma-occipital"
+   ]
+  },
+  {
+   "id": "gb19",
+   "code": "GB19",
+   "name": {
+    "en": "Naokong",
+    "zh": "脑空"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. Translation of GB/T 12346-2021: on the head, level with the upper border of the external occipital protuberance, directly above GB20. Note: level with GV17 and BL9.",
+    "zh": "足少阳胆经。在头部，横平枕外隆凸的上缘，风池（GB20）直上。注：横平脑户（GV17）、玉枕（BL9）。"
+   },
+   "layers": {
+    "en": "Skin; dense connective tissue with the branches of the occipital artery and the greater occipital nerve; the epicranial aponeurosis and the occipital belly of occipitofrontalis, which attaches along the superior nuchal line; loose areolar tissue; periosteum; then the squamous part of the occipital bone.",
+    "zh": "皮肤；致密结缔组织层，内有枕动脉和枕大神经的分支；帽状腱膜和枕额肌枕腹（沿上项线附着）；疏松结缔组织；骨膜；其下是枕骨鳞部。"
+   },
+   "target": {
+    "en": "The point lies over the occipital belly of occipitofrontalis near the superior nuchal line, where the trapezius and splenius capitis attach.",
+    "zh": "本穴位于枕额肌枕腹表面、靠近上项线；斜方肌和头夹肌附着于上项线。"
+   },
+   "howToFind": {
+    "en": "Find GB20 in the hollow below the occipital bone, then go straight up to the level of the upper edge of the external occipital protuberance.",
+    "zh": "先在枕骨下的凹陷中取风池，再直上到枕外隆凸上缘的水平。"
+   },
+   "safety": {
+    "en": "The point is on the scalp over bone. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "本穴在头皮上，深面是颅骨。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "tma-scalp",
+    "tma-occipital"
+   ]
+  },
+  {
+   "id": "gv16",
+   "code": "GV16",
+   "name": {
+    "en": "Fengfu",
+    "zh": "风府"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the back of the neck, directly below the external occipital protuberance, in the depression between the trapezius muscles of the two sides. Note: with the person seated and the head tilted slightly back so that the trapezius relaxes, push a finger upward from the middle of the posterior hairline until it stops at the occipital bone.",
+    "zh": "督脉。在颈后部，枕外隆凸直下，两侧斜方肌之间凹陷中。注：正坐，头稍仰，使项部斜方肌松弛，从项后发际正中上推至枕骨而止即是本穴。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the nuchal ligament in the midline between the two trapezius and semispinalis capitis muscles; the rectus capitis posterior minor on each side; the posterior atlanto-occipital membrane; and, deep to the membrane, the dura and the junction of the brainstem and spinal cord.",
+    "zh": "皮肤和皮下组织；中线上的项韧带，两旁是斜方肌和头半棘肌；两侧的头后小直肌；寰枕后膜；膜的深面是硬脑膜以及脑干与脊髓的交界处。"
+   },
+   "target": {
+    "en": "The point lies in the midline gap between the occipital bone and the posterior arch of the atlas. No muscle belly lies in the midline; the rectus capitis posterior minor lies just beside it.",
+    "zh": "本穴位于枕骨与寰椎后弓之间的中线间隙。中线上没有肌腹，头后小直肌紧邻其两旁。"
+   },
+   "howToFind": {
+    "en": "Follow the note in the standard: slide a finger up the midline from the hairline until the occipital bone stops it. The external occipital protuberance is the bump directly above.",
+    "zh": "按标准的注来取：手指从发际沿中线向上推，被枕骨挡住处即是。枕外隆凸是其正上方的隆起。"
+   },
+   "safety": {
+    "en": "Only the posterior atlanto-occipital membrane and the dura separate this gap from the lower brainstem and upper spinal cord. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "这个间隙与延髓下部和脊髓上端之间只隔着寰枕后膜和硬脑膜。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "cx-kenhub-craniovertebral",
+    "cx-tma-suboccipital",
+    "cx-kenhub-rcp-minor",
+    "cx-tma-cervical-spine"
+   ]
+  },
+  {
+   "id": "gb20",
+   "code": "GB20",
+   "name": {
+    "en": "Fengchi",
+    "zh": "风池"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. WHO 2008: In the anterior region of the neck, inferior to the occipital bone, in the depression between the origins of sternocleidomastoid and the trapezius muscles. Note (translation of GB/T 12346-2021): on both sides below the occipital bone, level with GV16, in the depression between the sternocleidomastoid and the trapezius.",
+    "zh": "足少阳胆经。在项部，枕骨之下，胸锁乳突肌上端与斜方肌上端之间的凹陷中。注：项部枕骨下两侧，横平风府（GV16），胸锁乳突肌与斜方肌两肌之间凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the gap between the upper ends of the sternocleidomastoid and the trapezius; the splenius capitis; the semispinalis capitis; and, deepest, the suboccipital muscles around the suboccipital triangle, which holds the vertebral artery and the suboccipital nerve. The greater occipital nerve and the occipital artery reach the scalp medial to the point, and the lesser occipital nerve passes lateral to it.",
+    "zh": "皮肤和皮下组织；胸锁乳突肌上端与斜方肌上端之间的间隙；头夹肌；头半棘肌；最深处是枕下三角周围的枕下肌，三角内有椎动脉和枕下神经。枕大神经和枕动脉在本穴内侧到达头皮，枕小神经在本穴外侧经过。"
+   },
+   "target": {
+    "en": "The point lies over the splenius capitis and semispinalis capitis and, deep to them, over the upper lateral corner of the suboccipital region. No source used here assigns a named trigger point to GB20 itself.",
+    "zh": "本穴位于头夹肌和头半棘肌表面，其深面对应枕下区的外上角。本章所用资料没有把某个具体触发点对应到风池本身。"
+   },
+   "howToFind": {
+    "en": "Find the mastoid process behind the ear and the midline hollow under the occiput (GV16). Slide a finger along the lower edge of the occipital bone between them. It drops into a hollow between two muscle edges: the sternocleidomastoid laterally and the trapezius medially. Turning the head against resistance makes the edge of the sternocleidomastoid stand out.",
+    "zh": "先找到耳后的乳突和枕骨下正中的凹陷（风府）。手指沿两者之间的枕骨下缘滑动，会落入两条肌缘之间的凹陷：外侧是胸锁乳突肌，内侧是斜方肌。抗阻转头时胸锁乳突肌的边缘会更明显。"
+   },
+   "safety": {
+    "en": "Deep to the point lie the vertebral artery on the posterior arch of the atlas and, further in, the vertebral canal at the foramen magnum. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "本穴深面有位于寰椎后弓上的椎动脉，更深处是枕骨大孔处的椎管。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "cx-kenhub-splenius-capitis",
+    "cx-tma-suboccipital",
+    "cx-radiopaedia-gon",
+    "cx-radiopaedia-vertebral-artery"
+   ]
+  }
+ ],
+ "page": {
+  "eyebrow": {
+   "en": "DPT study library · Basal ganglia and cerebellum chapter",
+   "zh": "DPT 学习知识库 · 基底节与小脑章节"
+  },
+  "subtitle": {
+   "en": "Two side loops that shape every movement",
+   "zh": "调控每一个动作的两个旁路环路"
+  },
+  "lead": {
+   "en": "Location → connections → movement → clinic → review",
+   "zh": "位置 → 联系 → 动作 → 临床 → 复习"
+  },
+  "sidebarNote": {
+   "en": "Sixteen structure cards, the three basal ganglia pathways, the cerebellar peduncles and the crossed loop, blood supply, bedside tests and five acupoints.",
+   "zh": "16 张结构卡片、基底节三条通路、小脑脚与交叉环路、血供、床旁检查和 5 个穴位。"
+  },
+  "footer": {
+   "en": "Figures are drawn on brain and skull outlines projected from the Z-Anatomy 3D model (CC BY-SA 4.0); nuclei the model lacks are drawn as schematics.",
+   "zh": "配图画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的脑和颅骨轮廓上；模型里没有的核团用示意画法。"
+  }
+ },
+ "modelLinks": []
+}

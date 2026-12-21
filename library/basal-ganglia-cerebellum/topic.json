@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "id": "basal-ganglia-cerebellum",
+  "title": {
+    "en": "Basal ganglia and cerebellum",
+    "zh": "基底节与小脑"
+  },
+  "summary": {
+    "en": "The basal ganglia and the cerebellum: nuclei, lobes and peduncles, the direct, indirect and hyperdirect pathways, the crossed cerebellar loop, blood supply, movement disorders and ataxia, bedside tests and review.",
+    "zh": "基底节与小脑：核团、分叶和小脑脚，直接、间接和超直接通路，交叉的小脑环路，血供，运动障碍与共济失调，床旁检查与复习。"
+  },
+  "region": {
+    "en": "Brain: subcortical motor control",
+    "zh": "脑：皮质下运动调控"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": false,
+    "defaultTerm": null,
+    "terms": []
+  },
+  "structures": [
+    {
+      "id": "caudate-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Caudate nucleus",
+        "zh": "尾状核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "caudate"
+      ]
+    },
+    {
+      "id": "putamen",
+      "kind": "landmark",
+      "name": {
+        "en": "Putamen",
+        "zh": "壳核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "globus-pallidus",
+      "kind": "landmark",
+      "name": {
+        "en": "Globus pallidus",
+        "zh": "苍白球"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "gpi",
+        "gpe"
+      ]
+    },
+    {
+      "id": "subthalamic-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Subthalamic nucleus",
+        "zh": "底丘脑核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "stn"
+      ]
+    },
+    {
+      "id": "substantia-nigra",
+      "kind": "landmark",
+      "name": {
+        "en": "Substantia nigra",
+        "zh": "黑质"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "snc",
+        "snr"
+      ]
+    },
+    {
+      "id": "striatum",
+      "kind": "landmark",
+      "name": {
+        "en": "Striatum",
+        "zh": "纹状体"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "striatal"
+      ]
+    },
+    {
+      "id": "lentiform-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Lentiform nucleus",
+        "zh": "豆状核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "nucleus-accumbens",
+      "kind": "landmark",
+      "name": {
+        "en": "Nucleus accumbens",
+        "zh": "伏隔核"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "internal-capsule",
+      "kind": "landmark",
+      "name": {
+        "en": "Internal capsule",
+        "zh": "内囊"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "thalamus",
+      "kind": "landmark",
+      "name": {
+        "en": "Thalamus",
+        "zh": "丘脑"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "thalamic"
+      ]
+    },
+    {
+      "id": "red-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Red nucleus",
+        "zh": "红核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vermis",
+      "kind": "landmark",
+      "name": {
+        "en": "Vermis",
+        "zh": "蚓部"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flocculonodular-lobe",
+      "kind": "landmark",
+      "name": {
+        "en": "Flocculonodular lobe",
+        "zh": "绒球小结叶"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "flocculus",
+      "kind": "landmark",
+      "name": {
+        "en": "Flocculus",
+        "zh": "绒球"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cerebellar-tonsil",
+      "kind": "landmark",
+      "name": {
+        "en": "Cerebellar tonsil",
+        "zh": "小脑扁桃体"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "tonsil"
+      ]
+    },
+    {
+      "id": "anterior-lobe",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior lobe",
+        "zh": "前叶"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-lobe",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior lobe",
+        "zh": "后叶"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "primary-fissure",
+      "kind": "landmark",
+      "name": {
+        "en": "Primary fissure",
+        "zh": "原裂"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "dentate-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Dentate nucleus",
+        "zh": "齿状核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "dentate"
+      ]
+    },
+    {
+      "id": "interposed-nuclei",
+      "kind": "landmark",
+      "name": {
+        "en": "Interposed nuclei",
+        "zh": "中间核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "interposed"
+      ]
+    },
+    {
+      "id": "fastigial-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Fastigial nucleus",
+        "zh": "顶核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "fastigial"
+      ]
+    },
+    {
+      "id": "vestibular-nuclei",
+      "kind": "landmark",
+      "name": {
+        "en": "Vestibular nuclei",
+        "zh": "前庭神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pontine-nuclei",
+      "kind": "landmark",
+      "name": {
+        "en": "Pontine nuclei",
+        "zh": "脑桥核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "inferior-olive",
+      "kind": "landmark",
+      "name": {
+        "en": "Inferior olive",
+        "zh": "下橄榄核"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "purkinje-cell",
+      "kind": "landmark",
+      "name": {
+        "en": "Purkinje cell",
+        "zh": "浦肯野细胞"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "purkinje"
+      ]
+    },
+    {
+      "id": "fourth-ventricle",
+      "kind": "landmark",
+      "name": {
+        "en": "Fourth ventricle",
+        "zh": "第四脑室"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "tentorium-cerebelli",
+      "kind": "landmark",
+      "name": {
+        "en": "Tentorium cerebelli",
+        "zh": "小脑幕"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "tentorium"
+      ]
+    },
+    {
+      "id": "superior-cerebellar-artery",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior cerebellar artery",
+        "zh": "小脑上动脉"
+      },
+      "chapters": [
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "sca"
+      ]
+    },
+    {
+      "id": "anterior-inferior-cerebellar-artery",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior inferior cerebellar artery",
+        "zh": "小脑下前动脉"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "aica"
+      ]
+    },
+    {
+      "id": "posterior-inferior-cerebellar-artery",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior inferior cerebellar artery",
+        "zh": "小脑下后动脉"
+      },
+      "chapters": [
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "pica"
+      ]
+    },
+    {
+      "id": "lenticulostriate-arteries",
+      "kind": "landmark",
+      "name": {
+        "en": "Lenticulostriate arteries",
+        "zh": "豆纹动脉"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "recurrent-artery-of-heubner",
+      "kind": "landmark",
+      "name": {
+        "en": "Recurrent artery of Heubner",
+        "zh": "Heubner 返动脉"
+      },
+      "chapters": [
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "heubner"
+      ]
+    },
+    {
+      "id": "external-occipital-protuberance",
+      "kind": "landmark",
+      "name": {
+        "en": "External occipital protuberance",
+        "zh": "枕外隆凸"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-cerebellar-peduncle",
+      "kind": "nerve",
+      "name": {
+        "en": "Superior cerebellar peduncle",
+        "zh": "小脑上脚"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "superior peduncle"
+      ]
+    },
+    {
+      "id": "middle-cerebellar-peduncle",
+      "kind": "nerve",
+      "name": {
+        "en": "Middle cerebellar peduncle",
+        "zh": "小脑中脚"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "middle peduncle"
+      ]
+    },
+    {
+      "id": "inferior-cerebellar-peduncle",
+      "kind": "nerve",
+      "name": {
+        "en": "Inferior cerebellar peduncle",
+        "zh": "小脑下脚"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "inferior peduncle"
+      ]
+    },
+    {
+      "id": "posterior-spinocerebellar-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Posterior spinocerebellar tract",
+        "zh": "脊髓小脑后束"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-spinocerebellar-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Anterior spinocerebellar tract",
+        "zh": "脊髓小脑前束"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cuneocerebellar-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Cuneocerebellar tract",
+        "zh": "楔小脑束"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "corticospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Corticospinal tract",
+        "zh": "皮质脊髓束"
+      },
+      "chapters": [
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "corticospinal"
+      ]
+    },
+    {
+      "id": "rubrospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Rubrospinal tract",
+        "zh": "红核脊髓束"
+      },
+      "chapters": [
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "rubrospinal"
+      ]
+    },
+    {
+      "id": "mossy-fiber",
+      "kind": "nerve",
+      "name": {
+        "en": "Mossy fiber",
+        "zh": "苔藓纤维"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "mossy"
+      ]
+    },
+    {
+      "id": "climbing-fiber",
+      "kind": "nerve",
+      "name": {
+        "en": "Climbing fiber",
+        "zh": "攀缘纤维"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "climbing"
+      ]
+    },
+    {
+      "id": "ansa-lenticularis",
+      "kind": "nerve",
+      "name": {
+        "en": "Ansa lenticularis",
+        "zh": "豆状核袢"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "occipital-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Occipital bone",
+        "zh": "枕骨"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "occipital squama"
+      ]
+    },
+    {
+      "id": "gv17",
+      "kind": "acupoint",
+      "name": {
+        "en": "Naohu",
+        "zh": "脑户"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "bl9",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yuzhen",
+        "zh": "玉枕"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gb19",
+      "kind": "acupoint",
+      "name": {
+        "en": "Naokong",
+        "zh": "脑空"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv16",
+      "kind": "acupoint",
+      "name": {
+        "en": "Fengfu",
+        "zh": "风府"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gb20",
+      "kind": "acupoint",
+      "name": {
+        "en": "Fengchi",
+        "zh": "风池"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    }
+  ]
+}
