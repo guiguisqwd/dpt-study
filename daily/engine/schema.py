@@ -12,7 +12,7 @@ Schema dpt-daily-pack/2 (weekly plan, standards/daily/README.md): each chapter i
 has its block (codes.FORM_BLOCKS); the pack names the week's library chapter (DL-04).
 """
 import json, re
-from .paths import day_dir, build_dir, PAPERS, LIBRARY
+from .paths import day_dir, build_dir, cp_dir, PAPERS, LIBRARY
 from .render import load_pron
 from . import plan, codes
 
@@ -24,6 +24,8 @@ MUSCLE_KEYS = ["id", "en", "zh", "letter", "color", "figure", "o", "i", "n", "a"
 ACU_KEYS = ["name", "pinyin", "code", "loc", "loc_short", "layers", "safety", "muscles", "find"]
 BLOCK_TYPES = {"p", "h3", "fig", "html", "levels", "pitfall", "song", "muscle_cards", "acu_cards", "summary_tables", "pron_table", "flashcards", "sources"}
 BLOCK_TYPES_V2 = BLOCK_TYPES | {"flow", "case", "dialogue", "paper", "quiz", "listen", "spell", "notes", "oral", "due_cards", "chapter_link"}
+CP_SCHEMA = "dpt-checkpoint-pack/1"  # checkpoint packs (DL-16 to DL-19): one per library chapter, no date
+BLOCK_TYPES_CP = {"p", "h3", "fig", "html", "pitfall", "pron_table", "sources", "chapter_link", "cp"}
 
 
 def _pair(v, where, errs, need_zh=True):
@@ -38,6 +40,8 @@ def _pair(v, where, errs, need_zh=True):
 
 
 def validate(c, check_plan=True, check_figures=True):
+    if c.get("schema") == CP_SCHEMA:
+        return validate_checkpoint(c, check_figures)
     if c.get("schema") == "dpt-daily-pack/2":
         return validate_v2(c, check_plan, check_figures)
     errs = []
@@ -142,7 +146,7 @@ def _validate_chapters(c, check_figures):
             if t[0] not in pron:
                 errs.append(f"{w}: no pronunciation for key term {t[0]!r} (add to content.pronunciation or engine/data/pronunciation.json)")
         for b in ch.get("blocks", []):
-            if b.get("t") not in (BLOCK_TYPES_V2 if c["schema"] == "dpt-daily-pack/2" else BLOCK_TYPES):
+            if b.get("t") not in (BLOCK_TYPES_CP if c["schema"] == CP_SCHEMA else BLOCK_TYPES_V2 if c["schema"] == "dpt-daily-pack/2" else BLOCK_TYPES):
                 errs.append(f"{w}: unknown block type {b.get('t')}")
             if b.get("t") in ("p", "h3", "fig"):
                 _pair([b.get("en", ""), b.get("zh", "")], f"{w}.{b['t']}", errs)
@@ -168,7 +172,7 @@ def _validate_chapters(c, check_figures):
     if used_figs - declared - {None}:
         errs.append(f"figures shown but not declared: {sorted(used_figs - declared - {None})}")
     if check_figures:
-        res = build_dir(c["date"]) / "资源"
+        res = (cp_dir(c["chapter"]) / "build" if c["schema"] == CP_SCHEMA else build_dir(c["date"])) / "资源"
         have = {p.name[:2] for p in res.glob("*.svg")} if res.exists() else set()
         if declared - have:
             errs.append(f"figure files missing in build/资源: {sorted(declared - have)} (run the figures step)")
@@ -272,4 +276,66 @@ def validate_v2(c, check_plan=True, check_figures=True):
     _check_muscles(c, errs, MUSCLE_KEYS if uses_cards else ["id", "en", "zh", "o", "i", "n", "a", "sentence", "source"])
     if c["kind"] == "supplement" and not c.get("sources"):
         errs.append("sources: at least one [url, label]")
+    return errs + _validate_chapters(c, check_figures)
+
+
+# ---------------------------------------------------------------- dpt-checkpoint-pack/1 (DL-16 to DL-19)
+def chapter_anchors(chapter):
+    """Anchors a checkpoint may point back to on the chapter page: its parts and its muscle cards."""
+    p = LIBRARY / str(chapter) / "content.json"
+    if not p.exists():
+        return set()
+    d = json.loads(p.read_text(encoding="utf-8"))
+    return {s.get("anchor") or s["id"] for s in d.get("sections", [])} | {f"muscle-{m['id']}" for m in d.get("muscles", [])}
+
+
+def validate_checkpoint(c, check_figures=True):
+    """A checkpoint pack: the chapter (a big knowledge point) cut into groups of small checkpoints.
+    Each checkpoint says what to be able to do, asks one question, gives the answer and points back to the chapter."""
+    errs = []
+    for k in ["schema", "kind", "chapter", "chapter_name", "slug_zh", "title", "description", "today_line", "tags", "chapters", "sources"]:
+        if k not in c:
+            errs.append(f"missing top-level field: {k}")
+    if errs:
+        return errs
+    if c["kind"] != "checkpoint":
+        errs.append(f"kind must be checkpoint, got {c['kind']}")
+    if "date" in c or "week" in c:
+        errs.append("a checkpoint pack has no date and no week (DL-16)")
+    tags = c.get("tags", {})
+    if not tags.get("vertical") or not tags.get("horizontal"):
+        errs.append("tags.vertical and tags.horizontal (archive tags for later agents) are required")
+    text = json.dumps(c, ensure_ascii=False)
+    for w in BANNED:
+        if w in text:
+            errs.append(f"banned framing found: {w!r} (user: no public-health content)")
+    topic = LIBRARY / str(c["chapter"]) / "topic.json"
+    if not topic.exists():
+        errs.append(f"chapter {c['chapter']!r} is not a library chapter (DL-04)")
+    elif json.loads(topic.read_text(encoding="utf-8")).get("status") != "published":
+        errs.append(f"chapter {c['chapter']!r} is not published yet (DL-02)")
+    if not c.get("sources"):
+        errs.append("sources: at least one [url, label]")
+    anchors = chapter_anchors(c["chapter"])
+    seen = set()
+    for ch in c["chapters"]:
+        w = f"chapter {ch.get('id')}"
+        cps = [b for b in ch.get("blocks", []) if b.get("t") == "cp"]
+        if not cps:
+            errs.append(f"{w}: a group needs at least one checkpoint (cp block)")
+        for b in cps:
+            cid = str(b.get("id", ""))
+            where = f"{w}.cp {cid or '?'}"
+            if not re.fullmatch(r"[A-Z]\d\d", cid):
+                errs.append(f"{where}: id is a group letter plus two digits, e.g. A03")
+            if cid in seen:
+                errs.append(f"{where}: id used twice")
+            seen.add(cid)
+            for k in ("title", "can", "q", "a"):
+                _pair(b.get(k), f"{where}.{k}", errs)
+            ref = b.get("ref")
+            if not isinstance(ref, dict) or ref.get("anchor") not in anchors:
+                errs.append(f"{where}: ref.anchor must be a part or muscle card of the chapter page ({(ref or {}).get('anchor')!r} is not)")
+            else:
+                _pair(ref.get("label"), f"{where}.ref.label", errs)
     return errs + _validate_chapters(c, check_figures)

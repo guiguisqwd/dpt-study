@@ -20,6 +20,9 @@ APP = REPO / "library" / "shoulder" / "3d"         # the 3D app the ?term= links
 APP_SRC = APP / "src"
 PUBLIC_DAILY = REPO / "site" / "public" / "daily"  # website copy of every published pack
 CATALOG = DAILY / "catalog.json"
+CHECKPOINTS = DAILY / "checkpoints"                # checkpoint packs (DL-16): one folder per library chapter, no dates
+CP_PLAN = DAILY / "plan" / "checkpoints.json"      # which chapters have a checkpoint pack, in sending order
+PUBLIC_CP = PUBLIC_DAILY / "checkpoints"           # website copy of every published checkpoint pack
 
 # Mac archive (written by Claude through the device bridge; "~" = the user's home on the Mac)
 MAC_ROOT = "~/Documents/DPT-每日简报"
@@ -46,6 +49,8 @@ def load_content(date: str) -> dict:
 
 def out_name(content: dict) -> str:
     """Folder / file stem, e.g. 2026-10-07-第1天-肺经与胸前肌, weekly plan: 2026-10-12-第1周-肩袖穴位与肩袖肌."""
+    if content.get("kind") == "checkpoint":
+        return f"checkpoint-{content['chapter']}-{content['slug_zh']}"
     if content.get("kind") == "learning":
         return f"{content['date']}-第{content['day']}天-{content['slug_zh']}"
     if content.get("schema") == "dpt-daily-pack/2":
@@ -56,3 +61,8 @@ def out_name(content: dict) -> str:
 def build_dir(date: str) -> Path:
     """Everything generated for a day lives under days/<date>/build/ (committed: it is the record)."""
     return day_dir(date) / "build"
+
+
+def cp_dir(chapter: str) -> Path:
+    """A chapter's checkpoint pack: checkpoints/<chapter>/ (checkpoints.json, content.json, figures.py, build/)."""
+    return CHECKPOINTS / chapter

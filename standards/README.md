@@ -7,7 +7,7 @@
 | 块 | 规则 | 产出位置 |
 | --- | --- | --- |
 | ① 解剖知识库：生成好的大内容，按部位分章 | [library/](./library/rules.md)：章节模板、写法、图示、3D、制作步骤、检查清单 | `library/<id>/` |
-| ② 每日学习：周日学一章，周一到周六按计划补全（新内容 + 旧的夯实） | [daily/README.md](./daily/README.md)：一周节奏和取材规程 DL-xx、内容清单 N-x / O-x、形式清单 F-x；学习计划 `daily/plan/weeks.json` | `daily/` |
+| ② 每日学习：周日学一章，周一到周六按计划补全（新内容 + 旧的夯实）；2026-12-20 起改为按章节出 checkpoint 包，不按日期（DL-16 至 DL-19） | [daily/README.md](./daily/README.md)：一周节奏和取材规程 DL-xx、内容清单 N-x / O-x、形式清单 F-x；学习计划 `daily/plan/weeks.json`，checkpoint 计划 `daily/plan/checkpoints.json` | `daily/` |
 
 ## 四层结构
 

@@ -51,7 +51,30 @@ def weekly(c):
     return c.get("schema") == "dpt-daily-pack/2"
 
 
+def checkpoint(c):
+    return c.get("kind") == "checkpoint"
+
+
+def cp_count(c):
+    return sum(1 for ch in c["chapters"] for b in ch.get("blocks", []) if b.get("t") == "cp")
+
+
+def cp_header_html(c):
+    """Checkpoint pack (DL-16): no date and no week; the header names the chapter and counts the checkpoints."""
+    n = cp_count(c)
+    right = (f'本章 <a href="{chapter_url(c["chapter"])}" target="_blank" rel="noreferrer">{html.escape(c.get("chapter_name", c["chapter"]))}</a>'
+             f' · {len(c["chapters"])} 个大知识点 · {n} 个 checkpoint')
+    sp = c.get("study_plan") or [[ch["toc"][1], ch["title"][1]] for ch in c["chapters"]]
+    plan_html = "".join(f"<div><b>{b}</b><span>{s}</span></div>" for b, s in sp)
+    return (f'<header class="page-header"><div class="eyebrow"><span>DPT 基础 · Checkpoint 包</span><span>{right}</span></div>'
+            f'<h1 lang="en">{c["title"]["en"]}<span lang="zh-Hans">{c["title"]["zh"]}</span></h1><p>{c["today_line"]}</p>'
+            f'<p class="cp-progress" data-total="{n}" aria-live="polite"><span lang="en">Passed</span> · <span lang="zh-Hans">已过关</span> <b class="cp-passed">0</b> / {n}</p>'
+            f'<div class="study-plan">{plan_html}</div></header>')
+
+
 def header_html(c):
+    if checkpoint(c):
+        return cp_header_html(c)
     date, day = c["date"], c.get("day")
     left = f"DPT 基础 · {date} {plan.weekday_zh(date)}"
     right = (f"第 {day} 天 / 60 · " if c.get("kind") == "learning" else "") + f"距 12 月 23 日还有 {plan.days_left(date)} 天"
@@ -73,14 +96,17 @@ def toc_html(c):
 
 def build(date):
     from .paths import load_content
-    c = load_content(date)
-    B = build_dir(date)
+    return build_content(load_content(date), build_dir(date), date)
+
+
+def build_content(c, B, date):
+    """Build one pack from its content into B. `date` is the pack's date; a checkpoint pack passes its chapter id."""
     assets_dir = B / "资源"
     figs = {p.name[:2]: p.name for p in sorted(assets_dir.glob("*.svg"))}
     due = None
     if any(b.get("t") == "due_cards" for ch in c["chapters"] for b in ch.get("blocks", [])):
         from . import cards
-        due = cards.due(date)
+        due = cards.due(date)  # daily packs only: a checkpoint pack has no due_cards block
     secs = render_sections(c, figs, B / "sections", due)
     terms = _terms()
     pattern = re.compile(r"(?<![A-Za-z])(?:" + "|".join(re.escape(k) for k in sorted(terms, key=len, reverse=True)) + r")(?![A-Za-z])", re.I)
@@ -124,16 +150,18 @@ def build(date):
     shell = (TEMPLATES / "reading-shell.html").read_text(encoding="utf-8")
     css = (TEMPLATES / "reading.css").read_text(encoding="utf-8")
     first = c["chapters"][0]
-    brand = c.get("brand") or (f"第 {c['week']} 周 · {plan.weekday_zh(date)}" if weekly(c) else f"第 {c.get('day')} 天")
-    rep = {"{{PAGE_TITLE}}": c.get("page_title") or (f"第 {c['day']} 天｜{c['title']['zh']}" if c.get("kind") == "learning"
+    brand = c.get("brand") or ("Checkpoint 包" if checkpoint(c) else f"第 {c['week']} 周 · {plan.weekday_zh(date)}" if weekly(c) else f"第 {c.get('day')} 天")
+    rep = {"{{PAGE_TITLE}}": c.get("page_title") or (f"Checkpoint｜{c['title']['zh']}" if checkpoint(c) else f"第 {c['day']} 天｜{c['title']['zh']}" if c.get("kind") == "learning"
                                                      else f"第 {c['week']} 周 {plan.weekday_zh(date)}｜{c['title']['zh']}" if weekly(c) else c["title"]["zh"]),
            "{{DESCRIPTION}}": html.escape(c.get("description", ""), quote=True),
            "{{SKIP}}": f'<a class="skip" href="#{first["id"]}">跳到{first.get("skip_label", first["toc"][1])}</a>',
            "{{BRAND}}": f'<a class="home-link" href="{SITE_BASE}study.html">← Study home · 学习首页</a><div class="brand">{brand}<small>{c.get("brand_sub") or c["title"]["zh"]}</small></div>',
            "{{TOC}}": toc_html(c), "{{NCH}}": str(len(c["chapters"])), "{{HEADER}}": header_html(c),
-           "{{FOOTER}}": c.get("footer") or f"DPT 基础 · {c['date']} · 定位依据 GB/T 12346；层次为学习用的简化描述，不代表进针方向或深度。",
-           "{{KEY}}": f"dpt-day-{c['date']}:",
-           "{{SIDEBAR_NOTE}}": "学法：周日学一章，周一到周六补全这一章（新内容 + 旧的夯实）。" if weekly(c) else "进度目标：12 月 23 日前背完十四经穴 362 个和常用肌肉 157 块。"}
+           "{{FOOTER}}": c.get("footer") or (f"DPT 基础 · Checkpoint 包 · 事实取自知识库章节「{c.get('chapter_name', c['chapter'])}」；穴位层次为学习用的简化描述，不代表进针方向或深度。" if checkpoint(c)
+                                             else f"DPT 基础 · {c['date']} · 定位依据 GB/T 12346；层次为学习用的简化描述，不代表进针方向或深度。"),
+           "{{KEY}}": f"dpt-cp-{c['chapter']}:" if checkpoint(c) else f"dpt-day-{c['date']}:",
+           "{{SIDEBAR_NOTE}}": ("学法：一章是一个大知识点，拆成小 checkpoint；先自己答，再展开答案，会了就点“过关”。不按日期。" if checkpoint(c)
+                                else "学法：周日学一章，周一到周六补全这一章（新内容 + 旧的夯实）。" if weekly(c) else "进度目标：12 月 23 日前背完十四经穴 362 个和常用肌肉 157 块。")}
     page = shell
     for k, v in rep.items():
         page = page.replace(k, v)
@@ -147,7 +175,8 @@ def build(date):
     assert not bad, f"3D links to unknown terms: {bad}"
     stem = out_name(c)
     (B / f"{stem}.html").write_text(page, encoding="utf-8")
-    prefix = c.get("md_prefix") or f"# {rep['{{PAGE_TITLE}}']}\n\nDPT 基础 · {c['date']} · {c['title']['en']}\n"
+    prefix = c.get("md_prefix") or (f"# {rep['{{PAGE_TITLE}}']}\n\nDPT 基础 · Checkpoint 包 · {c['title']['en']}\n" if checkpoint(c)
+                                    else f"# {rep['{{PAGE_TITLE}}']}\n\nDPT 基础 · {c['date']} · {c['title']['en']}\n")
     md = prefix + "\n\n" + "\n\n".join(md_chapters) + "\n\n---\n\n" + rep["{{FOOTER}}"] + "\n"
     for path in re.findall(r"!\[[^]]*\]\(([^)]+)\)", md):
         assert (B / path).exists(), path

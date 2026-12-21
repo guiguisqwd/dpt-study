@@ -1,0 +1,17 @@
+{
+ "schema": "dpt-checkpoint-plan/1",
+ "rules": "standards/daily/README.md（DL-16 至 DL-19）",
+ "decided": "gui 2026-12-20：不按日期排，把大知识点（章节）拆成小的知识点 checkpoint；已发布的十章全做，先发已学的四章（肩袖、腰椎、胸腹盆底、头面部与颞下颌关节），再发另外六章。之后知识库每发布一章，就接着出它的 checkpoint 包。",
+ "order": [
+  "shoulder",
+  "lumbar",
+  "thorax-abdomen",
+  "tmj",
+  "hip",
+  "elbow",
+  "knee",
+  "wrist-hand",
+  "ankle-foot",
+  "cervical"
+ ]
+}

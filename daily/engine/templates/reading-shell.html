@@ -44,6 +44,13 @@ function paintDone(){var n=0;document.querySelectorAll('.mark-done').forEach(fun
  var c=document.getElementById('done-count');if(c)c.textContent=n;}
 document.querySelectorAll('.mark-done').forEach(function(b){b.addEventListener('click',function(){done[b.dataset.chapter]=!done[b.dataset.chapter];set('done',done);paintDone();});});
 paintDone();
+/* checkpoints (DL-17): "passed" is remembered in this browser */
+var passed=get('cp',{});
+function paintCp(){var n=0;document.querySelectorAll('.cp-pass').forEach(function(b){var d=!!passed[b.dataset.cp];if(d)n++;b.classList.toggle('is-passed',d);b.closest('.cp-card').classList.toggle('is-passed',d);
+ b.innerHTML=d?'<span lang="en">Passed</span> · <span lang="zh-Hans">已过关 ✓（再点一次取消）</span>':'<span lang="en">Passed</span> · <span lang="zh-Hans">过关</span>';});
+ document.querySelectorAll('.cp-passed').forEach(function(c){c.textContent=n;});}
+document.querySelectorAll('.cp-pass').forEach(function(b){b.addEventListener('click',function(){passed[b.dataset.cp]=!passed[b.dataset.cp];set('cp',passed);paintCp();});});
+paintCp();
 /* progress bar */
 var bar=document.getElementById('read-progress');
 function prog(){var h=document.documentElement;var p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);bar.style.width=(Math.min(1,Math.max(0,p))*100)+'%';}

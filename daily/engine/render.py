@@ -55,6 +55,9 @@ class WeeklyBlocks:
     def b_chapter_link(self, b):
         cid, name = self.c["chapter"], self.c.get("chapter_name", self.c["chapter"])
         url = chapter_url(cid)
+        if self.c.get("kind") == "checkpoint":  # no week: the pack belongs to the chapter itself (DL-16)
+            return (f'<p class="model-link-row chapter-link">{link(url, "Open the chapter · 打开本章：" + E(name))}</p>',
+                    f"[Open the chapter · 打开本章：{name}]({url})\n")
         return (f'<p class="model-link-row chapter-link">{link(url, "Open this week&#39;s chapter · 打开本周章节：" + E(name))}</p>',
                 f"[Open this week's chapter · 打开本周章节：{name}]({url})\n")
 
@@ -128,6 +131,27 @@ class WeeklyBlocks:
 
     def b_oral(self, b):
         return self._prompt_answer(b, "oral", "Say it aloud from memory", "口述", False)
+
+    def b_cp(self, b):
+        """One checkpoint (DL-17): a small knowledge point with what to be able to do, one self-test question,
+        its answer, where to reread it in the chapter, and a "passed" button the page remembers."""
+        cid = b["id"]
+        te, tz = b["title"]; ce, cz = b["can"]; qe, qz = b["q"]; ae, az = b["a"]
+        ref_h = ref_m = ""
+        if b.get("ref"):
+            re_, rz = b["ref"]["label"]
+            url = chapter_url(self.c["chapter"]) + "#" + b["ref"]["anchor"]
+            ref_h = f'<p class="cp-ref">{link(url, "Reread · 回到章节：" + E(re_) + " · " + E(rz))}</p>'
+            ref_m = f"[Reread · 回到章节：{re_} · {rz}]({url})\n\n"
+        h = (f'<article class="cp-card" id="cp-{EA(cid)}" data-cp="{EA(cid)}"><header class="cp-head"><span class="cp-id">{E(cid)}</span>'
+             f'<h4><span lang="en">{E(te)}</span><span class="translation" lang="zh-Hans">{E(tz)}</span></h4></header>'
+             f'<div class="bilingual-pair cp-can"><p lang="en"><b>You can:</b> {ce}</p><p class="translation" lang="zh-Hans"><b>要会：</b>{cz}</p></div>'
+             f'<details class="quiz checkpoint-q"><summary><span class="question-pair"><span lang="en">{qe}</span><span lang="zh-Hans">{qz}</span></span>'
+             f'<span class="quiz-toggle">Show answer · 展开答案</span></summary><div class="bilingual-pair"><p lang="en">{ae}</p><p class="translation" lang="zh-Hans">{az}</p></div>{ref_h}</details>'
+             f'<button type="button" class="cp-pass" data-cp="{EA(cid)}"><span lang="en">Passed</span> · <span lang="zh-Hans">过关</span></button></article>')
+        m = (f"#### {cid} {te}｜{tz}\n\n**You can:** {strip(ce)}<br>**要会：** {strip(cz)}\n\n**Q.** {strip(qe)}<br>{strip(qz)}\n\n"
+             f"<details><summary>Answer 答案</summary>\n\n{strip(ae)}<br>{strip(az)}\n\n{ref_m}</details>\n")
+        return h, m
 
     def b_due_cards(self, b):
         if not self.due:
@@ -208,6 +232,10 @@ class Renderer(WeeklyBlocks):
     def _before(self, H, M, cid, goals, terms):
         g = "".join(f'<li><span lang="en">{a}</span><span class="translation" lang="zh-Hans">{b}</span></li>' for a, b in goals)
         t = "".join(self.term_html(*tm) for tm in terms)
+        if self.c.get("kind") == "checkpoint" and not terms:  # key terms would give answers away: they sit in a pron_table after the checkpoints
+            H.append(f'<div class="before-read"><div class="before-goals"><p class="kicker"><span lang="en">After these checkpoints you can</span> <span lang="zh-Hans">过完这组 checkpoint，你能够</span> · <span class="read-time" data-chapter="{cid}"></span></p><ol>{g}</ol></div></div>')
+            M.append("> **After these checkpoints you can｜过完这组 checkpoint，你能够**\n" + "".join(f"> {i+1}. {a}<br>{b}\n" for i, (a, b) in enumerate(goals)))
+            return
         H.append(f'<div class="before-read"><div class="before-goals"><p class="kicker"><span lang="en">After this chapter you can</span> <span lang="zh-Hans">读完本章，你能够</span> · <span class="read-time" data-chapter="{cid}"></span></p><ol>{g}</ol></div>'
                  f'<div class="before-terms"><p class="kicker"><span lang="en">Key terms</span> <span lang="zh-Hans">关键词（点按钮听发音）</span></p><div class="term-list">{t}</div></div></div>')
         M.append("> **After this chapter you can｜读完本章，你能够**\n" + "".join(f"> {i+1}. {a}<br>{b}\n" for i, (a, b) in enumerate(goals)) +
