@@ -14,7 +14,7 @@ This pack cuts the chapter “Back and lumbar spine” into 34 big points and 22
 
 这个包把「背部与腰椎」这一章拆成 34 个大知识点、227 个小 checkpoint。每一个都先自己说出或写下答案，再展开对照；不看也答对了，才点“过关”。页面会记住你过了哪些。
 
-[Open the chapter · 打开本章：背部与腰椎 Back and lumbar spine](https://guiguisqwd.github.io/dpt-study/topics/lumbar/index.html)
+[Open the chapter · 打开本章：Back and lumbar spine 背部与腰椎](https://guiguisqwd.github.io/dpt-study/topics/lumbar/index.html)
 
 #### A01 Recognising a lumbar vertebra｜辨认腰椎
 
@@ -304,7 +304,7 @@ Disorders that normally affect L5 will then affect L4 with sacralization or L6 w
 | Sacral promontory 骶骨岬 | SAK-ruhl PRAH-muhn-tor-ee | /ˈsækrəl ˈprɑmənˌtɔri/ | [link](https://www.merriam-webster.com/medical/promontory) |
 | Median sacral crest 骶正中嵴 | MEE-dee-uhn SAK-ruhl KREST | /ˈmidiən ˈsækrəl ˈkrɛst/ | [link](https://www.merriam-webster.com/medical/sacral) |
 | Posterior sacral foramina 骶后孔 | poh-STEER-ee-er SAK-ruhl fuh-RAM-uh-nuh | /poʊˈstɪriər ˈsækrəl fəˈræmənə/ | [link](https://www.merriam-webster.com/medical/foramen) |
-| Lordosis 前凸（腰椎前凸） | lor-DOH-suhs | /lɔrˈdoʊsəs/ | [link](https://www.merriam-webster.com/medical/lordosis) |
+| Lordosis 前凸 | lor-DOH-suhs | /lɔrˈdoʊsəs/ | [link](https://www.merriam-webster.com/medical/lordosis) |
 | Iliac crest 髂嵴 | IL-ee-ak KREST | /ˈɪliˌæk krɛst/ | [link](https://www.merriam-webster.com/medical/iliac) |
 | Posterior superior iliac spine 髂后上棘 | poh-STEER-ee-er suh-PEER-ee-er IL-ee-ak SPYNE | /poʊˈstɪriər səˈpɪriər ˈɪliˌæk spaɪn/ | [link](https://www.merriam-webster.com/medical/iliac) |
 
@@ -1357,7 +1357,7 @@ Pain from the facet joint capsule and synovial folds is carried by the medial br
 | Lateral branch 外侧支 | LAT-er-uhl BRANCH | /ˈlætərəl ˈbræntʃ/ | [link](https://www.merriam-webster.com/medical/lateral) |
 | Transverse process 横突 | trans-VURS PRAH-ses | /trænsˈvɝs ˈprɑsɛs/ | [link](https://www.merriam-webster.com/medical/transverse) |
 | Superior articular process 上关节突 | suh-PEER-ee-er ar-TIK-yuh-ler PRAH-ses | /səˈpɪriər ɑrˈtɪkjələr ˈprɑsɛs/ | [link](https://www.merriam-webster.com/medical/articular) |
-| Lamina 椎弓板 | LAM-uh-nuh | /ˈlæmənə/ | [link](https://www.merriam-webster.com/medical/lamina) |
+| Lamina 椎板 | LAM-uh-nuh | /ˈlæmənə/ | [link](https://www.merriam-webster.com/medical/lamina) |
 | Multifidus 多裂肌 | mul-TIF-uh-duhs | /ˌmʌlˈtɪfədəs/ | [link](https://www.merriam-webster.com/medical/multifidus) |
 | Interspinous ligament 棘间韧带 | in-ter-SPY-nuhs LIG-uh-muhnt | /ˌɪntərˈspaɪnəs ˈlɪɡəmənt/ | [link](https://www.merriam-webster.com/medical/interspinous) |
 | Zygapophyseal joint 关节突关节 | zy-guh-pah-fuh-SEE-uhl JOYNT | /ˌzaɪɡəˌpɑfəˈsiəl ˈdʒɔɪnt/ | [link](https://www.merriam-webster.com/medical/zygapophysis) |
@@ -2803,7 +2803,7 @@ Maitland proposed the test to assess the mechanosensitivity of the neuromeningea
 | Radiculopathy 神经根病 | ruh-dik-yuh-LAH-puh-thee | /rəˌdɪkjəˈlɑpəθi/ | [link](https://www.merriam-webster.com/medical/radiculopathy) |
 | Intervertebral foramen 椎间孔 | in-ter-VUR-tuh-bruhl fuh-RAY-muhn | /ˌɪntərˈvɝtəbrəl fəˈreɪmən/ | [link](https://www.merriam-webster.com/medical/intervertebral) |
 | Vertebral canal 椎管 | vur-TEE-bruhl kuh-NAL | /ˌvɝˈtibrəl kəˈnæl/ | [link](https://www.merriam-webster.com/medical/vertebral) |
-| Flexion 屈曲 | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
+| Flexion 前屈（屈曲） | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
 
 
 
@@ -2952,7 +2952,7 @@ As reported by Physiopedia, with 3 of 5 positive the sensitivity is 0.91 and the
 | Iliac crest 髂嵴 | IL-ee-ak KREST | /ˈɪliˌæk krɛst/ | [link](https://www.merriam-webster.com/medical/iliac) |
 | Sacrum 骶骨 | SAK-ruhm | /ˈsækrəm/ | [link](https://www.merriam-webster.com/medical/sacrum) |
 | Adduction 内收 | uh-DUK-shuhn | /əˈdʌkʃən/ | [link](https://www.merriam-webster.com/dictionary/adduction) |
-| Flexion 屈曲 | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
+| Flexion 前屈（屈曲） | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
 
 
 
@@ -3473,7 +3473,7 @@ The findings point to the S1 nerve root: its ISNCSCI key sensory point is the la
 | Dermatome 皮节 | DUR-muh-tohm | /ˈdɝməˌtoʊm/ | [link](https://www.merriam-webster.com/medical/dermatome) |
 | Myotome 肌节 | MY-uh-tohm | /ˈmaɪəˌtoʊm/ | [link](https://www.merriam-webster.com/medical/myotome) |
 | Radiculopathy 神经根病 | ruh-dik-yuh-LAH-puh-thee | /rəˌdɪkjəˈlɑpəθi/ | [link](https://www.merriam-webster.com/medical/radiculopathy) |
-| Flexion 屈曲 | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
+| Flexion 前屈（屈曲） | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
 | Adduction 内收 | uh-DUK-shuhn | /əˈdʌkʃən/ | [link](https://www.merriam-webster.com/dictionary/adduction) |
 
 
@@ -3528,7 +3528,7 @@ The T12 spinous process lies midway between the line joining the inferior angles
 
 </details>
 
-#### AE04 GV4 Mingmen (命门)｜GV4 Mingmen（命门）
+#### AE04 GV4 Mingmen (命门)
 
 **You can:** Locate GV4 Mingmen (命门) and name the layers beneath it as a learning reference.<br>**要会：** 说出 GV4 Mingmen（命门）的定位，并说出其深面的层次（仅作学习参照）。
 
@@ -3542,7 +3542,7 @@ GV4 Mingmen (命门) is on the Governor Vessel, in the lumbar region, in the dep
 
 </details>
 
-#### AE05 GV3 Yaoyangguan (腰阳关)｜GV3 Yaoyangguan（腰阳关）
+#### AE05 GV3 Yaoyangguan (腰阳关)
 
 **You can:** Locate GV3 Yaoyangguan (腰阳关) and name the layers beneath it as a learning reference.<br>**要会：** 说出 GV3 Yaoyangguan（腰阳关）的定位，并说出其深面的层次（仅作学习参照）。
 
@@ -3579,7 +3579,7 @@ GV3 Yaoyangguan (腰阳关) is on the Governor Vessel, in the lumbar region, in 
 > **After these checkpoints you can｜过完这组 checkpoint，你能够**
 > 1. State the location of BL23, BL24, BL25, BL26, BL52 and EX-B2 and the structures beneath each, as a learning reference.<br>说出肾俞、气海俞、大肠俞、关元俞、志室和夹脊的定位，以及各穴深面的结构（仅作学习参照）。
 
-#### AF01 BL23 Shenshu (肾俞)｜BL23 Shenshu（肾俞）
+#### AF01 BL23 Shenshu (肾俞)
 
 **You can:** Locate BL23 Shenshu (肾俞), name the muscles beneath it and say which of them the kidney lies ventral to, as a learning reference.<br>**要会：** 说出 BL23 Shenshu（肾俞）的定位、其深面的肌肉，以及肾位于其中哪块肌肉的腹侧（仅作学习参照）。
 
@@ -3593,7 +3593,7 @@ BL23 Shenshu (肾俞) is on the Bladder Meridian of Foot-Taiyang, in the lumbar 
 
 </details>
 
-#### AF02 BL24 Qihaishu (气海俞)｜BL24 Qihaishu（气海俞）
+#### AF02 BL24 Qihaishu (气海俞)
 
 **You can:** Locate BL24 Qihaishu (气海俞) and explain its relation to the kidney as a learning reference.<br>**要会：** 说出 BL24 Qihaishu（气海俞）的定位，并说明它与肾的关系（仅作学习参照）。
 
@@ -3607,7 +3607,7 @@ BL24 Qihaishu (气海俞) is on the Bladder Meridian of Foot-Taiyang, in the lum
 
 </details>
 
-#### AF03 BL25 Dachangshu (大肠俞)｜BL25 Dachangshu（大肠俞）
+#### AF03 BL25 Dachangshu (大肠俞)
 
 **You can:** Locate BL25 Dachangshu (大肠俞), name the midline point on its level and relate the level to nearby organs, as a learning reference.<br>**要会：** 说出 BL25 Dachangshu（大肠俞）的定位、同一水平的正中线穴位，以及此平面与邻近器官的关系（仅作学习参照）。
 
@@ -3621,7 +3621,7 @@ BL25 Dachangshu (大肠俞) is on the Bladder Meridian of Foot-Taiyang, in the l
 
 </details>
 
-#### AF04 BL26 Guanyuanshu (关元俞)｜BL26 Guanyuanshu（关元俞）
+#### AF04 BL26 Guanyuanshu (关元俞)
 
 **You can:** Locate BL26 Guanyuanshu (关元俞) and name the deep structures beneath it as a learning reference.<br>**要会：** 说出 BL26 Guanyuanshu（关元俞）的定位，并说出其深面的结构（仅作学习参照）。
 
@@ -3635,7 +3635,7 @@ BL26 Guanyuanshu (关元俞) is on the Bladder Meridian of Foot-Taiyang, in the 
 
 </details>
 
-#### AF05 BL52 Zhishi (志室)｜BL52 Zhishi（志室）
+#### AF05 BL52 Zhishi (志室)
 
 **You can:** Locate BL52 Zhishi (志室), name the points on its level and the muscles beneath it, and say which of them the kidney lies ventral to, as a learning reference.<br>**要会：** 说出 BL52 Zhishi（志室）的定位、同一水平的穴位、其深面的肌肉，以及肾位于其中哪块肌肉的腹侧（仅作学习参照）。
 
@@ -3663,7 +3663,7 @@ The posterior relations of the kidney include the diaphragm, the 12th rib (and t
 
 </details>
 
-#### AF07 EX-B2 Jiaji (夹脊): status and location｜EX-B2 Jiaji（夹脊）：属性与定位
+#### AF07 EX-B2 Jiaji (夹脊): status and location｜EX-B2 Jiaji (夹脊)：属性与定位
 
 **You can:** Say what kind of point EX-B2 Jiaji (夹脊) is and give its conventional location and the range one study proposes.<br>**要会：** 说出 EX-B2 Jiaji（夹脊）属于哪类穴位、其常规定位，以及一项研究建议的范围。
 
@@ -3677,7 +3677,7 @@ EX-B2 Jiaji (夹脊) is an extra point, not a meridian point; GB/T 12346-2021 re
 
 </details>
 
-#### AF08 EX-B2 Jiaji (夹脊): structures beneath the lumbar points｜EX-B2 Jiaji（夹脊）：腰段穴位深面的结构
+#### AF08 EX-B2 Jiaji (夹脊): structures beneath the lumbar points｜EX-B2 Jiaji (夹脊)：腰段穴位深面的结构
 
 **You can:** Name the muscle and nerve beneath the lumbar EX-B2 Jiaji (夹脊) points and say what an imaging study reported, as a learning reference.<br>**要会：** 说出腰段 EX-B2 Jiaji（夹脊）深面的肌肉和神经，以及一项影像研究的报告（仅作学习参照）。
 
@@ -3954,4 +3954,4 @@ From the L4 spinous process, count down one spinous process to L5; below it lies
 
 ---
 
-DPT 基础 · Checkpoint 包 · 事实取自知识库章节「背部与腰椎 Back and lumbar spine」；穴位层次为学习用的简化描述，不代表进针方向或深度。
+DPT 基础 · Checkpoint 包 · 事实取自知识库章节「Back and lumbar spine 背部与腰椎」；穴位层次为学习用的简化描述，不代表进针方向或深度。

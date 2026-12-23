@@ -5,7 +5,7 @@
 > **After these checkpoints you can｜过完这组 checkpoint，你能够**
 > 1. State the location of BL23, BL24, BL25, BL26, BL52 and EX-B2 and the structures beneath each, as a learning reference.<br>说出肾俞、气海俞、大肠俞、关元俞、志室和夹脊的定位，以及各穴深面的结构（仅作学习参照）。
 
-#### AF01 BL23 Shenshu (肾俞)｜BL23 Shenshu（肾俞）
+#### AF01 BL23 Shenshu (肾俞)
 
 **You can:** Locate BL23 Shenshu (肾俞), name the muscles beneath it and say which of them the kidney lies ventral to, as a learning reference.<br>**要会：** 说出 BL23 Shenshu（肾俞）的定位、其深面的肌肉，以及肾位于其中哪块肌肉的腹侧（仅作学习参照）。
 
@@ -19,7 +19,7 @@ BL23 Shenshu (肾俞) is on the Bladder Meridian of Foot-Taiyang, in the lumbar 
 
 </details>
 
-#### AF02 BL24 Qihaishu (气海俞)｜BL24 Qihaishu（气海俞）
+#### AF02 BL24 Qihaishu (气海俞)
 
 **You can:** Locate BL24 Qihaishu (气海俞) and explain its relation to the kidney as a learning reference.<br>**要会：** 说出 BL24 Qihaishu（气海俞）的定位，并说明它与肾的关系（仅作学习参照）。
 
@@ -33,7 +33,7 @@ BL24 Qihaishu (气海俞) is on the Bladder Meridian of Foot-Taiyang, in the lum
 
 </details>
 
-#### AF03 BL25 Dachangshu (大肠俞)｜BL25 Dachangshu（大肠俞）
+#### AF03 BL25 Dachangshu (大肠俞)
 
 **You can:** Locate BL25 Dachangshu (大肠俞), name the midline point on its level and relate the level to nearby organs, as a learning reference.<br>**要会：** 说出 BL25 Dachangshu（大肠俞）的定位、同一水平的正中线穴位，以及此平面与邻近器官的关系（仅作学习参照）。
 
@@ -47,7 +47,7 @@ BL25 Dachangshu (大肠俞) is on the Bladder Meridian of Foot-Taiyang, in the l
 
 </details>
 
-#### AF04 BL26 Guanyuanshu (关元俞)｜BL26 Guanyuanshu（关元俞）
+#### AF04 BL26 Guanyuanshu (关元俞)
 
 **You can:** Locate BL26 Guanyuanshu (关元俞) and name the deep structures beneath it as a learning reference.<br>**要会：** 说出 BL26 Guanyuanshu（关元俞）的定位，并说出其深面的结构（仅作学习参照）。
 
@@ -61,7 +61,7 @@ BL26 Guanyuanshu (关元俞) is on the Bladder Meridian of Foot-Taiyang, in the 
 
 </details>
 
-#### AF05 BL52 Zhishi (志室)｜BL52 Zhishi（志室）
+#### AF05 BL52 Zhishi (志室)
 
 **You can:** Locate BL52 Zhishi (志室), name the points on its level and the muscles beneath it, and say which of them the kidney lies ventral to, as a learning reference.<br>**要会：** 说出 BL52 Zhishi（志室）的定位、同一水平的穴位、其深面的肌肉，以及肾位于其中哪块肌肉的腹侧（仅作学习参照）。
 
@@ -89,7 +89,7 @@ The posterior relations of the kidney include the diaphragm, the 12th rib (and t
 
 </details>
 
-#### AF07 EX-B2 Jiaji (夹脊): status and location｜EX-B2 Jiaji（夹脊）：属性与定位
+#### AF07 EX-B2 Jiaji (夹脊): status and location｜EX-B2 Jiaji (夹脊)：属性与定位
 
 **You can:** Say what kind of point EX-B2 Jiaji (夹脊) is and give its conventional location and the range one study proposes.<br>**要会：** 说出 EX-B2 Jiaji（夹脊）属于哪类穴位、其常规定位，以及一项研究建议的范围。
 
@@ -103,7 +103,7 @@ EX-B2 Jiaji (夹脊) is an extra point, not a meridian point; GB/T 12346-2021 re
 
 </details>
 
-#### AF08 EX-B2 Jiaji (夹脊): structures beneath the lumbar points｜EX-B2 Jiaji（夹脊）：腰段穴位深面的结构
+#### AF08 EX-B2 Jiaji (夹脊): structures beneath the lumbar points｜EX-B2 Jiaji (夹脊)：腰段穴位深面的结构
 
 **You can:** Name the muscle and nerve beneath the lumbar EX-B2 Jiaji (夹脊) points and say what an imaging study reported, as a learning reference.<br>**要会：** 说出腰段 EX-B2 Jiaji（夹脊）深面的肌肉和神经，以及一项影像研究的报告（仅作学习参照）。
 

@@ -47,7 +47,7 @@ The T12 spinous process lies midway between the line joining the inferior angles
 
 </details>
 
-#### AE04 GV4 Mingmen (命门)｜GV4 Mingmen（命门）
+#### AE04 GV4 Mingmen (命门)
 
 **You can:** Locate GV4 Mingmen (命门) and name the layers beneath it as a learning reference.<br>**要会：** 说出 GV4 Mingmen（命门）的定位，并说出其深面的层次（仅作学习参照）。
 
@@ -61,7 +61,7 @@ GV4 Mingmen (命门) is on the Governor Vessel, in the lumbar region, in the dep
 
 </details>
 
-#### AE05 GV3 Yaoyangguan (腰阳关)｜GV3 Yaoyangguan（腰阳关）
+#### AE05 GV3 Yaoyangguan (腰阳关)
 
 **You can:** Locate GV3 Yaoyangguan (腰阳关) and name the layers beneath it as a learning reference.<br>**要会：** 说出 GV3 Yaoyangguan（腰阳关）的定位，并说出其深面的层次（仅作学习参照）。
 

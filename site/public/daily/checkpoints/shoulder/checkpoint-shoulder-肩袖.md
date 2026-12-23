@@ -14,7 +14,7 @@ This pack cuts the chapter “Rotator cuff” into 10 big points and 67 small ch
 
 这个包把「肩袖」这一章拆成 10 个大知识点、67 个小 checkpoint。每一个都先自己说出或写下答案，再展开对照；不看也答对了，才点“过关”。页面会记住你过了哪些。
 
-[Open the chapter · 打开本章：肩袖 Rotator cuff](https://guiguisqwd.github.io/dpt-study/reading.html)
+[Open the chapter · 打开本章：Rotator cuff 肩袖](https://guiguisqwd.github.io/dpt-study/reading.html)
 
 #### A01 Rotator cuff: what it joins and what it does｜肩袖：连接什么、起什么作用
 
@@ -1198,4 +1198,4 @@ The person lies supine with the arm slightly abducted. Press from the posterior 
 
 ---
 
-DPT 基础 · Checkpoint 包 · 事实取自知识库章节「肩袖 Rotator cuff」；穴位层次为学习用的简化描述，不代表进针方向或深度。
+DPT 基础 · Checkpoint 包 · 事实取自知识库章节「Rotator cuff 肩袖」；穴位层次为学习用的简化描述，不代表进针方向或深度。

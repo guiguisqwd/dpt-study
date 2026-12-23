@@ -311,7 +311,7 @@
     ],
     [
      "Lordosis",
-     "前凸（腰椎前凸）"
+     "前凸"
     ],
     [
      "Iliac crest",
@@ -2257,7 +2257,7 @@
     ],
     [
      "Lamina",
-     "椎弓板"
+     "椎板"
     ],
     [
      "Multifidus",
@@ -4664,7 +4664,7 @@
     ],
     [
      "Flexion",
-     "屈曲"
+     "前屈（屈曲）"
     ]
    ],
    "checkpoints": [
@@ -4921,7 +4921,7 @@
     ],
     [
      "Flexion",
-     "屈曲"
+     "前屈（屈曲）"
     ]
    ],
    "checkpoints": [
@@ -5805,7 +5805,7 @@
     ],
     [
      "Flexion",
-     "屈曲"
+     "前屈（屈曲）"
     ],
     [
      "Adduction",
@@ -6142,7 +6142,7 @@
     {
      "title": [
       "GV4 Mingmen (命门)",
-      "GV4 Mingmen（命门）"
+      "GV4 Mingmen (命门)"
      ],
      "can": [
       "Locate GV4 Mingmen (命门) and name the layers beneath it as a learning reference.",
@@ -6165,7 +6165,7 @@
     {
      "title": [
       "GV3 Yaoyangguan (腰阳关)",
-      "GV3 Yaoyangguan（腰阳关）"
+      "GV3 Yaoyangguan (腰阳关)"
      ],
      "can": [
       "Locate GV3 Yaoyangguan (腰阳关) and name the layers beneath it as a learning reference.",
@@ -6246,7 +6246,7 @@
     {
      "title": [
       "BL23 Shenshu (肾俞)",
-      "BL23 Shenshu（肾俞）"
+      "BL23 Shenshu (肾俞)"
      ],
      "can": [
       "Locate BL23 Shenshu (肾俞), name the muscles beneath it and say which of them the kidney lies ventral to, as a learning reference.",
@@ -6269,7 +6269,7 @@
     {
      "title": [
       "BL24 Qihaishu (气海俞)",
-      "BL24 Qihaishu（气海俞）"
+      "BL24 Qihaishu (气海俞)"
      ],
      "can": [
       "Locate BL24 Qihaishu (气海俞) and explain its relation to the kidney as a learning reference.",
@@ -6292,7 +6292,7 @@
     {
      "title": [
       "BL25 Dachangshu (大肠俞)",
-      "BL25 Dachangshu（大肠俞）"
+      "BL25 Dachangshu (大肠俞)"
      ],
      "can": [
       "Locate BL25 Dachangshu (大肠俞), name the midline point on its level and relate the level to nearby organs, as a learning reference.",
@@ -6315,7 +6315,7 @@
     {
      "title": [
       "BL26 Guanyuanshu (关元俞)",
-      "BL26 Guanyuanshu（关元俞）"
+      "BL26 Guanyuanshu (关元俞)"
      ],
      "can": [
       "Locate BL26 Guanyuanshu (关元俞) and name the deep structures beneath it as a learning reference.",
@@ -6338,7 +6338,7 @@
     {
      "title": [
       "BL52 Zhishi (志室)",
-      "BL52 Zhishi（志室）"
+      "BL52 Zhishi (志室)"
      ],
      "can": [
       "Locate BL52 Zhishi (志室), name the points on its level and the muscles beneath it, and say which of them the kidney lies ventral to, as a learning reference.",
@@ -6384,7 +6384,7 @@
     {
      "title": [
       "EX-B2 Jiaji (夹脊): status and location",
-      "EX-B2 Jiaji（夹脊）：属性与定位"
+      "EX-B2 Jiaji (夹脊)：属性与定位"
      ],
      "can": [
       "Say what kind of point EX-B2 Jiaji (夹脊) is and give its conventional location and the range one study proposes.",
@@ -6407,7 +6407,7 @@
     {
      "title": [
       "EX-B2 Jiaji (夹脊): structures beneath the lumbar points",
-      "EX-B2 Jiaji（夹脊）：腰段穴位深面的结构"
+      "EX-B2 Jiaji (夹脊)：腰段穴位深面的结构"
      ],
      "can": [
       "Name the muscle and nerve beneath the lumbar EX-B2 Jiaji (夹脊) points and say what an imaging study reported, as a learning reference.",

@@ -9,7 +9,7 @@ This pack cuts the chapter “Back and lumbar spine” into 34 big points and 22
 
 这个包把「背部与腰椎」这一章拆成 34 个大知识点、227 个小 checkpoint。每一个都先自己说出或写下答案，再展开对照；不看也答对了，才点“过关”。页面会记住你过了哪些。
 
-[Open the chapter · 打开本章：背部与腰椎 Back and lumbar spine](https://guiguisqwd.github.io/dpt-study/topics/lumbar/index.html)
+[Open the chapter · 打开本章：Back and lumbar spine 背部与腰椎](https://guiguisqwd.github.io/dpt-study/topics/lumbar/index.html)
 
 #### A01 Recognising a lumbar vertebra｜辨认腰椎
 

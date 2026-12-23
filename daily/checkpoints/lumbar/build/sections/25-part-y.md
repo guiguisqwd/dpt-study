@@ -142,6 +142,6 @@ As reported by Physiopedia, with 3 of 5 positive the sensitivity is 0.91 and the
 | Iliac crest 髂嵴 | IL-ee-ak KREST | /ˈɪliˌæk krɛst/ | [link](https://www.merriam-webster.com/medical/iliac) |
 | Sacrum 骶骨 | SAK-ruhm | /ˈsækrəm/ | [link](https://www.merriam-webster.com/medical/sacrum) |
 | Adduction 内收 | uh-DUK-shuhn | /əˈdʌkʃən/ | [link](https://www.merriam-webster.com/dictionary/adduction) |
-| Flexion 屈曲 | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
+| Flexion 前屈（屈曲） | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
 
 

@@ -3,15 +3,15 @@
  "steps": {
   "author": {
    "status": "done",
-   "at": "2026-12-23T07:48:16+00:00",
+   "at": "2026-12-23T12:11:14+00:00",
    "evidence": {
     "source": "daily/checkpoints/thorax-abdomen/checkpoints.json",
-    "fingerprint": "7d3080406bbf3cc7"
+    "fingerprint": "52df86bea2dfebcf"
    }
   },
   "compile": {
    "status": "done",
-   "at": "2026-12-23T07:48:16+00:00",
+   "at": "2026-12-23T12:11:14+00:00",
    "evidence": {
     "content": "daily/checkpoints/thorax-abdomen/content.json",
     "groups": 22,
@@ -20,19 +20,19 @@
   },
   "figures": {
    "status": "done",
-   "at": "2026-12-23T07:48:16+00:00",
+   "at": "2026-12-23T12:11:14+00:00",
    "evidence": {
     "svgs": []
    }
   },
   "validate": {
    "status": "done",
-   "at": "2026-12-23T07:48:16+00:00",
+   "at": "2026-12-23T12:11:14+00:00",
    "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
   },
   "build": {
    "status": "done",
-   "at": "2026-12-23T07:48:16+00:00",
+   "at": "2026-12-23T12:11:14+00:00",
    "evidence": {
     "date": null,
     "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
@@ -44,13 +44,13 @@
      "pectoralis-major",
      "serratus-anterior"
     ],
-    "html_bytes": 473099,
+    "html_bytes": 481101,
     "chapter": "thorax-abdomen"
    }
   },
   "qa": {
    "status": "done",
-   "at": "2026-12-23T07:48:32+00:00",
+   "at": "2026-12-23T12:11:30+00:00",
    "evidence": {
     "say_buttons": 168,
     "mobile_scroll_width": 390,
@@ -58,8 +58,8 @@
    }
   },
   "visual_review": {
-   "status": "done",
-   "at": "2026-12-23T07:51:08+00:00",
+   "status": "waiting",
+   "at": "2026-12-23T12:11:30+00:00",
    "evidence": {
     "viewed": 79,
     "notes": "All 79 images in view-list.json were opened one by one in list order: top.png, the 77 desktop slices for groups A-V and mobile-top.png. All 139 cards were seen in order with no gap or repeat (A01-A07, B01-B05, C01-C07, D01-D04, E01-E08, F01-F09, G01-G04, H01-H08, I01-I08, J01-J06, K01-K04, L01-L06, M01-M07, N01-N04, O01-O06, P01-P07, Q01-Q06, R01-R08, S01-S08, T01-T07, U01-U06, V01-V04); each has an id badge, an English title (a Chinese title beneath except on the single-acupoint cards T03, T07 ",
@@ -67,10 +67,13 @@
      "Group button reads 'Mark this group as done · 标记本组已完成' instead of 'chapter / 本章'.",
      "Header: a long chapter name no longer breaks the Chinese title after one character or wraps the two eyebrow lines into each other."
     ]
-   }
+   },
+   "error": [
+    "no visual-review.json newer than qa.json"
+   ]
   },
   "site": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-23T07:51:08+00:00",
    "evidence": {
     "entries": 2,
@@ -79,7 +82,7 @@
    }
   },
   "publish": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-23T07:51:10+00:00",
    "evidence": {
     "commit": "7b758395d0b5f12ff1e4cf98b493d53f2b01ded3",
@@ -208,9 +211,79 @@
    "at": "2026-12-23T07:51:10+00:00",
    "step": "publish",
    "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:38+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:54+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:54+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:30+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:30+00:00",
+   "step": "visual_review",
+   "status": "waiting"
   }
  ],
- "fingerprint": "7d3080406bbf3cc7",
+ "fingerprint": "52df86bea2dfebcf",
  "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
  "finished": "2026-12-23T07:51:10+00:00"
 }

@@ -138,7 +138,7 @@ The findings point to the S1 nerve root: its ISNCSCI key sensory point is the la
 | Dermatome 皮节 | DUR-muh-tohm | /ˈdɝməˌtoʊm/ | [link](https://www.merriam-webster.com/medical/dermatome) |
 | Myotome 肌节 | MY-uh-tohm | /ˈmaɪəˌtoʊm/ | [link](https://www.merriam-webster.com/medical/myotome) |
 | Radiculopathy 神经根病 | ruh-dik-yuh-LAH-puh-thee | /rəˌdɪkjəˈlɑpəθi/ | [link](https://www.merriam-webster.com/medical/radiculopathy) |
-| Flexion 屈曲 | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
+| Flexion 前屈（屈曲） | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
 | Adduction 内收 | uh-DUK-shuhn | /əˈdʌkʃən/ | [link](https://www.merriam-webster.com/dictionary/adduction) |
 
 

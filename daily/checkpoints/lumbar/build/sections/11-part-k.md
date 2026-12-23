@@ -85,7 +85,7 @@ Pain from the facet joint capsule and synovial folds is carried by the medial br
 | Lateral branch 外侧支 | LAT-er-uhl BRANCH | /ˈlætərəl ˈbræntʃ/ | [link](https://www.merriam-webster.com/medical/lateral) |
 | Transverse process 横突 | trans-VURS PRAH-ses | /trænsˈvɝs ˈprɑsɛs/ | [link](https://www.merriam-webster.com/medical/transverse) |
 | Superior articular process 上关节突 | suh-PEER-ee-er ar-TIK-yuh-ler PRAH-ses | /səˈpɪriər ɑrˈtɪkjələr ˈprɑsɛs/ | [link](https://www.merriam-webster.com/medical/articular) |
-| Lamina 椎弓板 | LAM-uh-nuh | /ˈlæmənə/ | [link](https://www.merriam-webster.com/medical/lamina) |
+| Lamina 椎板 | LAM-uh-nuh | /ˈlæmənə/ | [link](https://www.merriam-webster.com/medical/lamina) |
 | Multifidus 多裂肌 | mul-TIF-uh-duhs | /ˌmʌlˈtɪfədəs/ | [link](https://www.merriam-webster.com/medical/multifidus) |
 | Interspinous ligament 棘间韧带 | in-ter-SPY-nuhs LIG-uh-muhnt | /ˌɪntərˈspaɪnəs ˈlɪɡəmənt/ | [link](https://www.merriam-webster.com/medical/interspinous) |
 | Zygapophyseal joint 关节突关节 | zy-guh-pah-fuh-SEE-uhl JOYNT | /ˌzaɪɡəˌpɑfəˈsiəl ˈdʒɔɪnt/ | [link](https://www.merriam-webster.com/medical/zygapophysis) |

@@ -3,7 +3,7 @@
  "entries": [
   {
    "chapter": "shoulder",
-   "chapter_name": "肩袖 Rotator cuff",
+   "chapter_name": "Rotator cuff 肩袖",
    "out": "checkpoint-shoulder-肩袖",
    "title": {
     "zh": "肩袖：67 个 checkpoint",
@@ -67,7 +67,7 @@
   },
   {
    "chapter": "thorax-abdomen",
-   "chapter_name": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+   "chapter_name": "Thorax, abdomen and pelvic floor 胸壁、腹壁与盆底",
    "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
    "title": {
     "zh": "胸壁、腹壁与盆底：139 个 checkpoint",

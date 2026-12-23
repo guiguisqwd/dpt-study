@@ -14,7 +14,7 @@ This pack cuts the chapter “Thorax, abdomen and pelvic floor” into 22 big po
 
 这个包把「胸壁、腹壁与盆底」这一章拆成 22 个大知识点、139 个小 checkpoint。每一个都先自己说出或写下答案，再展开对照；不看也答对了，才点“过关”。页面会记住你过了哪些。
 
-[Open the chapter · 打开本章：胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/index.html)
+[Open the chapter · 打开本章：Thorax, abdomen and pelvic floor 胸壁、腹壁与盆底](https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/index.html)
 
 #### A01 The trunk as one closed cylinder｜躯干是一个封闭的圆筒
 
@@ -2456,4 +2456,4 @@ In step 5 the anterior superior iliac spine and the pubic tubercle are found, an
 
 ---
 
-DPT 基础 · Checkpoint 包 · 事实取自知识库章节「胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor」；穴位层次为学习用的简化描述，不代表进针方向或深度。
+DPT 基础 · Checkpoint 包 · 事实取自知识库章节「Thorax, abdomen and pelvic floor 胸壁、腹壁与盆底」；穴位层次为学习用的简化描述，不代表进针方向或深度。

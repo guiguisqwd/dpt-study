@@ -2,7 +2,7 @@
  "schema": "dpt-checkpoint-pack/1",
  "kind": "checkpoint",
  "chapter": "lumbar",
- "chapter_name": "背部与腰椎 Back and lumbar spine",
+ "chapter_name": "Back and lumbar spine 背部与腰椎",
  "slug_zh": "背部与腰椎",
  "title": {
   "zh": "背部与腰椎：227 个 checkpoint",
@@ -644,7 +644,7 @@
       "Sacral promontory": "骶骨岬",
       "Median sacral crest": "骶正中嵴",
       "Posterior sacral foramina": "骶后孔",
-      "Lordosis": "前凸（腰椎前凸）",
+      "Lordosis": "前凸",
       "Iliac crest": "髂嵴",
       "Posterior superior iliac spine": "髂后上棘"
      }
@@ -2763,7 +2763,7 @@
       "Lateral branch": "外侧支",
       "Transverse process": "横突",
       "Superior articular process": "上关节突",
-      "Lamina": "椎弓板",
+      "Lamina": "椎板",
       "Multifidus": "多裂肌",
       "Interspinous ligament": "棘间韧带",
       "Zygapophyseal joint": "关节突关节"
@@ -5673,7 +5673,7 @@
       "Radiculopathy": "神经根病",
       "Intervertebral foramen": "椎间孔",
       "Vertebral canal": "椎管",
-      "Flexion": "屈曲"
+      "Flexion": "前屈（屈曲）"
      }
     }
    ],
@@ -5970,7 +5970,7 @@
       "Iliac crest": "髂嵴",
       "Sacrum": "骶骨",
       "Adduction": "内收",
-      "Flexion": "屈曲"
+      "Flexion": "前屈（屈曲）"
      }
     }
    ],
@@ -7023,7 +7023,7 @@
       "Dermatome": "皮节",
       "Myotome": "肌节",
       "Radiculopathy": "神经根病",
-      "Flexion": "屈曲",
+      "Flexion": "前屈（屈曲）",
       "Adduction": "内收"
      }
     }
@@ -7139,7 +7139,7 @@
      "id": "AE04",
      "title": [
       "GV4 Mingmen (命门)",
-      "GV4 Mingmen（命门）"
+      "GV4 Mingmen (命门)"
      ],
      "can": [
       "Locate GV4 Mingmen (命门) and name the layers beneath it as a learning reference.",
@@ -7166,7 +7166,7 @@
      "id": "AE05",
      "title": [
       "GV3 Yaoyangguan (腰阳关)",
-      "GV3 Yaoyangguan（腰阳关）"
+      "GV3 Yaoyangguan (腰阳关)"
      ],
      "can": [
       "Locate GV3 Yaoyangguan (腰阳关) and name the layers beneath it as a learning reference.",
@@ -7247,7 +7247,7 @@
      "id": "AF01",
      "title": [
       "BL23 Shenshu (肾俞)",
-      "BL23 Shenshu（肾俞）"
+      "BL23 Shenshu (肾俞)"
      ],
      "can": [
       "Locate BL23 Shenshu (肾俞), name the muscles beneath it and say which of them the kidney lies ventral to, as a learning reference.",
@@ -7274,7 +7274,7 @@
      "id": "AF02",
      "title": [
       "BL24 Qihaishu (气海俞)",
-      "BL24 Qihaishu（气海俞）"
+      "BL24 Qihaishu (气海俞)"
      ],
      "can": [
       "Locate BL24 Qihaishu (气海俞) and explain its relation to the kidney as a learning reference.",
@@ -7301,7 +7301,7 @@
      "id": "AF03",
      "title": [
       "BL25 Dachangshu (大肠俞)",
-      "BL25 Dachangshu（大肠俞）"
+      "BL25 Dachangshu (大肠俞)"
      ],
      "can": [
       "Locate BL25 Dachangshu (大肠俞), name the midline point on its level and relate the level to nearby organs, as a learning reference.",
@@ -7328,7 +7328,7 @@
      "id": "AF04",
      "title": [
       "BL26 Guanyuanshu (关元俞)",
-      "BL26 Guanyuanshu（关元俞）"
+      "BL26 Guanyuanshu (关元俞)"
      ],
      "can": [
       "Locate BL26 Guanyuanshu (关元俞) and name the deep structures beneath it as a learning reference.",
@@ -7355,7 +7355,7 @@
      "id": "AF05",
      "title": [
       "BL52 Zhishi (志室)",
-      "BL52 Zhishi（志室）"
+      "BL52 Zhishi (志室)"
      ],
      "can": [
       "Locate BL52 Zhishi (志室), name the points on its level and the muscles beneath it, and say which of them the kidney lies ventral to, as a learning reference.",
@@ -7409,7 +7409,7 @@
      "id": "AF07",
      "title": [
       "EX-B2 Jiaji (夹脊): status and location",
-      "EX-B2 Jiaji（夹脊）：属性与定位"
+      "EX-B2 Jiaji (夹脊)：属性与定位"
      ],
      "can": [
       "Say what kind of point EX-B2 Jiaji (夹脊) is and give its conventional location and the range one study proposes.",
@@ -7436,7 +7436,7 @@
      "id": "AF08",
      "title": [
       "EX-B2 Jiaji (夹脊): structures beneath the lumbar points",
-      "EX-B2 Jiaji（夹脊）：腰段穴位深面的结构"
+      "EX-B2 Jiaji (夹脊)：腰段穴位深面的结构"
      ],
      "can": [
       "Name the muscle and nerve beneath the lumbar EX-B2 Jiaji (夹脊) points and say what an imaging study reported, as a learning reference.",

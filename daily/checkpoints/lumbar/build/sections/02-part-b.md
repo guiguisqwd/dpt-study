@@ -142,7 +142,7 @@ Disorders that normally affect L5 will then affect L4 with sacralization or L6 w
 | Sacral promontory 骶骨岬 | SAK-ruhl PRAH-muhn-tor-ee | /ˈsækrəl ˈprɑmənˌtɔri/ | [link](https://www.merriam-webster.com/medical/promontory) |
 | Median sacral crest 骶正中嵴 | MEE-dee-uhn SAK-ruhl KREST | /ˈmidiən ˈsækrəl ˈkrɛst/ | [link](https://www.merriam-webster.com/medical/sacral) |
 | Posterior sacral foramina 骶后孔 | poh-STEER-ee-er SAK-ruhl fuh-RAM-uh-nuh | /poʊˈstɪriər ˈsækrəl fəˈræmənə/ | [link](https://www.merriam-webster.com/medical/foramen) |
-| Lordosis 前凸（腰椎前凸） | lor-DOH-suhs | /lɔrˈdoʊsəs/ | [link](https://www.merriam-webster.com/medical/lordosis) |
+| Lordosis 前凸 | lor-DOH-suhs | /lɔrˈdoʊsəs/ | [link](https://www.merriam-webster.com/medical/lordosis) |
 | Iliac crest 髂嵴 | IL-ee-ak KREST | /ˈɪliˌæk krɛst/ | [link](https://www.merriam-webster.com/medical/iliac) |
 | Posterior superior iliac spine 髂后上棘 | poh-STEER-ee-er suh-PEER-ee-er IL-ee-ak SPYNE | /poʊˈstɪriər səˈpɪriər ˈɪliˌæk spaɪn/ | [link](https://www.merriam-webster.com/medical/iliac) |
 

@@ -139,6 +139,6 @@ Maitland proposed the test to assess the mechanosensitivity of the neuromeningea
 | Radiculopathy 神经根病 | ruh-dik-yuh-LAH-puh-thee | /rəˌdɪkjəˈlɑpəθi/ | [link](https://www.merriam-webster.com/medical/radiculopathy) |
 | Intervertebral foramen 椎间孔 | in-ter-VUR-tuh-bruhl fuh-RAY-muhn | /ˌɪntərˈvɝtəbrəl fəˈreɪmən/ | [link](https://www.merriam-webster.com/medical/intervertebral) |
 | Vertebral canal 椎管 | vur-TEE-bruhl kuh-NAL | /ˌvɝˈtibrəl kəˈnæl/ | [link](https://www.merriam-webster.com/medical/vertebral) |
-| Flexion 屈曲 | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
+| Flexion 前屈（屈曲） | FLEK-shuhn | /ˈflɛkʃən/ | [link](https://www.merriam-webster.com/dictionary/flexion) |
 
 
