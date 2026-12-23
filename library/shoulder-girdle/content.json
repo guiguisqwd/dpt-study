@@ -1,0 +1,4975 @@
+{
+ "schemaVersion": 1,
+ "page": {
+  "eyebrow": {
+   "en": "DPT study library · Shoulder girdle chapter",
+   "zh": "DPT 学习知识库 · 肩带章节"
+  },
+  "subtitle": {
+   "en": "The clavicle and scapula, the joints that tie them to the trunk, and the muscles that move the scapula on the chest wall",
+   "zh": "锁骨和肩胛骨、把它们连到躯干的关节，以及在胸壁上移动肩胛骨的肌肉"
+  },
+  "lead": {
+   "en": "Location → innervation → movement → clinical anatomy → review",
+   "zh": "位置 → 支配 → 动作 → 临床 → 复习"
+  },
+  "sidebarNote": {
+   "en": "Nine muscles, the sternoclavicular and acromioclavicular joints, the accessory nerve and five branches of the brachial plexus, scapulohumeral rhythm, winging and eight acupoints.",
+   "zh": "9 块肌肉、胸锁关节和肩锁关节、副神经和臂丛的 5 条分支、肩肱节律、翼状肩胛和 8 个穴位。"
+  },
+  "footer": {
+   "en": "Figures are drawn on bones and muscles projected from the Z-Anatomy 3D model (CC BY-SA 4.0). The glenohumeral joint and the rotator cuff are in the rotator cuff chapter.",
+   "zh": "配图画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的骨和肌肉上。盂肱关节和肩袖见肩袖一章。"
+  }
+ },
+ "sections": [
+  {
+   "id": "anatomy",
+   "title": {
+    "en": "Anatomy",
+    "zh": "解剖"
+   },
+   "overview": {
+    "en": "The clavicle and scapula, the two joints of the girdle, and nine muscles with their origins and insertions.",
+    "zh": "锁骨和肩胛骨、肩带的两个关节，以及 9 块肌肉的起止点。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.1 What the shoulder girdle is",
+      "zh": "1.1 肩带是什么"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The shoulder girdle is the clavicle and the scapula on each side. It hangs the upper limb on the trunk and gives the shoulder joint a base that can move. Only one true joint ties it to the axial skeleton, the sternoclavicular joint; everything else that holds the scapula on the chest wall is muscle.",
+      "zh": "肩带是每一侧的锁骨和肩胛骨。它把上肢挂在躯干上，并给肩关节提供一个可以移动的底座。它与中轴骨之间只有一个真正的关节，即胸锁关节；除此之外，把肩胛骨固定在胸壁上的全是肌肉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three linkages work together. The sternoclavicular joint joins the clavicle to the sternum. The acromioclavicular joint joins the clavicle to the scapula. The scapulothoracic joint is not an anatomical joint; it is the scapula gliding on the ribs, with muscle between the two. Because the clavicle links all three into a closed chain, the scapula cannot move without motion at both ends of the clavicle.",
+      "zh": "三处连接一起工作。胸锁关节连接锁骨和胸骨。肩锁关节连接锁骨和肩胛骨。肩胛胸壁关节不是解剖学上的关节，而是肩胛骨在肋上的滑动，两者之间隔着肌肉。锁骨把三处连成一条闭合链，所以肩胛骨一动，锁骨两端的关节都要跟着动。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The rotator cuff and the glenohumeral joint are covered in the rotator cuff chapter. This chapter covers the bones of the girdle, its two joints, and the nine muscles that move the scapula and clavicle or that reach the humerus from the trunk.",
+      "zh": "肩袖和盂肱关节见肩袖一章。本章讲肩带的骨、两个关节，以及移动肩胛骨和锁骨、或从躯干连到肱骨的 9 块肌肉。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "j-statpearls-shoulder",
+      "j-physio-st",
+      "j-tma-sc",
+      "b-kenhub-clavicle"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.2 Bones and bony landmarks",
+      "zh": "1.2 骨与骨性标志"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The clavicle is an S-shaped strut that lies almost horizontally across the top of the chest. Its medial two thirds are rounded and bow forward; its lateral third is flat and bows backward. It holds the scapula away from the chest so the arm can swing clear, and it passes load from the limb to the sternum.",
+      "zh": "锁骨是一根 S 形的支撑杆，几乎水平地横在胸廓上方。内侧三分之二呈圆柱形、向前凸；外侧三分之一扁平、向后凸。它把肩胛骨撑离胸廓，使上肢能自由摆动，并把上肢的负荷传到胸骨。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The upper surface of the clavicle is smooth and lies under the skin along its whole length. The lower surface is rough with attachments: the impression for the costoclavicular ligament near the sternal end, the subclavian groove in the middle, and the conoid tubercle and trapezoid line near the acromial end. Trapezius and deltoid attach to the lateral third; pectoralis major and sternocleidomastoid attach to the medial part.",
+      "zh": "锁骨的上面光滑，全长都位于皮下。下面粗糙，有多处附着：近胸骨端的肋锁韧带压迹、中部的锁骨下肌沟、近肩峰端的锥状结节和斜方线。斜方肌和三角肌附着于外侧三分之一；胸大肌和胸锁乳突肌附着于内侧部。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-01"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The scapula is a flat triangular bone on the back of the chest wall, over ribs 2 to 7. Its superior angle lies at the level of the T2 spinous process and its inferior angle over the seventh rib, between the T7 and T9 spinous processes depending on the size of the bone. The medial border runs parallel to the spine about 6 cm from the midline.",
+      "zh": "肩胛骨是胸壁后面的一块三角形扁骨，覆盖第 2 至第 7 肋。上角平 T2 棘突，下角位于第 7 肋表面，随骨的大小平 T7 至 T9 棘突之间。内侧缘与脊柱平行，距正中线约 6 cm。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The scapula does not lie flat in the coronal plane. At rest it is turned 30° to 45° forward around the curve of the ribs, tipped forward 10° to 20°, and rotated slightly upward. The plane it faces is the scapular plane, and raising the arm in that plane is called scaption. These resting angles vary a good deal between healthy people.",
+      "zh": "肩胛骨并不平贴在冠状面上。静止时它沿肋的弧度向前转 30° 至 45°，前倾 10° 至 20°，并略微上回旋。它所朝向的平面叫肩胛骨平面，在这个平面上举臂称为肩胛平面外展。这些静止角度在健康人之间差别不小。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three parts of the scapula carry the muscles of this chapter. The medial border and its two angles receive levator scapulae, the rhomboids and serratus anterior. The spine and acromion receive trapezius. The coracoid process receives pectoralis minor and anchors the ligaments that hang the scapula from the clavicle.",
+      "zh": "肩胛骨有三处承接本章的肌肉。内侧缘和上、下角是肩胛提肌、菱形肌和前锯肌的止点。肩胛冈和肩峰是斜方肌的止点。喙突是胸小肌的止点，也是把肩胛骨悬挂在锁骨上的韧带的起点。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The manubrium is the upper piece of the sternum. Its upper border carries the jugular notch in the midline and a clavicular notch on each side, and the first costal cartilage joins it just below. On the humerus, the intertubercular sulcus and its lateral lip receive the two large muscles that come from the trunk, latissimus dorsi and pectoralis major.",
+      "zh": "胸骨柄是胸骨最上面的一块。上缘正中有颈静脉切迹，两侧各有一个锁切迹，第 1 肋软骨在其稍下方与胸骨柄相连。在肱骨上，结节间沟及其外侧唇是来自躯干的两块大肌肉——背阔肌和胸大肌——的止点。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "b-kenhub-clavicle",
+      "b-kenhub-scapula",
+      "b-tma-scapula",
+      "j-physio-st",
+      "j-physio-functional",
+      "j-kenhub-sc",
+      "m-kenhub-lat-dorsi"
+     ]
+    },
+    {
+     "type": "details",
+     "open": false,
+     "summary": {
+      "en": "Bony landmarks · 19 entries",
+      "zh": "骨性标志 · 19 个条目"
+     },
+     "blocks": [
+      {
+       "type": "landmarks",
+       "ids": [
+        "sternal-end",
+        "acromial-end",
+        "conoid-tubercle",
+        "trapezoid-line",
+        "subclavian-groove",
+        "costal-tuberosity",
+        "clavicular-notch",
+        "jugular-notch",
+        "acromion",
+        "coracoid-process",
+        "spine-of-scapula",
+        "root-of-spine",
+        "superior-angle",
+        "inferior-angle",
+        "medial-border",
+        "external-occipital-protuberance",
+        "superior-nuchal-line",
+        "intertubercular-sulcus",
+        "crest-of-greater-tubercle"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.3 The sternoclavicular joint",
+      "zh": "1.3 胸锁关节"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The sternoclavicular joint is a saddle-type synovial joint and the only bony link between the upper limb and the trunk. The sternal end of the clavicle meets the clavicular notch of the manubrium and the upper surface of the first costal cartilage. The surfaces fit poorly, are covered with fibrocartilage, and are separated by an articular disc that divides the joint into two compartments.",
+      "zh": "胸锁关节是鞍状滑膜关节，也是上肢与躯干之间唯一的骨性连接。锁骨胸骨端与胸骨柄的锁切迹和第 1 肋软骨的上面相接。两个关节面并不吻合，表面是纤维软骨，中间隔着一个关节盘，把关节腔分成两个腔。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The articular disc is attached above to the clavicle and below to the first costal cartilage, and around its edge to the capsule. It lets the clavicle slide and spin on the sternum and absorbs force driven along the clavicle from the shoulder.",
+      "zh": "关节盘上方附着于锁骨，下方附着于第 1 肋软骨，周缘附着于关节囊。它让锁骨在胸骨上滑动和旋转，并吸收沿锁骨从肩部传来的力。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Ligament",
+       "zh": "韧带"
+      },
+      {
+       "en": "Attachments",
+       "zh": "附着"
+      },
+      {
+       "en": "What it limits",
+       "zh": "限制什么"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Anterior sternoclavicular ligament",
+        "zh": "胸锁前韧带"
+       },
+       {
+        "en": "Sternal end of the clavicle to the manubrium and first costal cartilage, across the front of the capsule",
+        "zh": "锁骨胸骨端至胸骨柄和第 1 肋软骨，位于关节囊前面"
+       },
+       {
+        "en": "Protraction of the clavicle",
+        "zh": "锁骨前伸"
+       }
+      ],
+      [
+       {
+        "en": "Posterior sternoclavicular ligament",
+        "zh": "胸锁后韧带"
+       },
+       {
+        "en": "Same bones, across the back of the capsule; weaker than the anterior ligament",
+        "zh": "附着同上，位于关节囊后面；比前韧带弱"
+       },
+       {
+        "en": "Retraction of the clavicle",
+        "zh": "锁骨后缩"
+       }
+      ],
+      [
+       {
+        "en": "Interclavicular ligament",
+        "zh": "锁骨间韧带"
+       },
+       {
+        "en": "Sternal end of one clavicle to the other, across the jugular notch",
+        "zh": "一侧锁骨胸骨端至对侧，越过颈静脉切迹"
+       },
+       {
+        "en": "Depression of the lateral end of the clavicle",
+        "zh": "锁骨外侧端下降"
+       }
+      ],
+      [
+       {
+        "en": "Costoclavicular ligament",
+        "zh": "肋锁韧带"
+       },
+       {
+        "en": "First rib and its costal cartilage to the impression on the inferior surface of the clavicle; two layers",
+        "zh": "第 1 肋及其肋软骨至锁骨下面的压迹；分两层"
+       },
+       {
+        "en": "Elevation and forward and backward movement; the main stabiliser and the pivot for movement of the clavicle",
+        "zh": "上提和前后移动；是主要的稳定结构，也是锁骨运动的支点"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-02"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The sternoclavicular joint moves in three planes. The lateral end of the clavicle rises about 45° and drops about 10°, swings forward and back through about 35° in total, and the bone spins on its long axis by 20° to 40° when the arm is raised; one description gives up to 50°. No muscle acts directly on the joint. It follows the scapula, and subclavius steadies it by pulling the clavicle toward the sternum.",
+      "zh": "胸锁关节在三个平面上运动。锁骨外侧端上提约 45°、下降约 10°，前伸加后缩共约 35°，举臂时锁骨绕长轴旋转 20° 至 40°，有资料写可达 50°。没有肌肉直接作用于这个关节。它跟随肩胛骨运动，锁骨下肌把锁骨拉向胸骨，起稳定作用。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The joint is supplied by the medial supraclavicular nerve (C3–C4) and the nerve to subclavius (C5–C6), and by branches of the internal thoracic and suprascapular arteries.",
+      "zh": "这个关节由锁骨上内侧神经（C3–C4）和锁骨下肌神经（C5–C6）支配，血供来自胸廓内动脉和肩胛上动脉的分支。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "j-tma-sc",
+      "j-kenhub-sc",
+      "j-physio-functional",
+      "b-kenhub-clavicle"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.4 The acromioclavicular joint and the coracoclavicular ligament",
+      "zh": "1.4 肩锁关节与喙锁韧带"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The acromioclavicular joint is a small plane synovial joint between the acromial end of the clavicle and the medial edge of the acromion. Its surfaces are covered with fibrocartilage, and a wedge of fibrocartilage hangs into the cavity from the upper capsule. The capsule is loose; the acromioclavicular ligament thickens it above and fibres of trapezius reinforce it behind.",
+      "zh": "肩锁关节是锁骨肩峰端与肩峰内侧缘之间的一个小平面滑膜关节。关节面是纤维软骨，关节囊上部有一块楔形纤维软骨伸入关节腔。关节囊松弛，上方由肩锁韧带加厚，后方有斜方肌纤维加强。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The joint itself is weak. Its strength comes from the coracoclavicular ligament, which lies medial to the joint and has two parts. The conoid ligament runs almost vertically from the coracoid process to the conoid tubercle. The trapezoid ligament runs from the coracoid process upward and laterally to the trapezoid line. Together they hang the scapula and the whole limb from the clavicle and stop the scapula from being driven downward and medially.",
+      "zh": "关节本身并不结实。它的强度来自位于关节内侧的喙锁韧带，分两部分。锥状韧带自喙突几乎垂直地连到锥状结节。斜方韧带自喙突向外上连到斜方线。两者合起来把肩胛骨和整个上肢悬挂在锁骨上，并阻止肩胛骨被推向内下方。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The acromioclavicular ligament mainly resists forward and backward sliding of the clavicle on the acromion; the coracoclavicular ligament resists vertical separation. Movement at the joint is small and passive: gliding, and a little rotation that lets the scapula adjust its tilt on the curve of the ribs. When the scapula rotates upward, the coracoclavicular ligament tightens and spins the clavicle backward on its long axis.",
+      "zh": "肩锁韧带主要抵抗锁骨在肩峰上的前后滑动；喙锁韧带抵抗上下分离。这个关节的运动幅度小，而且是被动的：滑动，加上少量旋转，使肩胛骨能顺着肋的弧度调整倾斜。肩胛骨上回旋时，喙锁韧带拉紧，带动锁骨绕长轴向后旋转。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The joint is supplied by articular branches of the suprascapular and lateral pectoral nerves and by the suprascapular and thoracoacromial arteries.",
+      "zh": "这个关节由肩胛上神经和胸外侧神经的关节支支配，血供来自肩胛上动脉和胸肩峰动脉。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "j-tma-ac",
+      "j-physio-functional",
+      "j-statpearls-shoulder",
+      "j-kenhub-sc",
+      "c-physio-ac"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.5 Muscles from the spine to the scapula",
+      "zh": "1.5 从脊柱到肩胛骨的肌肉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four muscles tie the scapula to the skull and spine. Trapezius is the superficial layer; it covers the back of the neck and the upper back as a single large sheet. Levator scapulae and the two rhomboids lie deep to it and all insert on the medial border of the scapula, in order from the superior angle down to the inferior angle.",
+      "zh": "有 4 块肌肉把肩胛骨连到颅骨和脊柱。斜方肌在浅层，像一大片覆盖颈后和上背。肩胛提肌和大、小菱形肌在它的深面，都止于肩胛骨内侧缘，从上角到下角依次排列。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The three parts of trapezius pull in three directions, so the muscle can lift, retract or lower the scapula depending on which fibres work. The descending part runs down and out to the clavicle, the transverse part runs straight out to the acromion and spine of the scapula, and the ascending part runs up and out to the root of the spine. Descriptions differ on where the transverse part ends and the ascending part begins, between T3 and T5.",
+      "zh": "斜方肌的三个部分向三个方向牵拉，所以这块肌能上提、后缩或下降肩胛骨，取决于哪部分纤维在工作。降部向外下止于锁骨，横部水平向外止于肩峰和肩胛冈，升部向外上止于肩胛冈根部。横部与升部的分界各资料写法不同，在 T3 至 T5 之间。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "trapezius"
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-03"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Levator scapulae and the rhomboids all pull the medial border upward and toward the spine. Because they attach medial to the glenoid cavity, lifting the medial border turns the glenoid cavity downward. They are therefore downward rotators, the opposite of serratus anterior and the upper and lower parts of trapezius.",
+      "zh": "肩胛提肌和菱形肌都把内侧缘拉向上方和脊柱。它们附着在关节盂的内侧，上提内侧缘就使关节盂转向下方，所以它们是下回旋肌，与前锯肌和斜方肌上、下部的作用相反。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "levator-scapulae",
+      "rhomboid-minor"
+     ]
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "rhomboid-major"
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-04"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-trapezius",
+      "m-kenhub-rhomboids",
+      "m-kenhub-shoulder-muscles",
+      "m-statpearls-back-extrinsic",
+      "b-statpearls-scapula"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.6 Muscles from the ribs to the girdle",
+      "zh": "1.6 从肋到肩带的肌肉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three muscles reach the girdle from the front and side of the rib cage. Serratus anterior wraps around the chest wall and passes under the scapula to its medial border. Pectoralis minor runs from the front of the ribs up to the coracoid process. Subclavius is a small muscle tucked under the clavicle.",
+      "zh": "有 3 块肌肉从胸廓的前面和侧面连到肩带。前锯肌绕过胸壁，从肩胛骨深面到达它的内侧缘。胸小肌自肋的前面向上止于喙突。锁骨下肌是藏在锁骨下方的一块小肌。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Serratus anterior is the muscle that keeps the scapula on the chest wall. Its slips can be felt, and in lean people seen, on the side of the chest below the axilla between pectoralis major and latissimus dorsi. The number of ribs it arises from is given as eight or nine, and occasionally ten.",
+      "zh": "前锯肌是把肩胛骨固定在胸壁上的肌肉。它的肌齿可以在腋窝下方的胸侧壁、胸大肌与背阔肌之间摸到，体瘦的人还能看到。它起自多少根肋，各资料写 8 根或 9 根，偶尔到 10 根。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "serratus-anterior"
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-05"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Pectoralis minor is the landmark of the axilla. The axillary artery is divided into three parts by it: medial to, behind and lateral to the muscle. The cords of the brachial plexus are named by their position around the second part of the artery, behind the muscle. The space under the coracoid process and the muscle is one of the places where these structures can be compressed.",
+      "zh": "胸小肌是腋窝的定位标志。腋动脉被它分成三段：肌的内侧、后方和外侧。臂丛各束按它们在腋动脉第二段（肌的后方）周围的位置命名。喙突和胸小肌下方的间隙，是这些结构可能受压的部位之一。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "pectoralis-minor",
+      "subclavius"
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-06"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-serratus",
+      "m-physio-serratus",
+      "m-tma-pectoral",
+      "m-kenhub-pec-minor",
+      "m-physio-pec-minor",
+      "m-kenhub-shoulder-muscles"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.7 Muscles from the trunk to the humerus",
+      "zh": "1.7 从躯干到肱骨的肌肉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Pectoralis major and latissimus dorsi do not attach to the scapula in any important way, but they move the girdle through the humerus. Both pull the arm, and with it the scapula, down and toward the trunk. They form the anterior and posterior folds of the axilla and insert side by side on the upper humerus: pectoralis major on the lateral lip of the intertubercular sulcus, latissimus dorsi on its floor, and teres major on the medial lip.",
+      "zh": "胸大肌和背阔肌与肩胛骨没有重要的附着，但它们通过肱骨带动肩带。两者都把上臂连同肩胛骨向下、向躯干方向拉。它们分别形成腋前襞和腋后襞，并排止于肱骨上端：胸大肌在结节间沟外侧唇，背阔肌在沟底，大圆肌在内侧唇。"
+     }
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "pectoralis-major"
+     ]
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "latissimus-dorsi"
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-07"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-pec-major",
+      "m-kenhub-lat-dorsi",
+      "m-tma-pectoral",
+      "m-statpearls-back-extrinsic",
+      "m-kenhub-shoulder-muscles"
+     ]
+    }
+   ],
+   "diagramIds": []
+  },
+  {
+   "id": "innervation",
+   "title": {
+    "en": "Innervation",
+    "zh": "神经支配"
+   },
+   "overview": {
+    "en": "The accessory nerve, the cervical plexus and the collateral branches of the brachial plexus, each drawn on the body.",
+    "zh": "副神经、颈丛和臂丛的侧支，每条都画在人体上。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.1 Where the nerves come from",
+      "zh": "2.1 这些神经从哪里来"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The muscles of the girdle are supplied from three sources. Trapezius receives a cranial nerve, the accessory nerve, joined by branches of the cervical plexus. Levator scapulae receives the cervical plexus and the dorsal scapular nerve. All the other muscles are supplied by collateral branches of the brachial plexus, which leave it before its five terminal nerves form.",
+      "zh": "肩带的肌肉有三个神经来源。斜方肌由一条脑神经——副神经——支配，并有颈丛的分支加入。肩胛提肌由颈丛和肩胛背神经支配。其余肌肉都由臂丛的侧支支配，这些侧支在臂丛形成 5 条终末神经之前就已发出。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The collateral branches leave the plexus in order. The dorsal scapular and long thoracic nerves leave the roots in the neck. The nerve to subclavius leaves the upper trunk. The lateral and medial pectoral nerves leave the lateral and medial cords, and the thoracodorsal nerve leaves the posterior cord in the axilla. The higher a branch leaves, the more a lesion that involves it points to the roots rather than the cords.",
+      "zh": "这些侧支按顺序离开臂丛。肩胛背神经和胸长神经在颈部自根发出。锁骨下肌神经自上干发出。胸外侧神经和胸内侧神经分别自外侧束和内侧束发出，胸背神经在腋窝自后束发出。发出的位置越高，累及它的损伤就越说明病变在根而不在束。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Nerve",
+       "zh": "神经"
+      },
+      {
+       "en": "Segments and origin",
+       "zh": "节段与来源"
+      },
+      {
+       "en": "Muscles of this chapter",
+       "zh": "支配的本章肌肉"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Accessory nerve (cranial nerve XI)",
+        "zh": "副神经（第 XI 对脑神经）"
+       },
+       {
+        "en": "Spinal root from the upper cervical cord, about C1 to C5",
+        "zh": "脊髓根来自上颈髓，约 C1 至 C5"
+       },
+       {
+        "en": "Trapezius; also sternocleidomastoid",
+        "zh": "斜方肌；还有胸锁乳突肌"
+       }
+      ],
+      [
+       {
+        "en": "Cervical plexus branches",
+        "zh": "颈丛分支"
+       },
+       {
+        "en": "Anterior rami of C3–C4",
+        "zh": "C3–C4 前支"
+       },
+       {
+        "en": "Trapezius (mainly proprioceptive), levator scapulae",
+        "zh": "斜方肌（主要是本体感觉）、肩胛提肌"
+       }
+      ],
+      [
+       {
+        "en": "Dorsal scapular nerve",
+        "zh": "肩胛背神经"
+       },
+       {
+        "en": "C5 root; some descriptions add C4",
+        "zh": "C5 根；有资料加上 C4"
+       },
+       {
+        "en": "Rhomboid major, rhomboid minor, levator scapulae",
+        "zh": "大菱形肌、小菱形肌、肩胛提肌"
+       }
+      ],
+      [
+       {
+        "en": "Long thoracic nerve",
+        "zh": "胸长神经"
+       },
+       {
+        "en": "C5–C7 roots; C8 joins in about 10% of people",
+        "zh": "C5–C7 根；约 10% 的人有 C8 加入"
+       },
+       {
+        "en": "Serratus anterior",
+        "zh": "前锯肌"
+       }
+      ],
+      [
+       {
+        "en": "Nerve to subclavius",
+        "zh": "锁骨下肌神经"
+       },
+       {
+        "en": "C5–C6; upper trunk",
+        "zh": "C5–C6；上干"
+       },
+       {
+        "en": "Subclavius",
+        "zh": "锁骨下肌"
+       }
+      ],
+      [
+       {
+        "en": "Lateral pectoral nerve",
+        "zh": "胸外侧神经"
+       },
+       {
+        "en": "C5–C7; lateral cord",
+        "zh": "C5–C7；外侧束"
+       },
+       {
+        "en": "Pectoralis major; pectoralis minor through the ansa pectoralis",
+        "zh": "胸大肌；经胸肌袢支配胸小肌"
+       }
+      ],
+      [
+       {
+        "en": "Medial pectoral nerve",
+        "zh": "胸内侧神经"
+       },
+       {
+        "en": "C8–T1; medial cord",
+        "zh": "C8–T1；内侧束"
+       },
+       {
+        "en": "Pectoralis minor and the lower part of pectoralis major",
+        "zh": "胸小肌和胸大肌下部"
+       }
+      ],
+      [
+       {
+        "en": "Thoracodorsal nerve",
+        "zh": "胸背神经"
+       },
+       {
+        "en": "C6–C8, mainly C7; posterior cord",
+        "zh": "C6–C8，以 C7 为主；后束"
+       },
+       {
+        "en": "Latissimus dorsi",
+        "zh": "背阔肌"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-statpearls-cervical-nerves",
+      "n-statpearls-brachial-plexus",
+      "n-tma-accessory",
+      "n-kenhub-dorsal-scapular",
+      "n-statpearls-long-thoracic",
+      "n-kenhub-thoracodorsal",
+      "n-kenhub-lateral-pectoral",
+      "n-kenhub-medial-pectoral",
+      "m-kenhub-trapezius"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.2 Reading C, T, L and S",
+      "zh": "2.2 怎样读 C、T、L、S"
+     }
+    },
+    {
+     "type": "note",
+     "heading": {
+      "en": "Spinal nerve level or vertebra",
+      "zh": "脊神经节段还是椎骨"
+     },
+     "paragraphs": [
+      {
+       "en": "C = cervical, T = thoracic, L = lumbar, S = sacral. After a nerve, \"C5–C7\" names the spinal nerves that send fibres into it. After a bone, \"C7\" or \"T4\" names a vertebra. In this chapter the muscle origins use vertebrae (the T2–T5 spinous processes) and the innervation lines use spinal nerves (the dorsal scapular nerve, C5).",
+       "zh": "C = 颈，T = 胸，L = 腰，S = 骶。写在神经后面的“C5–C7”指向这条神经发出纤维的脊神经。写在骨后面的“C7”“T4”指椎骨。本章里，肌肉起点用的是椎骨（T2–T5 棘突），神经支配一行用的是脊神经（肩胛背神经，C5）。"
+      },
+      {
+       "en": "The two do not line up. The rhomboids arise from thoracic vertebrae but are supplied by a cervical nerve, because the superficial muscles of the back belong to the upper limb and are supplied by the anterior rami of cervical nerves.",
+       "zh": "两者并不对应。菱形肌起自胸椎，却由颈神经支配，因为背部浅层肌属于上肢，由颈神经的前支支配。"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.3 The accessory nerve and the dorsal scapular nerve",
+      "zh": "2.3 副神经与肩胛背神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The accessory nerve reaches trapezius by a long and exposed route. Its fibres arise from the upper cervical spinal cord, climb into the skull through the foramen magnum, and leave again through the jugular foramen. In the neck it supplies sternocleidomastoid and then crosses the posterior triangle, lying superficially between two layers of fascia, to enter the deep surface of trapezius.",
+      "zh": "副神经到达斜方肌的路线很长，而且位置表浅。它的纤维起自上颈髓，经枕骨大孔上行入颅，再经颈静脉孔出颅。在颈部它先支配胸锁乳突肌，然后在两层筋膜之间表浅地横过颈后三角，进入斜方肌的深面。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The dorsal scapular nerve leaves the C5 root just above the clavicle and immediately pierces the middle scalene muscle, the site where it is most often trapped. It then runs down deep to levator scapulae and along the anterior surface of the rhomboids near the medial border of the scapula, usually with the dorsal scapular artery.",
+      "zh": "肩胛背神经在锁骨稍上方自 C5 根发出，随即穿过中斜角肌，这是它最常受卡压的部位。然后它在肩胛提肌深面下行，沿菱形肌前面、靠近肩胛骨内侧缘走行，通常与肩胛背动脉伴行。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-08"
+    },
+    {
+     "type": "cards",
+     "layout": "stack",
+     "cards": [
+      {
+       "heading": {
+        "en": "Accessory nerve (cranial nerve XI)",
+        "zh": "副神经（第 XI 对脑神经）"
+       },
+       "paragraphs": [
+        {
+         "en": "From the upper cervical cord to trapezius.",
+         "zh": "自上颈髓到斜方肌。"
+        }
+       ],
+       "items": [
+        {
+         "en": "1. Rootlets leave the side of the upper cervical spinal cord, about C1 to C5, and join into one trunk.",
+         "zh": "1. 根丝自上颈髓（约 C1 至 C5）侧面发出，合成一干。"
+        },
+        {
+         "en": "2. The trunk ascends through the foramen magnum into the posterior cranial fossa.",
+         "zh": "2. 神经干经枕骨大孔上行进入颅后窝。"
+        },
+        {
+         "en": "3. It leaves the skull through the jugular foramen with the glossopharyngeal and vagus nerves.",
+         "zh": "3. 与舌咽神经、迷走神经一起经颈静脉孔出颅。"
+        },
+        {
+         "en": "4. It descends to sternocleidomastoid and supplies it.",
+         "zh": "4. 下行到胸锁乳突肌并支配它。"
+        },
+        {
+         "en": "5. It crosses the posterior triangle of the neck, superficial and unprotected, toward the anterior border of trapezius.",
+         "zh": "5. 在颈后三角内表浅、无保护地走向斜方肌前缘。"
+        },
+        {
+         "en": "6. It enters the deep surface of trapezius, where C3–C4 branches of the cervical plexus join it.",
+         "zh": "6. 进入斜方肌深面，颈丛的 C3–C4 分支在此加入。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Dorsal scapular nerve (C5)",
+        "zh": "肩胛背神经（C5）"
+       },
+       "paragraphs": [
+        {
+         "en": "From the C5 root to the rhomboids.",
+         "zh": "自 C5 根到菱形肌。"
+        }
+       ],
+       "items": [
+        {
+         "en": "1. Leaves the anterior ramus of C5 just above the clavicle.",
+         "zh": "1. 在锁骨稍上方自 C5 前支发出。"
+        },
+        {
+         "en": "2. Pierces the middle scalene muscle.",
+         "zh": "2. 穿过中斜角肌。"
+        },
+        {
+         "en": "3. Runs backward and down deep to levator scapulae and supplies it.",
+         "zh": "3. 在肩胛提肌深面向后下走行并支配它。"
+        },
+        {
+         "en": "4. Descends along the anterior surface of the rhomboids, close to the medial border of the scapula, with the dorsal scapular artery.",
+         "zh": "4. 沿菱形肌前面、靠近肩胛骨内侧缘下行，与肩胛背动脉伴行。"
+        },
+        {
+         "en": "5. Ends in rhomboid minor and rhomboid major.",
+         "zh": "5. 终于小菱形肌和大菱形肌。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-tma-accessory",
+      "m-kenhub-trapezius",
+      "n-kenhub-dorsal-scapular",
+      "n-statpearls-cervical-nerves"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.4 The long thoracic, thoracodorsal and pectoral nerves",
+      "zh": "2.4 胸长神经、胸背神经与胸肌神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The long thoracic nerve is long, thin and fixed at few points, which is why it is injured more often than any other nerve of the girdle. Its C5 and C6 parts and its C7 part join and descend behind the brachial plexus, cross the first and second ribs deep to the clavicle, and run down the side of the chest on the outer surface of serratus anterior for 22 to 24 cm. In the lower part of its course, near the eighth or ninth rib, nothing covers it but skin and fascia.",
+      "zh": "胸长神经又长又细，固定点很少，所以它是肩带神经中最常受伤的一条。它的 C5、C6 部分与 C7 部分汇合，在臂丛后方下行，在锁骨深面越过第 1、2 肋，然后沿胸侧壁在前锯肌外面下行 22 至 24 cm。在行程下段、第 8 或第 9 肋附近，它表面只有皮肤和筋膜。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The thoracodorsal nerve leaves the posterior cord between the two subscapular nerves and runs down the posterior wall of the axilla with the thoracodorsal artery, crosses the lower border of teres major, and enters the deep surface of latissimus dorsi. Both it and the long thoracic nerve lie in the field of axillary lymph node surgery.",
+      "zh": "胸背神经在两条肩胛下神经之间自后束发出，与胸背动脉伴行，沿腋窝后壁下行，越过大圆肌下缘，进入背阔肌深面。它和胸长神经都位于腋窝淋巴结手术的范围内。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The two pectoral nerves are named for the cords they come from, not for their position on the chest. The lateral pectoral nerve crosses in front of the axillary vessels and pierces the fascia above pectoralis minor to enter pectoralis major. The medial pectoral nerve passes between the axillary artery and vein and pierces pectoralis minor; some of its fibres go on to the lower part of pectoralis major. A loop in front of the axillary artery, the ansa pectoralis, joins the two.",
+      "zh": "两条胸肌神经按它们发自哪个束命名，而不是按在胸壁上的位置。胸外侧神经在腋血管前方越过，在胸小肌上方穿过筋膜进入胸大肌。胸内侧神经从腋动脉与腋静脉之间穿出，穿过胸小肌，部分纤维继续到胸大肌下部。两者由腋动脉前方的一个袢——胸肌袢——相连。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-09"
+    },
+    {
+     "type": "cards",
+     "layout": "stack",
+     "cards": [
+      {
+       "heading": {
+        "en": "Long thoracic nerve (C5–C7)",
+        "zh": "胸长神经（C5–C7）"
+       },
+       "paragraphs": [
+        {
+         "en": "From the roots to the lowest slip of serratus anterior.",
+         "zh": "自臂丛的根到前锯肌最下的肌齿。"
+        }
+       ],
+       "items": [
+        {
+         "en": "1. Branches of C5 and C6 join in the neck; the C7 branch joins lower down.",
+         "zh": "1. C5 和 C6 的分支在颈部汇合；C7 的分支在较低处加入。"
+        },
+        {
+         "en": "2. The nerve descends behind the roots of the brachial plexus.",
+         "zh": "2. 神经在臂丛的根后方下行。"
+        },
+        {
+         "en": "3. It passes deep to the clavicle and over the first and second ribs, behind the first part of the axillary artery.",
+         "zh": "3. 在锁骨深面越过第 1、2 肋，位于腋动脉第一段后方。"
+        },
+        {
+         "en": "4. It runs down the chest wall near the mid-axillary line on the outer surface of serratus anterior, giving a branch to each slip.",
+         "zh": "4. 在腋中线附近沿胸壁下行，贴在前锯肌外面，向每个肌齿发支。"
+        },
+        {
+         "en": "5. It ends near the eighth or ninth rib, where it is least protected.",
+         "zh": "5. 终于第 8 或第 9 肋附近，这里保护最少。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Thoracodorsal nerve (C6–C8)",
+        "zh": "胸背神经（C6–C8）"
+       },
+       "paragraphs": [
+        {
+         "en": "From the posterior cord to latissimus dorsi.",
+         "zh": "自后束到背阔肌。"
+        }
+       ],
+       "items": [
+        {
+         "en": "1. Leaves the posterior cord near the apex of the axilla, between the upper and lower subscapular nerves.",
+         "zh": "1. 在腋窝尖附近自后束发出，位于上、下肩胛下神经之间。"
+        },
+        {
+         "en": "2. Descends on the posterior wall of the axilla with the subscapular and then the thoracodorsal artery.",
+         "zh": "2. 沿腋窝后壁下行，先后与肩胛下动脉和胸背动脉伴行。"
+        },
+        {
+         "en": "3. Crosses the lower border of teres major.",
+         "zh": "3. 越过大圆肌下缘。"
+        },
+        {
+         "en": "4. Enters the deep surface of latissimus dorsi and spreads into several branches.",
+         "zh": "4. 进入背阔肌深面并分成数支。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Lateral and medial pectoral nerves",
+        "zh": "胸外侧神经与胸内侧神经"
+       },
+       "paragraphs": [
+        {
+         "en": "From the cords to the pectoral muscles.",
+         "zh": "自臂丛的束到胸肌。"
+        }
+       ],
+       "items": [
+        {
+         "en": "1. The lateral pectoral nerve (C5–C7) leaves the lateral cord close to the clavicle.",
+         "zh": "1. 胸外侧神经（C5–C7）在靠近锁骨处自外侧束发出。"
+        },
+        {
+         "en": "2. It crosses in front of the axillary artery and vein and pierces the clavipectoral fascia with the thoracoacromial artery to reach the deep surface of pectoralis major.",
+         "zh": "2. 在腋动、静脉前方越过，与胸肩峰动脉一起穿过锁胸筋膜，到达胸大肌深面。"
+        },
+        {
+         "en": "3. The medial pectoral nerve (C8–T1) leaves the medial cord behind the axillary artery and comes forward between the artery and the vein.",
+         "zh": "3. 胸内侧神经（C8–T1）在腋动脉后方自内侧束发出，从动脉与静脉之间向前穿出。"
+        },
+        {
+         "en": "4. A communicating branch from the lateral pectoral nerve joins it in front of the artery: the ansa pectoralis.",
+         "zh": "4. 胸外侧神经发出的交通支在动脉前方与它相连，形成胸肌袢。"
+        },
+        {
+         "en": "5. The medial pectoral nerve pierces and supplies pectoralis minor, and its remaining fibres enter the lower part of pectoralis major.",
+         "zh": "5. 胸内侧神经穿过并支配胸小肌，其余纤维进入胸大肌下部。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-statpearls-long-thoracic",
+      "n-kenhub-thoracodorsal",
+      "n-kenhub-lateral-pectoral",
+      "n-kenhub-medial-pectoral",
+      "m-kenhub-pec-minor",
+      "m-kenhub-serratus"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.5 Where these nerves are vulnerable",
+      "zh": "2.5 这些神经容易受伤的部位"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Nerve",
+       "zh": "神经"
+      },
+      {
+       "en": "Vulnerable site",
+       "zh": "易损部位"
+      },
+      {
+       "en": "Typical cause",
+       "zh": "常见原因"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Accessory nerve",
+        "zh": "副神经"
+       },
+       {
+        "en": "Posterior triangle of the neck, where it is superficial",
+        "zh": "颈后三角，此处位置表浅"
+       },
+       {
+        "en": "Lymph node biopsy or neck dissection, central line insertion; repeated carrying of a heavy bag is also described",
+        "zh": "淋巴结活检或颈清扫、中心静脉置管；也有反复背重包致伤的描述"
+       }
+      ],
+      [
+       {
+        "en": "Dorsal scapular nerve",
+        "zh": "肩胛背神经"
+       },
+       {
+        "en": "Middle scalene muscle, where the nerve pierces it",
+        "zh": "中斜角肌，神经穿过处"
+       },
+       {
+        "en": "Work or sport with the arms held overhead for long periods",
+        "zh": "长时间举臂的工作或运动"
+       }
+      ],
+      [
+       {
+        "en": "Long thoracic nerve",
+        "zh": "胸长神经"
+       },
+       {
+        "en": "Side of the chest wall; also under the clavicle and at the middle scalene",
+        "zh": "胸侧壁；也可在锁骨下方和中斜角肌处"
+       },
+       {
+        "en": "Axillary surgery and chest tubes, traction in sport or accidents, heavy backpack straps, neuralgic amyotrophy",
+        "zh": "腋窝手术和胸腔引流管、运动或事故中的牵拉、沉重的背包带、神经痛性肌萎缩"
+       }
+      ],
+      [
+       {
+        "en": "Thoracodorsal nerve",
+        "zh": "胸背神经"
+       },
+       {
+        "en": "Posterior wall of the axilla",
+        "zh": "腋窝后壁"
+       },
+       {
+        "en": "Axillary lymph node clearance",
+        "zh": "腋窝淋巴结清扫"
+       }
+      ],
+      [
+       {
+        "en": "Pectoral nerves",
+        "zh": "胸肌神经"
+       },
+       {
+        "en": "In front of the axillary vessels and in pectoralis minor",
+        "zh": "腋血管前方和胸小肌内"
+       },
+       {
+        "en": "Breast or axillary surgery, direct trauma, traction in sport",
+        "zh": "乳腺或腋窝手术、直接外伤、运动中的牵拉"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-tma-accessory",
+      "c-physio-winging",
+      "n-kenhub-dorsal-scapular",
+      "n-statpearls-long-thoracic",
+      "n-kenhub-thoracodorsal",
+      "n-kenhub-lateral-pectoral",
+      "n-kenhub-medial-pectoral"
+     ]
+    }
+   ],
+   "diagramIds": []
+  },
+  {
+   "id": "movement",
+   "title": {
+    "en": "Movement",
+    "zh": "动作"
+   },
+   "overview": {
+    "en": "Six movements of the scapula, the upward rotation force couple and scapulohumeral rhythm.",
+    "zh": "肩胛骨的 6 种运动、上回旋力偶和肩肱节律。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.1 Six movements of the scapula",
+      "zh": "3.1 肩胛骨的六种运动"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The scapula slides on the chest wall in six named directions, in three pairs. Elevation and depression move it up and down. Protraction moves it forward around the ribs, away from the spine; retraction brings it back. Upward rotation swings the inferior angle laterally so that the glenoid cavity faces upward; downward rotation returns it.",
+      "zh": "肩胛骨在胸壁上向 6 个方向滑动，分为 3 对。上提和下降是上下移动。前伸是沿肋向前、远离脊柱；后缩是拉回来。上回旋是下角向外侧摆动，使关节盂朝上；下回旋是转回原位。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Each movement follows from where a muscle attaches and the direction it pulls. A muscle that pulls the acromion or the inferior angle away from the spine rotates the scapula upward. A muscle that pulls the medial border up, or the coracoid process down, rotates it downward.",
+      "zh": "每种运动都由肌肉附着的位置和拉力方向决定。把肩峰或下角拉离脊柱的肌肉使肩胛骨上回旋。把内侧缘向上拉、或把喙突向下拉的肌肉使它下回旋。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Movement",
+       "zh": "运动"
+      },
+      {
+       "en": "Available range",
+       "zh": "活动范围"
+      },
+      {
+       "en": "Muscles and their line of pull",
+       "zh": "肌肉与拉力方向"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Elevation",
+        "zh": "上提"
+       },
+       {
+        "en": "About 40°",
+        "zh": "约 40°"
+       },
+       {
+        "en": "Descending part of trapezius, from the occiput and nuchal ligament down to the clavicle; levator scapulae, from C1–C4 down to the superior angle; rhomboids",
+        "zh": "斜方肌降部，自枕骨和项韧带向下至锁骨；肩胛提肌，自 C1–C4 向下至上角；菱形肌"
+       }
+      ],
+      [
+       {
+        "en": "Depression",
+        "zh": "下降"
+       },
+       {
+        "en": "About 10°",
+        "zh": "约 10°"
+       },
+       {
+        "en": "Gravity; ascending part of trapezius, from T4–T12 up to the root of the spine; pectoralis minor, from ribs 3–5 up to the coracoid process; latissimus dorsi and pectoralis major through the humerus",
+        "zh": "重力；斜方肌升部，自 T4–T12 向上至肩胛冈根部；胸小肌，自第 3–5 肋向上至喙突；背阔肌和胸大肌通过肱骨"
+       }
+      ],
+      [
+       {
+        "en": "Protraction",
+        "zh": "前伸"
+       },
+       {
+        "en": "About 20°",
+        "zh": "约 20°"
+       },
+       {
+        "en": "Serratus anterior, from the ribs back to the medial border; pectoralis minor; pectoralis major through the humerus",
+        "zh": "前锯肌，自肋向后至内侧缘；胸小肌；胸大肌通过肱骨"
+       }
+      ],
+      [
+       {
+        "en": "Retraction",
+        "zh": "后缩"
+       },
+       {
+        "en": "About 15°",
+        "zh": "约 15°"
+       },
+       {
+        "en": "Transverse part of trapezius, from T1–T4 out to the acromion and spine of the scapula; rhomboids; latissimus dorsi",
+        "zh": "斜方肌横部，自 T1–T4 向外至肩峰和肩胛冈；菱形肌；背阔肌"
+       }
+      ],
+      [
+       {
+        "en": "Upward rotation",
+        "zh": "上回旋"
+       },
+       {
+        "en": "About 60°",
+        "zh": "约 60°"
+       },
+       {
+        "en": "Descending part of trapezius lifting the acromial end of the clavicle; ascending part of trapezius pulling the root of the spine down; lower part of serratus anterior pulling the inferior angle forward",
+        "zh": "斜方肌降部上提锁骨肩峰端；斜方肌升部把肩胛冈根部向下拉；前锯肌下部把下角向前拉"
+       }
+      ],
+      [
+       {
+        "en": "Downward rotation",
+        "zh": "下回旋"
+       },
+       {
+        "en": "About 30°",
+        "zh": "约 30°"
+       },
+       {
+        "en": "Gravity; levator scapulae and the rhomboids lifting the medial border; pectoralis minor pulling the coracoid process down",
+        "zh": "重力；肩胛提肌和菱形肌上提内侧缘；胸小肌把喙突向下拉"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-10"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two smaller adjustments ride on these movements. Tilting tips the top of the scapula forward (anterior tilt) or backward (posterior tilt). Internal and external rotation turn the glenoid cavity toward the front or the side around a vertical axis. Both happen at the acromioclavicular joint and let the scapula stay flat against the curved rib cage as it moves.",
+      "zh": "在这些运动之上还有两种较小的调整。倾斜是肩胛骨上部向前（前倾）或向后（后倾）倾。内旋和外旋是绕垂直轴把关节盂转向前方或外侧。两者都发生在肩锁关节，使肩胛骨在移动时仍能贴住弧形的胸廓。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "b-statpearls-scapula",
+      "j-physio-functional",
+      "j-physio-st",
+      "b-kenhub-scapula",
+      "m-kenhub-trapezius",
+      "m-kenhub-serratus",
+      "m-kenhub-pec-minor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.2 The clavicle moves with the scapula",
+      "zh": "3.2 锁骨随肩胛骨运动"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Every movement of the scapula is the sum of movement at the two ends of the clavicle. When the shoulder is shrugged, the clavicle swings up at the sternoclavicular joint and the scapula adjusts at the acromioclavicular joint. When the scapula protracts, the clavicle swings forward and the scapula turns inward on the clavicle to follow the ribs.",
+      "zh": "肩胛骨的每一种运动，都是锁骨两端运动之和。耸肩时，锁骨在胸锁关节向上摆，肩胛骨在肩锁关节作调整。肩胛骨前伸时，锁骨向前摆，肩胛骨在锁骨上向内转，以贴合肋的弧度。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "If one end is stiff the other has to make up the difference. With a degenerated acromioclavicular joint, for example, the sternoclavicular joint protracts further to keep the reach of the arm. This is why a painful or stiff joint at either end of the clavicle changes how the whole shoulder moves.",
+      "zh": "如果一端僵硬，另一端就要代偿。例如肩锁关节退变时，胸锁关节会多前伸一些，以保持手臂的前伸距离。因此锁骨任何一端的关节疼痛或僵硬，都会改变整个肩部的运动方式。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "j-physio-st",
+      "j-kenhub-sc",
+      "j-tma-ac"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.3 The upward rotation force couple",
+      "zh": "3.3 上回旋力偶"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "No single muscle can rotate the scapula upward. Three pulls in different directions turn it like hands turning a wheel. The descending part of trapezius pulls the lateral end of the clavicle and the acromion up and in. The ascending part of trapezius pulls the root of the spine of the scapula down and in. The lower part of serratus anterior pulls the inferior angle forward and out around the chest.",
+      "zh": "没有哪一块肌肉能单独使肩胛骨上回旋。3 个不同方向的拉力像双手转方向盘一样把它转动。斜方肌降部把锁骨外侧端和肩峰向内上拉。斜方肌升部把肩胛冈根部向内下拉。前锯肌下部把下角沿胸壁向前外拉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Serratus anterior does two jobs in this couple. Its lower part, the most powerful part of the muscle, turns the inferior angle, and the muscle holds the medial border on the ribs so that the pull of trapezius rotates the scapula instead of lifting it off the chest. When the ascending part of trapezius fires late or weakly, the descending part dominates and the scapula shrugs upward instead of rotating.",
+      "zh": "前锯肌在这个力偶中有两个作用。它的下部是整块肌最有力的部分，负责转动下角；整块肌又把内侧缘按在肋上，使斜方肌的拉力让肩胛骨旋转，而不是把它从胸壁上掀起。斜方肌升部启动晚或力量弱时，降部占优势，肩胛骨就向上耸而不是旋转。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The downward rotators are the antagonists that have to lengthen: levator scapulae, the rhomboids and pectoralis minor. A short pectoralis minor holds the coracoid process down, limits upward rotation and posterior tilt, and can make the end of arm elevation painful.",
+      "zh": "下回旋肌是需要被拉长的拮抗肌：肩胛提肌、菱形肌和胸小肌。胸小肌短缩时把喙突拉在下方，限制上回旋和后倾，可使举臂末段疼痛。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-11"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-trapezius",
+      "m-kenhub-serratus",
+      "m-physio-serratus",
+      "k-physio-rhythm",
+      "c-physio-dyskinesia",
+      "m-kenhub-pec-minor",
+      "m-physio-pec-minor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.4 Scapulohumeral rhythm",
+      "zh": "3.4 肩肱节律"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Raising the arm overhead is shared between the shoulder joint and the scapula in a ratio of about 2 to 1. Of 180° of elevation, about 120° comes from the glenohumeral joint and about 60° from upward rotation of the scapula. The ratio is an average over the whole movement: it is not constant, it differs between people, and values from 1.3 to 1 in children to 2.4 to 1 in adults have been reported.",
+      "zh": "把手臂举过头顶的运动，由肩关节和肩胛骨按大约 2 比 1 分担。180° 的上举中，约 120° 来自盂肱关节，约 60° 来自肩胛骨上回旋。这个比例是整个动作的平均值：它并不恒定，因人而异，报道的数值从儿童的 1.3 比 1 到成人的 2.4 比 1。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Phase of elevation",
+       "zh": "上举阶段"
+      },
+      {
+       "en": "Shoulder joint and scapula",
+       "zh": "肩关节与肩胛骨"
+      },
+      {
+       "en": "Clavicle and muscles",
+       "zh": "锁骨与肌肉"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Setting phase, 0° to about 30°",
+        "zh": "定位期，0° 至约 30°"
+       },
+       {
+        "en": "Movement is mostly at the glenohumeral joint. The scapula moves little and inconsistently; it may hold still, or shift slightly, while it finds a stable position.",
+        "zh": "运动主要发生在盂肱关节。肩胛骨动得少而且不规律，可以不动或略有移动，以找到稳定的位置。"
+       },
+       {
+        "en": "Trapezius, serratus anterior and the rhomboids hold the scapula on the chest wall as a base for the rotator cuff and deltoid.",
+        "zh": "斜方肌、前锯肌和菱形肌把肩胛骨固定在胸壁上，作为肩袖和三角肌的底座。"
+       }
+      ],
+      [
+       {
+        "en": "Middle range, about 30° to 90°",
+        "zh": "中段，约 30° 至 90°"
+       },
+       {
+        "en": "The scapula rotates upward together with the humerus, about 1° for every 2° at the glenohumeral joint. At 90° of elevation roughly 60° is glenohumeral and 30° scapular.",
+        "zh": "肩胛骨与肱骨一起上回旋，盂肱关节每动 2°，肩胛骨约动 1°。上举 90° 时，约 60° 来自盂肱关节，30° 来自肩胛骨。"
+       },
+       {
+        "en": "The clavicle rises at the sternoclavicular joint. The descending part of trapezius and serratus anterior supply the rotating force.",
+        "zh": "锁骨在胸锁关节上提。斜方肌降部和前锯肌提供旋转力。"
+       }
+      ],
+      [
+       {
+        "en": "Upper range, about 90° to 180°",
+        "zh": "上段，约 90° 至 180°"
+       },
+       {
+        "en": "Upward rotation continues to about 60° and the scapula tilts backward, which keeps the acromion clear of the humeral head.",
+        "zh": "上回旋继续到约 60°，肩胛骨后倾，使肩峰避开肱骨头。"
+       },
+       {
+        "en": "The coracoclavicular ligament tightens and spins the clavicle backward on its long axis, which allows the last part of scapular rotation. Trapezius and the lower part of serratus anterior work hardest.",
+        "zh": "喙锁韧带拉紧，带动锁骨绕长轴向后旋转，肩胛骨才能完成最后一段旋转。斜方肌和前锯肌下部用力最大。"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The rhythm serves three purposes. It keeps the glenoid cavity under the head of the humerus as the arm rises. It keeps the deltoid and rotator cuff near a useful length. It lifts the acromion out of the way of the greater tubercle. Lowering the arm reverses the sequence, with the same muscles lengthening under load to control the scapula.",
+      "zh": "这个节律有 3 个用处。它使关节盂在举臂时始终托在肱骨头下方。它使三角肌和肩袖保持在合适的长度。它把肩峰抬高，让开大结节。放下手臂时顺序相反，同样的肌肉在负荷下被拉长，控制肩胛骨。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Loss of either main rotator shows in the arm. With paralysis of serratus anterior or trapezius the arm cannot be raised above about shoulder level, because the glenohumeral joint alone supplies only about 120° and loses its stable base.",
+      "zh": "任何一块主要上回旋肌失去功能，都会表现在手臂上。前锯肌或斜方肌瘫痪时，手臂举不过肩的高度，因为单靠盂肱关节只有约 120°，而且失去了稳定的底座。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "k-physio-rhythm",
+      "j-physio-st",
+      "j-kenhub-sc",
+      "j-physio-functional",
+      "b-statpearls-scapula",
+      "m-tma-pectoral"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.5 Muscles that move the arm on the trunk",
+      "zh": "3.5 从躯干带动上臂的肌肉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Pectoralis major and latissimus dorsi are the power muscles of pulling, pushing and climbing. Both adduct and medially rotate the arm; pectoralis major also flexes it and latissimus dorsi extends it. With the hands fixed, as on a bar or on crutches, they reverse their action and lift the trunk toward the arms.",
+      "zh": "胸大肌和背阔肌是拉、推和攀爬的主力肌。两者都使上臂内收和内旋；胸大肌还使它前屈，背阔肌使它后伸。手固定时（例如握杠或拄拐），它们的作用反过来，把躯干拉向上臂。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Because both pull the humerus downward, they depress the whole girdle against resistance. Pressing down on the arms of a chair to stand, or on crutches to swing through, uses latissimus dorsi, pectoralis major, pectoralis minor and the ascending part of trapezius together.",
+      "zh": "两者都把肱骨向下拉，所以能对抗阻力下降整个肩带。撑着椅子扶手站起来，或撑着拐杖摆过去，都要背阔肌、胸大肌、胸小肌和斜方肌升部一起用力。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-pec-major",
+      "m-kenhub-lat-dorsi",
+      "m-statpearls-back-extrinsic",
+      "b-statpearls-scapula"
+     ]
+    }
+   ],
+   "diagramIds": []
+  },
+  {
+   "id": "clinical",
+   "title": {
+    "en": "Clinical anatomy",
+    "zh": "临床解剖"
+   },
+   "overview": {
+    "en": "Dyskinesis and winging, examination tests, joint injuries, compression under the coracoid process, and eight acupoints.",
+    "zh": "运动障碍与翼状肩胛、检查方法、关节损伤、喙突下受压和 8 个穴位。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.1 Looking at the scapula",
+      "zh": "4.1 观察肩胛骨"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Examination starts from behind with the back exposed. At rest, compare the height of the shoulders, the distance of each medial border from the spine, and whether a medial border or inferior angle stands off the ribs. Then watch both arms rise and, more revealing, lower slowly: the scapulae should rotate smoothly and symmetrically.",
+      "zh": "检查从后方开始，露出背部。静止时比较两肩高度、两侧内侧缘到脊柱的距离，以及内侧缘或下角是否翘离肋面。然后看双臂上举，以及更能暴露问题的缓慢放下：两侧肩胛骨应平稳、对称地旋转。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Scapular dyskinesis is the name for altered position or motion of the scapula without a nerve lesion. Three visible patterns are described: the inferior angle stands out, which is anterior tilt; the whole medial border stands out; or the scapula rises early or rotates too much or too little. It accompanies most painful shoulders, though it is also seen in people without pain.",
+      "zh": "肩胛骨运动障碍指没有神经损伤、但肩胛骨位置或运动发生改变。描述过 3 种可见类型：下角翘起，即前倾；整条内侧缘翘起；肩胛骨过早上提，或上回旋过多、过少。它见于大多数疼痛的肩，但没有疼痛的人也会出现。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A common explanation is that the descending part of trapezius overworks to make up for a quiet serratus anterior and ascending part of trapezius, with a tight pectoralis minor in front. The same grouping of tight and weak muscles is called the upper crossed pattern. It is a description of what is observed, not a proven cause of pain.",
+      "zh": "常见的解释是：前锯肌和斜方肌升部活动不足，斜方肌降部过度代偿，前方的胸小肌紧张。这样一组紧张和无力的肌肉也叫上交叉模式。它是对观察所见的描述，并不是已证实的疼痛原因。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-physio-dyskinesia",
+      "k-physio-rhythm",
+      "c-physio-ucs",
+      "j-physio-st"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.2 Winging of the scapula",
+      "zh": "4.2 翼状肩胛"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Winging means that a border of the scapula lifts off the chest wall because a muscle that should hold it is paralysed. Three nerves can produce it, and the position of the scapula tells them apart. Serratus anterior palsy is by far the most common.",
+      "zh": "翼状肩胛指本应固定肩胛骨的肌肉瘫痪，肩胛骨的一条边翘离胸壁。3 条神经的损伤都能引起，根据肩胛骨的位置可以区分。前锯肌瘫痪最为常见。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Nerve and muscle",
+       "zh": "神经与肌肉"
+      },
+      {
+       "en": "Position of the scapula",
+       "zh": "肩胛骨的位置"
+      },
+      {
+       "en": "What brings it out",
+       "zh": "怎样诱发"
+      },
+      {
+       "en": "Other findings",
+       "zh": "其他表现"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Long thoracic nerve; serratus anterior",
+        "zh": "胸长神经；前锯肌"
+       },
+       {
+        "en": "Medial winging: the whole scapula shifts toward the spine and upward, and the medial border stands off the ribs",
+        "zh": "内侧型：整块肩胛骨向脊柱和上方移位，内侧缘翘离肋面"
+       },
+       {
+        "en": "Forward flexion of the arm; pushing against a wall",
+        "zh": "手臂前屈；推墙"
+       },
+       {
+        "en": "Flexion often limited to below about 120°; fatigue; pain when the cause is a nerve lesion",
+        "zh": "前屈常不足约 120°；易疲劳；神经损伤引起时有疼痛"
+       }
+      ],
+      [
+       {
+        "en": "Accessory nerve; trapezius",
+        "zh": "副神经；斜方肌"
+       },
+       {
+        "en": "Lateral winging: the shoulder droops, the scapula slides away from the spine and the superior angle moves laterally",
+        "zh": "外侧型：肩下垂，肩胛骨滑离脊柱，上角外移"
+       },
+       {
+        "en": "Abduction of the arm; resisted external rotation. It may disappear in forward flexion",
+        "zh": "手臂外展；抗阻外旋。前屈时可消失"
+       },
+       {
+        "en": "Asymmetrical neckline, weak shrug, wasting of the upper trapezius",
+        "zh": "颈肩轮廓不对称，耸肩无力，斜方肌上部萎缩"
+       }
+      ],
+      [
+       {
+        "en": "Dorsal scapular nerve; rhomboids",
+        "zh": "肩胛背神经；菱形肌"
+       },
+       {
+        "en": "Subtle lateral winging: the inferior angle moves laterally",
+        "zh": "轻微的外侧型：下角外移"
+       },
+       {
+        "en": "Lowering the arm from full flexion; pulling the elbows back against resistance",
+        "zh": "从完全前屈位放下手臂；抗阻向后拉肘"
+       },
+       {
+        "en": "Aching along the medial border; a strong trapezius can hide the weakness",
+        "zh": "内侧缘一带酸痛；斜方肌有力时可掩盖无力"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-12"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Recovery depends on the cause. Serratus anterior palsy after repetitive loading usually recovers in 6 to 24 months with physiotherapy, and after neuralgic amyotrophy over one to three years; after a direct injury recovery is often limited. Early care protects the shoulder: avoid overhead loading, keep the range of motion, and do not stretch the paralysed muscle. Strengthening follows as the muscle returns, moving from conscious activation to exercises such as the serratus punch and the push-up plus.",
+      "zh": "恢复情况取决于原因。反复负荷引起的前锯肌瘫痪，经物理治疗通常在 6 至 24 个月内恢复；神经痛性肌萎缩引起的需 1 至 3 年；直接损伤后恢复往往有限。早期以保护肩部为主：避免举过头的负荷，维持活动度，不要牵拉瘫痪的肌肉。肌肉功能恢复后再加强，从有意识的激活过渡到前锯肌出拳和俯卧撑加强式等练习。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Trapezius palsy responds less well to conservative care, and tendon transfer is considered for active people with a lasting isolated palsy. For rhomboid palsy the aim is to strengthen the middle part of trapezius, which can take over retraction.",
+      "zh": "斜方肌瘫痪保守治疗效果较差，持续的单纯瘫痪、活动量大的人可考虑肌腱转位。菱形肌瘫痪的目标是加强斜方肌中部，由它代偿后缩。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-physio-winging",
+      "n-statpearls-long-thoracic",
+      "b-statpearls-scapula",
+      "m-kenhub-serratus",
+      "n-kenhub-dorsal-scapular",
+      "n-tma-accessory"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.3 Examination tests",
+      "zh": "4.3 检查方法"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Test",
+       "zh": "检查"
+      },
+      {
+       "en": "How it is done",
+       "zh": "做法"
+      },
+      {
+       "en": "Positive finding and meaning",
+       "zh": "阳性表现与意义"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Wall push test",
+        "zh": "推墙试验"
+       },
+       {
+        "en": "The patient stands about two feet from a wall and pushes on it with both palms flat at waist level.",
+        "zh": "患者站在离墙约两英尺处，双手掌在腰部高度平推墙面。"
+       },
+       {
+        "en": "The medial border lifts off the ribs on one side: weakness of serratus anterior, long thoracic nerve.",
+        "zh": "一侧内侧缘翘离肋面：前锯肌无力，胸长神经。"
+       }
+      ],
+      [
+       {
+        "en": "Resisted shrug and head rotation",
+        "zh": "抗阻耸肩与转头"
+       },
+       {
+        "en": "The patient shrugs both shoulders and then turns the head to each side against the examiner's hand.",
+        "zh": "患者耸双肩，然后分别向两侧抗检查者的手转头。"
+       },
+       {
+        "en": "Weak shrug with normal head rotation places an accessory nerve lesion in the posterior triangle; weakness of both places it nearer the skull.",
+        "zh": "耸肩无力而转头正常，提示副神经损伤在颈后三角；两者都无力，提示损伤更靠近颅底。"
+       }
+      ],
+      [
+       {
+        "en": "Rhomboid test",
+        "zh": "菱形肌检查"
+       },
+       {
+        "en": "The patient pulls the elbows back, or squeezes the shoulder blades together, against resistance.",
+        "zh": "患者抗阻向后拉肘，或抗阻夹紧两侧肩胛骨。"
+       },
+       {
+        "en": "Weak retraction, with the inferior angle moving laterally: rhomboids, dorsal scapular nerve.",
+        "zh": "后缩无力，下角外移：菱形肌，肩胛背神经。"
+       }
+      ],
+      [
+       {
+        "en": "Scapular assistance test",
+        "zh": "肩胛骨辅助试验"
+       },
+       {
+        "en": "The examiner helps the scapula rotate upward and tilt back while the patient raises the arm, and pain is compared with the unassisted movement.",
+        "zh": "患者举臂时，检查者帮助肩胛骨上回旋和后倾，与无辅助时的疼痛比较。"
+       },
+       {
+        "en": "Pain falls by two points or more: the motion of the scapula contributes to the symptoms.",
+        "zh": "疼痛减少 2 分或以上：肩胛骨运动与症状有关。"
+       }
+      ],
+      [
+       {
+        "en": "Scapular retraction test",
+        "zh": "肩胛骨后缩试验"
+       },
+       {
+        "en": "The examiner holds the medial border in retraction while resisting the arm at 90° of flexion.",
+        "zh": "检查者把内侧缘固定在后缩位，同时在前屈 90° 位对手臂施加阻力。"
+       },
+       {
+        "en": "Pain falls or strength rises: the arm muscles lack a stable scapular base.",
+        "zh": "疼痛减轻或力量增加：手臂肌肉缺少稳定的肩胛骨底座。"
+       }
+      ],
+      [
+       {
+        "en": "Lateral scapular slide test",
+        "zh": "肩胛骨侧移试验"
+       },
+       {
+        "en": "The distance from the spine to the inferior angle is measured on both sides.",
+        "zh": "测量两侧脊柱到下角的距离。"
+       },
+       {
+        "en": "A side difference of 1.5 cm or more is the usual threshold for asymmetry.",
+        "zh": "两侧相差 1.5 cm 或以上，通常视为不对称。"
+       }
+      ],
+      [
+       {
+        "en": "Pectoralis minor length",
+        "zh": "胸小肌长度"
+       },
+       {
+        "en": "The patient lies supine with the arms at the sides and the knees bent. The examiner looks at how far each shoulder sits off the table and presses it down.",
+        "zh": "患者仰卧，双臂置于体侧，屈膝。检查者观察两肩离床面的高度，并向下按压。"
+       },
+       {
+        "en": "A shoulder that sits forward and resists pressure: short pectoralis minor, graded slight, moderate or marked.",
+        "zh": "肩部前突并抵抗按压：胸小肌短缩，分轻、中、重度。"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "n-statpearls-long-thoracic",
+      "m-kenhub-trapezius",
+      "n-tma-accessory",
+      "c-physio-winging",
+      "c-physio-dyskinesia",
+      "k-physio-rhythm",
+      "m-physio-pec-minor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.4 Injuries of the two joints and the clavicle",
+      "zh": "4.4 两个关节与锁骨的损伤"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The acromioclavicular joint is injured by a fall onto the point of the shoulder or a direct blow, and less often by a fall onto the hand or elbow that drives the humerus upward. The acromion is forced down while the clavicle stays in place. The injury is graded by which ligaments tear: the acromioclavicular ligament first, then the coracoclavicular ligament, after which the shoulder drops away from the clavicle.",
+      "zh": "肩锁关节损伤多因肩顶着地或直接撞击，少数因手或肘着地、肱骨上顶所致。肩峰被压向下，而锁骨留在原位。分型依据撕裂的韧带：先是肩锁韧带，然后是喙锁韧带，此后肩部从锁骨下垂脱。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Rockwood type",
+       "zh": "Rockwood 分型"
+      },
+      {
+       "en": "Ligaments",
+       "zh": "韧带"
+      },
+      {
+       "en": "Clavicle",
+       "zh": "锁骨"
+      },
+      {
+       "en": "Usual care",
+       "zh": "通常的处理"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Type I",
+        "zh": "I 型"
+       },
+       {
+        "en": "Acromioclavicular ligament sprained; coracoclavicular ligament intact",
+        "zh": "肩锁韧带扭伤；喙锁韧带完好"
+       },
+       {
+        "en": "Stable; swelling and tenderness only",
+        "zh": "稳定；仅有肿胀和压痛"
+       },
+       {
+        "en": "Sling until comfortable; back to normal activity in about 2 to 4 weeks",
+        "zh": "吊带至症状缓解；约 2 至 4 周恢复日常活动"
+       }
+      ],
+      [
+       {
+        "en": "Type II",
+        "zh": "II 型"
+       },
+       {
+        "en": "Acromioclavicular ligament torn; coracoclavicular ligament intact",
+        "zh": "肩锁韧带断裂；喙锁韧带完好"
+       },
+       {
+        "en": "Subluxed; small step, unstable to direct pressure",
+        "zh": "半脱位；小的台阶样畸形，直接按压不稳"
+       },
+       {
+        "en": "Non-operative; about 4 to 6 weeks",
+        "zh": "非手术；约 4 至 6 周"
+       }
+      ],
+      [
+       {
+        "en": "Type III",
+        "zh": "III 型"
+       },
+       {
+        "en": "Both torn; the fascia of deltoid and trapezius intact",
+        "zh": "两者都断裂；三角肌与斜方肌的筋膜完好"
+       },
+       {
+        "en": "Dislocated; obvious step, unstable up and down and front to back",
+        "zh": "脱位；明显台阶样畸形，上下、前后都不稳"
+       },
+       {
+        "en": "Debated; non-operative first for most, about 6 to 12 weeks",
+        "zh": "有争议；多数先非手术，约 6 至 12 周"
+       }
+      ],
+      [
+       {
+        "en": "Type IV",
+        "zh": "IV 型"
+       },
+       {
+        "en": "Both torn",
+        "zh": "两者都断裂"
+       },
+       {
+        "en": "Displaced backward into trapezius",
+        "zh": "向后移位，嵌入斜方肌"
+       },
+       {
+        "en": "Surgery",
+        "zh": "手术"
+       }
+      ],
+      [
+       {
+        "en": "Type V",
+        "zh": "V 型"
+       },
+       {
+        "en": "Both torn, with the fascia of deltoid and trapezius",
+        "zh": "两者都断裂，三角肌与斜方肌的筋膜也断裂"
+       },
+       {
+        "en": "Widely separated; the scapula drops",
+        "zh": "明显分离；肩胛骨下垂"
+       },
+       {
+        "en": "Surgery",
+        "zh": "手术"
+       }
+      ],
+      [
+       {
+        "en": "Type VI",
+        "zh": "VI 型"
+       },
+       {
+        "en": "Both torn",
+        "zh": "两者都断裂"
+       },
+       {
+        "en": "Displaced downward, below the acromion or the coracoid process",
+        "zh": "向下移位，到肩峰或喙突下方"
+       },
+       {
+        "en": "Surgery",
+        "zh": "手术"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The sternoclavicular joint is so well tied down that it rarely dislocates. A blow to the front of the shoulder that rolls it backward levers the sternal end forward; this anterior dislocation is the more common type. A force that drives the shoulder forward, or a direct blow on the joint, pushes the sternal end backward toward the structures behind the manubrium. In adolescents the injury usually passes through the growth plate of the sternal end instead.",
+      "zh": "胸锁关节被牢固地固定，很少脱位。撞击肩前部使肩向后滚转时，胸骨端被撬向前方，这种前脱位较常见。把肩向前推的力，或直接撞击关节，则把胸骨端推向后方，朝向胸骨柄后面的结构。青少年的损伤通常改为经过胸骨端的骺板。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The clavicle breaks from a fall onto the shoulder or the outstretched hand, in contact sport and road accidents, and during birth. The shoulder sags forward and downward because the strut that held it out is broken. Aligned fractures are treated in a sling; displaced ones may be fixed with a plate.",
+      "zh": "锁骨骨折多因肩部或伸出的手着地、对抗性运动、交通事故，也见于分娩时。肩部向前下方垂落，因为撑住它的支杆断了。对位好的骨折用吊带治疗；移位的可用钢板固定。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-physio-ac",
+      "j-tma-ac",
+      "j-tma-sc",
+      "j-kenhub-sc",
+      "b-kenhub-clavicle"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.5 Nerve and vessel compression under the coracoid process",
+      "zh": "4.5 喙突下方的神经血管受压"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The axillary vessels and the cords of the brachial plexus pass under the coracoid process behind the tendon of pectoralis minor. This subcoracoid space is one of the three sites of thoracic outlet syndrome. A short pectoralis minor narrows it, and raising the arm stretches the bundle around the tendon, which can bring on pain, numbness or a heavy arm.",
+      "zh": "腋血管和臂丛各束在喙突下方、胸小肌腱的后面通过。这个喙突下间隙是胸廓出口综合征的 3 个部位之一。胸小肌短缩使它变窄，举臂时神经血管束绕肌腱被牵拉，可引起疼痛、麻木或手臂沉重。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Subclavius and the clavicle form the roof of the passage just medial to this, between the clavicle and the first rib. Subclavius cushions the subclavian vessels and brachial plexus there, which matters when the clavicle is fractured.",
+      "zh": "在它稍内侧，锁骨下肌和锁骨构成锁骨与第 1 肋之间通道的顶。锁骨下肌在这里垫在锁骨下血管和臂丛上方，锁骨骨折时这一点很重要。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-kenhub-pec-minor",
+      "m-physio-pec-minor",
+      "m-tma-pectoral",
+      "n-statpearls-brachial-plexus"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.6 Acupoints of the shoulder girdle",
+      "zh": "4.6 肩带的穴位"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Eight meridian points lie on the structures of this chapter. Five are on the back of the girdle, over trapezius, levator scapulae and the rhomboids; one sits in the angle behind the acromioclavicular joint; two lie below the clavicle beside the coracoid process.",
+      "zh": "有 8 个经穴位于本章讲过的结构上。5 个在肩带后面，位于斜方肌、肩胛提肌和菱形肌表面；1 个在肩锁关节后方的夹角内；2 个在锁骨下方、喙突旁。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-13"
+    },
+    {
+     "type": "note",
+     "heading": {
+      "en": "How to read the acupoint entries",
+      "zh": "怎样读穴位条目"
+     },
+     "paragraphs": [
+      {
+       "en": "The Chinese locations are the text of GB/T 12346-2021 and the English locations are translations of it. The layers, the related structures and the safety notes were written from the anatomy in this chapter, not copied from an acupuncture textbook. The figure and the entries are a learning reference without clinical calibration; they do not indicate needle depth, direction or path.",
+       "zh": "定位的中文是 GB/T 12346-2021 原文，英文是对它的翻译。层次、相关结构和安全提示是根据本章解剖写的，不是针灸教材的原文。配图和条目是学习参照，没有经过临床校准，不表示进针深度、方向或路径。"
+      },
+      {
+       "en": "For dry needling, the muscle under each point is the target to think about: the descending part of trapezius under GB21, levator scapulae under TE15 and SI14, rhomboid major under BL43, and the pectoral muscles under LU1. Over the upper back and below the clavicle the pleura lies close beneath the muscles.",
+       "zh": "就干针而言，各穴深面的肌是要考虑的目标：肩井深面是斜方肌降部，天髎和肩外俞深面是肩胛提肌，膏肓深面是大菱形肌，中府深面是胸肌。在上背部和锁骨下方，胸膜紧贴在肌肉深面。"
+      }
+     ]
+    },
+    {
+     "type": "details",
+     "open": false,
+     "summary": {
+      "en": "Acupoints · 8 entries",
+      "zh": "穴位 · 8 个条目"
+     },
+     "blocks": [
+      {
+       "type": "acupoints",
+       "ids": [
+        "gb21",
+        "te15",
+        "si13",
+        "si14",
+        "bl43",
+        "li16",
+        "lu2",
+        "lu1"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-gbt12346-2021",
+      "m-kenhub-trapezius",
+      "m-kenhub-shoulder-muscles",
+      "m-kenhub-rhomboids",
+      "m-kenhub-pec-minor",
+      "b-kenhub-scapula"
+     ]
+    }
+   ],
+   "diagramIds": []
+  },
+  {
+   "id": "review",
+   "title": {
+    "en": "Review",
+    "zh": "复习"
+   },
+   "overview": {
+    "en": "Memory cues and ten questions with complete answers.",
+    "zh": "口诀和 10 道带完整答案的问答。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.1 Compact memory cues",
+      "zh": "5.1 口诀"
+     }
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "One joint ties the girdle to the trunk, the sternoclavicular joint. The scapula is held on the chest wall by muscle alone.",
+      "zh": "肩带只靠胸锁关节这一个关节连到躯干。肩胛骨完全靠肌肉固定在胸壁上。"
+     },
+     "original": "一关节连躯干，胸锁是唯一；肩胛贴胸壁，全靠肌肉系。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Trapezius has three parts: the descending part elevates, the transverse part retracts, the ascending part depresses. The descending and ascending parts together rotate the scapula upward.",
+      "zh": "斜方肌分三部：降部上提，横部后缩，升部下降。降部和升部合力使肩胛骨上回旋。"
+     },
+     "original": "斜方三部：降提、横缩、升压；降升合力上回旋。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Three muscles insert on the back of the medial border from above down: levator scapulae, rhomboid minor, rhomboid major. One inserts on the front of it: serratus anterior.",
+      "zh": "内侧缘后面自上而下止着 3 块肌：肩胛提肌、小菱形肌、大菱形肌。前面止着 1 块：前锯肌。"
+     },
+     "original": "内侧缘后面三块：提肌、小菱、大菱，自上而下；前面一块前锯肌。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Serratus anterior and trapezius rotate the scapula upward. Levator scapulae, the rhomboids and pectoralis minor rotate it downward.",
+      "zh": "前锯肌和斜方肌使肩胛骨上回旋。肩胛提肌、菱形肌和胸小肌使它下回旋。"
+     },
+     "original": "上回旋看前锯加斜方，下回旋看提肌菱形胸小。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Of 180° of arm elevation, 120° is glenohumeral and 60° is scapular, a ratio of 2 to 1.",
+      "zh": "举臂 180°：盂肱关节 120°，肩胛骨 60°，比例 2 比 1。"
+     },
+     "original": "举臂一百八：盂肱一百二，肩胛六十，二比一。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Long thoracic nerve and serratus anterior: medial winging. Accessory nerve and trapezius: drooping shoulder and lateral winging. Dorsal scapular nerve and rhomboids: slight winging.",
+      "zh": "胸长神经与前锯肌：内侧型翼状肩胛。副神经与斜方肌：肩下垂、外侧型翼状肩胛。肩胛背神经与菱形肌：轻微翼状。"
+     },
+     "original": "胸长前锯内侧翼，副神斜方肩下垂，肩胛背神菱形轻。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Three muscles insert at the intertubercular sulcus: pectoralis major on the lateral lip, latissimus dorsi on the floor, teres major on the medial lip.",
+      "zh": "结节间沟有 3 个止点：胸大肌在外侧唇，背阔肌在沟底，大圆肌在内侧唇。"
+     },
+     "original": "结节间沟三止点：外唇胸大，沟底背阔，内唇大圆。"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "j-tma-sc",
+      "m-kenhub-trapezius",
+      "m-kenhub-shoulder-muscles",
+      "k-physio-rhythm",
+      "c-physio-winging",
+      "m-kenhub-lat-dorsi"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.2 Questions with complete answers",
+      "zh": "5.2 完整问答"
+     }
+    },
+    {
+     "type": "quiz",
+     "ids": [
+      "q-three-linkages",
+      "q-sc-ligaments",
+      "q-coracoclavicular",
+      "q-trapezius-parts",
+      "q-medial-border",
+      "q-force-couple",
+      "q-rhythm",
+      "q-long-thoracic",
+      "q-winging",
+      "q-pec-minor"
+     ]
+    }
+   ],
+   "diagramIds": []
+  }
+ ],
+ "muscles": [
+  {
+   "id": "trapezius",
+   "name": {
+    "en": "Trapezius",
+    "zh": "斜方肌"
+   },
+   "origin": {
+    "en": "Descending part of trapezius: medial third of the superior nuchal line, external occipital protuberance and nuchal ligament. Transverse part of trapezius: spinous processes and supraspinous ligaments of T1–T4. Ascending part of trapezius: spinous processes and supraspinous ligaments of T4–T12",
+    "zh": "降部（上部）：上项线内侧三分之一、枕外隆凸和项韧带。横部（中部）：T1–T4 棘突和棘上韧带。升部（下部）：T4–T12 棘突和棘上韧带"
+   },
+   "insertion": {
+    "en": "Descending part: posterior border of the lateral third of the clavicle. Transverse part: medial margin of the acromion and upper edge of the spine of the scapula. Ascending part: by an aponeurosis onto the tubercle at the medial end of the spine of the scapula",
+    "zh": "降部：锁骨外侧三分之一的后缘。横部：肩峰内侧缘和肩胛冈上缘。升部：以腱膜止于肩胛冈内侧端的结节"
+   },
+   "course": {
+    "en": "The trapezius originates from the superior nuchal line, the external occipital protuberance, the nuchal ligament and the spinous processes of C7 to T12, passes laterally as descending, transverse and ascending fibres that converge on the shoulder, and inserts onto the lateral third of the clavicle, the acromion and the spine of the scapula. It is innervated by the accessory nerve (cranial nerve XI), with branches of the cervical plexus (C3–C4), and contributes to elevation, retraction, depression and upward rotation of the scapula.",
+    "zh": "斜方肌起自上项线、枕外隆凸、项韧带和 C7 至 T12 的棘突，纤维分为降部、横部和升部向外侧汇聚到肩部，止于锁骨外侧三分之一、肩峰和肩胛冈。它由副神经（第 XI 对脑神经）支配，并有颈丛（C3–C4）的分支加入，参与肩胛骨的上提、后缩、下降和上回旋。"
+   },
+   "actions": {
+    "en": "The descending part elevates the scapula and holds up the shoulder; the transverse part retracts the scapula; the ascending part pulls the medial end of the spine of the scapula down. The descending and ascending parts act together with serratus anterior to rotate the scapula upward. With the scapula fixed, the descending part extends the head and neck, bends them to the same side and turns the face to the opposite side.",
+    "zh": "降部上提肩胛骨并托住肩部；横部使肩胛骨后缩；升部把肩胛冈内侧端向下拉。降部和升部与前锯肌一起使肩胛骨上回旋。肩胛骨固定时，降部使头颈后伸、向同侧侧屈并使面部转向对侧。"
+   },
+   "innervation": {
+    "en": "Accessory nerve (cranial nerve XI) for motor supply; anterior rami of C3–C4 through the cervical plexus carry proprioceptive fibres, and one description adds a motor contribution",
+    "zh": "运动由副神经（第 XI 对脑神经）支配；C3–C4 前支经颈丛传导本体感觉，有资料认为也含运动纤维"
+   },
+   "modelTermId": null,
+   "diagramIds": [
+    "fig-03"
+   ],
+   "sources": [
+    "m-kenhub-trapezius",
+    "m-kenhub-shoulder-muscles",
+    "m-statpearls-back-extrinsic",
+    "n-tma-accessory",
+    "b-statpearls-scapula"
+   ],
+   "color": "#c2573a",
+   "letter": "Tz",
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the three parts separately; open each part from the links in the origin line.",
+    "zh": "3D 模型把三个部分分开显示；请从起点一行里各部分的名称打开。"
+   }
+  },
+  {
+   "id": "levator-scapulae",
+   "name": {
+    "en": "Levator scapulae",
+    "zh": "肩胛提肌"
+   },
+   "origin": {
+    "en": "Transverse processes of the C1–C4 vertebrae",
+    "zh": "C1–C4 椎骨的横突"
+   },
+   "insertion": {
+    "en": "Medial border of the scapula, from the superior angle to the root of the spine of the scapula",
+    "zh": "肩胛骨内侧缘，自上角至肩胛冈根部"
+   },
+   "course": {
+    "en": "The levator scapulae originates from the transverse processes of the C1 to C4 vertebrae, passes downward, backward and laterally deep to trapezius, and inserts onto the medial border of the scapula between the superior angle and the root of the spine. It is innervated by direct branches of C3–C4 and by the dorsal scapular nerve (C5) and contributes to elevation and downward rotation of the scapula.",
+    "zh": "肩胛提肌起自 C1 至 C4 椎骨的横突，在斜方肌深面向下、向后、向外走行，止于肩胛骨内侧缘上角与肩胛冈根部之间。它由 C3–C4 的直接分支和肩胛背神经（C5）支配，参与肩胛骨的上提和下回旋。"
+   },
+   "actions": {
+    "en": "Elevates the scapula together with the descending part of trapezius and turns the glenoid cavity downward (downward rotation). With the scapula fixed, it bends the neck to the same side.",
+    "zh": "与斜方肌降部一起上提肩胛骨，并使关节盂转向下方（下回旋）。肩胛骨固定时，使颈向同侧侧屈。"
+   },
+   "innervation": {
+    "en": "Direct branches of the anterior rami of C3–C4 and the dorsal scapular nerve (C5)",
+    "zh": "C3–C4 前支的直接分支和肩胛背神经（C5）"
+   },
+   "modelTermId": "levator-scapulae",
+   "diagramIds": [
+    "fig-04"
+   ],
+   "sources": [
+    "m-kenhub-shoulder-muscles",
+    "m-statpearls-back-extrinsic",
+    "b-statpearls-scapula",
+    "n-kenhub-dorsal-scapular"
+   ],
+   "color": "#3f8f5f",
+   "letter": "LS",
+   "modelUnavailableReason": {
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "rhomboid-minor",
+   "name": {
+    "en": "Rhomboid minor",
+    "zh": "小菱形肌"
+   },
+   "origin": {
+    "en": "Nuchal ligament and spinous processes of the C7 and T1 vertebrae",
+    "zh": "项韧带和 C7、T1 椎骨的棘突"
+   },
+   "insertion": {
+    "en": "Medial border of the scapula at the root of the spine of the scapula",
+    "zh": "肩胛骨内侧缘的肩胛冈根部"
+   },
+   "course": {
+    "en": "The rhomboid minor originates from the nuchal ligament and the spinous processes of the C7 and T1 vertebrae, passes downward and laterally deep to trapezius, and inserts onto the medial border of the scapula at the root of the spine. It is innervated by the dorsal scapular nerve (C5) and contributes to retraction, elevation and downward rotation of the scapula.",
+    "zh": "小菱形肌起自项韧带和 C7、T1 椎骨的棘突，在斜方肌深面向外下走行，止于肩胛骨内侧缘的肩胛冈根部。它由肩胛背神经（C5）支配，参与肩胛骨的后缩、上提和下回旋。"
+   },
+   "actions": {
+    "en": "Draws the scapula upward and toward the midline, turns the glenoid cavity downward, and holds the medial border against the chest wall.",
+    "zh": "把肩胛骨拉向内上方，使关节盂转向下方，并把内侧缘固定在胸壁上。"
+   },
+   "innervation": {
+    "en": "Dorsal scapular nerve (C5; some descriptions give C4–C5)",
+    "zh": "肩胛背神经（C5，有资料写 C4–C5）"
+   },
+   "modelTermId": "rhomboid-minor",
+   "diagramIds": [
+    "fig-04"
+   ],
+   "sources": [
+    "m-kenhub-rhomboids",
+    "m-statpearls-back-extrinsic",
+    "b-statpearls-scapula",
+    "n-kenhub-dorsal-scapular"
+   ],
+   "color": "#a0527a",
+   "letter": "Rm",
+   "modelUnavailableReason": {
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "rhomboid-major",
+   "name": {
+    "en": "Rhomboid major",
+    "zh": "大菱形肌"
+   },
+   "origin": {
+    "en": "Spinous processes of the T2–T5 vertebrae",
+    "zh": "T2–T5 椎骨的棘突"
+   },
+   "insertion": {
+    "en": "Medial border of the scapula, from the root of the spine of the scapula to the inferior angle",
+    "zh": "肩胛骨内侧缘，自肩胛冈根部至下角"
+   },
+   "course": {
+    "en": "The rhomboid major originates from the spinous processes of the T2 to T5 vertebrae, passes downward and laterally deep to trapezius, and inserts onto the medial border of the scapula between the root of the spine and the inferior angle. It is innervated by the dorsal scapular nerve (C5) and contributes to retraction, elevation and downward rotation of the scapula.",
+    "zh": "大菱形肌起自 T2 至 T5 椎骨的棘突，在斜方肌深面向外下走行，止于肩胛骨内侧缘肩胛冈根部与下角之间。它由肩胛背神经（C5）支配，参与肩胛骨的后缩、上提和下回旋。"
+   },
+   "actions": {
+    "en": "Draws the scapula upward and toward the midline, turns the glenoid cavity downward, and holds the medial border against the chest wall. Its lower border is one side of the triangle of auscultation.",
+    "zh": "把肩胛骨拉向内上方，使关节盂转向下方，并把内侧缘固定在胸壁上。它的下缘是听诊三角的一条边。"
+   },
+   "innervation": {
+    "en": "Dorsal scapular nerve (C5; some descriptions give C4–C5)",
+    "zh": "肩胛背神经（C5，有资料写 C4–C5）"
+   },
+   "modelTermId": "rhomboid-major",
+   "diagramIds": [
+    "fig-04"
+   ],
+   "sources": [
+    "m-kenhub-rhomboids",
+    "m-statpearls-back-extrinsic",
+    "b-statpearls-scapula",
+    "n-kenhub-dorsal-scapular"
+   ],
+   "color": "#7a5aa6",
+   "letter": "RM",
+   "modelUnavailableReason": {
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "serratus-anterior",
+   "name": {
+    "en": "Serratus anterior",
+    "zh": "前锯肌"
+   },
+   "origin": {
+    "en": "Outer surfaces of ribs 1 to 8 or 9 by separate slips, and the fascia over the intercostal spaces between them",
+    "zh": "第 1 至第 8 或第 9 肋外面，以多个肌齿起始，并起自其间肋间隙表面的筋膜"
+   },
+   "insertion": {
+    "en": "Costal surface of the medial border of the scapula: the upper slips to the superior angle, the middle slips along the border, and the lower slips, the strongest, to the inferior angle",
+    "zh": "肩胛骨内侧缘的肋面：上部肌齿止于上角，中部止于内侧缘全长，下部肌齿最强，止于下角"
+   },
+   "course": {
+    "en": "The serratus anterior originates from the outer surfaces of the upper eight or nine ribs, passes backward around the chest wall between the ribs and the scapula, and inserts onto the costal surface of the medial border of the scapula from the superior angle to the inferior angle. It is innervated by the long thoracic nerve (C5–C7) and contributes to protraction and upward rotation of the scapula.",
+    "zh": "前锯肌起自上 8 或 9 根肋的外面，在肋与肩胛骨之间绕胸壁向后走行，止于肩胛骨内侧缘肋面，自上角至下角。它由胸长神经（C5–C7）支配，参与肩胛骨的前伸和上回旋。"
+   },
+   "actions": {
+    "en": "Protracts the scapula around the chest wall and holds its medial border against the ribs. The lower part pulls the inferior angle forward and laterally, which rotates the scapula upward and lets the arm rise above 90°. With the scapula fixed, it lifts the ribs as an accessory muscle of inspiration.",
+    "zh": "使肩胛骨沿胸壁前伸，并把内侧缘固定在肋上。下部把下角拉向前外方，使肩胛骨上回旋，手臂才能举过 90°。肩胛骨固定时可上提肋，是辅助吸气肌。"
+   },
+   "innervation": {
+    "en": "Long thoracic nerve (C5–C7), from the roots of the brachial plexus",
+    "zh": "胸长神经（C5–C7），发自臂丛的根"
+   },
+   "modelTermId": "serratus-anterior",
+   "diagramIds": [
+    "fig-05"
+   ],
+   "sources": [
+    "m-kenhub-serratus",
+    "m-tma-pectoral",
+    "m-physio-serratus",
+    "n-statpearls-long-thoracic",
+    "m-kenhub-shoulder-muscles"
+   ],
+   "color": "#2f7f8f",
+   "letter": "SA",
+   "modelUnavailableReason": {
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "pectoralis-minor",
+   "name": {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   "origin": {
+    "en": "Anterior surfaces of ribs 3 to 5 near their costal cartilages",
+    "zh": "第 3 至第 5 肋前面，近肋软骨处"
+   },
+   "insertion": {
+    "en": "Medial border and upper surface of the coracoid process of the scapula",
+    "zh": "肩胛骨喙突的内侧缘和上面"
+   },
+   "course": {
+    "en": "The pectoralis minor originates from the anterior surfaces of ribs 3 to 5 near their costal cartilages, passes upward and laterally deep to pectoralis major, and inserts onto the medial border and upper surface of the coracoid process. It is innervated by the medial pectoral nerve (C8–T1) and contributes to depression, protraction and downward rotation of the scapula.",
+    "zh": "胸小肌起自第 3 至第 5 肋前面近肋软骨处，在胸大肌深面向外上走行，止于喙突的内侧缘和上面。它由胸内侧神经（C8–T1）支配，参与肩胛骨的下降、前伸和下回旋。"
+   },
+   "actions": {
+    "en": "Draws the scapula forward and downward against the chest wall and tips it forward. With the scapula fixed, it lifts ribs 3 to 5 in deep, forced inspiration. The axillary vessels and the cords of the brachial plexus pass deep to it.",
+    "zh": "把肩胛骨拉向前下方贴住胸壁，并使它前倾。肩胛骨固定时，在用力深吸气时上提第 3 至第 5 肋。腋血管和臂丛各束从它深面通过。"
+   },
+   "innervation": {
+    "en": "Medial pectoral nerve (C8–T1); the lateral pectoral nerve contributes through the ansa pectoralis",
+    "zh": "胸内侧神经（C8–T1）；胸外侧神经经胸肌袢参与支配"
+   },
+   "modelTermId": "pectoralis-minor",
+   "diagramIds": [
+    "fig-06"
+   ],
+   "sources": [
+    "m-kenhub-pec-minor",
+    "m-physio-pec-minor",
+    "m-tma-pectoral",
+    "n-kenhub-medial-pectoral",
+    "b-statpearls-scapula"
+   ],
+   "color": "#b8862b",
+   "letter": "Pm",
+   "modelUnavailableReason": {
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "subclavius",
+   "name": {
+    "en": "Subclavius",
+    "zh": "锁骨下肌"
+   },
+   "origin": {
+    "en": "Junction of the first rib and its costal cartilage",
+    "zh": "第 1 肋与其肋软骨的结合处"
+   },
+   "insertion": {
+    "en": "Groove on the inferior surface of the middle third of the clavicle",
+    "zh": "锁骨中三分之一下面的沟"
+   },
+   "course": {
+    "en": "The subclavius originates from the junction of the first rib and its costal cartilage, passes upward and laterally beneath the clavicle, and inserts onto the groove on the inferior surface of the middle third of the clavicle. It is innervated by the nerve to subclavius (C5–C6) and contributes to depression and steadying of the clavicle.",
+    "zh": "锁骨下肌起自第 1 肋与其肋软骨的结合处，在锁骨下方向外上走行，止于锁骨中三分之一下面的沟。它由锁骨下肌神经（C5–C6）支配，参与下降和稳定锁骨。"
+   },
+   "actions": {
+    "en": "Depresses the lateral end of the clavicle and pulls the clavicle toward the sternum, which steadies the sternoclavicular joint. It also lies between the clavicle and the subclavian vessels and brachial plexus.",
+    "zh": "下降锁骨外侧端，并把锁骨拉向胸骨，从而稳定胸锁关节。它还隔在锁骨与锁骨下血管、臂丛之间。"
+   },
+   "innervation": {
+    "en": "Nerve to subclavius (C5–C6), from the upper trunk of the brachial plexus",
+    "zh": "锁骨下肌神经（C5–C6），发自臂丛上干"
+   },
+   "modelTermId": "subclavius",
+   "diagramIds": [
+    "fig-06"
+   ],
+   "sources": [
+    "m-tma-pectoral",
+    "m-kenhub-shoulder-muscles",
+    "j-kenhub-sc",
+    "j-tma-sc",
+    "n-statpearls-cervical-nerves"
+   ],
+   "color": "#8a6d3b",
+   "letter": "Sc",
+   "modelUnavailableReason": {
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "pectoralis-major",
+   "name": {
+    "en": "Pectoralis major",
+    "zh": "胸大肌"
+   },
+   "origin": {
+    "en": "Clavicular head of pectoralis major: anterior surface of the medial half of the clavicle. Sternocostal head of pectoralis major: anterior surface of the sternum and costal cartilages 1–6. Abdominal part of pectoralis major: anterior layer of the rectus sheath",
+    "zh": "锁骨头（锁骨部）：锁骨内侧半的前面。胸肋头（胸肋部）：胸骨前面和第 1–6 肋软骨。腹部：腹直肌鞘前层"
+   },
+   "insertion": {
+    "en": "Lateral lip of the intertubercular sulcus of the humerus (crest of the greater tubercle), by a broad tendon",
+    "zh": "肱骨结节间沟外侧唇（大结节嵴），以一条宽腱止于此"
+   },
+   "course": {
+    "en": "The pectoralis major originates from the medial half of the clavicle, the sternum, the upper six costal cartilages and the rectus sheath, passes laterally across the front of the axilla as the anterior axillary fold, and inserts onto the lateral lip of the intertubercular sulcus of the humerus. It is innervated by the lateral pectoral nerve (C5–C7) and the medial pectoral nerve (C8–T1) and contributes to adduction and medial rotation of the arm.",
+    "zh": "胸大肌起自锁骨内侧半、胸骨、上 6 个肋软骨和腹直肌鞘，向外横过腋窝前方形成腋前襞，止于肱骨结节间沟外侧唇。它由胸外侧神经（C5–C7）和胸内侧神经（C8–T1）支配，参与上臂内收和内旋。"
+   },
+   "actions": {
+    "en": "Adducts and medially rotates the arm. The clavicular head flexes the arm up to about 90°; the sternocostal head pulls the flexed arm back down. Through the humerus it draws the scapula forward and downward. With the arm fixed it pulls the trunk toward the arm, as in climbing.",
+    "zh": "使上臂内收和内旋。锁骨头使上臂前屈至约 90°；胸肋头把已前屈的上臂向下拉回。它通过肱骨把肩胛骨拉向前下方。上臂固定时把躯干拉向上臂，例如攀爬。"
+   },
+   "innervation": {
+    "en": "Lateral pectoral nerve (C5–C7) and medial pectoral nerve (C8–T1); together the two nerves carry C5–T1",
+    "zh": "胸外侧神经（C5–C7）和胸内侧神经（C8–T1）；两条神经合起来含 C5–T1"
+   },
+   "modelTermId": null,
+   "diagramIds": [
+    "fig-07"
+   ],
+   "sources": [
+    "m-kenhub-pec-major",
+    "m-tma-pectoral",
+    "n-kenhub-lateral-pectoral",
+    "n-kenhub-medial-pectoral",
+    "m-kenhub-shoulder-muscles"
+   ],
+   "color": "#d1675b",
+   "letter": "PM",
+   "modelUnavailableReason": {
+    "en": "The 3D model shows the parts separately; open each part from the links in the origin line.",
+    "zh": "3D 模型把各部分分开显示；请从起点一行里各部分的名称打开。"
+   }
+  },
+  {
+   "id": "latissimus-dorsi",
+   "name": {
+    "en": "Latissimus dorsi",
+    "zh": "背阔肌"
+   },
+   "origin": {
+    "en": "Spinous processes of T7–T12 and the thoracolumbar fascia, posterior third of the iliac crest, ribs 9–12, and often the inferior angle of the scapula",
+    "zh": "T7–T12 棘突和胸腰筋膜、髂嵴后三分之一、第 9–12 肋，常有纤维起自肩胛骨下角"
+   },
+   "insertion": {
+    "en": "Floor of the intertubercular sulcus of the humerus, between pectoralis major and teres major",
+    "zh": "肱骨结节间沟底，在胸大肌和大圆肌的止点之间"
+   },
+   "course": {
+    "en": "The latissimus dorsi originates from the spinous processes of T7 to T12, the thoracolumbar fascia, the iliac crest and the lower four ribs, passes upward and laterally over the inferior angle of the scapula and spirals around the lower border of teres major, and inserts onto the floor of the intertubercular sulcus of the humerus. It is innervated by the thoracodorsal nerve (C6–C8) and contributes to extension, adduction and medial rotation of the arm.",
+    "zh": "背阔肌起自 T7 至 T12 棘突、胸腰筋膜、髂嵴和下 4 根肋，向外上越过肩胛骨下角，绕大圆肌下缘旋转，止于肱骨结节间沟底。它由胸背神经（C6–C8）支配，参与上臂后伸、内收和内旋。"
+   },
+   "actions": {
+    "en": "Extends, adducts and medially rotates the arm. Through the humerus it depresses the shoulder girdle and presses the inferior angle of the scapula against the chest wall. With the arms fixed overhead it lifts the trunk, as in climbing. It forms the posterior axillary fold with teres major and is active in forced expiration such as coughing.",
+    "zh": "使上臂后伸、内收和内旋。它通过肱骨下降肩带，并把肩胛骨下角压向胸壁。双臂在头上固定时上提躯干，例如攀爬。它与大圆肌一起形成腋后襞，咳嗽等用力呼气时也参与。"
+   },
+   "innervation": {
+    "en": "Thoracodorsal nerve (C6–C8, mainly C7), from the posterior cord of the brachial plexus",
+    "zh": "胸背神经（C6–C8，以 C7 为主），发自臂丛后束"
+   },
+   "modelTermId": "latissimus-dorsi",
+   "diagramIds": [
+    "fig-07"
+   ],
+   "sources": [
+    "m-kenhub-lat-dorsi",
+    "m-statpearls-back-extrinsic",
+    "n-kenhub-thoracodorsal",
+    "b-statpearls-scapula",
+    "m-kenhub-shoulder-muscles"
+   ],
+   "color": "#4f7fb5",
+   "letter": "LD",
+   "modelUnavailableReason": {
+    "en": "",
+    "zh": ""
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "sternal-end",
+   "name": {
+    "en": "Sternal end of the clavicle",
+    "zh": "锁骨胸骨端"
+   },
+   "description": {
+    "en": "The sternal end is the thick, rounded medial end of the clavicle. Its articular surface meets the clavicular notch of the manubrium and the first costal cartilage at the sternoclavicular joint, and it stands a little above the manubrium, where it is easy to feel beside the jugular notch.",
+    "zh": "胸骨端是锁骨内侧粗而圆的一端。它的关节面与胸骨柄的锁切迹和第 1 肋软骨构成胸锁关节，位置略高于胸骨柄，在颈静脉切迹旁容易摸到。"
+   },
+   "sources": [
+    "b-kenhub-clavicle",
+    "j-kenhub-sc",
+    "j-tma-sc"
+   ],
+   "modelTermId": "clavicle",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "acromial-end",
+   "name": {
+    "en": "Acromial end of the clavicle",
+    "zh": "锁骨肩峰端"
+   },
+   "description": {
+    "en": "The acromial end is the broad, flat lateral end of the clavicle. A small facet on it meets the acromion at the acromioclavicular joint. Trapezius attaches to its posterior border and deltoid to its anterior border.",
+    "zh": "肩峰端是锁骨外侧宽而扁的一端，上面有一个小关节面与肩峰构成肩锁关节。斜方肌附着于它的后缘，三角肌附着于它的前缘。"
+   },
+   "sources": [
+    "b-kenhub-clavicle",
+    "j-tma-ac"
+   ],
+   "modelTermId": "clavicle",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "conoid-tubercle",
+   "name": {
+    "en": "Conoid tubercle",
+    "zh": "锥状结节"
+   },
+   "description": {
+    "en": "The conoid tubercle is a small bump on the inferior surface of the clavicle near its lateral end. The conoid ligament runs to it almost vertically from the coracoid process.",
+    "zh": "锥状结节是锁骨下面近外侧端的小隆起。锥状韧带从喙突几乎垂直地连到这里。"
+   },
+   "sources": [
+    "b-kenhub-clavicle",
+    "j-tma-ac",
+    "j-physio-functional"
+   ],
+   "modelTermId": "clavicle",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "trapezoid-line",
+   "name": {
+    "en": "Trapezoid line",
+    "zh": "斜方线"
+   },
+   "description": {
+    "en": "The trapezoid line is a ridge on the inferior surface of the clavicle that runs laterally from the conoid tubercle toward the acromial end. The trapezoid ligament attaches to it.",
+    "zh": "斜方线是锁骨下面的一条嵴，自锥状结节向外延伸到肩峰端附近。斜方韧带附着于此。"
+   },
+   "sources": [
+    "b-kenhub-clavicle",
+    "j-tma-ac",
+    "j-physio-functional"
+   ],
+   "modelTermId": "clavicle",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ]
+  },
+  {
+   "id": "subclavian-groove",
+   "name": {
+    "en": "Subclavian groove",
+    "zh": "锁骨下肌沟"
+   },
+   "description": {
+    "en": "The subclavian groove runs along the middle of the inferior surface of the clavicle. Subclavius inserts into it.",
+    "zh": "锁骨下肌沟位于锁骨下面的中部。锁骨下肌止于沟内。"
+   },
+   "sources": [
+    "b-kenhub-clavicle",
+    "m-tma-pectoral"
+   ],
+   "modelTermId": "clavicle",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-06"
+   ]
+  },
+  {
+   "id": "costal-tuberosity",
+   "name": {
+    "en": "Impression for the costoclavicular ligament",
+    "zh": "肋锁韧带压迹"
+   },
+   "description": {
+    "en": "The impression for the costoclavicular ligament, also called the costal tuberosity, is a rough area more than 2 cm long on the inferior surface of the clavicle near the sternal end. The costoclavicular ligament ties it to the first rib and its cartilage.",
+    "zh": "肋锁韧带压迹又称肋粗隆，是锁骨下面近胸骨端的一片粗糙区，长 2 cm 以上。肋锁韧带把它连到第 1 肋及其肋软骨。"
+   },
+   "sources": [
+    "b-kenhub-clavicle",
+    "j-kenhub-sc",
+    "j-tma-sc"
+   ],
+   "modelTermId": "clavicle",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-02"
+   ]
+  },
+  {
+   "id": "clavicular-notch",
+   "name": {
+    "en": "Clavicular notch of the manubrium",
+    "zh": "胸骨柄锁切迹"
+   },
+   "description": {
+    "en": "The clavicular notch is the shallow facet on each upper corner of the manubrium. It is much smaller than the sternal end of the clavicle that sits in it, which is why the joint depends on its disc and ligaments.",
+    "zh": "锁切迹是胸骨柄上外侧角的浅关节面。它比嵌在其中的锁骨胸骨端小得多，所以这个关节要靠关节盘和韧带稳定。"
+   },
+   "sources": [
+    "j-kenhub-sc",
+    "j-tma-sc"
+   ],
+   "modelTermId": "manubrium",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "jugular-notch",
+   "name": {
+    "en": "Jugular notch",
+    "zh": "颈静脉切迹"
+   },
+   "description": {
+    "en": "The jugular notch is the hollow on the upper border of the manubrium between the two sternal ends of the clavicles. The interclavicular ligament crosses it from one clavicle to the other.",
+    "zh": "颈静脉切迹是胸骨柄上缘、两侧锁骨胸骨端之间的凹陷。锁骨间韧带越过它连接两侧锁骨。"
+   },
+   "sources": [
+    "j-kenhub-sc",
+    "j-tma-sc"
+   ],
+   "modelTermId": "manubrium",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "acromion",
+   "name": {
+    "en": "Acromion",
+    "zh": "肩峰"
+   },
+   "description": {
+    "en": "The acromion is the flat lateral continuation of the spine of the scapula. It arches over the shoulder joint, meets the clavicle at the acromioclavicular joint, and receives the transverse part of trapezius on its medial margin.",
+    "zh": "肩峰是肩胛冈向外延续的扁平部分。它覆盖在肩关节上方，与锁骨构成肩锁关节，内侧缘有斜方肌横部附着。"
+   },
+   "sources": [
+    "b-kenhub-scapula",
+    "b-tma-scapula",
+    "m-kenhub-trapezius"
+   ],
+   "modelTermId": "scapula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "coracoid-process",
+   "name": {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   "description": {
+    "en": "The coracoid process is the beak-shaped process that projects forward and laterally from the upper border of the scapula, just below the clavicle. Pectoralis minor inserts on it, the conoid and trapezoid ligaments rise from it to the clavicle, and the short head of biceps and coracobrachialis arise from its tip.",
+    "zh": "喙突是从肩胛骨上缘向前外方伸出的喙状突起，位于锁骨下方。胸小肌止于此，锥状韧带和斜方韧带由此连到锁骨，肱二头肌短头和喙肱肌起自它的尖端。"
+   },
+   "sources": [
+    "b-kenhub-scapula",
+    "b-tma-scapula",
+    "m-kenhub-pec-minor",
+    "j-tma-ac"
+   ],
+   "modelTermId": "scapula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-06"
+   ]
+  },
+  {
+   "id": "spine-of-scapula",
+   "name": {
+    "en": "Spine of the scapula",
+    "zh": "肩胛冈"
+   },
+   "description": {
+    "en": "The spine of the scapula is the ridge that crosses the posterior surface of the scapula and ends laterally as the acromion. The transverse part of trapezius inserts along its upper edge.",
+    "zh": "肩胛冈是横过肩胛骨后面的嵴，向外延续为肩峰。斜方肌横部止于它的上缘。"
+   },
+   "sources": [
+    "b-kenhub-scapula",
+    "b-tma-scapula",
+    "m-kenhub-trapezius"
+   ],
+   "modelTermId": "scapula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "root-of-spine",
+   "name": {
+    "en": "Root of the spine of the scapula",
+    "zh": "肩胛冈根部"
+   },
+   "description": {
+    "en": "The root of the spine is its medial end, where the spine meets the medial border of the scapula. The ascending part of trapezius inserts on a tubercle here, rhomboid minor inserts on the border at this level, and ribs 3 and 4 lie beneath it.",
+    "zh": "肩胛冈根部是肩胛冈的内侧端，在这里与肩胛骨内侧缘相接。斜方肌升部止于此处的结节，小菱形肌止于同一高度的内侧缘，深面是第 3、4 肋。"
+   },
+   "sources": [
+    "m-kenhub-trapezius",
+    "m-kenhub-rhomboids",
+    "j-physio-functional"
+   ],
+   "modelTermId": "scapula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "superior-angle",
+   "name": {
+    "en": "Superior angle of the scapula",
+    "zh": "肩胛骨上角"
+   },
+   "description": {
+    "en": "The superior angle is where the superior and medial borders of the scapula meet, at the level of the T2 spinous process. Levator scapulae inserts on it and on the border just below it, and the upper slips of serratus anterior reach its costal surface.",
+    "zh": "上角是肩胛骨上缘与内侧缘相接处，平 T2 棘突。肩胛提肌止于上角及其下方的内侧缘，前锯肌上部肌齿止于它的肋面。"
+   },
+   "sources": [
+    "b-kenhub-scapula",
+    "j-physio-functional",
+    "m-kenhub-serratus"
+   ],
+   "modelTermId": "scapula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-04",
+    "fig-13"
+   ]
+  },
+  {
+   "id": "inferior-angle",
+   "name": {
+    "en": "Inferior angle of the scapula",
+    "zh": "肩胛骨下角"
+   },
+   "description": {
+    "en": "The inferior angle is where the medial and lateral borders of the scapula meet. It lies over the seventh rib at rest and swings forward and laterally when the scapula rotates upward. The strongest slips of serratus anterior insert on it and latissimus dorsi crosses it.",
+    "zh": "下角是肩胛骨内侧缘与外侧缘相接处，静止时位于第 7 肋表面，肩胛骨上回旋时向前外方摆动。前锯肌最强的肌齿止于此，背阔肌从它表面越过。"
+   },
+   "sources": [
+    "b-kenhub-scapula",
+    "j-physio-functional",
+    "m-kenhub-serratus",
+    "m-kenhub-lat-dorsi"
+   ],
+   "modelTermId": "scapula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-05",
+    "fig-10"
+   ]
+  },
+  {
+   "id": "medial-border",
+   "name": {
+    "en": "Medial border of the scapula",
+    "zh": "肩胛骨内侧缘"
+   },
+   "description": {
+    "en": "The medial border is the thin edge of the scapula that runs parallel to the vertebral column, about 6 cm from the midline at rest. Levator scapulae and the rhomboids insert on its posterior lip and serratus anterior on its costal lip.",
+    "zh": "内侧缘是肩胛骨薄的一条边，与脊柱平行，静止时距正中线约 6 cm。肩胛提肌和菱形肌止于它的后唇，前锯肌止于它的肋面一侧。"
+   },
+   "sources": [
+    "b-kenhub-scapula",
+    "j-physio-st",
+    "m-kenhub-rhomboids"
+   ],
+   "modelTermId": "scapula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-04",
+    "fig-05"
+   ]
+  },
+  {
+   "id": "external-occipital-protuberance",
+   "name": {
+    "en": "External occipital protuberance",
+    "zh": "枕外隆凸"
+   },
+   "description": {
+    "en": "The external occipital protuberance is the midline bump on the back of the occipital bone. The descending part of trapezius and the nuchal ligament attach to it.",
+    "zh": "枕外隆凸是枕骨后面正中的隆起。斜方肌降部和项韧带附着于此。"
+   },
+   "sources": [
+    "m-kenhub-trapezius",
+    "m-statpearls-back-extrinsic"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page for this chapter does not include the occipital bone.",
+    "zh": "本章的 3D 页面不包含枕骨。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ]
+  },
+  {
+   "id": "superior-nuchal-line",
+   "name": {
+    "en": "Superior nuchal line",
+    "zh": "上项线"
+   },
+   "description": {
+    "en": "The superior nuchal line is the ridge that curves laterally from the external occipital protuberance. The descending part of trapezius arises from its medial third.",
+    "zh": "上项线是自枕外隆凸向外侧弯行的嵴。斜方肌降部起自它的内侧三分之一。"
+   },
+   "sources": [
+    "m-kenhub-trapezius",
+    "m-statpearls-back-extrinsic"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page for this chapter does not include the occipital bone.",
+    "zh": "本章的 3D 页面不包含枕骨。"
+   },
+   "diagramIds": [
+    "fig-03"
+   ]
+  },
+  {
+   "id": "intertubercular-sulcus",
+   "name": {
+    "en": "Intertubercular sulcus",
+    "zh": "结节间沟"
+   },
+   "description": {
+    "en": "The intertubercular sulcus is the groove on the front of the upper humerus between the greater and lesser tubercles. Latissimus dorsi inserts on its floor, between pectoralis major on the lateral lip and teres major on the medial lip.",
+    "zh": "结节间沟是肱骨上端前面大、小结节之间的沟。背阔肌止于沟底，位于外侧唇上的胸大肌和内侧唇上的大圆肌之间。"
+   },
+   "sources": [
+    "m-kenhub-lat-dorsi",
+    "m-kenhub-pec-major",
+    "m-tma-pectoral"
+   ],
+   "modelTermId": "humerus",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-07"
+   ]
+  },
+  {
+   "id": "crest-of-greater-tubercle",
+   "name": {
+    "en": "Crest of the greater tubercle",
+    "zh": "大结节嵴"
+   },
+   "description": {
+    "en": "The crest of the greater tubercle is the lateral lip of the intertubercular sulcus. The broad tendon of pectoralis major inserts on it.",
+    "zh": "大结节嵴是结节间沟的外侧唇。胸大肌的宽腱止于此。"
+   },
+   "sources": [
+    "m-kenhub-shoulder-muscles",
+    "m-kenhub-pec-major"
+   ],
+   "modelTermId": "humerus",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D page has no separate marker for this landmark; open the whole bone instead.",
+    "zh": "3D 页面没有这个骨性标志的单独标记，请打开所在的整块骨。"
+   },
+   "diagramIds": [
+    "fig-07"
+   ]
+  }
+ ],
+ "acupoints": [
+  {
+   "id": "gb21",
+   "code": "GB21",
+   "name": {
+    "en": "Jianjing",
+    "zh": "肩井"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. Translation of GB/T 12346-2021: in the posterior region of the neck, at the midpoint of the line joining the spinous process of the seventh cervical vertebra and the most lateral point of the acromion.",
+    "zh": "足少阳胆经。在颈后部，第7颈椎棘突与肩峰最外侧点连线的中点。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the descending part of trapezius at the top of the shoulder; levator scapulae and supraspinatus beneath it; the first and second ribs and the dome of the pleura deeper and in front.",
+    "zh": "皮肤和皮下组织；肩顶部的斜方肌降部；其下是肩胛提肌和冈上肌；更深、偏前方是第 1、2 肋和胸膜顶。"
+   },
+   "target": {
+    "en": "The point lies in the belly of the descending part of trapezius, the part of the muscle that lifts the shoulder. For dry needling the muscle to think about is the descending part of trapezius.",
+    "zh": "本穴位于斜方肌降部的肌腹，即上提肩部的那一部分。就干针而言，要考虑的肌肉是斜方肌降部。"
+   },
+   "howToFind": {
+    "en": "Find the C7 spinous process, the most prominent one at the base of the neck, and the lateral tip of the acromion. The point is halfway between them, on the highest part of the shoulder.",
+    "zh": "找到颈根部最突出的 C7 棘突和肩峰的外侧尖。本穴在两者连线的中点，肩部最高处。"
+   },
+   "safety": {
+    "en": "The apex of the lung and the pleura lie deep to the top of the shoulder. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "肩顶部深面是肺尖和胸膜。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-trapezius",
+    "m-kenhub-shoulder-muscles"
+   ]
+  },
+  {
+   "id": "te15",
+   "code": "TE15",
+   "name": {
+    "en": "Tianliao",
+    "zh": "天髎"
+   },
+   "location": {
+    "en": "Triple Energizer Meridian of Hand-Shaoyang. Translation of GB/T 12346-2021: in the shoulder girdle region, in the depression at the bony edge of the superior angle of the scapula. Note: sitting upright with the shoulders relaxed, at the midpoint of the line joining GB21 and SI13.",
+    "zh": "手少阳三焦经。在肩带部，肩胛骨上角骨际凹陷中。注：正坐垂肩，肩井（GB21）与曲垣（SI13）连线的中点。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; trapezius; the insertion of levator scapulae on the superior angle; the upper slips of serratus anterior on the costal side of the angle; the second rib.",
+    "zh": "皮肤和皮下组织；斜方肌；肩胛提肌在上角的止点；上角肋面一侧的前锯肌上部肌齿；第 2 肋。"
+   },
+   "target": {
+    "en": "The point lies over the superior angle of the scapula, where levator scapulae inserts. For dry needling the muscles to think about are levator scapulae and the overlying trapezius.",
+    "zh": "本穴位于肩胛骨上角，肩胛提肌的止点处。就干针而言，要考虑的肌肉是肩胛提肌及其表面的斜方肌。"
+   },
+   "howToFind": {
+    "en": "Follow the medial border of the scapula upward until it turns laterally; that corner is the superior angle, level with the T2 spinous process. The point is in the hollow just above the corner.",
+    "zh": "沿肩胛骨内侧缘向上摸，到它转向外侧处就是上角，平 T2 棘突。本穴在这个角稍上方的凹陷中。"
+   },
+   "safety": {
+    "en": "The upper ribs and pleura lie deep to the superior angle. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "上角深面是上位肋和胸膜。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "b-kenhub-scapula",
+    "j-physio-functional",
+    "m-kenhub-shoulder-muscles"
+   ]
+  },
+  {
+   "id": "si13",
+   "code": "SI13",
+   "name": {
+    "en": "Quyuan",
+    "zh": "曲垣"
+   },
+   "location": {
+    "en": "Small Intestine Meridian of Hand-Taiyang. Translation of GB/T 12346-2021: in the shoulder girdle region, in the depression above the medial end of the spine of the scapula. Note: at the midpoint of the line joining SI10 and the spinous process of the second thoracic vertebra.",
+    "zh": "手太阳小肠经。在肩带部，肩胛冈内侧端上缘凹陷中。注：臑俞（SI10）与第2胸椎棘突连线的中点处。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; trapezius; the medial part of supraspinatus in the supraspinous fossa; the scapula.",
+    "zh": "皮肤和皮下组织；斜方肌；冈上窝内的冈上肌内侧部；肩胛骨。"
+   },
+   "target": {
+    "en": "The point lies just above the root of the spine of the scapula, over the medial end of the supraspinous fossa and close to where the ascending part of trapezius inserts.",
+    "zh": "本穴位于肩胛冈根部稍上方、冈上窝内侧端表面，靠近斜方肌升部的止点。"
+   },
+   "howToFind": {
+    "en": "Slide a finger medially along the upper edge of the spine of the scapula to its medial end. The point is in the hollow above that end.",
+    "zh": "手指沿肩胛冈上缘向内滑到它的内侧端。本穴在这一端上方的凹陷中。"
+   },
+   "safety": {
+    "en": "The scapula lies beneath the point; medial to the medial border there is only muscle between the skin and the ribs. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "本穴深面是肩胛骨；越过内侧缘向内，皮肤与肋之间只有肌肉。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "b-kenhub-scapula",
+    "m-kenhub-trapezius"
+   ]
+  },
+  {
+   "id": "si14",
+   "code": "SI14",
+   "name": {
+    "en": "Jianwaishu",
+    "zh": "肩外俞"
+   },
+   "location": {
+    "en": "Small Intestine Meridian of Hand-Taiyang. Translation of GB/T 12346-2021: in the upper back region, below the spinous process of the first thoracic vertebra, 3 cun lateral to the posterior midline. Note 1: where a vertical line along the vertebral border of the scapula meets a horizontal line below the spinous process of the first thoracic vertebra.",
+    "zh": "手太阳小肠经。在背部，第1胸椎棘突下，后正中线旁开3寸。注 1：肩胛骨脊柱缘的垂线与第1胸椎棘突下的水平线相交处。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; trapezius; levator scapulae just above its insertion, with rhomboid minor medial to it; the first and second ribs and the pleura.",
+    "zh": "皮肤和皮下组织；斜方肌；即将止于肩胛骨的肩胛提肌，其内侧是小菱形肌；第 1、2 肋和胸膜。"
+   },
+   "target": {
+    "en": "The point lies above the superior angle, on the line of the medial border, over the lower end of levator scapulae. For dry needling the muscle to think about is levator scapulae.",
+    "zh": "本穴位于上角上方、内侧缘的延长线上，深面是肩胛提肌下端。就干针而言，要考虑的肌肉是肩胛提肌。"
+   },
+   "howToFind": {
+    "en": "Find the T1 spinous process, the one below the prominent C7. Move laterally at the level of its lower edge until you are in line with the medial border of the scapula.",
+    "zh": "找到突出的 C7 下方的 T1 棘突。在它下缘的水平向外移，直到与肩胛骨内侧缘成一直线。"
+   },
+   "safety": {
+    "en": "No bone lies between the muscles and the pleura at this point. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "此处肌肉与胸膜之间没有骨。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-shoulder-muscles",
+    "m-kenhub-rhomboids",
+    "j-physio-functional"
+   ]
+  },
+  {
+   "id": "bl43",
+   "code": "BL43",
+   "name": {
+    "en": "Gaohuang",
+    "zh": "膏肓"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. Translation of GB/T 12346-2021: in the upper back region, below the spinous process of the fourth thoracic vertebra, 3 cun lateral to the posterior midline. Note: this point and BL14 medial to it both lie at the level below the spinous process of the fourth thoracic vertebra.",
+    "zh": "足太阳膀胱经。在背部，第4胸椎棘突下，后正中线旁开3寸。注：本穴与内侧的厥阴俞（BL14）均位于第4胸椎棘突下水平。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; trapezius; rhomboid major at its insertion on the medial border; the fourth intercostal space and the pleura.",
+    "zh": "皮肤和皮下组织；斜方肌；大菱形肌在内侧缘的止点；第 4 肋间隙和胸膜。"
+   },
+   "target": {
+    "en": "The point lies along the medial border of the scapula, over rhomboid major and the course of the dorsal scapular nerve. For dry needling the muscles to think about are rhomboid major and the transverse and ascending parts of trapezius.",
+    "zh": "本穴位于肩胛骨内侧缘旁，深面是大菱形肌和肩胛背神经的走行。就干针而言，要考虑的肌肉是大菱形肌和斜方肌横部、升部。"
+   },
+   "howToFind": {
+    "en": "Count down from C7 to the T4 spinous process. Move laterally at the level of its lower edge to the medial border of the scapula. Protracting the scapula, by hugging the chest, moves the border away and opens the point.",
+    "zh": "自 C7 向下数到 T4 棘突。在它下缘的水平向外移到肩胛骨内侧缘。让肩胛骨前伸（双臂抱胸），内侧缘外移，本穴即显露。"
+   },
+   "safety": {
+    "en": "Only muscle lies between the skin and the intercostal space and pleura. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "皮肤与肋间隙、胸膜之间只有肌肉。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-rhomboids",
+    "n-kenhub-dorsal-scapular",
+    "j-physio-st"
+   ]
+  },
+  {
+   "id": "li16",
+   "code": "LI16",
+   "name": {
+    "en": "Jugu",
+    "zh": "巨骨"
+   },
+   "location": {
+    "en": "Large Intestine Meridian of Hand-Yangming. Translation of GB/T 12346-2021: in the shoulder girdle region, in the depression between the acromial end of the clavicle and the spine of the scapula. Note: in the depression between the two bones at the lateral end of the supraspinous fossa.",
+    "zh": "手阳明大肠经。在肩带部，锁骨肩峰端与肩胛冈之间凹陷中。注：冈上窝外端两骨间凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; trapezius at its insertion on the clavicle and acromion; supraspinatus passing laterally under the acromion; the suprascapular nerve and vessels deep in the fossa.",
+    "zh": "皮肤和皮下组织；斜方肌在锁骨和肩峰的止点；自肩峰下方向外穿出的冈上肌；窝深处的肩胛上神经和血管。"
+   },
+   "target": {
+    "en": "The point lies in the angle behind the acromioclavicular joint, between the two insertions of trapezius, over the lateral part of supraspinatus.",
+    "zh": "本穴位于肩锁关节后方的夹角内、斜方肌两处止点之间，深面是冈上肌外侧部。"
+   },
+   "howToFind": {
+    "en": "Follow the clavicle laterally to its acromial end and the spine of the scapula laterally to the acromion. The point is in the V-shaped hollow where the two meet.",
+    "zh": "沿锁骨向外摸到肩峰端，沿肩胛冈向外摸到肩峰。本穴在两者相交形成的 V 形凹陷中。"
+   },
+   "safety": {
+    "en": "The acromioclavicular joint lies just in front, and the suprascapular nerve and vessels run in the floor of the fossa. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "肩锁关节就在前方，肩胛上神经和血管走在窝底。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "j-tma-ac",
+    "b-kenhub-scapula",
+    "m-kenhub-trapezius"
+   ]
+  },
+  {
+   "id": "lu2",
+   "code": "LU2",
+   "name": {
+    "en": "Yunmen",
+    "zh": "云门"
+   },
+   "location": {
+    "en": "Lung Meridian of Hand-Taiyin. Translation of GB/T 12346-2021: in the anterior chest region, in the depression of the infraclavicular fossa, at the medial border of the coracoid process of the scapula, 6 cun lateral to the anterior midline.",
+    "zh": "手太阴肺经。在前胸部，锁骨下窝凹陷中，肩胛骨喙突内缘，前正中线旁开6寸。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the gap between deltoid and pectoralis major, with the cephalic vein; the clavipectoral fascia, pierced here by the lateral pectoral nerve and thoracoacromial artery; the axillary vessels and cords of the brachial plexus; the chest wall and pleura medially.",
+    "zh": "皮肤和皮下组织；三角肌与胸大肌之间的间隙，内有头静脉；锁胸筋膜，胸外侧神经和胸肩峰动脉在此穿过；腋血管和臂丛各束；内侧是胸壁和胸膜。"
+   },
+   "target": {
+    "en": "The point lies in the hollow below the clavicle and medial to the coracoid process, above the upper border of pectoralis minor.",
+    "zh": "本穴位于锁骨下方、喙突内侧的凹陷中，在胸小肌上缘上方。"
+   },
+   "howToFind": {
+    "en": "Press below the lateral third of the clavicle to feel the coracoid process as a firm knob. The point is in the hollow on its medial side, directly below the clavicle.",
+    "zh": "在锁骨外侧三分之一下方按压，可摸到喙突这个硬的骨突。本穴在它内侧、锁骨正下方的凹陷中。"
+   },
+   "safety": {
+    "en": "The axillary artery and vein and the cords of the brachial plexus pass deep to this hollow, and the pleura lies medial and deep. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "腋动、静脉和臂丛各束从这个凹陷深面通过，内侧深面是胸膜。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-pec-minor",
+    "n-kenhub-lateral-pectoral",
+    "m-kenhub-pec-major"
+   ]
+  },
+  {
+   "id": "lu1",
+   "code": "LU1",
+   "name": {
+    "en": "Zhongfu",
+    "zh": "中府"
+   },
+   "location": {
+    "en": "Lung Meridian of Hand-Taiyin. Translation of GB/T 12346-2021: in the anterior chest region, level with the first intercostal space, lateral to the infraclavicular fossa, 6 cun lateral to the anterior midline. Note 1: locate LU2 first; LU1 is 1 cun below LU2.",
+    "zh": "手太阴肺经。在前胸部，横平第1肋间隙，锁骨下窝外侧，前正中线旁开6寸。注 1：先确定云门（LU2），中府即在云门（LU2）下1寸。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; pectoralis major; pectoralis minor near the coracoid process; the axillary vessels and cords of the brachial plexus behind pectoralis minor; the first intercostal space and pleura medially.",
+    "zh": "皮肤和皮下组织；胸大肌；近喙突处的胸小肌；胸小肌后方的腋血管和臂丛各束；内侧是第 1 肋间隙和胸膜。"
+   },
+   "target": {
+    "en": "The point lies over the upper part of pectoralis minor, just below the coracoid process. For dry needling the muscles to think about are pectoralis major and pectoralis minor.",
+    "zh": "本穴位于胸小肌上部、喙突稍下方。就干针而言，要考虑的肌肉是胸大肌和胸小肌。"
+   },
+   "howToFind": {
+    "en": "Locate LU2 in the hollow medial to the coracoid process, then move one cun, about a thumb width, straight down to the level of the first intercostal space.",
+    "zh": "先在喙突内侧的凹陷中取云门，再垂直向下 1 寸（约一拇指宽），到第 1 肋间隙的水平。"
+   },
+   "safety": {
+    "en": "The second part of the axillary artery and the cords of the brachial plexus lie behind pectoralis minor here, and the pleura lies medial and deep. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "此处胸小肌后方是腋动脉第二段和臂丛各束，内侧深面是胸膜。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-pec-minor",
+    "m-physio-pec-minor",
+    "m-kenhub-pec-major"
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "fig-01",
+   "file": "figures/01-锁骨肩胛骨与骨性标志.svg",
+   "alt": {
+    "en": "Clavicle, scapula and bony landmarks (right side, anterior and posterior views)",
+    "zh": "锁骨、肩胛骨与骨性标志（右侧，前面观和后面观）"
+   },
+   "caption": {
+    "en": "Clavicle, scapula and bony landmarks (right side, anterior and posterior views)",
+    "zh": "锁骨、肩胛骨与骨性标志（右侧，前面观和后面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Acromial end of the clavicle",
+      "zh": "锁骨肩峰端"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Acromion",
+      "zh": "肩峰"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trapezoid line",
+      "zh": "斜方线"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Conoid tubercle",
+      "zh": "锥状结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Coracoid process",
+      "zh": "喙突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternal end of the clavicle",
+      "zh": "锁骨胸骨端"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Jugular notch",
+      "zh": "颈静脉切迹"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Clavicular notch of the manubrium",
+      "zh": "胸骨柄锁切迹"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Impression for the costoclavicular ligament",
+      "zh": "肋锁韧带压迹"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subclavian groove",
+      "zh": "锁骨下肌沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior angle of the scapula",
+      "zh": "肩胛骨上角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Root of the spine of the scapula",
+      "zh": "肩胛冈根部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial border of the scapula",
+      "zh": "肩胛骨内侧缘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior angle of the scapula",
+      "zh": "肩胛骨下角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spine of the scapula",
+      "zh": "肩胛冈"
+     }
+    }
+   ],
+   "sources": [
+    "b-kenhub-clavicle",
+    "b-kenhub-scapula",
+    "j-physio-functional",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-02",
+   "file": "figures/02-胸锁关节肩锁关节与韧带.svg",
+   "alt": {
+    "en": "Sternoclavicular and acromioclavicular joints and their ligaments (right side, anterior view)",
+    "zh": "胸锁关节、肩锁关节与韧带（右侧，前面观）"
+   },
+   "caption": {
+    "en": "Sternoclavicular and acromioclavicular joints and their ligaments (right side, anterior view)",
+    "zh": "胸锁关节、肩锁关节与韧带（右侧，前面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Acromioclavicular ligament",
+      "zh": "肩锁韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Acromioclavicular joint",
+      "zh": "肩锁关节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Clavicle",
+      "zh": "锁骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternoclavicular joint",
+      "zh": "胸锁关节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Interclavicular ligament",
+      "zh": "锁骨间韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Coraco-acromial ligament",
+      "zh": "喙肩韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trapezoid ligament",
+      "zh": "斜方韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Conoid ligament",
+      "zh": "锥状韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Costoclavicular ligament",
+      "zh": "肋锁韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior sternoclavicular ligament",
+      "zh": "胸锁前韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Articular disc (inside the joint)",
+      "zh": "关节盘（在关节内）"
+     }
+    }
+   ],
+   "sources": [
+    "j-kenhub-sc",
+    "j-tma-sc",
+    "j-tma-ac",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-03",
+   "file": "figures/03-斜方肌起点与止点.svg",
+   "alt": {
+    "en": "Trapezius (right side, posterior view)",
+    "zh": "斜方肌（右侧，后面观）"
+   },
+   "caption": {
+    "en": "Trapezius (right side, posterior view)",
+    "zh": "斜方肌（右侧，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "trapezius",
+     "text": {
+      "en": "Origin: superior nuchal line, external occipital protuberance, nuchal ligament, spinous processes of T1–T12",
+      "zh": "起点：上项线、枕外隆凸、项韧带、T1–T12 棘突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "trapezius",
+     "text": {
+      "en": "Insertion: lateral third of the clavicle, acromion and spine of the scapula",
+      "zh": "止点：锁骨外侧三分之一、肩峰和肩胛冈"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior nuchal line",
+      "zh": "上项线"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External occipital protuberance",
+      "zh": "枕外隆凸"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nuchal ligament, down to C7",
+      "zh": "项韧带，向下到 C7"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous processes T1–T4",
+      "zh": "T1–T4 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous processes T4–T12",
+      "zh": "T4–T12 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Descending part (upper fibres)",
+      "zh": "降部（上部纤维）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral third of the clavicle",
+      "zh": "锁骨外侧三分之一"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Acromion and spine of the scapula",
+      "zh": "肩峰和肩胛冈"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse part (middle fibres)",
+      "zh": "横部（中部纤维）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial end of the spine of the scapula",
+      "zh": "肩胛冈内侧端"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ascending part (lower fibres)",
+      "zh": "升部（下部纤维）"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-trapezius",
+    "m-statpearls-back-extrinsic",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-04",
+   "file": "figures/04-肩胛提肌与菱形肌起点与止点.svg",
+   "alt": {
+    "en": "Levator scapulae and the rhomboids (right side, posterior view)",
+    "zh": "肩胛提肌与菱形肌（右侧，后面观）"
+   },
+   "caption": {
+    "en": "Levator scapulae and the rhomboids (right side, posterior view)",
+    "zh": "肩胛提肌与菱形肌（右侧，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "levator-scapulae",
+     "text": {
+      "en": "Origin: transverse processes of C1–C4",
+      "zh": "起点：C1–C4 横突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "levator-scapulae",
+     "text": {
+      "en": "Insertion: medial border, superior angle to root of the spine",
+      "zh": "止点：内侧缘，上角至肩胛冈根部"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "rhomboid-minor",
+     "text": {
+      "en": "Origin: nuchal ligament, spinous processes of C7–T1",
+      "zh": "起点：项韧带、C7–T1 棘突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "rhomboid-minor",
+     "text": {
+      "en": "Insertion: medial border at the root of the spine",
+      "zh": "止点：内侧缘，肩胛冈根部"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "rhomboid-major",
+     "text": {
+      "en": "Origin: spinous processes of T2–T5",
+      "zh": "起点：T2–T5 棘突"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "rhomboid-major",
+     "text": {
+      "en": "Insertion: medial border, root of the spine to inferior angle",
+      "zh": "止点：内侧缘，肩胛冈根部至下角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse processes C1–C4",
+      "zh": "C1–C4 横突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nuchal ligament, spinous processes C7–T1",
+      "zh": "项韧带、C7–T1 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous processes T2–T5",
+      "zh": "T2–T5 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Levator scapulae",
+      "zh": "肩胛提肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior angle to the root of the spine",
+      "zh": "上角至肩胛冈根部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rhomboid minor",
+      "zh": "小菱形肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial border at the root of the spine",
+      "zh": "内侧缘，肩胛冈根部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rhomboid major",
+      "zh": "大菱形肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial border, root of the spine to inferior angle",
+      "zh": "内侧缘，肩胛冈根部至下角"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-rhomboids",
+    "m-kenhub-shoulder-muscles",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-05",
+   "file": "figures/05-前锯肌起点与止点.svg",
+   "alt": {
+    "en": "Serratus anterior (right side, lateral and anterior views)",
+    "zh": "前锯肌（右侧，外侧面观和前面观）"
+   },
+   "caption": {
+    "en": "Serratus anterior (right side, lateral and anterior views)",
+    "zh": "前锯肌（右侧，外侧面观和前面观）"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "serratus-anterior",
+     "text": {
+      "en": "Origin: outer surfaces of ribs 1 to 8 or 9",
+      "zh": "起点：第 1 至 8 或 9 肋的外面"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "serratus-anterior",
+     "text": {
+      "en": "Insertion: costal surface of the medial border of the scapula, superior angle to inferior angle",
+      "zh": "止点：肩胛骨内侧缘的肋面，自上角至下角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior angle: upper slips",
+      "zh": "上角：上部肌齿"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial border, costal surface",
+      "zh": "内侧缘肋面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Scapula (outline)",
+      "zh": "肩胛骨（轮廓）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior angle: lower slips, the strongest",
+      "zh": "下角：下部肌齿，最强"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ribs 1 to 8 or 9, outer surfaces",
+      "zh": "第 1 至 8 或 9 肋外面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Serratus anterior",
+      "zh": "前锯肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Long thoracic nerve (C5–C7)",
+      "zh": "胸长神经（C5–C7）"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-serratus",
+    "m-physio-serratus",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-06",
+   "file": "figures/06-胸小肌与锁骨下肌起点与止点.svg",
+   "alt": {
+    "en": "Pectoralis minor and subclavius (right side, anterior view)",
+    "zh": "胸小肌与锁骨下肌（右侧，前面观）"
+   },
+   "caption": {
+    "en": "Pectoralis minor and subclavius (right side, anterior view)",
+    "zh": "胸小肌与锁骨下肌（右侧，前面观）"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "pectoralis-minor",
+     "text": {
+      "en": "Origin: anterior surfaces of ribs 3 to 5",
+      "zh": "起点：第 3 至 5 肋前面"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "pectoralis-minor",
+     "text": {
+      "en": "Insertion: coracoid process of the scapula",
+      "zh": "止点：肩胛骨喙突"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "subclavius",
+     "text": {
+      "en": "Origin: junction of the first rib and its costal cartilage",
+      "zh": "起点：第 1 肋与肋软骨交界处"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "subclavius",
+     "text": {
+      "en": "Insertion: groove on the inferior surface of the clavicle",
+      "zh": "止点：锁骨下面的锁骨下肌沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Coracoid process",
+      "zh": "喙突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pectoralis minor",
+      "zh": "胸小肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Humerus",
+      "zh": "肱骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subclavian groove of the clavicle",
+      "zh": "锁骨的锁骨下肌沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subclavius",
+      "zh": "锁骨下肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "First rib and its costal cartilage",
+      "zh": "第 1 肋与肋软骨交界"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ribs 3 to 5, near the costal cartilages",
+      "zh": "第 3 至 5 肋，近肋软骨处"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-pec-minor",
+    "m-tma-pectoral",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-07",
+   "file": "figures/07-胸大肌与背阔肌起点与止点.svg",
+   "alt": {
+    "en": "Pectoralis major (anterior view) and latissimus dorsi (posterior view), right side",
+    "zh": "胸大肌（前面观）与背阔肌（后面观），右侧"
+   },
+   "caption": {
+    "en": "Pectoralis major (anterior view) and latissimus dorsi (posterior view), right side",
+    "zh": "胸大肌（前面观）与背阔肌（后面观），右侧"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "pectoralis-major",
+     "text": {
+      "en": "Origin: medial half of the clavicle, sternum and costal cartilages 1–6, rectus sheath",
+      "zh": "起点：锁骨内侧半、胸骨和第 1–6 肋软骨、腹直肌鞘"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "pectoralis-major",
+     "text": {
+      "en": "Insertion: lateral lip of the intertubercular sulcus of the humerus",
+      "zh": "止点：肱骨结节间沟外侧唇"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "latissimus-dorsi",
+     "text": {
+      "en": "Origin: spinous processes T7–T12, thoracolumbar fascia, iliac crest, ribs 9–12, inferior angle of the scapula",
+      "zh": "起点：T7–T12 棘突、胸腰筋膜、髂嵴、第 9–12 肋、肩胛骨下角"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "latissimus-dorsi",
+     "text": {
+      "en": "Insertion: floor of the intertubercular sulcus of the humerus (on the front of the bone)",
+      "zh": "止点：肱骨结节间沟的沟底（在骨的前面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral lip of the intertubercular sulcus",
+      "zh": "结节间沟外侧唇"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Clavicular head",
+      "zh": "锁骨头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternocostal head",
+      "zh": "胸肋头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Abdominal part",
+      "zh": "腹部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial half of the clavicle",
+      "zh": "锁骨内侧半"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternum, costal cartilages 1–6",
+      "zh": "胸骨和第 1–6 肋软骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rectus sheath",
+      "zh": "腹直肌鞘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Intertubercular sulcus (front)",
+      "zh": "结节间沟沟底（在前面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous processes T7–T12",
+      "zh": "T7–T12 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior angle of scapula",
+      "zh": "肩胛骨下角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ribs 9–12",
+      "zh": "第 9–12 肋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thoracolumbar fascia",
+      "zh": "胸腰筋膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Iliac crest, posterior third",
+      "zh": "髂嵴后三分之一"
+     }
+    }
+   ],
+   "sources": [
+    "m-kenhub-pec-major",
+    "m-kenhub-lat-dorsi",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-08",
+   "file": "figures/08-副神经与肩胛背神经走行.svg",
+   "alt": {
+    "en": "Course of the accessory nerve and the dorsal scapular nerve (right side, posterior view)",
+    "zh": "副神经与肩胛背神经的走行（右侧，后面观）"
+   },
+   "caption": {
+    "en": "Course of the accessory nerve and the dorsal scapular nerve (right side, posterior view)",
+    "zh": "副神经与肩胛背神经的走行（右侧，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Accessory nerve (cranial nerve XI)",
+      "zh": "副神经（第 XI 对脑神经）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "C5 root of the brachial plexus",
+      "zh": "臂丛的 C5 根"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dorsal scapular nerve (C5)",
+      "zh": "肩胛背神经（C5）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Levator scapulae",
+      "zh": "肩胛提肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trapezius (outline)",
+      "zh": "斜方肌（轮廓）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rhomboid minor",
+      "zh": "小菱形肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rhomboid major",
+      "zh": "大菱形肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Leaves the skull through the jugular foramen.",
+      "zh": "经颈静脉孔出颅。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Supplies sternocleidomastoid.",
+      "zh": "支配胸锁乳突肌。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Crosses the posterior triangle of the neck close to the surface.",
+      "zh": "在颈后三角的浅层穿过。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Enters the deep surface of trapezius.",
+      "zh": "进入斜方肌深面。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Leaves the C5 root.",
+      "zh": "自 C5 根发出。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pierces the middle scalene muscle.",
+      "zh": "穿过中斜角肌。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Runs down deep to levator scapulae.",
+      "zh": "在肩胛提肌深面下行。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Runs along the deep surface of the rhomboids near the medial border.",
+      "zh": "沿菱形肌深面、靠近内侧缘下行。"
+     }
+    }
+   ],
+   "sources": [
+    "n-tma-accessory",
+    "n-kenhub-dorsal-scapular",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-09",
+   "file": "figures/09-胸长神经胸背神经与胸肌神经走行.svg",
+   "alt": {
+    "en": "Course of the long thoracic, thoracodorsal and pectoral nerves (right side)",
+    "zh": "胸长神经、胸背神经与胸肌神经的走行（右侧）"
+   },
+   "caption": {
+    "en": "Course of the long thoracic, thoracodorsal and pectoral nerves (right side)",
+    "zh": "胸长神经、胸背神经与胸肌神经的走行（右侧）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Long thoracic nerve (C5–C7)",
+      "zh": "胸长神经（C5–C7）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Serratus anterior",
+      "zh": "前锯肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thoracodorsal nerve (C6–C8)",
+      "zh": "胸背神经（C6–C8）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Latissimus dorsi",
+      "zh": "背阔肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Axillary artery",
+      "zh": "腋动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral pectoral nerve (C5–C7)",
+      "zh": "胸外侧神经（C5–C7）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial pectoral nerve (C8–T1)",
+      "zh": "胸内侧神经（C8–T1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pectoralis minor",
+      "zh": "胸小肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pectoralis major (outline)",
+      "zh": "胸大肌（轮廓）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Leaves the C5, C6 and C7 roots.",
+      "zh": "自 C5、C6、C7 根发出。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Descends behind the brachial plexus and crosses the first and second ribs.",
+      "zh": "在臂丛后方下行，越过第 1、2 肋。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Runs down the outer surface of serratus anterior.",
+      "zh": "沿前锯肌外面下行。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Near the eighth or ninth rib only skin and fascia cover it.",
+      "zh": "在第 8 或 9 肋附近只有皮肤和筋膜覆盖。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Leaves the posterior cord in the axilla.",
+      "zh": "在腋窝自后束发出。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Runs down the posterior wall of the axilla with the thoracodorsal artery.",
+      "zh": "与胸背动脉一起沿腋窝后壁下行。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Enters the deep surface of latissimus dorsi.",
+      "zh": "进入背阔肌深面。"
+     }
+    }
+   ],
+   "sources": [
+    "n-statpearls-long-thoracic",
+    "n-kenhub-thoracodorsal",
+    "n-kenhub-lateral-pectoral",
+    "n-kenhub-medial-pectoral",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-10",
+   "file": "figures/10-肩胛骨的六种运动与拉力方向.svg",
+   "alt": {
+    "en": "Six movements of the scapula and the muscles that pull (right side, posterior view)",
+    "zh": "肩胛骨的六种运动与肌肉拉力方向（右侧，后面观）"
+   },
+   "caption": {
+    "en": "Six movements of the scapula and the muscles that pull (right side, posterior view)",
+    "zh": "肩胛骨的六种运动与肌肉拉力方向（右侧，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Six movements of the scapula and the muscles that pull (right side, posterior view)",
+      "zh": "肩胛骨的六种运动与肌肉拉力方向（右侧，后面观）"
+     }
+    }
+   ],
+   "sources": [
+    "b-statpearls-scapula",
+    "j-physio-functional",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-11",
+   "file": "figures/11-上回旋力偶与肩肱节律.svg",
+   "alt": {
+    "en": "Upward rotation force couple and scapulohumeral rhythm (right side, posterior view)",
+    "zh": "上回旋力偶与肩肱节律（右侧，后面观）"
+   },
+   "caption": {
+    "en": "Upward rotation force couple and scapulohumeral rhythm (right side, posterior view)",
+    "zh": "上回旋力偶与肩肱节律（右侧，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Descending part of trapezius pulls the acromion and the lateral end of the clavicle up and in.",
+      "zh": "斜方肌降部把肩峰和锁骨外侧端向内上拉。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ascending part of trapezius pulls the root of the spine of the scapula down and in.",
+      "zh": "斜方肌升部把肩胛冈根部向内下拉。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lower part of serratus anterior pulls the inferior angle forward and out around the chest.",
+      "zh": "前锯肌下部把下角沿胸壁向前外拉。"
+     }
+    }
+   ],
+   "sources": [
+    "k-physio-rhythm",
+    "m-kenhub-trapezius",
+    "m-kenhub-serratus",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-12",
+   "file": "figures/12-翼状肩胛的三种类型.svg",
+   "alt": {
+    "en": "Three patterns of scapular winging (right side, posterior view)",
+    "zh": "翼状肩胛的三种类型（右侧，后面观）"
+   },
+   "caption": {
+    "en": "Three patterns of scapular winging (right side, posterior view)",
+    "zh": "翼状肩胛的三种类型（右侧，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Three patterns of scapular winging (right side, posterior view)",
+      "zh": "翼状肩胛的三种类型（右侧，后面观）"
+     }
+    }
+   ],
+   "sources": [
+    "c-physio-winging",
+    "g-z-anatomy"
+   ]
+  },
+  {
+   "id": "fig-13",
+   "file": "figures/13-肩带穴位.svg",
+   "alt": {
+    "en": "Acupoints of the shoulder girdle (right side, posterior and anterior views)",
+    "zh": "肩带的穴位（右侧，后面观和前面观）"
+   },
+   "caption": {
+    "en": "Acupoints of the shoulder girdle (right side, posterior and anterior views)",
+    "zh": "肩带的穴位（右侧，后面观和前面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of C7",
+      "zh": "C7 棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "SI14 Jianwaishu",
+      "zh": "肩外俞"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "3 cun line (medial border)",
+      "zh": "3 寸线（内侧缘）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "BL43 Gaohuang",
+      "zh": "膏肓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "GB21 Jianjing",
+      "zh": "肩井"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral point of the acromion",
+      "zh": "肩峰最外侧点"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "LI16 Jugu",
+      "zh": "巨骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "TE15 Tianliao",
+      "zh": "天髎"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "SI13 Quyuan",
+      "zh": "曲垣"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Coracoid process",
+      "zh": "喙突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "LU2 Yunmen",
+      "zh": "云门"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "LU1 Zhongfu",
+      "zh": "中府"
+     }
+    }
+   ],
+   "sources": [
+    "a-gbt12346-2021",
+    "g-z-anatomy"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "q-three-linkages",
+   "question": {
+    "en": "Name the three linkages of the shoulder girdle and say what kind of joint each one is.",
+    "zh": "说出肩带的三处连接，以及各自属于哪种关节。"
+   },
+   "answer": {
+    "en": "The sternoclavicular joint is a saddle-type synovial joint between the sternal end of the clavicle, the manubrium and the first costal cartilage, divided by an articular disc; it is the only bony link between the upper limb and the trunk. The acromioclavicular joint is a plane synovial joint between the acromial end of the clavicle and the acromion. The scapulothoracic joint is not an anatomical joint: it is the scapula gliding on the chest wall, held there by muscle. The three form a closed chain, so the scapula cannot move without movement at both ends of the clavicle.",
+    "zh": "胸锁关节是锁骨胸骨端、胸骨柄和第 1 肋软骨之间的鞍状滑膜关节，被关节盘分隔，是上肢与躯干之间唯一的骨性连接。肩锁关节是锁骨肩峰端与肩峰之间的平面滑膜关节。肩胛胸壁关节不是解剖学上的关节，而是肩胛骨在胸壁上的滑动，靠肌肉固定。三者构成一条闭合链，所以肩胛骨一动，锁骨两端都要动。"
+   },
+   "sources": [
+    "j-tma-sc",
+    "j-tma-ac",
+    "j-physio-st"
+   ]
+  },
+  {
+   "id": "q-sc-ligaments",
+   "question": {
+    "en": "Which ligament is the main stabiliser of the sternoclavicular joint, and what do the other three limit?",
+    "zh": "胸锁关节的主要稳定结构是哪条韧带？其余三条各限制什么？"
+   },
+   "answer": {
+    "en": "The costoclavicular ligament is the main stabiliser. It runs from the first rib and its cartilage to the inferior surface of the clavicle, limits elevation and forward and backward movement, and acts as the pivot about which the clavicle moves. The anterior sternoclavicular ligament limits protraction, the posterior sternoclavicular ligament limits retraction, and the interclavicular ligament, which crosses the jugular notch, limits depression of the lateral end of the clavicle.",
+    "zh": "主要稳定结构是肋锁韧带。它自第 1 肋及其肋软骨连到锁骨下面，限制上提和前后移动，并且是锁骨运动的支点。胸锁前韧带限制前伸，胸锁后韧带限制后缩，越过颈静脉切迹的锁骨间韧带限制锁骨外侧端下降。"
+   },
+   "sources": [
+    "j-kenhub-sc",
+    "j-tma-sc"
+   ]
+  },
+  {
+   "id": "q-coracoclavicular",
+   "question": {
+    "en": "What holds the scapula up on the clavicle, and what happens when it tears?",
+    "zh": "是什么把肩胛骨悬挂在锁骨上？它断裂后会怎样？"
+   },
+   "answer": {
+    "en": "The coracoclavicular ligament holds the scapula up. Its conoid part runs almost vertically from the coracoid process to the conoid tubercle, and its trapezoid part runs upward and laterally to the trapezoid line. It carries the weight of the limb and resists vertical separation, while the acromioclavicular ligament mainly resists forward and backward sliding. When both ligaments tear, the shoulder drops away from the clavicle and a step appears at the joint; this is a Rockwood type III injury or higher.",
+    "zh": "把肩胛骨悬挂起来的是喙锁韧带。它的锥状部自喙突几乎垂直地连到锥状结节，斜方部向外上连到斜方线。它承担上肢的重量并抵抗上下分离，肩锁韧带则主要抵抗前后滑动。两条韧带都断裂时，肩部从锁骨下垂脱，关节处出现台阶样畸形，属于 Rockwood III 型或更高。"
+   },
+   "sources": [
+    "j-tma-ac",
+    "j-physio-functional",
+    "c-physio-ac"
+   ]
+  },
+  {
+   "id": "q-trapezius-parts",
+   "question": {
+    "en": "Describe the three parts of trapezius: where each runs and what each does.",
+    "zh": "描述斜方肌的三个部分：各自的走行和作用。"
+   },
+   "answer": {
+    "en": "The descending part runs from the superior nuchal line, the external occipital protuberance and the nuchal ligament down to the lateral third of the clavicle, and it elevates the scapula. The transverse part runs from the spinous processes of T1 to T4 straight out to the acromion and the spine of the scapula, and it retracts the scapula. The ascending part runs from the spinous processes of T4 to T12 up to the root of the spine of the scapula, and it pulls that point down. The descending and ascending parts together rotate the scapula upward. All three are supplied by the accessory nerve, with C3–C4 fibres from the cervical plexus.",
+    "zh": "降部自上项线、枕外隆凸和项韧带向下止于锁骨外侧三分之一，上提肩胛骨。横部自 T1 至 T4 棘突水平向外止于肩峰和肩胛冈，使肩胛骨后缩。升部自 T4 至 T12 棘突向上止于肩胛冈根部，把这一点向下拉。降部和升部一起使肩胛骨上回旋。三部分都由副神经支配，并有来自颈丛的 C3–C4 纤维。"
+   },
+   "sources": [
+    "m-kenhub-trapezius",
+    "n-tma-accessory"
+   ]
+  },
+  {
+   "id": "q-medial-border",
+   "question": {
+    "en": "Which muscles insert on the medial border of the scapula, in what order, and which nerve supplies each?",
+    "zh": "哪些肌肉止于肩胛骨内侧缘？顺序如何？各由哪条神经支配？"
+   },
+   "answer": {
+    "en": "On the posterior lip, from above down: levator scapulae from the superior angle to the root of the spine, supplied by C3–C4 and the dorsal scapular nerve; rhomboid minor at the root of the spine; and rhomboid major from the root of the spine to the inferior angle, both supplied by the dorsal scapular nerve (C5). On the costal lip, along the whole border from the superior angle to the inferior angle: serratus anterior, supplied by the long thoracic nerve (C5–C7). The first three lift the border and rotate the scapula downward; serratus anterior pulls it forward and rotates the scapula upward.",
+    "zh": "后唇自上而下：肩胛提肌，自上角至肩胛冈根部，由 C3–C4 和肩胛背神经支配；小菱形肌，在肩胛冈根部；大菱形肌，自肩胛冈根部至下角；两块菱形肌都由肩胛背神经（C5）支配。肋面一侧，自上角至下角的全长：前锯肌，由胸长神经（C5–C7）支配。前三块上提内侧缘，使肩胛骨下回旋；前锯肌把内侧缘向前拉，使肩胛骨上回旋。"
+   },
+   "sources": [
+    "m-kenhub-shoulder-muscles",
+    "m-kenhub-rhomboids",
+    "m-kenhub-serratus",
+    "n-kenhub-dorsal-scapular"
+   ]
+  },
+  {
+   "id": "q-force-couple",
+   "question": {
+    "en": "Explain the force couple that rotates the scapula upward.",
+    "zh": "解释使肩胛骨上回旋的力偶。"
+   },
+   "answer": {
+    "en": "Three pulls in different directions turn the scapula. The descending part of trapezius pulls the lateral end of the clavicle and the acromion up and in. The ascending part of trapezius pulls the root of the spine of the scapula down and in. The lower part of serratus anterior pulls the inferior angle forward and out around the chest wall. Serratus anterior also holds the medial border on the ribs, so the pull of trapezius produces rotation and not lifting. Levator scapulae, the rhomboids and pectoralis minor are the antagonists and must lengthen.",
+    "zh": "3 个不同方向的拉力转动肩胛骨。斜方肌降部把锁骨外侧端和肩峰向内上拉。斜方肌升部把肩胛冈根部向内下拉。前锯肌下部把下角沿胸壁向前外拉。前锯肌还把内侧缘按在肋上，所以斜方肌的拉力产生的是旋转而不是掀起。肩胛提肌、菱形肌和胸小肌是拮抗肌，必须被拉长。"
+   },
+   "sources": [
+    "m-kenhub-trapezius",
+    "m-kenhub-serratus",
+    "m-physio-serratus",
+    "k-physio-rhythm"
+   ]
+  },
+  {
+   "id": "q-rhythm",
+   "question": {
+    "en": "What is scapulohumeral rhythm, and how is 180° of arm elevation shared?",
+    "zh": "什么是肩肱节律？180° 的举臂是怎样分担的？"
+   },
+   "answer": {
+    "en": "Scapulohumeral rhythm is the coordinated movement of the glenohumeral joint and the scapula during elevation of the arm. Over the whole movement the ratio is about 2 to 1: about 120° at the glenohumeral joint and about 60° of upward rotation of the scapula. In the first 30° or so, the setting phase, movement is mostly glenohumeral and the scapula moves little. After that the two move together. The clavicle rises at the sternoclavicular joint, and in the upper range the coracoclavicular ligament spins the clavicle backward so the scapula can finish rotating. The ratio is not constant and differs between people.",
+    "zh": "肩肱节律是举臂时盂肱关节与肩胛骨的协调运动。整个动作的比例约为 2 比 1：盂肱关节约 120°，肩胛骨上回旋约 60°。最初约 30° 是定位期，运动主要在盂肱关节，肩胛骨动得很少。之后两者一起运动。锁骨在胸锁关节上提，到上段时喙锁韧带带动锁骨向后旋转，肩胛骨才能完成旋转。这个比例并不恒定，因人而异。"
+   },
+   "sources": [
+    "k-physio-rhythm",
+    "j-kenhub-sc",
+    "j-physio-st"
+   ]
+  },
+  {
+   "id": "q-long-thoracic",
+   "question": {
+    "en": "Trace the long thoracic nerve and explain why it is easily injured.",
+    "zh": "说出胸长神经的走行，并解释它为什么容易受伤。"
+   },
+   "answer": {
+    "en": "The long thoracic nerve arises from the C5, C6 and C7 roots. It descends behind the roots of the brachial plexus, passes deep to the clavicle and over the first and second ribs behind the first part of the axillary artery, and runs down the side of the chest near the mid-axillary line on the outer surface of serratus anterior for 22 to 24 cm, ending near the eighth or ninth rib. It is long and thin, fixed at few points, and superficial on the chest wall, so it is injured by axillary surgery and chest tubes, by traction in sport and accidents, and by pressure from heavy straps. The result is paralysis of serratus anterior and medial winging of the scapula.",
+    "zh": "胸长神经起自 C5、C6、C7 根。它在臂丛的根后方下行，在锁骨深面、腋动脉第一段后方越过第 1、2 肋，在腋中线附近沿胸侧壁贴着前锯肌外面下行 22 至 24 cm，终于第 8 或第 9 肋附近。它又长又细，固定点少，在胸壁上位置表浅，所以腋窝手术和胸腔引流管、运动和事故中的牵拉、重背带的压迫都会伤到它。结果是前锯肌瘫痪和内侧型翼状肩胛。"
+   },
+   "sources": [
+    "n-statpearls-long-thoracic",
+    "c-physio-winging"
+   ]
+  },
+  {
+   "id": "q-winging",
+   "question": {
+    "en": "How do you tell the three kinds of scapular winging apart?",
+    "zh": "怎样区分三种翼状肩胛？"
+   },
+   "answer": {
+    "en": "In long thoracic nerve palsy, serratus anterior is paralysed. The scapula shifts toward the spine and upward and the whole medial border lifts off the ribs; forward flexion and pushing on a wall bring it out. In accessory nerve palsy, trapezius is paralysed. The shoulder droops, the scapula slides away from the spine with the superior angle moving laterally, the shrug is weak, and abduction brings the winging out while forward flexion may hide it. In dorsal scapular nerve palsy, the rhomboids are paralysed. Winging is slight, the inferior angle moves laterally, and it shows when the arm is lowered from full flexion or the elbows are pulled back against resistance.",
+    "zh": "胸长神经麻痹时前锯肌瘫痪：肩胛骨向脊柱和上方移位，整条内侧缘翘离肋面，前屈和推墙时明显。副神经麻痹时斜方肌瘫痪：肩下垂，肩胛骨滑离脊柱、上角外移，耸肩无力，外展时翼状明显，前屈时可消失。肩胛背神经麻痹时菱形肌瘫痪：翼状轻微，下角外移，从完全前屈位放下手臂或抗阻向后拉肘时出现。"
+   },
+   "sources": [
+    "c-physio-winging",
+    "n-tma-accessory",
+    "n-kenhub-dorsal-scapular"
+   ]
+  },
+  {
+   "id": "q-pec-minor",
+   "question": {
+    "en": "Why is pectoralis minor a key landmark of the axilla, and what follows when it is short?",
+    "zh": "胸小肌为什么是腋窝的重要标志？它短缩时会怎样？"
+   },
+   "answer": {
+    "en": "Pectoralis minor runs from ribs 3 to 5 to the coracoid process. The axillary artery is divided into three parts by it, and the cords of the brachial plexus surround the second part behind the muscle. The medial pectoral nerve pierces it; the lateral pectoral nerve passes above it. When the muscle is short it holds the coracoid process forward and down, so the scapula tilts forward and cannot rotate upward or tilt back fully during elevation. It also narrows the space under the coracoid process, one of the sites where the brachial plexus and axillary vessels are compressed in thoracic outlet syndrome.",
+    "zh": "胸小肌自第 3 至第 5 肋止于喙突。腋动脉被它分成三段，臂丛各束在肌的后方围绕第二段。胸内侧神经穿过它；胸外侧神经从它上方经过。胸小肌短缩时把喙突拉向前下方，肩胛骨前倾，举臂时不能充分上回旋和后倾。它还使喙突下间隙变窄，这是胸廓出口综合征中臂丛和腋血管受压的部位之一。"
+   },
+   "sources": [
+    "m-kenhub-pec-minor",
+    "m-physio-pec-minor",
+    "n-kenhub-medial-pectoral",
+    "n-kenhub-lateral-pectoral"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "j-tma-sc",
+   "title": "The Sternoclavicular Joint - Structure - Movement - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/upper-limb/joints/sternoclavicular/"
+  },
+  {
+   "id": "j-kenhub-sc",
+   "title": "Sternoclavicular joint | Kenhub",
+   "url": "https://kenhub.com/en/library/anatomy/sternoclavicular-joint"
+  },
+  {
+   "id": "j-tma-ac",
+   "title": "The Acromioclavicular Joint - Structure - Movement - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/upper-limb/joints/acromioclavicular"
+  },
+  {
+   "id": "j-physio-functional",
+   "title": "Functional Anatomy of the Shoulder - Physiopedia",
+   "url": "https://www.physio-pedia.com/Functional_Anatomy_of_the_Shoulder"
+  },
+  {
+   "id": "j-physio-st",
+   "title": "Scapulothoracic Joint - Physiopedia",
+   "url": "https://www.physio-pedia.com/Scapulothoracic_Joint"
+  },
+  {
+   "id": "j-statpearls-shoulder",
+   "title": "Anatomy, Shoulder and Upper Limb, Shoulder | StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536933/"
+  },
+  {
+   "id": "b-kenhub-clavicle",
+   "title": "Clavicle: Anatomy and clinical notes | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/the-clavicle"
+  },
+  {
+   "id": "b-kenhub-scapula",
+   "title": "Scapula: Anatomy and clinical notes | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/scapula"
+  },
+  {
+   "id": "b-tma-scapula",
+   "title": "The Scapula - Surfaces - Fractures - Winging - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/upper-limb/bones/scapula/"
+  },
+  {
+   "id": "b-statpearls-scapula",
+   "title": "Anatomy, Back, Scapula | StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531475/"
+  },
+  {
+   "id": "m-kenhub-trapezius",
+   "title": "Trapezius muscle: Anatomy, origins, insertions, actions | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/trapezius-muscle"
+  },
+  {
+   "id": "m-kenhub-serratus",
+   "title": "Serratus anterior muscle: Origin, insertion and action | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/serratus-anterior-muscle"
+  },
+  {
+   "id": "m-kenhub-rhomboids",
+   "title": "Rhomboids: Origin, insertion, innervation and function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/rhomboid-muscles"
+  },
+  {
+   "id": "m-kenhub-shoulder-muscles",
+   "title": "Shoulder muscles: Anatomy and functions | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/shoulder-muscles"
+  },
+  {
+   "id": "m-kenhub-pec-major",
+   "title": "Pectoralis major: Origin, insertion, innervation, function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/major-pectoralis-muscle"
+  },
+  {
+   "id": "m-kenhub-pec-minor",
+   "title": "Pectoralis minor muscle: Origin, insertion and action | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/pectoralis-minor-muscle"
+  },
+  {
+   "id": "m-kenhub-lat-dorsi",
+   "title": "Latissimus dorsi: Origin, insertion, innervation, function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/latissimus-dorsi-muscle"
+  },
+  {
+   "id": "m-tma-pectoral",
+   "title": "Muscles of the Pectoral Region - Major - Minor - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/upper-limb/muscles/pectoral-region/"
+  },
+  {
+   "id": "m-statpearls-back-extrinsic",
+   "title": "Anatomy, Back, Extrinsic Muscles | StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537216/"
+  },
+  {
+   "id": "m-physio-pec-minor",
+   "title": "Pectoralis Minor - Physiopedia",
+   "url": "https://www.physio-pedia.com/Pectoralis_Minor"
+  },
+  {
+   "id": "m-physio-serratus",
+   "title": "Serratus Anterior - Physiopedia",
+   "url": "https://www.physio-pedia.com/Serratus_Anterior"
+  },
+  {
+   "id": "n-tma-accessory",
+   "title": "The Accessory Nerve (CN XI) - Course - Motor - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/cranial-nerves/accessory"
+  },
+  {
+   "id": "n-kenhub-dorsal-scapular",
+   "title": "Dorsal scapular nerve: Origin, course and function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/dorsal-scapular-nerve"
+  },
+  {
+   "id": "n-statpearls-long-thoracic",
+   "title": "Long thoracic nerve (StatPearls point-of-care article 24414)",
+   "url": "https://www.statpearls.com/point-of-care/24414"
+  },
+  {
+   "id": "n-kenhub-thoracodorsal",
+   "title": "Thoracodorsal nerve: origin, course and function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/thoracodorsal-nerve"
+  },
+  {
+   "id": "n-kenhub-lateral-pectoral",
+   "title": "Lateral pectoral nerve: Origin, course and function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/lateral-pectoral-nerve"
+  },
+  {
+   "id": "n-kenhub-medial-pectoral",
+   "title": "Medial pectoral nerve: Origin, course and function | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/medial-pectoral-nerve"
+  },
+  {
+   "id": "n-statpearls-cervical-nerves",
+   "title": "Anatomy, Head and Neck: Cervical Nerves | StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538136/"
+  },
+  {
+   "id": "n-statpearls-brachial-plexus",
+   "title": "Anatomy, Shoulder and Upper Limb, Brachial Plexus | StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500016/"
+  },
+  {
+   "id": "k-physio-rhythm",
+   "title": "Scapulohumeral Rhythm - Physiopedia",
+   "url": "https://www.physio-pedia.com/Scapulohumeral_Rhythm"
+  },
+  {
+   "id": "c-physio-winging",
+   "title": "Scapular Winging - Physiopedia",
+   "url": "https://www.physio-pedia.com/Scapular_Winging"
+  },
+  {
+   "id": "c-physio-dyskinesia",
+   "title": "Scapular Dyskinesia - Physiopedia",
+   "url": "https://www.physio-pedia.com/Scapular_dyskinesia"
+  },
+  {
+   "id": "c-physio-ac",
+   "title": "Acromioclavicular Joint Disorders - Physiopedia",
+   "url": "https://www.physio-pedia.com/Acromioclavicular_Joint_Disorders"
+  },
+  {
+   "id": "c-physio-ucs",
+   "title": "Upper-Crossed Syndrome - Physiopedia",
+   "url": "https://www.physio-pedia.com/Upper-Crossed_Syndrome"
+  },
+  {
+   "id": "a-gbt12346-2021",
+   "title": "GB/T 12346-2021 Nomenclature and location of meridian points (经穴名称与定位)",
+   "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+  },
+  {
+   "id": "g-z-anatomy",
+   "title": "Z-Anatomy: Models of human anatomy (3D model used for the figures; CC BY-SA 4.0)",
+   "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+  }
+ ],
+ "nerveNotation": {
+  "cervical": {
+   "en": "C denotes cervical spinal nerves; C1 to C8 appear in this chapter. There are seven cervical vertebrae and eight pairs of cervical nerves.",
+   "zh": "C 表示颈部脊神经；本章出现 C1 至 C8。颈椎有 7 块，颈神经有 8 对。"
+  },
+  "thoracic": {
+   "en": "T denotes thoracic levels. T1 is the lowest root of the brachial plexus; T1 to T12 also name the vertebrae from which trapezius, the rhomboids and latissimus dorsi arise.",
+   "zh": "T 表示胸部节段。T1 是臂丛最低的一根；T1 至 T12 也用来指斜方肌、菱形肌和背阔肌起始的椎骨。"
+  },
+  "lumbar": {
+   "en": "L denotes lumbar levels; none is used for a nerve in this chapter.",
+   "zh": "L 表示腰部节段；本章没有用它表示神经。"
+  },
+  "sacral": {
+   "en": "S denotes sacral levels; none is used in this chapter.",
+   "zh": "S 表示骶部节段；本章没有用到。"
+  },
+  "spinalNerveVsVertebra": {
+   "en": "A spinal nerve level identifies a nerve, whereas a vertebral level identifies a bone. \"C5\" after the dorsal scapular nerve is a spinal nerve; \"T2–T5\" in the origin of rhomboid major are vertebrae.",
+   "zh": "脊神经节段表示神经，椎骨节段表示骨骼。肩胛背神经后面的“C5”是脊神经；大菱形肌起点里的“T2–T5”是椎骨。"
+  }
+ },
+ "modelLinks": [
+  {
+   "en": "Descending part of trapezius",
+   "term": "upper-trapezius"
+  },
+  {
+   "en": "Transverse part of trapezius",
+   "term": "middle-trapezius"
+  },
+  {
+   "en": "Ascending part of trapezius",
+   "term": "lower-trapezius"
+  },
+  {
+   "en": "Clavicular head of pectoralis major",
+   "term": "pectoralis-major-clavicular-head"
+  },
+  {
+   "en": "Sternocostal head of pectoralis major",
+   "term": "pectoralis-major-sternocostal-head"
+  },
+  {
+   "en": "Abdominal part of pectoralis major",
+   "term": "pectoralis-major-abdominal-part"
+  }
+ ],
+ "qa": {
+  "reviewedBy": "",
+  "reviewedOn": "",
+  "checks": {
+   "medicalSources": false,
+   "bilingual": false,
+   "originInsertionLabels": false,
+   "modelLinks": false,
+   "layoutDesktop": false,
+   "layoutMobile": false,
+   "fullAnswers": false
+  }
+ }
+}

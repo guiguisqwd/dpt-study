@@ -1,0 +1,1140 @@
+{
+  "schemaVersion": 1,
+  "id": "shoulder-girdle",
+  "title": {
+    "en": "Shoulder girdle and scapulothoracic region",
+    "zh": "肩带与肩胛胸壁"
+  },
+  "summary": {
+    "en": "The shoulder girdle: the clavicle and scapula, the sternoclavicular and acromioclavicular joints, the muscles that hold and move the scapula on the chest wall and their nerves, scapulohumeral rhythm, winging of the scapula, clinical anatomy and review.",
+    "zh": "肩带：锁骨和肩胛骨，胸锁关节和肩锁关节，把肩胛骨固定在胸壁上并使它运动的肌肉及其神经，肩肱节律，翼状肩胛，以及临床解剖与复习。"
+  },
+  "region": {
+    "en": "Shoulder girdle",
+    "zh": "肩带"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "scapula",
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "clavicle",
+        "name": {
+          "en": "Clavicle",
+          "zh": "锁骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-clavicle-right",
+          "left": "appendicular-skeleton-clavicle-left"
+        }
+      },
+      {
+        "id": "scapula",
+        "name": {
+          "en": "Scapula",
+          "zh": "肩胛骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-scapula-right",
+          "left": "appendicular-skeleton-scapula-left"
+        }
+      },
+      {
+        "id": "humerus",
+        "name": {
+          "en": "Humerus",
+          "zh": "肱骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-humerus-right",
+          "left": "appendicular-skeleton-humerus-left"
+        }
+      },
+      {
+        "id": "manubrium",
+        "name": {
+          "en": "Manubrium of sternum",
+          "zh": "胸骨柄"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-manubrium-of-sternum",
+          "left": "skeleton-manubrium-of-sternum"
+        }
+      },
+      {
+        "id": "first-rib",
+        "name": {
+          "en": "First rib",
+          "zh": "第 1 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-first-rib-right",
+          "left": "skeleton-first-rib-left"
+        }
+      },
+      {
+        "id": "upper-trapezius",
+        "name": {
+          "en": "Descending part of trapezius",
+          "zh": "斜方肌降部（上部）"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "trapezius-muscles-descending-part-of-trapezius-muscle-right",
+          "left": "trapezius-muscles-descending-part-of-trapezius-muscle-left"
+        }
+      },
+      {
+        "id": "middle-trapezius",
+        "name": {
+          "en": "Transverse part of trapezius",
+          "zh": "斜方肌横部（中部）"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "trapezius-muscles-transverse-part-of-trapezius-muscle-right",
+          "left": "trapezius-muscles-transverse-part-of-trapezius-muscle-left"
+        }
+      },
+      {
+        "id": "lower-trapezius",
+        "name": {
+          "en": "Ascending part of trapezius",
+          "zh": "斜方肌升部（下部）"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "trapezius-muscles-ascending-part-of-trapezius-muscle-right",
+          "left": "trapezius-muscles-ascending-part-of-trapezius-muscle-left"
+        }
+      },
+      {
+        "id": "levator-scapulae",
+        "name": {
+          "en": "Levator scapulae",
+          "zh": "肩胛提肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "levator-scapulae-muscles-levator-scapulae-right",
+          "left": "levator-scapulae-muscles-levator-scapulae-left"
+        }
+      },
+      {
+        "id": "rhomboid-minor",
+        "name": {
+          "en": "Rhomboid minor",
+          "zh": "小菱形肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "rhomboid-muscles-rhomboid-minor-muscle-right",
+          "left": "rhomboid-muscles-rhomboid-minor-muscle-left"
+        }
+      },
+      {
+        "id": "rhomboid-major",
+        "name": {
+          "en": "Rhomboid major",
+          "zh": "大菱形肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "rhomboid-muscles-rhomboid-major-muscle-right",
+          "left": "rhomboid-muscles-rhomboid-major-muscle-left"
+        }
+      },
+      {
+        "id": "serratus-anterior",
+        "name": {
+          "en": "Serratus anterior",
+          "zh": "前锯肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "serratus-anterior-muscles-serratus-anterior-muscle-right",
+          "left": "serratus-anterior-muscles-serratus-anterior-muscle-left"
+        }
+      },
+      {
+        "id": "pectoralis-minor",
+        "name": {
+          "en": "Pectoralis minor",
+          "zh": "胸小肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pectoralis-minor-muscles-pectoralis-minor-muscle-right",
+          "left": "pectoralis-minor-muscles-pectoralis-minor-muscle-left"
+        }
+      },
+      {
+        "id": "subclavius",
+        "name": {
+          "en": "Subclavius",
+          "zh": "锁骨下肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "subclavius-muscles-subclavius-muscle-right",
+          "left": "subclavius-muscles-subclavius-muscle-left"
+        }
+      },
+      {
+        "id": "pectoralis-major-clavicular-head",
+        "name": {
+          "en": "Clavicular head of pectoralis major",
+          "zh": "胸大肌锁骨头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pectoralis-major-muscles-clavicular-head-of-pectoralis-major-muscle-right",
+          "left": "pectoralis-major-muscles-clavicular-head-of-pectoralis-major-muscle-left"
+        }
+      },
+      {
+        "id": "pectoralis-major-sternocostal-head",
+        "name": {
+          "en": "Sternocostal head of pectoralis major",
+          "zh": "胸大肌胸肋头"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pectoralis-major-muscles-sternocostal-head-of-pectoralis-major-muscle-right",
+          "left": "pectoralis-major-muscles-sternocostal-head-of-pectoralis-major-muscle-left"
+        }
+      },
+      {
+        "id": "pectoralis-major-abdominal-part",
+        "name": {
+          "en": "(Abdominal part of pectoralis major)",
+          "zh": "胸大肌腹部"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "pectoralis-major-muscles-abdominal-part-of-pectoralis-major-muscle-right",
+          "left": "pectoralis-major-muscles-abdominal-part-of-pectoralis-major-muscle-left"
+        }
+      },
+      {
+        "id": "latissimus-dorsi",
+        "name": {
+          "en": "Latissimus dorsi",
+          "zh": "背阔肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "latissimus-dorsi-muscles-latissimus-dorsi-muscle-right",
+          "left": "latissimus-dorsi-muscles-latissimus-dorsi-muscle-left"
+        }
+      }
+    ],
+    "sharedAddons": [
+      "shoulder"
+    ]
+  },
+  "structures": [
+    {
+      "id": "trapezius",
+      "kind": "muscle",
+      "name": {
+        "en": "Trapezius",
+        "zh": "斜方肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "levator-scapulae",
+      "kind": "muscle",
+      "name": {
+        "en": "Levator scapulae",
+        "zh": "肩胛提肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "levator-scapulae"
+    },
+    {
+      "id": "rhomboid-minor",
+      "kind": "muscle",
+      "name": {
+        "en": "Rhomboid minor",
+        "zh": "小菱形肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "rhomboid-minor"
+    },
+    {
+      "id": "rhomboid-major",
+      "kind": "muscle",
+      "name": {
+        "en": "Rhomboid major",
+        "zh": "大菱形肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "rhomboid-major"
+    },
+    {
+      "id": "serratus-anterior",
+      "kind": "muscle",
+      "name": {
+        "en": "Serratus anterior",
+        "zh": "前锯肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "serratus-anterior"
+    },
+    {
+      "id": "pectoralis-minor",
+      "kind": "muscle",
+      "name": {
+        "en": "Pectoralis minor",
+        "zh": "胸小肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "pectoralis-minor"
+    },
+    {
+      "id": "subclavius",
+      "kind": "muscle",
+      "name": {
+        "en": "Subclavius",
+        "zh": "锁骨下肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": "subclavius"
+    },
+    {
+      "id": "pectoralis-major",
+      "kind": "muscle",
+      "name": {
+        "en": "Pectoralis major",
+        "zh": "胸大肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "latissimus-dorsi",
+      "kind": "muscle",
+      "name": {
+        "en": "Latissimus dorsi",
+        "zh": "背阔肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "latissimus-dorsi"
+    },
+    {
+      "id": "clavicle",
+      "kind": "bone",
+      "name": {
+        "en": "Clavicle",
+        "zh": "锁骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "clavicle"
+    },
+    {
+      "id": "scapula",
+      "kind": "bone",
+      "name": {
+        "en": "Scapula",
+        "zh": "肩胛骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "manubrium",
+      "kind": "bone",
+      "name": {
+        "en": "Manubrium",
+        "zh": "胸骨柄"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "manubrium"
+    },
+    {
+      "id": "first-rib",
+      "kind": "bone",
+      "name": {
+        "en": "First rib",
+        "zh": "第 1 肋"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "first-rib"
+    },
+    {
+      "id": "humerus",
+      "kind": "bone",
+      "name": {
+        "en": "Humerus",
+        "zh": "肱骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": "humerus"
+    },
+    {
+      "id": "sternoclavicular-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Sternoclavicular joint",
+        "zh": "胸锁关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "acromioclavicular-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Acromioclavicular joint",
+        "zh": "肩锁关节"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "scapulothoracic-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Scapulothoracic joint",
+        "zh": "肩胛胸壁关节"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "articular-disc",
+      "kind": "joint",
+      "name": {
+        "en": "Articular disc",
+        "zh": "关节盘"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-sternoclavicular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Anterior sternoclavicular ligament",
+        "zh": "胸锁前韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-sternoclavicular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Posterior sternoclavicular ligament",
+        "zh": "胸锁后韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "interclavicular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Interclavicular ligament",
+        "zh": "锁骨间韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "costoclavicular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Costoclavicular ligament",
+        "zh": "肋锁韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "acromioclavicular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Acromioclavicular ligament",
+        "zh": "肩锁韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "coracoclavicular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Coracoclavicular ligament",
+        "zh": "喙锁韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "conoid-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Conoid ligament",
+        "zh": "锥状韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "trapezoid-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Trapezoid ligament",
+        "zh": "斜方韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "nuchal-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Nuchal ligament",
+        "zh": "项韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "accessory-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Accessory nerve",
+        "zh": "副神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cervical-plexus",
+      "kind": "nerve",
+      "name": {
+        "en": "Cervical plexus",
+        "zh": "颈丛"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "brachial-plexus",
+      "kind": "nerve",
+      "name": {
+        "en": "Brachial plexus",
+        "zh": "臂丛"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "dorsal-scapular-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Dorsal scapular nerve",
+        "zh": "肩胛背神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "long-thoracic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Long thoracic nerve",
+        "zh": "胸长神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "thoracodorsal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Thoracodorsal nerve",
+        "zh": "胸背神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-pectoral-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Lateral pectoral nerve",
+        "zh": "胸外侧神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-pectoral-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial pectoral nerve",
+        "zh": "胸内侧神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "nerve-to-subclavius",
+      "kind": "nerve",
+      "name": {
+        "en": "Nerve to subclavius",
+        "zh": "锁骨下肌神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sternal-end",
+      "kind": "landmark",
+      "name": {
+        "en": "Sternal end of the clavicle",
+        "zh": "锁骨胸骨端"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "clavicle"
+    },
+    {
+      "id": "acromial-end",
+      "kind": "landmark",
+      "name": {
+        "en": "Acromial end of the clavicle",
+        "zh": "锁骨肩峰端"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "clavicle"
+    },
+    {
+      "id": "conoid-tubercle",
+      "kind": "landmark",
+      "name": {
+        "en": "Conoid tubercle",
+        "zh": "锥状结节"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "clavicle"
+    },
+    {
+      "id": "trapezoid-line",
+      "kind": "landmark",
+      "name": {
+        "en": "Trapezoid line",
+        "zh": "斜方线"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "clavicle"
+    },
+    {
+      "id": "subclavian-groove",
+      "kind": "landmark",
+      "name": {
+        "en": "Subclavian groove",
+        "zh": "锁骨下肌沟"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "clavicle"
+    },
+    {
+      "id": "costal-tuberosity",
+      "kind": "landmark",
+      "name": {
+        "en": "Impression for the costoclavicular ligament",
+        "zh": "肋锁韧带压迹"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "clavicle"
+    },
+    {
+      "id": "clavicular-notch",
+      "kind": "landmark",
+      "name": {
+        "en": "Clavicular notch of the manubrium",
+        "zh": "胸骨柄锁切迹"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "manubrium"
+    },
+    {
+      "id": "jugular-notch",
+      "kind": "landmark",
+      "name": {
+        "en": "Jugular notch",
+        "zh": "颈静脉切迹"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "manubrium"
+    },
+    {
+      "id": "acromion",
+      "kind": "landmark",
+      "name": {
+        "en": "Acromion",
+        "zh": "肩峰"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "coracoid-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Coracoid process",
+        "zh": "喙突"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "spine-of-scapula",
+      "kind": "landmark",
+      "name": {
+        "en": "Spine of the scapula",
+        "zh": "肩胛冈"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "root-of-spine",
+      "kind": "landmark",
+      "name": {
+        "en": "Root of the spine of the scapula",
+        "zh": "肩胛冈根部"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "superior-angle",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior angle of the scapula",
+        "zh": "肩胛骨上角"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "inferior-angle",
+      "kind": "landmark",
+      "name": {
+        "en": "Inferior angle of the scapula",
+        "zh": "肩胛骨下角"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "medial-border",
+      "kind": "landmark",
+      "name": {
+        "en": "Medial border of the scapula",
+        "zh": "肩胛骨内侧缘"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula"
+    },
+    {
+      "id": "external-occipital-protuberance",
+      "kind": "landmark",
+      "name": {
+        "en": "External occipital protuberance",
+        "zh": "枕外隆凸"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-nuchal-line",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior nuchal line",
+        "zh": "上项线"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "intertubercular-sulcus",
+      "kind": "landmark",
+      "name": {
+        "en": "Intertubercular sulcus",
+        "zh": "结节间沟"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "humerus"
+    },
+    {
+      "id": "crest-of-greater-tubercle",
+      "kind": "landmark",
+      "name": {
+        "en": "Crest of the greater tubercle",
+        "zh": "大结节嵴"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "humerus"
+    },
+    {
+      "id": "gb21",
+      "kind": "acupoint",
+      "name": {
+        "en": "Jianjing",
+        "zh": "肩井"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "GB21"
+      ]
+    },
+    {
+      "id": "te15",
+      "kind": "acupoint",
+      "name": {
+        "en": "Tianliao",
+        "zh": "天髎"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "TE15"
+      ]
+    },
+    {
+      "id": "si13",
+      "kind": "acupoint",
+      "name": {
+        "en": "Quyuan",
+        "zh": "曲垣"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "SI13"
+      ]
+    },
+    {
+      "id": "si14",
+      "kind": "acupoint",
+      "name": {
+        "en": "Jianwaishu",
+        "zh": "肩外俞"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "SI14"
+      ]
+    },
+    {
+      "id": "bl43",
+      "kind": "acupoint",
+      "name": {
+        "en": "Gaohuang",
+        "zh": "膏肓"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL43"
+      ]
+    },
+    {
+      "id": "li16",
+      "kind": "acupoint",
+      "name": {
+        "en": "Jugu",
+        "zh": "巨骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LI16"
+      ]
+    },
+    {
+      "id": "lu2",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yunmen",
+        "zh": "云门"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LU2"
+      ]
+    },
+    {
+      "id": "lu1",
+      "kind": "acupoint",
+      "name": {
+        "en": "Zhongfu",
+        "zh": "中府"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LU1"
+      ]
+    }
+  ]
+}
