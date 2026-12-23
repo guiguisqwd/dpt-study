@@ -58,11 +58,27 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-23T12:12:12+00:00",
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   "status": "done",
+   "at": "2026-12-23T12:16:12+00:00",
+   "evidence": {
+    "viewed": 119,
+    "notes": "All 119 screenshots of the first build were opened one by one: 34 groups, ids in order without gaps (227 checkpoints), answers collapsed, every card with its Passed button, every pronunciation row filled, no overlap or clipping. That pass found three defects, listed under fixed. After the fixes the page was rebuilt and pixel-compared with the reviewed set: 70 of 119 images identical; the 49 that differ (top.png, mobile-top.png, chapter-part-a-1.png, the pronunciation-table images, and ae-2 to ah",
+    "fixed": [
+     "Seven acupoint cards (AE04, AE05, AF01–AF05) printed their title twice with different bracket width; each prints once now.",
+     "Chapter name read Chinese first in the header link and the 'Open the chapter' link; English first now.",
+     "A respelled word (LIG-uh-muhnt) was split at a hyphen across two lines in three pronunciation tables; words stay whole now.",
+     "Chinese glosses unified across pronunciation tables: Lamina 椎板, Flexion 前屈（屈曲）, Lordosis 前凸."
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-23T12:16:12+00:00",
+   "evidence": {
+    "entries": 3,
+    "checkpoints": 433,
+    "page": "site/public/daily/checkpoints/lumbar/index.html"
+   }
   }
  },
  "history": [
@@ -220,6 +236,16 @@
    "at": "2026-12-23T12:12:12+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T12:16:12+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:16:12+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
  "fingerprint": "46413a695f36d549",

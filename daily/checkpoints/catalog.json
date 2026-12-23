@@ -66,6 +66,166 @@
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/reading.html"
   },
   {
+   "chapter": "lumbar",
+   "chapter_name": "Back and lumbar spine 背部与腰椎",
+   "out": "checkpoint-lumbar-背部与腰椎",
+   "title": {
+    "zh": "背部与腰椎：227 个 checkpoint",
+    "en": "Back and lumbar spine: 227 checkpoints"
+   },
+   "groups": [
+    [
+     "Lumbar vertebra",
+     "腰椎"
+    ],
+    [
+     "Neighbours and landmarks",
+     "相邻骨与标志"
+    ],
+    [
+     "Intervertebral disc",
+     "椎间盘"
+    ],
+    [
+     "Lumbosacral region joints",
+     "腰骶部关节"
+    ],
+    [
+     "Lumbar ligaments",
+     "腰椎韧带"
+    ],
+    [
+     "Layers and erector spinae",
+     "分层与竖脊肌"
+    ],
+    [
+     "Deep muscles and serratus",
+     "深层肌与下后锯肌"
+    ],
+    [
+     "Posterior wall and fascia",
+     "腹后壁肌与筋膜"
+    ],
+    [
+     "Cord end, cauda equina",
+     "脊髓末端与马尾"
+    ],
+    [
+     "Roots and rami",
+     "神经根与终支"
+    ],
+    [
+     "Medial branch, facets",
+     "内侧支与关节突"
+    ],
+    [
+     "Cluneal, sinuvertebral nerves",
+     "臀上皮与窦椎神经"
+    ],
+    [
+     "Plexus, femoral nerve",
+     "腰丛与股神经"
+    ],
+    [
+     "Trunk, sciatic nerve",
+     "腰骶干与坐骨神经"
+    ],
+    [
+     "Muscle nerve map",
+     "肌肉神经对照"
+    ],
+    [
+     "Lumbar movements",
+     "腰椎运动"
+    ],
+    [
+     "Behind and beside axis",
+     "轴后与轴侧肌肉"
+    ],
+    [
+     "Psoas and multifidus",
+     "腰大肌与多裂肌"
+    ],
+    [
+     "Facets and coupling",
+     "关节突与耦合"
+    ],
+    [
+     "Disc and ligaments",
+     "椎间盘与韧带"
+    ],
+    [
+     "Pelvic tilt",
+     "骨盆倾斜"
+    ],
+    [
+     "Lumbopelvic rhythm",
+     "腰椎-骨盆节律"
+    ],
+    [
+     "Feedforward activation",
+     "前馈激活"
+    ],
+    [
+     "Leg raise and slump",
+     "直腿抬高与坍塌"
+    ],
+    [
+     "Other special tests",
+     "其余特殊检查"
+    ],
+    [
+     "Disc herniation",
+     "腰椎间盘突出"
+    ],
+    [
+     "Stenosis and spondylolysis",
+     "狭窄与峡部裂"
+    ],
+    [
+     "Facet pain, cauda equina",
+     "关节突痛与马尾"
+    ],
+    [
+     "Cluneal nerve entrapment",
+     "臀上皮神经卡压"
+    ],
+    [
+     "Root findings L2–S1",
+     "L2–S1 神经根"
+    ],
+    [
+     "Lines, levels, GV points",
+     "定位与督脉穴"
+    ],
+    [
+     "Bladder points and Jiaji",
+     "膀胱经穴与夹脊"
+    ],
+    [
+     "Dry needling safety",
+     "干针安全要点"
+    ],
+    [
+     "Palpation sequence",
+     "触诊顺序"
+    ]
+   ],
+   "checkpoints": 227,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/lumbar/index.html",
+   "md": "daily/checkpoints/lumbar/checkpoint-lumbar-背部与腰椎.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/lumbar/index.html"
+  },
+  {
    "chapter": "thorax-abdomen",
    "chapter_name": "Thorax, abdomen and pelvic floor 胸壁、腹壁与盆底",
    "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
