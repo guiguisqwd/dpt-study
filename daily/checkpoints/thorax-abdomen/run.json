@@ -58,11 +58,25 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-23T07:48:32+00:00",
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   "status": "done",
+   "at": "2026-12-23T07:51:08+00:00",
+   "evidence": {
+    "viewed": 79,
+    "notes": "All 79 images in view-list.json were opened one by one in list order: top.png, the 77 desktop slices for groups A-V and mobile-top.png. All 139 cards were seen in order with no gap or repeat (A01-A07, B01-B05, C01-C07, D01-D04, E01-E08, F01-F09, G01-G04, H01-H08, I01-I08, J01-J06, K01-K04, L01-L06, M01-M07, N01-N04, O01-O06, P01-P07, Q01-Q06, R01-R08, S01-S08, T01-T07, U01-U06, V01-V04); each has an id badge, an English title (a Chinese title beneath except on the single-acupoint cards T03, T07 ",
+    "fixed": [
+     "Group button reads 'Mark this group as done · 标记本组已完成' instead of 'chapter / 本章'.",
+     "Header: a long chapter name no longer breaks the Chinese title after one character or wraps the two eyebrow lines into each other."
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-23T07:51:08+00:00",
+   "evidence": {
+    "entries": 2,
+    "checkpoints": 206,
+    "page": "site/public/daily/checkpoints/thorax-abdomen/index.html"
+   }
   }
  },
  "history": [
@@ -170,6 +184,16 @@
    "at": "2026-12-23T07:48:32+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:51:08+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:51:08+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
  "fingerprint": "7d3080406bbf3cc7",

@@ -64,6 +64,118 @@
    "path": "daily/checkpoints/shoulder/index.html",
    "md": "daily/checkpoints/shoulder/checkpoint-shoulder-肩袖.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/reading.html"
+  },
+  {
+   "chapter": "thorax-abdomen",
+   "chapter_name": "胸壁、腹壁与盆底 Thorax, abdomen and pelvic floor",
+   "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
+   "title": {
+    "zh": "胸壁、腹壁与盆底：139 个 checkpoint",
+    "en": "Thorax, abdomen and pelvic floor: 139 checkpoints"
+   },
+   "groups": [
+    [
+     "Sternum and ribs",
+     "胸骨与肋骨"
+    ],
+    [
+     "Thoracic cage joints",
+     "胸廓的关节"
+    ],
+    [
+     "Intercostal spaces",
+     "肋间隙"
+    ],
+    [
+     "Diaphragm and openings",
+     "膈与裂孔"
+    ],
+    [
+     "Abdominal wall muscles",
+     "腹壁肌"
+    ],
+    [
+     "Rectus sheath and groin",
+     "腹直肌鞘与腹股沟"
+    ],
+    [
+     "Pelvic outlet",
+     "骨盆下口"
+    ],
+    [
+     "Pelvic floor muscles",
+     "盆底肌"
+    ],
+    [
+     "Intercostal nerves",
+     "肋间神经"
+    ],
+    [
+     "Abdominal wall nerves",
+     "腹壁神经与皮节"
+    ],
+    [
+     "Phrenic nerve",
+     "膈神经"
+    ],
+    [
+     "Pelvic floor nerves",
+     "盆底的神经"
+    ],
+    [
+     "Ribs and breathing",
+     "肋骨运动与呼吸"
+    ],
+    [
+     "Trunk movements",
+     "腹肌与躯干运动"
+    ],
+    [
+     "Core and pelvic floor",
+     "核心圆筒与盆底"
+    ],
+    [
+     "Trunk wall tests",
+     "躯干壁检查"
+    ],
+    [
+     "Rib fracture, diaphragm",
+     "肋骨骨折与膈"
+    ],
+    [
+     "Hernia, diastasis, ACNES",
+     "疝、分离与卡压"
+    ],
+    [
+     "Pelvic floor problems",
+     "盆底常见问题"
+    ],
+    [
+     "Chest wall acupoints",
+     "胸壁侧腹穴位"
+    ],
+    [
+     "Abdomen, perineum acupoints",
+     "腹壁会阴穴位"
+    ],
+    [
+     "Palpation sequence",
+     "触诊顺序"
+    ]
+   ],
+   "checkpoints": 139,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/thorax-abdomen/index.html",
+   "md": "daily/checkpoints/thorax-abdomen/checkpoint-thorax-abdomen-胸壁、腹壁与盆底.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/index.html"
   }
  ]
 }
