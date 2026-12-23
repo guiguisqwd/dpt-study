@@ -1,0 +1,177 @@
+{
+ "chapter": "thorax-abdomen",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-23T07:48:16+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/thorax-abdomen/checkpoints.json",
+    "fingerprint": "7d3080406bbf3cc7"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-23T07:48:16+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/thorax-abdomen/content.json",
+    "groups": 22,
+    "checkpoints": 139
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-23T07:48:16+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-23T07:48:16+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-23T07:48:16+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
+    "chapters": 22,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "latissimus-dorsi",
+     "pectoralis-major",
+     "serratus-anterior"
+    ],
+    "html_bytes": 473099,
+    "chapter": "thorax-abdomen"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-23T07:48:32+00:00",
+   "evidence": {
+    "say_buttons": 168,
+    "mobile_scroll_width": 390,
+    "views": 79
+   }
+  },
+  "visual_review": {
+   "status": "waiting",
+   "at": "2026-12-23T07:48:32+00:00",
+   "error": [
+    "no visual-review.json newer than qa.json"
+   ]
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-23T07:40:04+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:04+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:04+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:05+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:05+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:22+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:22+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:50+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:50+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  }
+ ],
+ "fingerprint": "7d3080406bbf3cc7",
+ "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底"
+}

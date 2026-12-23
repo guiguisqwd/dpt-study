@@ -3,15 +3,15 @@
  "steps": {
   "author": {
    "status": "done",
-   "at": "2026-12-23T02:22:30+00:00",
+   "at": "2026-12-23T07:50:14+00:00",
    "evidence": {
     "source": "daily/checkpoints/shoulder/checkpoints.json",
-    "fingerprint": "9dc3e9fdadbf07db"
+    "fingerprint": "63b26b9edd635f23"
    }
   },
   "compile": {
    "status": "done",
-   "at": "2026-12-23T02:22:30+00:00",
+   "at": "2026-12-23T07:50:14+00:00",
    "evidence": {
     "content": "daily/checkpoints/shoulder/content.json",
     "groups": 10,
@@ -20,19 +20,19 @@
   },
   "figures": {
    "status": "done",
-   "at": "2026-12-23T02:22:30+00:00",
+   "at": "2026-12-23T07:50:14+00:00",
    "evidence": {
     "svgs": []
    }
   },
   "validate": {
    "status": "done",
-   "at": "2026-12-23T02:22:30+00:00",
+   "at": "2026-12-23T07:50:14+00:00",
    "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
   },
   "build": {
    "status": "done",
-   "at": "2026-12-23T02:22:30+00:00",
+   "at": "2026-12-23T07:50:14+00:00",
    "evidence": {
     "date": null,
     "out": "checkpoint-shoulder-肩袖",
@@ -62,13 +62,13 @@
      "triceps-brachii",
      "upper-trapezius"
     ],
-    "html_bytes": 307745,
+    "html_bytes": 308208,
     "chapter": "shoulder"
    }
   },
   "qa": {
    "status": "done",
-   "at": "2026-12-23T02:22:37+00:00",
+   "at": "2026-12-23T07:50:22+00:00",
    "evidence": {
     "say_buttons": 98,
     "mobile_scroll_width": 390,
@@ -77,7 +77,7 @@
   },
   "visual_review": {
    "status": "done",
-   "at": "2026-12-23T02:23:18+00:00",
+   "at": "2026-12-23T07:51:01+00:00",
    "evidence": {
     "viewed": 38,
     "notes": "Second full pass after the rebuild: all 38 regenerated images (top.png, 36 desktop slices for groups A-J, mobile-top.png) were opened one by one. All 67 cards were seen in order with no gap or repeat (A01-A07, B01-B06, C01-C08, D01-D05, E01-E05, F01-F05, G01-G07, H01-H07, I01-I09, J01-J08); each has an id badge, an English title, 'You can:' then '要会：', an English question followed by the Chinese one, a collapsed 'Show answer · 展开答案' with no answer visible, and a 'Passed · 过关' button. Each of the",
@@ -86,13 +86,14 @@
      "Cards whose Chinese title equals the English title now show the title once (I03, I05, I06, I07, I09, J02, J03, J04).",
      "J01 retitled 'Cervical Jiaji (颈夹脊) at C5–C6' with the Chinese line '颈夹脊（C5–C6）'.",
      "Header lead, the three how-to tiles, the eyebrow line and the Sources note now show English first, then Chinese.",
-     "English header lead separates the ten group names with semicolons, because two names contain commas."
+     "English header lead separates the ten group names with semicolons, because two names contain commas.",
+     "Group button reads 'Mark this group as done · 标记本组已完成' instead of 'chapter / 本章'."
     ]
    }
   },
   "site": {
    "status": "done",
-   "at": "2026-12-23T02:23:18+00:00",
+   "at": "2026-12-23T07:51:01+00:00",
    "evidence": {
     "entries": 1,
     "checkpoints": 67,
@@ -100,7 +101,7 @@
    }
   },
   "publish": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-23T02:23:21+00:00",
    "evidence": {
     "commit": "a3168bfcd57d5ee1a3519bfd1347170533e82119",
@@ -229,9 +230,54 @@
    "at": "2026-12-23T02:23:21+00:00",
    "step": "publish",
    "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:50:14+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:50:14+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:50:14+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:50:14+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:50:14+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:50:22+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:50:22+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:51:01+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:51:01+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
- "fingerprint": "9dc3e9fdadbf07db",
+ "fingerprint": "63b26b9edd635f23",
  "out": "checkpoint-shoulder-肩袖",
  "finished": "2026-12-23T02:23:21+00:00"
 }

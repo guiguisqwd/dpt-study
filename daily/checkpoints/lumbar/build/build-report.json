@@ -1,0 +1,14 @@
+{
+  "date": null,
+  "out": "checkpoint-lumbar-背部与腰椎",
+  "chapters": 34,
+  "figure_occurrences": 0,
+  "figures": [],
+  "model_links": [
+    "deltoid",
+    "latissimus-dorsi",
+    "scapula"
+  ],
+  "html_bytes": 778641,
+  "chapter": "lumbar"
+}

@@ -1,0 +1,14 @@
+{
+  "date": null,
+  "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
+  "chapters": 22,
+  "figure_occurrences": 0,
+  "figures": [],
+  "model_links": [
+    "latissimus-dorsi",
+    "pectoralis-major",
+    "serratus-anterior"
+  ],
+  "html_bytes": 473099,
+  "chapter": "thorax-abdomen"
+}

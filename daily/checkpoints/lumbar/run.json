@@ -1,0 +1,157 @@
+{
+ "chapter": "lumbar",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-23T07:48:32+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/lumbar/checkpoints.json",
+    "fingerprint": "048c83fb2b68d47c"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-23T07:48:32+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/lumbar/content.json",
+    "groups": 34,
+    "checkpoints": 227
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-23T07:48:32+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-23T07:48:32+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-23T07:48:33+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-lumbar-背部与腰椎",
+    "chapters": 34,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "deltoid",
+     "latissimus-dorsi",
+     "scapula"
+    ],
+    "html_bytes": 778641,
+    "chapter": "lumbar"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-23T07:49:28+00:00",
+   "evidence": {
+    "say_buttons": 254,
+    "mobile_scroll_width": 390,
+    "views": 119
+   }
+  },
+  "visual_review": {
+   "status": "waiting",
+   "at": "2026-12-23T07:49:28+00:00",
+   "error": [
+    "no visual-review.json newer than qa.json"
+   ]
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-23T07:46:43+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:46:43+00:00",
+   "step": "compile",
+   "status": "failed"
+  },
+  {
+   "at": "2026-12-23T07:46:46+00:00",
+   "step": "compile",
+   "status": "failed"
+  },
+  {
+   "at": "2026-12-23T07:46:50+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:46:50+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:46:50+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:46:50+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:46:50+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:47:46+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:47:46+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:33+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:49:28+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:49:28+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  }
+ ],
+ "fingerprint": "048c83fb2b68d47c",
+ "out": "checkpoint-lumbar-背部与腰椎"
+}
