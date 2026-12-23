@@ -77,6 +77,15 @@
     "checkpoints": 206,
     "page": "site/public/daily/checkpoints/thorax-abdomen/index.html"
    }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-23T07:51:10+00:00",
+   "evidence": {
+    "commit": "7b758395d0b5f12ff1e4cf98b493d53f2b01ded3",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/thorax-abdomen/index.html"
+   }
   }
  },
  "history": [
@@ -194,8 +203,14 @@
    "at": "2026-12-23T07:51:08+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:51:10+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "7d3080406bbf3cc7",
- "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底"
+ "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
+ "finished": "2026-12-23T07:51:10+00:00"
 }
