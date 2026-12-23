@@ -68,8 +68,8 @@ def cp_header_html(c):
     sp = c.get("study_plan") or [[ch["toc"][1], ch["title"][1]] for ch in c["chapters"]]
     plan_html = "".join(f"<div><b>{b}</b><span>{s}</span></div>" for b, s in sp)
     lead_en = f"{g} big points · {n} small checkpoints" + (": " + "; ".join(ch["toc"][0] for ch in c["chapters"]) if g <= 12 else "; the list is in the table of contents")  # 12 = checkpoint_pack.LEAD_LIST_MAX
-    return (f'<header class="page-header"><div class="eyebrow"><span>DPT Foundations · Checkpoint pack · Checkpoint 包</span><span>{right}</span></div>'
-            f'<h1 lang="en">{c["title"]["en"]}<span lang="zh-Hans">{c["title"]["zh"]}</span></h1>'
+    return (f'<header class="page-header cp-header"><div class="eyebrow"><span>DPT Foundations · Checkpoint pack · Checkpoint 包</span><span>{right}</span></div>'
+            f'<h1 lang="en">{c["title"]["en"]} <span lang="zh-Hans">{c["title"]["zh"]}</span></h1>'
             f'<p><span lang="en">{html.escape(lead_en)}</span><br><span lang="zh-Hans">{c["today_line"]}</span></p>'
             f'<p class="cp-progress" data-total="{n}" aria-live="polite"><span lang="en">Passed</span> · <span lang="zh-Hans">已过关</span> <b class="cp-passed">0</b> / {n}</p>'
             f'<div class="study-plan">{plan_html}</div></header>')

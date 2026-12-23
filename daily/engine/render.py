@@ -222,7 +222,9 @@ class Renderer(WeeklyBlocks):
             te, tz = ch["take"]
             H.append(f'<div class="takeaway take-home"><b>Take-home · 本章要点</b><div><span lang="en">{te}</span><span class="translation" lang="zh-Hans">{tz}</span></div></div>')
             M.append(f"> **Take-home 本章要点：** {te}  \n> {tz}\n")
-        H.append(f'<div class="chapter-done"><button type="button" class="mark-done" data-chapter="{cid}"><span lang="en">Mark this chapter as done</span> · <span lang="zh-Hans">标记本章已完成</span></button></div>')
+        grp = self.c.get("kind") == "checkpoint"  # in a checkpoint pack the unit is a group of checkpoints, not a chapter
+        H.append(f'<div class="chapter-done"><button type="button" class="mark-done" data-chapter="{cid}"{' data-unit="group"' if grp else ''}><span lang="en">Mark this {'group' if grp else 'chapter'} as done</span> · '
+                 f'<span lang="zh-Hans">标记本{'组' if grp else '章'}已完成</span></button></div>')
         M.append("")
         if ch.get("bridge"):
             bid, btext, blabel = ch["bridge"]

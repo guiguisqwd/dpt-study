@@ -69,7 +69,7 @@ def content(src):
         ch = {"num": k + 1, "id": f"part-{letter.lower()}", "title": g["title"], "toc": g["toc"], "goals": [g["goal"]], "terms": [], "blocks": blocks}
         if k < len(groups) - 1:
             nxt = groups[k + 1]
-            ch["bridge"] = [f"part-{string.ascii_lowercase[k + 1]}", f"Next: {nxt['toc'][0]}. 下一组：{nxt['toc'][1]}。", f"{k + 2:02d} {nxt['toc'][0]}"]
+            ch["bridge"] = [f"part-{group_letter(k + 1).lower()}", f"Next: {nxt['toc'][0]}. 下一组：{nxt['toc'][1]}。", f"{k + 2:02d} {nxt['toc'][0]}"]
         chapters.append(ch)
     return {
         "schema": "dpt-checkpoint-pack/1", "kind": "checkpoint", "chapter": chapter, "chapter_name": f"{zh} {en}", "slug_zh": zh,

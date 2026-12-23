@@ -39,7 +39,7 @@ document.querySelectorAll('.chapter').forEach(function(ch){var w=0;ch.querySelec
  var a=document.querySelector('.toc a[href="#'+ch.id+'"] small');if(a&&!a.dataset.t){a.dataset.t=1;a.textContent+=' · '+min+' 分钟';}});
 /* chapter done */
 var done=get('done',{});
-function paintDone(){var n=0;document.querySelectorAll('.mark-done').forEach(function(b){var d=!!done[b.dataset.chapter];b.classList.toggle('is-done',d);b.innerHTML=d?'<span lang="en">Done</span> · <span lang="zh-Hans">已完成 ✓（再点一次取消）</span>':'<span lang="en">Mark this chapter as done</span> · <span lang="zh-Hans">标记本章已完成</span>';});
+function paintDone(){var n=0;document.querySelectorAll('.mark-done').forEach(function(b){var d=!!done[b.dataset.chapter];b.classList.toggle('is-done',d);b.innerHTML=d?'<span lang="en">Done</span> · <span lang="zh-Hans">已完成 ✓（再点一次取消）</span>':(b.dataset.unit==='group'?'<span lang="en">Mark this group as done</span> · <span lang="zh-Hans">标记本组已完成</span>':'<span lang="en">Mark this chapter as done</span> · <span lang="zh-Hans">标记本章已完成</span>');});
  document.querySelectorAll('.toc a').forEach(function(a){var id=a.hash.slice(1);a.classList.toggle('is-done',!!done[id]);if(done[id])n++;});
  var c=document.getElementById('done-count');if(c)c.textContent=n;}
 document.querySelectorAll('.mark-done').forEach(function(b){b.addEventListener('click',function(){done[b.dataset.chapter]=!done[b.dataset.chapter];set('done',done);paintDone();});});
