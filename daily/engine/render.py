@@ -143,7 +143,8 @@ class WeeklyBlocks:
             url = chapter_url(self.c["chapter"]) + "#" + b["ref"]["anchor"]
             ref_h = f'<p class="cp-ref">{link(url, "Reread · 回到章节：" + E(re_) + " · " + E(rz))}</p>'
             ref_m = f"[Reread · 回到章节：{re_} · {rz}]({url})\n\n"
-        same = tz.strip() == te.strip()  # e.g. an acupoint name that already carries its Chinese: one line, not two
+        flat = lambda s: re.sub(r"\s+", "", s.replace("（", "(").replace("）", ")"))
+        same = flat(tz) == flat(te)  # e.g. an acupoint name that already carries its Chinese: one line, not two
         tz_h = "" if same else f'<span class="translation" lang="zh-Hans">{E(tz)}</span>'
         h = (f'<article class="cp-card" id="cp-{EA(cid)}" data-cp="{EA(cid)}"><header class="cp-head"><span class="cp-id">{E(cid)}</span>'
              f'<h4><span lang="en">{E(te)}</span>{tz_h}</h4></header>'
@@ -360,8 +361,10 @@ class Renderer(WeeklyBlocks):
     def b_pron_table(self, b):
         rows = b["terms"]
         zh = b["zh_map"]
+        keep = self.c.get("kind") == "checkpoint"  # there a respelled word is never split at one of its hyphens
+        words = lambda s: " ".join(f'<span class="nb">{w}</span>' for w in s.split(" ")) if keep else s
         h = ('<div class="table-scroll"><table class="pron-table"><thead><tr><th>Term<span class="translation" lang="zh-Hans">术语</span></th><th>Stress<span class="translation" lang="zh-Hans">重音拼读</span></th><th>IPA<span class="translation" lang="zh-Hans">音标</span></th><th>Dictionary<span class="translation" lang="zh-Hans">词典</span></th></tr></thead><tbody>'
-             + "".join(f'<tr><th><span class="pron-term">{say_btn(t)}<span><span lang="en">{t}</span><span class="translation" lang="zh-Hans">{zh[t]}</span></span></span></th><td class="stress" lang="en">{self.stress_html(self.pron[t][1])}</td><td class="ipa">{self.pron[t][0]}</td><td>{link(self.pron[t][2], "Open · 打开")}</td></tr>' for t in rows)
+             + "".join(f'<tr><th><span class="pron-term">{say_btn(t)}<span><span lang="en">{t}</span><span class="translation" lang="zh-Hans">{zh[t]}</span></span></span></th><td class="stress" lang="en">{words(self.stress_html(self.pron[t][1]))}</td><td class="ipa">{self.pron[t][0]}</td><td>{link(self.pron[t][2], "Open · 打开")}</td></tr>' for t in rows)
              + '</tbody></table></div>')
         m = "| Term 术语 | Stress 重音 | IPA | Dictionary |\n|---|---|---|---|\n" + "".join(f"| {t} {zh[t]} | {self.pron[t][1]} | {self.pron[t][0]} | [link]({self.pron[t][2].replace(' ', '%20')}) |\n" for t in rows)
         return h, m

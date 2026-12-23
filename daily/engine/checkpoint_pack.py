@@ -72,7 +72,7 @@ def content(src):
             ch["bridge"] = [f"part-{group_letter(k + 1).lower()}", f"Next: {nxt['toc'][0]}. 下一组：{nxt['toc'][1]}。", f"{k + 2:02d} {nxt['toc'][0]}"]
         chapters.append(ch)
     return {
-        "schema": "dpt-checkpoint-pack/1", "kind": "checkpoint", "chapter": chapter, "chapter_name": f"{zh} {en}", "slug_zh": zh,
+        "schema": "dpt-checkpoint-pack/1", "kind": "checkpoint", "chapter": chapter, "chapter_name": f"{en} {zh}", "slug_zh": zh,
         "title": {"zh": f"{zh}：{n} 个 checkpoint", "en": f"{en}: {n} checkpoints"},
         "description": f"DPT 基础 · Checkpoint 包：把知识库章节「{zh}」拆成 {len(groups)} 个大知识点、{n} 个小 checkpoint，每个写明要会什么并配一道自测题；事实只取自这一章。",
         "brand_sub": f"{zh} · {n} 个 checkpoint",

@@ -180,6 +180,7 @@ body.mode-recall .term.reveal .pron,body.mode-recall .term .pron{filter:none}
 .cp-card{margin:18px 0;padding:14px 18px 14px;border:1px solid var(--rule,#dad7cc);border-left:4px solid #b9c6b4;border-radius:9px;background:#fffdf7}
 .cp-card.is-passed{border-left-color:var(--accent);background:#f6f8f2}
 .cp-head{display:flex;align-items:baseline;gap:12px}
+td.stress .nb{white-space:nowrap}
 .cp-id{flex:none;font:600 12px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);border:1px solid #b9c6b4;border-radius:6px;padding:1px 7px;background:#fff}
 .cp-head h4{margin:0;font-size:16.5px;line-height:1.5}
 .cp-head h4 .translation{display:block;font-size:14px;font-weight:500;color:#637168}
