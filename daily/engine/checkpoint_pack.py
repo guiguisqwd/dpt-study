@@ -57,7 +57,7 @@ def content(src):
             blocks += [{"t": "h3", "en": "Say these terms aloud", "zh": "这组术语的读音"},
                        {"t": "pron_table", "terms": [a for a, _ in terms], "zh_map": {a: b for a, b in terms}}]
         if k == len(groups) - 1:
-            blocks.append({"t": "sources", "end": True, "note": "每个 checkpoint 的事实都取自这一章，原始来源见章节页末的来源列表。"})
+            blocks.append({"t": "sources", "end": True, "note": "Every checkpoint takes its facts from this chapter; the original sources are listed at the end of the chapter page. 每个 checkpoint 的事实都取自这一章，原始来源见章节页末的来源列表。"})
         ch = {"num": k + 1, "id": f"part-{letter.lower()}", "title": g["title"], "toc": g["toc"], "goals": [g["goal"]], "terms": [], "blocks": blocks}
         if k < len(groups) - 1:
             nxt = groups[k + 1]
@@ -69,8 +69,9 @@ def content(src):
         "description": f"DPT 基础 · Checkpoint 包：把知识库章节「{zh}」拆成 {len(groups)} 个大知识点、{n} 个小 checkpoint，每个写明要会什么并配一道自测题；事实只取自这一章。",
         "brand_sub": f"{zh} · {n} 个 checkpoint",
         "today_line": f"{len(groups)} 个大知识点 · {n} 个小 checkpoint：" + "、".join(g["toc"][1] for g in groups),
-        "study_plan": [["先答", "每个 checkpoint 先自己说出或写下答案"], ["再对", "展开答案对照；答不出就点“回到章节”重读那一节"],
-                       ["过关", "不看也答对了才点“过关”；没过的下次再来"]],
+        "study_plan": [["Answer first · 先答", "Say or write your answer before you open it.<br>每个 checkpoint 先自己说出或写下答案"],
+                       ["Then compare · 再对", "Open the answer and compare; if you could not answer, follow “Reread” to that part of the chapter.<br>展开答案对照；答不出就点“回到章节”重读那一节"],
+                       ["Passed · 过关", "Press Passed only when you got it without looking; the rest wait for next time.<br>不看也答对了才点“过关”；没过的下次再来"]],
         "tags": src.get("tags") or {"vertical": ["解剖学"], "horizontal": ["checkpoint", "自测"]},
         "render": ["figure-numbers", "bilingual-cards"],
         "figures": {}, "sources": [[url, f"Library chapter: {en} · 知识库章节：{zh}"]],

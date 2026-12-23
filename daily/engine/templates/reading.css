@@ -158,6 +158,7 @@ body.mode-recall .acu-card dd:not(.reveal){filter:blur(6px);cursor:pointer;user-
 .acu-term .pinyin{font-size:14px}
 .muscle-title .pron{font-size:13px}
 .pron-table{min-width:720px}
+.pron-table td:last-child{white-space:nowrap}
 .pron-term{display:flex;gap:10px;align-items:flex-start}
 .pron-term .say{margin:3px 0 0}
 body.mode-recall .term.reveal .pron,body.mode-recall .term .pron{filter:none}

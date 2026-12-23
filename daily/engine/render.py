@@ -143,13 +143,15 @@ class WeeklyBlocks:
             url = chapter_url(self.c["chapter"]) + "#" + b["ref"]["anchor"]
             ref_h = f'<p class="cp-ref">{link(url, "Reread · 回到章节：" + E(re_) + " · " + E(rz))}</p>'
             ref_m = f"[Reread · 回到章节：{re_} · {rz}]({url})\n\n"
+        same = tz.strip() == te.strip()  # e.g. an acupoint name that already carries its Chinese: one line, not two
+        tz_h = "" if same else f'<span class="translation" lang="zh-Hans">{E(tz)}</span>'
         h = (f'<article class="cp-card" id="cp-{EA(cid)}" data-cp="{EA(cid)}"><header class="cp-head"><span class="cp-id">{E(cid)}</span>'
-             f'<h4><span lang="en">{E(te)}</span><span class="translation" lang="zh-Hans">{E(tz)}</span></h4></header>'
+             f'<h4><span lang="en">{E(te)}</span>{tz_h}</h4></header>'
              f'<div class="bilingual-pair cp-can"><p lang="en"><b>You can:</b> {ce}</p><p class="translation" lang="zh-Hans"><b>要会：</b>{cz}</p></div>'
              f'<details class="quiz checkpoint-q"><summary><span class="question-pair"><span lang="en">{qe}</span><span lang="zh-Hans">{qz}</span></span>'
              f'<span class="quiz-toggle">Show answer · 展开答案</span></summary><div class="bilingual-pair"><p lang="en">{ae}</p><p class="translation" lang="zh-Hans">{az}</p></div>{ref_h}</details>'
              f'<button type="button" class="cp-pass" data-cp="{EA(cid)}"><span lang="en">Passed</span> · <span lang="zh-Hans">过关</span></button></article>')
-        m = (f"#### {cid} {te}｜{tz}\n\n**You can:** {strip(ce)}<br>**要会：** {strip(cz)}\n\n**Q.** {strip(qe)}<br>{strip(qz)}\n\n"
+        m = (f"#### {cid} {te}{'' if same else '｜' + tz}\n\n**You can:** {strip(ce)}<br>**要会：** {strip(cz)}\n\n**Q.** {strip(qe)}<br>{strip(qz)}\n\n"
              f"<details><summary>Answer 答案</summary>\n\n{strip(ae)}<br>{strip(az)}\n\n{ref_m}</details>\n")
         return h, m
 

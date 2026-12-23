@@ -62,12 +62,15 @@ def cp_count(c):
 def cp_header_html(c):
     """Checkpoint pack (DL-16): no date and no week; the header names the chapter and counts the checkpoints."""
     n = cp_count(c)
-    right = (f'本章 <a href="{chapter_url(c["chapter"])}" target="_blank" rel="noreferrer">{html.escape(c.get("chapter_name", c["chapter"]))}</a>'
-             f' · {len(c["chapters"])} 个大知识点 · {n} 个 checkpoint')
+    g = len(c["chapters"])
+    right = (f'Chapter · 本章 <a href="{chapter_url(c["chapter"])}" target="_blank" rel="noreferrer">{html.escape(c.get("chapter_name", c["chapter"]))}</a>'
+             f' · {g} big points · {n} checkpoints')
     sp = c.get("study_plan") or [[ch["toc"][1], ch["title"][1]] for ch in c["chapters"]]
     plan_html = "".join(f"<div><b>{b}</b><span>{s}</span></div>" for b, s in sp)
-    return (f'<header class="page-header"><div class="eyebrow"><span>DPT 基础 · Checkpoint 包</span><span>{right}</span></div>'
-            f'<h1 lang="en">{c["title"]["en"]}<span lang="zh-Hans">{c["title"]["zh"]}</span></h1><p>{c["today_line"]}</p>'
+    lead_en = f"{g} big points · {n} small checkpoints: " + "; ".join(ch["toc"][0] for ch in c["chapters"])
+    return (f'<header class="page-header"><div class="eyebrow"><span>DPT Foundations · Checkpoint pack · Checkpoint 包</span><span>{right}</span></div>'
+            f'<h1 lang="en">{c["title"]["en"]}<span lang="zh-Hans">{c["title"]["zh"]}</span></h1>'
+            f'<p><span lang="en">{html.escape(lead_en)}</span><br><span lang="zh-Hans">{c["today_line"]}</span></p>'
             f'<p class="cp-progress" data-total="{n}" aria-live="polite"><span lang="en">Passed</span> · <span lang="zh-Hans">已过关</span> <b class="cp-passed">0</b> / {n}</p>'
             f'<div class="study-plan">{plan_html}</div></header>')
 
