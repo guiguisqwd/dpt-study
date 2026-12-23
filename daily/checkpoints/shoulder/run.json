@@ -103,10 +103,10 @@
    }
   },
   "publish": {
-   "status": "stale",
-   "at": "2026-12-23T07:51:05+00:00",
+   "status": "done",
+   "at": "2026-12-23T12:16:05+00:00",
    "evidence": {
-    "commit": "51442a71c2677acfb3d657d8624745174f99091c",
+    "commit": "133aae65dc6d579c7a0601e0b9aa2ccf378dfce8",
     "pushed_to": "origin/main",
     "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/shoulder/index.html"
    }
@@ -362,9 +362,14 @@
    "at": "2026-12-23T12:16:02+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:16:05+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "e40941efa539bbc6",
  "out": "checkpoint-shoulder-肩袖",
- "finished": "2026-12-23T07:51:05+00:00"
+ "finished": "2026-12-23T12:16:05+00:00"
 }
