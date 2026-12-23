@@ -1,0 +1,69 @@
+{
+ "schema": "dpt-checkpoint-catalog/1",
+ "entries": [
+  {
+   "chapter": "shoulder",
+   "chapter_name": "肩袖 Rotator cuff",
+   "out": "checkpoint-shoulder-肩袖",
+   "title": {
+    "zh": "肩袖：67 个 checkpoint",
+    "en": "Rotator cuff: 67 checkpoints"
+   },
+   "groups": [
+    [
+     "Four cuff muscles",
+     "肩袖四肌"
+    ],
+    [
+     "Teres major, trapezius",
+     "大圆肌与斜方肌"
+    ],
+    [
+     "Bony landmarks",
+     "骨性标志"
+    ],
+    [
+     "Levels and nerves",
+     "节段与三组神经"
+    ],
+    [
+     "Courses and plexus",
+     "神经走行与臂丛"
+    ],
+    [
+     "Pull and force couples",
+     "拉力线与力偶"
+    ],
+    [
+     "Movers and rhythm",
+     "动作肌与肩肱节律"
+    ],
+    [
+     "Tests and injuries",
+     "特殊检查与损伤"
+    ],
+    [
+     "Shoulder acupoints",
+     "肩部穴位"
+    ],
+    [
+     "More points, palpation",
+     "颈部穴位与触诊"
+    ]
+   ],
+   "checkpoints": 67,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/shoulder/index.html",
+   "md": "daily/checkpoints/shoulder/checkpoint-shoulder-肩袖.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/reading.html"
+  }
+ ]
+}

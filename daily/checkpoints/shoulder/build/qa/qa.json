@@ -1,0 +1,38 @@
+{
+  "file": "/home/claude/dpt-study/daily/checkpoints/shoulder/build/checkpoint-shoulder-肩袖.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "part-a",
+    "part-b",
+    "part-c",
+    "part-d",
+    "part-e",
+    "part-f",
+    "part-g",
+    "part-h",
+    "part-i",
+    "part-j"
+  ],
+  "figures": 0,
+  "say_buttons": 98,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/top.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-a.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-b.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-c.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-d.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-e.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-f.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-g.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-h.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-i.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/chapter-part-j.png",
+    "/home/claude/dpt-study/daily/checkpoints/shoulder/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [],
+  "flashcards": 0
+}

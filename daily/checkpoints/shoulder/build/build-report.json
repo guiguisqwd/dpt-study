@@ -1,0 +1,32 @@
+{
+  "date": null,
+  "out": "checkpoint-shoulder-肩袖",
+  "chapters": 10,
+  "figure_occurrences": 0,
+  "figures": [],
+  "model_links": [
+    "acromion",
+    "clavicle",
+    "deltoid",
+    "greater-tubercle",
+    "humeral-head",
+    "humerus",
+    "infraspinatus",
+    "intertubercular-groove",
+    "lesser-tubercle",
+    "lower-trapezius",
+    "middle-trapezius",
+    "posterior-deltoid",
+    "scapula",
+    "serratus-anterior",
+    "subscapularis",
+    "supraspinatus",
+    "teres-major",
+    "teres-minor",
+    "trapezius",
+    "triceps-brachii",
+    "upper-trapezius"
+  ],
+  "html_bytes": 307745,
+  "chapter": "shoulder"
+}
