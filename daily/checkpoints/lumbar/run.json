@@ -79,6 +79,15 @@
     "checkpoints": 433,
     "page": "site/public/daily/checkpoints/lumbar/index.html"
    }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-23T12:16:14+00:00",
+   "evidence": {
+    "commit": "8b455b36aff1947170e84e72b240bdb624847a52",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/lumbar/index.html"
+   }
   }
  },
  "history": [
@@ -246,8 +255,14 @@
    "at": "2026-12-23T12:16:12+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:16:14+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "46413a695f36d549",
- "out": "checkpoint-lumbar-背部与腰椎"
+ "out": "checkpoint-lumbar-背部与腰椎",
+ "finished": "2026-12-23T12:16:14+00:00"
 }
