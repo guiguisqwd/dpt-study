@@ -336,6 +336,126 @@
    "path": "daily/checkpoints/thorax-abdomen/index.html",
    "md": "daily/checkpoints/thorax-abdomen/checkpoint-thorax-abdomen-胸壁、腹壁与盆底.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/index.html"
+  },
+  {
+   "chapter": "tmj",
+   "chapter_name": "Head, face and TMJ 头面部与颞下颌关节",
+   "out": "checkpoint-tmj-头面部与颞下颌关节",
+   "title": {
+    "zh": "头面部与颞下颌关节：150 个 checkpoint",
+    "en": "Head, face and TMJ: 150 checkpoints"
+   },
+   "groups": [
+    [
+     "The mandible",
+     "下颌骨"
+    ],
+    [
+     "Skull bones, hyoid",
+     "颞骨蝶骨与舌骨"
+    ],
+    [
+     "Joint and disc",
+     "关节与关节盘"
+    ],
+    [
+     "Capsule and ligaments",
+     "关节囊与韧带"
+    ],
+    [
+     "Masseter and temporalis",
+     "咬肌与颞肌"
+    ],
+    [
+     "Pterygoid muscles",
+     "翼内肌与翼外肌"
+    ],
+    [
+     "Suprahyoid muscles",
+     "舌骨上肌"
+    ],
+    [
+     "Facial expression muscles",
+     "表情肌"
+    ],
+    [
+     "Trigeminal nerve",
+     "三叉神经"
+    ],
+    [
+     "V3 trunk, anterior division",
+     "V3 主干与前干"
+    ],
+    [
+     "V3 posterior division",
+     "V3 后干"
+    ],
+    [
+     "Facial nerve",
+     "面神经"
+    ],
+    [
+     "Jaw movements",
+     "下颌骨的运动"
+    ],
+    [
+     "Opening in two stages",
+     "张口两个阶段"
+    ],
+    [
+     "Lines of pull",
+     "拉力方向"
+    ],
+    [
+     "Range and measurement",
+     "范围与测量"
+    ],
+    [
+     "TMD overview",
+     "颞下颌关节紊乱"
+    ],
+    [
+     "Disc and dislocation",
+     "盘移位与脱位"
+    ],
+    [
+     "Jaw examination",
+     "下颌检查"
+    ],
+    [
+     "Facial palsy types",
+     "面瘫的两型"
+    ],
+    [
+     "Bell palsy",
+     "贝尔麻痹"
+    ],
+    [
+     "Cranial nerve screen",
+     "脑神经筛查"
+    ],
+    [
+     "Cheek acupoints",
+     "面颊穴位"
+    ],
+    [
+     "Ear acupoints",
+     "耳周穴位"
+    ]
+   ],
+   "checkpoints": 150,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/tmj/index.html",
+   "md": "daily/checkpoints/tmj/checkpoint-tmj-头面部与颞下颌关节.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/tmj/index.html"
   }
  ]
 }

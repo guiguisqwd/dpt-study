@@ -1,0 +1,128 @@
+{
+ "chapter": "tmj",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-23T12:36:50+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/tmj/checkpoints.json",
+    "fingerprint": "c0a4b89c5a4c13ad"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-23T12:36:51+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/tmj/content.json",
+    "groups": 24,
+    "checkpoints": 150
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-23T12:36:51+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-23T12:36:51+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-23T12:36:51+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-tmj-头面部与颞下颌关节",
+    "chapters": 24,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "clavicle",
+     "deltoid",
+     "pectoralis-major"
+    ],
+    "html_bytes": 518626,
+    "chapter": "tmj"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-23T12:37:09+00:00",
+   "evidence": {
+    "say_buttons": 185,
+    "mobile_scroll_width": 390,
+    "views": 84
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-23T12:40:50+00:00",
+   "evidence": {
+    "viewed": 84,
+    "notes": "Opened all 84 images in view-list order (top.png, the 82 slices of groups A to X, mobile-top.png). top.png shows the English-then-Chinese header, the pack title, the pill 'Passed · 已过关 0 / 150', the three how-to tiles and the start of group 01; only the first 10 sidebar entries fit in that 950 px view, so the count of 24 was confirmed from the page markup, not from the image. All 24 groups have a numbered heading 01 to 24 (English, Chinese beneath), a green goal box, their cards and a 'Say these",
+    "fixed": []
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-23T12:40:50+00:00",
+   "evidence": {
+    "entries": 4,
+    "checkpoints": 583,
+    "page": "site/public/daily/checkpoints/tmj/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-23T12:36:50+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:37:09+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:37:09+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T12:40:50+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:40:50+00:00",
+   "step": "site",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "c0a4b89c5a4c13ad",
+ "out": "checkpoint-tmj-头面部与颞下颌关节"
+}
