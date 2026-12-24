@@ -1,0 +1,5424 @@
+{
+ "schemaVersion": 1,
+ "page": {
+  "eyebrow": {
+   "en": "DPT study library · Lower limb nerves and vessels",
+   "zh": "DPT 学习知识库 · 下肢神经血管章节"
+  },
+  "subtitle": {
+   "en": "The route of the arteries, veins and nerves from the groin to the sole: five passages, what runs through each, and how to check them at the bedside",
+   "zh": "动脉、静脉和神经从腹股沟到足底的路线：五处通道、每处通过什么，以及在床旁怎样检查"
+  },
+  "lead": {
+   "en": "Passages → courses → movement → clinic → review",
+   "zh": "通道 → 走行 → 动作 → 临床 → 复习"
+  },
+  "sidebarNote": {
+   "en": "Five passages, seven arteries, five veins, thirteen nerves, thirteen landmarks, four wall muscles, four pulses, the calf muscle pump, two collateral loops, six tight places and eight acupoints. The muscles and joints of each region are in the hip, knee and ankle chapters.",
+   "zh": "五处通道、7 条动脉、5 条静脉、13 条神经、13 个标志、4 块“墙”肌、四处脉搏、小腿肌泵、两处侧支环路、六处容易受压的位置和 8 个穴位。各部位的肌肉和关节见髋、膝、踝各章。"
+  },
+  "footer": {
+   "en": "Figures are drawn on bones, muscles and vessel and nerve centre lines projected from the Z-Anatomy model (CC BY-SA 4.0); figure 12 is a diagram, and the skin territories in figure 11 are drawn by hand. All figures are learning aids without clinical calibration.",
+   "zh": "配图画在由 Z-Anatomy 模型（CC BY-SA 4.0）投影出的骨、肌肉以及血管、神经中心线上；图 12 是示意图，图 11 的皮肤分区为手绘。所有配图都是学习辅助，未经临床校准。"
+  }
+ },
+ "sections": [
+  {
+   "id": "anatomy",
+   "title": {
+    "en": "Anatomy",
+    "zh": "解剖结构"
+   },
+   "overview": {
+    "en": "Five passages carry the main vessels and nerves from the groin to the sole: the femoral triangle, the adductor canal, the popliteal fossa, the compartments of the leg and the tarsal tunnel. This part gives the walls and the contents of each one.",
+    "zh": "从腹股沟到足底，主要的血管和神经依次经过五处通道：股三角、收肌管、腘窝、小腿骨筋膜鞘和踝管。这一部分讲每一处的“墙”和里面的内容。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03",
+    "fig-04",
+    "fig-05",
+    "fig-06",
+    "fig-07"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "One route, five passages",
+      "zh": "一条路线，五处通道"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The main artery of the lower limb changes its name four times but follows one route. It enters the thigh at the front, moves to the back at the knee, and reaches the sole behind the medial malleolus. The vein runs beside it all the way. Each passage on this route has firm walls, so each is a place where a pulse can be felt, a nerve can be blocked, or a vessel or nerve can be squeezed.",
+      "zh": "下肢的主干动脉改了四次名字，走的却是同一条路线：从前面进入大腿，在膝部转到后面，经内踝后方到达足底。静脉全程伴行。这条路线上的每一处通道都有坚实的壁，所以每一处都是能摸到脉搏、能做神经阻滞、也容易压到血管或神经的地方。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "This chapter follows the vessels and nerves only. The muscles and joints of each region are in the [hip](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html), [knee](https://guiguisqwd.github.io/dpt-study/topics/knee/reading.html) and [leg, ankle and foot](https://guiguisqwd.github.io/dpt-study/topics/ankle-foot/reading.html) chapters, and the lumbar and sacral plexuses that give rise to these nerves are in the plexus chapter.",
+      "zh": "本章只沿着血管和神经讲。各部位的肌肉和关节见[髋部](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)、[膝部](https://guiguisqwd.github.io/dpt-study/topics/knee/reading.html)和[小腿、踝与足](https://guiguisqwd.github.io/dpt-study/topics/ankle-foot/reading.html)章节；发出这些神经的腰丛和骶丛见神经丛章节。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-01"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Passage",
+       "zh": "通道"
+      },
+      {
+       "en": "Where",
+       "zh": "位置"
+      },
+      {
+       "en": "Main contents",
+       "zh": "主要内容"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Femoral triangle",
+        "zh": "股三角"
+       },
+       {
+        "en": "Front of the upper thigh, below the inguinal ligament",
+        "zh": "大腿上部前面，腹股沟韧带下方"
+       },
+       {
+        "en": "Femoral nerve, femoral artery, femoral vein, femoral canal with lymph nodes",
+        "zh": "股神经、股动脉、股静脉、含淋巴结的股管"
+       }
+      ],
+      [
+       {
+        "en": "Adductor canal",
+        "zh": "收肌管"
+       },
+       {
+        "en": "Middle third of the medial thigh, under sartorius",
+        "zh": "大腿内侧中 1/3，缝匠肌深面"
+       },
+       {
+        "en": "Femoral artery, femoral vein, saphenous nerve, nerve to vastus medialis",
+        "zh": "股动脉、股静脉、隐神经、股内侧肌支"
+       }
+      ],
+      [
+       {
+        "en": "Popliteal fossa",
+        "zh": "腘窝"
+       },
+       {
+        "en": "Back of the knee",
+        "zh": "膝后方"
+       },
+       {
+        "en": "Tibial nerve, common fibular nerve, popliteal vein, popliteal artery",
+        "zh": "胫神经、腓总神经、腘静脉、腘动脉"
+       }
+      ],
+      [
+       {
+        "en": "Compartments of the leg",
+        "zh": "小腿骨筋膜鞘"
+       },
+       {
+        "en": "Between the knee and the ankle",
+        "zh": "膝与踝之间"
+       },
+       {
+        "en": "One nerve for each compartment; the anterior tibial, posterior tibial and fibular arteries",
+        "zh": "每个鞘一条神经；胫前动脉、胫后动脉和腓动脉"
+       }
+      ],
+      [
+       {
+        "en": "Tarsal tunnel",
+        "zh": "踝管"
+       },
+       {
+        "en": "Behind the medial malleolus",
+        "zh": "内踝后方"
+       },
+       {
+        "en": "Posterior tibial artery and veins, tibial nerve, three flexor tendons",
+        "zh": "胫后动脉和静脉、胫神经、三条屈肌腱"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "ft-tma",
+      "ac-tma",
+      "pf-tma",
+      "tt-tma",
+      "art-tma"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Bony landmarks",
+      "zh": "骨性标志"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The passages are found on the body from a few bony points. The Hip bone gives the anterior superior iliac spine and the pubic tubercle for the groin. The Femur gives the adductor tubercle above the knee. The Patella marks the front of the knee. The Tibia and the Fibula give the two malleoli and the fibular head and neck, and the Talus and the Calcaneus form the floor of the tarsal tunnel.",
+      "zh": "在体表找这些通道，靠的是几个骨性标志。Hip bone（髋骨）上有髂前上棘和耻骨结节，用来定腹股沟；Femur（股骨）在膝上方有收肌结节；Patella（髌骨）标出膝前面；Tibia（胫骨）和 Fibula（腓骨）提供内外踝、腓骨头和腓骨颈；Talus（距骨）和 Calcaneus（跟骨）构成踝管的底。"
+     }
+    },
+    {
+     "type": "landmarks",
+     "ids": [
+      "anterior-superior-iliac-spine",
+      "pubic-tubercle",
+      "pubic-symphysis",
+      "inguinal-ligament",
+      "mid-inguinal-point",
+      "adductor-tubercle",
+      "popliteal-surface-of-the-femur",
+      "head-of-the-fibula",
+      "neck-of-the-fibula",
+      "soleal-line",
+      "medial-malleolus",
+      "lateral-malleolus",
+      "sustentaculum-tali"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Femoral triangle",
+      "zh": "股三角"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The femoral triangle is the hollow below the groin where the femoral artery and nerve lie just under the skin and fascia. Its base is the inguinal ligament. Its lateral border is the medial border of sartorius and its medial border is the medial border of adductor longus. The apex points down, where sartorius crosses adductor longus.",
+      "zh": "股三角是腹股沟下方的凹陷，股动脉和股神经在这里只隔着皮肤和筋膜。它的底边是腹股沟韧带，外侧界是缝匠肌的内侧缘，内侧界是长收肌的内侧缘。尖朝下，位于缝匠肌跨过长收肌的地方。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The floor is a gutter of muscle: iliopsoas laterally, pectineus in the middle and adductor longus medially. The roof is the fascia lata, with a gap, the saphenous opening, through which the great saphenous vein dives to join the femoral vein.",
+      "zh": "底是一道肌肉形成的沟：外侧是髂腰肌，中间是耻骨肌，内侧是长收肌。顶是阔筋膜，上面有一个缺口，叫隐静脉裂孔，大隐静脉由此钻入深部注入股静脉。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-02"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "From lateral to medial the contents are the femoral nerve, the femoral artery, the femoral vein and the femoral canal. The artery lies at the mid-inguinal point, so the nerve is a finger breadth lateral to the pulse and the vein a finger breadth medial to it.",
+      "zh": "内容从外到内依次是股神经、股动脉、股静脉和股管。股动脉位于腹股沟中点，所以股神经在搏动点外侧一横指，股静脉在搏动点内侧一横指。"
+     }
+    },
+    {
+     "type": "heading",
+     "level": 4,
+     "text": {
+      "en": "Femoral sheath and femoral canal",
+      "zh": "股鞘与股管"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The femoral sheath is a funnel of fascia that wraps the artery, the vein and the canal, but not the nerve. It lets the vessels slide under the inguinal ligament when the hip moves. The femoral nerve lies outside the sheath on iliopsoas.",
+      "zh": "股鞘是一个漏斗形的筋膜套，包住股动脉、股静脉和股管，但不包股神经。髋关节活动时，它让血管能在腹股沟韧带下方滑动。股神经在鞘外，贴在髂腰肌表面。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The femoral canal is the medial, almost empty part of the sheath, about 1.3 cm long. It holds fat and a deep inguinal lymph node, and it gives the femoral vein room to swell when venous return rises. Its upper opening, the femoral ring, is bounded by the inguinal ligament in front, the pectineal ligament behind, the lacunar ligament medially and the femoral vein laterally. Three of these four edges are rigid.",
+      "zh": "股管是股鞘内侧几乎空着的一格，长约 1.3 cm。里面是脂肪和一个腹股沟深淋巴结；静脉回流增多时，它给股静脉留出扩张的余地。它的上口叫股环：前面是腹股沟韧带，后面是耻骨梳韧带，内侧是腔隙韧带，外侧是股静脉。四条边里有三条是硬的。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "ft-tma",
+      "fc-tma",
+      "ft-kh",
+      "fa-kh"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 4,
+     "text": {
+      "en": "The four muscles that wall the thigh passages",
+      "zh": "围成大腿通道的四块肌"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four muscles of the hip chapter are met again here as walls. Their full records are in the [hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html); the cards below keep only what is needed to place the vessels.",
+      "zh": "髋部章节里的四块肌在这里作为“墙”再出现一次。完整条目见[髋部章节](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)；下面的卡片只保留给血管定位所需要的内容。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-03"
+    },
+    {
+     "type": "muscles",
+     "layout": "compact",
+     "ids": [
+      "sartorius",
+      "pectineus",
+      "adductor-longus",
+      "adductor-magnus"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Adductor canal",
+      "zh": "收肌管"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The adductor canal is a muscular tunnel about 15 cm long in the middle third of the thigh. It starts at the apex of the femoral triangle and ends at the adductor hiatus. It carries the femoral vessels from the front of the thigh to the back of the knee.",
+      "zh": "收肌管是大腿中 1/3 的一条肌性隧道，长约 15 cm。它从股三角的尖开始，到收肌腱裂孔结束，把股血管从大腿前面带到膝后方。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "It has three walls. Sartorius and a sheet of fascia beneath it form the roof on the anteromedial side. Vastus medialis is the lateral wall. Adductor longus above and adductor magnus below form the posterior wall.",
+      "zh": "它有三面壁。缝匠肌和它深面的一层筋膜构成前内侧的顶；股内侧肌是外侧壁；后壁上段是长收肌，下段是大收肌。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-04"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The canal holds the femoral artery, the femoral vein, the saphenous nerve and the nerve to vastus medialis. The vessels leave through the adductor hiatus and become the popliteal vessels. The saphenous nerve does not follow them: it crosses in front of the artery, pierces the roof, and reaches the skin on the medial side of the knee between sartorius and gracilis.",
+      "zh": "管内有股动脉、股静脉、隐神经和股内侧肌支。血管经收肌腱裂孔穿出，改名为腘血管。隐神经不跟着走：它从动脉前方越过，穿出管顶，在缝匠肌和股薄肌之间到达膝内侧的皮肤。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The adductor hiatus is the gap between the two insertions of adductor magnus, just above the adductor tubercle. The artery is held firmly here, which matters when the knee is dislocated.",
+      "zh": "收肌腱裂孔是大收肌两个止点之间的缺口，就在收肌结节上方。动脉在这里被牢牢固定，膝关节脱位时这一点很要紧。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "ac-tma",
+      "ac-kh",
+      "saph-kh",
+      "m-am-kh"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Popliteal fossa",
+      "zh": "腘窝"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The popliteal fossa is a diamond-shaped space behind the knee. Its upper borders are the hamstrings: semimembranosus and semitendinosus medially, biceps femoris laterally. Its lower borders are the two heads of gastrocnemius, with plantaris on the lateral side.",
+      "zh": "腘窝是膝后方的菱形间隙。上面两条边是腘绳肌：内侧是半膜肌和半腱肌，外侧是股二头肌。下面两条边是腓肠肌的内、外侧头，外侧还有跖肌。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The floor, from above down, is the popliteal surface of the femur, the capsule of the knee joint and popliteus. The roof is the popliteal fascia, which is tight when the knee is straight. That is why the popliteal pulse is felt with the knee bent.",
+      "zh": "底从上到下依次是股骨腘面、膝关节囊和腘肌。顶是腘筋膜，伸膝时绷紧，所以摸腘动脉搏动要先屈膝。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-05"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The order from superficial to deep is nerve, vein, artery. The tibial nerve runs straight down the middle. The popliteal vein lies under it, and the popliteal artery is deepest, against the bone and the joint capsule. The common fibular nerve leaves along the medial edge of the biceps tendon toward the head of the fibula.",
+      "zh": "由浅到深的顺序是神经、静脉、动脉。胫神经沿正中线直下；腘静脉在它的深面；腘动脉最深，贴着骨面和关节囊。腓总神经沿股二头肌腱的内侧缘走向腓骨头。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The fossa also holds fat, the popliteal lymph nodes and the end of the small saphenous vein, which pierces the roof to join the popliteal vein. The popliteal artery gives five genicular branches to the knee and divides at the lower border of popliteus into the anterior and posterior tibial arteries.",
+      "zh": "腘窝里还有脂肪、腘淋巴结和小隐静脉的末段，小隐静脉穿过腘筋膜注入腘静脉。腘动脉发出五条膝动脉到膝关节，在腘肌下缘分为胫前动脉和胫后动脉。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "pf-tma",
+      "pf-kh",
+      "pa-kh"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Compartments of the leg",
+      "zh": "小腿骨筋膜鞘"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The leg is divided into closed sleeves. The tibia, the fibula and the interosseous membrane form a partition down the middle. Two intermuscular septa run from the fibula to the deep fascia, and a transverse septum splits the back of the leg into a superficial and a deep layer. The deep fascia wraps the whole leg and does not stretch.",
+      "zh": "小腿被分成几个封闭的“套筒”。胫骨、腓骨和骨间膜在中间形成一道隔板；两片肌间隔从腓骨连到深筋膜；一片横行的肌间隔把小腿后部分成浅、深两层。深筋膜包住整个小腿，而且不能伸展。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-06"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Compartment",
+       "zh": "骨筋膜鞘"
+      },
+      {
+       "en": "Muscles",
+       "zh": "肌肉"
+      },
+      {
+       "en": "Nerve",
+       "zh": "神经"
+      },
+      {
+       "en": "Artery",
+       "zh": "动脉"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Anterior compartment of the leg",
+        "zh": "小腿前骨筋膜鞘"
+       },
+       {
+        "en": "Tibialis anterior, extensor hallucis longus, extensor digitorum longus, fibularis tertius",
+        "zh": "胫骨前肌、踇长伸肌、趾长伸肌、第三腓骨肌"
+       },
+       {
+        "en": "Deep fibular nerve",
+        "zh": "腓深神经"
+       },
+       {
+        "en": "Anterior tibial artery",
+        "zh": "胫前动脉"
+       }
+      ],
+      [
+       {
+        "en": "Lateral compartment of the leg",
+        "zh": "小腿外侧骨筋膜鞘"
+       },
+       {
+        "en": "Fibularis longus and fibularis brevis",
+        "zh": "腓骨长肌和腓骨短肌"
+       },
+       {
+        "en": "Superficial fibular nerve",
+        "zh": "腓浅神经"
+       },
+       {
+        "en": "No artery of its own; branches of the fibular artery pierce the septum",
+        "zh": "没有自己的动脉；由腓动脉穿过肌间隔的分支供应"
+       }
+      ],
+      [
+       {
+        "en": "Posterior compartment of the leg, superficial part",
+        "zh": "小腿后骨筋膜鞘浅部"
+       },
+       {
+        "en": "Gastrocnemius, soleus, plantaris",
+        "zh": "腓肠肌、比目鱼肌、跖肌"
+       },
+       {
+        "en": "Tibial nerve",
+        "zh": "胫神经"
+       },
+       {
+        "en": "Branches of the popliteal and posterior tibial arteries",
+        "zh": "腘动脉和胫后动脉的分支"
+       }
+      ],
+      [
+       {
+        "en": "Posterior compartment of the leg, deep part",
+        "zh": "小腿后骨筋膜鞘深部"
+       },
+       {
+        "en": "Tibialis posterior, flexor digitorum longus, flexor hallucis longus, popliteus",
+        "zh": "胫骨后肌、趾长屈肌、踇长屈肌、腘肌"
+       },
+       {
+        "en": "Tibial nerve",
+        "zh": "胫神经"
+       },
+       {
+        "en": "Posterior tibial artery and fibular artery",
+        "zh": "胫后动脉和腓动脉"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The muscles are described in the [leg, ankle and foot chapter](https://guiguisqwd.github.io/dpt-study/topics/ankle-foot/reading.html). What matters here is that each sleeve has a fixed volume. When the pressure inside rises, the veins are squeezed shut first, then the small arteries, and the nerve that runs through that sleeve stops working.",
+      "zh": "这些肌肉见[小腿、踝与足章节](https://guiguisqwd.github.io/dpt-study/topics/ankle-foot/reading.html)。这里要记住的是：每个套筒的容积是固定的。里面压力一升高，先被压闭的是静脉，然后是小动脉，穿过这个鞘的神经也随之失去功能。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "comp-wiki",
+      "cs-pp",
+      "ata-kh",
+      "pta-kh",
+      "dfn-tma",
+      "sfn-tma"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Tarsal tunnel",
+      "zh": "踝管"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The tarsal tunnel is the passage behind the medial malleolus through which everything from the deep back of the leg enters the sole. Its roof is the flexor retinaculum, a band from the medial malleolus to the calcaneus. Its floor is the medial side of the tibia, the talus and the calcaneus.",
+      "zh": "踝管是内踝后方的通道，小腿后部深层的结构都从这里进入足底。顶是屈肌支持带，从内踝连到跟骨；底是胫骨、距骨和跟骨的内侧面。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-07"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "From front to back it holds the tendon of tibialis posterior, the tendon of flexor digitorum longus, the posterior tibial artery with its veins, the tibial nerve, and the tendon of flexor hallucis longus. Inside or just beyond the tunnel the artery and the nerve each divide into medial and lateral plantar branches.",
+      "zh": "从前到后依次是：胫骨后肌腱、趾长屈肌腱、胫后动脉及其伴行静脉、胫神经、踇长屈肌腱。在管内或刚出管的地方，动脉和神经各分成足底内侧支和足底外侧支。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The great saphenous vein and the saphenous nerve are not in the tunnel. They pass in front of the medial malleolus, outside the deep fascia.",
+      "zh": "大隐静脉和隐神经不在踝管里。它们从内踝前方经过，位于深筋膜的浅面。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "tt-tma",
+      "pta-kh",
+      "tn-tma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "innervation",
+   "title": {
+    "en": "Innervation",
+    "zh": "神经支配"
+   },
+   "overview": {
+    "en": "This part follows each artery, vein and nerve along its whole course, shows which nerve travels with which vessel, and maps the skin supplied by each cutaneous nerve.",
+    "zh": "这一部分沿着全程讲每条动脉、静脉和神经，说明哪条神经和哪条血管伴行，并画出每条皮神经管的皮肤。"
+   },
+   "diagramIds": [
+    "fig-08",
+    "fig-09",
+    "fig-10",
+    "fig-11"
+   ],
+   "blocks": [
+    {
+     "type": "note",
+     "heading": {
+      "en": "C, T, L and S in this chapter",
+      "zh": "本章里的 C、T、L、S"
+     },
+     "paragraphs": [
+      {
+       "en": "C = cervical, T = thoracic, L = lumbar, S = sacral. In this chapter the letters always name spinal nerves, not bones. The nerves of the lower limb come from L2 to S3: the femoral nerve and the obturator nerve from L2–L4, the sciatic nerve from L4–S3.",
+       "zh": "C = 颈部，T = 胸部，L = 腰部，S = 骶部。本章里这些字母指的都是脊神经，不是骨。下肢的神经来自 L2 至 S3：股神经和闭孔神经来自 L2–L4，坐骨神经来自 L4–S3。"
+      },
+      {
+       "en": "A lumbar spinal nerve leaves below the vertebra of the same number, so the L4 nerve leaves between the L4 and L5 vertebrae. How these roots join into the lumbar and sacral plexuses is in the plexus chapter and the [lumbar chapter](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html).",
+       "zh": "腰神经从同序数椎骨的下方穿出，所以 L4 神经从第 4、第 5 腰椎之间穿出。这些神经根怎样组成腰丛和骶丛，见神经丛章节和[腰椎章节](https://guiguisqwd.github.io/dpt-study/topics/lumbar/reading.html)。"
+      }
+     ],
+     "className": "nerve-levels"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Arteries",
+      "zh": "动脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "One arterial trunk supplies the whole limb, and its name changes at fixed landmarks. The external iliac artery becomes the femoral artery under the inguinal ligament. The femoral artery becomes the popliteal artery at the adductor hiatus. The popliteal artery divides at the lower border of popliteus.",
+      "zh": "整个下肢靠一条动脉主干供血，它在固定的标志处改名。髂外动脉经腹股沟韧带深面后叫股动脉；股动脉过了收肌腱裂孔叫腘动脉；腘动脉在腘肌下缘分叉。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-08"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "1. Femoral artery",
+        "zh": "1. 股动脉"
+       },
+       "text": {
+        "en": "It enters the femoral triangle at the mid-inguinal point, runs down to the apex and passes through the adductor canal. In the triangle it gives small superficial branches to the groin and the lower abdominal wall.",
+        "zh": "它在腹股沟中点进入股三角，下行到三角的尖，然后穿过收肌管。在股三角内发出几条浅支到腹股沟和下腹壁。"
+       }
+      },
+      {
+       "heading": {
+        "en": "2. Deep artery of the thigh",
+        "zh": "2. 股深动脉"
+       },
+       "text": {
+        "en": "It leaves the back of the femoral artery about 3.5 cm below the inguinal ligament and is the real supplier of the thigh. It gives the medial and lateral circumflex femoral arteries and three perforating arteries that pierce adductor magnus to reach the back of the thigh.",
+        "zh": "它在腹股沟韧带下方约 3.5 cm 处从股动脉后壁发出，是大腿真正的供血动脉。它发出旋股内侧动脉、旋股外侧动脉和三条穿动脉，穿动脉穿过大收肌到大腿后面。"
+       }
+      },
+      {
+       "heading": {
+        "en": "3. Popliteal artery",
+        "zh": "3. 腘动脉"
+       },
+       "text": {
+        "en": "It runs from the adductor hiatus to the lower border of popliteus, deepest in the popliteal fossa, and gives five genicular arteries that form a ring around the knee.",
+        "zh": "它从收肌腱裂孔走到腘肌下缘，位于腘窝最深处，发出五条膝动脉，在膝关节周围连成环。"
+       }
+      },
+      {
+       "heading": {
+        "en": "4. Anterior tibial artery",
+        "zh": "4. 胫前动脉"
+       },
+       "text": {
+        "en": "It passes forward above the upper edge of the interosseous membrane and runs down the anterior compartment on the membrane with the deep fibular nerve.",
+        "zh": "它从骨间膜上缘的上方向前穿出，在前骨筋膜鞘里贴着骨间膜下行，与腓深神经伴行。"
+       }
+      },
+      {
+       "heading": {
+        "en": "5. Dorsalis pedis artery",
+        "zh": "5. 足背动脉"
+       },
+       "text": {
+        "en": "It is the anterior tibial artery after it crosses the ankle, midway between the malleoli. It runs to the first space between the metatarsals and dives into the sole to join the plantar arch.",
+        "zh": "胫前动脉在两踝连线中点越过踝关节后叫足背动脉。它走到第 1 跖骨间隙，向下穿入足底，与足底弓相接。"
+       }
+      },
+      {
+       "heading": {
+        "en": "6. Posterior tibial artery",
+        "zh": "6. 胫后动脉"
+       },
+       "text": {
+        "en": "It runs down the deep part of the posterior compartment with the tibial nerve, passes through the tarsal tunnel and divides into the medial and lateral plantar arteries. The lateral plantar artery forms the plantar arch.",
+        "zh": "它在后骨筋膜鞘深部与胫神经一起下行，穿过踝管，分为足底内侧动脉和足底外侧动脉。足底外侧动脉形成足底弓。"
+       }
+      },
+      {
+       "heading": {
+        "en": "7. Fibular artery",
+        "zh": "7. 腓动脉"
+       },
+       "text": {
+        "en": "It leaves the posterior tibial artery about 2.5 cm below its origin, runs down behind the fibula, and sends branches through the septum to the lateral compartment.",
+        "zh": "它在胫后动脉起点下方约 2.5 cm 处发出，沿腓骨后方下行，并发出分支穿过肌间隔到外侧骨筋膜鞘。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The head of the femur depends mainly on the medial circumflex femoral artery; that story is in the [hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html).",
+      "zh": "股骨头的血供主要靠旋股内侧动脉，详见[髋部章节](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "art-tma",
+      "fa-kh",
+      "pa-kh",
+      "ata-kh",
+      "pta-kh",
+      "dpa-kh"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Veins",
+      "zh": "静脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The limb has two sets of veins separated by the deep fascia. The deep veins run with the arteries inside the muscle compartments and carry most of the blood. The superficial veins run in the fat under the skin. Perforating veins connect the two sets, and their valves let blood pass only from superficial to deep.",
+      "zh": "下肢有两套静脉，中间隔着深筋膜。深静脉在肌肉的骨筋膜鞘里与动脉伴行，承担大部分回流；浅静脉走在皮下脂肪里。穿静脉把两套连起来，里面的瓣膜只允许血从浅向深流。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-09"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Vein",
+       "zh": "静脉"
+      },
+      {
+       "en": "Course",
+       "zh": "走行"
+      },
+      {
+       "en": "Ends in",
+       "zh": "注入"
+      },
+      {
+       "en": "Travels with",
+       "zh": "伴行结构"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Great saphenous vein",
+        "zh": "大隐静脉"
+       },
+       {
+        "en": "From the medial end of the dorsal venous arch, in front of the medial malleolus, up the medial leg, behind the medial side of the knee, up the medial thigh",
+        "zh": "起自足背静脉弓内侧端，经内踝前方，沿小腿内侧上行，绕膝内侧后方，沿大腿内侧上行"
+       },
+       {
+        "en": "Femoral vein, through the saphenous opening, about 3 cm below and lateral to the pubic tubercle",
+        "zh": "穿隐静脉裂孔注入股静脉，位置在耻骨结节外下方约 3 cm"
+       },
+       {
+        "en": "Saphenous nerve, in the leg",
+        "zh": "隐神经（在小腿段）"
+       }
+      ],
+      [
+       {
+        "en": "Small saphenous vein",
+        "zh": "小隐静脉"
+       },
+       {
+        "en": "From the lateral end of the dorsal venous arch, behind the lateral malleolus, up the midline of the calf",
+        "zh": "起自足背静脉弓外侧端，经外踝后方，沿小腿后面正中上行"
+       },
+       {
+        "en": "Popliteal vein, after piercing the popliteal fascia between the heads of gastrocnemius",
+        "zh": "在腓肠肌两头之间穿过腘筋膜，注入腘静脉"
+       },
+       {
+        "en": "Sural nerve",
+        "zh": "腓肠神经"
+       }
+      ],
+      [
+       {
+        "en": "Deep veins of the leg",
+        "zh": "小腿深静脉"
+       },
+       {
+        "en": "Paired veins beside the anterior tibial, posterior tibial and fibular arteries",
+        "zh": "成对伴行于胫前动脉、胫后动脉和腓动脉两侧"
+       },
+       {
+        "en": "Popliteal vein",
+        "zh": "腘静脉"
+       },
+       {
+        "en": "The artery of the same name",
+        "zh": "同名动脉"
+       }
+      ],
+      [
+       {
+        "en": "Popliteal vein",
+        "zh": "腘静脉"
+       },
+       {
+        "en": "Through the popliteal fossa, between the tibial nerve and the popliteal artery",
+        "zh": "经过腘窝，位于胫神经和腘动脉之间"
+       },
+       {
+        "en": "Femoral vein, at the adductor hiatus",
+        "zh": "在收肌腱裂孔处延续为股静脉"
+       },
+       {
+        "en": "Popliteal artery",
+        "zh": "腘动脉"
+       }
+      ],
+      [
+       {
+        "en": "Femoral vein",
+        "zh": "股静脉"
+       },
+       {
+        "en": "Through the adductor canal behind the artery, then medial to it in the femoral triangle",
+        "zh": "在收肌管内位于动脉后方，到股三角转到动脉内侧"
+       },
+       {
+        "en": "External iliac vein, under the inguinal ligament",
+        "zh": "经腹股沟韧带深面延续为髂外静脉"
+       },
+       {
+        "en": "Femoral artery",
+        "zh": "股动脉"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Lymph follows the veins. Vessels along the great saphenous vein drain to the superficial inguinal lymph nodes, which lie just below the inguinal ligament and around the end of the vein. They receive the skin of almost the whole limb, the buttock, the lower abdominal wall and the perineum. Vessels along the small saphenous vein drain the lateral foot and the calf to the popliteal lymph nodes. Both paths end in the deep inguinal nodes beside the femoral vein.",
+      "zh": "淋巴跟着静脉走。沿大隐静脉上行的淋巴管注入腹股沟浅淋巴结，它们位于腹股沟韧带下方和大隐静脉末端周围，收集几乎整个下肢的皮肤、臀部、下腹壁和会阴的淋巴。沿小隐静脉上行的淋巴管把足外侧和小腿后面的淋巴送到腘淋巴结。两条路最后都汇入股静脉旁的腹股沟深淋巴结。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "ven-tma",
+      "gsv-kh",
+      "ssv-kh",
+      "fv-kh",
+      "lym-tma"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Nerves that travel with the vessels",
+      "zh": "与血管伴行的神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three nerves share the route of the main vessels, and each one meets a vessel in a known place. Knowing the pair tells you what else is at risk when one of them is injured.",
+      "zh": "有三条神经和主干血管走同一条路线，每条神经都在固定的位置与一条血管相遇。记住这些搭配，就知道其中一个受伤时另一个也有危险。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-10"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Femoral nerve and saphenous nerve (L2–L4)",
+        "zh": "股神经和隐神经（L2–L4）"
+       },
+       "text": {
+        "en": "The femoral nerve enters the thigh under the inguinal ligament, lateral to the femoral artery and outside the femoral sheath. About 4 cm below the ligament it breaks up into muscular and cutaneous branches. Its longest branch, the saphenous nerve (L3–L4), follows the femoral artery through the adductor canal, leaves through the roof, and then runs down the medial leg with the great saphenous vein to the medial border of the foot.",
+        "zh": "股神经经腹股沟韧带深面进入大腿，位于股动脉外侧、股鞘之外。在韧带下方约 4 cm 处分散成肌支和皮支。最长的一支是隐神经（L3–L4）：它跟着股动脉穿过收肌管，从管顶穿出，再伴着大隐静脉沿小腿内侧下行到足内侧缘。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Sciatic nerve and tibial nerve (L4–S3)",
+        "zh": "坐骨神经和胫神经（L4–S3）"
+       },
+       "text": {
+        "en": "The sciatic nerve runs down the back of the thigh under the long head of biceps femoris and usually divides at the apex of the popliteal fossa; in about one person in eight it divides higher. The tibial nerve joins the popliteal vessels in the fossa, passes under the arch of soleus, runs with the posterior tibial artery in the deep posterior compartment, and enters the sole through the tarsal tunnel.",
+        "zh": "坐骨神经在股二头肌长头深面沿大腿后面下行，通常在腘窝尖分叉；大约八个人里有一个分叉位置更高。胫神经在腘窝与腘血管会合，从比目鱼肌腱弓深面穿过，在后骨筋膜鞘深部与胫后动脉伴行，经踝管进入足底。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Common fibular nerve (L4–S2)",
+        "zh": "腓总神经（L4–S2）"
+       },
+       "text": {
+        "en": "It follows the tendon of biceps femoris to the head of the fibula, winds around the neck of the fibula and divides inside fibularis longus. The deep fibular nerve joins the anterior tibial artery in the anterior compartment and ends in the skin between the first and second toes. The superficial fibular nerve supplies the lateral compartment, pierces the deep fascia in the lower third of the leg and supplies the dorsum of the foot.",
+        "zh": "它沿股二头肌腱走到腓骨头，绕过腓骨颈，在腓骨长肌内分叉。腓深神经进入前骨筋膜鞘，与胫前动脉伴行，末梢到第 1、第 2 趾之间的皮肤。腓浅神经支配外侧骨筋膜鞘，在小腿下 1/3 穿出深筋膜，分布到足背。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The obturator nerve (L2–L4) does not follow the main vessels. It enters the medial thigh through the obturator canal and supplies the adductors; see the [hip chapter](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html).",
+      "zh": "闭孔神经（L2–L4）不和主干血管同行。它经闭膜管进入大腿内侧，支配内收肌群，见[髋部章节](https://guiguisqwd.github.io/dpt-study/topics/hip/reading.html)。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "fn-tma",
+      "saph-kh",
+      "sn-tma",
+      "tn-tma",
+      "cfn-tma",
+      "dfn-tma",
+      "sfn-tma"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Cutaneous nerves",
+      "zh": "皮神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Each patch of skin belongs to one named nerve, and the patches do not match the dermatomes. A nerve patch has a sharp edge and follows one nerve. A dermatome is a strip that belongs to one spinal root and is shared between several nerves.",
+      "zh": "每一片皮肤归一条有名字的神经管，这些片区和皮节并不重合。皮神经的片区边界清楚，只跟着一条神经；皮节是属于一个脊神经根的条带，由几条神经共同分担。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-11"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Nerve",
+       "zh": "神经"
+      },
+      {
+       "en": "Levels",
+       "zh": "节段"
+      },
+      {
+       "en": "Skin",
+       "zh": "皮肤"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Lateral cutaneous nerve of the thigh",
+        "zh": "股外侧皮神经"
+       },
+       {
+        "en": "L2–L3",
+        "zh": "L2–L3（腰 2 至腰 3）"
+       },
+       {
+        "en": "Lateral thigh down to the knee",
+        "zh": "大腿外侧，下到膝部"
+       }
+      ],
+      [
+       {
+        "en": "Anterior cutaneous branches of the femoral nerve",
+        "zh": "股神经前皮支"
+       },
+       {
+        "en": "L2–L4",
+        "zh": "L2–L4（腰 2 至腰 4）"
+       },
+       {
+        "en": "Front and medial side of the thigh",
+        "zh": "大腿前面和内侧"
+       }
+      ],
+      [
+       {
+        "en": "Obturator nerve",
+        "zh": "闭孔神经"
+       },
+       {
+        "en": "L2–L4",
+        "zh": "L2–L4（腰 2 至腰 4）"
+       },
+       {
+        "en": "A small patch on the middle of the medial thigh",
+        "zh": "大腿内侧中部的一小片"
+       }
+      ],
+      [
+       {
+        "en": "Posterior cutaneous nerve of the thigh",
+        "zh": "股后皮神经"
+       },
+       {
+        "en": "S1–S3",
+        "zh": "S1–S3（骶 1 至骶 3）"
+       },
+       {
+        "en": "Back of the thigh and the popliteal fossa",
+        "zh": "大腿后面和腘窝"
+       }
+      ],
+      [
+       {
+        "en": "Saphenous nerve",
+        "zh": "隐神经"
+       },
+       {
+        "en": "L3–L4",
+        "zh": "L3–L4（腰 3 至腰 4）"
+       },
+       {
+        "en": "Medial knee, medial leg and medial border of the foot as far as the midfoot",
+        "zh": "膝内侧、小腿内侧和足内侧缘，到足中部为止"
+       }
+      ],
+      [
+       {
+        "en": "Lateral sural cutaneous nerve",
+        "zh": "腓肠外侧皮神经"
+       },
+       {
+        "en": "L5–S2",
+        "zh": "L5–S2（腰 5 至骶 2）"
+       },
+       {
+        "en": "Upper lateral leg",
+        "zh": "小腿外侧上部"
+       }
+      ],
+      [
+       {
+        "en": "Superficial fibular nerve",
+        "zh": "腓浅神经"
+       },
+       {
+        "en": "L4–S1",
+        "zh": "L4–S1（腰 4 至骶 1）"
+       },
+       {
+        "en": "Lower lateral leg and most of the dorsum of the foot",
+        "zh": "小腿外侧下部和足背大部分"
+       }
+      ],
+      [
+       {
+        "en": "Deep fibular nerve",
+        "zh": "腓深神经"
+       },
+       {
+        "en": "L4–L5",
+        "zh": "L4–L5（腰 4 至腰 5）"
+       },
+       {
+        "en": "Only the web between the first and second toes",
+        "zh": "只有第 1、第 2 趾之间的趾蹼"
+       }
+      ],
+      [
+       {
+        "en": "Sural nerve",
+        "zh": "腓肠神经"
+       },
+       {
+        "en": "S1–S2",
+        "zh": "S1–S2（骶 1 至骶 2）"
+       },
+       {
+        "en": "Back and lateral side of the lower leg, lateral border of the foot",
+        "zh": "小腿下部的后外侧和足外侧缘"
+       }
+      ],
+      [
+       {
+        "en": "Medial plantar nerve",
+        "zh": "足底内侧神经"
+       },
+       {
+        "en": "L4–L5",
+        "zh": "L4–L5（腰 4 至腰 5）"
+       },
+       {
+        "en": "Medial sole and the plantar side of the medial three and a half toes",
+        "zh": "足底内侧和内侧三个半趾的跖面"
+       }
+      ],
+      [
+       {
+        "en": "Lateral plantar nerve",
+        "zh": "足底外侧神经"
+       },
+       {
+        "en": "S1–S2",
+        "zh": "S1–S2（骶 1 至骶 2）"
+       },
+       {
+        "en": "Lateral sole and the plantar side of the lateral one and a half toes",
+        "zh": "足底外侧和外侧一个半趾的跖面"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The sural nerve is built from two parts: the medial sural cutaneous nerve from the tibial nerve and a communicating branch from the common fibular nerve. It runs with the small saphenous vein, so both are found together behind the lateral malleolus. The heel is supplied by the medial calcaneal branches of the tibial nerve.",
+      "zh": "腓肠神经由两部分合成：来自胫神经的腓肠内侧皮神经，和来自腓总神经的交通支。它与小隐静脉伴行，所以两者一起出现在外踝后方。足跟的皮肤由胫神经的跟内侧支支配。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "For comparison, the dermatome test points on the limb are: L2 the middle of the front of the thigh, L3 the medial side of the knee, L4 the medial malleolus, L5 the dorsum of the foot at the third toe, S1 the lateral side of the heel, and S2 the popliteal fossa.",
+      "zh": "作为对照，下肢的皮节检查点是：L2 在大腿前面中部，L3 在膝内侧，L4 在内踝，L5 在足背第 3 趾根部，S1 在足跟外侧，S2 在腘窝。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "cut-tma",
+      "lfcn-kh",
+      "pfcn-kh",
+      "saph-kh",
+      "sural-kh",
+      "sfn-tma",
+      "dfn-tma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "title": {
+    "en": "Movement",
+    "zh": "动作"
+   },
+   "overview": {
+    "en": "Vessels and nerves do not move joints, but movement acts on them. This part covers the calf muscle pump, the collateral routes that keep blood flowing when a joint bends or a vessel narrows, and what each joint position does to the structures that cross it.",
+    "zh": "血管和神经不产生动作，但动作会作用在它们身上。这一部分讲小腿肌泵、关节弯曲或血管狭窄时保持供血的侧支通路，以及各个关节位置对跨过它的结构有什么影响。"
+   },
+   "diagramIds": [
+    "fig-12",
+    "fig-13"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Calf muscle pump",
+      "zh": "小腿肌泵"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Walking is what returns venous blood from the leg. The deep veins lie inside the tight sleeves of the calf. Each contraction of gastrocnemius and soleus squeezes them, and the valves let the blood go only upward. When the muscles relax, the deep veins refill from the superficial veins through the perforating veins.",
+      "zh": "下肢的静脉血靠走路送回去。深静脉位于小腿紧实的骨筋膜鞘里。腓肠肌和比目鱼肌每收缩一次，就挤压深静脉一次，瓣膜只让血向上走。肌肉放松时，浅静脉的血经穿静脉流入深静脉，把它重新灌满。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-12"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Standing still, the pressure in the veins at the ankle is about 60 to 90 mmHg, the weight of the column of blood up to the heart. During walking it falls by more than 60 percent, to about 30 to 40 mmHg. The foot and the thigh add smaller pumps of their own.",
+      "zh": "站着不动时，踝部静脉里的压力约为 60 到 90 mmHg，相当于从踝到心脏这段血柱的重量。走路时压力下降 60% 以上，降到约 30 到 40 mmHg。足部和大腿各自还有较小的肌泵。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The pump needs three things: calf muscles that contract, an ankle that moves, and valves that close. A stiff ankle, a paralysed or immobilised calf, or leaking valves each leave the pressure high during walking. That is the common ground of swelling after immobilisation, varicose veins and venous ulcers.",
+      "zh": "肌泵需要三个条件：小腿肌能收缩，踝关节能活动，瓣膜能关闭。踝关节僵硬、小腿肌瘫痪或被固定、瓣膜关闭不全，任何一条都会让走路时的静脉压降不下来。制动后的肿胀、静脉曲张和静脉性溃疡，根子都在这里。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "pump-pmc",
+      "ven-tma",
+      "vv-pp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Collateral routes",
+      "zh": "侧支通路"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Around the hip and the knee, branches from above and below the joint join into loops. A loop lets blood bypass the main artery when it is narrowed, or when deep flexion kinks it.",
+      "zh": "在髋和膝的周围，关节上方和下方的分支互相连成环。主干动脉狭窄，或者关节屈到底把它压折时，血可以走环路绕过去。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-13"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Loop",
+       "zh": "环路"
+      },
+      {
+       "en": "Where",
+       "zh": "位置"
+      },
+      {
+       "en": "Vessels that join",
+       "zh": "参与的血管"
+      },
+      {
+       "en": "What it bypasses",
+       "zh": "绕过哪里"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Cruciate anastomosis",
+        "zh": "十字吻合"
+       },
+       {
+        "en": "Behind the upper femur, at the level of the lesser trochanter",
+        "zh": "股骨上端后方，小转子水平"
+       },
+       {
+        "en": "Inferior gluteal artery, medial and lateral circumflex femoral arteries, first perforating artery",
+        "zh": "臀下动脉、旋股内侧动脉、旋股外侧动脉、第 1 穿动脉"
+       },
+       {
+        "en": "A block of the external iliac artery or of the femoral artery above the deep artery of the thigh",
+        "zh": "髂外动脉的阻塞，或股深动脉起点以上的股动脉阻塞"
+       }
+      ],
+      [
+       {
+        "en": "Genicular anastomosis",
+        "zh": "膝关节动脉网"
+       },
+       {
+        "en": "Around the patella and the condyles",
+        "zh": "髌骨和股骨、胫骨髁的周围"
+       },
+       {
+        "en": "Five genicular branches of the popliteal artery, the descending genicular artery, the descending branch of the lateral circumflex femoral artery, and recurrent branches of the anterior tibial artery",
+        "zh": "腘动脉的五条膝动脉、膝降动脉、旋股外侧动脉降支和胫前动脉的返支"
+       },
+       {
+        "en": "A narrowed or kinked popliteal artery",
+        "zh": "狭窄或被压折的腘动脉"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cruciate anastomosis joins the internal iliac system to the femoral system. The inferior gluteal artery comes from the internal iliac artery; the other three vessels come from the deep artery of the thigh.",
+      "zh": "十字吻合把髂内动脉系统和股动脉系统连在一起：臀下动脉来自髂内动脉，另外三条都来自股深动脉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Collaterals widen slowly, over weeks to months. They protect a limb whose artery narrows gradually, and regular walking is the stimulus that enlarges them. They do not protect against a sudden tear or clot: the genicular loop cannot replace a popliteal artery torn in a knee dislocation.",
+      "zh": "侧支变粗很慢，要几周到几个月。动脉逐渐狭窄时它们能保住肢体，而规律步行正是促使它们变粗的刺激。动脉突然撕裂或被血栓堵住时它们帮不上忙：膝关节脱位撕断腘动脉后，膝关节动脉网代替不了它。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "cruc-kh",
+      "genic-wiki",
+      "pa-kh",
+      "ic-pp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "What movement does to the vessels and nerves",
+      "zh": "动作对血管和神经的影响"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Joint and position",
+       "zh": "关节和位置"
+      },
+      {
+       "en": "Structure affected",
+       "zh": "受影响的结构"
+      },
+      {
+       "en": "Effect",
+       "zh": "影响"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Hip extension",
+        "zh": "髋伸展"
+       },
+       {
+        "en": "Femoral nerve and femoral vessels under the inguinal ligament",
+        "zh": "腹股沟韧带下方的股神经和股血管"
+       },
+       {
+        "en": "The nerve is stretched over the front of the hip; the femoral sheath lets the vessels slide",
+        "zh": "股神经在髋前方被拉紧；股鞘让血管可以滑动"
+       }
+      ],
+      [
+       {
+        "en": "Knee extension",
+        "zh": "膝伸直"
+       },
+       {
+        "en": "Popliteal fascia and popliteal artery",
+        "zh": "腘筋膜和腘动脉"
+       },
+       {
+        "en": "The roof of the fossa tightens and the pulse is hard to feel; bend the knee to feel it",
+        "zh": "腘窝的顶绷紧，搏动不易摸到；屈膝后再摸"
+       }
+      ],
+      [
+       {
+        "en": "Full knee flexion",
+        "zh": "膝屈到底"
+       },
+       {
+        "en": "Popliteal artery",
+        "zh": "腘动脉"
+       },
+       {
+        "en": "The artery folds; the genicular loop keeps the leg supplied",
+        "zh": "动脉被折弯；膝关节动脉网维持小腿供血"
+       }
+      ],
+      [
+       {
+        "en": "Knee dislocation",
+        "zh": "膝关节脱位"
+       },
+       {
+        "en": "Popliteal artery, fixed at the adductor hiatus above and at the arch of soleus below",
+        "zh": "腘动脉：上端固定在收肌腱裂孔，下端固定在比目鱼肌腱弓"
+       },
+       {
+        "en": "The artery cannot move away and is stretched or torn",
+        "zh": "动脉躲不开，被牵拉或撕裂"
+       }
+      ],
+      [
+       {
+        "en": "Ankle plantarflexion and dorsiflexion, repeated",
+        "zh": "踝反复跖屈和背屈"
+       },
+       {
+        "en": "Deep veins of the leg",
+        "zh": "小腿深静脉"
+       },
+       {
+        "en": "The calf pump works; venous pressure at the ankle falls",
+        "zh": "小腿肌泵工作；踝部静脉压下降"
+       }
+      ],
+      [
+       {
+        "en": "Ankle plantarflexion with inversion",
+        "zh": "踝跖屈加内翻"
+       },
+       {
+        "en": "Common fibular nerve at the neck of the fibula",
+        "zh": "腓骨颈处的腓总神经"
+       },
+       {
+        "en": "The nerve is stretched; an inversion sprain can injure it",
+        "zh": "神经被拉紧；内翻扭伤可以伤到它"
+       }
+      ],
+      [
+       {
+        "en": "Ankle dorsiflexion with eversion",
+        "zh": "踝背屈加外翻"
+       },
+       {
+        "en": "Tibial nerve in the tarsal tunnel",
+        "zh": "踝管内的胫神经"
+       },
+       {
+        "en": "The tunnel narrows and the nerve is stretched",
+        "zh": "踝管变窄，神经被拉紧"
+       }
+      ],
+      [
+       {
+        "en": "Hard exercise of the leg muscles",
+        "zh": "小腿肌剧烈运动"
+       },
+       {
+        "en": "Contents of a leg compartment",
+        "zh": "小腿骨筋膜鞘里的内容"
+       },
+       {
+        "en": "The muscles swell inside a sleeve that cannot stretch, and the pressure rises",
+        "zh": "肌肉在不能伸展的套筒里胀大，压力升高"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The neural tension tests that use these positions, such as the straight leg raise and the femoral nerve stretch, are described in the plexus chapter.",
+      "zh": "利用这些位置做的神经张力试验，例如直腿抬高和股神经牵拉试验，见神经丛章节。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "pf-tma",
+      "pa-kh",
+      "cfn-tma",
+      "tts-pp",
+      "cs-pp",
+      "fn-tma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": {
+    "en": "Clinical anatomy",
+    "zh": "临床解剖"
+   },
+   "overview": {
+    "en": "This part turns the anatomy into bedside checks: four pulses and the ankle-brachial index, arterial and venous disease, compartment syndrome, the places where nerves are trapped, and eight acupoints that lie over the vessels and nerves.",
+    "zh": "这一部分把解剖变成床旁检查：四处脉搏和踝肱指数、动脉和静脉疾病、骨筋膜鞘综合征、神经容易受压的位置，以及位于血管和神经表面的八个穴位。"
+   },
+   "diagramIds": [
+    "fig-14",
+    "fig-15",
+    "fig-16"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Pulses and the ankle-brachial index",
+      "zh": "脉搏和踝肱指数"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four pulses map the arterial trunk from the groin to the foot. A pulse that is present at one level and absent at the next tells you between which two points the artery is blocked.",
+      "zh": "四处脉搏把动脉主干从腹股沟到足标了出来。上一处摸得到、下一处摸不到，就说明动脉堵在这两点之间。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-14"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Pulse",
+       "zh": "脉搏"
+      },
+      {
+       "en": "Where to feel",
+       "zh": "在哪里摸"
+      },
+      {
+       "en": "Note",
+       "zh": "说明"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Femoral artery",
+        "zh": "股动脉"
+       },
+       {
+        "en": "Just below the inguinal ligament at the mid-inguinal point",
+        "zh": "腹股沟韧带下方的腹股沟中点"
+       },
+       {
+        "en": "Press against the head of the femur",
+        "zh": "向股骨头方向按压"
+       }
+      ],
+      [
+       {
+        "en": "Popliteal artery",
+        "zh": "腘动脉"
+       },
+       {
+        "en": "Deep in the popliteal fossa with the knee bent and relaxed",
+        "zh": "屈膝放松后，在腘窝深处"
+       },
+       {
+        "en": "The hardest of the four to feel because it is the deepest structure",
+        "zh": "四处里最难摸到，因为它是最深的结构"
+       }
+      ],
+      [
+       {
+        "en": "Posterior tibial artery",
+        "zh": "胫后动脉"
+       },
+       {
+        "en": "Behind the medial malleolus, between it and the calcaneal tendon",
+        "zh": "内踝后方，内踝与跟腱之间"
+       },
+       {
+        "en": "It lies in the tarsal tunnel",
+        "zh": "位于踝管内"
+       }
+      ],
+      [
+       {
+        "en": "Dorsalis pedis artery",
+        "zh": "足背动脉"
+       },
+       {
+        "en": "On the dorsum of the foot, lateral to the tendon of extensor hallucis longus",
+        "zh": "足背上，踇长伸肌腱的外侧"
+       },
+       {
+        "en": "It can be absent in a healthy foot, so compare both sides",
+        "zh": "健康人也可能摸不到，要两侧对比"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The ankle-brachial index is the systolic pressure at the ankle divided by the systolic pressure in the arm, taken lying down with a Doppler probe. A value from 1.0 to 1.4 is normal and 0.9 to 1.0 is acceptable. Below 0.9 there is arterial disease: 0.8 to 0.9 some, 0.5 to 0.8 moderate, below 0.5 severe. A value above 1.4 means the arteries are too stiff to compress, as in long-standing diabetes, and the number cannot be trusted.",
+      "zh": "踝肱指数是踝部收缩压除以上臂收缩压，平卧时用多普勒探头测量。1.0 到 1.4 为正常，0.9 到 1.0 可以接受。低于 0.9 说明有动脉病变：0.8 到 0.9 为轻度，0.5 到 0.8 为中度，低于 0.5 为重度。高于 1.4 说明动脉太硬、压不瘪（例如病程很长的糖尿病），这个数值不可靠。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "art-tma",
+      "abi-pp",
+      "pad-pp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Peripheral arterial disease and claudication",
+      "zh": "外周动脉疾病和跛行"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A narrowed artery gives pain in the muscles one level below the narrowing. Aortic and iliac disease gives buttock and thigh pain. Femoral disease, most often in the adductor canal, gives calf pain. Popliteal and tibial disease gives foot pain.",
+      "zh": "动脉狭窄引起的疼痛，出现在狭窄部位下一级的肌肉里。主动脉和髂动脉病变引起臀部和大腿痛；股动脉病变（最常见在收肌管段）引起小腿痛；腘动脉和胫动脉病变引起足部痛。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Intermittent claudication is cramping pain that starts after a steady walking distance and stops within minutes of standing still. The stages run from no symptoms, through claudication, to pain at rest, and finally to ulcers and gangrene. Supervised walking exercise is a first-line treatment because it enlarges the collateral routes.",
+      "zh": "间歇性跛行是走到一定距离后出现的痉挛样疼痛，站着休息几分钟就缓解。病情分期从没有症状，到跛行，到静息痛，最后到溃疡和坏疽。有人监督的步行训练是一线治疗，因为它能让侧支通路变粗。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Feature",
+       "zh": "特点"
+      },
+      {
+       "en": "Vascular claudication",
+       "zh": "血管性跛行"
+      },
+      {
+       "en": "Neurogenic claudication",
+       "zh": "神经源性跛行"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Cause",
+        "zh": "原因"
+       },
+       {
+        "en": "Narrowed arteries of the limb",
+        "zh": "下肢动脉狭窄"
+       },
+       {
+        "en": "Narrowed lumbar spinal canal",
+        "zh": "腰椎管狭窄"
+       }
+      ],
+      [
+       {
+        "en": "What brings it on",
+        "zh": "诱发因素"
+       },
+       {
+        "en": "Walking a steady distance; cycling also brings it on",
+        "zh": "走到固定的距离；骑车同样会诱发"
+       },
+       {
+        "en": "Standing and walking upright; cycling bent forward is usually comfortable",
+        "zh": "直立站着和行走；弯腰骑车通常不难受"
+       }
+      ],
+      [
+       {
+        "en": "What relieves it",
+        "zh": "缓解方式"
+       },
+       {
+        "en": "Standing still for a few minutes",
+        "zh": "站着不动几分钟"
+       },
+       {
+        "en": "Sitting down or bending forward; standing still does not help",
+        "zh": "坐下或向前弯腰；站着不动没有用"
+       }
+      ],
+      [
+       {
+        "en": "Pulses and skin",
+        "zh": "脉搏和皮肤"
+       },
+       {
+        "en": "Weak or absent pulses, cool hairless skin",
+        "zh": "脉搏减弱或消失，皮肤发凉、无毛"
+       },
+       {
+        "en": "Normal pulses and skin",
+        "zh": "脉搏和皮肤正常"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "pad-pp",
+      "ic-pp",
+      "claud-pt"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Deep vein thrombosis",
+      "zh": "深静脉血栓"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A clot in the deep veins of the calf or thigh blocks the pump from inside, and a piece can travel to the lungs. The leg is swollen, warm and tender along the line of the deep veins. The risk is highest after surgery, bed rest, immobilisation of the leg, and with active cancer.",
+      "zh": "小腿或大腿深静脉里的血栓从内部堵住了肌泵，脱落的碎块还可能流到肺里。患腿肿胀、发热，沿深静脉走行有压痛。手术后、卧床、下肢制动以及患有活动性癌症时风险最高。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The Wells score adds one point for each of these: active cancer, paralysis or recent cast, recent bed rest or major surgery, tenderness along the deep veins, swelling of the whole leg, calf more than 3 cm larger than the other side, pitting oedema, visible collateral superficial veins, and a previous clot. It subtracts two points when another diagnosis is at least as likely.",
+      "zh": "Wells 评分对下面每一项各加 1 分：活动性癌症、瘫痪或近期石膏固定、近期卧床或大手术、沿深静脉压痛、整条腿肿胀、小腿围比对侧粗 3 cm 以上、凹陷性水肿、可见的浅静脉侧支、既往有过血栓。如果有另一个诊断至少同样可能，减 2 分。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Calf pain on passive dorsiflexion, the Homans sign, is unreliable and should not decide anything. A suspected clot is referred the same day, and the calf is not massaged. Once the patient is on effective anticoagulation, walking is encouraged.",
+      "zh": "被动背屈时小腿痛（Homans 征）不可靠，不能凭它下结论。怀疑血栓要当天转诊，小腿不能按摩。一旦抗凝达到有效水平，就鼓励下地行走。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "dvt-pp",
+      "homans-pp",
+      "fv-kh"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Varicose veins",
+      "zh": "静脉曲张"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "When the valves of the superficial or perforating veins fail, blood falls back down and is pushed outward from the deep veins with every step. The great saphenous vein and its branches become wide and twisted, the ankle swells, and the skin above the medial malleolus darkens and can ulcerate.",
+      "zh": "浅静脉或穿静脉的瓣膜失灵后，血往下倒流，每走一步还会从深静脉被挤向浅层。大隐静脉及其属支变粗、迂曲，踝部肿胀，内踝上方的皮肤颜色变深，甚至溃烂。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Treatment supports the pump: graduated compression stockings of 20 to 30 or 30 to 40 mmHg, ankle and calf exercise, walking, and raising the legs at rest. The great saphenous vein is also the vein taken for bypass grafts; the saphenous nerve beside it in the leg can be injured, leaving numbness on the medial leg.",
+      "zh": "治疗的思路是帮肌泵一把：穿 20 到 30 或 30 到 40 mmHg 的梯度压力袜，做踝和小腿的运动，多走路，休息时抬高下肢。大隐静脉也是搭桥手术取材用的静脉；小腿段紧挨着它的隐神经可能被伤到，留下小腿内侧麻木。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "vv-pp",
+      "ven-tma",
+      "gsv-kh"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Compartment syndrome",
+      "zh": "骨筋膜鞘综合征"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Acute compartment syndrome is a surgical emergency. After a tibial fracture, a crush injury or under a tight cast, bleeding and swelling raise the pressure inside a closed compartment until the blood supply of its muscles and nerve stops.",
+      "zh": "急性骨筋膜鞘综合征是外科急症。胫骨骨折、挤压伤之后，或者石膏太紧时，出血和肿胀使封闭的鞘内压力不断升高，直到鞘内肌肉和神经的血供中断。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The earliest signs are pain out of proportion to the injury and pain on passive stretch of the muscles in that compartment. Tingling follows. Pallor, paralysis and a lost pulse come late; the foot pulses are usually still present. A compartment pressure above about 30 mmHg supports the diagnosis. The treatment is to open the fascia; the limb is kept at heart level and tight dressings are released.",
+      "zh": "最早的表现是与伤情不相称的疼痛，以及被动牵拉该鞘肌肉时的疼痛，随后出现刺麻。苍白、瘫痪和脉搏消失都出现得晚；足部脉搏通常还摸得到。鞘内压高于约 30 mmHg 支持诊断。治疗是切开筋膜；肢体放在心脏水平，松开过紧的包扎。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The chronic exertional form appears in runners. Pain and tightness build up at the same point in each run, most often in the anterior compartment, and settle with rest. Weak dorsiflexion and numbness in the first web space during an episode point to the deep fibular nerve.",
+      "zh": "慢性劳力性的类型见于跑步的人。每次跑到差不多同一个点就出现胀痛和紧绷感，最常见在前鞘，休息后缓解。发作时背屈无力、第 1 趾蹼麻木，说明受累的是腓深神经。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "cs-pp",
+      "comp-wiki",
+      "dfn-tma"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Tight places",
+      "zh": "容易受压的位置"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-15"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Place",
+       "zh": "位置"
+      },
+      {
+       "en": "What is squeezed",
+       "zh": "被压的结构"
+      },
+      {
+       "en": "What the patient reports",
+       "zh": "病人的表现"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Under the inguinal ligament beside the anterior superior iliac spine",
+        "zh": "髂前上棘旁、腹股沟韧带下方"
+       },
+       {
+        "en": "Lateral cutaneous nerve of the thigh",
+        "zh": "股外侧皮神经"
+       },
+       {
+        "en": "Burning and numbness on the lateral thigh, no weakness; worse with tight belts and long standing",
+        "zh": "大腿外侧烧灼感和麻木，没有无力；腰带过紧和久站时加重"
+       }
+      ],
+      [
+       {
+        "en": "Femoral canal",
+        "zh": "股管"
+       },
+       {
+        "en": "Bowel or fat pushed through the femoral ring",
+        "zh": "从股环挤出的肠管或脂肪"
+       },
+       {
+        "en": "A lump below and lateral to the pubic tubercle, more common in women; the rigid ring strangles it easily",
+        "zh": "耻骨结节外下方的包块，女性多见；股环坚硬，容易绞窄"
+       }
+      ],
+      [
+       {
+        "en": "Adductor canal",
+        "zh": "收肌管"
+       },
+       {
+        "en": "Saphenous nerve; femoral artery",
+        "zh": "隐神经；股动脉"
+       },
+       {
+        "en": "Medial knee and medial leg pain without weakness; or calf claudication",
+        "zh": "膝内侧和小腿内侧痛，没有无力；或小腿跛行"
+       }
+      ],
+      [
+       {
+        "en": "Popliteal fossa",
+        "zh": "腘窝"
+       },
+       {
+        "en": "Popliteal artery",
+        "zh": "腘动脉"
+       },
+       {
+        "en": "Calf claudication in a young athlete when the medial head of gastrocnemius squeezes the artery; a pulsating swelling when the artery is aneurysmal",
+        "zh": "年轻运动员的小腿跛行（腓肠肌内侧头压迫动脉）；动脉瘤时出现搏动性包块"
+       }
+      ],
+      [
+       {
+        "en": "Neck of the fibula",
+        "zh": "腓骨颈"
+       },
+       {
+        "en": "Common fibular nerve",
+        "zh": "腓总神经"
+       },
+       {
+        "en": "Foot drop and numbness on the dorsum of the foot after crossed legs, a tight cast or a fibular fracture",
+        "zh": "跷二郎腿、石膏过紧或腓骨骨折后出现足下垂和足背麻木"
+       }
+      ],
+      [
+       {
+        "en": "Tarsal tunnel",
+        "zh": "踝管"
+       },
+       {
+        "en": "Tibial nerve",
+        "zh": "胫神经"
+       },
+       {
+        "en": "Burning and tingling in the sole and toes, worse with standing and at night",
+        "zh": "足底和足趾烧灼感、刺麻，站立和夜间加重"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "After a knee dislocation or a fracture around the knee, the foot pulses and the ankle-brachial index are checked at once and again later, because the popliteal artery may be torn even when the knee has gone back into place.",
+      "zh": "膝关节脱位或膝周骨折后，要马上检查足部脉搏和踝肱指数，过后再查一次，因为即使膝关节已经复位，腘动脉也可能已经撕裂。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The adductor canal is also used for a nerve block. Local anaesthetic placed around the saphenous nerve in the canal numbs the knee after surgery while leaving most of the quadriceps working.",
+      "zh": "收肌管还用来做神经阻滞：把局麻药注射在管内的隐神经周围，可以在术后给膝部镇痛，同时保留股四头肌的大部分力量。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "lfcn-kh",
+      "fc-tma",
+      "ac-tma",
+      "pa-kh",
+      "pf-tma",
+      "cfn-tma",
+      "tts-pp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Acupoints over the vessels and nerves",
+      "zh": "位于血管和神经表面的穴位"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Eight points of this limb sit directly over a pulse or a nerve trunk, so their locations are a useful check of surface anatomy. Other points of the region are in the hip, knee and ankle chapters.",
+      "zh": "下肢有八个穴位正好位于脉搏点或神经干的表面，所以它们的定位可以用来检验体表解剖。这一区域的其他穴位见髋、膝、踝各章。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-16"
+    },
+    {
+     "type": "acupoints",
+     "ids": [
+      "sp12",
+      "sp11",
+      "bl40",
+      "ki3",
+      "st42",
+      "lr3",
+      "sp6",
+      "bl60"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-gbt",
+      "a-who"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "review",
+   "title": {
+    "en": "Review",
+    "zh": "复习"
+   },
+   "overview": {
+    "en": "Six memory aids and ten questions with full answers cover the passages, the vessels, the nerves and the bedside checks of this chapter.",
+    "zh": "六条口诀和十道带完整答案的题目，覆盖本章的通道、血管、神经和床旁检查。"
+   },
+   "diagramIds": [],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Memory aids",
+      "zh": "记忆口诀"
+     }
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Femoral triangle from lateral to medial, NAVEL: Nerve, Artery, Vein, Empty space, Lymphatics. The empty space and the lymphatics are the femoral canal.",
+      "zh": "股三角由外到内，NAVEL：神经、动脉、静脉、空隙、淋巴。“空隙”和“淋巴”就是股管。"
+     },
+     "original": "股三角外到内：神、动、静、空、淋。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Borders of the femoral triangle, SAIL: Sartorius, Adductor longus, Inguinal Ligament.",
+      "zh": "股三角的边界，SAIL：缝匠肌、长收肌、腹股沟韧带。"
+     },
+     "original": "股三角三条边：上韧带，外缝匠，内长收。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Popliteal fossa from superficial to deep: nerve, vein, artery. The artery is deepest, against the bone.",
+      "zh": "腘窝由浅到深：神经、静脉、动脉。动脉最深，贴着骨面。"
+     },
+     "original": "腘窝浅到深：神、静、动。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Tarsal tunnel from front to back, \"Tom, Dick And Very Nervous Harry\": Tibialis posterior, flexor Digitorum longus, posterior tibial Artery, Vein, tibial Nerve, flexor Hallucis longus.",
+      "zh": "踝管从前到后，“Tom, Dick And Very Nervous Harry”：胫骨后肌腱、趾长屈肌腱、胫后动脉、静脉、胫神经、踇长屈肌腱。"
+     },
+     "original": "内踝后面排排坐：胫后、趾屈、动静脉，神经、踇屈在最后。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Cruciate anastomosis, FILM: First perforating artery, Inferior gluteal artery, Lateral circumflex and Medial circumflex femoral arteries.",
+      "zh": "十字吻合，FILM：第 1 穿动脉、臀下动脉、旋股外侧动脉、旋股内侧动脉。"
+     },
+     "original": "十字吻合四条：一穿、臀下、旋外、旋内。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Each superficial vein has a nerve beside it: great saphenous vein with the saphenous nerve, small saphenous vein with the sural nerve.",
+      "zh": "每条浅静脉旁边都有一条神经：大隐静脉配隐神经，小隐静脉配腓肠神经。"
+     },
+     "original": "大隐配隐神经，小隐配腓肠。"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "Questions",
+      "zh": "自测题"
+     }
+    },
+    {
+     "type": "quiz",
+     "ids": [
+      "q-llnv-triangle",
+      "q-llnv-pulse",
+      "q-llnv-canal",
+      "q-llnv-fossa",
+      "q-llnv-names",
+      "q-llnv-veins",
+      "q-llnv-pump",
+      "q-llnv-compartment",
+      "q-llnv-claudication",
+      "q-llnv-skin"
+     ]
+    }
+   ]
+  }
+ ],
+ "muscles": [
+  {
+   "id": "sartorius",
+   "name": {
+    "en": "Sartorius",
+    "zh": "缝匠肌"
+   },
+   "color": "#4f8a4a",
+   "letter": "Sa",
+   "origin": {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   "insertion": {
+    "en": "Upper medial surface of the tibia, as part of the pes anserinus",
+    "zh": "胫骨上端内侧面，参与构成鹅足"
+   },
+   "course": {
+    "en": "The sartorius originates from the anterior superior iliac spine, passes obliquely downward and medially across the front of the thigh and behind the medial femoral condyle, and inserts onto the upper medial surface of the tibia. It is innervated by the femoral nerve (L2–L3) and contributes to hip flexion, abduction and lateral rotation and to knee flexion.",
+    "zh": "缝匠肌起自髂前上棘，斜向内下方越过大腿前面，经股骨内侧髁后方，止于胫骨上端内侧面。它由股神经（L2–L3）支配，参与屈髋、髋外展和外旋，以及屈膝。"
+   },
+   "actions": {
+    "en": "Flexes, abducts and laterally rotates the hip and flexes the knee. In this chapter it matters as a wall: its medial border is the lateral border of the femoral triangle, and lower down it is the roof of the adductor canal.",
+    "zh": "屈髋、使髋外展和外旋，并屈膝。在本章里它的意义是“墙”：它的内侧缘是股三角的外侧界，再往下它是收肌管的顶。"
+   },
+   "innervation": {
+    "en": "Femoral nerve (L2–L3)",
+    "zh": "股神经（L2–L3）"
+   },
+   "sources": [
+    "m-sart-kh",
+    "ft-tma",
+    "ac-tma"
+   ],
+   "modelTermId": "sartorius",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-03",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "pectineus",
+   "name": {
+    "en": "Pectineus",
+    "zh": "耻骨肌"
+   },
+   "color": "#7a5aa6",
+   "letter": "Pe",
+   "origin": {
+    "en": "Pectineal line of the pubis",
+    "zh": "耻骨梳"
+   },
+   "insertion": {
+    "en": "Pectineal line of the femur, just below the lesser trochanter",
+    "zh": "股骨耻骨肌线，紧邻小转子下方"
+   },
+   "course": {
+    "en": "The pectineus originates from the pectineal line of the pubis, passes downward, laterally and backward in the floor of the femoral triangle, and inserts onto the pectineal line of the femur just below the lesser trochanter. It is innervated by the femoral nerve (L2–L3), sometimes with a branch of the obturator nerve, and contributes to hip adduction and flexion.",
+    "zh": "耻骨肌起自耻骨梳，在股三角的底部向外下后方走行，止于小转子下方的股骨耻骨肌线。它由股神经（L2–L3）支配，有时另有闭孔神经的分支，参与髋内收和屈髋。"
+   },
+   "actions": {
+    "en": "Adducts and flexes the hip. In this chapter it matters as the medial part of the floor of the femoral triangle: the femoral vein and the femoral canal lie on it.",
+    "zh": "使髋内收和屈曲。在本章里它的意义是股三角底的内侧部分：股静脉和股管就贴在它前面。"
+   },
+   "innervation": {
+    "en": "Femoral nerve (L2–L3); sometimes also a branch of the obturator nerve",
+    "zh": "股神经（L2–L3）；有时另有闭孔神经的分支"
+   },
+   "sources": [
+    "m-pect-kh",
+    "ft-tma",
+    "ft-kh"
+   ],
+   "modelTermId": "pectineus",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-03",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "adductor-longus",
+   "name": {
+    "en": "Adductor longus",
+    "zh": "长收肌"
+   },
+   "color": "#2b6c7c",
+   "letter": "AL",
+   "origin": {
+    "en": "Body of the pubis, below the pubic crest",
+    "zh": "耻骨体，耻骨嵴下方"
+   },
+   "insertion": {
+    "en": "Middle third of the linea aspera of the femur",
+    "zh": "股骨粗线中 1/3"
+   },
+   "course": {
+    "en": "The adductor longus originates from the body of the pubis below the pubic crest, passes downward and laterally as a fan-shaped belly, and inserts onto the middle third of the linea aspera of the femur. It is innervated by the anterior branch of the obturator nerve (L2–L4) and contributes to hip adduction.",
+    "zh": "长收肌起自耻骨嵴下方的耻骨体，以扇形肌腹向外下方走行，止于股骨粗线中 1/3。它由闭孔神经前支（L2–L4）支配，参与髋内收。"
+   },
+   "actions": {
+    "en": "Adducts the hip and helps to flex it. In this chapter it matters as a wall: its medial border is the medial border of the femoral triangle, and it is the upper part of the posterior wall of the adductor canal.",
+    "zh": "使髋内收，并协助屈髋。在本章里它的意义是“墙”：它的内侧缘是股三角的内侧界，它本身又是收肌管后壁的上段。"
+   },
+   "innervation": {
+    "en": "Anterior branch of the obturator nerve (L2–L4)",
+    "zh": "闭孔神经前支（L2–L4）"
+   },
+   "sources": [
+    "m-al-kh",
+    "ft-tma",
+    "ac-tma"
+   ],
+   "modelTermId": "adductor-longus",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-03",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "adductor-magnus",
+   "name": {
+    "en": "Adductor magnus",
+    "zh": "大收肌"
+   },
+   "color": "#a0527a",
+   "letter": "AM",
+   "origin": {
+    "en": "Adductor part: inferior pubic ramus and ischial ramus. Hamstring part: ischial tuberosity",
+    "zh": "收肌部：耻骨下支和坐骨支。腘绳肌部：坐骨结节"
+   },
+   "insertion": {
+    "en": "Adductor part: linea aspera and medial supracondylar line. Hamstring part: adductor tubercle of the femur",
+    "zh": "收肌部：股骨粗线和内侧髁上线。腘绳肌部：股骨收肌结节"
+   },
+   "course": {
+    "en": "The adductor magnus originates from the inferior pubic ramus, the ischial ramus and the ischial tuberosity, passes downward and laterally as the largest and deepest muscle of the medial thigh, and inserts onto the linea aspera, the medial supracondylar line and the adductor tubercle of the femur. It is innervated by the obturator nerve (L2–L4) and the tibial part of the sciatic nerve (L4) and contributes to hip adduction and extension.",
+    "zh": "大收肌起自耻骨下支、坐骨支和坐骨结节，作为大腿内侧最大、最深的肌肉向外下方走行，止于股骨粗线、内侧髁上线和收肌结节。它由闭孔神经（L2–L4）和坐骨神经的胫神经部（L4）支配，参与髋内收和伸髋。"
+   },
+   "actions": {
+    "en": "Adducts the hip; the hamstring part also extends it. In this chapter it matters twice: it is the lower part of the posterior wall of the adductor canal, and the gap between its two insertions is the adductor hiatus.",
+    "zh": "使髋内收；腘绳肌部还能伸髋。在本章里它有两层意义：它是收肌管后壁的下段；它两个止点之间的缺口就是收肌腱裂孔。"
+   },
+   "innervation": {
+    "en": "Adductor part: obturator nerve (L2–L4). Hamstring part: tibial part of the sciatic nerve (L4)",
+    "zh": "收肌部：闭孔神经（L2–L4）。腘绳肌部：坐骨神经的胫神经部（L4）"
+   },
+   "sources": [
+    "m-am-kh",
+    "ac-tma",
+    "ac-kh"
+   ],
+   "modelTermId": "adductor-magnus",
+   "modelUnavailableReason": null,
+   "diagramIds": [
+    "fig-03",
+    "fig-04"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "anterior-superior-iliac-spine",
+   "name": {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   "description": {
+    "en": "The anterior superior iliac spine is the front end of the iliac crest. The inguinal ligament and sartorius start here, and the lateral cutaneous nerve of the thigh enters the thigh just medial to it.",
+    "zh": "髂前上棘是髂嵴的前端。腹股沟韧带和缝匠肌都从这里起始，股外侧皮神经紧贴它的内侧进入大腿。"
+   },
+   "sources": [
+    "ft-tma",
+    "lfcn-kh"
+   ],
+   "modelTermId": "hip-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01"
+   ]
+  },
+  {
+   "id": "pubic-tubercle",
+   "name": {
+    "en": "Pubic tubercle",
+    "zh": "耻骨结节"
+   },
+   "description": {
+    "en": "The pubic tubercle is the small bump at the lateral end of the pubic crest where the inguinal ligament ends. A femoral hernia appears below and lateral to it; the great saphenous vein joins the femoral vein about 3 cm below and lateral to it.",
+    "zh": "耻骨结节是耻骨嵴外侧端的小隆起，腹股沟韧带止于此。股疝出现在它的外下方；大隐静脉在它外下方约 3 cm 处注入股静脉。"
+   },
+   "sources": [
+    "fc-tma",
+    "fv-kh"
+   ],
+   "modelTermId": "hip-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01"
+   ]
+  },
+  {
+   "id": "pubic-symphysis",
+   "name": {
+    "en": "Pubic symphysis",
+    "zh": "耻骨联合"
+   },
+   "description": {
+    "en": "The pubic symphysis is the midline joint between the two pubic bones. It is one end of the line used to find the femoral pulse.",
+    "zh": "耻骨联合是左右耻骨之间的正中关节。找股动脉搏动时，它是那条连线的一端。"
+   },
+   "sources": [
+    "art-tma",
+    "fa-kh"
+   ],
+   "modelTermId": "hip-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01"
+   ]
+  },
+  {
+   "id": "inguinal-ligament",
+   "name": {
+    "en": "Inguinal ligament",
+    "zh": "腹股沟韧带"
+   },
+   "description": {
+    "en": "The inguinal ligament runs from the anterior superior iliac spine to the pubic tubercle. It is the upper border of the femoral triangle; the external iliac vessels change their name to femoral as they pass beneath it.",
+    "zh": "腹股沟韧带从髂前上棘连到耻骨结节。它是股三角的上界；髂外血管从它深面穿过后改名为股血管。"
+   },
+   "sources": [
+    "ft-tma",
+    "fa-kh"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "This is a soft-tissue landmark, not a part of a bone, so the 3D model has no separate piece for it.",
+    "zh": "这是软组织标志，不是骨的一部分，3D 模型里没有对应的独立结构。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "mid-inguinal-point",
+   "name": {
+    "en": "Mid-inguinal point",
+    "zh": "腹股沟中点"
+   },
+   "description": {
+    "en": "The mid-inguinal point lies halfway between the anterior superior iliac spine and the pubic symphysis. The femoral artery enters the thigh here, so this is where the femoral pulse is felt.",
+    "zh": "腹股沟中点位于髂前上棘与耻骨联合连线的中点。股动脉在这里进入大腿，股动脉搏动就在这里摸。"
+   },
+   "sources": [
+    "art-tma",
+    "fa-kh"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "This is a soft-tissue landmark, not a part of a bone, so the 3D model has no separate piece for it.",
+    "zh": "这是软组织标志，不是骨的一部分，3D 模型里没有对应的独立结构。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-14"
+   ]
+  },
+  {
+   "id": "adductor-tubercle",
+   "name": {
+    "en": "Adductor tubercle",
+    "zh": "收肌结节"
+   },
+   "description": {
+    "en": "The adductor tubercle is the small bump at the top of the medial femoral condyle where the hamstring part of adductor magnus inserts. The adductor hiatus lies just above it.",
+    "zh": "收肌结节是股骨内侧髁上方的小隆起，大收肌的腘绳肌部止于此。收肌腱裂孔就在它的上方。"
+   },
+   "sources": [
+    "m-am-kh",
+    "ac-tma"
+   ],
+   "modelTermId": "femur",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "popliteal-surface-of-the-femur",
+   "name": {
+    "en": "Popliteal surface of the femur",
+    "zh": "股骨腘面"
+   },
+   "description": {
+    "en": "The popliteal surface of the femur is the flat triangle on the back of the lower femur. It is the upper part of the floor of the popliteal fossa, and the popliteal artery lies directly on it.",
+    "zh": "股骨腘面是股骨下端后面的三角形平面。它是腘窝底的上部，腘动脉直接贴在上面。"
+   },
+   "sources": [
+    "pf-tma",
+    "pa-kh"
+   ],
+   "modelTermId": "femur",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-05"
+   ]
+  },
+  {
+   "id": "head-of-the-fibula",
+   "name": {
+    "en": "Head of the fibula",
+    "zh": "腓骨头"
+   },
+   "description": {
+    "en": "The head of the fibula is the upper end of the fibula, felt below the lateral side of the knee. The tendon of biceps femoris inserts on it, and the common fibular nerve runs along that tendon to reach it.",
+    "zh": "腓骨头是腓骨的上端，在膝外侧下方可以摸到。股二头肌腱止于此，腓总神经沿这条肌腱走到这里。"
+   },
+   "sources": [
+    "cfn-tma",
+    "pf-tma"
+   ],
+   "modelTermId": "fibula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-05"
+   ]
+  },
+  {
+   "id": "neck-of-the-fibula",
+   "name": {
+    "en": "Neck of the fibula",
+    "zh": "腓骨颈"
+   },
+   "description": {
+    "en": "The neck of the fibula is the narrow part just below the head. The common fibular nerve winds around it against the bone, directly under the skin, and can be rolled under a finger.",
+    "zh": "腓骨颈是腓骨头下方变细的部分。腓总神经贴着骨面绕过这里，表面只有皮肤，用手指可以滚动到。"
+   },
+   "sources": [
+    "cfn-tma"
+   ],
+   "modelTermId": "fibula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-15"
+   ]
+  },
+  {
+   "id": "soleal-line",
+   "name": {
+    "en": "Soleal line",
+    "zh": "比目鱼肌线"
+   },
+   "description": {
+    "en": "The soleal line is the oblique ridge on the back of the upper tibia. Popliteus ends above it and soleus starts from it; the popliteal artery divides at the lower border of popliteus and its branches pass under the arch of soleus.",
+    "zh": "比目鱼肌线是胫骨上端后面的斜行骨嵴。腘肌止于它的上方，比目鱼肌起自这条线；腘动脉在腘肌下缘分叉，分支从比目鱼肌腱弓深面穿过。"
+   },
+   "sources": [
+    "pa-kh",
+    "tn-tma"
+   ],
+   "modelTermId": "tibia",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01"
+   ]
+  },
+  {
+   "id": "medial-malleolus",
+   "name": {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   "description": {
+    "en": "The medial malleolus is the lower end of the tibia on the inner side of the ankle. The great saphenous vein and the saphenous nerve pass in front of it; the tarsal tunnel with the posterior tibial artery and the tibial nerve lies behind it.",
+    "zh": "内踝是胫骨下端在踝内侧的突起。大隐静脉和隐神经从它前方经过；踝管连同胫后动脉和胫神经在它后方。"
+   },
+   "sources": [
+    "tt-tma",
+    "gsv-kh"
+   ],
+   "modelTermId": "tibia",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "lateral-malleolus",
+   "name": {
+    "en": "Lateral malleolus",
+    "zh": "外踝"
+   },
+   "description": {
+    "en": "The lateral malleolus is the lower end of the fibula on the outer side of the ankle. The small saphenous vein and the sural nerve pass behind it.",
+    "zh": "外踝是腓骨下端在踝外侧的突起。小隐静脉和腓肠神经从它后方经过。"
+   },
+   "sources": [
+    "ssv-kh",
+    "sural-kh"
+   ],
+   "modelTermId": "fibula",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-09"
+   ]
+  },
+  {
+   "id": "sustentaculum-tali",
+   "name": {
+    "en": "Sustentaculum tali",
+    "zh": "载距突"
+   },
+   "description": {
+    "en": "The sustentaculum tali is the shelf on the medial side of the calcaneus, about a finger breadth below the medial malleolus. The flexor retinaculum crosses above it and the tendon of flexor hallucis longus runs in a groove beneath it.",
+    "zh": "载距突是跟骨内侧的骨性搁板，在内踝下方约一横指处。屈肌支持带从它上方跨过，踇长屈肌腱走在它下面的沟里。"
+   },
+   "sources": [
+    "tt-tma"
+   ],
+   "modelTermId": "calcaneus",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model shows whole bones; this landmark has no separate marker. The link opens the bone that carries it.",
+    "zh": "3D 模型只显示整块骨，这个骨性标志暂无单独标记；链接打开它所在的那块骨。"
+   },
+   "diagramIds": [
+    "fig-07"
+   ]
+  }
+ ],
+ "acupoints": [
+  {
+   "id": "sp12",
+   "code": "SP12",
+   "name": {
+    "en": "Chongmen",
+    "zh": "冲门"
+   },
+   "location": {
+    "en": "Spleen Meridian of Foot-Taiyin. Translation of GB/T 12346-2021: In the groin, in the inguinal crease, lateral to the pulse of the external iliac artery.",
+    "zh": "足太阴脾经。在腹股沟，腹股沟斜纹中，髂外动脉搏动处的外侧。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the inguinal ligament; the femoral nerve on iliopsoas, lateral to the femoral artery and vein.",
+    "zh": "皮肤和皮下组织；腹股沟韧带；位于髂腰肌表面、股动静脉外侧的股神经。"
+   },
+   "target": {
+    "en": "The femoral nerve enters the thigh under the inguinal ligament, lateral to the femoral vessels and outside their sheath; this point marks that spot.",
+    "zh": "股神经在腹股沟韧带下方、股血管的外侧进入大腿，并且在股鞘之外；本穴标出的就是这个位置。"
+   },
+   "howToFind": {
+    "en": "Feel the pulse of the artery in the middle of the groin crease; the point is just lateral to the pulse.",
+    "zh": "在腹股沟横纹中部摸到动脉搏动，本穴在搏动点的外侧。"
+   },
+   "safety": {
+    "en": "The femoral nerve, artery and vein lie side by side under this point, in that order from lateral to medial. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "股神经、股动脉、股静脉在本穴深面并排，由外向内依次排列。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "ft-tma",
+    "fn-tma"
+   ]
+  },
+  {
+   "id": "sp11",
+   "code": "SP11",
+   "name": {
+    "en": "Jimen",
+    "zh": "箕门"
+   },
+   "location": {
+    "en": "Spleen Meridian of Foot-Taiyin. Translation of GB/T 12346-2021: On the medial side of the thigh, at the junction of the upper one third and lower two thirds of the line joining the medial end of the base of the patella with SP12 (Chongmen), at the angle between adductor longus and sartorius, where the arterial pulse is felt.",
+    "zh": "足太阴脾经。在股内侧，髌底内侧端与冲门（SP12）连线的上 1/3 与下 2/3 交点，长收肌与缝匠肌交角处的动脉搏动处。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue with the great saphenous vein nearby; the fascia lata; the angle between sartorius and adductor longus; the femoral artery and vein with the saphenous nerve, entering the adductor canal.",
+    "zh": "皮肤和皮下组织，附近有大隐静脉；阔筋膜；缝匠肌和长收肌之间的夹角；股动脉、股静脉和隐神经，由此进入收肌管。"
+   },
+   "target": {
+    "en": "The point lies at the apex of the femoral triangle, where sartorius crosses adductor longus and the femoral vessels pass under sartorius into the adductor canal.",
+    "zh": "本穴位于股三角的尖：缝匠肌在这里跨过长收肌，股血管从缝匠肌深面进入收肌管。"
+   },
+   "howToFind": {
+    "en": "Draw a line from SP12 in the groin to the medial end of the upper border of the patella. One third of the way down, feel for the pulse in the angle between sartorius and adductor longus.",
+    "zh": "从腹股沟的冲门（SP12）到髌骨上缘内侧端连一条线，在上 1/3 处，摸缝匠肌和长收肌夹角里的动脉搏动。"
+   },
+   "safety": {
+    "en": "The femoral artery and vein lie directly under this point. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "股动脉和股静脉就在本穴的深面。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "ft-tma",
+    "ac-tma"
+   ]
+  },
+  {
+   "id": "bl40",
+   "code": "BL40",
+   "name": {
+    "en": "Weizhong",
+    "zh": "委中"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. WHO 2008: On the posterior aspect of the knee, at the midpoint of the popliteal crease.",
+    "zh": "足太阳膀胱经。在膝后侧，腘横纹中点。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue with the end of the small saphenous vein; the popliteal fascia; fat with the tibial nerve, then the popliteal vein, then the popliteal artery; the capsule of the knee and popliteus.",
+    "zh": "皮肤和皮下组织，内有小隐静脉末段；腘筋膜；脂肪中依次是胫神经、腘静脉、腘动脉；膝关节囊和腘肌。"
+   },
+   "target": {
+    "en": "The point lies over the middle of the popliteal fossa, where the tibial nerve runs down the midline as the most superficial of the three main structures.",
+    "zh": "本穴位于腘窝正中；胫神经沿中线下行，是三个主要结构中最浅的一个。"
+   },
+   "howToFind": {
+    "en": "With the person lying face down and the knee slightly bent, find the crease behind the knee. The point is at its midpoint, between the biceps femoris tendon and the semitendinosus tendon.",
+    "zh": "俯卧、稍屈膝，找到膝后的横纹；本穴在横纹中点，股二头肌腱和半腱肌腱之间。"
+   },
+   "safety": {
+    "en": "The tibial nerve, popliteal vein and popliteal artery all pass through the middle of the fossa; the artery is the deepest. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "胫神经、腘静脉和腘动脉都从腘窝正中通过，动脉位置最深。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "pf-tma"
+   ]
+  },
+  {
+   "id": "ki3",
+   "code": "KI3",
+   "name": {
+    "en": "Taixi",
+    "zh": "太溪"
+   },
+   "location": {
+    "en": "Kidney Meridian of Foot-Shaoyin. Translation of GB/T 12346-2021: On the posteromedial side of the ankle, in the depression between the tip of the medial malleolus and the calcaneal tendon.",
+    "zh": "足少阴肾经。在踝后内侧，内踝尖与跟腱之间的凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue, supplied by the saphenous nerve and medial calcaneal branches; the flexor retinaculum; then the contents of the tarsal tunnel. From front to back these are the tendons of tibialis posterior and flexor digitorum longus, the posterior tibial artery and veins, the tibial nerve and the tendon of flexor hallucis longus.",
+    "zh": "皮肤和皮下组织，由隐神经和跟内侧支分布；屈肌支持带；再往深是踝管的内容物，从前到后依次是胫骨后肌腱、趾长屈肌腱、胫后动脉和静脉、胫神经、踇长屈肌腱。"
+   },
+   "target": {
+    "en": "The point lies over the tarsal tunnel, directly over the posterior tibial artery and the tibial nerve.",
+    "zh": "本穴位于踝管表面，正对胫后动脉和胫神经。"
+   },
+   "howToFind": {
+    "en": "Place a finger in the hollow midway between the tip of the medial malleolus and the calcaneal tendon; the pulse of the posterior tibial artery can usually be felt here.",
+    "zh": "把手指放在内踝尖和跟腱之间的凹陷中点，这里通常能摸到胫后动脉的搏动。"
+   },
+   "safety": {
+    "en": "The posterior tibial artery and the tibial nerve lie directly under the point. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "胫后动脉和胫神经就在本穴的正下方。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "tt-tma"
+   ]
+  },
+  {
+   "id": "st42",
+   "code": "ST42",
+   "name": {
+    "en": "Chongyang",
+    "zh": "冲阳"
+   },
+   "location": {
+    "en": "Stomach Meridian of Foot-Yangming. Translation of GB/T 12346-2021: On the dorsum of the foot, at the joint between the base of the second metatarsal bone and the intermediate cuneiform bone, where the dorsalis pedis artery can be felt.",
+    "zh": "足阳明胃经。在足背，第 2 跖骨基底部与中间楔状骨关节处，可触及足背动脉。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue with branches of the superficial fibular nerve; between the tendons of extensor hallucis longus and extensor digitorum longus; the dorsalis pedis artery with the deep fibular nerve on the tarsal bones.",
+    "zh": "皮肤和皮下组织，内有腓浅神经的分支；踇长伸肌腱和趾长伸肌腱之间；贴在跗骨上的足背动脉和腓深神经。"
+   },
+   "target": {
+    "en": "The point lies over the dorsalis pedis artery, at the place where the dorsalis pedis pulse is usually taken.",
+    "zh": "本穴位于足背动脉的表面，就是平时摸足背动脉搏动的位置。"
+   },
+   "howToFind": {
+    "en": "Find the tendon of extensor hallucis longus by lifting the big toe. The pulse is just lateral to that tendon on the highest part of the dorsum of the foot.",
+    "zh": "翘起大脚趾找到踇长伸肌腱。在足背最高处、紧靠这条肌腱的外侧可以摸到搏动。"
+   },
+   "safety": {
+    "en": "The dorsalis pedis artery and the deep fibular nerve lie directly under this point. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "足背动脉和腓深神经就在本穴的深面。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "dpa-kh",
+    "dfn-tma"
+   ]
+  },
+  {
+   "id": "lr3",
+   "code": "LR3",
+   "name": {
+    "en": "Taichong",
+    "zh": "太冲"
+   },
+   "location": {
+    "en": "Liver Meridian of Foot-Jueyin. Translation of GB/T 12346-2021: On the dorsum of the foot, between the first and second metatarsal bones, in the depression distal to the junction of their bases, or where the arterial pulse is felt. Note: slide the finger backward between the first and second metatarsals to the depression in front of their bases.",
+    "zh": "足厥阴肝经。在足背，第 1、2 跖骨间，跖骨底结合部前方凹陷中，或触及动脉搏动。注：从第 1、2 跖骨间向后推移至底部的凹陷中取穴。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the tendon of extensor hallucis brevis crossing obliquely; the first dorsal interosseous muscle between the two metatarsals. The terminal part of the deep fibular nerve and the dorsalis pedis artery run forward in this interval.",
+    "zh": "皮肤和皮下组织；斜行越过的踇短伸肌腱；两块跖骨之间的第 1 骨间背侧肌。腓深神经的终末部分和足背动脉在这个间隙内向前走。"
+   },
+   "target": {
+    "en": "The point lies over the first dorsal interosseous muscle, just distal to the tarsometatarsal (Lisfranc) joint line. The skin of the web space in front of it is the only skin supplied by the deep fibular nerve.",
+    "zh": "本穴位于第 1 骨间背侧肌表面，紧挨跗跖关节（Lisfranc 关节）线的远侧。它前方的趾蹼皮肤是腓深神经唯一支配的皮肤区。"
+   },
+   "howToFind": {
+    "en": "Slide a finger from the first web space backward along the gap between the first and second metatarsals until the bones meet and stop the finger.",
+    "zh": "手指从第 1 趾蹼沿第 1、2 跖骨之间的间隙向后推，直到两骨相接、手指被挡住。"
+   },
+   "safety": {
+    "en": "The dorsalis pedis artery and the deep fibular nerve lie in this interval. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "足背动脉和腓深神经在这个间隙内。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "dfn-tma",
+    "dpa-kh"
+   ]
+  },
+  {
+   "id": "sp6",
+   "code": "SP6",
+   "name": {
+    "en": "Sanyinjiao",
+    "zh": "三阴交"
+   },
+   "location": {
+    "en": "Spleen Meridian of Foot-Taiyin. Translation of GB/T 12346-2021: On the medial side of the leg, 3 cun above the tip of the medial malleolus, posterior to the medial border of the tibia. Note: 1 cun above KI8 (Jiaoxin).",
+    "zh": "足太阴脾经。在小腿内侧，内踝尖上 3 寸，胫骨内侧缘后际。注：交信（KI8）上 1 寸。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue, supplied by the saphenous nerve, with the great saphenous vein nearby; flexor digitorum longus on the back of the tibia; tibialis posterior deeper and more lateral; then the tibial nerve and the posterior tibial vessels, with flexor hallucis longus on the fibular side.",
+    "zh": "皮肤和皮下组织，由隐神经分布，大隐静脉在附近；胫骨后面的趾长屈肌；更深、更靠外的是胫骨后肌；再往深是胫神经和胫后血管，踇长屈肌在腓骨一侧。"
+   },
+   "target": {
+    "en": "The point lies over the lower part of flexor digitorum longus, on the posteromedial border of the tibia. This border is also where the ache of medial tibial stress syndrome is felt.",
+    "zh": "本穴位于趾长屈肌下部表面、胫骨后内侧缘。胫骨内侧应力综合征的酸痛也出现在这条骨缘上。"
+   },
+   "howToFind": {
+    "en": "Place four fingers together above the tip of the medial malleolus; the point is at the upper edge of the hand, in the soft tissue just behind the edge of the tibia.",
+    "zh": "四指并拢放在内踝尖上方，手的上缘处、紧贴胫骨后缘的软组织中就是本穴。"
+   },
+   "safety": {
+    "en": "The tibial nerve and the posterior tibial artery and veins lie deep to the flexor muscles here; the great saphenous vein and saphenous nerve are superficial. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "胫神经和胫后动、静脉在此处屈肌的深面；大隐静脉和隐神经在浅层。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "gsv-kh",
+    "tn-tma"
+   ]
+  },
+  {
+   "id": "bl60",
+   "code": "BL60",
+   "name": {
+    "en": "Kunlun",
+    "zh": "昆仑"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. Translation of GB/T 12346-2021: On the posterolateral side of the ankle, in the depression between the tip of the lateral malleolus and the calcaneal tendon.",
+    "zh": "足太阳膀胱经。在踝后外侧，外踝尖与跟腱之间的凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue, in which the sural nerve and the small saphenous vein pass behind the lateral malleolus; loose fatty tissue in front of the calcaneal tendon. The tendons of fibularis longus and brevis lie just in front, against the back of the malleolus.",
+    "zh": "皮肤和皮下组织，腓肠神经和小隐静脉在这一层经过外踝后方；跟腱前方的疏松脂肪组织。腓骨长肌腱和腓骨短肌腱就在前方，紧贴外踝后面。"
+   },
+   "target": {
+    "en": "The point lies in the lateral retromalleolar hollow, between the fibular tendons in front and the calcaneal tendon behind.",
+    "zh": "本穴位于外踝后方的凹陷，前面是腓骨肌腱，后面是跟腱。"
+   },
+   "howToFind": {
+    "en": "Place a finger in the hollow midway between the tip of the lateral malleolus and the calcaneal tendon. KI3 lies in the matching hollow on the medial side.",
+    "zh": "把手指放在外踝尖和跟腱之间的凹陷中点。太溪（KI3）在内侧对应的凹陷里。"
+   },
+   "safety": {
+    "en": "The sural nerve and the small saphenous vein run through this hollow. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "腓肠神经和小隐静脉从这个凹陷经过。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt",
+    "a-who",
+    "ssv-kh",
+    "sural-kh"
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "fig-01",
+   "file": "figures/01-骨性标志与五处通道.svg",
+   "alt": {
+    "en": "Bony landmarks and the five passages of the lower limb (right side)",
+    "zh": "下肢的骨性标志与五处通道（右侧）"
+   },
+   "caption": {
+    "en": "Bony landmarks and the five passages of the lower limb (right side)",
+    "zh": "下肢的骨性标志与五处通道（右侧）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior superior iliac spine",
+      "zh": "髂前上棘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Greater trochanter",
+      "zh": "大转子"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Patella",
+      "zh": "髌骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Head of the fibula",
+      "zh": "腓骨头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Neck of the fibula",
+      "zh": "腓骨颈"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral malleolus",
+      "zh": "外踝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inguinal ligament",
+      "zh": "腹股沟韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mid-inguinal point",
+      "zh": "腹股沟中点（髂前上棘与耻骨联合连线中点）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pubic tubercle",
+      "zh": "耻骨结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "1  Femoral triangle",
+      "zh": "① 股三角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "2  Adductor canal",
+      "zh": "② 收肌管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor tubercle",
+      "zh": "收肌结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial tuberosity",
+      "zh": "胫骨粗隆"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior tibial artery",
+      "zh": "胫前动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial malleolus",
+      "zh": "内踝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ischial tuberosity",
+      "zh": "坐骨结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Linea aspera (back of the femur)",
+      "zh": "股骨粗线（股骨后面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "3  Popliteal fossa",
+      "zh": "③ 腘窝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "4  Compartments of the leg",
+      "zh": "④ 小腿骨筋膜鞘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibular artery",
+      "zh": "腓动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Calcaneal tuberosity",
+      "zh": "跟骨结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery",
+      "zh": "腘动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial artery",
+      "zh": "胫后动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "5  Tarsal tunnel",
+      "zh": "⑤ 踝管"
+     }
+    }
+   ],
+   "sources": [
+    "ft-tma",
+    "ac-tma",
+    "pf-tma",
+    "tt-tma"
+   ]
+  },
+  {
+   "id": "fig-02",
+   "file": "figures/02-股三角的边界与内容.svg",
+   "alt": {
+    "en": "Femoral triangle: borders and contents",
+    "zh": "股三角：边界与内容"
+   },
+   "caption": {
+    "en": "Femoral triangle: borders and contents",
+    "zh": "股三角：边界与内容"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior superior iliac spine",
+      "zh": "髂前上棘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral nerve",
+      "zh": "股神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Iliopsoas (floor)",
+      "zh": "髂腰肌（底）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sartorius (lateral border)",
+      "zh": "缝匠肌（外侧界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep artery of the thigh",
+      "zh": "股深动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Apex, leading into the adductor canal",
+      "zh": "尖，向下通入收肌管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inguinal ligament (base)",
+      "zh": "腹股沟韧带（底边，上界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery",
+      "zh": "股动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral canal with deep inguinal nodes",
+      "zh": "股管与腹股沟深淋巴结"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral vein",
+      "zh": "股静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pubic tubercle",
+      "zh": "耻骨结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pectineus (floor)",
+      "zh": "耻骨肌（底）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great saphenous vein",
+      "zh": "大隐静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor longus (medial border and floor)",
+      "zh": "长收肌（内侧界和底）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Base (superior): inguinal ligament.",
+      "zh": "底边（上界）：腹股沟韧带。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral: medial border of sartorius.",
+      "zh": "外侧界：缝匠肌内侧缘。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial: medial border of adductor longus.",
+      "zh": "内侧界：长收肌内侧缘。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Roof: fascia lata, superficial fascia and skin.",
+      "zh": "顶：阔筋膜、浅筋膜和皮肤。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral nerve, outside the femoral sheath.",
+      "zh": "股神经，在股鞘之外。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery, at the mid-inguinal point.",
+      "zh": "股动脉，位于腹股沟中点。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral vein, which receives the great saphenous vein.",
+      "zh": "股静脉，接受大隐静脉。"
+     }
+    }
+   ],
+   "sources": [
+    "ft-tma",
+    "ft-kh",
+    "fc-tma"
+   ]
+  },
+  {
+   "id": "fig-03",
+   "file": "figures/03-四块边界肌起点与止点.svg",
+   "alt": {
+    "en": "Origins and insertions of the four muscles that wall the passages of the thigh",
+    "zh": "围成大腿通道的四块肌：起点与止点"
+   },
+   "caption": {
+    "en": "Origins and insertions of the four muscles that wall the passages of the thigh",
+    "zh": "围成大腿通道的四块肌：起点与止点"
+   },
+   "labels": [
+    {
+     "kind": "origin",
+     "muscleId": "sartorius",
+     "text": {
+      "en": "Origin: anterior superior iliac spine",
+      "zh": "起点：髂前上棘"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "sartorius",
+     "text": {
+      "en": "Insertion: upper medial surface of the tibia (pes anserinus)",
+      "zh": "止点：胫骨上端内侧面（鹅足）"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "pectineus",
+     "text": {
+      "en": "Origin: pectineal line of the pubis",
+      "zh": "起点：耻骨梳"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "pectineus",
+     "text": {
+      "en": "Insertion: pectineal line of the femur, below the lesser trochanter",
+      "zh": "止点：股骨耻骨肌线，小转子下方"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "adductor-longus",
+     "text": {
+      "en": "Origin: body of the pubis, below the pubic crest",
+      "zh": "起点：耻骨体，耻骨嵴下方"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "adductor-longus",
+     "text": {
+      "en": "Insertion: middle third of the linea aspera",
+      "zh": "止点：股骨粗线中 1/3"
+     }
+    },
+    {
+     "kind": "origin",
+     "muscleId": "adductor-magnus",
+     "text": {
+      "en": "Origin: ischiopubic ramus and ischial tuberosity",
+      "zh": "起点：坐骨耻骨支和坐骨结节"
+     }
+    },
+    {
+     "kind": "insertion",
+     "muscleId": "adductor-magnus",
+     "text": {
+      "en": "Insertion: linea aspera and adductor tubercle of the femur",
+      "zh": "止点：股骨粗线和收肌结节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery, in front of the muscle",
+      "zh": "股动脉，在大收肌前方"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor hiatus",
+      "zh": "收肌腱裂孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery",
+      "zh": "腘动脉"
+     }
+    }
+   ],
+   "sources": [
+    "m-sart-kh",
+    "m-pect-kh",
+    "m-al-kh",
+    "m-am-kh"
+   ]
+  },
+  {
+   "id": "fig-04",
+   "file": "figures/04-收肌管走行与大腿横断面.svg",
+   "alt": {
+    "en": "Adductor canal: course in the thigh and a section through the middle of the thigh",
+    "zh": "收肌管：在大腿内的走行与大腿中部横断面"
+   },
+   "caption": {
+    "en": "Adductor canal: course in the thigh and a section through the middle of the thigh",
+    "zh": "收肌管：在大腿内的走行与大腿中部横断面"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sartorius (roof)",
+      "zh": "缝匠肌（顶）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Level of the section",
+      "zh": "横断面的高度"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vastus medialis",
+      "zh": "股内侧肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor hiatus",
+      "zh": "收肌腱裂孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery",
+      "zh": "股动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Apex of the femoral triangle",
+      "zh": "股三角的尖"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral vein",
+      "zh": "股静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor longus",
+      "zh": "长收肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Saphenous nerve",
+      "zh": "隐神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor magnus",
+      "zh": "大收肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vastus medialis (anterolateral wall)",
+      "zh": "股内侧肌（前外侧壁）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femur",
+      "zh": "股骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep artery of the thigh",
+      "zh": "股深动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sciatic nerve",
+      "zh": "坐骨神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great saphenous vein",
+      "zh": "大隐静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor longus (posterior wall)",
+      "zh": "长收肌（后壁）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor magnus (posterior wall)",
+      "zh": "大收肌（后壁）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery and femoral vein: both leave through the adductor hiatus and become the popliteal vessels.",
+      "zh": "股动脉和股静脉：都从收肌腱裂孔穿出，改名为腘动脉和腘静脉。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nerve to vastus medialis and the descending genicular artery (not drawn).",
+      "zh": "股内侧肌支和膝降动脉（图中未画）。"
+     }
+    }
+   ],
+   "sources": [
+    "ac-tma",
+    "ac-kh"
+   ]
+  },
+  {
+   "id": "fig-05",
+   "file": "figures/05-腘窝的边界与内容.svg",
+   "alt": {
+    "en": "Popliteal fossa: borders and contents (right knee, posterior view)",
+    "zh": "腘窝：边界与内容（右膝，后面观）"
+   },
+   "caption": {
+    "en": "Popliteal fossa: borders and contents (right knee, posterior view)",
+    "zh": "腘窝：边界与内容（右膝，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Semimembranosus and semitendinosus",
+      "zh": "半膜肌和半腱肌（上内侧界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal vein",
+      "zh": "腘静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery (deepest)",
+      "zh": "腘动脉（最深）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial sural cutaneous nerve",
+      "zh": "腓肠内侧皮神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial head of gastrocnemius",
+      "zh": "腓肠肌内侧头（下内侧界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Small saphenous vein",
+      "zh": "小隐静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sciatic nerve",
+      "zh": "坐骨神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Biceps femoris",
+      "zh": "股二头肌（上外侧界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial nerve (most superficial)",
+      "zh": "胫神经（最浅）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Common fibular nerve",
+      "zh": "腓总神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral head of gastrocnemius and plantaris",
+      "zh": "腓肠肌外侧头和跖肌（下外侧界）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Head of the fibula",
+      "zh": "腓骨头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sural communicating branch",
+      "zh": "腓肠交通支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper medial: semimembranosus and semitendinosus.",
+      "zh": "上内侧：半膜肌和半腱肌。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper lateral: biceps femoris.",
+      "zh": "上外侧：股二头肌。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lower medial: medial head of gastrocnemius.",
+      "zh": "下内侧：腓肠肌内侧头。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Roof: popliteal fascia and skin.",
+      "zh": "顶：腘筋膜和皮肤。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial nerve and, laterally, the common fibular nerve.",
+      "zh": "胫神经；外侧是腓总神经。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal vein.",
+      "zh": "腘静脉。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery, against the capsule of the knee.",
+      "zh": "腘动脉，紧贴膝关节囊。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Also: small saphenous vein, popliteal lymph nodes, fat.",
+      "zh": "还有：小隐静脉、腘淋巴结、脂肪。"
+     }
+    }
+   ],
+   "sources": [
+    "pf-tma",
+    "pf-kh"
+   ]
+  },
+  {
+   "id": "fig-06",
+   "file": "figures/06-小腿骨筋膜鞘与神经血管束.svg",
+   "alt": {
+    "en": "Compartments of the leg and their neurovascular bundles",
+    "zh": "小腿骨筋膜鞘与其中的神经血管束"
+   },
+   "caption": {
+    "en": "Compartments of the leg and their neurovascular bundles",
+    "zh": "小腿骨筋膜鞘与其中的神经血管束"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior compartment",
+      "zh": "前骨筋膜鞘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep fibular nerve and anterior tibial artery",
+      "zh": "腓深神经和胫前动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superficial fibular nerve",
+      "zh": "腓浅神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibula",
+      "zh": "腓骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral compartment",
+      "zh": "外侧骨筋膜鞘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibular artery",
+      "zh": "腓动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superficial posterior compartment",
+      "zh": "后骨筋膜鞘浅部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibia",
+      "zh": "胫骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great saphenous vein and saphenous nerve",
+      "zh": "大隐静脉和隐神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep posterior compartment",
+      "zh": "后骨筋膜鞘深部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse intermuscular septum",
+      "zh": "小腿横肌间隔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial nerve and posterior tibial artery",
+      "zh": "胫神经和胫后动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Small saphenous vein and sural nerve",
+      "zh": "小隐静脉和腓肠神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep fibular nerve; anterior tibial artery and veins.",
+      "zh": "腓深神经；胫前动脉和静脉。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibularis longus and brevis.",
+      "zh": "腓骨长肌和腓骨短肌。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Gastrocnemius, soleus, plantaris.",
+      "zh": "腓肠肌、比目鱼肌、跖肌。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Branches of the tibial nerve; sural arteries.",
+      "zh": "胫神经的分支；腓肠动脉。"
+     }
+    }
+   ],
+   "sources": [
+    "comp-wiki",
+    "ata-kh",
+    "pta-kh"
+   ]
+  },
+  {
+   "id": "fig-07",
+   "file": "figures/07-踝管内容.svg",
+   "alt": {
+    "en": "Tarsal tunnel: what passes behind the medial malleolus (right ankle, medial view)",
+    "zh": "踝管：内踝后方通过的结构（右踝，内侧面观）"
+   },
+   "caption": {
+    "en": "Tarsal tunnel: what passes behind the medial malleolus (right ankle, medial view)",
+    "zh": "踝管：内踝后方通过的结构（右踝，内侧面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great saphenous vein",
+      "zh": "大隐静脉，在内踝前方"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "2  Flexor digitorum longus tendon",
+      "zh": "② 趾长屈肌腱"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "1  Tibialis posterior tendon",
+      "zh": "① 胫骨后肌腱"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial malleolus",
+      "zh": "内踝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Navicular",
+      "zh": "足舟骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial plantar artery and nerve",
+      "zh": "足底内侧动脉和神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Calcaneal tendon",
+      "zh": "跟腱"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "4  Tibial nerve",
+      "zh": "④ 胫神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "3  Posterior tibial artery and veins",
+      "zh": "③ 胫后动脉和静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "5  Flexor hallucis longus tendon",
+      "zh": "⑤ 踇长屈肌腱"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flexor retinaculum (roof)",
+      "zh": "屈肌支持带（顶）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral plantar artery and nerve",
+      "zh": "足底外侧动脉和神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Calcaneus",
+      "zh": "跟骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibialis posterior tendon.",
+      "zh": "胫骨后肌腱。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flexor digitorum longus tendon.",
+      "zh": "趾长屈肌腱。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial artery and veins.",
+      "zh": "胫后动脉和静脉。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial nerve.",
+      "zh": "胫神经。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Flexor hallucis longus tendon.",
+      "zh": "踇长屈肌腱。"
+     }
+    }
+   ],
+   "sources": [
+    "tt-tma"
+   ]
+  },
+  {
+   "id": "fig-08",
+   "file": "figures/08-下肢动脉.svg",
+   "alt": {
+    "en": "Arteries of the lower limb: from the inguinal ligament to the foot (right side)",
+    "zh": "下肢动脉：从腹股沟韧带到足（右侧）"
+   },
+   "caption": {
+    "en": "Arteries of the lower limb: from the inguinal ligament to the foot (right side)",
+    "zh": "下肢动脉：从腹股沟韧带到足（右侧）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral circumflex femoral artery",
+      "zh": "旋股外侧动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep artery of the thigh",
+      "zh": "股深动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Perforating arteries",
+      "zh": "穿动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior tibial artery",
+      "zh": "胫前动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inguinal ligament",
+      "zh": "腹股沟韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery",
+      "zh": "股动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Adductor hiatus",
+      "zh": "收肌腱裂孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dorsalis pedis artery",
+      "zh": "足背动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery",
+      "zh": "腘动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial artery",
+      "zh": "胫后动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial malleolus",
+      "zh": "内踝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Genicular arteries",
+      "zh": "膝动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibular artery",
+      "zh": "腓动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Plantar arteries and plantar arch",
+      "zh": "足底动脉和足底弓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "The femoral artery runs through the adductor canal.",
+      "zh": "股动脉穿过收肌管。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "It divides at the lower border of popliteus.",
+      "zh": "在腘肌下缘分叉。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "The fibular artery runs down behind the fibula.",
+      "zh": "腓动脉沿腓骨后方下行。"
+     }
+    }
+   ],
+   "sources": [
+    "art-tma",
+    "fa-kh",
+    "pa-kh"
+   ]
+  },
+  {
+   "id": "fig-09",
+   "file": "figures/09-下肢静脉与淋巴结.svg",
+   "alt": {
+    "en": "Veins and lymph nodes of the lower limb: superficial and deep (right side)",
+    "zh": "下肢静脉与淋巴结：浅层和深层（右侧）"
+   },
+   "caption": {
+    "en": "Veins and lymph nodes of the lower limb: superficial and deep (right side)",
+    "zh": "下肢静脉与淋巴结：浅层和深层（右侧）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superficial inguinal lymph nodes",
+      "zh": "腹股沟浅淋巴结"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral vein (deep)",
+      "zh": "股静脉（深）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior tibial veins (deep)",
+      "zh": "胫前静脉（深）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dorsal venous arch",
+      "zh": "足背静脉弓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Saphenous opening",
+      "zh": "隐静脉裂孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great saphenous vein (superficial)",
+      "zh": "大隐静脉（浅）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial condyle of the femur",
+      "zh": "股骨内侧髁"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial malleolus",
+      "zh": "内踝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal vein (deep)",
+      "zh": "腘静脉（深）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal lymph nodes",
+      "zh": "腘淋巴结"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial veins (deep)",
+      "zh": "胫后静脉（深）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Small saphenous vein (superficial)",
+      "zh": "小隐静脉（浅）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibular veins (deep)",
+      "zh": "腓静脉（深）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral malleolus",
+      "zh": "外踝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Passes behind the medial condyle of the femur.",
+      "zh": "经股骨内侧髁后方。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ascends the medial side of the thigh.",
+      "zh": "沿大腿内侧上行。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ascends the back of the leg with the sural nerve.",
+      "zh": "伴腓肠神经沿小腿后面上行。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Passes between the two heads of gastrocnemius.",
+      "zh": "从腓肠肌两头之间穿过。"
+     }
+    }
+   ],
+   "sources": [
+    "ven-tma",
+    "gsv-kh",
+    "ssv-kh",
+    "lym-tma"
+   ]
+  },
+  {
+   "id": "fig-10",
+   "file": "figures/10-下肢神经及其伴行血管.svg",
+   "alt": {
+    "en": "Nerves of the lower limb and the vessels they travel with (right side)",
+    "zh": "下肢神经及其伴行的血管（右侧）"
+   },
+   "caption": {
+    "en": "Nerves of the lower limb and the vessels they travel with (right side)",
+    "zh": "下肢神经及其伴行的血管（右侧）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral nerve",
+      "zh": "股神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral cutaneous nerve of the thigh",
+      "zh": "股外侧皮神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Common fibular nerve",
+      "zh": "腓总神经（绕腓骨颈）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superficial fibular nerve",
+      "zh": "腓浅神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep fibular nerve",
+      "zh": "腓深神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery",
+      "zh": "股动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Saphenous nerve (adductor canal)",
+      "zh": "隐神经（收肌管内）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Saphenous nerve (medial leg)",
+      "zh": "隐神经（小腿内侧）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great saphenous vein",
+      "zh": "大隐静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sciatic nerve",
+      "zh": "坐骨神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial nerve",
+      "zh": "胫神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial artery",
+      "zh": "胫后动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Piriformis",
+      "zh": "梨状肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior femoral cutaneous nerve",
+      "zh": "股后皮神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sural nerve",
+      "zh": "腓肠神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Leaves the pelvis below piriformis.",
+      "zh": "从梨状肌下方出骨盆。"
+     }
+    }
+   ],
+   "sources": [
+    "fn-tma",
+    "sn-tma",
+    "tn-tma",
+    "cfn-tma"
+   ]
+  },
+  {
+   "id": "fig-11",
+   "file": "figures/11-下肢皮神经分布.svg",
+   "alt": {
+    "en": "Cutaneous nerves of the lower limb: which nerve supplies which skin (right side)",
+    "zh": "下肢皮神经：哪条神经管哪片皮肤（右侧）"
+   },
+   "caption": {
+    "en": "Cutaneous nerves of the lower limb: which nerve supplies which skin (right side)",
+    "zh": "下肢皮神经：哪条神经管哪片皮肤（右侧）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral cutaneous nerve of the thigh",
+      "zh": "股外侧皮神经（L2–L3）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior cutaneous branches (femoral nerve)",
+      "zh": "股神经前皮支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral sural cutaneous nerve",
+      "zh": "腓肠外侧皮神经（腓总神经）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superficial fibular nerve",
+      "zh": "腓浅神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep fibular nerve: first web space",
+      "zh": "腓深神经：第 1 趾蹼"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Genitofemoral and ilio-inguinal nerves",
+      "zh": "生殖股神经股支和髂腹股沟神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cutaneous branch of the obturator nerve",
+      "zh": "闭孔神经皮支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Saphenous nerve (femoral)",
+      "zh": "隐神经（股神经）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial calcaneal branches (tibial nerve)",
+      "zh": "胫神经跟内侧支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior cutaneous nerve of the thigh (S1–S3)",
+      "zh": "股后皮神经（S1–S3）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sural nerve (tibial and common fibular)",
+      "zh": "腓肠神经（胫神经和腓总神经）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial calcaneal branches of the tibial nerve: the heel.",
+      "zh": "胫神经跟内侧支：足跟。"
+     }
+    }
+   ],
+   "sources": [
+    "cut-tma"
+   ]
+  },
+  {
+   "id": "fig-12",
+   "file": "figures/12-小腿肌泵.svg",
+   "alt": {
+    "en": "Calf muscle pump: how walking empties the veins of the leg",
+    "zh": "小腿肌泵：走路怎样把小腿静脉里的血排空"
+   },
+   "caption": {
+    "en": "Calf muscle pump: how walking empties the veins of the leg",
+    "zh": "小腿肌泵：走路怎样把小腿静脉里的血排空"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skin",
+      "zh": "皮肤"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superficial vein",
+      "zh": "浅静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep fascia",
+      "zh": "深筋膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep vein between the muscles",
+      "zh": "肌肉之间的深静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Perforating vein",
+      "zh": "穿静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Valve",
+      "zh": "静脉瓣"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Calf muscle",
+      "zh": "小腿肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Standing still: about 60 to 90 mmHg.",
+      "zh": "站立不动：约 60 到 90 mmHg。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Walking: falls by more than 60 percent, to about 30 to 40 mmHg.",
+      "zh": "行走时：下降 60% 以上，降到约 30 到 40 mmHg。"
+     }
+    }
+   ],
+   "sources": [
+    "pump-pmc"
+   ]
+  },
+  {
+   "id": "fig-13",
+   "file": "figures/13-髋周与膝周侧支通路.svg",
+   "alt": {
+    "en": "Collateral routes around the hip and the knee (right side, posterior view)",
+    "zh": "髋周和膝周的侧支通路（右侧，后面观）"
+   },
+   "caption": {
+    "en": "Collateral routes around the hip and the knee (right side, posterior view)",
+    "zh": "髋周和膝周的侧支通路（右侧，后面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior gluteal artery",
+      "zh": "臀下动脉（来自髂内动脉）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial circumflex femoral artery",
+      "zh": "旋股内侧动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep artery of the thigh",
+      "zh": "股深动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Greater trochanter",
+      "zh": "大转子"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral circumflex femoral artery",
+      "zh": "旋股外侧动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Level of the lesser trochanter: the four vessels meet",
+      "zh": "小转子水平：四条血管在此相接"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "First perforating artery",
+      "zh": "第 1 穿动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior medial genicular artery",
+      "zh": "膝上内侧动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery",
+      "zh": "腘动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior medial genicular artery",
+      "zh": "膝下内侧动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Descending branch, lateral circumflex",
+      "zh": "旋股外侧动脉降支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior lateral genicular artery",
+      "zh": "膝上外侧动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior lateral genicular artery",
+      "zh": "膝下外侧动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Collaterals enlarge slowly. They help in gradual narrowing, but not when an artery is torn or blocked suddenly.",
+      "zh": "侧支是慢慢变粗的。动脉逐渐狭窄时有用；动脉突然断裂或阻塞时来不及代偿。"
+     }
+    }
+   ],
+   "sources": [
+    "cruc-kh",
+    "genic-wiki"
+   ]
+  },
+  {
+   "id": "fig-14",
+   "file": "figures/14-下肢脉搏与踝肱指数.svg",
+   "alt": {
+    "en": "Four pulses of the lower limb and the ankle-brachial index",
+    "zh": "下肢四处脉搏与踝肱指数"
+   },
+   "caption": {
+    "en": "Four pulses of the lower limb and the ankle-brachial index",
+    "zh": "下肢四处脉搏与踝肱指数"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inguinal ligament",
+      "zh": "腹股沟韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery",
+      "zh": "股动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior tibial artery",
+      "zh": "胫前动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral pulse",
+      "zh": "股动脉搏动"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dorsalis pedis pulse",
+      "zh": "足背动脉搏动"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial pulse",
+      "zh": "胫后动脉搏动"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial malleolus",
+      "zh": "内踝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal pulse",
+      "zh": "腘动脉搏动"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial artery",
+      "zh": "胫后动脉"
+     }
+    }
+   ],
+   "sources": [
+    "art-tma",
+    "abi-pp"
+   ]
+  },
+  {
+   "id": "fig-15",
+   "file": "figures/15-下肢神经血管易受压位置.svg",
+   "alt": {
+    "en": "Tight places: where nerves and vessels of the lower limb get trapped",
+    "zh": "狭窄处：下肢神经血管容易受压的位置"
+   },
+   "caption": {
+    "en": "Tight places: where nerves and vessels of the lower limb get trapped",
+    "zh": "狭窄处：下肢神经血管容易受压的位置"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral femoral cutaneous nerve",
+      "zh": "股外侧皮神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Common fibular nerve",
+      "zh": "腓骨颈处的腓总神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep fibular nerve",
+      "zh": "腓深神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inguinal ligament",
+      "zh": "腹股沟韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery",
+      "zh": "股动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Saphenous nerve",
+      "zh": "隐神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior compartment of the leg",
+      "zh": "小腿前骨筋膜鞘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sciatic nerve",
+      "zh": "坐骨神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial nerve behind the medial malleolus",
+      "zh": "内踝后方的胫神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery",
+      "zh": "腘动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior tibial artery",
+      "zh": "胫后动脉"
+     }
+    }
+   ],
+   "sources": [
+    "lfcn-kh",
+    "fc-tma",
+    "ac-tma",
+    "pa-kh",
+    "cfn-tma",
+    "cs-pp",
+    "tts-pp"
+   ]
+  },
+  {
+   "id": "fig-16",
+   "file": "figures/16-下肢血管神经表面的穴位.svg",
+   "alt": {
+    "en": "Eight acupoints that lie over the vessels and nerves of the lower limb",
+    "zh": "位于下肢血管和神经表面的八个穴位"
+   },
+   "caption": {
+    "en": "Eight acupoints that lie over the vessels and nerves of the lower limb",
+    "zh": "位于下肢血管和神经表面的八个穴位"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral nerve",
+      "zh": "股神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep fibular nerve",
+      "zh": "腓深神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inguinal ligament",
+      "zh": "腹股沟韧带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Femoral artery",
+      "zh": "股动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dorsalis pedis artery",
+      "zh": "足背动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tibial nerve",
+      "zh": "胫神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great saphenous vein",
+      "zh": "大隐静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Popliteal artery",
+      "zh": "腘动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Small saphenous vein",
+      "zh": "小隐静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sural nerve",
+      "zh": "腓肠神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "KI3 Taixi: posterior tibial artery and tibial nerve.",
+      "zh": "KI3 太溪：胫后动脉和胫神经。"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "BL60 Kunlun: small saphenous vein and sural nerve.",
+      "zh": "BL60 昆仑：小隐静脉和腓肠神经。"
+     }
+    }
+   ],
+   "sources": [
+    "a-gbt",
+    "a-who"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "q-llnv-triangle",
+   "question": {
+    "en": "What are the borders and the contents of the femoral triangle?",
+    "zh": "股三角的边界和内容是什么？"
+   },
+   "answer": {
+    "en": "The base is the inguinal ligament, the lateral border is the medial border of sartorius, and the medial border is the medial border of adductor longus. The floor is iliopsoas, pectineus and adductor longus, and the roof is the fascia lata. From lateral to medial it holds the femoral nerve, the femoral artery, the femoral vein and the femoral canal with its lymph node. The artery, the vein and the canal lie inside the femoral sheath; the nerve lies outside it.",
+    "zh": "底边是腹股沟韧带，外侧界是缝匠肌的内侧缘，内侧界是长收肌的内侧缘。底是髂腰肌、耻骨肌和长收肌，顶是阔筋膜。内容由外到内是股神经、股动脉、股静脉和含淋巴结的股管。动脉、静脉和股管在股鞘内，神经在股鞘外。"
+   },
+   "sources": [
+    "ft-tma",
+    "ft-kh"
+   ]
+  },
+  {
+   "id": "q-llnv-pulse",
+   "question": {
+    "en": "Where exactly is the femoral pulse, and what lies on each side of it?",
+    "zh": "股动脉搏动的准确位置在哪里？它两侧各是什么？"
+   },
+   "answer": {
+    "en": "The femoral pulse is felt just below the inguinal ligament at the mid-inguinal point, halfway between the anterior superior iliac spine and the pubic symphysis. The femoral nerve lies a finger breadth lateral to it, and the femoral vein a finger breadth medial to it. Medial to the vein is the femoral canal.",
+    "zh": "股动脉搏动在腹股沟韧带下方的腹股沟中点，也就是髂前上棘与耻骨联合连线的中点。它外侧一横指是股神经，内侧一横指是股静脉，股静脉的内侧是股管。"
+   },
+   "sources": [
+    "art-tma",
+    "ft-tma"
+   ]
+  },
+  {
+   "id": "q-llnv-canal",
+   "question": {
+    "en": "Name the walls and contents of the adductor canal. Which content does not pass through the adductor hiatus?",
+    "zh": "说出收肌管的壁和内容。哪一项内容不经过收肌腱裂孔？"
+   },
+   "answer": {
+    "en": "Sartorius forms the roof, vastus medialis the lateral wall, and adductor longus and adductor magnus the posterior wall. The canal holds the femoral artery, the femoral vein, the saphenous nerve and the nerve to vastus medialis. The vessels pass through the adductor hiatus and become the popliteal vessels. The saphenous nerve does not: it pierces the roof and becomes cutaneous on the medial side of the knee.",
+    "zh": "缝匠肌构成顶，股内侧肌是外侧壁，长收肌和大收肌是后壁。管内有股动脉、股静脉、隐神经和股内侧肌支。血管经收肌腱裂孔穿出，成为腘血管。隐神经不经过裂孔：它穿出管顶，在膝内侧成为皮神经。"
+   },
+   "sources": [
+    "ac-tma",
+    "ac-kh",
+    "saph-kh"
+   ]
+  },
+  {
+   "id": "q-llnv-fossa",
+   "question": {
+    "en": "In what order do the nerve, vein and artery lie in the popliteal fossa, and why does it matter?",
+    "zh": "腘窝里神经、静脉、动脉的排列顺序是怎样的？这有什么意义？"
+   },
+   "answer": {
+    "en": "From superficial to deep the order is tibial nerve, popliteal vein, popliteal artery. The artery lies against the femur and the joint capsule, so its pulse is hard to feel and needs a bent knee. It is fixed above at the adductor hiatus and below at the arch of soleus, so a knee dislocation can stretch or tear it.",
+    "zh": "由浅到深依次是胫神经、腘静脉、腘动脉。动脉贴着股骨和关节囊，所以搏动不易摸到，要屈膝后再摸。它上端固定在收肌腱裂孔，下端固定在比目鱼肌腱弓，所以膝关节脱位可以把它拉伤或撕裂。"
+   },
+   "sources": [
+    "pf-tma",
+    "pa-kh"
+   ]
+  },
+  {
+   "id": "q-llnv-names",
+   "question": {
+    "en": "Follow the arterial trunk from the groin to the sole and name it at each stage.",
+    "zh": "从腹股沟到足底沿着动脉主干走一遍，说出每一段的名字。"
+   },
+   "answer": {
+    "en": "The external iliac artery becomes the femoral artery under the inguinal ligament. The femoral artery becomes the popliteal artery at the adductor hiatus. At the lower border of popliteus the popliteal artery divides into the anterior tibial artery, which becomes the dorsalis pedis artery at the ankle, and the posterior tibial artery, which gives the fibular artery and passes through the tarsal tunnel to become the plantar arteries.",
+    "zh": "髂外动脉经腹股沟韧带深面后叫股动脉；股动脉过了收肌腱裂孔叫腘动脉。腘动脉在腘肌下缘分为两支：胫前动脉到踝前改名为足背动脉；胫后动脉发出腓动脉，穿过踝管后成为足底动脉。"
+   },
+   "sources": [
+    "art-tma",
+    "fa-kh",
+    "pa-kh"
+   ]
+  },
+  {
+   "id": "q-llnv-veins",
+   "question": {
+    "en": "Compare the great and the small saphenous veins: course, ending and companion nerve.",
+    "zh": "比较大隐静脉和小隐静脉：走行、注入点和伴行神经。"
+   },
+   "answer": {
+    "en": "The great saphenous vein passes in front of the medial malleolus, runs up the medial side of the leg and thigh, and joins the femoral vein through the saphenous opening below the groin. The saphenous nerve runs with it in the leg. The small saphenous vein passes behind the lateral malleolus, runs up the middle of the calf, and joins the popliteal vein in the popliteal fossa. The sural nerve runs with it.",
+    "zh": "大隐静脉经内踝前方，沿小腿和大腿内侧上行，在腹股沟下方穿隐静脉裂孔注入股静脉；在小腿段与隐神经伴行。小隐静脉经外踝后方，沿小腿后面正中上行，在腘窝注入腘静脉；与腓肠神经伴行。"
+   },
+   "sources": [
+    "gsv-kh",
+    "ssv-kh",
+    "ven-tma"
+   ]
+  },
+  {
+   "id": "q-llnv-pump",
+   "question": {
+    "en": "How does the calf muscle pump work, and what three things does it need?",
+    "zh": "小腿肌泵是怎样工作的？它需要哪三个条件？"
+   },
+   "answer": {
+    "en": "Contraction of the calf muscles squeezes the deep veins inside their tight fascial sleeve, and the valves allow the blood to move only upward. On relaxation the deep veins refill from the superficial veins through the perforating veins. Walking lowers the venous pressure at the ankle from about 60 to 90 mmHg to about 30 to 40 mmHg. The pump needs working calf muscles, a mobile ankle and competent valves.",
+    "zh": "小腿肌收缩时挤压紧实筋膜套里的深静脉，瓣膜只让血向上走；放松时，浅静脉的血经穿静脉流入并灌满深静脉。走路能把踝部静脉压从约 60 到 90 mmHg 降到约 30 到 40 mmHg。肌泵需要三个条件：小腿肌能收缩、踝关节能活动、瓣膜能关闭。"
+   },
+   "sources": [
+    "pump-pmc",
+    "ven-tma"
+   ]
+  },
+  {
+   "id": "q-llnv-compartment",
+   "question": {
+    "en": "Which nerve and which artery run in each compartment of the leg, and what is the earliest sign of acute compartment syndrome?",
+    "zh": "小腿每个骨筋膜鞘里各有哪条神经和哪条动脉？急性骨筋膜鞘综合征最早的表现是什么？"
+   },
+   "answer": {
+    "en": "The anterior compartment holds the deep fibular nerve and the anterior tibial artery. The lateral compartment holds the superficial fibular nerve and has no artery of its own. The posterior compartment holds the tibial nerve with the posterior tibial and fibular arteries in its deep part. The earliest signs are pain out of proportion to the injury and pain on passive stretch of the muscles; the pulses are usually still present.",
+    "zh": "前鞘里是腓深神经和胫前动脉；外侧鞘里是腓浅神经，没有自己的动脉；后鞘里是胫神经，深部有胫后动脉和腓动脉。最早的表现是与伤情不相称的疼痛，以及被动牵拉肌肉时的疼痛；脉搏通常还摸得到。"
+   },
+   "sources": [
+    "comp-wiki",
+    "cs-pp"
+   ]
+  },
+  {
+   "id": "q-llnv-claudication",
+   "question": {
+    "en": "A patient has calf pain on walking. How do you tell vascular from neurogenic claudication?",
+    "zh": "病人走路时小腿痛。怎样区分血管性跛行和神经源性跛行？"
+   },
+   "answer": {
+    "en": "Vascular claudication comes on after a steady walking distance, is also brought on by cycling, and stops within minutes of standing still; the foot pulses are weak and the ankle-brachial index is below 0.9. Neurogenic claudication comes on with upright standing and walking, eases only with sitting or bending forward, and is usually absent when cycling; the pulses are normal.",
+    "zh": "血管性跛行在走到固定距离后出现，骑车同样诱发，站着不动几分钟就缓解；足部脉搏减弱，踝肱指数低于 0.9。神经源性跛行在直立站着和行走时出现，只有坐下或向前弯腰才缓解，骑车时通常不出现；脉搏正常。"
+   },
+   "sources": [
+    "claud-pt",
+    "pad-pp",
+    "abi-pp"
+   ]
+  },
+  {
+   "id": "q-llnv-skin",
+   "question": {
+    "en": "Which nerve supplies the skin of the medial leg, the first web space, the lateral border of the foot and the sole?",
+    "zh": "小腿内侧、第 1 趾蹼、足外侧缘和足底的皮肤分别由哪条神经支配？"
+   },
+   "answer": {
+    "en": "The saphenous nerve, a branch of the femoral nerve, supplies the medial leg and the medial border of the foot. The deep fibular nerve supplies only the web between the first and second toes. The sural nerve supplies the lateral border of the foot. The medial and lateral plantar nerves, branches of the tibial nerve, supply the sole.",
+    "zh": "隐神经（股神经的分支）支配小腿内侧和足内侧缘。腓深神经只支配第 1、第 2 趾之间的趾蹼。腓肠神经支配足外侧缘。足底内侧神经和足底外侧神经（胫神经的分支）支配足底。"
+   },
+   "sources": [
+    "cut-tma",
+    "saph-kh",
+    "sural-kh"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ft-tma",
+   "title": "The Femoral Triangle: borders and contents | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/areas/femoral-triangle/"
+  },
+  {
+   "id": "fc-tma",
+   "title": "The Femoral Canal: borders and contents | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/areas/femoral-canal/"
+  },
+  {
+   "id": "ac-tma",
+   "title": "The Adductor Canal: borders and contents | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/areas/adductor-canal/"
+  },
+  {
+   "id": "pf-tma",
+   "title": "The Popliteal Fossa: borders and contents | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/areas/popliteal-fossa/"
+  },
+  {
+   "id": "tt-tma",
+   "title": "The Tarsal Tunnel: borders and contents | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/areas/tarsal-tunnel/"
+  },
+  {
+   "id": "art-tma",
+   "title": "Arterial Supply to the Lower Limb | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/vessels/arterial-supply/"
+  },
+  {
+   "id": "ven-tma",
+   "title": "Venous Drainage of the Lower Limb | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/vessels/venous-drainage/"
+  },
+  {
+   "id": "lym-tma",
+   "title": "Lymphatic Drainage of the Lower Limb | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/vessels/lymphatics/"
+  },
+  {
+   "id": "cut-tma",
+   "title": "Cutaneous Innervation of the Lower Limb | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/cutaneous-innervation/"
+  },
+  {
+   "id": "fn-tma",
+   "title": "The Femoral Nerve | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/femoral-nerve/"
+  },
+  {
+   "id": "sn-tma",
+   "title": "The Sciatic Nerve | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/sciatic-nerve/"
+  },
+  {
+   "id": "tn-tma",
+   "title": "The Tibial Nerve | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/tibial-nerve/"
+  },
+  {
+   "id": "cfn-tma",
+   "title": "The Common Fibular Nerve | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/common-fibular-nerve/"
+  },
+  {
+   "id": "dfn-tma",
+   "title": "The Deep Fibular Nerve | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/deep-fibular/"
+  },
+  {
+   "id": "sfn-tma",
+   "title": "The Superficial Fibular Nerve | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/superficial-fibular-nerve/"
+  },
+  {
+   "id": "ft-kh",
+   "title": "Femoral triangle | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/femoral-triangle"
+  },
+  {
+   "id": "ac-kh",
+   "title": "Adductor canal | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/adductor-canal"
+  },
+  {
+   "id": "pf-kh",
+   "title": "Popliteal fossa | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/popliteal-fossa"
+  },
+  {
+   "id": "fa-kh",
+   "title": "Femoral artery | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/femoral-artery"
+  },
+  {
+   "id": "pa-kh",
+   "title": "Popliteal artery | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/popliteal-artery"
+  },
+  {
+   "id": "ata-kh",
+   "title": "Anterior tibial artery | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/anterior-tibial-artery"
+  },
+  {
+   "id": "pta-kh",
+   "title": "Posterior tibial artery | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/posterior-tibial-artery"
+  },
+  {
+   "id": "dpa-kh",
+   "title": "Dorsalis pedis artery | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/dorsalis-pedis-artery"
+  },
+  {
+   "id": "fv-kh",
+   "title": "Femoral vein | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/femoral-vein"
+  },
+  {
+   "id": "gsv-kh",
+   "title": "Great saphenous vein | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/great-saphenous-vein"
+  },
+  {
+   "id": "ssv-kh",
+   "title": "Small saphenous vein | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/small-saphenous-vein"
+  },
+  {
+   "id": "cruc-kh",
+   "title": "Cruciate anastomosis | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/cruciate-anastomosis"
+  },
+  {
+   "id": "saph-kh",
+   "title": "Saphenous nerve | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/saphenous-nerve"
+  },
+  {
+   "id": "sural-kh",
+   "title": "Sural nerve | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/sural-nerve"
+  },
+  {
+   "id": "pfcn-kh",
+   "title": "Posterior femoral cutaneous nerve | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/posterior-femoral-cutaneous-nerve"
+  },
+  {
+   "id": "lfcn-kh",
+   "title": "Lateral femoral cutaneous nerve | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/lateral-femoral-cutaneous-nerve"
+  },
+  {
+   "id": "m-sart-kh",
+   "title": "Sartorius muscle | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/the-sartorius-muscle"
+  },
+  {
+   "id": "m-pect-kh",
+   "title": "Pectineus muscle | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/pectineus-muscle"
+  },
+  {
+   "id": "m-al-kh",
+   "title": "Adductor longus muscle | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/adductor-longus-muscle"
+  },
+  {
+   "id": "m-am-kh",
+   "title": "Adductor magnus muscle | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/adductor-magnus"
+  },
+  {
+   "id": "genic-wiki",
+   "title": "Genicular arteries | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Genicular_arteries"
+  },
+  {
+   "id": "comp-wiki",
+   "title": "Fascial compartments of leg | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fascial_compartments_of_leg"
+  },
+  {
+   "id": "pump-pmc",
+   "title": "Review of the calf muscle pump and venous pressure in the lower limb (PubMed Central PMC11764322)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11764322/"
+  },
+  {
+   "id": "cs-pp",
+   "title": "Compartment Syndrome of the Lower Leg | Physiopedia",
+   "url": "https://www.physio-pedia.com/Compartment_Syndrome_of_the_Lower_Leg"
+  },
+  {
+   "id": "dvt-pp",
+   "title": "Deep Vein Thrombosis | Physiopedia",
+   "url": "https://www.physio-pedia.com/Deep_Vein_Thrombosis"
+  },
+  {
+   "id": "homans-pp",
+   "title": "Homan's Sign Test | Physiopedia",
+   "url": "https://www.physio-pedia.com/Homan%27s_Sign_Test"
+  },
+  {
+   "id": "abi-pp",
+   "title": "Ankle-Brachial Index | Physiopedia",
+   "url": "https://www.physio-pedia.com/Ankle-Brachial_Index"
+  },
+  {
+   "id": "ic-pp",
+   "title": "Intermittent Claudication | Physiopedia",
+   "url": "https://www.physio-pedia.com/Intermittent_Claudication"
+  },
+  {
+   "id": "pad-pp",
+   "title": "Peripheral Arterial Disease | Physiopedia",
+   "url": "https://www.physio-pedia.com/Peripheral_Arterial_Disease"
+  },
+  {
+   "id": "tts-pp",
+   "title": "Tarsal Tunnel Syndrome | Physiopedia",
+   "url": "https://www.physio-pedia.com/Tarsal_Tunnel_Syndrome"
+  },
+  {
+   "id": "vv-pp",
+   "title": "Varicose Veins | Physiopedia",
+   "url": "https://www.physio-pedia.com/Varicose_Veins"
+  },
+  {
+   "id": "claud-pt",
+   "title": "Differentiating Neurogenic and Vascular Claudication | PhysicalTherapy.com",
+   "url": "https://www.physicaltherapy.com/ask-the-experts/differentiating-neurogenic-and-vascular-claudication-4934"
+  },
+  {
+   "id": "a-gbt",
+   "title": "GB/T 12346-2021 Nomenclature and location of meridian points (Chinese national standard, text in Chinese)",
+   "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+  },
+  {
+   "id": "a-who",
+   "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region",
+   "url": "https://www.medbox.org/index.php/dl/627a4de115110145a1723f64"
+  }
+ ],
+ "nerveNotation": {
+  "cervical": {
+   "en": "C denotes cervical spinal nerves; none of them supplies the lower limb.",
+   "zh": "C 表示颈部脊神经；下肢没有来自颈神经的支配。"
+  },
+  "thoracic": {
+   "en": "T denotes thoracic spinal nerves; T12 gives a small contribution to the lumbar plexus.",
+   "zh": "T 表示胸部脊神经；T12 有少量纤维加入腰丛。"
+  },
+  "lumbar": {
+   "en": "L denotes lumbar spinal nerves; L2 to L4 form the femoral nerve and the obturator nerve, and L4 and L5 join the sciatic nerve.",
+   "zh": "L 表示腰部脊神经；L2 至 L4 组成股神经和闭孔神经，L4 和 L5 加入坐骨神经。"
+  },
+  "sacral": {
+   "en": "S denotes sacral spinal nerves; S1 to S3 join L4 and L5 to form the sciatic nerve.",
+   "zh": "S 表示骶部脊神经；S1 至 S3 与 L4、L5 一起组成坐骨神经。"
+  },
+  "spinalNerveVsVertebra": {
+   "en": "A spinal nerve level identifies a nerve, whereas a vertebral level identifies a bone. Specify which is being described.",
+   "zh": "脊神经节段表示神经，椎骨节段表示骨骼；描述时应明确区分。"
+  }
+ },
+ "modelLinks": [
+  {
+   "en": "Psoas major",
+   "term": "psoas-major"
+  },
+  {
+   "en": "Iliacus",
+   "term": "iliacus"
+  },
+  {
+   "en": "Gracilis",
+   "term": "gracilis"
+  },
+  {
+   "en": "Semitendinosus",
+   "term": "semitendinosus"
+  },
+  {
+   "en": "Semimembranosus",
+   "term": "semimembranosus"
+  },
+  {
+   "en": "Long head of biceps femoris",
+   "term": "biceps-femoris-long-head"
+  },
+  {
+   "en": "Short head of biceps femoris",
+   "term": "biceps-femoris-short-head"
+  },
+  {
+   "en": "Vastus medialis",
+   "term": "vastus-medialis"
+  },
+  {
+   "en": "Popliteus",
+   "term": "popliteus"
+  },
+  {
+   "en": "Plantaris",
+   "term": "plantaris"
+  },
+  {
+   "en": "Medial head of gastrocnemius",
+   "term": "gastrocnemius-medial-head"
+  },
+  {
+   "en": "Lateral head of gastrocnemius",
+   "term": "gastrocnemius-lateral-head"
+  },
+  {
+   "en": "Tibialis anterior",
+   "term": "tibialis-anterior"
+  },
+  {
+   "en": "Extensor hallucis longus",
+   "term": "extensor-hallucis-longus"
+  },
+  {
+   "en": "Extensor digitorum longus",
+   "term": "extensor-digitorum-longus"
+  },
+  {
+   "en": "Fibularis longus",
+   "term": "fibularis-longus"
+  },
+  {
+   "en": "Fibularis brevis",
+   "term": "fibularis-brevis"
+  },
+  {
+   "en": "Soleus",
+   "term": "soleus"
+  },
+  {
+   "en": "Tibialis posterior",
+   "term": "tibialis-posterior"
+  },
+  {
+   "en": "Flexor digitorum longus",
+   "term": "flexor-digitorum-longus"
+  },
+  {
+   "en": "Flexor hallucis longus",
+   "term": "flexor-hallucis-longus"
+  }
+ ],
+ "qa": {
+  "reviewedBy": "",
+  "reviewedOn": "",
+  "checks": {
+   "medicalSources": false,
+   "bilingual": false,
+   "originInsertionLabels": false,
+   "modelLinks": false,
+   "layoutDesktop": false,
+   "layoutMobile": false,
+   "fullAnswers": false
+  }
+ }
+}
