@@ -1,0 +1,740 @@
+{
+ "01": [
+  {
+   "en": "C8 nerve leaves here",
+   "zh": "C8 神经由此出椎管"
+  },
+  {
+   "en": "T10 nerve leaves here",
+   "zh": "T10 神经由此出椎管"
+  },
+  {
+   "en": "L3 nerve leaves here",
+   "zh": "L3 神经由此出椎管"
+  },
+  {
+   "en": "S1 nerve leaves here",
+   "zh": "S1 神经由此出椎管"
+  },
+  {
+   "en": "Foramen magnum: the cord begins",
+   "zh": "枕骨大孔：脊髓起始处"
+  },
+  {
+   "en": "Cervical segments C1–C8",
+   "zh": "颈段脊髓 C1–C8"
+  },
+  {
+   "en": "Cervical enlargement (upper limb)",
+   "zh": "颈膨大（支配上肢）"
+  },
+  {
+   "en": "Thoracic segments T1–T12",
+   "zh": "胸段脊髓 T1–T12"
+  },
+  {
+   "en": "Lumbar segments L1–L5",
+   "zh": "腰段脊髓 L1–L5"
+  },
+  {
+   "en": "Lumbosacral enlargement (lower limb)",
+   "zh": "腰骶膨大（支配下肢）"
+  },
+  {
+   "en": "Sacral and coccygeal segments",
+   "zh": "骶段与尾段脊髓"
+  },
+  {
+   "en": "Conus medullaris: the cord ends near the L1–L2 disc",
+   "zh": "脊髓圆锥：脊髓止于 L1–L2 椎间盘附近"
+  },
+  {
+   "en": "Cauda equina in the lumbar cistern (L2–S2)",
+   "zh": "马尾，位于终池内（L2–S2）"
+  },
+  {
+   "en": "Dural sac ends at S2",
+   "zh": "硬脊膜囊止于 S2"
+  },
+  {
+   "en": "Filum terminale, anchored to the coccyx",
+   "zh": "终丝，固定于尾骨"
+  },
+  {
+   "en": "Sacral hiatus",
+   "zh": "骶管裂孔"
+  },
+  {
+   "en": "31 segments and 31 pairs of spinal nerves: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal.",
+   "zh": "31 个节段、31 对脊神经：颈 8、胸 12、腰 5、骶 5、尾 1。"
+  },
+  {
+   "en": "C1–C7 nerves leave above the vertebra of the same number; C8 leaves below C7; every nerve from T1 down leaves below its own vertebra.",
+   "zh": "C1–C7 神经从同序数椎骨上方穿出；C8 从 C7 下方穿出；T1 以下各神经都从同序数椎骨下方穿出。"
+  },
+  {
+   "en": "The lower the segment, the longer its roots run inside the canal before they leave. Below the cord they form the cauda equina.",
+   "zh": "节段越低，神经根在椎管内下行越长才穿出。脊髓以下的神经根合成马尾。"
+  },
+  {
+   "en": "Segment positions are approximate: thoracic and upper lumbar segments lie about three vertebrae above the vertebra of the same number.",
+   "zh": "节段位置为近似：胸段和上腰段脊髓大约比同序数椎骨高三个椎骨。"
+  },
+  {
+   "en": "Below L2 the canal holds roots and cerebrospinal fluid but no cord; this is where a lumbar puncture needle enters.",
+   "zh": "L2 以下椎管内只有神经根和脑脊液，没有脊髓；腰椎穿刺在这里进针。"
+  }
+ ],
+ "02": [
+  {
+   "en": "Dorsal root (sensory fibres in)",
+   "zh": "后根（感觉纤维传入）"
+  },
+  {
+   "en": "Posterior horn",
+   "zh": "后角"
+  },
+  {
+   "en": "Dorsal root ganglion",
+   "zh": "背根神经节（后根神经节）"
+  },
+  {
+   "en": "Lateral horn (T1–L2 only)",
+   "zh": "侧角（只见于 T1–L2）"
+  },
+  {
+   "en": "Spinal nerve",
+   "zh": "脊神经"
+  },
+  {
+   "en": "Anterior horn",
+   "zh": "前角"
+  },
+  {
+   "en": "Ventral root (motor fibres out)",
+   "zh": "前根（运动纤维传出）"
+  },
+  {
+   "en": "Anterior median fissure",
+   "zh": "前正中裂"
+  },
+  {
+   "en": "Posterior median sulcus",
+   "zh": "后正中沟"
+  },
+  {
+   "en": "Posterior funiculus",
+   "zh": "后索"
+  },
+  {
+   "en": "Lateral funiculus",
+   "zh": "外侧索"
+  },
+  {
+   "en": "Denticulate ligament",
+   "zh": "齿状韧带"
+  },
+  {
+   "en": "Central canal",
+   "zh": "中央管"
+  },
+  {
+   "en": "Pia mater (on the cord surface)",
+   "zh": "软脊膜（紧贴脊髓表面）"
+  },
+  {
+   "en": "Subarachnoid space (cerebrospinal fluid)",
+   "zh": "蛛网膜下隙（含脑脊液）"
+  },
+  {
+   "en": "Anterior funiculus",
+   "zh": "前索"
+  },
+  {
+   "en": "Epidural space (fat and veins)",
+   "zh": "硬膜外隙（脂肪和静脉丛）"
+  },
+  {
+   "en": "Arachnoid mater (inner line) and dura mater (thick line)",
+   "zh": "蛛网膜（内侧细线）与硬脊膜（粗线）"
+  }
+ ],
+ "03": [
+  {
+   "en": "Laminae I–II: pain and temperature input",
+   "zh": "I–II 层：痛觉和温度觉传入"
+  },
+  {
+   "en": "Laminae III–IV: touch and pressure input",
+   "zh": "III–IV 层：触觉和压觉传入"
+  },
+  {
+   "en": "Laminae V–VI: proprioceptive and reflex input",
+   "zh": "V–VI 层：本体感觉和反射传入"
+  },
+  {
+   "en": "Lamina VII: interneurons and autonomic cells",
+   "zh": "VII 层：中间神经元和自主神经细胞"
+  },
+  {
+   "en": "Lamina VIII: interneurons that shape motor output",
+   "zh": "VIII 层：调节运动输出的中间神经元"
+  },
+  {
+   "en": "Lamina IX: motor neuron pools",
+   "zh": "IX 层：运动神经元群"
+  },
+  {
+   "en": "Marginal zone (lamina I)",
+   "zh": "边缘区（I 层）"
+  },
+  {
+   "en": "Substantia gelatinosa (lamina II)",
+   "zh": "胶状质（II 层）"
+  },
+  {
+   "en": "Nucleus proprius (laminae III–IV)",
+   "zh": "后角固有核（III–IV 层）"
+  },
+  {
+   "en": "Clarke's nucleus (C8–L3)",
+   "zh": "克拉克核（背核，C8–L3）"
+  },
+  {
+   "en": "Intermediolateral nucleus (T1–L2)",
+   "zh": "中间外侧核（T1–L2）"
+  },
+  {
+   "en": "Medial motor neurons: trunk and proximal muscles",
+   "zh": "内侧运动神经元：躯干肌和近端肌"
+  },
+  {
+   "en": "Lateral motor neurons: distal limb muscles",
+   "zh": "外侧运动神经元：肢体远端肌"
+  }
+ ],
+ "04": [
+  {
+   "en": "Lissauer's tract",
+   "zh": "背外侧束（Lissauer 束）"
+  },
+  {
+   "en": "Fasciculus cuneatus",
+   "zh": "楔束"
+  },
+  {
+   "en": "Fasciculus gracilis",
+   "zh": "薄束"
+  },
+  {
+   "en": "Posterior spinocerebellar tract",
+   "zh": "脊髓小脑后束"
+  },
+  {
+   "en": "Anterior spinocerebellar tract",
+   "zh": "脊髓小脑前束"
+  },
+  {
+   "en": "Lateral spinothalamic tract",
+   "zh": "脊髓丘脑侧束"
+  },
+  {
+   "en": "Anterior spinothalamic tract",
+   "zh": "脊髓丘脑前束"
+  },
+  {
+   "en": "Lateral corticospinal tract",
+   "zh": "皮质脊髓侧束"
+  },
+  {
+   "en": "Rubrospinal tract",
+   "zh": "红核脊髓束"
+  },
+  {
+   "en": "Medullary reticulospinal tract",
+   "zh": "延髓网状脊髓束"
+  },
+  {
+   "en": "Pontine reticulospinal tract",
+   "zh": "脑桥网状脊髓束"
+  },
+  {
+   "en": "Vestibulospinal tract",
+   "zh": "前庭脊髓束"
+  },
+  {
+   "en": "Anterior corticospinal tract",
+   "zh": "皮质脊髓前束"
+  },
+  {
+   "en": "Tectospinal tract",
+   "zh": "顶盖脊髓束"
+  },
+  {
+   "en": "C, T, L, S = fibres for cervical, thoracic, lumbar and sacral levels. In the posterior funiculus the sacral fibres are medial; in the spinothalamic and lateral corticospinal tracts they are lateral.",
+   "zh": "C、T、L、S = 颈、胸、腰、骶各平面的纤维。后索中骶部纤维在最内侧；脊髓丘脑束和皮质脊髓侧束中骶部纤维在最外侧。"
+  }
+ ],
+ "05": [
+  {
+   "en": "Posterior spinal arteries (paired)",
+   "zh": "脊髓后动脉（成对）"
+  },
+  {
+   "en": "Posterior third of the cord",
+   "zh": "脊髓后三分之一"
+  },
+  {
+   "en": "Anterior two thirds of the cord",
+   "zh": "脊髓前三分之二"
+  },
+  {
+   "en": "Anterior spinal artery with a sulcal branch",
+   "zh": "脊髓前动脉及其沟动脉"
+  },
+  {
+   "en": "Arterial vasocorona (pial ring)",
+   "zh": "动脉冠（软膜上的吻合环）"
+  },
+  {
+   "en": "Vertebral arteries",
+   "zh": "椎动脉"
+  },
+  {
+   "en": "Anterior spinal artery",
+   "zh": "脊髓前动脉"
+  },
+  {
+   "en": "Radicular (segmental) feeders",
+   "zh": "根动脉（节段性供血动脉）"
+  },
+  {
+   "en": "Artery of Adamkiewicz",
+   "zh": "Adamkiewicz 动脉（大前根动脉）"
+  },
+  {
+   "en": "Usually arises on the left between T8 and L1, joins the anterior spinal artery with a hairpin turn and supplies the cord from T8 to the conus.",
+   "zh": "多起自左侧 T8–L1 之间，以发夹样弯曲汇入脊髓前动脉，供应 T8 至脊髓圆锥的脊髓。"
+  }
+ ],
+ "06": [
+  {
+   "en": "Cerebral cortex",
+   "zh": "大脑皮质"
+  },
+  {
+   "en": "Thalamus",
+   "zh": "丘脑"
+  },
+  {
+   "en": "Midbrain",
+   "zh": "中脑"
+  },
+  {
+   "en": "Pons",
+   "zh": "脑桥"
+  },
+  {
+   "en": "Medulla oblongata",
+   "zh": "延髓"
+  },
+  {
+   "en": "Cervical cord",
+   "zh": "颈段脊髓"
+  },
+  {
+   "en": "Lumbar cord",
+   "zh": "腰段脊髓"
+  },
+  {
+   "en": "Receptors in skin, muscle and joint",
+   "zh": "皮肤、肌肉和关节的感受器"
+  },
+  {
+   "en": "Receptors for fine touch, vibration and joint position (here in the left leg).",
+   "zh": "精细触觉、振动觉和关节位置觉的感受器（图中为左下肢）。"
+  },
+  {
+   "en": "First-order neuron: cell body in the dorsal root ganglion.",
+   "zh": "第一级神经元：胞体在背根神经节。"
+  },
+  {
+   "en": "Its axon enters the posterior funiculus and ascends on the same side without a synapse: fasciculus gracilis for T7 and below, fasciculus cuneatus for T6 and above.",
+   "zh": "轴突进入后索，不换元，在同侧上行：T7 及以下走薄束，T6 及以上走楔束。"
+  },
+  {
+   "en": "Synapse in the nucleus gracilis (or nucleus cuneatus) of the medulla.",
+   "zh": "在延髓的薄束核（或楔束核）换元。"
+  },
+  {
+   "en": "Second-order axons cross the midline in the medulla (sensory decussation).",
+   "zh": "第二级神经元的轴突在延髓越过中线（感觉交叉）。"
+  },
+  {
+   "en": "They ascend as the medial lemniscus through the pons and midbrain.",
+   "zh": "交叉后形成内侧丘系，经脑桥和中脑上行。"
+  },
+  {
+   "en": "Synapse in the ventral posterolateral (VPL) nucleus of the thalamus.",
+   "zh": "在丘脑腹后外侧核（VPL）换元。"
+  },
+  {
+   "en": "Third-order axons pass through the posterior limb of the internal capsule to the postcentral gyrus.",
+   "zh": "第三级神经元的轴突经内囊后肢到达中央后回。"
+  },
+  {
+   "en": "Lesion rule: a cord lesion gives loss on the SAME side below the lesion; a lesion above the medulla gives loss on the OPPOSITE side.",
+   "zh": "损伤规律：脊髓内损伤，损伤平面以下同侧感觉丧失；延髓以上损伤，对侧感觉丧失。"
+  }
+ ],
+ "07": [
+  {
+   "en": "Cerebral cortex",
+   "zh": "大脑皮质"
+  },
+  {
+   "en": "Thalamus",
+   "zh": "丘脑"
+  },
+  {
+   "en": "Midbrain",
+   "zh": "中脑"
+  },
+  {
+   "en": "Pons",
+   "zh": "脑桥"
+  },
+  {
+   "en": "Medulla oblongata",
+   "zh": "延髓"
+  },
+  {
+   "en": "Cervical cord",
+   "zh": "颈段脊髓"
+  },
+  {
+   "en": "Lumbar cord",
+   "zh": "腰段脊髓"
+  },
+  {
+   "en": "Free nerve endings (pain, temperature)",
+   "zh": "游离神经末梢（痛觉、温度觉）"
+  },
+  {
+   "en": "Free nerve endings for pain and temperature (here in the left leg); fast A-delta fibres and slow C fibres.",
+   "zh": "痛觉和温度觉的游离神经末梢（图中为左下肢）；快的 Aδ 纤维和慢的 C 纤维。"
+  },
+  {
+   "en": "First-order neuron: cell body in the dorsal root ganglion.",
+   "zh": "第一级神经元：胞体在背根神经节。"
+  },
+  {
+   "en": "The axon enters at the tip of the posterior horn, may run one or two levels in Lissauer's tract, and synapses in the posterior horn.",
+   "zh": "轴突从后角尖部进入，可在背外侧束（Lissauer 束）内上下走 1–2 个节段，然后在后角换元。"
+  },
+  {
+   "en": "Second-order axons cross to the opposite side in the anterior white commissure, in front of the central canal.",
+   "zh": "第二级神经元的轴突在中央管前方的白质前连合交叉到对侧。"
+  },
+  {
+   "en": "They ascend in the anterolateral funiculus as the spinothalamic tract.",
+   "zh": "在前外侧索内作为脊髓丘脑束上行。"
+  },
+  {
+   "en": "The tract passes through the brainstem as the spinal lemniscus.",
+   "zh": "经脑干时称为脊髓丘系。"
+  },
+  {
+   "en": "Synapse in the ventral posterolateral (VPL) nucleus of the thalamus.",
+   "zh": "在丘脑腹后外侧核（VPL）换元。"
+  },
+  {
+   "en": "Third-order axons pass through the posterior limb of the internal capsule to the postcentral gyrus.",
+   "zh": "第三级神经元的轴突经内囊后肢到达中央后回。"
+  },
+  {
+   "en": "Lesion rule: a lesion of one half of the cord gives loss of pain and temperature on the OPPOSITE side, beginning a few segments below the lesion, because the fibres have already crossed.",
+   "zh": "损伤规律：一侧脊髓损伤，对侧痛觉和温度觉丧失，并从损伤平面以下几个节段开始，因为纤维已经交叉。"
+  }
+ ],
+ "08": [
+  {
+   "en": "Cerebral cortex",
+   "zh": "大脑皮质"
+  },
+  {
+   "en": "Thalamus",
+   "zh": "丘脑"
+  },
+  {
+   "en": "Midbrain",
+   "zh": "中脑"
+  },
+  {
+   "en": "Pons",
+   "zh": "脑桥"
+  },
+  {
+   "en": "Medulla oblongata",
+   "zh": "延髓"
+  },
+  {
+   "en": "Cervical cord",
+   "zh": "颈段脊髓"
+  },
+  {
+   "en": "Lumbar cord",
+   "zh": "腰段脊髓"
+  },
+  {
+   "en": "Skeletal muscle",
+   "zh": "骨骼肌"
+  },
+  {
+   "en": "Upper motor neurons in the primary motor cortex, premotor cortex and supplementary motor area (here on the left).",
+   "zh": "上运动神经元位于初级运动皮质、运动前区和辅助运动区（图中为左侧）。"
+  },
+  {
+   "en": "The axons descend through the internal capsule, between the thalamus and the basal ganglia.",
+   "zh": "轴突经内囊下行，内囊位于丘脑和基底节之间。"
+  },
+  {
+   "en": "They continue through the crus cerebri of the midbrain and the pons.",
+   "zh": "继续经中脑的大脑脚底和脑桥下行。"
+  },
+  {
+   "en": "In the medulla they form the pyramid.",
+   "zh": "在延髓形成锥体。"
+  },
+  {
+   "en": "Pyramidal decussation in the caudal medulla: about 90% of the fibres cross (sources give 75–90%).",
+   "zh": "延髓尾端的锥体交叉：约 90% 的纤维交叉（各资料为 75–90%）。"
+  },
+  {
+   "en": "Crossed fibres descend in the lateral funiculus as the lateral corticospinal tract, to all cord levels.",
+   "zh": "交叉后的纤维在外侧索内作为皮质脊髓侧束下行，到达脊髓各平面。"
+  },
+  {
+   "en": "Uncrossed fibres (dashed) descend as the anterior corticospinal tract and cross at the segment where they end, mainly in the cervical and upper thoracic cord.",
+   "zh": "未交叉的纤维（虚线）作为皮质脊髓前束下行，到终止的节段才交叉，主要止于颈段和上胸段。"
+  },
+  {
+   "en": "Synapse on a lower motor neuron in the anterior horn, directly or through an interneuron.",
+   "zh": "直接或经中间神经元，与前角的下运动神经元形成突触。"
+  },
+  {
+   "en": "The lower motor neuron leaves through the ventral root to the muscle.",
+   "zh": "下运动神经元的轴突经前根到达肌肉。"
+  },
+  {
+   "en": "Lesion rule: above the decussation, weakness is on the OPPOSITE side; in the cord, weakness is on the SAME side below the lesion.",
+   "zh": "损伤规律：交叉以上损伤，对侧无力；脊髓内损伤，损伤平面以下同侧无力。"
+  }
+ ],
+ "09": [
+  {
+   "en": "Quadriceps (stretched)",
+   "zh": "股四头肌（被牵拉）"
+  },
+  {
+   "en": "Hamstrings (antagonist)",
+   "zh": "腘绳肌（拮抗肌）"
+  },
+  {
+   "en": "A tap on the patellar tendon stretches the quadriceps and its muscle spindles.",
+   "zh": "叩击髌腱，牵拉股四头肌及其肌梭。"
+  },
+  {
+   "en": "The Ia afferent (cell body in the dorsal root ganglion) enters through the dorsal root.",
+   "zh": "Ia 传入纤维（胞体在背根神经节）经后根进入脊髓。"
+  },
+  {
+   "en": "It synapses directly on the alpha motor neuron of the same muscle: one synapse.",
+   "zh": "它直接与同一块肌肉的 α 运动神经元形成突触：只有一个突触。"
+  },
+  {
+   "en": "The motor neuron fires and the quadriceps contracts.",
+   "zh": "运动神经元兴奋，股四头肌收缩。"
+  },
+  {
+   "en": "A branch of the Ia fibre excites an inhibitory interneuron.",
+   "zh": "Ia 纤维的一个分支兴奋抑制性中间神经元。"
+  },
+  {
+   "en": "The interneuron inhibits the motor neuron of the hamstrings, so the antagonist relaxes.",
+   "zh": "中间神经元抑制腘绳肌的运动神经元，拮抗肌放松。"
+  },
+  {
+   "en": "Flexors: contract",
+   "zh": "屈肌：收缩"
+  },
+  {
+   "en": "Extensors: relax",
+   "zh": "伸肌：放松"
+  },
+  {
+   "en": "Extensors: contract",
+   "zh": "伸肌：收缩"
+  },
+  {
+   "en": "Flexors: relax",
+   "zh": "屈肌：放松"
+  },
+  {
+   "en": "Painful stimulus",
+   "zh": "伤害性刺激"
+  },
+  {
+   "en": "Pain afferents excite interneurons. On the stimulated side the flexors contract and the extensors relax, so the limb withdraws.",
+   "zh": "痛觉传入纤维兴奋中间神经元。受刺激一侧屈肌收缩、伸肌放松，肢体缩回。"
+  },
+  {
+   "en": "Interneurons whose axons cross the midline excite the extensors of the opposite leg and inhibit its flexors, so that leg takes the weight.",
+   "zh": "轴突越过中线的中间神经元兴奋对侧下肢的伸肌、抑制其屈肌，使对侧下肢承重。"
+  },
+  {
+   "en": "Solid: excitation",
+   "zh": "实线：兴奋"
+  },
+  {
+   "en": "Dashed: inhibition",
+   "zh": "虚线：抑制"
+  }
+ ],
+ "10": [
+  {
+   "en": "Brown-Séquard syndrome",
+   "zh": "脊髓半切综合征"
+  },
+  {
+   "en": "Same side: weakness (CST) and loss of position and vibration sense (DC)",
+   "zh": "同侧：无力（CST），位置觉和振动觉丧失（DC）"
+  },
+  {
+   "en": "Opposite side: loss of pain and temperature (STT)",
+   "zh": "对侧：痛觉和温度觉丧失（STT）"
+  },
+  {
+   "en": "Central cord syndrome",
+   "zh": "脊髓中央综合征"
+  },
+  {
+   "en": "Arms weaker than legs",
+   "zh": "上肢无力重于下肢"
+  },
+  {
+   "en": "Pain and temperature loss in a cape over the shoulders",
+   "zh": "肩背部披肩样分布的痛温觉丧失"
+  },
+  {
+   "en": "Sacral sensation usually spared",
+   "zh": "骶部感觉通常保留"
+  },
+  {
+   "en": "Anterior cord syndrome",
+   "zh": "脊髓前索综合征"
+  },
+  {
+   "en": "Both sides: paralysis (CST) and loss of pain and temperature (STT)",
+   "zh": "双侧：瘫痪（CST），痛觉和温度觉丧失（STT）"
+  },
+  {
+   "en": "Spared: position and vibration sense (DC)",
+   "zh": "保留：位置觉和振动觉（DC）"
+  },
+  {
+   "en": "Posterior cord syndrome",
+   "zh": "脊髓后索综合征"
+  },
+  {
+   "en": "Lost: fine touch, position and vibration sense (DC); sensory ataxia",
+   "zh": "丧失：精细触觉、位置觉和振动觉（DC）；感觉性共济失调"
+  },
+  {
+   "en": "Spared: strength, pain and temperature",
+   "zh": "保留：肌力、痛觉和温度觉"
+  },
+  {
+   "en": "Complete transection",
+   "zh": "完全性横断"
+  },
+  {
+   "en": "Below the level: no movement and no sensation on both sides",
+   "zh": "损伤平面以下：双侧运动和感觉全部丧失"
+  },
+  {
+   "en": "No function in S4–S5",
+   "zh": "S4–S5 无任何功能"
+  }
+ ],
+ "11": [
+  {
+   "en": "Occipital bone",
+   "zh": "枕骨"
+  },
+  {
+   "en": "Skin of the back",
+   "zh": "背部皮肤"
+  },
+  {
+   "en": "GV16 Fengfu: below the external occipital protuberance",
+   "zh": "GV16 风府：枕外隆凸直下"
+  },
+  {
+   "en": "GV15 Yamen: above the C2 spinous process",
+   "zh": "GV15 哑门：第 2 颈椎棘突上际"
+  },
+  {
+   "en": "GV14 Dazhui: below the C7 spinous process",
+   "zh": "GV14 大椎：第 7 颈椎棘突下"
+  },
+  {
+   "en": "GV4 Mingmen: below the L2 spinous process",
+   "zh": "GV4 命门：第 2 腰椎棘突下"
+  },
+  {
+   "en": "GV3 Yaoyangguan: below the L4 spinous process",
+   "zh": "GV3 腰阳关：第 4 腰椎棘突下"
+  },
+  {
+   "en": "GV2 Yaoshu: at the sacral hiatus",
+   "zh": "GV2 腰俞：正对骶管裂孔"
+  },
+  {
+   "en": "Medulla continues as the cord at the foramen magnum",
+   "zh": "延髓在枕骨大孔处延续为脊髓"
+  },
+  {
+   "en": "Cervical cord fills much of the canal",
+   "zh": "颈段脊髓占据椎管的大部分"
+  },
+  {
+   "en": "Thoracic cord",
+   "zh": "胸段脊髓"
+  },
+  {
+   "en": "Conus medullaris ends near the L1–L2 disc",
+   "zh": "脊髓圆锥止于 L1–L2 椎间盘附近"
+  },
+  {
+   "en": "Lumbar cistern: cauda equina in cerebrospinal fluid",
+   "zh": "终池：马尾浸在脑脊液中"
+  },
+  {
+   "en": "Dural sac ends at S2",
+   "zh": "硬脊膜囊止于 S2"
+  },
+  {
+   "en": "Sacral canal below S2: epidural space and filum terminale",
+   "zh": "S2 以下的骶管：硬膜外隙和终丝"
+  },
+  {
+   "en": "Learning reference only, not clinically calibrated. The figure does not show needle depth, direction or path.",
+   "zh": "仅作学习参照，没有经过临床校准。本图不表示进针深度、方向或路径。"
+  },
+  {
+   "en": "From GV16 down to GV14 the spinal cord lies in the canal deep to the point; GV4 is about where the cord ends; at GV3 and below there are only nerve roots.",
+   "zh": "从风府到大椎，穴位深面的椎管内有脊髓；命门大约在脊髓终止处；腰阳关及以下只有神经根。"
+  }
+ ]
+}
