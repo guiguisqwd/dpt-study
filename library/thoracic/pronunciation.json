@@ -1,0 +1,294 @@
+{
+  "_note": "AN-07: American English IPA and a respelling with the stressed syllable in capitals. 18 terms shared with earlier chapters are copied from their pronunciation.json. The 31 terms new to this chapter were written from general knowledge and were NOT checked against the linked dictionary pages; they are all listed under 'unchecked', and some links may not resolve. Acupoint names carry tone-marked Hanyu Pinyin.",
+  "unchecked": [
+    "Thoracic vertebra",
+    "Rib",
+    "Vertebra C7",
+    "Superior costal facet",
+    "Inferior costal facet",
+    "Transverse costal facet",
+    "Vertebral foramen",
+    "Neck of the rib",
+    "Angle of the rib",
+    "Inferior angle of the scapula",
+    "Spine of the scapula",
+    "Radiate ligament",
+    "Intra-articular ligament",
+    "Costotransverse ligament",
+    "Superior costotransverse ligament",
+    "Lateral costotransverse ligament",
+    "Iliocostalis thoracis",
+    "Semispinalis thoracis",
+    "Levatores costarum",
+    "Serratus posterior superior",
+    "Subcostales",
+    "Thoracic spinal nerve",
+    "Intercostal nerve",
+    "Sympathetic trunk",
+    "Ramus communicans",
+    "Greater splanchnic nerve",
+    "Lesser splanchnic nerve",
+    "Least splanchnic nerve",
+    "Lateral horn",
+    "Stellate ganglion",
+    "Kyphosis",
+    "Scoliosis"
+  ],
+  "terms": {
+    "Thoracic vertebra": [
+      "/θəˈræsɪk ˈvɝtəbrə/",
+      "thuh-RAS-ik VUR-tuh-bruh",
+      "https://www.merriam-webster.com/medical/vertebra"
+    ],
+    "Rib": [
+      "/rɪb/",
+      "RIB",
+      "https://www.merriam-webster.com/medical/rib"
+    ],
+    "Vertebra C7": [
+      "/ˈvɝtəbrə si ˈsɛvən/",
+      "VUR-tuh-bruh see SEV-uhn",
+      "https://www.merriam-webster.com/medical/vertebra"
+    ],
+    "Scapula": [
+      "/ˈskæpjələ/",
+      "SKAP-yuh-luh",
+      "https://www.merriam-webster.com/medical/scapula"
+    ],
+    "Vertebral body": [
+      "/ˌvɝˈtibrəl ˈbɑdi/",
+      "vur-TEE-bruhl BAH-dee",
+      "https://www.merriam-webster.com/medical/vertebral"
+    ],
+    "Superior costal facet": [
+      "/səˈpɪriər ˈkɑstəl ˈfæsɪt/",
+      "suh-PEER-ee-er KAHS-tuhl FAS-it",
+      "https://www.merriam-webster.com/medical/costal"
+    ],
+    "Inferior costal facet": [
+      "/ɪnˈfɪriər ˈkɑstəl ˈfæsɪt/",
+      "in-FEER-ee-er KAHS-tuhl FAS-it",
+      "https://www.merriam-webster.com/medical/costal"
+    ],
+    "Transverse costal facet": [
+      "/trænsˈvɝs ˈkɑstəl ˈfæsɪt/",
+      "trans-VURS KAHS-tuhl FAS-it",
+      "https://www.merriam-webster.com/medical/costal"
+    ],
+    "Transverse process": [
+      "/trænsˈvɝs ˈprɑsɛs/",
+      "trans-VURS PRAH-ses",
+      "https://www.merriam-webster.com/medical/transverse"
+    ],
+    "Spinous process": [
+      "/ˈspaɪnəs ˈprɑsɛs/",
+      "SPY-nuhs PRAH-ses",
+      "https://www.merriam-webster.com/medical/spinous"
+    ],
+    "Superior articular process": [
+      "/səˈpɪriər ɑrˈtɪkjələr ˈprɑsɛs/",
+      "suh-PEER-ee-er ar-TIK-yuh-ler PRAH-ses",
+      "https://www.merriam-webster.com/medical/articular"
+    ],
+    "Lamina": [
+      "/ˈlæmənə/",
+      "LAM-uh-nuh",
+      "https://www.merriam-webster.com/medical/lamina"
+    ],
+    "Vertebral foramen": [
+      "/ˌvɝˈtibrəl fəˈreɪmən/",
+      "vur-TEE-bruhl fuh-RAY-muhn",
+      "https://www.merriam-webster.com/medical/foramen"
+    ],
+    "Neck of the rib": [
+      "/nɛk əv ðə rɪb/",
+      "NEK uhv thuh rib",
+      "https://www.merriam-webster.com/medical/rib"
+    ],
+    "Tubercle of the rib": [
+      "/ˈtubərkəl əv ðə rɪb/",
+      "TOO-ber-kuhl uhv thuh rib",
+      "https://www.merriam-webster.com/medical/tubercle"
+    ],
+    "Angle of the rib": [
+      "/ˈæŋɡəl əv ðə rɪb/",
+      "ANG-guhl uhv thuh rib",
+      "https://www.merriam-webster.com/medical/angle%20of%20the%20rib"
+    ],
+    "Inferior angle of the scapula": [
+      "/ɪnˈfɪriər ˈæŋɡəl əv ðə ˈskæpjələ/",
+      "in-FEER-ee-er ANG-guhl uhv thuh SKAP-yuh-luh",
+      "https://www.merriam-webster.com/medical/scapula"
+    ],
+    "Spine of the scapula": [
+      "/spaɪn əv ðə ˈskæpjələ/",
+      "SPYN uhv thuh SKAP-yuh-luh",
+      "https://www.merriam-webster.com/medical/scapula"
+    ],
+    "Costovertebral joint": [
+      "/ˌkɑstoʊvərˈtibrəl dʒɔɪnt/",
+      "kahs-toh-ver-TEE-bruhl joynt",
+      "https://www.merriam-webster.com/medical/costovertebral"
+    ],
+    "Costotransverse joint": [
+      "/ˌkɑstoʊtrænsˈvɝs dʒɔɪnt/",
+      "kahs-toh-trans-VURS joynt",
+      "https://www.merriam-webster.com/medical/costotransverse"
+    ],
+    "Zygapophyseal joint": [
+      "/ˌzaɪɡəˌpɑfəˈsiəl ˈdʒɔɪnt/",
+      "zy-guh-pah-fuh-SEE-uhl JOYNT",
+      "https://www.merriam-webster.com/medical/zygapophysis"
+    ],
+    "Intervertebral disc": [
+      "/ˌɪntərˈvɜːrtəbrəl dɪsk/",
+      "in-tuhr-VUR-tuh-bruhl DISK",
+      "https://www.merriam-webster.com/medical/intervertebral%20disk"
+    ],
+    "Radiate ligament": [
+      "/ˈreɪdiət ˈlɪɡəmənt/",
+      "RAY-dee-uht LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/radiate"
+    ],
+    "Intra-articular ligament": [
+      "/ˌɪntrəɑrˈtɪkjələr ˈlɪɡəmənt/",
+      "in-truh-ar-TIK-yuh-ler LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/intra-articular"
+    ],
+    "Costotransverse ligament": [
+      "/ˌkɑstoʊtrænsˈvɝs ˈlɪɡəmənt/",
+      "kahs-toh-trans-VURS LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/costotransverse"
+    ],
+    "Superior costotransverse ligament": [
+      "/səˈpɪriər ˌkɑstoʊtrænsˈvɝs ˈlɪɡəmənt/",
+      "suh-PEER-ee-er kahs-toh-trans-VURS LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/costotransverse"
+    ],
+    "Lateral costotransverse ligament": [
+      "/ˈlætərəl ˌkɑstoʊtrænsˈvɝs ˈlɪɡəmənt/",
+      "LAT-er-uhl kahs-toh-trans-VURS LIG-uh-muhnt",
+      "https://www.merriam-webster.com/medical/costotransverse"
+    ],
+    "Iliocostalis thoracis": [
+      "/ˌɪlioʊkɑˈsteɪləs θəˈreɪsəs/",
+      "il-ee-oh-kahs-TAY-luhs thuh-RAY-suhs",
+      "https://www.merriam-webster.com/medical/iliocostalis"
+    ],
+    "Semispinalis thoracis": [
+      "/ˌsɛmispaɪˈneɪləs θəˈreɪsəs/",
+      "sem-ee-spy-NAY-luhs thuh-RAY-suhs",
+      "https://www.merriam-webster.com/medical/semispinalis"
+    ],
+    "Levatores costarum": [
+      "/ˌlɛvəˈtɔriz kɑˈstɛrəm/",
+      "lev-uh-TOR-eez kah-STAIR-uhm",
+      "https://www.merriam-webster.com/medical/levatores%20costarum"
+    ],
+    "Serratus posterior superior": [
+      "/sɛˈreɪtəs poʊˈstɪriər səˈpɪriər/",
+      "seh-RAY-tuhs poh-STEER-ee-er suh-PEER-ee-er",
+      "https://www.merriam-webster.com/medical/serratus"
+    ],
+    "Subcostales": [
+      "/ˌsʌbkɑˈsteɪliz/",
+      "sub-kahs-TAY-leez",
+      "https://www.merriam-webster.com/medical/subcostalis"
+    ],
+    "Rotatores": [
+      "/ˌroʊtəˈtɔriz/",
+      "roh-tuh-TOR-eez",
+      "https://www.merriam-webster.com/medical/rotator"
+    ],
+    "Multifidus": [
+      "/ˌmʌlˈtɪfədəs/",
+      "mul-TIF-uh-duhs",
+      "https://www.merriam-webster.com/medical/multifidus"
+    ],
+    "Erector spinae": [
+      "/ɪˈrɛktər ˈspini/",
+      "ih-REK-ter SPEE-nee",
+      "https://www.merriam-webster.com/medical/erector%20spinae"
+    ],
+    "Thoracic spinal nerve": [
+      "/θəˈræsɪk ˈspaɪnəl nɝv/",
+      "thuh-RAS-ik SPY-nuhl NURV",
+      "https://www.merriam-webster.com/medical/thoracic%20nerve"
+    ],
+    "Posterior ramus": [
+      "/pɑːˈstɪriər ˈreɪməs/",
+      "pah-STEER-ee-uhr RAY-muhs",
+      "https://www.merriam-webster.com/medical/ramus"
+    ],
+    "Medial branch": [
+      "/ˈmidiəl ˈbræntʃ/",
+      "MEE-dee-uhl BRANCH",
+      "https://www.merriam-webster.com/medical/medial"
+    ],
+    "Lateral branch": [
+      "/ˈlætərəl ˈbræntʃ/",
+      "LAT-er-uhl BRANCH",
+      "https://www.merriam-webster.com/medical/lateral"
+    ],
+    "Intercostal nerve": [
+      "/ˌɪntərˈkɑstəl nɝv/",
+      "in-ter-KAHS-tuhl NURV",
+      "https://www.merriam-webster.com/medical/intercostal%20nerve"
+    ],
+    "Sympathetic trunk": [
+      "/ˌsɪmpəˈθɛtɪk trʌŋk/",
+      "sim-puh-THET-ik TRUNK",
+      "https://www.merriam-webster.com/medical/sympathetic"
+    ],
+    "Ramus communicans": [
+      "/ˈreɪməs kəˈmjunɪˌkænz/",
+      "RAY-muhs kuh-MYOO-nih-kanz",
+      "https://www.merriam-webster.com/medical/ramus%20communicans"
+    ],
+    "Greater splanchnic nerve": [
+      "/ˈɡreɪtər ˈsplæŋknɪk nɝv/",
+      "GRAY-ter SPLANGK-nik NURV",
+      "https://www.merriam-webster.com/medical/splanchnic%20nerve"
+    ],
+    "Lesser splanchnic nerve": [
+      "/ˈlɛsər ˈsplæŋknɪk nɝv/",
+      "LES-er SPLANGK-nik NURV",
+      "https://www.merriam-webster.com/medical/splanchnic%20nerve"
+    ],
+    "Least splanchnic nerve": [
+      "/list ˈsplæŋknɪk nɝv/",
+      "LEEST SPLANGK-nik NURV",
+      "https://www.merriam-webster.com/medical/splanchnic%20nerve"
+    ],
+    "Lateral horn": [
+      "/ˈlætərəl hɔrn/",
+      "LAT-er-uhl HORN",
+      "https://www.merriam-webster.com/medical/lateral"
+    ],
+    "Stellate ganglion": [
+      "/ˈstɛleɪt ˈɡæŋɡliən/",
+      "STEL-ayt GANG-glee-uhn",
+      "https://www.merriam-webster.com/medical/stellate%20ganglion"
+    ],
+    "Kyphosis": [
+      "/kaɪˈfoʊsəs/",
+      "ky-FOH-suhs",
+      "https://www.merriam-webster.com/medical/kyphosis"
+    ],
+    "Scoliosis": [
+      "/ˌskoʊliˈoʊsəs/",
+      "skoh-lee-OH-suhs",
+      "https://www.merriam-webster.com/medical/scoliosis"
+    ]
+  },
+  "pinyin": {
+    "Dazhu": "Dàzhù",
+    "Feishu": "Fèishū",
+    "Xinshu": "Xīnshū",
+    "Geshu": "Géshū",
+    "Ganshu": "Gānshū",
+    "Pishu": "Píshū",
+    "Gaohuang": "Gāohuāng",
+    "Zhiyang": "Zhìyáng"
+  }
+}

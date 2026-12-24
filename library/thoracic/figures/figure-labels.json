@@ -1,0 +1,700 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "C7 spinous process",
+    "zh": "第 7 颈椎棘突"
+   },
+   {
+    "en": "T1 spinous process",
+    "zh": "第 1 胸椎棘突"
+   },
+   {
+    "en": "T3 spinous process",
+    "zh": "第 3 胸椎棘突"
+   },
+   {
+    "en": "T7 spinous process",
+    "zh": "第 7 胸椎棘突"
+   },
+   {
+    "en": "T12 spinous process",
+    "zh": "第 12 胸椎棘突"
+   },
+   {
+    "en": "Twelfth rib",
+    "zh": "第 12 肋"
+   },
+   {
+    "en": "Transverse process of T5",
+    "zh": "第 5 胸椎横突"
+   },
+   {
+    "en": "Angle of the rib",
+    "zh": "肋角"
+   },
+   {
+    "en": "First rib",
+    "zh": "第 1 肋"
+   },
+   {
+    "en": "Spine of the scapula (medial end)",
+    "zh": "肩胛冈（内侧端）"
+   },
+   {
+    "en": "Medial border of the scapula",
+    "zh": "肩胛骨内侧缘"
+   },
+   {
+    "en": "Inferior angle of the scapula",
+    "zh": "肩胛骨下角"
+   },
+   {
+    "en": "Costotransverse joint",
+    "zh": "肋横突关节"
+   },
+   {
+    "en": "Floating ribs (11 and 12)",
+    "zh": "浮肋（第 11、12 肋）"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Vertebral body (heart-shaped)",
+    "zh": "椎体（心形）"
+   },
+   {
+    "en": "Superior costal facet",
+    "zh": "上肋凹"
+   },
+   {
+    "en": "Pedicle",
+    "zh": "椎弓根"
+   },
+   {
+    "en": "Transverse process",
+    "zh": "横突"
+   },
+   {
+    "en": "Transverse costal facet",
+    "zh": "横突肋凹"
+   },
+   {
+    "en": "Spinous process",
+    "zh": "棘突"
+   },
+   {
+    "en": "Vertebral foramen (round, narrow)",
+    "zh": "椎孔（圆而窄）"
+   },
+   {
+    "en": "Superior articular facet",
+    "zh": "上关节面"
+   },
+   {
+    "en": "Lamina",
+    "zh": "椎弓板"
+   },
+   {
+    "en": "Superior costal facet (rib 6)",
+    "zh": "上肋凹（接第 6 肋）"
+   },
+   {
+    "en": "Inferior costal facet (rib 7)",
+    "zh": "下肋凹（接第 7 肋）"
+   },
+   {
+    "en": "Vertebral body",
+    "zh": "椎体"
+   },
+   {
+    "en": "Superior articular process",
+    "zh": "上关节突"
+   },
+   {
+    "en": "Spinous process (slopes downward)",
+    "zh": "棘突（向下倾斜）"
+   },
+   {
+    "en": "Inferior articular process",
+    "zh": "下关节突"
+   }
+  ]
+ },
+ "03": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "T1: a whole facet for rib 1 above, a demifacet for rib 2 below",
+    "zh": "第 1 胸椎：上方是接第 1 肋的完整关节面，下方是接第 2 肋的半关节面"
+   },
+   {
+    "en": "Upper endplate of T4",
+    "zh": "第 4 胸椎上终板"
+   },
+   {
+    "en": "T2–T9: a demifacet above and a demifacet below",
+    "zh": "第 2–9 胸椎：上、下各一个半关节面"
+   },
+   {
+    "en": "A rib head sits across two vertebrae and the disc",
+    "zh": "一个肋头跨在两块椎骨和椎间盘上"
+   },
+   {
+    "en": "T10: one whole facet for rib 10",
+    "zh": "第 10 胸椎：一个接第 10 肋的完整关节面"
+   },
+   {
+    "en": "T11 and T12: one whole facet on the pedicle",
+    "zh": "第 11、12 胸椎：椎弓根上一个完整关节面"
+   },
+   {
+    "en": "Lower endplate of T12",
+    "zh": "第 12 胸椎下终板"
+   },
+   {
+    "en": "Transverse costal facet (T1–T10)",
+    "zh": "横突肋凹（第 1–10 胸椎）"
+   },
+   {
+    "en": "Spinous processes slope downward",
+    "zh": "棘突向下倾斜"
+   },
+   {
+    "en": "No transverse costal facet on T11 and T12",
+    "zh": "第 11、12 胸椎没有横突肋凹"
+   },
+   {
+    "en": "C7",
+    "zh": "第 7 颈椎"
+   },
+   {
+    "en": "L1",
+    "zh": "第 1 腰椎"
+   }
+  ]
+ },
+ "04": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Vertebral body of T7",
+    "zh": "第 7 胸椎椎体"
+   },
+   {
+    "en": "Costovertebral joint (head of the rib)",
+    "zh": "肋头关节（肋椎关节）"
+   },
+   {
+    "en": "Costotransverse joint",
+    "zh": "肋横突关节"
+   },
+   {
+    "en": "Transverse process",
+    "zh": "横突"
+   },
+   {
+    "en": "Radiate ligament (three bands)",
+    "zh": "肋头辐状韧带（三束）"
+   },
+   {
+    "en": "Neck of the rib",
+    "zh": "肋颈"
+   },
+   {
+    "en": "Tubercle of the rib",
+    "zh": "肋结节"
+   },
+   {
+    "en": "Costotransverse ligament",
+    "zh": "肋横突韧带"
+   },
+   {
+    "en": "Lateral costotransverse ligament",
+    "zh": "肋横突外侧韧带"
+   },
+   {
+    "en": "Radiate ligament",
+    "zh": "肋头辐状韧带"
+   },
+   {
+    "en": "Intra-articular ligament (crest of the head to the disc)",
+    "zh": "肋头关节内韧带（肋头嵴到椎间盘）"
+   },
+   {
+    "en": "Disc",
+    "zh": "椎间盘"
+   },
+   {
+    "en": "Neck of rib 7",
+    "zh": "第 7 肋肋颈"
+   },
+   {
+    "en": "Superior costotransverse ligament",
+    "zh": "肋横突上韧带"
+   },
+   {
+    "en": "Neck of rib 7 (behind the process)",
+    "zh": "第 7 肋肋颈（在横突后方被遮住的部分）"
+   }
+  ]
+ },
+ "05": {
+  "oi": [
+   {
+    "muscleId": "iliocostalis-thoracis",
+    "originEn": "angles of ribs 7–12",
+    "originZh": "第 7–12 肋的肋角",
+    "insertionEn": "angles of ribs 1–6; transverse process of C7",
+    "insertionZh": "第 1–6 肋的肋角；第 7 颈椎横突"
+   },
+   {
+    "muscleId": "semispinalis-thoracis",
+    "originEn": "transverse processes of T6–T10",
+    "originZh": "第 6–10 胸椎横突",
+    "insertionEn": "spinous processes of C6–T4",
+    "insertionZh": "第 6 颈椎至第 4 胸椎棘突"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Spinous processes of C6–T4",
+    "zh": "第 6 颈椎至第 4 胸椎棘突"
+   },
+   {
+    "en": "Semispinalis thoracis",
+    "zh": "胸半棘肌"
+   },
+   {
+    "en": "Transverse processes of T6–T10",
+    "zh": "第 6–10 胸椎横突"
+   },
+   {
+    "en": "Transverse process of C7",
+    "zh": "第 7 颈椎横突"
+   },
+   {
+    "en": "Angles of ribs 1–6",
+    "zh": "第 1–6 肋肋角"
+   },
+   {
+    "en": "Iliocostalis thoracis",
+    "zh": "胸髂肋肌"
+   },
+   {
+    "en": "Angles of ribs 7–12",
+    "zh": "第 7–12 肋肋角"
+   }
+  ]
+ },
+ "06": {
+  "oi": [
+   {
+    "muscleId": "levatores-costarum",
+    "originEn": "tips of the transverse processes of C7–T11",
+    "originZh": "第 7 颈椎至第 11 胸椎横突尖",
+    "insertionEn": "rib below, between its tubercle and angle",
+    "insertionZh": "下一肋的肋结节与肋角之间"
+   },
+   {
+    "muscleId": "serratus-posterior-superior",
+    "originEn": "nuchal ligament; spinous processes of C7–T3",
+    "originZh": "项韧带；第 7 颈椎至第 3 胸椎棘突",
+    "insertionEn": "ribs 2–5, just lateral to their angles",
+    "insertionZh": "第 2–5 肋，肋角稍外侧"
+   },
+   {
+    "muscleId": "subcostales",
+    "originEn": "inner surface of a rib near its angle",
+    "originZh": "肋骨内面，肋角附近",
+    "insertionEn": "inner surface of the second or third rib below",
+    "insertionZh": "下方第 2 或第 3 根肋的内面"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Spinous processes of C7–T3",
+    "zh": "第 7 颈椎至第 3 胸椎棘突"
+   },
+   {
+    "en": "Serratus posterior superior",
+    "zh": "上后锯肌"
+   },
+   {
+    "en": "Ribs 2–5, lateral to the angles",
+    "zh": "第 2–5 肋、肋角外侧"
+   },
+   {
+    "en": "Transverse process tips",
+    "zh": "横突尖"
+   },
+   {
+    "en": "Levatores costarum",
+    "zh": "肋提肌"
+   },
+   {
+    "en": "Rib below each process",
+    "zh": "横突下方的一根肋"
+   },
+   {
+    "en": "Subcostales",
+    "zh": "肋下肌"
+   },
+   {
+    "en": "Vertebral bodies",
+    "zh": "椎体"
+   }
+  ]
+ },
+ "07": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Vertebral body of T7",
+    "zh": "第 7 胸椎椎体"
+   },
+   {
+    "en": "Head of rib 7",
+    "zh": "第 7 肋肋头"
+   },
+   {
+    "en": "Spinal cord",
+    "zh": "脊髓"
+   },
+   {
+    "en": "Transverse process",
+    "zh": "横突"
+   },
+   {
+    "en": "Erector spinae",
+    "zh": "竖脊肌"
+   },
+   {
+    "en": "Transversospinal muscles",
+    "zh": "横突棘肌"
+   },
+   {
+    "en": "Sympathetic ganglion",
+    "zh": "交感干神经节"
+   },
+   {
+    "en": "Rami communicantes",
+    "zh": "交通支"
+   },
+   {
+    "en": "Anterior root",
+    "zh": "前根"
+   },
+   {
+    "en": "Anterior ramus (intercostal nerve)",
+    "zh": "前支（肋间神经）"
+   },
+   {
+    "en": "Posterior root and spinal ganglion",
+    "zh": "后根与脊神经节"
+   },
+   {
+    "en": "Posterior ramus",
+    "zh": "后支"
+   },
+   {
+    "en": "Lateral branch",
+    "zh": "外侧支"
+   },
+   {
+    "en": "Medial branch",
+    "zh": "内侧支"
+   },
+   {
+    "en": "Cutaneous branch",
+    "zh": "皮支"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "First thoracic ganglion",
+    "zh": "第 1 胸神经节"
+   },
+   {
+    "en": "Sympathetic trunk",
+    "zh": "交感干"
+   },
+   {
+    "en": "Thoracic ganglion",
+    "zh": "胸神经节"
+   },
+   {
+    "en": "Diaphragm (level schematic)",
+    "zh": "膈（高度为示意）"
+   },
+   {
+    "en": "Greater splanchnic nerve (T5–T9)",
+    "zh": "内脏大神经（T5–T9）"
+   },
+   {
+    "en": "Lesser splanchnic nerve (T10–T11)",
+    "zh": "内脏小神经（T10–T11）"
+   },
+   {
+    "en": "Least splanchnic nerve (T12)",
+    "zh": "内脏最下神经（T12）"
+   },
+   {
+    "en": "Head of a rib",
+    "zh": "肋头"
+   },
+   {
+    "en": "Lateral horn (T1–L2)",
+    "zh": "侧角（T1–L2）"
+   },
+   {
+    "en": "Spinal cord",
+    "zh": "脊髓"
+   },
+   {
+    "en": "Posterior ramus",
+    "zh": "后支"
+   },
+   {
+    "en": "Anterior ramus",
+    "zh": "前支"
+   },
+   {
+    "en": "Splanchnic nerve",
+    "zh": "内脏神经"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Medial branches of T1–T6",
+    "zh": "第 1–6 胸神经后支的内侧支"
+   },
+   {
+    "en": "reach the skin beside the spinous processes",
+    "zh": "在棘突旁到达皮肤"
+   },
+   {
+    "en": "Lateral branches of T7–T12",
+    "zh": "第 7–12 胸神经后支的外侧支"
+   },
+   {
+    "en": "reach the skin near the line of the rib angles",
+    "zh": "在肋角连线附近到达皮肤"
+   },
+   {
+    "en": "Lateral branch of T12",
+    "zh": "第 12 胸神经后支的外侧支"
+   },
+   {
+    "en": "crosses the iliac crest to the buttock",
+    "zh": "越过髂嵴到臀部皮肤"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Superior articular facets",
+    "zh": "上关节面"
+   },
+   {
+    "en": "Turning centre in the body",
+    "zh": "旋转中心在椎体内"
+   },
+   {
+    "en": "Flexion and extension: about 4° to about 12°",
+    "zh": "屈伸：约 4° 到约 12°"
+   },
+   {
+    "en": "Rotation: about 9° to about 2°",
+    "zh": "旋转：约 9° 到约 2°"
+   },
+   {
+    "en": "Lateral flexion: about 6–7° throughout",
+    "zh": "侧屈：各节段约 6–7°"
+   },
+   {
+    "en": "Axis through the neck of the rib",
+    "zh": "通过肋颈的轴"
+   },
+   {
+    "en": "Front end moves down",
+    "zh": "前端下降"
+   },
+   {
+    "en": "Front end moves up",
+    "zh": "前端上升"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Mid-thoracic region",
+    "zh": "胸椎中段"
+   },
+   {
+    "en": "osteoporotic wedge fractures",
+    "zh": "骨质疏松性楔形骨折多见"
+   },
+   {
+    "en": "T11–L2",
+    "zh": "第 11 胸椎至第 2 腰椎"
+   },
+   {
+    "en": "60–70% of traumatic fractures",
+    "zh": "外伤性骨折的 60–70%"
+   },
+   {
+    "en": "T12–L2",
+    "zh": "第 12 胸椎至第 2 腰椎"
+   },
+   {
+    "en": "osteoporotic fractures most often",
+    "zh": "骨质疏松性骨折最常见"
+   },
+   {
+    "en": "Anterior wedging of 5° or more",
+    "zh": "椎体前缘楔形变 5° 或以上"
+   },
+   {
+    "en": "in three or more neighbouring bodies",
+    "zh": "相邻三个或更多椎体"
+   },
+   {
+    "en": "Normal body",
+    "zh": "正常椎体"
+   },
+   {
+    "en": "Wedge: over half",
+    "zh": "楔形：一半以上"
+   },
+   {
+    "en": "Biconcave: about 17%",
+    "zh": "双凹形：约 17%"
+   },
+   {
+    "en": "Crush: about 13%",
+    "zh": "压缩形：约 13%"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Upper end vertebra",
+    "zh": "上端椎"
+   },
+   {
+    "en": "Lower end vertebra",
+    "zh": "下端椎"
+   },
+   {
+    "en": "Cobb angle",
+    "zh": "Cobb 角"
+   },
+   {
+    "en": "above 10°: scoliosis",
+    "zh": "大于 10°：脊柱侧凸"
+   },
+   {
+    "en": "Apex of the curve",
+    "zh": "侧凸的顶椎"
+   },
+   {
+    "en": "Convex to the right:",
+    "zh": "凸向右侧："
+   },
+   {
+    "en": "dextroscoliosis",
+    "zh": "右侧凸"
+   },
+   {
+    "en": "Rib hump on the convex side",
+    "zh": "凸侧的肋骨隆起（剃刀背）"
+   },
+   {
+    "en": "Lower side: concave side",
+    "zh": "较低的一侧：凹侧"
+   },
+   {
+    "en": "Horizontal reference",
+    "zh": "水平参考线"
+   },
+   {
+    "en": "Head, hanging forward",
+    "zh": "头（自然下垂）"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "BL11 Dazhu (below T1)",
+    "zh": "大杼（第 1 胸椎棘突下）"
+   },
+   {
+    "en": "BL13 Feishu (below T3)",
+    "zh": "肺俞（第 3 胸椎棘突下）"
+   },
+   {
+    "en": "BL43 Gaohuang (below T4, 3 cun)",
+    "zh": "膏肓（第 4 胸椎棘突下，旁开 3 寸）"
+   },
+   {
+    "en": "BL15 Xinshu (below T5)",
+    "zh": "心俞（第 5 胸椎棘突下）"
+   },
+   {
+    "en": "BL17 Geshu (below T7)",
+    "zh": "膈俞（第 7 胸椎棘突下）"
+   },
+   {
+    "en": "BL18 Ganshu (below T9)",
+    "zh": "肝俞（第 9 胸椎棘突下）"
+   },
+   {
+    "en": "BL20 Pishu (below T11)",
+    "zh": "脾俞（第 11 胸椎棘突下）"
+   },
+   {
+    "en": "GV9 Zhiyang (below T7, on the midline)",
+    "zh": "至阳（第 7 胸椎棘突下，后正中线上）"
+   },
+   {
+    "en": "Line of the scapular spines: T3",
+    "zh": "两侧肩胛冈内侧端连线：第 3 胸椎棘突"
+   },
+   {
+    "en": "Line of the inferior angles: T7",
+    "zh": "两侧肩胛骨下角连线：第 7 胸椎棘突"
+   },
+   {
+    "en": "1.5 cun line",
+    "zh": "旁开 1.5 寸线"
+   },
+   {
+    "en": "3 cun line: medial border of the scapula",
+    "zh": "旁开 3 寸线：肩胛骨内侧缘"
+   },
+   {
+    "en": "Posterior median line",
+    "zh": "后正中线"
+   }
+  ]
+ }
+}
