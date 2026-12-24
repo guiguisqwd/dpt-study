@@ -1,0 +1,5197 @@
+{
+ "schemaVersion": 1,
+ "page": {
+  "eyebrow": {
+   "en": "DPT study library · Cerebral cortex, diencephalon and internal capsule chapter",
+   "zh": "DPT 学习知识库 · 大脑皮质、间脑与内囊章节"
+  },
+  "subtitle": {
+   "en": "The cortex, the thalamus beneath it and the narrow road between them and the body",
+   "zh": "皮质、它下方的丘脑，以及它们通向身体的那条窄路"
+  },
+  "lead": {
+   "en": "Structure → pathways → function → clinic → review",
+   "zh": "结构 → 通路 → 功能 → 临床 → 复习"
+  },
+  "sidebarNote": {
+   "en": "Lobes, gyri and functional areas, the four parts of the diencephalon, the internal capsule, the corticospinal and corticonuclear tracts, the body map, stroke localisation and six scalp points.",
+   "zh": "脑叶、脑回与功能区，间脑的四个部分，内囊，皮质脊髓束与皮质核束，身体代表区，脑卒中定位和 6 个头皮穴位。"
+  },
+  "footer": {
+   "en": "Figures are drawn on outlines projected from the Z-Anatomy 3D model (CC BY-SA 4.0).",
+   "zh": "配图画在由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影出的轮廓上。"
+  }
+ },
+ "sections": [
+  {
+   "id": "anatomy",
+   "title": {
+    "en": "Anatomy",
+    "zh": "解剖基础"
+   },
+   "overview": {
+    "en": "The two hemispheres and their lobes, the gyri and sulci worth recognising, the functional areas of the cortex, and the deep structures in the middle of the brain: the corpus callosum, the four parts of the diencephalon and the internal capsule.",
+    "zh": "两侧半球及其分叶、需要认识的脑回与脑沟、皮质功能区，以及脑中央的深部结构：胼胝体、间脑的四个部分和内囊。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.1 Two hemispheres, five lobes",
+      "zh": "1.1 两个半球，五个脑叶"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cerebrum is two hemispheres joined across the midline by the corpus callosum. Each hemisphere has a folded sheet of grey matter on the outside, the cerebral cortex, white matter under it, and deep grey masses in the middle: the basal ganglia and the diencephalon. A ridge of cortex is a gyrus and a groove is a sulcus.",
+      "zh": "大脑由左右两个半球组成，中线处由胼胝体相连。每个半球外面是一层折叠的灰质，即大脑皮质；皮质下面是白质；中央深部是成团的灰质：基底节和间脑。皮质隆起的部分叫脑回，凹陷的部分叫脑沟。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three sulci divide the outer surface into lobes. The central sulcus separates the frontal lobe from the parietal lobe. The lateral sulcus separates the temporal lobe below from the frontal and parietal lobes above. The parieto-occipital sulcus, seen best on the medial surface, marks the front of the occipital lobe. A fifth lobe, the insula, is hidden in the depth of the lateral sulcus.",
+      "zh": "三条脑沟把半球表面分成脑叶。中央沟分开额叶和顶叶。外侧沟把下方的颞叶与上方的额叶、顶叶分开。顶枕沟在内侧面最清楚，是枕叶的前界。第五个脑叶是岛叶，藏在外侧沟的深部。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-01"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Lobe",
+       "zh": "脑叶"
+      },
+      {
+       "en": "Where it is",
+       "zh": "位置"
+      },
+      {
+       "en": "Main work",
+       "zh": "主要功能"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Frontal lobe",
+        "zh": "额叶"
+       },
+       {
+        "en": "In front of the central sulcus, above the lateral sulcus",
+        "zh": "中央沟之前、外侧沟之上"
+       },
+       {
+        "en": "Voluntary movement, planning, speech production, behaviour",
+        "zh": "随意运动、计划、言语表达、行为控制"
+       }
+      ],
+      [
+       {
+        "en": "Parietal lobe",
+        "zh": "顶叶"
+       },
+       {
+        "en": "Behind the central sulcus, in front of the parieto-occipital sulcus",
+        "zh": "中央沟之后、顶枕沟之前"
+       },
+       {
+        "en": "Body sensation, sense of position, attention to space",
+        "zh": "躯体感觉、位置觉、空间注意"
+       }
+      ],
+      [
+       {
+        "en": "Temporal lobe",
+        "zh": "颞叶"
+       },
+       {
+        "en": "Below the lateral sulcus",
+        "zh": "外侧沟之下"
+       },
+       {
+        "en": "Hearing, language comprehension, memory",
+        "zh": "听觉、语言理解、记忆"
+       }
+      ],
+      [
+       {
+        "en": "Occipital lobe",
+        "zh": "枕叶"
+       },
+       {
+        "en": "Behind the parieto-occipital sulcus",
+        "zh": "顶枕沟之后"
+       },
+       {
+        "en": "Vision",
+        "zh": "视觉"
+       }
+      ],
+      [
+       {
+        "en": "Insula",
+        "zh": "岛叶"
+       },
+       {
+        "en": "In the floor of the lateral sulcus, covered by the frontal, parietal and temporal lobes",
+        "zh": "外侧沟底部，被额叶、顶叶和颞叶盖住"
+       },
+       {
+        "en": "Taste, sensation from the organs, pain and emotion",
+        "zh": "味觉、内脏感觉、疼痛与情绪"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cingulate gyrus and the parahippocampal gyrus form a ring on the medial surface around the corpus callosum. This ring is often called the limbic lobe and is concerned with emotion and memory.",
+      "zh": "扣带回和海马旁回在内侧面围绕胼胝体形成一圈，常称为边缘叶，与情绪和记忆有关。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-tma-cerebrum",
+      "a-kenhub-cortex",
+      "a-statpearls-cortex",
+      "a-wiki-insula"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.2 Gyri and sulci to recognise",
+      "zh": "1.2 需要认识的脑回与脑沟"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "On the lateral surface, start from the central sulcus. The precentral gyrus lies in front of it and the postcentral gyrus behind it. In front of the precentral gyrus the frontal lobe has three horizontal gyri: superior, middle and inferior. The inferior frontal gyrus has an opercular, a triangular and an orbital part.",
+      "zh": "在外侧面，先找中央沟。中央前回在它前方，中央后回在它后方。中央前回的前方，额叶有三条水平走行的脑回：额上回、额中回、额下回。额下回分岛盖部、三角部和眶部。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Behind the postcentral gyrus the parietal lobe has a superior parietal lobule and an inferior parietal lobule. The inferior lobule has two parts: the supramarginal gyrus caps the end of the lateral sulcus, and the angular gyrus lies behind it. The temporal lobe has superior, middle and inferior temporal gyri.",
+      "zh": "中央后回的后方，顶叶分为顶上小叶和顶下小叶。顶下小叶有两部分：缘上回包绕外侧沟的末端，角回在它后方。颞叶有颞上回、颞中回和颞下回。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-02"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "On the medial surface the corpus callosum is the landmark. The cingulate gyrus curves around it. Above the cingulate gyrus, the precentral and postcentral gyri continue over the upper edge of the hemisphere as the paracentral lobule. Behind it lie the precuneus, the parieto-occipital sulcus, the cuneus and the calcarine sulcus.",
+      "zh": "在内侧面，胼胝体是定位标志。扣带回围绕着它弯曲。扣带回上方，中央前回和中央后回越过半球上缘延续为中央旁小叶。再向后依次是楔前叶、顶枕沟、楔叶和距状沟。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-03"
+    },
+    {
+     "type": "details",
+     "open": false,
+     "summary": {
+      "en": "Gyri, sulci and deep structures · 22 entries",
+      "zh": "脑回、脑沟与深部结构 · 22 个条目"
+     },
+     "blocks": [
+      {
+       "type": "landmarks",
+       "ids": [
+        "central-sulcus",
+        "lateral-sulcus",
+        "parieto-occipital-sulcus",
+        "calcarine-sulcus",
+        "precentral-gyrus",
+        "postcentral-gyrus",
+        "inferior-frontal-gyrus",
+        "superior-temporal-gyrus",
+        "supramarginal-gyrus",
+        "angular-gyrus",
+        "cingulate-gyrus",
+        "paracentral-lobule",
+        "insula",
+        "corpus-callosum",
+        "thalamus",
+        "hypothalamus",
+        "pineal-gland",
+        "mammillary-body",
+        "caudate-nucleus",
+        "lentiform-nucleus",
+        "lateral-geniculate-body",
+        "medial-geniculate-body"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-tma-cerebrum",
+      "a-kenhub-cortex",
+      "a-statpearls-cortex",
+      "a-pb-gyri"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.3 The cortex and its functional areas",
+      "zh": "1.3 皮质及其功能区"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cerebral cortex is 2 to 4 mm thick and most of it has six layers of neurons. Brodmann divided it into 52 numbered areas by the look of these layers under the microscope. The numbers are still used as names for functional areas, so a few of them are worth knowing.",
+      "zh": "大脑皮质厚 2～4 mm，大部分区域有六层神经元。布罗德曼按这些细胞层在显微镜下的形态，把皮质分成 52 个编号区。这些编号至今仍用作功能区的名称，所以有几个值得记住。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-04"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Area",
+       "zh": "功能区"
+      },
+      {
+       "en": "Brodmann number",
+       "zh": "布罗德曼分区"
+      },
+      {
+       "en": "Where",
+       "zh": "位置"
+      },
+      {
+       "en": "What it does",
+       "zh": "功能"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Primary motor cortex",
+        "zh": "初级运动皮质"
+       },
+       {
+        "en": "Area 4",
+        "zh": "4 区"
+       },
+       {
+        "en": "Precentral gyrus and the front of the paracentral lobule",
+        "zh": "中央前回和中央旁小叶前部"
+       },
+       {
+        "en": "Starts voluntary movement of the opposite side",
+        "zh": "发动对侧的随意运动"
+       }
+      ],
+      [
+       {
+        "en": "Premotor cortex and supplementary motor area",
+        "zh": "运动前区和辅助运动区"
+       },
+       {
+        "en": "Area 6",
+        "zh": "6 区"
+       },
+       {
+        "en": "In front of area 4, on the lateral and the medial surface",
+        "zh": "4 区之前，外侧面和内侧面"
+       },
+       {
+        "en": "Plans and sequences movement",
+        "zh": "计划和编排动作"
+       }
+      ],
+      [
+       {
+        "en": "Frontal eye field",
+        "zh": "额叶眼区"
+       },
+       {
+        "en": "Area 8",
+        "zh": "8 区"
+       },
+       {
+        "en": "Middle frontal gyrus",
+        "zh": "额中回"
+       },
+       {
+        "en": "Voluntary eye movement to the opposite side",
+        "zh": "向对侧的随意眼球运动"
+       }
+      ],
+      [
+       {
+        "en": "Broca area",
+        "zh": "Broca 区"
+       },
+       {
+        "en": "Areas 44, 45",
+        "zh": "44、45 区"
+       },
+       {
+        "en": "Inferior frontal gyrus of the dominant hemisphere",
+        "zh": "优势半球的额下回"
+       },
+       {
+        "en": "Speech production",
+        "zh": "言语表达"
+       }
+      ],
+      [
+       {
+        "en": "Primary somatosensory cortex",
+        "zh": "初级躯体感觉皮质"
+       },
+       {
+        "en": "Areas 3, 1, 2",
+        "zh": "3、1、2 区"
+       },
+       {
+        "en": "Postcentral gyrus and the back of the paracentral lobule",
+        "zh": "中央后回和中央旁小叶后部"
+       },
+       {
+        "en": "Touch, pressure, pain, temperature and position from the opposite side",
+        "zh": "对侧的触觉、压觉、痛觉、温度觉和位置觉"
+       }
+      ],
+      [
+       {
+        "en": "Somatosensory association cortex",
+        "zh": "躯体感觉联合皮质"
+       },
+       {
+        "en": "Areas 5, 7",
+        "zh": "5、7 区"
+       },
+       {
+        "en": "Superior parietal lobule",
+        "zh": "顶上小叶"
+       },
+       {
+        "en": "Recognising objects by touch; guiding the hand with vision",
+        "zh": "靠触摸辨认物体；用视觉引导手"
+       }
+      ],
+      [
+       {
+        "en": "Inferior parietal lobule",
+        "zh": "顶下小叶"
+       },
+       {
+        "en": "Areas 39, 40",
+        "zh": "39、40 区"
+       },
+       {
+        "en": "Angular and supramarginal gyri",
+        "zh": "角回和缘上回"
+       },
+       {
+        "en": "Reading, writing and calculation on the dominant side; attention to space on the other",
+        "zh": "优势侧管阅读、书写和计算；另一侧管空间注意"
+       }
+      ],
+      [
+       {
+        "en": "Primary auditory cortex",
+        "zh": "初级听皮质"
+       },
+       {
+        "en": "Areas 41, 42",
+        "zh": "41、42 区"
+       },
+       {
+        "en": "Upper surface of the superior temporal gyrus, inside the lateral sulcus",
+        "zh": "颞上回上面，外侧沟内"
+       },
+       {
+        "en": "Hearing",
+        "zh": "听觉"
+       }
+      ],
+      [
+       {
+        "en": "Wernicke area",
+        "zh": "Wernicke 区"
+       },
+       {
+        "en": "Area 22",
+        "zh": "22 区"
+       },
+       {
+        "en": "Posterior part of the superior temporal gyrus of the dominant hemisphere",
+        "zh": "优势半球颞上回后部"
+       },
+       {
+        "en": "Language comprehension",
+        "zh": "语言理解"
+       }
+      ],
+      [
+       {
+        "en": "Primary visual cortex",
+        "zh": "初级视皮质"
+       },
+       {
+        "en": "Area 17",
+        "zh": "17 区"
+       },
+       {
+        "en": "Banks of the calcarine sulcus",
+        "zh": "距状沟两岸"
+       },
+       {
+        "en": "Vision of the opposite half of the visual field",
+        "zh": "对侧半视野的视觉"
+       }
+      ],
+      [
+       {
+        "en": "Visual association cortex",
+        "zh": "视觉联合皮质"
+       },
+       {
+        "en": "Areas 18, 19",
+        "zh": "18、19 区"
+       },
+       {
+        "en": "Rest of the occipital lobe",
+        "zh": "枕叶其余部分"
+       },
+       {
+        "en": "Colour, shape and movement of what is seen",
+        "zh": "所见物体的颜色、形状和运动"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-statpearls-cortex",
+      "a-kenhub-cortex",
+      "a-tma-cerebrum",
+      "a-pb-gyri",
+      "a-wiki-s1"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.4 White matter and the corpus callosum",
+      "zh": "1.4 白质与胼胝体"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Under the cortex the white matter is made of myelinated axons. The corpus callosum is its largest bundle: about 10 cm long, with 200 to 250 million axons that join matching areas of the two hemispheres. From front to back its parts are the rostrum, genu, body and splenium. Fibres of the genu curve forward into the frontal lobes as the forceps minor; fibres of the splenium curve back into the occipital lobes as the forceps major.",
+      "zh": "皮质下方的白质由有髓轴突构成。胼胝体是其中最大的一束：长约 10 cm，含 2 亿到 2.5 亿条轴突，连接两侧半球的对应区域。由前向后分为嘴、膝、干、压部。膝部纤维向前弯入两侧额叶，称小钳；压部纤维向后弯入两侧枕叶，称大钳。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-radiopaedia-callosum",
+      "a-libretexts-white"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.5 The diencephalon",
+      "zh": "1.5 间脑"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The diencephalon sits in the centre of the brain, between the two hemispheres and above the midbrain, around the third ventricle. It has four parts: the thalamus, the hypothalamus, the epithalamus and the subthalamus.",
+      "zh": "间脑位于大脑中央，在两侧半球之间、中脑之上，围绕第三脑室。它分四部分：丘脑、下丘脑、上丘脑和底丘脑。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-05"
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "Thalamus",
+        "zh": "丘脑"
+       },
+       "paragraphs": [
+        {
+         "en": "A pair of egg-shaped grey masses that form the side walls of the third ventricle. The posterior limb of the internal capsule lies on its lateral side. Almost everything that reaches the cortex relays here first.",
+         "zh": "一对卵圆形灰质团，构成第三脑室的侧壁。内囊后肢在它的外侧。几乎所有到达皮质的信息都先在这里中继。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Hypothalamus",
+        "zh": "下丘脑"
+       },
+       "paragraphs": [
+        {
+         "en": "Lies below the thalamus, separated from it by the hypothalamic sulcus, and forms the floor of the third ventricle. The pituitary gland hangs from it by the infundibulum. It controls body temperature, hunger, thirst, the sleep and wake rhythm, hormone release through the pituitary gland, and the autonomic nervous system.",
+         "zh": "在丘脑下方，以下丘脑沟与丘脑分界，构成第三脑室的底。垂体借漏斗悬在它下面。它调节体温、饥饿、口渴、睡眠觉醒节律，经垂体调节激素分泌，并控制自主神经系统。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Epithalamus",
+        "zh": "上丘脑"
+       },
+       "paragraphs": [
+        {
+         "en": "The small posterior part. Its main structure is the pineal gland, which secretes melatonin.",
+         "zh": "后方的小部分。主要结构是松果体，分泌褪黑素。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Subthalamus",
+        "zh": "底丘脑"
+       },
+       "paragraphs": [
+        {
+         "en": "Lies below the thalamus and lateral to the hypothalamus. Its subthalamic nucleus belongs functionally to the basal ganglia.",
+         "zh": "在丘脑下方、下丘脑外侧。其中的底丘脑核在功能上属于基底节。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A sheet of white matter shaped like the letter Y, the internal medullary lamina, divides each thalamus into an anterior, a medial and a lateral group of nuclei. The lateral group has a dorsal tier and a ventral tier; the ventral tier holds the relay nuclei for movement and body sensation. The two geniculate bodies hang under the back of the thalamus, and the thin reticular nucleus covers its lateral surface.",
+      "zh": "一片 Y 形的白质板（内髓板）把每侧丘脑分成前核群、内侧核群和外侧核群。外侧核群分背侧层和腹侧层；腹侧层里是运动和躯体感觉的中继核。两个膝状体挂在丘脑后部下方，薄薄的网状核盖在丘脑外侧面。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-kenhub-diencephalon",
+      "a-kenhub-thalamus",
+      "a-kenhub-thalamic-nuclei",
+      "a-wiki-thalamus",
+      "a-wiki-hypothalamus"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.6 The internal capsule",
+      "zh": "1.6 内囊"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The internal capsule is the only road between the cortex and the brainstem. It is a thick band of white matter squeezed between deep grey masses: the caudate nucleus and the thalamus on its medial side, the lentiform nucleus on its lateral side. The lentiform nucleus is the putamen and the globus pallidus together. Above the capsule its fibres fan out to the cortex as the corona radiata.",
+      "zh": "内囊是皮质与脑干之间唯一的通道。它是一条厚的白质带，夹在深部灰质团之间：内侧是尾状核和丘脑，外侧是豆状核。豆状核由壳和苍白球合成。在内囊上方，纤维呈扇形散开到皮质，称放射冠。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-06"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In a horizontal section the capsule is bent like a V with its point towards the midline. The anterior limb lies between the head of the caudate nucleus and the lentiform nucleus. The genu is the bend. The posterior limb lies between the thalamus and the lentiform nucleus. Two more parts continue behind and below the lentiform nucleus: the retrolentiform and sublentiform parts.",
+      "zh": "在水平切面上，内囊弯成尖端朝向中线的 V 形。前肢在尾状核头与豆状核之间。膝是转折处。后肢在丘脑与豆状核之间。豆状核的后方和下方还各有一部分：豆状核后部和豆状核下部。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-07"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Part",
+       "zh": "部位"
+      },
+      {
+       "en": "Lies between",
+       "zh": "位置"
+      },
+      {
+       "en": "Main fibres",
+       "zh": "主要纤维"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Anterior limb",
+        "zh": "前肢"
+       },
+       {
+        "en": "Head of the caudate nucleus and the lentiform nucleus",
+        "zh": "尾状核头与豆状核之间"
+       },
+       {
+        "en": "Frontopontine fibres; anterior thalamic radiation between the thalamus and the frontal lobe",
+        "zh": "额桥纤维；丘脑与额叶之间的丘脑前辐射"
+       }
+      ],
+      [
+       {
+        "en": "Genu",
+        "zh": "膝"
+       },
+       {
+        "en": "The bend, medial to the apex of the lentiform nucleus",
+        "zh": "转折处，豆状核尖的内侧"
+       },
+       {
+        "en": "Corticonuclear tract to the motor nuclei of the cranial nerves",
+        "zh": "到脑神经运动核的皮质核束"
+       }
+      ],
+      [
+       {
+        "en": "Posterior limb",
+        "zh": "后肢"
+       },
+       {
+        "en": "Thalamus and the lentiform nucleus",
+        "zh": "丘脑与豆状核之间"
+       },
+       {
+        "en": "Corticospinal tract in the anterior two-thirds, in the order arm, trunk, leg; behind it the sensory radiation from the thalamus to the postcentral gyrus",
+        "zh": "皮质脊髓束在前三分之二，依次为上肢、躯干、下肢；其后是丘脑到中央后回的感觉辐射"
+       }
+      ],
+      [
+       {
+        "en": "Retrolentiform part",
+        "zh": "豆状核后部"
+       },
+       {
+        "en": "Behind the lentiform nucleus",
+        "zh": "豆状核后方"
+       },
+       {
+        "en": "Optic radiation from the lateral geniculate body to the visual cortex",
+        "zh": "外侧膝状体到视皮质的视辐射"
+       }
+      ],
+      [
+       {
+        "en": "Sublentiform part",
+        "zh": "豆状核下部"
+       },
+       {
+        "en": "Below the lentiform nucleus",
+        "zh": "豆状核下方"
+       },
+       {
+        "en": "Auditory radiation from the medial geniculate body; temporopontine fibres",
+        "zh": "内侧膝状体发出的听辐射；颞桥纤维"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Small perforating arteries supply the capsule. The lenticulostriate arteries from the middle cerebral artery supply the upper parts of both limbs and the genu. The recurrent artery of Heubner from the anterior cerebral artery supplies the lower anterior limb. The anterior choroidal artery supplies the lower posterior limb and the retrolentiform part. The pattern varies from person to person.",
+      "zh": "内囊由细小的穿支动脉供血。大脑中动脉发出的豆纹动脉供应前肢、后肢的上部和膝。大脑前动脉发出的 Heubner 返动脉供应前肢下部。脉络丛前动脉供应后肢下部和豆状核后部。供血范围因人而异。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-radiopaedia-capsule",
+      "a-kenhub-capsule",
+      "a-wiki-capsule",
+      "a-stanford-capsule",
+      "a-radiopaedia-lentiform",
+      "a-kenhub-basal"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03",
+    "fig-04",
+    "fig-05",
+    "fig-06",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "innervation",
+   "title": {
+    "en": "Pathways",
+    "zh": "传导通路"
+   },
+   "overview": {
+    "en": "This chapter has no muscles, so this part follows the fibres instead of a nerve: the corticospinal and corticonuclear tracts from the motor cortex down through the internal capsule, and the relay of sensation and motor loops through the thalamus up to the cortex.",
+    "zh": "本章没有肌肉，所以这一部分讲纤维而不是某条神经：皮质脊髓束和皮质核束自运动皮质经内囊下行；感觉和运动环路经丘脑中继上行到皮质。"
+   },
+   "blocks": [
+    {
+     "type": "note",
+     "heading": {
+      "en": "How this section uses C, T, L and S",
+      "zh": "本节里 C、T、L、S 的用法"
+     },
+     "paragraphs": [
+      {
+       "en": "Earlier chapters named the spinal nerve that supplies each muscle. This chapter has no muscles of its own; it describes the upper motor neurons that drive those spinal levels from above. C, T, L and S still mean cervical, thoracic, lumbar and sacral spinal cord levels: corticospinal fibres for the arm end in the cervical enlargement, fibres for the trunk in the thoracic cord, and fibres for the leg in the lumbar and sacral cord.",
+       "zh": "前面各章写的是支配每块肌肉的脊神经。本章没有自己的肌肉，讲的是从上方驱动这些脊髓节段的上运动神经元。C、T、L、S 仍表示颈、胸、腰、骶脊髓节段：管上肢的皮质脊髓纤维止于颈膨大，管躯干的止于胸髓，管下肢的止于腰髓和骶髓。"
+      },
+      {
+       "en": "A spinal cord level names the cord segment and its nerve, not the vertebra beside it.",
+       "zh": "脊髓节段指的是脊髓的那一段及其神经，不是旁边的椎骨。"
+      }
+     ],
+     "className": "nerve-levels"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.1 The corticospinal tract",
+      "zh": "2.1 皮质脊髓束"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The corticospinal tract carries the command for voluntary movement from the cortex to the spinal cord. Its cells of origin are pyramidal neurons in layer V; the largest are the Betz cells of area 4. Only about 30% of the fibres come from the primary motor cortex. About 30% come from the premotor and supplementary motor areas, about 30% from the somatosensory cortex and about 10% from the posterior parietal cortex.",
+      "zh": "皮质脊髓束把随意运动的指令从皮质送到脊髓。它起自第 V 层的锥体细胞，其中最大的是 4 区的 Betz 细胞。只有约 30% 的纤维来自初级运动皮质，约 30% 来自运动前区和辅助运动区，约 30% 来自躯体感觉皮质，约 10% 来自顶叶后部皮质。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-08"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Motor cortex",
+        "zh": "运动皮质"
+       },
+       "text": {
+        "en": "Upper motor neurons in the precentral gyrus and neighbouring areas send their axons down into the white matter.",
+        "zh": "中央前回及邻近区域的上运动神经元把轴突向下送入白质。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Corona radiata",
+        "zh": "放射冠"
+       },
+       "text": {
+        "en": "The axons converge like the ribs of a fan towards the internal capsule.",
+        "zh": "轴突像扇骨一样向内囊汇聚。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Posterior limb of the internal capsule",
+        "zh": "内囊后肢"
+       },
+       "text": {
+        "en": "The tract runs in the anterior two-thirds of the posterior limb, between the thalamus and the lentiform nucleus, with arm fibres in front and leg fibres behind.",
+        "zh": "皮质脊髓束走在后肢的前三分之二，位于丘脑与豆状核之间，上肢纤维在前，下肢纤维在后。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Base of the cerebral peduncle",
+        "zh": "大脑脚底"
+       },
+       "text": {
+        "en": "In the midbrain the fibres occupy the middle part of the base of the peduncle.",
+        "zh": "在中脑，纤维占大脑脚底的中间部分。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Basilar part of the pons",
+        "zh": "脑桥基底部"
+       },
+       "text": {
+        "en": "The bundle is broken into small fascicles by the pontine nuclei.",
+        "zh": "纤维束被脑桥核分隔成许多小束。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Pyramid of the medulla",
+        "zh": "延髓锥体"
+       },
+       "text": {
+        "en": "The fibres gather again and form the pyramid on the front of the medulla. This is why the tract is also called the pyramidal tract.",
+        "zh": "纤维重新聚拢，在延髓前面形成锥体。所以皮质脊髓束又叫锥体束。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Pyramidal decussation",
+        "zh": "锥体交叉"
+       },
+       "text": {
+        "en": "At the lower end of the medulla about 90% of the fibres cross and descend as the lateral corticospinal tract. About 10% stay uncrossed as the anterior corticospinal tract.",
+        "zh": "在延髓下端，约 90% 的纤维交叉到对侧，成为皮质脊髓侧束下行。约 10% 不交叉，成为皮质脊髓前束。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Because of the decussation, a lesion above the medulla weakens the opposite side of the body, and a lesion of the lateral corticospinal tract in the spinal cord weakens the same side. The fibres end on interneurons and lower motor neurons of the anterior horn.",
+      "zh": "因为有锥体交叉，延髓以上的病灶造成对侧肢体无力，而脊髓内皮质脊髓侧束的病灶造成同侧无力。纤维止于前角的中间神经元和下运动神经元。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-radiopaedia-cst",
+      "p-pb-lcst",
+      "p-uth-motor",
+      "p-pb-motor",
+      "a-radiopaedia-capsule"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.2 The corticonuclear tract",
+      "zh": "2.2 皮质核束"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The corticonuclear tract, also called the corticobulbar tract, does for the head what the corticospinal tract does for the body. It starts in the face area of the motor cortex, passes through the genu of the internal capsule and the cerebral peduncle, and ends on the motor nuclei of the cranial nerves in the brainstem.",
+      "zh": "皮质核束（又称皮质延髓束）对头面部的作用，相当于皮质脊髓束对躯干四肢的作用。它起自运动皮质的面部代表区，经内囊膝和大脑脚，止于脑干内各脑神经的运动核。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "About half of its fibres cross, so most cranial nerve motor nuclei receive fibres from both hemispheres. A lesion on one side therefore leaves chewing, swallowing and the upper face almost normal. Two groups of neurons are the exception: those for the lower face in the facial nucleus and those for genioglossus in the hypoglossal nucleus receive fibres from the opposite hemisphere only. Section 4.3 uses this rule to tell a central from a peripheral facial palsy.",
+      "zh": "皮质核束约有一半纤维交叉，所以大多数脑神经运动核接受两侧半球的纤维。因此一侧病灶后，咀嚼、吞咽和上半面部几乎正常。有两组神经元例外：面神经核中支配下半面部的神经元，和舌下神经核中支配颏舌肌的神经元，只接受对侧半球的纤维。4.3 节用这条规律区分中枢性和周围性面瘫。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-wiki-corticobulbar",
+      "a-radiopaedia-capsule",
+      "c-wiki-central-facial"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.3 The thalamus as a relay",
+      "zh": "2.3 丘脑的中继作用"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Every sensory pathway except smell relays in the thalamus before it reaches the cortex, and the motor loops through the basal ganglia and cerebellum return to the cortex through it as well. Each nucleus has its own input and its own cortical target.",
+      "zh": "除嗅觉外，所有感觉通路都先在丘脑中继再到皮质；经基底节和小脑的运动环路也经丘脑回到皮质。每个核团有各自的传入来源和投射的皮质区。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-09"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Nucleus",
+       "zh": "核团"
+      },
+      {
+       "en": "Input",
+       "zh": "传入"
+      },
+      {
+       "en": "Cortical target",
+       "zh": "投射皮质"
+      },
+      {
+       "en": "Function",
+       "zh": "功能"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Ventral posterolateral (VPL)",
+        "zh": "腹后外侧核"
+       },
+       {
+        "en": "Medial lemniscus and spinothalamic tract from the body",
+        "zh": "来自躯体的内侧丘系和脊髓丘脑束"
+       },
+       {
+        "en": "Postcentral gyrus",
+        "zh": "中央后回"
+       },
+       {
+        "en": "Body sensation",
+        "zh": "躯体感觉"
+       }
+      ],
+      [
+       {
+        "en": "Ventral posteromedial (VPM)",
+        "zh": "腹后内侧核"
+       },
+       {
+        "en": "Trigeminal pathways from the face; taste",
+        "zh": "来自面部的三叉神经通路；味觉"
+       },
+       {
+        "en": "Postcentral gyrus (face area)",
+        "zh": "中央后回（面部区）"
+       },
+       {
+        "en": "Face sensation and taste",
+        "zh": "面部感觉和味觉"
+       }
+      ],
+      [
+       {
+        "en": "Ventral anterior (VA) and ventral lateral (VL)",
+        "zh": "腹前核和腹外侧核"
+       },
+       {
+        "en": "Basal ganglia and cerebellum",
+        "zh": "基底节和小脑"
+       },
+       {
+        "en": "Premotor, supplementary motor and primary motor cortex",
+        "zh": "运动前区、辅助运动区和初级运动皮质"
+       },
+       {
+        "en": "Planning and adjusting movement",
+        "zh": "动作的计划和调整"
+       }
+      ],
+      [
+       {
+        "en": "Lateral geniculate body",
+        "zh": "外侧膝状体"
+       },
+       {
+        "en": "Optic tract",
+        "zh": "视束"
+       },
+       {
+        "en": "Primary visual cortex",
+        "zh": "初级视皮质"
+       },
+       {
+        "en": "Vision",
+        "zh": "视觉"
+       }
+      ],
+      [
+       {
+        "en": "Medial geniculate body",
+        "zh": "内侧膝状体"
+       },
+       {
+        "en": "Inferior colliculus",
+        "zh": "下丘"
+       },
+       {
+        "en": "Primary auditory cortex",
+        "zh": "初级听皮质"
+       },
+       {
+        "en": "Hearing",
+        "zh": "听觉"
+       }
+      ],
+      [
+       {
+        "en": "Medial dorsal",
+        "zh": "背内侧核"
+       },
+       {
+        "en": "Amygdala, hypothalamus, olfactory cortex",
+        "zh": "杏仁核、下丘脑、嗅皮质"
+       },
+       {
+        "en": "Prefrontal cortex",
+        "zh": "前额叶皮质"
+       },
+       {
+        "en": "Planning, emotion",
+        "zh": "计划、情绪"
+       }
+      ],
+      [
+       {
+        "en": "Anterior",
+        "zh": "前核"
+       },
+       {
+        "en": "Mammillary body through the mammillothalamic tract",
+        "zh": "乳头体，经乳头丘脑束"
+       },
+       {
+        "en": "Cingulate gyrus",
+        "zh": "扣带回"
+       },
+       {
+        "en": "Memory",
+        "zh": "记忆"
+       }
+      ],
+      [
+       {
+        "en": "Pulvinar and lateral posterior",
+        "zh": "丘脑枕和后外侧核"
+       },
+       {
+        "en": "Superior colliculus, association cortex",
+        "zh": "上丘、联合皮质"
+       },
+       {
+        "en": "Parietal, occipital and temporal association cortex",
+        "zh": "顶、枕、颞叶联合皮质"
+       },
+       {
+        "en": "Visual attention",
+        "zh": "视觉注意"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The fibres between the thalamus and the cortex are the thalamic radiations, and all of them run in the internal capsule. The anterior radiation uses the anterior limb. The sensory radiation from VPL and VPM uses the posterior limb, just behind the corticospinal tract. The optic radiation uses the retrolentiform part and the auditory radiation the sublentiform part.",
+      "zh": "丘脑与皮质之间的纤维称丘脑辐射，全部走在内囊里。前辐射走前肢。腹后外侧核和腹后内侧核发出的感觉辐射走后肢，紧靠皮质脊髓束的后方。视辐射走豆状核后部，听辐射走豆状核下部。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The thalamus receives its blood from small branches of the posterior cerebral artery and the posterior communicating artery. In some people a single trunk, the artery of Percheron, supplies the medial part of both thalami.",
+      "zh": "丘脑的血液来自大脑后动脉和后交通动脉的细小分支。有些人由一条单干（Percheron 动脉）供应两侧丘脑的内侧部。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-kenhub-thalamic-nuclei",
+      "a-kenhub-thalamus",
+      "a-wiki-thalamus",
+      "a-radiopaedia-capsule",
+      "a-wiki-capsule"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-08",
+    "fig-09"
+   ]
+  },
+  {
+   "id": "movement",
+   "title": {
+    "en": "Function",
+    "zh": "功能"
+   },
+   "overview": {
+    "en": "How the cortex is organised for movement: the body map of the precentral gyrus, the steps from intention to movement, the three kinds of white-matter fibres, and what differs between the left and right hemispheres.",
+    "zh": "皮质怎样组织运动：中央前回的身体代表区、从意图到动作的几步、白质纤维的三类，以及左右半球的差别。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.1 The body map of the motor and sensory cortex",
+      "zh": "3.1 运动皮质和感觉皮质的身体代表区"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The precentral gyrus holds a map of the opposite half of the body, and the postcentral gyrus holds a matching map for sensation. The map is upside down: the foot and leg lie on the medial surface in the paracentral lobule, the trunk at the top of the hemisphere, then the arm and hand on the upper convexity, and the face and tongue lowest, just above the lateral sulcus.",
+      "zh": "中央前回里有一张对侧半身的代表图，中央后回里有一张对应的感觉代表图。这张图是倒置的：足和下肢在内侧面的中央旁小叶，躯干在半球顶部，上肢和手在外侧面上部，面部和舌在最下方、外侧沟的上缘。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-10"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The size of each part of the map follows how finely that part is controlled, so the hand, lips and tongue take far more cortex than the trunk. The map explains two bedside patterns. A lesion on the convexity weakens the face and arm more than the leg. A lesion near the midline weakens the leg more than the arm.",
+      "zh": "代表区的大小取决于该部位控制的精细程度，所以手、唇、舌占的皮质远多于躯干。这张图解释了两种床旁表现：外侧面的病灶，面部和上肢无力重于下肢；靠近中线的病灶，下肢无力重于上肢。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "f-wiki-homunculus",
+      "p-uth-motor",
+      "a-wiki-s1",
+      "p-pb-motor"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.2 From intention to movement",
+      "zh": "3.2 从意图到动作"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A voluntary movement is prepared in several cortical areas before the primary motor cortex fires. The posterior parietal cortex supplies a map of where the body and the target are. The prefrontal cortex decides on the goal. The premotor cortex and the supplementary motor area turn the goal into a plan, and the primary motor cortex sends the command.",
+      "zh": "一个随意动作在初级运动皮质放电之前，已经在几个皮质区里准备好了。顶叶后部皮质提供身体和目标所在位置的图。前额叶皮质决定目标。运动前区和辅助运动区把目标变成计划，初级运动皮质发出指令。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-11"
+    },
+    {
+     "type": "cards",
+     "layout": "stages",
+     "cards": [
+      {
+       "heading": {
+        "en": "Premotor cortex",
+        "zh": "运动前区"
+       },
+       "paragraphs": [
+        {
+         "en": "Lateral part of area 6. It is most active when a movement is guided by an outside cue, such as reaching for an object that is seen.",
+         "zh": "6 区的外侧部。当动作由外界线索引导时最活跃，例如伸手去拿看见的物体。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Supplementary motor area",
+        "zh": "辅助运动区"
+       },
+       "paragraphs": [
+        {
+         "en": "Medial part of area 6. It is most active for learned sequences produced from memory and for tasks that need both hands.",
+         "zh": "6 区的内侧部。凭记忆完成熟练的动作序列、需要双手配合的任务时最活跃。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Primary motor cortex",
+        "zh": "初级运动皮质"
+       },
+       "paragraphs": [
+        {
+         "en": "Area 4. It sets the force and direction of the movement and has the lowest threshold: weak stimulation here is enough to make a muscle twitch.",
+         "zh": "4 区。它决定动作的力量和方向，兴奋阈值最低：很弱的刺激就能引起肌肉抽动。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two side loops refine the plan. The basal ganglia and the cerebellum each receive a copy of what the cortex intends, process it, and send the result back to the motor areas through the ventral anterior and ventral lateral nuclei of the thalamus. Neither loop sends fibres straight to the spinal cord. The inner working of each loop is outside this chapter.",
+      "zh": "有两个旁路环路修正这个计划。基底节和小脑各自收到皮质意图的副本，加工后经丘脑腹前核和腹外侧核把结果送回运动区。这两个环路都不直接向脊髓发出纤维。每个环路内部怎样工作，不在本章范围内。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "p-pb-premotor",
+      "p-pb-motor",
+      "p-uth-motor",
+      "a-kenhub-thalamic-nuclei",
+      "a-kenhub-basal"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.3 Three kinds of white-matter fibres",
+      "zh": "3.3 白质纤维的三类"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "White-matter fibres are sorted by what they connect. Commissural fibres join the two hemispheres. Projection fibres join the cortex with lower centres. Association fibres join areas within one hemisphere.",
+      "zh": "白质纤维按它们连接的对象分类。连合纤维连接两侧半球。投射纤维连接皮质与低位中枢。联络纤维连接同一半球内的区域。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-12"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The arcuate fasciculus is the association bundle to remember. It arches around the end of the lateral sulcus and joins the language comprehension area in the temporal lobe with the speech production area in the frontal lobe. Damage to it is the classic explanation for conduction aphasia, in which a person understands and speaks fluently but cannot repeat a phrase.",
+      "zh": "需要记住的联络纤维束是弓状束。它绕过外侧沟末端，把颞叶的语言理解区和额叶的言语表达区连起来。弓状束受损是传导性失语的经典解释：患者能理解、说话流利，却不能复述。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-libretexts-white",
+      "a-radiopaedia-callosum",
+      "f-wiki-arcuate"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.4 The two hemispheres are not the same",
+      "zh": "3.4 两侧半球并不相同"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Movement and sensation are split evenly: each hemisphere serves the opposite half of the body. Some higher functions are not. Language is in the left hemisphere in about 96% of right-handed people and in 60 to 70% of left-handed people. The right hemisphere leads in attention to space and in judging where things are.",
+      "zh": "运动和感觉是平均分配的：每侧半球管对侧半身。一些高级功能则不然。约 96% 的右利手者和 60%～70% 的左利手者，语言功能在左半球。右半球在空间注意和判断物体位置方面占优势。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "This is why a stroke of the left hemisphere tends to bring aphasia with weakness of the right side, and a stroke of the right hemisphere tends to bring neglect with weakness of the left side.",
+      "zh": "所以左半球脑卒中常见失语伴右侧无力，右半球脑卒中常见忽略伴左侧无力。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "f-wiki-lateralization",
+      "a-statpearls-cortex",
+      "c-wiki-neglect"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-10",
+    "fig-11",
+    "fig-12"
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": {
+    "en": "Clinical anatomy",
+    "zh": "临床解剖"
+   },
+   "overview": {
+    "en": "Telling a cortical lesion from a small deep one, the upper motor neuron signs and how to test them, central facial weakness, aphasia, neglect and apraxia, two problems after a thalamic stroke, and six scalp points with their local anatomy.",
+    "zh": "区分皮质病灶和深部小病灶、上运动神经元体征及其检查、中枢性面瘫、失语、忽略与失用、丘脑卒中后的两个问题，以及 6 个头皮穴位的局部解剖。"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.1 Cortical lesion or small deep lesion",
+      "zh": "4.1 皮质病灶还是深部小病灶"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The first question with a hemiparesis is where along the pathway the lesion sits. In the cortex the motor fibres are spread out and lie beside language, attention and vision, so a cortical lesion gives uneven weakness plus cortical signs. In the internal capsule all the fibres are packed into a few millimetres, so a small lesion gives even weakness of face, arm and leg with no cortical signs.",
+      "zh": "遇到偏瘫，第一个问题是病灶在通路的哪一段。在皮质，运动纤维分布分散，旁边就是语言、注意和视觉区，所以皮质病灶造成不均匀的无力，并伴有皮质体征。在内囊，全部纤维挤在几毫米的范围内，所以一个小病灶就造成面部、上肢、下肢均匀的无力，而没有皮质体征。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-13"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A lacunar stroke is a small deep infarct caused by blockage of one perforating artery. Lacunar infarcts make up about a quarter of ischaemic strokes. They produce a few recognisable syndromes, and none of them includes aphasia, neglect, apraxia or loss of the visual field.",
+      "zh": "腔隙性脑梗死是一条穿支动脉闭塞造成的深部小梗死，约占缺血性脑卒中的四分之一。它表现为几种容易辨认的综合征，都不包括失语、忽略、失用或视野缺损。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Lacunar syndrome",
+       "zh": "腔隙综合征"
+      },
+      {
+       "en": "Usual site",
+       "zh": "常见部位"
+      },
+      {
+       "en": "What is found",
+       "zh": "表现"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pure motor hemiparesis",
+        "zh": "纯运动性偏瘫"
+       },
+       {
+        "en": "Posterior limb of the internal capsule, corona radiata or basilar pons",
+        "zh": "内囊后肢、放射冠或脑桥基底部"
+       },
+       {
+        "en": "Weakness of the opposite face, arm and leg; no sensory loss. The most common syndrome, a third to a half of cases.",
+        "zh": "对侧面部、上肢、下肢无力；无感觉障碍。最常见，占三分之一到一半。"
+       }
+      ],
+      [
+       {
+        "en": "Pure sensory stroke",
+        "zh": "纯感觉性卒中"
+       },
+       {
+        "en": "Ventral posterior nucleus of the thalamus",
+        "zh": "丘脑腹后核"
+       },
+       {
+        "en": "Numbness or loss of sensation of the opposite half of the body; no weakness",
+        "zh": "对侧半身麻木或感觉缺失；无肌无力"
+       }
+      ],
+      [
+       {
+        "en": "Sensorimotor stroke",
+        "zh": "感觉运动性卒中"
+       },
+       {
+        "en": "Thalamus together with the neighbouring posterior limb",
+        "zh": "丘脑及其相邻的内囊后肢"
+       },
+       {
+        "en": "Weakness and sensory loss on the opposite side",
+        "zh": "对侧无力和感觉障碍并存"
+       }
+      ],
+      [
+       {
+        "en": "Ataxic hemiparesis",
+        "zh": "共济失调性轻偏瘫"
+       },
+       {
+        "en": "Posterior limb, corona radiata or pons",
+        "zh": "内囊后肢、放射冠或脑桥"
+       },
+       {
+        "en": "Weakness with clumsiness of the same limbs, usually worse in the leg",
+        "zh": "同一侧肢体既无力又笨拙，通常下肢更重"
+       }
+      ],
+      [
+       {
+        "en": "Dysarthria and clumsy hand",
+        "zh": "构音障碍与手笨拙综合征"
+       },
+       {
+        "en": "Pons or genu of the internal capsule",
+        "zh": "脑桥或内囊膝"
+       },
+       {
+        "en": "Slurred speech, facial weakness and a clumsy hand",
+        "zh": "言语含糊、面部无力、手笨拙"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-radiopaedia-lacunar",
+      "c-wiki-lacunar",
+      "a-stanford-capsule",
+      "a-statpearls-cortex"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.2 Upper motor neuron signs",
+      "zh": "4.2 上运动神经元体征"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Damage to the corticospinal tract anywhere from the cortex to the spinal cord gives the upper motor neuron pattern. The muscles are weak but keep their bulk, tone rises as spasticity that depends on how fast the limb is moved, the tendon reflexes are brisk, clonus may appear, and the plantar response is extensor. Weakness is greater in the extensors of the arm and the flexors of the leg. There are no fasciculations.",
+      "zh": "皮质脊髓束从皮质到脊髓任何一处受损，都出现上运动神经元表现。肌肉无力但肌容积保留；肌张力增高，表现为与牵拉速度有关的痉挛；腱反射亢进，可出现阵挛；足底反射呈伸性。上肢伸肌和下肢屈肌的无力更明显。没有肌束震颤。"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Pronator drift",
+        "zh": "旋前漂移"
+       },
+       "text": {
+        "en": "Ask the patient to hold both arms straight out with the palms up and the eyes closed for 20 to 30 seconds. An arm that slowly turns palm down and sinks shows mild upper motor neuron weakness on that side.",
+        "zh": "让患者双臂向前伸直、掌心向上、闭眼，保持 20～30 秒。一侧手臂慢慢旋前并下落，提示该侧有轻度上运动神经元性无力。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Plantar response",
+        "zh": "足底反射"
+       },
+       "text": {
+        "en": "Stroke the outer edge of the sole from the heel towards the toes. The normal response is the toes curling down. The big toe going up, with fanning of the other toes, is the Babinski sign. The extending muscle is extensor hallucis longus. The sign is normal in infants up to about 12 months.",
+        "zh": "沿足底外侧缘从足跟划向足趾。正常反应是足趾向下屈。拇趾上翘、其余足趾呈扇形展开，就是巴宾斯基征。使拇趾伸的肌肉是拇长伸肌。约 12 个月以内的婴儿出现此征属正常。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Tone and reflexes",
+        "zh": "肌张力和反射"
+       },
+       "text": {
+        "en": "Move the elbow and the knee slowly, then quickly: resistance that appears only with the quick movement is spasticity. Compare the tendon reflexes of the two sides.",
+        "zh": "先慢后快地被动活动肘和膝：只在快速活动时出现的阻力就是痉挛。比较两侧的腱反射。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-wiki-umn",
+      "c-wiki-pronator",
+      "c-wiki-plantar"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.3 Central and peripheral facial weakness",
+      "zh": "4.3 中枢性与周围性面瘫"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The upper face is driven by both hemispheres, the lower face by the opposite hemisphere only. A lesion above the facial nucleus, in the cortex or the internal capsule, therefore weakens the opposite lower face and spares the forehead. A lesion of the facial nucleus or the facial nerve weakens the whole half of the face on the same side.",
+      "zh": "上半面部受两侧半球支配，下半面部只受对侧半球支配。所以面神经核以上（皮质或内囊）的病灶，使对侧下半面部无力，额部不受累。面神经核或面神经的病灶，使同侧整个半边面部无力。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-14"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "At the bedside, ask the patient to raise the eyebrows and close the eyes tightly, then to show the teeth. A forehead that wrinkles normally with a drooping mouth points to a central lesion. The facial nerve itself and Bell palsy are described in the chapter on the head, face and jaw joint.",
+      "zh": "床旁检查时，让患者抬眉、用力闭眼，再示齿。额纹正常而口角下垂，提示中枢性病灶。面神经本身和贝尔麻痹见头面部与颞下颌关节一章。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-wiki-central-facial",
+      "p-wiki-corticobulbar"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.4 Aphasia",
+      "zh": "4.4 失语"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Aphasia is a loss of language, not of the muscles of speech. Three quick tests sort the main types: is speech fluent, does the patient understand, and can the patient repeat a phrase.",
+      "zh": "失语是语言功能的丧失，不是发音肌肉的问题。三项快速检查可以分出主要类型：说话是否流利，能否理解，能否复述。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Type",
+       "zh": "类型"
+      },
+      {
+       "en": "Fluency",
+       "zh": "流利性"
+      },
+      {
+       "en": "Comprehension",
+       "zh": "理解"
+      },
+      {
+       "en": "Repetition",
+       "zh": "复述"
+      },
+      {
+       "en": "Usual lesion",
+       "zh": "常见病灶"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Broca aphasia",
+        "zh": "Broca 失语"
+       },
+       {
+        "en": "Not fluent, effortful",
+        "zh": "不流利、费力"
+       },
+       {
+        "en": "Mostly kept",
+        "zh": "大致保留"
+       },
+       {
+        "en": "Poor",
+        "zh": "差"
+       },
+       {
+        "en": "Inferior frontal gyrus of the dominant side",
+        "zh": "优势侧额下回"
+       }
+      ],
+      [
+       {
+        "en": "Wernicke aphasia",
+        "zh": "Wernicke 失语"
+       },
+       {
+        "en": "Fluent, little meaning",
+        "zh": "流利但内容空洞"
+       },
+       {
+        "en": "Poor",
+        "zh": "差"
+       },
+       {
+        "en": "Poor",
+        "zh": "差"
+       },
+       {
+        "en": "Posterior superior temporal gyrus of the dominant side",
+        "zh": "优势侧颞上回后部"
+       }
+      ],
+      [
+       {
+        "en": "Conduction aphasia",
+        "zh": "传导性失语"
+       },
+       {
+        "en": "Fluent",
+        "zh": "流利"
+       },
+       {
+        "en": "Kept",
+        "zh": "保留"
+       },
+       {
+        "en": "Poor",
+        "zh": "差"
+       },
+       {
+        "en": "Arcuate fasciculus or the cortex around it",
+        "zh": "弓状束或其周围皮质"
+       }
+      ],
+      [
+       {
+        "en": "Global aphasia",
+        "zh": "完全性失语"
+       },
+       {
+        "en": "Not fluent",
+        "zh": "不流利"
+       },
+       {
+        "en": "Poor",
+        "zh": "差"
+       },
+       {
+        "en": "Poor",
+        "zh": "差"
+       },
+       {
+        "en": "Large lesion around the lateral sulcus of the dominant side",
+        "zh": "优势侧外侧沟周围的大病灶"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "In practice, a patient with Broca aphasia can usually follow instructions for an exercise but is frustrated by speaking; a patient with Wernicke aphasia speaks easily but may not follow the instruction, so demonstration and gesture work better than words.",
+      "zh": "实际工作中，Broca 失语的患者通常能听懂训练指令，但说话困难、容易着急；Wernicke 失语的患者说话不费力，却可能听不懂指令，所以示范和手势比口头说明更有效。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-msd-aphasia",
+      "a-statpearls-cortex",
+      "f-wiki-arcuate"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.5 Neglect and apraxia",
+      "zh": "4.5 忽略与失用"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "Hemispatial neglect",
+        "zh": "偏侧空间忽略"
+       },
+       "paragraphs": [
+        {
+         "en": "The patient fails to attend to one side of space and of the body, although vision and sensation may be intact. It follows damage to the right parietal lobe or the right temporo-parietal junction most often, so the neglected side is usually the left.",
+         "zh": "患者注意不到一侧的空间和身体，尽管视觉和感觉可能完好。最常见于右侧顶叶或右侧颞顶交界区受损，所以被忽略的通常是左侧。"
+        }
+       ],
+       "items": [
+        {
+         "en": "Leaves food on the left of the plate, shaves or dresses only the right side, bumps into objects on the left.",
+         "zh": "盘子左边的食物不吃，只刮右半边脸或只穿右侧衣袖，撞到左侧的物体。"
+        },
+        {
+         "en": "Tests: line bisection, cancellation of targets on a page, drawing a clock.",
+         "zh": "检查：线段二等分、划销试验、画钟。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Apraxia",
+        "zh": "失用"
+       },
+       "paragraphs": [
+        {
+         "en": "The patient cannot carry out a learned, purposeful movement although strength, sensation and understanding are adequate. It follows damage to the parietal or premotor cortex, most often of the left hemisphere.",
+         "zh": "患者的肌力、感觉和理解都足够，却不能完成学会的、有目的的动作。见于顶叶或运动前区皮质受损，以左半球多见。"
+        }
+       ],
+       "items": [
+        {
+         "en": "Ideomotor apraxia: cannot show a gesture on command, such as waving or using a comb, but may do it automatically.",
+         "zh": "观念运动性失用：不能按指令做出手势，如挥手或用梳子，但可能在不经意间自动完成。"
+        },
+        {
+         "en": "Ideational apraxia: cannot put the steps of a task in order, such as making tea.",
+         "zh": "观念性失用：不能把一项任务的各步骤排好顺序，如泡茶。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-wiki-neglect",
+      "c-wiki-apraxia",
+      "a-statpearls-cortex"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.6 After a thalamic stroke: pain and pushing",
+      "zh": "4.6 丘脑卒中之后：疼痛与倾斜"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two problems of the thalamus matter in rehabilitation. The first is thalamic pain, the Dejerine-Roussy syndrome. After a lesion of the sensory relay nuclei the numb half of the body may become painful weeks or months later: burning, worse with light touch or cold. It develops in about 8% of people after a stroke.",
+      "zh": "丘脑有两个问题对康复很重要。第一个是丘脑痛，即 Dejerine-Roussy 综合征。感觉中继核受损后，麻木的半侧身体可能在数周或数月后出现疼痛：烧灼样，轻触或遇冷加重。脑卒中后约 8% 的人会出现。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The second is pusher syndrome. The patient actively pushes with the stronger arm and leg towards the weak side and resists being brought back to upright. It is linked to lesions of the posterolateral thalamus. The sense of upright from the body is disturbed while the visual sense of vertical is kept, so treatment uses visual cues: the patient lines up with a door frame or another vertical line.",
+      "zh": "第二个是倾斜综合征（Pusher 综合征）。患者主动用健侧上下肢向患侧推，并抵抗别人把他扶正。它与丘脑后外侧部的病灶有关。患者由躯体感知的直立感受到干扰，而视觉的垂直感保留，所以治疗利用视觉线索：让患者对齐门框或其他垂直线。"
+     }
+    },
+    {
+     "type": "note",
+     "heading": {
+      "en": "Scales for pushing",
+      "zh": "评估倾斜的量表"
+     },
+     "paragraphs": [
+      {
+       "en": "The Scale for Contraversive Pushing and the Burke Lateropulsion Scale are the two scales in common use.",
+       "zh": "常用的两个量表是对侧倾斜量表（SCP）和 Burke 侧倾量表。"
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-wiki-dejerine",
+      "c-physio-pusher",
+      "a-kenhub-thalamic-nuclei"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.7 Scalp points over the cortex",
+      "zh": "4.7 皮质表面的头皮穴位"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The scalp has five layers: skin, dense connective tissue that carries the vessels and nerves, the epicranial aponeurosis, loose areolar tissue and the periosteum of the skull. Under them lie the frontal bone, the two parietal bones, the temporal bone and the occipital bone, then the meninges and the cortex. The points below are found from bony landmarks and from proportional measurement along the midline.",
+      "zh": "头皮有五层：皮肤、含血管和神经的致密结缔组织、帽状腱膜、疏松结缔组织和颅骨骨膜。其下是额骨、两块顶骨、颞骨和枕骨，再往里是脑膜和皮质。下面这些穴位按骨性标志和头正中线上的骨度分寸来定位。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-15"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Scalp acupuncture uses lines between these points. Line MS6 runs from a point 1 cun in front of Baihui (GV20) to Xuanli (GB6); line MS7 runs from Baihui to Qubin (GB7). On the model used for the figure these two lines fall over the precentral and postcentral gyri. That is a position on one model only: the sources used here do not map the lines onto gyri.",
+      "zh": "头皮针用这些穴位之间的连线。MS6（顶颞前斜线）从百会（GV20）前 1 寸到悬厘（GB6）；MS7（顶颞后斜线）从百会到曲鬓（GB7）。在配图所用的模型上，这两条线分别落在中央前回和中央后回的表面。这只是一个模型上的位置：本章所用资料没有给出这些线与脑回的对应关系。"
+     }
+    },
+    {
+     "type": "acupoints",
+     "ids": [
+      "gv20",
+      "gv21",
+      "gv24",
+      "gv17",
+      "gb6",
+      "gb7"
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-tma-scalp",
+      "x-gbt12346-2021",
+      "x-who2008",
+      "x-pmc-scalp-lines"
+     ]
+    }
+   ],
+   "diagramIds": [
+    "fig-13",
+    "fig-14",
+    "fig-15"
+   ]
+  },
+  {
+   "id": "review",
+   "title": {
+    "en": "Review",
+    "zh": "复习"
+   },
+   "overview": {
+    "en": "Three memory cues and eight questions with complete answers.",
+    "zh": "三条口诀和 8 道带完整答案的问答。"
+   },
+   "blocks": [
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Leg on the inside, face on the outside, hand in between: the body map of the precentral gyrus from the midline outwards.",
+      "zh": "下肢在内侧，面部在外侧，手在中间：中央前回的身体代表区从中线向外的顺序。"
+     },
+     "original": "腿内脸外手中间，倒立小人挂中央。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Internal capsule: the genu carries fibres for the face, the posterior limb carries arm, trunk and leg from front to back, with sensation behind them and vision last.",
+      "zh": "内囊：膝部走面部的纤维，后肢由前向后是上肢、躯干、下肢，再后面是感觉，最后是视觉。"
+     },
+     "original": "膝走面，后肢臂躯腿，感觉随其后，视辐射殿后。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Forehead spared means a central lesion; whole half of the face weak means a peripheral lesion.",
+      "zh": "额纹保留是中枢性，半边脸全瘫是周围性。"
+     },
+     "original": "额纹在，病在上；全脸瘫，病在下。"
+    },
+    {
+     "type": "quiz",
+     "ids": [
+      "q-lobes-sulci",
+      "q-capsule-parts",
+      "q-cst-course",
+      "q-thalamic-relay",
+      "q-homunculus",
+      "q-cortical-lacunar",
+      "q-facial",
+      "q-aphasia"
+     ]
+    },
+    {
+     "type": "note",
+     "heading": {
+      "en": "What this chapter leaves out",
+      "zh": "本章没有讲的内容"
+     },
+     "paragraphs": [
+      {
+       "en": "This chapter stays with the cortex, the diencephalon and the internal capsule. The spinal cord part of the tracts, the brainstem and cranial nerves, the inner working of the basal ganglia and cerebellum, the arteries and meninges, and the sensory and autonomic systems are outside it.",
+       "zh": "本章只讲皮质、间脑和内囊。各束的脊髓段、脑干与脑神经、基底节与小脑的内部工作方式、动脉与脑膜、感觉与自主神经系统都不在本章范围内。"
+      }
+     ]
+    }
+   ],
+   "diagramIds": []
+  }
+ ],
+ "muscles": [],
+ "landmarks": [
+  {
+   "id": "central-sulcus",
+   "name": {
+    "en": "Central sulcus",
+    "zh": "中央沟"
+   },
+   "description": {
+    "en": "The central sulcus runs from the upper edge of the hemisphere down and forwards towards the lateral sulcus. It separates the frontal lobe from the parietal lobe, with the precentral gyrus in front of it and the postcentral gyrus behind it.",
+    "zh": "中央沟自半球上缘向前下走向外侧沟，分开额叶和顶叶；它的前方是中央前回，后方是中央后回。"
+   },
+   "sources": [
+    "a-tma-cerebrum",
+    "a-kenhub-cortex"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "lateral-sulcus",
+   "name": {
+    "en": "Lateral sulcus",
+    "zh": "外侧沟"
+   },
+   "description": {
+    "en": "The lateral sulcus, or Sylvian fissure, is the deep cleft on the side of the hemisphere. It separates the temporal lobe below from the frontal and parietal lobes above; the insula and the primary auditory cortex lie in its depth.",
+    "zh": "外侧沟（西尔维厄斯裂）是半球外侧面的深裂，把下方的颞叶与上方的额叶、顶叶分开；岛叶和初级听皮质在它的深部。"
+   },
+   "sources": [
+    "a-tma-cerebrum",
+    "a-kenhub-cortex",
+    "a-wiki-insula"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02"
+   ]
+  },
+  {
+   "id": "parieto-occipital-sulcus",
+   "name": {
+    "en": "Parieto-occipital sulcus",
+    "zh": "顶枕沟"
+   },
+   "description": {
+    "en": "The parieto-occipital sulcus is seen on the medial surface. It separates the precuneus of the parietal lobe in front from the cuneus of the occipital lobe behind.",
+    "zh": "顶枕沟见于内侧面，分开前方顶叶的楔前叶和后方枕叶的楔叶。"
+   },
+   "sources": [
+    "a-tma-cerebrum",
+    "a-kenhub-cortex"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "calcarine-sulcus",
+   "name": {
+    "en": "Calcarine sulcus",
+    "zh": "距状沟"
+   },
+   "description": {
+    "en": "The calcarine sulcus runs on the medial surface of the occipital lobe towards the occipital pole, between the cuneus above and the lingual gyrus below. The primary visual cortex, area 17, lies on its banks.",
+    "zh": "距状沟在枕叶内侧面走向枕极，上方是楔叶，下方是舌回。初级视皮质（17 区）位于它的两岸。"
+   },
+   "sources": [
+    "a-statpearls-cortex",
+    "a-kenhub-cortex"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "precentral-gyrus",
+   "name": {
+    "en": "Precentral gyrus",
+    "zh": "中央前回"
+   },
+   "description": {
+    "en": "The precentral gyrus lies in front of the central sulcus and holds the primary motor cortex, area 4. Its body map runs from the leg at the top to the face at the bottom. A lesion weakens the opposite side of the body.",
+    "zh": "中央前回在中央沟前方，是初级运动皮质（4 区）所在。它的身体代表区从上方的下肢排到下方的面部。病灶造成对侧肢体无力。"
+   },
+   "sources": [
+    "a-statpearls-cortex",
+    "a-kenhub-cortex",
+    "p-uth-motor"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-04",
+    "fig-10"
+   ]
+  },
+  {
+   "id": "postcentral-gyrus",
+   "name": {
+    "en": "Postcentral gyrus",
+    "zh": "中央后回"
+   },
+   "description": {
+    "en": "The postcentral gyrus lies behind the central sulcus and holds the primary somatosensory cortex, areas 3, 1 and 2. It receives the sensory radiation from the ventral posterior nuclei of the thalamus and has the same body map as the precentral gyrus.",
+    "zh": "中央后回在中央沟后方，是初级躯体感觉皮质（3、1、2 区）所在。它接受丘脑腹后核发出的感觉辐射，身体代表区的顺序与中央前回相同。"
+   },
+   "sources": [
+    "a-statpearls-cortex",
+    "a-kenhub-cortex",
+    "a-wiki-s1"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "inferior-frontal-gyrus",
+   "name": {
+    "en": "Inferior frontal gyrus",
+    "zh": "额下回"
+   },
+   "description": {
+    "en": "The inferior frontal gyrus is the lowest of the three frontal gyri and has an opercular, a triangular and an orbital part. On the dominant side the opercular and triangular parts form the Broca area, areas 44 and 45, for speech production.",
+    "zh": "额下回是三条额回中最下面的一条，分岛盖部、三角部和眶部。在优势侧，岛盖部和三角部构成 Broca 区（44、45 区），管言语表达。"
+   },
+   "sources": [
+    "a-statpearls-cortex",
+    "a-kenhub-cortex"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "superior-temporal-gyrus",
+   "name": {
+    "en": "Superior temporal gyrus",
+    "zh": "颞上回"
+   },
+   "description": {
+    "en": "The superior temporal gyrus lies just below the lateral sulcus. Its upper surface, inside the sulcus, holds the primary auditory cortex; its posterior part on the dominant side is the Wernicke area for language comprehension.",
+    "zh": "颞上回紧贴外侧沟下方。它的上面（在沟内）是初级听皮质；优势侧的后部是 Wernicke 区，管语言理解。"
+   },
+   "sources": [
+    "a-statpearls-cortex",
+    "a-kenhub-cortex"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "supramarginal-gyrus",
+   "name": {
+    "en": "Supramarginal gyrus",
+    "zh": "缘上回"
+   },
+   "description": {
+    "en": "The supramarginal gyrus is the part of the inferior parietal lobule that caps the posterior end of the lateral sulcus. It corresponds to area 40.",
+    "zh": "缘上回是顶下小叶中包绕外侧沟后端的部分，相当于 40 区。"
+   },
+   "sources": [
+    "a-statpearls-cortex",
+    "a-kenhub-cortex"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "angular-gyrus",
+   "name": {
+    "en": "Angular gyrus",
+    "zh": "角回"
+   },
+   "description": {
+    "en": "The angular gyrus is the part of the inferior parietal lobule behind the supramarginal gyrus. It corresponds to area 39 and on the dominant side takes part in reading, writing and calculation.",
+    "zh": "角回是顶下小叶中位于缘上回后方的部分，相当于 39 区；优势侧参与阅读、书写和计算。"
+   },
+   "sources": [
+    "a-statpearls-cortex",
+    "a-kenhub-cortex"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-02",
+    "fig-04"
+   ]
+  },
+  {
+   "id": "cingulate-gyrus",
+   "name": {
+    "en": "Cingulate gyrus",
+    "zh": "扣带回"
+   },
+   "description": {
+    "en": "The cingulate gyrus curves around the corpus callosum on the medial surface. It belongs to the limbic lobe and receives the projection of the anterior nucleus of the thalamus.",
+    "zh": "扣带回在内侧面围绕胼胝体弯曲，属于边缘叶，接受丘脑前核的投射。"
+   },
+   "sources": [
+    "a-tma-cerebrum",
+    "a-kenhub-cortex",
+    "a-kenhub-thalamic-nuclei"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "paracentral-lobule",
+   "name": {
+    "en": "Paracentral lobule",
+    "zh": "中央旁小叶"
+   },
+   "description": {
+    "en": "The paracentral lobule is the continuation of the precentral and postcentral gyri onto the medial surface. It holds the motor and sensory areas for the leg and foot.",
+    "zh": "中央旁小叶是中央前回和中央后回在内侧面的延续，含下肢和足的运动区与感觉区。"
+   },
+   "sources": [
+    "a-tma-cerebrum",
+    "a-kenhub-cortex",
+    "f-wiki-homunculus"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-03",
+    "fig-04",
+    "fig-10"
+   ]
+  },
+  {
+   "id": "insula",
+   "name": {
+    "en": "Insula",
+    "zh": "岛叶"
+   },
+   "description": {
+    "en": "The insula is the lobe of cortex hidden in the floor of the lateral sulcus, covered by the opercula of the frontal, parietal and temporal lobes. It takes part in taste, sensation from the organs, pain and emotion.",
+    "zh": "岛叶是藏在外侧沟底部的皮质，被额叶、顶叶和颞叶的岛盖覆盖，参与味觉、内脏感觉、疼痛和情绪。"
+   },
+   "sources": [
+    "a-wiki-insula",
+    "a-tma-cerebrum"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01"
+   ]
+  },
+  {
+   "id": "corpus-callosum",
+   "name": {
+    "en": "Corpus callosum",
+    "zh": "胼胝体"
+   },
+   "description": {
+    "en": "The corpus callosum is the largest commissure of the brain, about 10 cm long, joining matching areas of the two hemispheres. Its parts from front to back are the rostrum, genu, body and splenium.",
+    "zh": "胼胝体是脑内最大的连合，长约 10 cm，连接两侧半球的对应区域。由前向后分为嘴、膝、干、压部。"
+   },
+   "sources": [
+    "a-radiopaedia-callosum"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03",
+    "fig-05",
+    "fig-06",
+    "fig-12"
+   ]
+  },
+  {
+   "id": "thalamus",
+   "name": {
+    "en": "Thalamus",
+    "zh": "丘脑"
+   },
+   "description": {
+    "en": "The thalamus is the paired egg-shaped grey mass in the wall of the third ventricle, medial to the posterior limb of the internal capsule. It relays every sensory pathway except smell, and the motor loops, to the cortex.",
+    "zh": "丘脑是第三脑室侧壁上成对的卵圆形灰质团，在内囊后肢的内侧。除嗅觉外的所有感觉通路以及运动环路都经它中继到皮质。"
+   },
+   "sources": [
+    "a-kenhub-thalamus",
+    "a-wiki-thalamus"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03",
+    "fig-05",
+    "fig-06",
+    "fig-07",
+    "fig-09"
+   ]
+  },
+  {
+   "id": "hypothalamus",
+   "name": {
+    "en": "Hypothalamus",
+    "zh": "下丘脑"
+   },
+   "description": {
+    "en": "The hypothalamus lies below the thalamus and forms the floor of the third ventricle. It controls temperature, hunger, thirst, the sleep and wake rhythm, the pituitary gland and the autonomic nervous system.",
+    "zh": "下丘脑在丘脑下方，构成第三脑室的底，调节体温、饥饿、口渴、睡眠觉醒节律、垂体和自主神经系统。"
+   },
+   "sources": [
+    "a-wiki-hypothalamus",
+    "a-kenhub-diencephalon"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03",
+    "fig-05"
+   ]
+  },
+  {
+   "id": "pineal-gland",
+   "name": {
+    "en": "Pineal gland",
+    "zh": "松果体"
+   },
+   "description": {
+    "en": "The pineal gland is the small midline gland of the epithalamus, behind the third ventricle and above the midbrain. It secretes melatonin.",
+    "zh": "松果体是上丘脑位于中线的小腺体，在第三脑室后方、中脑上方，分泌褪黑素。"
+   },
+   "sources": [
+    "a-kenhub-diencephalon"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-03",
+    "fig-05"
+   ]
+  },
+  {
+   "id": "mammillary-body",
+   "name": {
+    "en": "Mammillary body",
+    "zh": "乳头体"
+   },
+   "description": {
+    "en": "The mammillary bodies are a pair of small round swellings on the underside of the hypothalamus. They send the mammillothalamic tract to the anterior nucleus of the thalamus and take part in memory.",
+    "zh": "乳头体是下丘脑下面的一对小圆形隆起，发出乳头丘脑束到丘脑前核，参与记忆。"
+   },
+   "sources": [
+    "a-wiki-hypothalamus",
+    "a-kenhub-thalamic-nuclei"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-03",
+    "fig-05"
+   ]
+  },
+  {
+   "id": "caudate-nucleus",
+   "name": {
+    "en": "Caudate nucleus",
+    "zh": "尾状核"
+   },
+   "description": {
+    "en": "The caudate nucleus is the C-shaped nucleus of the basal ganglia that follows the lateral ventricle. Its head forms the medial wall of the anterior limb of the internal capsule.",
+    "zh": "尾状核是基底节中沿侧脑室弯成 C 形的核团，它的头构成内囊前肢的内侧壁。"
+   },
+   "sources": [
+    "a-kenhub-basal",
+    "a-radiopaedia-capsule"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "lentiform-nucleus",
+   "name": {
+    "en": "Lentiform nucleus",
+    "zh": "豆状核"
+   },
+   "description": {
+    "en": "The lentiform nucleus is the lens-shaped mass lateral to the internal capsule, made of the putamen outside and the globus pallidus inside. Its apex points to the genu of the capsule.",
+    "zh": "豆状核是内囊外侧的透镜形灰质团，由外侧的壳和内侧的苍白球组成，尖端指向内囊膝。"
+   },
+   "sources": [
+    "a-radiopaedia-lentiform",
+    "a-kenhub-basal"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-06",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "lateral-geniculate-body",
+   "name": {
+    "en": "Lateral geniculate body",
+    "zh": "外侧膝状体"
+   },
+   "description": {
+    "en": "The lateral geniculate body is the relay nucleus of vision under the back of the thalamus. It receives the optic tract and sends the optic radiation through the retrolentiform part of the internal capsule to the primary visual cortex.",
+    "zh": "外侧膝状体是丘脑后部下方的视觉中继核，接受视束，发出视辐射，经内囊豆状核后部到初级视皮质。"
+   },
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-radiopaedia-capsule"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-05",
+    "fig-09"
+   ]
+  },
+  {
+   "id": "medial-geniculate-body",
+   "name": {
+    "en": "Medial geniculate body",
+    "zh": "内侧膝状体"
+   },
+   "description": {
+    "en": "The medial geniculate body is the relay nucleus of hearing under the back of the thalamus. It receives fibres from the inferior colliculus and sends the auditory radiation through the sublentiform part of the internal capsule to the primary auditory cortex.",
+    "zh": "内侧膝状体是丘脑后部下方的听觉中继核，接受下丘的纤维，发出听辐射，经内囊豆状核下部到初级听皮质。"
+   },
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-radiopaedia-capsule"
+   ],
+   "modelTermId": null,
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D model of this site has bones and muscles only; the brain is not in it, so there is no 3D link.",
+    "zh": "本站的 3D 模型只有骨和肌肉，没有脑，所以没有 3D 链接。"
+   },
+   "diagramIds": [
+    "fig-05",
+    "fig-09"
+   ]
+  }
+ ],
+ "acupoints": [
+  {
+   "id": "gv20",
+   "code": "GV20",
+   "name": {
+    "en": "Baihui",
+    "zh": "百会"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the head, 5 cun directly above the midpoint of the anterior hairline. Note: with the ears folded forward, at the midpoint of the line joining the apexes of the two ears.",
+    "zh": "督脉。在头部，前发际正中直上 5 寸。注：折耳，两耳尖向上连线的中点。"
+   },
+   "layers": {
+    "en": "Skin, dense connective tissue with its vessels and nerves, the epicranial aponeurosis, loose areolar tissue and the periosteum over the parietal bones near the midline.",
+    "zh": "皮肤、含血管和神经的致密结缔组织、帽状腱膜、疏松结缔组织和骨膜，其下为中线附近的顶骨。"
+   },
+   "target": {
+    "en": "On the model used for figure 15 the point lies over the upper end of the central region, near the area for the leg. No source used here assigns a cortical area to the point.",
+    "zh": "在图 15 所用的模型上，本穴位于中央区上端附近，靠近下肢代表区。本章所用资料没有把某个皮质区对应到本穴。"
+   },
+   "howToFind": {
+    "en": "Fold both ears forward and join their apexes over the top of the head; the point is where this line meets the midline.",
+    "zh": "把两耳向前折，经头顶连接两耳尖；这条线与头正中线的交点就是本穴。"
+   },
+   "safety": {
+    "en": "The scalp bleeds freely because its vessels are held open in the dense connective tissue layer. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "头皮血管被致密结缔组织层牵住不易收缩，所以容易出血。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "c-tma-scalp"
+   ]
+  },
+  {
+   "id": "gv21",
+   "code": "GV21",
+   "name": {
+    "en": "Qianding",
+    "zh": "前顶"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the head, 3.5 cun directly above the midpoint of the anterior hairline.",
+    "zh": "督脉。在头部，前发际正中直上 3.5 寸。"
+   },
+   "layers": {
+    "en": "Skin, dense connective tissue with its vessels and nerves, the epicranial aponeurosis, loose areolar tissue and the periosteum over the skull near the midline, in front of GV20.",
+    "zh": "皮肤、含血管和神经的致密结缔组织、帽状腱膜、疏松结缔组织和骨膜，其下为百会前方、中线附近的颅骨。"
+   },
+   "target": {
+    "en": "The point lies 1.5 cun in front of GV20. On the model it lies over the superior frontal gyrus near the midline. No source used here assigns a cortical area to the point.",
+    "zh": "本穴在百会前 1.5 寸。在模型上位于中线附近的额上回表面。本章所用资料没有把某个皮质区对应到本穴。"
+   },
+   "howToFind": {
+    "en": "Find GV20, then measure 1.5 cun forwards along the midline. The distance from the anterior hairline to GV20 is 5 cun.",
+    "zh": "先找到百会，再沿正中线向前量 1.5 寸。前发际到百会为 5 寸。"
+   },
+   "safety": {
+    "en": "The scalp bleeds freely because its vessels are held open in the dense connective tissue layer. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "头皮血管被致密结缔组织层牵住不易收缩，所以容易出血。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "c-tma-scalp"
+   ]
+  },
+  {
+   "id": "gv24",
+   "code": "GV24",
+   "name": {
+    "en": "Shenting",
+    "zh": "神庭"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the head, 0.5 cun directly above the midpoint of the anterior hairline.",
+    "zh": "督脉。在头部，前发际正中直上 0.5 寸。"
+   },
+   "layers": {
+    "en": "Skin, dense connective tissue with its vessels and nerves, the epicranial aponeurosis, loose areolar tissue and the periosteum over the frontal bone. The supratrochlear and supraorbital nerves and vessels supply this part of the scalp.",
+    "zh": "皮肤、含血管和神经的致密结缔组织、帽状腱膜、疏松结缔组织和骨膜，其下为额骨。这部分头皮由滑车上神经、眶上神经及同名血管分布。"
+   },
+   "target": {
+    "en": "The point lies over the frontal bone in front of the frontal lobe. No source used here assigns a cortical area to the point.",
+    "zh": "本穴位于额骨表面，深部是额叶前部。本章所用资料没有把某个皮质区对应到本穴。"
+   },
+   "howToFind": {
+    "en": "Measure 0.5 cun above the anterior hairline on the midline. When the hairline is unclear, it is taken as 3 cun above the glabella.",
+    "zh": "在正中线上，前发际向上量 0.5 寸。发际不清时，取眉间上 3 寸为前发际。"
+   },
+   "safety": {
+    "en": "Branches of the supratrochlear and supraorbital vessels run upwards in the scalp here. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "滑车上血管和眶上血管的分支在这里的头皮内向上走行。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "c-tma-scalp"
+   ]
+  },
+  {
+   "id": "gv17",
+   "code": "GV17",
+   "name": {
+    "en": "Naohu",
+    "zh": "脑户"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the head, in the depression at the upper border of the external occipital protuberance.",
+    "zh": "督脉。在头部，枕外隆凸的上缘凹陷中。"
+   },
+   "layers": {
+    "en": "Skin, dense connective tissue, the occipital belly of occipitofrontalis and the epicranial aponeurosis, loose areolar tissue and the periosteum over the occipital bone. The greater occipital nerve and the occipital artery supply this part of the scalp.",
+    "zh": "皮肤、致密结缔组织、枕额肌枕腹和帽状腱膜、疏松结缔组织和骨膜，其下为枕骨。这部分头皮由枕大神经和枕动脉分布。"
+   },
+   "target": {
+    "en": "The point lies over the occipital bone behind the occipital lobe, where the visual cortex is. No source used here assigns a cortical area to the point.",
+    "zh": "本穴位于枕骨表面，深部是视皮质所在的枕叶。本章所用资料没有把某个皮质区对应到本穴。"
+   },
+   "howToFind": {
+    "en": "Slide a finger up the midline of the back of the neck to the bony bump of the external occipital protuberance; the point is in the hollow at its upper border.",
+    "zh": "手指沿项部正中线向上滑到枕外隆凸这个骨性隆起；它上缘的凹陷处就是本穴。"
+   },
+   "safety": {
+    "en": "The occipital artery and the greater occipital nerve ascend on each side of the midline here. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "枕动脉和枕大神经在这里的中线两侧上行。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "c-tma-scalp"
+   ]
+  },
+  {
+   "id": "gb6",
+   "code": "GB6",
+   "name": {
+    "en": "Xuanli",
+    "zh": "悬厘"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. WHO 2008: on the head, at the junction of the upper three fourths and lower one fourth of the curved line from ST8 to GB7.",
+    "zh": "足少阳胆经。在头部，从头维至曲鬓的弧形连线（其弧度与鬓发弧度相应）的上 3/4 与下 1/4 的交点处。"
+   },
+   "layers": {
+    "en": "Skin, dense connective tissue with branches of the superficial temporal vessels and the auriculotemporal nerve, the temporal fascia and temporalis, and the periosteum over the temporal region of the skull.",
+    "zh": "皮肤、含颞浅血管分支和耳颞神经的致密结缔组织、颞筋膜和颞肌，其下为颅骨颞区的骨膜。"
+   },
+   "target": {
+    "en": "The point is the lower end of scalp line MS6. On the model it lies over the lower frontal lobe near the lateral sulcus. No source used here assigns a cortical area to the point.",
+    "zh": "本穴是头皮针 MS6 线的下端。在模型上位于外侧沟附近的额叶下部表面。本章所用资料没有把某个皮质区对应到本穴。"
+   },
+   "howToFind": {
+    "en": "Find Touwei (ST8) at the corner of the forehead and GB7 in front of the ear, and follow the curve of the temple hairline between them; the point is three quarters of the way down.",
+    "zh": "先找到额角的头维（ST8）和耳前的曲鬓，沿两者之间的鬓发弧线向下，在四分之三处取穴。"
+   },
+   "safety": {
+    "en": "The superficial temporal artery and its branches run under the skin of the temple. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "颞浅动脉及其分支走在颞部皮下。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "c-tma-scalp"
+   ]
+  },
+  {
+   "id": "gb7",
+   "code": "GB7",
+   "name": {
+    "en": "Qubin",
+    "zh": "曲鬓"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. WHO 2008: on the head, at the junction of the vertical line of the posterior border of the temple hairline and the horizontal line of the apex of the auricle.",
+    "zh": "足少阳胆经。在头部，耳前鬓角发际后缘与耳尖水平线的交点处。"
+   },
+   "layers": {
+    "en": "Skin, dense connective tissue with the superficial temporal vessels and the auriculotemporal nerve, the temporal fascia and temporalis, and the periosteum over the temporal bone.",
+    "zh": "皮肤、含颞浅血管和耳颞神经的致密结缔组织、颞筋膜和颞肌，其下为颞骨骨膜。"
+   },
+   "target": {
+    "en": "The point is the lower end of scalp line MS7. On the model it lies over the upper temporal lobe. No source used here assigns a cortical area to the point.",
+    "zh": "本穴是头皮针 MS7 线的下端。在模型上位于颞叶上部表面。本章所用资料没有把某个皮质区对应到本穴。"
+   },
+   "howToFind": {
+    "en": "Draw a horizontal line forwards from the apex of the ear and a vertical line along the back edge of the hair of the temple; the point is where they cross.",
+    "zh": "自耳尖向前画水平线，沿鬓角发际后缘画垂直线；两线交点就是本穴。"
+   },
+   "safety": {
+    "en": "The superficial temporal artery can be felt pulsing in front of the ear, close to this point. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "在耳前可以摸到颞浅动脉搏动，离本穴很近。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "x-gbt12346-2021",
+    "x-who2008",
+    "c-tma-scalp"
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "fig-01",
+   "file": "figures/01-大脑半球分叶.svg",
+   "alt": {
+    "en": "Lobes of the cerebral hemisphere: lateral and medial views of the right hemisphere",
+    "zh": "大脑半球的分叶：右半球外侧面与内侧面"
+   },
+   "caption": {
+    "en": "Lobes of the cerebral hemisphere: lateral and medial views of the right hemisphere",
+    "zh": "大脑半球的分叶：右半球外侧面与内侧面"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Frontal lobe",
+      "zh": "额叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parietal lobe",
+      "zh": "顶叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Temporal lobe",
+      "zh": "颞叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital",
+      "zh": "枕叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Central sulcus",
+      "zh": "中央沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Precentral gyrus",
+      "zh": "中央前回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Postcentral gyrus",
+      "zh": "中央后回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral sulcus",
+      "zh": "外侧沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellum",
+      "zh": "小脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Brainstem",
+      "zh": "脑干"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parietal",
+      "zh": "顶叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital lobe",
+      "zh": "枕叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parieto-occipital",
+      "zh": "顶枕沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Calcarine sulcus",
+      "zh": "距状沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cingulate gyrus",
+      "zh": "扣带回（边缘叶）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum",
+      "zh": "胼胝体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hypothalamus",
+      "zh": "下丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Temporal lobe (medial part)",
+      "zh": "颞叶（内侧部）"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-capsule",
+    "a-kenhub-cortex",
+    "a-kenhub-diencephalon",
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-libretexts-white",
+    "a-pb-gyri"
+   ]
+  },
+  {
+   "id": "fig-02",
+   "file": "figures/02-外侧面脑回与脑沟.svg",
+   "alt": {
+    "en": "Gyri and sulci of the lateral surface (right hemisphere)",
+    "zh": "外侧面的脑回与脑沟（右半球）"
+   },
+   "caption": {
+    "en": "Gyri and sulci of the lateral surface (right hemisphere)",
+    "zh": "外侧面的脑回与脑沟（右半球）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior frontal gyrus",
+      "zh": "额上回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle frontal gyrus",
+      "zh": "额中回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior frontal gyrus: opercular part",
+      "zh": "额下回：岛盖部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior frontal gyrus: triangular part",
+      "zh": "额下回：三角部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior frontal gyrus: orbital part",
+      "zh": "额下回：眶部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Orbital gyri",
+      "zh": "眶回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Temporal pole",
+      "zh": "颞极"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior parietal lobule",
+      "zh": "顶上小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Postcentral gyrus",
+      "zh": "中央后回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Angular gyrus",
+      "zh": "角回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Supramarginal gyrus",
+      "zh": "缘上回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital gyri",
+      "zh": "枕回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital pole",
+      "zh": "枕极"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior temporal gyrus",
+      "zh": "颞下回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellum",
+      "zh": "小脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Central sulcus",
+      "zh": "中央沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Precentral gyrus",
+      "zh": "中央前回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral sulcus (Sylvian fissure)",
+      "zh": "外侧沟（西尔维厄斯裂）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior temporal gyrus",
+      "zh": "颞上回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle temporal gyrus",
+      "zh": "颞中回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subcentral gyrus",
+      "zh": "中央下回"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-capsule",
+    "a-kenhub-cortex",
+    "a-kenhub-diencephalon",
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-libretexts-white",
+    "a-pb-gyri"
+   ]
+  },
+  {
+   "id": "fig-03",
+   "file": "figures/03-内侧面脑回胼胝体与间脑.svg",
+   "alt": {
+    "en": "Medial surface of the right hemisphere: gyri, corpus callosum and diencephalon",
+    "zh": "右半球内侧面：脑回、胼胝体与间脑"
+   },
+   "caption": {
+    "en": "Medial surface of the right hemisphere: gyri, corpus callosum and diencephalon",
+    "zh": "右半球内侧面：脑回、胼胝体与间脑"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior frontal gyrus (medial part)",
+      "zh": "额上回（内侧部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cingulate gyrus",
+      "zh": "扣带回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Septum pellucidum",
+      "zh": "透明隔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum: genu",
+      "zh": "胼胝体膝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum: rostrum",
+      "zh": "胼胝体嘴"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hypothalamus",
+      "zh": "下丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Optic chiasm",
+      "zh": "视交叉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pituitary gland",
+      "zh": "垂体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons",
+      "zh": "脑桥"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Paracentral lobule",
+      "zh": "中央旁小叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Precuneus",
+      "zh": "楔前叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parieto-occipital sulcus",
+      "zh": "顶枕沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cuneus",
+      "zh": "楔叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Calcarine sulcus",
+      "zh": "距状沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lingual gyrus",
+      "zh": "舌回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fourth ventricle",
+      "zh": "第四脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellum",
+      "zh": "小脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum: body",
+      "zh": "胼胝体干"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fornix",
+      "zh": "穹窿"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pineal gland",
+      "zh": "松果体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum: splenium",
+      "zh": "胼胝体压部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mammillary body",
+      "zh": "乳头体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Midbrain",
+      "zh": "中脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parahippocampal gyrus",
+      "zh": "海马旁回"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-capsule",
+    "a-kenhub-cortex",
+    "a-kenhub-diencephalon",
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-libretexts-white",
+    "a-pb-gyri"
+   ]
+  },
+  {
+   "id": "fig-04",
+   "file": "figures/04-皮质功能区.svg",
+   "alt": {
+    "en": "Functional areas of the cortex with Brodmann numbers",
+    "zh": "皮质功能区与布罗德曼分区编号"
+   },
+   "caption": {
+    "en": "Functional areas of the cortex with Brodmann numbers",
+    "zh": "皮质功能区与布罗德曼分区编号"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Supplementary motor area (medial area 6)",
+      "zh": "辅助运动区（6 区内侧部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary visual cortex (calcarine banks)",
+      "zh": "初级视皮质（距状沟两岸）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Paracentral lobule: leg and foot",
+      "zh": "中央旁小叶：下肢和足的代表区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary auditory cortex (41, 42) lies inside the lateral sulcus",
+      "zh": "初级听皮质（41、42 区）在外侧沟内"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary motor cortex (4): precentral gyrus",
+      "zh": "初级运动皮质（4 区）：中央前回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Premotor cortex and supplementary motor area (6)",
+      "zh": "运动前皮质与辅助运动区（6 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Frontal eye field (8)",
+      "zh": "额叶眼区（8 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Broca area (44, 45): inferior frontal gyrus",
+      "zh": "Broca 区（44、45 区）：额下回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary somatosensory cortex (3, 1, 2): postcentral gyrus",
+      "zh": "初级躯体感觉皮质（3、1、2 区）：中央后回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Somatosensory association cortex (5, 7)",
+      "zh": "躯体感觉联合皮质（5、7 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Supramarginal (40) and angular (39) gyri",
+      "zh": "缘上回（40 区）与角回（39 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Wernicke area (posterior 22)",
+      "zh": "Wernicke 区（22 区后部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary visual cortex (17)",
+      "zh": "初级视皮质（17 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Visual association cortex (18, 19)",
+      "zh": "视觉联合皮质（18、19 区）"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-capsule",
+    "a-kenhub-cortex",
+    "a-kenhub-diencephalon",
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-libretexts-white",
+    "a-pb-gyri"
+   ]
+  },
+  {
+   "id": "fig-05",
+   "file": "figures/05-间脑正中矢状面与丘脑核团.svg",
+   "alt": {
+    "en": "Diencephalon in the midsagittal plane, and the nuclei of the thalamus",
+    "zh": "正中矢状面上的间脑，以及丘脑的核团"
+   },
+   "caption": {
+    "en": "Diencephalon in the midsagittal plane, and the nuclei of the thalamus",
+    "zh": "正中矢状面上的间脑，以及丘脑的核团"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum",
+      "zh": "胼胝体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons",
+      "zh": "脑桥"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Midbrain",
+      "zh": "中脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Septum pellucidum",
+      "zh": "透明隔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fornix",
+      "zh": "穹窿"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Interventricular foramen (in front of the thalamus)",
+      "zh": "室间孔（丘脑前方）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hypothalamus",
+      "zh": "下丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subthalamus (lateral to this plane)",
+      "zh": "底丘脑（位于此切面外侧）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pineal gland (epithalamus)",
+      "zh": "松果体（上丘脑）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mammillary body",
+      "zh": "乳头体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Optic chiasm",
+      "zh": "视交叉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebral aqueduct",
+      "zh": "中脑水管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Infundibulum (pituitary stalk)",
+      "zh": "漏斗（垂体柄）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pituitary gland: anterior and posterior lobes",
+      "zh": "垂体：前叶与后叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hypothalamic sulcus: border between thalamus and hypothalamus on the wall of the third ventricle",
+      "zh": "下丘脑沟：第三脑室侧壁上丘脑与下丘脑的分界"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Nuclei of the thalamus (schematic)",
+      "zh": "丘脑核团（示意）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior",
+      "zh": "前核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial dorsal",
+      "zh": "背内侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ventral anterior",
+      "zh": "腹前核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ventral lateral",
+      "zh": "腹外侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ventral posterolateral",
+      "zh": "腹后外侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ventral posteromedial",
+      "zh": "腹后内侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral dorsal",
+      "zh": "背外侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral posterior",
+      "zh": "后外侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pulvinar",
+      "zh": "丘脑枕"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Centromedian (intralaminar)",
+      "zh": "中央中核（板内核）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral geniculate body",
+      "zh": "外侧膝状体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial geniculate body",
+      "zh": "内侧膝状体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Reticular nucleus (lateral shell)",
+      "zh": "网状核（外侧薄壳）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "White band: internal medullary lamina",
+      "zh": "内髓板"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-capsule",
+    "a-kenhub-cortex",
+    "a-kenhub-diencephalon",
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-libretexts-white",
+    "a-pb-gyri"
+   ]
+  },
+  {
+   "id": "fig-06",
+   "file": "figures/06-水平切面内囊及其毗邻.svg",
+   "alt": {
+    "en": "Horizontal section through the thalamus: the internal capsule and its neighbours",
+    "zh": "经丘脑的水平切面：内囊及其毗邻"
+   },
+   "caption": {
+    "en": "Horizontal section through the thalamus: the internal capsule and its neighbours",
+    "zh": "经丘脑的水平切面：内囊及其毗邻"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Head of the caudate nucleus",
+      "zh": "尾状核头"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior limb of the internal capsule",
+      "zh": "内囊前肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Genu of the internal capsule",
+      "zh": "内囊膝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Putamen",
+      "zh": "壳"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Globus pallidus",
+      "zh": "苍白球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior limb of the internal capsule",
+      "zh": "内囊后肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Retrolentiform part of the internal capsule",
+      "zh": "内囊豆状核后部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle (posterior part)",
+      "zh": "侧脑室（后部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "White matter of the hemisphere",
+      "zh": "半球白质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum (genu)",
+      "zh": "胼胝体（膝）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebral cortex (grey matter)",
+      "zh": "大脑皮质（灰质）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle (anterior horn)",
+      "zh": "侧脑室（前角）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Septum pellucidum",
+      "zh": "透明隔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lentiform nucleus = putamen + globus pallidus",
+      "zh": "豆状核 = 壳 + 苍白球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Third ventricle",
+      "zh": "第三脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum (splenium)",
+      "zh": "胼胝体（压部）"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-capsule",
+    "a-kenhub-cortex",
+    "a-kenhub-diencephalon",
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-libretexts-white",
+    "a-pb-gyri"
+   ]
+  },
+  {
+   "id": "fig-07",
+   "file": "figures/07-内囊各部纤维与供血.svg",
+   "alt": {
+    "en": "Internal capsule (right side): fibres in each part and their arteries",
+    "zh": "内囊（右侧）：各部的纤维与供血动脉"
+   },
+   "caption": {
+    "en": "Internal capsule (right side): fibres in each part and their arteries",
+    "zh": "内囊（右侧）：各部的纤维与供血动脉"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior limb",
+      "zh": "前肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Genu",
+      "zh": "膝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior limb: motor part",
+      "zh": "后肢：运动部分"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior limb: sensory part",
+      "zh": "后肢：感觉部分"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Retrolentiform and sublentiform parts",
+      "zh": "豆状核后部与豆状核下部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Arteries (supply varies between people)",
+      "zh": "供血动脉（个体间有差异）"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-capsule",
+    "a-kenhub-cortex",
+    "a-kenhub-diencephalon",
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-libretexts-white",
+    "a-pb-gyri"
+   ]
+  },
+  {
+   "id": "fig-08",
+   "file": "figures/08-皮质脊髓束与皮质核束走行.svg",
+   "alt": {
+    "en": "Corticospinal and corticonuclear fibres: from the motor cortex to the spinal cord",
+    "zh": "皮质脊髓束与皮质核束：从运动皮质到脊髓"
+   },
+   "caption": {
+    "en": "Corticospinal and corticonuclear fibres: from the motor cortex to the spinal cord",
+    "zh": "皮质脊髓束与皮质核束：从运动皮质到脊髓"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Facial nucleus",
+      "zh": "面神经核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corticonuclear fibres to both sides",
+      "zh": "皮质核束到两侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral corticospinal tract (crossed, about 90%)",
+      "zh": "皮质脊髓侧束（已交叉，约 90%）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior corticospinal tract (uncrossed, about 10%)",
+      "zh": "皮质脊髓前束（未交叉，约 10%）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Face area",
+      "zh": "面部代表区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Arm and hand area",
+      "zh": "上肢和手代表区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Leg area (medial surface)",
+      "zh": "下肢代表区（内侧面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Motor cortex",
+      "zh": "运动皮质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corona radiata",
+      "zh": "放射冠"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior limb of the internal capsule",
+      "zh": "内囊后肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Base of the cerebral peduncle (midbrain)",
+      "zh": "大脑脚底（中脑）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Basilar part of the pons",
+      "zh": "脑桥基底部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pyramid of the medulla",
+      "zh": "延髓锥体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pyramidal decussation",
+      "zh": "锥体交叉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corticonuclear fibres",
+      "zh": "皮质核束"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-radiopaedia-capsule",
+    "a-wiki-capsule",
+    "a-wiki-thalamus",
+    "c-wiki-central-facial",
+    "p-pb-lcst",
+    "p-pb-motor"
+   ]
+  },
+  {
+   "id": "fig-09",
+   "file": "figures/09-丘脑中继与皮质投射.svg",
+   "alt": {
+    "en": "The thalamus as a relay: each nucleus and the cortex it projects to",
+    "zh": "丘脑的中继：各核团及其投射的皮质"
+   },
+   "caption": {
+    "en": "The thalamus as a relay: each nucleus and the cortex it projects to",
+    "zh": "丘脑的中继：各核团及其投射的皮质"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus (deep to the surface)",
+      "zh": "丘脑（位于深部）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "VPL and VPM: body and face sensation",
+      "zh": "腹后外侧核与腹后内侧核：躯体与面部感觉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "VA and VL: movement",
+      "zh": "腹前核与腹外侧核：运动"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral geniculate body: vision",
+      "zh": "外侧膝状体：视觉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial geniculate body: hearing",
+      "zh": "内侧膝状体：听觉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial dorsal nucleus: planning and emotion",
+      "zh": "背内侧核：计划与情绪"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pulvinar and lateral posterior nucleus: attention",
+      "zh": "丘脑枕与后外侧核：注意"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior nucleus: memory",
+      "zh": "前核：记忆"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-kenhub-thalamus",
+    "a-radiopaedia-capsule",
+    "a-wiki-capsule",
+    "a-wiki-thalamus",
+    "c-wiki-central-facial",
+    "p-pb-lcst",
+    "p-pb-motor"
+   ]
+  },
+  {
+   "id": "fig-10",
+   "file": "figures/10-运动皮质身体代表区.svg",
+   "alt": {
+    "en": "Body map of the primary motor cortex (coronal section, right hemisphere)",
+    "zh": "初级运动皮质的身体代表区（冠状切面，右半球）"
+   },
+   "caption": {
+    "en": "Body map of the primary motor cortex (coronal section, right hemisphere)",
+    "zh": "初级运动皮质的身体代表区（冠状切面，右半球）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Toes and foot",
+      "zh": "足趾和足"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Knee",
+      "zh": "膝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hip",
+      "zh": "髋"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trunk",
+      "zh": "躯干"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Shoulder",
+      "zh": "肩"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Elbow",
+      "zh": "肘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Wrist",
+      "zh": "腕"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hand",
+      "zh": "手"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fingers",
+      "zh": "手指"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thumb",
+      "zh": "拇指"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Eye and brow",
+      "zh": "眼和眉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Face",
+      "zh": "面部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lips",
+      "zh": "唇"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tongue",
+      "zh": "舌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lower limb: medial surface and upper edge",
+      "zh": "下肢：内侧面和上缘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trunk: top of the hemisphere",
+      "zh": "躯干：半球顶部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper limb: upper convexity",
+      "zh": "上肢：外侧面上部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Face and tongue: lower convexity",
+      "zh": "面部和舌：外侧面下部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Order",
+      "zh": "顺序"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Size",
+      "zh": "大小"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Side",
+      "zh": "侧别"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Reading a lesion",
+      "zh": "看病灶"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-thalamic-nuclei",
+    "a-libretexts-white",
+    "a-radiopaedia-callosum",
+    "a-statpearls-cortex",
+    "a-wiki-s1",
+    "c-wiki-neglect",
+    "f-wiki-arcuate"
+   ]
+  },
+  {
+   "id": "fig-11",
+   "file": "figures/11-从意图到动作.svg",
+   "alt": {
+    "en": "From intention to movement: the cortical steps and the two loops",
+    "zh": "从意图到动作：皮质的几步与两个环路"
+   },
+   "caption": {
+    "en": "From intention to movement: the cortical steps and the two loops",
+    "zh": "从意图到动作：皮质的几步与两个环路"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Prefrontal cortex",
+      "zh": "前额叶皮质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Basal ganglia loop",
+      "zh": "基底节环路"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellar loop",
+      "zh": "小脑环路"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus: VA, VL",
+      "zh": "丘脑：腹前核、腹外侧核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior parietal cortex: where",
+      "zh": "顶叶后部皮质：在哪里"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Prefrontal cortex: whether and what",
+      "zh": "前额叶皮质：做不做、做什么"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Premotor and supplementary motor areas: how",
+      "zh": "运动前区与辅助运动区：怎么做"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Primary motor cortex: go",
+      "zh": "初级运动皮质：执行"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corticospinal and corticonuclear fibres",
+      "zh": "皮质脊髓束与皮质核束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Loops through the thalamus",
+      "zh": "经丘脑的环路"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-thalamic-nuclei",
+    "a-libretexts-white",
+    "a-radiopaedia-callosum",
+    "a-statpearls-cortex",
+    "a-wiki-s1",
+    "c-wiki-neglect",
+    "f-wiki-arcuate"
+   ]
+  },
+  {
+   "id": "fig-12",
+   "file": "figures/12-白质纤维三类.svg",
+   "alt": {
+    "en": "Three kinds of white-matter fibres: commissural, projection and association",
+    "zh": "白质纤维的三类：连合纤维、投射纤维与联络纤维"
+   },
+   "caption": {
+    "en": "Three kinds of white-matter fibres: commissural, projection and association",
+    "zh": "白质纤维的三类：连合纤维、投射纤维与联络纤维"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Coronal section",
+      "zh": "冠状切面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum fibres",
+      "zh": "胼胝体纤维"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corona radiata",
+      "zh": "放射冠"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal capsule",
+      "zh": "内囊"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral surface",
+      "zh": "外侧面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Language comprehension area (Wernicke)",
+      "zh": "语言理解区（Wernicke 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Speech production area (Broca)",
+      "zh": "语言表达区（Broca 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Arcuate fasciculus",
+      "zh": "弓状束"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Short association (U) fibres",
+      "zh": "短联络纤维（U 形纤维）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Commissural fibres",
+      "zh": "连合纤维"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Projection fibres",
+      "zh": "投射纤维"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Association fibres",
+      "zh": "联络纤维"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-basal",
+    "a-kenhub-thalamic-nuclei",
+    "a-libretexts-white",
+    "a-radiopaedia-callosum",
+    "a-statpearls-cortex",
+    "a-wiki-s1",
+    "c-wiki-neglect",
+    "f-wiki-arcuate"
+   ]
+  },
+  {
+   "id": "fig-13",
+   "file": "figures/13-病灶定位.svg",
+   "alt": {
+    "en": "Where the lesion is: cortical lesions and small deep (lacunar) lesions",
+    "zh": "病灶在哪里：皮质病灶与深部小（腔隙性）病灶"
+   },
+   "caption": {
+    "en": "Where the lesion is: cortical lesions and small deep (lacunar) lesions",
+    "zh": "病灶在哪里：皮质病灶与深部小（腔隙性）病灶"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cortex (lateral surface)",
+      "zh": "皮质（外侧面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Deep structures (horizontal section)",
+      "zh": "深部结构（水平切面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate",
+      "zh": "尾状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lentiform",
+      "zh": "豆状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cortical pattern",
+      "zh": "皮质型"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lacunar pattern",
+      "zh": "腔隙型"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Precentral gyrus",
+      "zh": "中央前回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Postcentral gyrus",
+      "zh": "中央后回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior frontal gyrus, dominant side (Broca)",
+      "zh": "优势侧额下回（Broca 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior temporal gyrus, dominant (Wernicke)",
+      "zh": "优势侧颞上回后部（Wernicke 区）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior parietal lobule, usually right",
+      "zh": "顶下小叶（多为右侧）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital lobe",
+      "zh": "枕叶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior limb of the internal capsule",
+      "zh": "内囊后肢"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ventral posterior nucleus of the thalamus",
+      "zh": "丘脑腹后核"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-stanford-capsule",
+    "a-statpearls-cortex",
+    "c-msd-aphasia",
+    "c-physio-pusher",
+    "c-radiopaedia-lacunar",
+    "c-tma-scalp",
+    "c-wiki-apraxia"
+   ]
+  },
+  {
+   "id": "fig-14",
+   "file": "figures/14-中枢性与周围性面瘫.svg",
+   "alt": {
+    "en": "Central and peripheral facial weakness: why the forehead is spared",
+    "zh": "中枢性与周围性面瘫：为什么额部不受累"
+   },
+   "caption": {
+    "en": "Central and peripheral facial weakness: why the forehead is spared",
+    "zh": "中枢性与周围性面瘫：为什么额部不受累"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right hemisphere",
+      "zh": "右半球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left hemisphere",
+      "zh": "左半球"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Face area of the motor cortex",
+      "zh": "运动皮质面部代表区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper-face cells",
+      "zh": "上半面部神经元"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lower-face cells",
+      "zh": "下半面部神经元"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Facial nuclei in the pons",
+      "zh": "脑桥的面神经核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Forehead, eye closure",
+      "zh": "额部、闭眼"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mouth, cheek",
+      "zh": "口、颊"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Patient's right",
+      "zh": "患者右侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Patient's left",
+      "zh": "患者左侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right facial nerve",
+      "zh": "右面神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Left facial nerve",
+      "zh": "左面神经"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lesion A: central (upper motor neuron)",
+      "zh": "病灶 A：中枢性（上运动神经元）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lesion B: peripheral (lower motor neuron)",
+      "zh": "病灶 B：周围性（下运动神经元）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "At the bedside",
+      "zh": "床旁检查"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibres from the right hemisphere",
+      "zh": "来自右半球的纤维"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fibres from the left hemisphere",
+      "zh": "来自左半球的纤维"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-stanford-capsule",
+    "a-statpearls-cortex",
+    "c-msd-aphasia",
+    "c-physio-pusher",
+    "c-radiopaedia-lacunar",
+    "c-tma-scalp",
+    "c-wiki-apraxia"
+   ]
+  },
+  {
+   "id": "fig-15",
+   "file": "figures/15-头皮穴位与皮质.svg",
+   "alt": {
+    "en": "Scalp points over the cerebral cortex (right side and top of the head)",
+    "zh": "头皮穴位与大脑皮质的位置关系（右侧面与顶面）"
+   },
+   "caption": {
+    "en": "Scalp points over the cerebral cortex (right side and top of the head)",
+    "zh": "头皮穴位与大脑皮质的位置关系（右侧面与顶面）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Right side",
+      "zh": "右侧面"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Precentral gyrus",
+      "zh": "中央前回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Postcentral gyrus",
+      "zh": "中央后回"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External occipital protuberance",
+      "zh": "枕外隆凸"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Glabella",
+      "zh": "眉间"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior hairline (3 cun above the glabella)",
+      "zh": "前发际（眉间上 3 寸）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Top of the head (front is up)",
+      "zh": "顶面（前方在上）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "MS6: from 1 cun in front of GV20 to GB6",
+      "zh": "MS6（顶颞前斜线）：百会前 1 寸至悬厘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "MS7: from GV20 to GB7",
+      "zh": "MS7（顶颞后斜线）：百会至曲鬓"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Shenting",
+      "zh": "神庭"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Qianding",
+      "zh": "前顶"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Baihui",
+      "zh": "百会"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Naohu",
+      "zh": "脑户"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Touwei",
+      "zh": "头维"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Xuanli",
+      "zh": "悬厘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Qubin",
+      "zh": "曲鬓"
+     }
+    }
+   ],
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-stanford-capsule",
+    "a-statpearls-cortex",
+    "c-msd-aphasia",
+    "c-physio-pusher",
+    "c-radiopaedia-lacunar",
+    "c-tma-scalp",
+    "c-wiki-apraxia"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "q-lobes-sulci",
+   "question": {
+    "en": "Name the three sulci that mark the lobes of the hemisphere and say what each one separates.",
+    "zh": "说出划分脑叶的三条脑沟，以及各自分开的是什么。"
+   },
+   "answer": {
+    "en": "The central sulcus separates the frontal lobe from the parietal lobe; the precentral gyrus lies in front of it and the postcentral gyrus behind it. The lateral sulcus separates the temporal lobe below from the frontal and parietal lobes above, and hides the insula. The parieto-occipital sulcus, on the medial surface, separates the parietal lobe from the occipital lobe.",
+    "zh": "中央沟分开额叶和顶叶，前方是中央前回，后方是中央后回。外侧沟把下方的颞叶与上方的额叶、顶叶分开，岛叶藏在其中。顶枕沟在内侧面，分开顶叶和枕叶。"
+   },
+   "sources": [
+    "a-tma-cerebrum",
+    "a-kenhub-cortex"
+   ]
+  },
+  {
+   "id": "q-capsule-parts",
+   "question": {
+    "en": "List the parts of the internal capsule, what lies on each side of it, and the main fibres in the genu and the posterior limb.",
+    "zh": "列出内囊的各部、内外两侧各是什么，以及膝和后肢的主要纤维。"
+   },
+   "answer": {
+    "en": "The internal capsule has an anterior limb, a genu, a posterior limb, and retrolentiform and sublentiform parts. The caudate nucleus and the thalamus lie medial to it and the lentiform nucleus lies lateral to it. The genu carries the corticonuclear tract to the cranial nerve motor nuclei. The posterior limb carries the corticospinal tract in its anterior two-thirds, in the order arm, trunk, leg, with the sensory radiation from the thalamus behind it.",
+    "zh": "内囊分前肢、膝、后肢、豆状核后部和豆状核下部。内侧是尾状核和丘脑，外侧是豆状核。膝部走到脑神经运动核的皮质核束。后肢的前三分之二走皮质脊髓束，依次为上肢、躯干、下肢；其后是丘脑发出的感觉辐射。"
+   },
+   "sources": [
+    "a-radiopaedia-capsule",
+    "a-kenhub-capsule"
+   ]
+  },
+  {
+   "id": "q-cst-course",
+   "question": {
+    "en": "Trace the corticospinal tract from the cortex to the spinal cord.",
+    "zh": "说出皮质脊髓束从皮质到脊髓的走行。"
+   },
+   "answer": {
+    "en": "The fibres start from layer V of the precentral gyrus, the premotor and supplementary motor areas and the parietal cortex. They descend through the corona radiata, the posterior limb of the internal capsule, the middle of the base of the cerebral peduncle, the basilar part of the pons and the pyramid of the medulla. At the pyramidal decussation about 90% cross and form the lateral corticospinal tract; about 10% stay uncrossed as the anterior corticospinal tract.",
+    "zh": "纤维起自中央前回、运动前区、辅助运动区和顶叶皮质的第 V 层，依次经放射冠、内囊后肢、大脑脚底中部、脑桥基底部和延髓锥体下行。在锥体交叉处约 90% 交叉，形成皮质脊髓侧束；约 10% 不交叉，成为皮质脊髓前束。"
+   },
+   "sources": [
+    "p-radiopaedia-cst",
+    "p-pb-lcst"
+   ]
+  },
+  {
+   "id": "q-thalamic-relay",
+   "question": {
+    "en": "Which thalamic nuclei relay body sensation, face sensation, vision, hearing and motor loop signals, and where does each project?",
+    "zh": "躯体感觉、面部感觉、视觉、听觉和运动环路信号分别由丘脑哪个核团中继？各投射到哪里？"
+   },
+   "answer": {
+    "en": "Body sensation relays in the ventral posterolateral nucleus and face sensation in the ventral posteromedial nucleus; both project to the postcentral gyrus. Vision relays in the lateral geniculate body, which projects to the primary visual cortex around the calcarine sulcus. Hearing relays in the medial geniculate body, which projects to the primary auditory cortex. Signals from the basal ganglia and cerebellum relay in the ventral anterior and ventral lateral nuclei, which project to the motor areas.",
+    "zh": "躯体感觉在腹后外侧核中继，面部感觉在腹后内侧核中继，两者都投射到中央后回。视觉在外侧膝状体中继，投射到距状沟周围的初级视皮质。听觉在内侧膝状体中继，投射到初级听皮质。基底节和小脑的信号在腹前核和腹外侧核中继，投射到运动区。"
+   },
+   "sources": [
+    "a-kenhub-thalamic-nuclei",
+    "a-wiki-thalamus"
+   ]
+  },
+  {
+   "id": "q-homunculus",
+   "question": {
+    "en": "A patient has weakness of the right leg with an almost normal right arm and face. Where on the motor cortex is the lesion likely to be, and why?",
+    "zh": "患者右下肢无力，右上肢和面部几乎正常。病灶可能在运动皮质的哪里？为什么？"
+   },
+   "answer": {
+    "en": "The lesion is likely to be in the left paracentral lobule, on the medial surface of the hemisphere. The body map of the precentral gyrus places the leg and foot on the medial surface and the arm and face on the lateral convexity, and each hemisphere controls the opposite side of the body.",
+    "zh": "病灶可能在左侧中央旁小叶，即半球内侧面。中央前回的身体代表区里，下肢和足在内侧面，上肢和面部在外侧面；每侧半球控制对侧身体。"
+   },
+   "sources": [
+    "f-wiki-homunculus",
+    "p-uth-motor"
+   ]
+  },
+  {
+   "id": "q-cortical-lacunar",
+   "question": {
+    "en": "How does a small infarct of the posterior limb of the internal capsule differ at the bedside from an infarct of the motor cortex?",
+    "zh": "内囊后肢的小梗死和运动皮质的梗死，在床旁表现上有什么不同？"
+   },
+   "answer": {
+    "en": "A small infarct of the posterior limb gives a pure motor hemiparesis: the opposite face, arm and leg are weak to a similar degree, with no sensory loss and no cortical signs. A cortical infarct gives uneven weakness, usually face and arm more than leg, and often adds cortical signs such as aphasia, neglect, apraxia or loss of half the visual field.",
+    "zh": "内囊后肢的小梗死表现为纯运动性偏瘫：对侧面部、上肢、下肢无力程度相近，没有感觉障碍，也没有皮质体征。皮质梗死的无力不均匀，通常面部和上肢重于下肢，并常伴有失语、忽略、失用或偏盲等皮质体征。"
+   },
+   "sources": [
+    "c-radiopaedia-lacunar",
+    "c-wiki-lacunar"
+   ]
+  },
+  {
+   "id": "q-facial",
+   "question": {
+    "en": "Why does a stroke of one hemisphere spare the forehead, while a facial nerve palsy does not?",
+    "zh": "为什么一侧半球的脑卒中不累及额部，而面神经麻痹会累及？"
+   },
+   "answer": {
+    "en": "The neurons of the facial nucleus that supply the upper face receive corticonuclear fibres from both hemispheres, so they still work after a lesion of one hemisphere. The neurons for the lower face receive fibres from the opposite hemisphere only, so the lower face droops. A lesion of the facial nerve cuts the final path to every muscle of that half of the face, forehead included.",
+    "zh": "面神经核中支配上半面部的神经元接受两侧半球的皮质核束，所以一侧半球病灶后仍能工作。支配下半面部的神经元只接受对侧半球的纤维，所以下半面部下垂。面神经病灶切断的是到该侧面部所有肌肉的最后通路，额部也包括在内。"
+   },
+   "sources": [
+    "c-wiki-central-facial",
+    "p-wiki-corticobulbar"
+   ]
+  },
+  {
+   "id": "q-aphasia",
+   "question": {
+    "en": "Compare Broca, Wernicke and conduction aphasia by fluency, comprehension and repetition.",
+    "zh": "从流利性、理解和复述三方面比较 Broca 失语、Wernicke 失语和传导性失语。"
+   },
+   "answer": {
+    "en": "In Broca aphasia speech is not fluent and takes effort, comprehension is mostly kept and repetition is poor. In Wernicke aphasia speech is fluent but carries little meaning, and comprehension and repetition are both poor. In conduction aphasia speech is fluent and comprehension is kept, but repetition is poor; the classic lesion is in the arcuate fasciculus.",
+    "zh": "Broca 失语：说话不流利、费力，理解大致保留，复述差。Wernicke 失语：说话流利但内容空洞，理解和复述都差。传导性失语：说话流利，理解保留，但复述差；经典病灶在弓状束。"
+   },
+   "sources": [
+    "c-msd-aphasia",
+    "f-wiki-arcuate"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "a-tma-cerebrum",
+   "title": "The Cerebrum - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/structures/cerebrum/"
+  },
+  {
+   "id": "a-kenhub-cortex",
+   "title": "Cerebral cortex - Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/cerebral-cortex"
+  },
+  {
+   "id": "a-statpearls-cortex",
+   "title": "Physiology, Cerebral Cortex Functions - StatPearls, NCBI Bookshelf",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538496/"
+  },
+  {
+   "id": "a-pb-gyri",
+   "title": "Gyri and functional areas - Introduction to Neuroscience (Pressbooks, CC BY-SA 4.0)",
+   "url": "https://uen.pressbooks.pub/introneuro/chapter/gyri-and-functional-areas/"
+  },
+  {
+   "id": "a-wiki-insula",
+   "title": "Insular cortex - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Insular_cortex"
+  },
+  {
+   "id": "a-wiki-s1",
+   "title": "Primary somatosensory cortex - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Primary_somatosensory_cortex"
+  },
+  {
+   "id": "a-radiopaedia-callosum",
+   "title": "Corpus callosum - Radiopaedia",
+   "url": "https://radiopaedia.org/articles/corpus-callosum"
+  },
+  {
+   "id": "a-libretexts-white",
+   "title": "White Matter of the Cerebrum - Medicine LibreTexts",
+   "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/09%3A_Central_Nervous_System/9.06%3A_The_Cerebrum/9.6C%3A_White_Matter_of_the_Cerebrum"
+  },
+  {
+   "id": "a-kenhub-diencephalon",
+   "title": "Diencephalon - Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/diencephalon"
+  },
+  {
+   "id": "a-kenhub-thalamus",
+   "title": "Thalamus - Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/thalamus"
+  },
+  {
+   "id": "a-kenhub-thalamic-nuclei",
+   "title": "Thalamic nuclei - Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/thalamic-nuclei"
+  },
+  {
+   "id": "a-wiki-thalamus",
+   "title": "Thalamus - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thalamus"
+  },
+  {
+   "id": "a-wiki-hypothalamus",
+   "title": "Hypothalamus - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hypothalamus"
+  },
+  {
+   "id": "a-radiopaedia-capsule",
+   "title": "Internal capsule - Radiopaedia",
+   "url": "https://radiopaedia.org/articles/internal-capsule?lang=gb"
+  },
+  {
+   "id": "a-kenhub-capsule",
+   "title": "Internal capsule - Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/internal-capsule"
+  },
+  {
+   "id": "a-wiki-capsule",
+   "title": "Internal capsule - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Internal_capsule"
+  },
+  {
+   "id": "a-stanford-capsule",
+   "title": "Internal capsule stroke - Stanford Medicine 25",
+   "url": "https://stanfordmedicine25.stanford.edu/the25/ics.html"
+  },
+  {
+   "id": "a-radiopaedia-lentiform",
+   "title": "Lentiform nucleus - Radiopaedia",
+   "url": "https://radiopaedia.org/articles/lentiform-nucleus"
+  },
+  {
+   "id": "a-kenhub-basal",
+   "title": "Basal ganglia - Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/basal-ganglia"
+  },
+  {
+   "id": "p-radiopaedia-cst",
+   "title": "Corticospinal tract - Radiopaedia",
+   "url": "https://radiopaedia.org/articles/corticospinal-tract"
+  },
+  {
+   "id": "p-pb-lcst",
+   "title": "Lateral corticospinal tract - Introduction to Neuroscience (Pressbooks, CC BY-SA 4.0)",
+   "url": "https://uen.pressbooks.pub/introneuro/chapter/lateral-corticospinal-tract/"
+  },
+  {
+   "id": "p-pb-motor",
+   "title": "Motor cortex - Introduction to Neuroscience (Pressbooks, CC BY-SA 4.0)",
+   "url": "https://uen.pressbooks.pub/introneuro/chapter/motor-cortex/"
+  },
+  {
+   "id": "p-pb-premotor",
+   "title": "Premotor and supplementary motor cortex - Introduction to Neuroscience (Pressbooks, CC BY-SA 4.0)",
+   "url": "https://uen.pressbooks.pub/introneuro/chapter/premotor-and-supplementary-motor-cortex"
+  },
+  {
+   "id": "p-uth-motor",
+   "title": "Motor Cortex - Neuroscience Online, UTHealth Houston (Knierim)",
+   "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter03.html"
+  },
+  {
+   "id": "p-wiki-corticobulbar",
+   "title": "Corticobulbar tract - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Corticobulbar_tract"
+  },
+  {
+   "id": "f-wiki-homunculus",
+   "title": "Cortical homunculus - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cortical_homunculus"
+  },
+  {
+   "id": "f-wiki-arcuate",
+   "title": "Arcuate fasciculus - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arcuate_fasciculus"
+  },
+  {
+   "id": "f-wiki-lateralization",
+   "title": "Lateralization of brain function - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lateralization_of_brain_function"
+  },
+  {
+   "id": "c-radiopaedia-lacunar",
+   "title": "Lacunar stroke syndrome - Radiopaedia",
+   "url": "https://radiopaedia.org/articles/lacunar-stroke-syndrome?lang=us"
+  },
+  {
+   "id": "c-wiki-lacunar",
+   "title": "Lacunar stroke - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lacunar_stroke"
+  },
+  {
+   "id": "c-wiki-umn",
+   "title": "Upper motor neuron lesion - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Upper_motor_neuron_lesion"
+  },
+  {
+   "id": "c-wiki-pronator",
+   "title": "Pronator drift - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pronator_drift"
+  },
+  {
+   "id": "c-wiki-plantar",
+   "title": "Plantar reflex - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plantar_reflex"
+  },
+  {
+   "id": "c-wiki-central-facial",
+   "title": "Central facial palsy - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Central_facial_palsy"
+  },
+  {
+   "id": "c-msd-aphasia",
+   "title": "Types of Aphasia (table) - MSD Manual Professional Edition",
+   "url": "https://www.msdmanuals.com/professional/multimedia/table/types-of-aphasia"
+  },
+  {
+   "id": "c-wiki-neglect",
+   "title": "Hemispatial neglect - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hemispatial_neglect"
+  },
+  {
+   "id": "c-wiki-apraxia",
+   "title": "Apraxia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apraxia"
+  },
+  {
+   "id": "c-wiki-dejerine",
+   "title": "Dejerine-Roussy syndrome - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dejerine%E2%80%93Roussy_syndrome"
+  },
+  {
+   "id": "c-physio-pusher",
+   "title": "Pusher Syndrome - Physiopedia",
+   "url": "https://www.physio-pedia.com/Pusher_Syndrome"
+  },
+  {
+   "id": "c-tma-scalp",
+   "title": "The Scalp - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/areas/scalp/"
+  },
+  {
+   "id": "x-gbt12346-2021",
+   "title": "GB/T 12346-2021 Nomenclature and location of meridian points (经穴名称与定位), national standard of China; copy hosted on a Shanghai University of Traditional Chinese Medicine site",
+   "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+  },
+  {
+   "id": "x-who2008",
+   "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region (WHO 2008), medbox.org copy",
+   "url": "https://www.medbox.org/index.php/dl/627a4de115110145a1723f64"
+  },
+  {
+   "id": "x-pmc-scalp-lines",
+   "title": "Scalp acupuncture lines MS6 and MS7 in stroke rehabilitation - Neural Regeneration Research 2019 (PMC6788231)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788231/"
+  }
+ ],
+ "nerveNotation": {
+  "cervical": {
+   "en": "C denotes cervical spinal cord levels; corticospinal fibres for the arm end here.",
+   "zh": "C 表示颈髓节段；管上肢的皮质脊髓纤维止于此。"
+  },
+  "thoracic": {
+   "en": "T denotes thoracic spinal cord levels; fibres for the trunk end here.",
+   "zh": "T 表示胸髓节段；管躯干的纤维止于此。"
+  },
+  "lumbar": {
+   "en": "L denotes lumbar spinal cord levels; fibres for the leg end here.",
+   "zh": "L 表示腰髓节段；管下肢的纤维止于此。"
+  },
+  "sacral": {
+   "en": "S denotes sacral spinal cord levels; fibres for the leg, foot and pelvic floor end here.",
+   "zh": "S 表示骶髓节段；管下肢、足和盆底的纤维止于此。"
+  },
+  "spinalNerveVsVertebra": {
+   "en": "A spinal nerve level identifies a nerve, whereas a vertebral level identifies a bone. Specify which is being described.",
+   "zh": "脊神经节段表示神经，椎骨节段表示骨骼；描述时应明确区分。"
+  }
+ },
+ "qa": {
+  "reviewedBy": "",
+  "reviewedOn": "",
+  "checks": {
+   "medicalSources": false,
+   "bilingual": false,
+   "originInsertionLabels": false,
+   "modelLinks": false,
+   "layoutDesktop": false,
+   "layoutMobile": false,
+   "fullAnswers": false
+  }
+ },
+ "modelLinks": []
+}
