@@ -1,0 +1,752 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Anterior chamber (aqueous humour)",
+    "zh": "前房（房水）"
+   },
+   {
+    "en": "Cornea",
+    "zh": "角膜"
+   },
+   {
+    "en": "Pupil",
+    "zh": "瞳孔"
+   },
+   {
+    "en": "Iris",
+    "zh": "虹膜"
+   },
+   {
+    "en": "Posterior chamber",
+    "zh": "后房"
+   },
+   {
+    "en": "Ciliary body and zonular fibres",
+    "zh": "睫状体和睫状小带"
+   },
+   {
+    "en": "Lens",
+    "zh": "晶状体"
+   },
+   {
+    "en": "Sclera",
+    "zh": "巩膜"
+   },
+   {
+    "en": "Choroid",
+    "zh": "脉络膜"
+   },
+   {
+    "en": "Retina",
+    "zh": "视网膜"
+   },
+   {
+    "en": "Fovea centralis, in the macula",
+    "zh": "黄斑中央凹"
+   },
+   {
+    "en": "Optic disc (blind spot)",
+    "zh": "视神经盘（生理盲点）"
+   },
+   {
+    "en": "Optic nerve (CN II)",
+    "zh": "视神经（CN II）"
+   },
+   {
+    "en": "Vitreous body",
+    "zh": "玻璃体"
+   }
+  ]
+ },
+ "02": {
+  "oi": [
+   {
+    "muscleId": "levator-palpebrae-superioris",
+    "originEn": "lesser wing of the sphenoid bone, above the optic canal",
+    "originZh": "蝶骨小翼，视神经管上方",
+    "insertionEn": "superior tarsal plate of the upper eyelid",
+    "insertionZh": "上睑的上睑板"
+   },
+   {
+    "muscleId": "superior-rectus",
+    "originEn": "common tendinous ring, superior part",
+    "originZh": "总腱环上部",
+    "insertionEn": "sclera, anterior superior surface",
+    "insertionZh": "巩膜前上面"
+   },
+   {
+    "muscleId": "inferior-rectus",
+    "originEn": "common tendinous ring, inferior part",
+    "originZh": "总腱环下部",
+    "insertionEn": "sclera, anterior inferior surface",
+    "insertionZh": "巩膜前下面"
+   },
+   {
+    "muscleId": "medial-rectus",
+    "originEn": "common tendinous ring, medial part",
+    "originZh": "总腱环内侧部",
+    "insertionEn": "sclera, anteromedial surface",
+    "insertionZh": "巩膜前内侧面"
+   },
+   {
+    "muscleId": "lateral-rectus",
+    "originEn": "common tendinous ring, lateral part",
+    "originZh": "总腱环外侧部",
+    "insertionEn": "sclera, anterolateral surface",
+    "insertionZh": "巩膜前外侧面"
+   },
+   {
+    "muscleId": "superior-oblique",
+    "originEn": "body of the sphenoid bone",
+    "originZh": "蝶骨体",
+    "insertionEn": "through the trochlea to the sclera, posterior superior lateral surface",
+    "insertionZh": "经滑车止于巩膜后上外侧面"
+   },
+   {
+    "muscleId": "inferior-oblique",
+    "originEn": "floor of the orbit on the maxilla",
+    "originZh": "眶底的上颌骨",
+    "insertionEn": "sclera, posterior inferior lateral surface",
+    "insertionZh": "巩膜后下外侧面"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Trochlea",
+    "zh": "滑车"
+   },
+   {
+    "en": "Cornea",
+    "zh": "角膜"
+   },
+   {
+    "en": "Inferior oblique (below)",
+    "zh": "下斜肌（在下方）"
+   },
+   {
+    "en": "Optic nerve (CN II)",
+    "zh": "视神经（CN II）"
+   },
+   {
+    "en": "Inferior orbital fissure",
+    "zh": "眶下裂"
+   },
+   {
+    "en": "Superior orbital fissure",
+    "zh": "眶上裂"
+   },
+   {
+    "en": "Common tendinous ring around the optic canal",
+    "zh": "围绕视神经管的总腱环"
+   },
+   {
+    "en": "SO tendon coming from the trochlea on the medial side",
+    "zh": "上斜肌腱，来自内侧的滑车"
+   },
+   {
+    "en": "Floor of the orbit (maxilla)",
+    "zh": "眶底（上颌骨）"
+   }
+  ]
+ },
+ "03": {
+  "oi": [
+   {
+    "muscleId": "stapedius",
+    "originEn": "pyramidal eminence of the tympanic cavity",
+    "originZh": "鼓室的锥隆起",
+    "insertionEn": "neck of the stapes",
+    "insertionZh": "镫骨颈"
+   },
+   {
+    "muscleId": "tensor-tympani",
+    "originEn": "auditory tube, greater wing of the sphenoid bone and its own bony canal",
+    "originZh": "咽鼓管、蝶骨大翼和它自己的骨管",
+    "insertionEn": "handle of the malleus",
+    "insertionZh": "锤骨柄"
+   }
+  ],
+  "labels": [
+   {
+    "en": "External ear",
+    "zh": "外耳"
+   },
+   {
+    "en": "Middle ear",
+    "zh": "中耳"
+   },
+   {
+    "en": "Inner ear, in the petrous part of the temporal bone",
+    "zh": "内耳，位于颞骨岩部"
+   },
+   {
+    "en": "Auricle",
+    "zh": "耳廓"
+   },
+   {
+    "en": "External acoustic meatus (outer third cartilage, inner two thirds bone)",
+    "zh": "外耳道（外三分之一软骨，内三分之二骨）"
+   },
+   {
+    "en": "Tympanic membrane",
+    "zh": "鼓膜"
+   },
+   {
+    "en": "Malleus",
+    "zh": "锤骨"
+   },
+   {
+    "en": "Incus",
+    "zh": "砧骨"
+   },
+   {
+    "en": "Stapes, in the oval window",
+    "zh": "镫骨，嵌在前庭窗"
+   },
+   {
+    "en": "Semicircular canals",
+    "zh": "半规管"
+   },
+   {
+    "en": "Vestibule",
+    "zh": "前庭"
+   },
+   {
+    "en": "Internal acoustic meatus",
+    "zh": "内耳道"
+   },
+   {
+    "en": "Vestibulocochlear nerve (CN VIII)",
+    "zh": "前庭蜗神经（CN VIII）"
+   },
+   {
+    "en": "Cochlea",
+    "zh": "耳蜗"
+   },
+   {
+    "en": "Round window",
+    "zh": "蜗窗"
+   },
+   {
+    "en": "Auditory tube, to the nasopharynx",
+    "zh": "咽鼓管，通向鼻咽部"
+   },
+   {
+    "en": "Pyramidal eminence",
+    "zh": "锥隆起"
+   }
+  ]
+ },
+ "04": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Cochlear duct, with the organ of Corti",
+    "zh": "蜗管，内有螺旋器"
+   },
+   {
+    "en": "Saccule and its macula",
+    "zh": "球囊及其囊斑"
+   },
+   {
+    "en": "Cochlear nerve",
+    "zh": "蜗神经"
+   },
+   {
+    "en": "Vestibulocochlear nerve (CN VIII), to the brainstem",
+    "zh": "前庭蜗神经（CN VIII），入脑干"
+   },
+   {
+    "en": "Anterior semicircular duct",
+    "zh": "前半规管"
+   },
+   {
+    "en": "Ampulla with its crista",
+    "zh": "壶腹及壶腹嵴"
+   },
+   {
+    "en": "Lateral semicircular duct",
+    "zh": "外半规管"
+   },
+   {
+    "en": "Posterior semicircular duct",
+    "zh": "后半规管"
+   },
+   {
+    "en": "Utricle and its macula",
+    "zh": "椭圆囊及其囊斑"
+   },
+   {
+    "en": "Vestibular ganglion: superior and inferior divisions",
+    "zh": "前庭神经节：上部和下部"
+   },
+   {
+    "en": "Cupula",
+    "zh": "壶腹帽"
+   },
+   {
+    "en": "Endolymph flow bends the cupula",
+    "zh": "内淋巴流动使壶腹帽弯曲"
+   },
+   {
+    "en": "Otoconia on a gelatinous membrane",
+    "zh": "胶状膜上的耳石"
+   },
+   {
+    "en": "Gravity and linear acceleration drag it",
+    "zh": "重力和直线加速度拖动耳石膜"
+   },
+   {
+    "en": "Kinocilium",
+    "zh": "动纤毛"
+   },
+   {
+    "en": "Bending toward it: more firing",
+    "zh": "向动纤毛弯曲：放电增加"
+   }
+  ]
+ },
+ "05": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "1 Retina: nasal half and temporal half",
+    "zh": "1 视网膜：鼻侧半和颞侧半"
+   },
+   {
+    "en": "2 Optic nerve (CN II)",
+    "zh": "2 视神经（CN II）"
+   },
+   {
+    "en": "3 Optic chiasm: nasal fibres cross",
+    "zh": "3 视交叉：鼻侧纤维交叉"
+   },
+   {
+    "en": "4 Optic tract",
+    "zh": "4 视束"
+   },
+   {
+    "en": "5 Lateral geniculate nucleus",
+    "zh": "5 外侧膝状体"
+   },
+   {
+    "en": "6 Optic radiation",
+    "zh": "6 视辐射"
+   },
+   {
+    "en": "7 Primary visual cortex",
+    "zh": "7 初级视皮质"
+   },
+   {
+    "en": "Meyer loop: upper quadrant of the opposite field",
+    "zh": "迈耶袢：对侧上象限视野"
+   },
+   {
+    "en": "Upper bundle: lower quadrant of the opposite field",
+    "zh": "上束：对侧下象限视野"
+   },
+   {
+    "en": "Calcarine sulcus of the occipital lobe",
+    "zh": "枕叶距状沟"
+   },
+   {
+    "en": "Right half of the brain carries the left visual field",
+    "zh": "右侧大脑携带左侧视野"
+   },
+   {
+    "en": "Left half of the brain carries the right visual field",
+    "zh": "左侧大脑携带右侧视野"
+   }
+  ]
+ },
+ "06": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "1 Optic nerve (CN II): afferent limb",
+    "zh": "1 视神经（CN II）：传入支"
+   },
+   {
+    "en": "2 Optic chiasm and both optic tracts",
+    "zh": "2 视交叉和两侧视束"
+   },
+   {
+    "en": "3 Pretectal nucleus",
+    "zh": "3 顶盖前核"
+   },
+   {
+    "en": "4 Edinger–Westphal nucleus, both sides",
+    "zh": "4 动眼神经副核，两侧"
+   },
+   {
+    "en": "7 Sphincter pupillae: both pupils constrict",
+    "zh": "7 瞳孔括约肌：两侧瞳孔缩小"
+   },
+   {
+    "en": "6 Ciliary ganglion and short ciliary nerves",
+    "zh": "6 睫状神经节和睫状短神经"
+   },
+   {
+    "en": "5 Oculomotor nerve (CN III): efferent limb",
+    "zh": "5 动眼神经（CN III）：传出支"
+   }
+  ]
+ },
+ "07": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "7 Primary auditory cortex, superior temporal gyrus",
+    "zh": "7 初级听皮质，颞上回"
+   },
+   {
+    "en": "6 Medial geniculate body",
+    "zh": "6 内侧膝状体"
+   },
+   {
+    "en": "5 Inferior colliculus",
+    "zh": "5 下丘"
+   },
+   {
+    "en": "4 Lateral lemniscus",
+    "zh": "4 外侧丘系"
+   },
+   {
+    "en": "2 Cochlear nuclei, dorsal and ventral",
+    "zh": "2 蜗神经核（背侧核和腹侧核）"
+   },
+   {
+    "en": "1 Cochlea, spiral ganglion and cochlear nerve (CN VIII)",
+    "zh": "1 耳蜗、螺旋神经节和蜗神经（CN VIII）"
+   },
+   {
+    "en": "Both sides carry signals from the right ear above this level",
+    "zh": "这一平面以上，两侧都携带右耳的信号"
+   },
+   {
+    "en": "3 Superior olivary nucleus",
+    "zh": "3 上橄榄核"
+   },
+   {
+    "en": "Trapezoid body: crossing fibres",
+    "zh": "斜方体：交叉纤维"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Eye: dilator pupillae, superior tarsal muscle",
+    "zh": "眼：瞳孔开大肌、上睑板肌"
+   },
+   {
+    "en": "Glands and vessels of the head",
+    "zh": "头部的腺体和血管"
+   },
+   {
+    "en": "Heart and lungs",
+    "zh": "心和肺"
+   },
+   {
+    "en": "Stomach, liver, small intestine",
+    "zh": "胃、肝、小肠"
+   },
+   {
+    "en": "Adrenal medulla (no ganglion)",
+    "zh": "肾上腺髓质（不经神经节）"
+   },
+   {
+    "en": "Kidney, colon",
+    "zh": "肾、结肠"
+   },
+   {
+    "en": "Bladder, genital organs",
+    "zh": "膀胱、生殖器官"
+   },
+   {
+    "en": "Skin and vessels of trunk and limbs",
+    "zh": "躯干和四肢的皮肤与血管"
+   },
+   {
+    "en": "Superior cervical ganglion",
+    "zh": "颈上神经节"
+   },
+   {
+    "en": "Sympathetic trunk",
+    "zh": "交感干"
+   },
+   {
+    "en": "Greater splanchnic nerve",
+    "zh": "内脏大神经"
+   },
+   {
+    "en": "Celiac ganglion",
+    "zh": "腹腔神经节"
+   },
+   {
+    "en": "Superior mesenteric ganglion",
+    "zh": "肠系膜上神经节"
+   },
+   {
+    "en": "Inferior mesenteric ganglion",
+    "zh": "肠系膜下神经节"
+   },
+   {
+    "en": "Eye: sphincter pupillae, ciliary muscle",
+    "zh": "眼：瞳孔括约肌、睫状肌"
+   },
+   {
+    "en": "Lacrimal, nasal and salivary glands",
+    "zh": "泪腺、鼻腺和唾液腺"
+   },
+   {
+    "en": "Colon as far as the transverse colon",
+    "zh": "结肠，至横结肠"
+   },
+   {
+    "en": "Descending and sigmoid colon, rectum",
+    "zh": "降结肠、乙状结肠、直肠"
+   },
+   {
+    "en": "Bladder, erectile tissue",
+    "zh": "膀胱、勃起组织"
+   },
+   {
+    "en": "Vagus nerve (CN X)",
+    "zh": "迷走神经（CN X）"
+   },
+   {
+    "en": "Pelvic splanchnic nerves (S2–S4)",
+    "zh": "盆内脏神经（S2–S4）"
+   },
+   {
+    "en": "Ciliary, pterygopalatine, submandibular and otic ganglia",
+    "zh": "睫状、翼腭、下颌下和耳神经节"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Left lateral rectus contracts",
+    "zh": "左眼外直肌收缩"
+   },
+   {
+    "en": "Abducens nerve (CN VI)",
+    "zh": "展神经（CN VI）"
+   },
+   {
+    "en": "Left abducens nucleus",
+    "zh": "左侧展神经核"
+   },
+   {
+    "en": "Left lateral semicircular canal: inhibited",
+    "zh": "左侧外半规管：抑制"
+   },
+   {
+    "en": "Right medial rectus contracts",
+    "zh": "右眼内直肌收缩"
+   },
+   {
+    "en": "Oculomotor nerve (CN III)",
+    "zh": "动眼神经（CN III）"
+   },
+   {
+    "en": "Right oculomotor nucleus",
+    "zh": "右侧动眼神经核"
+   },
+   {
+    "en": "Medial longitudinal fasciculus",
+    "zh": "内侧纵束"
+   },
+   {
+    "en": "Right vestibular nuclei",
+    "zh": "右侧前庭核"
+   },
+   {
+    "en": "Right vestibular nerve: fires faster",
+    "zh": "右侧前庭神经：放电增快"
+   },
+   {
+    "en": "Right lateral semicircular canal: excited",
+    "zh": "右侧外半规管：兴奋"
+   },
+   {
+    "en": "Excited pathway, three neurons",
+    "zh": "兴奋的通路，三级神经元"
+   },
+   {
+    "en": "Inhibition of the abducens nucleus of the same side",
+    "zh": "对同侧展神经核的抑制"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Superior rectus: elevation, adduction, medial rotation",
+    "zh": "上直肌：上转、内收、内旋"
+   },
+   {
+    "en": "Inferior rectus: depression, adduction, lateral rotation",
+    "zh": "下直肌：下转、内收、外旋"
+   },
+   {
+    "en": "Medial rectus: adduction",
+    "zh": "内直肌：内收"
+   },
+   {
+    "en": "Lateral rectus: abduction",
+    "zh": "外直肌：外展"
+   },
+   {
+    "en": "Superior oblique: medial rotation, depression, abduction",
+    "zh": "上斜肌：内旋、下转、外展"
+   },
+   {
+    "en": "Inferior oblique: lateral rotation, elevation, abduction",
+    "zh": "下斜肌：外旋、上转、外展"
+   },
+   {
+    "en": "Pull on the cornea when the eye looks straight ahead",
+    "zh": "平视时各肌把角膜拉向哪里"
+   },
+   {
+    "en": "H test: the gaze position that isolates each muscle",
+    "zh": "H 形检查：单独检查每块肌肉的注视位置"
+   },
+   {
+    "en": "Eye abducted (looking out)",
+    "zh": "眼球外展（向外看）"
+   },
+   {
+    "en": "Eye adducted (looking toward the nose)",
+    "zh": "眼球内收（向鼻侧看）"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "A Left optic nerve: loss in the left eye only",
+    "zh": "A 左侧视神经：只有左眼缺损"
+   },
+   {
+    "en": "B Optic chiasm: bitemporal hemianopia",
+    "zh": "B 视交叉：双颞侧偏盲"
+   },
+   {
+    "en": "C Right optic tract: left homonymous hemianopia",
+    "zh": "C 右侧视束：左侧同向偏盲"
+   },
+   {
+    "en": "D Right Meyer loop: left upper quadrant loss",
+    "zh": "D 右侧迈耶袢：左上象限缺损"
+   },
+   {
+    "en": "E Right visual cortex: left homonymous hemianopia",
+    "zh": "E 右侧视皮质：左侧同向偏盲"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Spinal cord injury at or above T6",
+    "zh": "T6 或以上的脊髓损伤"
+   },
+   {
+    "en": "Inhibiting signal cannot pass the injury",
+    "zh": "抑制信号无法通过损伤平面"
+   },
+   {
+    "en": "Noxious stimulus below the injury",
+    "zh": "损伤平面以下的伤害性刺激"
+   },
+   {
+    "en": "Mass sympathetic discharge",
+    "zh": "交感神经大量放电"
+   },
+   {
+    "en": "Vessels below the injury constrict",
+    "zh": "损伤平面以下的血管收缩"
+   },
+   {
+    "en": "Baroreceptors detect the rise",
+    "zh": "压力感受器感知血压升高"
+   },
+   {
+    "en": "Vagus nerve slows the heart",
+    "zh": "迷走神经使心率减慢"
+   },
+   {
+    "en": "Above the injury",
+    "zh": "损伤平面以上"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Frontal notch",
+    "zh": "额切迹"
+   },
+   {
+    "en": "Lateral orbital margin",
+    "zh": "眶外侧缘"
+   },
+   {
+    "en": "Infraorbital margin",
+    "zh": "眶下缘"
+   },
+   {
+    "en": "Mastoid process",
+    "zh": "乳突"
+   },
+   {
+    "en": "Condylar process of the mandible",
+    "zh": "下颌骨髁突"
+   },
+   {
+    "en": "BL1 Jingming: above and medial to the inner canthus",
+    "zh": "BL1 睛明：目内眦内上方"
+   },
+   {
+    "en": "BL2 Cuanzhu: medial end of the eyebrow, at the frontal notch",
+    "zh": "BL2 攒竹：眉头，额切迹处"
+   },
+   {
+    "en": "ST1 Chengqi: between the eyeball and the infraorbital margin",
+    "zh": "ST1 承泣：眼球与眶下缘之间"
+   },
+   {
+    "en": "GB1 Tongziliao: lateral to the outer canthus",
+    "zh": "GB1 瞳子髎：目外眦外侧"
+   },
+   {
+    "en": "TE21 Ermen: in front of the supratragic notch",
+    "zh": "TE21 耳门：耳屏上切迹前"
+   },
+   {
+    "en": "SI19 Tinggong: in front of the middle of the tragus",
+    "zh": "SI19 听宫：耳屏正中前"
+   },
+   {
+    "en": "GB2 Tinghui: in front of the intertragic notch",
+    "zh": "GB2 听会：耳屏间切迹前"
+   },
+   {
+    "en": "TE17 Yifeng: behind the ear lobe, in front of the mastoid process",
+    "zh": "TE17 翳风：耳垂后方，乳突前方"
+   }
+  ]
+ }
+}
