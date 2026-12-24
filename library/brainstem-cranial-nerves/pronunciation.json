@@ -1,0 +1,343 @@
+{
+  "_note": "IPA is General American; the respelling capitalises the stressed syllable. Links open a dictionary entry for the term or its head word (AN-07). The entries were written from general pronunciation knowledge and the links were not opened one by one; see the production record.",
+  "terms": {
+    "Midbrain": [
+      "/ˈmɪdˌbreɪn/",
+      "MID-brayn",
+      "https://www.merriam-webster.com/medical/midbrain"
+    ],
+    "Pons": [
+      "/pɑnz/",
+      "PONZ",
+      "https://www.merriam-webster.com/medical/pons"
+    ],
+    "Medulla oblongata": [
+      "/məˈdʌlə ˌɑblɔŋˈɡɑtə/",
+      "muh-DUL-uh ahb-lawng-GAH-tuh",
+      "https://www.merriam-webster.com/medical/medulla%20oblongata"
+    ],
+    "Cerebral peduncle": [
+      "/səˈriːbrəl pɪˈdʌŋkəl/",
+      "suh-REE-bruhl pih-DUNG-kuhl",
+      "https://www.merriam-webster.com/medical/cerebral"
+    ],
+    "Superior colliculus": [
+      "/sʊˈpɪriər kəˈlɪkjələs/",
+      "suu-PEER-ee-uhr kuh-LIK-yuh-luhs",
+      "https://www.merriam-webster.com/medical/colliculus"
+    ],
+    "Inferior colliculus": [
+      "/ɪnˈfɪriər kəˈlɪkjələs/",
+      "in-FEER-ee-uhr kuh-LIK-yuh-luhs",
+      "https://www.merriam-webster.com/medical/colliculus"
+    ],
+    "Pyramid": [
+      "/ˈpɪrəmɪd/",
+      "PEER-uh-mid",
+      "https://www.merriam-webster.com/medical/pyramid"
+    ],
+    "Olive": [
+      "/ˈɑlɪv/",
+      "AH-liv",
+      "https://www.merriam-webster.com/medical/olive"
+    ],
+    "Facial colliculus": [
+      "/ˈfeɪʃəl kəˈlɪkjələs/",
+      "FAY-shuhl kuh-LIK-yuh-luhs",
+      "https://www.merriam-webster.com/medical/colliculus"
+    ],
+    "Cerebellopontine angle": [
+      "/ˌsɛrəˌbɛloʊˈpɑntaɪn ˈæŋɡəl/",
+      "ser-uh-bel-oh-PAHN-tyn ANG-guhl",
+      "https://www.merriam-webster.com/medical/cerebellopontine%20angle"
+    ],
+    "Reticular formation": [
+      "/rɪˈtɪkjələr fɔrˈmeɪʃən/",
+      "rih-TIK-yuh-luhr for-MAY-shuhn",
+      "https://www.merriam-webster.com/medical/reticular%20formation"
+    ],
+    "Oculomotor nucleus": [
+      "/ˌɑkjəloʊˈmoʊtər ˈnuːkliəs/",
+      "ahk-yuh-loh-MOH-tuhr NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/oculomotor"
+    ],
+    "Edinger-Westphal nucleus": [
+      "/ˈɛdɪŋər ˈvɛstfɑl ˈnuːkliəs/",
+      "ED-ing-uhr VEST-fahl NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/Edinger-Westphal%20nucleus"
+    ],
+    "Trochlear nucleus": [
+      "/ˈtrɑkliər ˈnuːkliəs/",
+      "TRAHK-lee-uhr NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/trochlear"
+    ],
+    "Trigeminal motor nucleus": [
+      "/traɪˈdʒɛmɪnəl ˈmoʊtər ˈnuːkliəs/",
+      "try-JEM-ih-nuhl MOH-tuhr NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/trigeminal"
+    ],
+    "Spinal trigeminal nucleus": [
+      "/ˈspaɪnəl traɪˈdʒɛmɪnəl ˈnuːkliəs/",
+      "SPY-nuhl try-JEM-ih-nuhl NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/trigeminal"
+    ],
+    "Abducens nucleus": [
+      "/æbˈduːsɛnz ˈnuːkliəs/",
+      "ab-DOO-senz NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/abducens%20nerve"
+    ],
+    "Facial nucleus": [
+      "/ˈfeɪʃəl ˈnuːkliəs/",
+      "FAY-shuhl NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/nucleus"
+    ],
+    "Vestibular nuclei": [
+      "/vɛˈstɪbjələr ˈnuːkliaɪ/",
+      "ves-TIB-yuh-luhr NOO-klee-eye",
+      "https://www.merriam-webster.com/medical/vestibular"
+    ],
+    "Cochlear nuclei": [
+      "/ˈkoʊkliər ˈnuːkliaɪ/",
+      "KOH-klee-uhr NOO-klee-eye",
+      "https://www.merriam-webster.com/medical/cochlear"
+    ],
+    "Nucleus ambiguus": [
+      "/ˈnuːkliəs æmˈbɪɡjuəs/",
+      "NOO-klee-uhs am-BIG-yoo-uhs",
+      "https://www.merriam-webster.com/medical/nucleus%20ambiguus"
+    ],
+    "Solitary nucleus": [
+      "/ˈsɑləˌtɛri ˈnuːkliəs/",
+      "SAH-luh-ter-ee NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/solitary"
+    ],
+    "Dorsal motor nucleus of the vagus": [
+      "/ˈdɔrsəl ˈmoʊtər ˈnuːkliəs əv ðə ˈveɪɡəs/",
+      "DOR-suhl MOH-tuhr NOO-klee-uhs uhv thuh VAY-guhs",
+      "https://www.merriam-webster.com/medical/nucleus"
+    ],
+    "Hypoglossal nucleus": [
+      "/ˌhaɪpəˈɡlɑsəl ˈnuːkliəs/",
+      "hy-puh-GLAH-suhl NOO-klee-uhs",
+      "https://www.merriam-webster.com/medical/hypoglossal"
+    ],
+    "Cribriform plate": [
+      "/ˈkrɪbrɪfɔrm pleɪt/",
+      "KRIB-rih-form PLAYT",
+      "https://www.merriam-webster.com/medical/cribriform%20plate"
+    ],
+    "Optic canal": [
+      "/ˈɑptɪk kəˈnæl/",
+      "AHP-tik kuh-NAL",
+      "https://www.merriam-webster.com/medical/optic"
+    ],
+    "Superior orbital fissure": [
+      "/sʊˈpɪriər ˈɔrbɪtəl ˈfɪʃər/",
+      "suu-PEER-ee-uhr OR-bih-tuhl FISH-uhr",
+      "https://www.merriam-webster.com/medical/superior"
+    ],
+    "Foramen rotundum": [
+      "/fəˈreɪmən roʊˈtʌndəm/",
+      "fuh-RAY-muhn roh-TUN-duhm",
+      "https://www.merriam-webster.com/medical/foramen%20rotundum"
+    ],
+    "Foramen ovale": [
+      "/fəˈreɪmən oʊˈvæli/",
+      "fuh-RAY-muhn oh-VAL-ee",
+      "https://www.merriam-webster.com/medical/foramen%20ovale"
+    ],
+    "Internal acoustic meatus": [
+      "/ɪnˈtɜrnəl əˈkuːstɪk miˈeɪtəs/",
+      "in-TUR-nuhl uh-KOO-stik mee-AY-tuhs",
+      "https://www.merriam-webster.com/medical/internal"
+    ],
+    "Stylomastoid foramen": [
+      "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+      "sty-loh-MAS-toyd fuh-RAY-muhn",
+      "https://www.merriam-webster.com/medical/stylomastoid"
+    ],
+    "Jugular foramen": [
+      "/ˈdʒʌɡjələr fəˈreɪmən/",
+      "JUG-yuh-luhr fuh-RAY-muhn",
+      "https://www.merriam-webster.com/medical/jugular"
+    ],
+    "Hypoglossal canal": [
+      "/ˌhaɪpəˈɡlɑsəl kəˈnæl/",
+      "hy-puh-GLAH-suhl kuh-NAL",
+      "https://www.merriam-webster.com/medical/hypoglossal"
+    ],
+    "Foramen magnum": [
+      "/fəˈreɪmən ˈmæɡnəm/",
+      "fuh-RAY-muhn MAG-nuhm",
+      "https://www.merriam-webster.com/medical/foramen%20magnum"
+    ],
+    "Sphenoid bone": [
+      "/ˈsfiːnɔɪd boʊn/",
+      "SFEE-noyd BOHN",
+      "https://www.merriam-webster.com/medical/sphenoid"
+    ],
+    "Temporal bone": [
+      "/ˈtɛmpərəl boʊn/",
+      "TEM-puh-ruhl BOHN",
+      "https://www.merriam-webster.com/medical/temporal"
+    ],
+    "Occipital bone": [
+      "/ɑkˈsɪpɪtəl boʊn/",
+      "ahk-SIP-ih-tuhl BOHN",
+      "https://www.merriam-webster.com/medical/occipital"
+    ],
+    "Olfactory nerve": [
+      "/ɑlˈfæktəri nɜrv/",
+      "ahl-FAK-tuh-ree NURV",
+      "https://www.merriam-webster.com/medical/olfactory"
+    ],
+    "Optic nerve": [
+      "/ˈɑptɪk nɜrv/",
+      "AHP-tik NURV",
+      "https://www.merriam-webster.com/medical/optic"
+    ],
+    "Oculomotor nerve": [
+      "/ˌɑkjəloʊˈmoʊtər nɜrv/",
+      "ahk-yuh-loh-MOH-tuhr NURV",
+      "https://www.merriam-webster.com/medical/oculomotor"
+    ],
+    "Trochlear nerve": [
+      "/ˈtrɑkliər nɜrv/",
+      "TRAHK-lee-uhr NURV",
+      "https://www.merriam-webster.com/medical/trochlear"
+    ],
+    "Trigeminal nerve": [
+      "/traɪˈdʒɛmɪnəl nɜrv/",
+      "try-JEM-ih-nuhl NURV",
+      "https://www.merriam-webster.com/medical/trigeminal"
+    ],
+    "Abducens nerve": [
+      "/æbˈduːsɛnz nɜrv/",
+      "ab-DOO-senz NURV",
+      "https://www.merriam-webster.com/medical/abducens%20nerve"
+    ],
+    "Facial nerve": [
+      "/ˈfeɪʃəl nɜrv/",
+      "FAY-shuhl NURV",
+      "https://www.merriam-webster.com/medical/facial"
+    ],
+    "Vestibulocochlear nerve": [
+      "/vɛˌstɪbjəloʊˈkoʊkliər nɜrv/",
+      "ves-tib-yuh-loh-KOH-klee-uhr NURV",
+      "https://www.merriam-webster.com/medical/vestibulocochlear%20nerve"
+    ],
+    "Glossopharyngeal nerve": [
+      "/ˌɡlɑsoʊfəˈrɪndʒiəl nɜrv/",
+      "glah-soh-fuh-RIN-jee-uhl NURV",
+      "https://www.merriam-webster.com/medical/glossopharyngeal"
+    ],
+    "Vagus nerve": [
+      "/ˈveɪɡəs nɜrv/",
+      "VAY-guhs NURV",
+      "https://www.merriam-webster.com/medical/vagus%20nerve"
+    ],
+    "Accessory nerve": [
+      "/ækˈsɛsəri nɜrv/",
+      "ak-SES-uh-ree NURV",
+      "https://www.merriam-webster.com/medical/accessory%20nerve"
+    ],
+    "Hypoglossal nerve": [
+      "/ˌhaɪpəˈɡlɑsəl nɜrv/",
+      "hy-puh-GLAH-suhl NURV",
+      "https://www.merriam-webster.com/medical/hypoglossal"
+    ],
+    "Chorda tympani": [
+      "/ˈkɔrdə ˈtɪmpənaɪ/",
+      "KOR-duh TIM-puh-ny",
+      "https://www.merriam-webster.com/medical/chorda%20tympani"
+    ],
+    "Recurrent laryngeal nerve": [
+      "/rɪˈkɜrənt ləˈrɪndʒiəl nɜrv/",
+      "rih-KUR-uhnt luh-RIN-jee-uhl NURV",
+      "https://www.merriam-webster.com/medical/recurrent"
+    ],
+    "Trigeminal ganglion": [
+      "/traɪˈdʒɛmɪnəl ˈɡæŋɡliən/",
+      "try-JEM-ih-nuhl GANG-glee-uhn",
+      "https://www.merriam-webster.com/medical/trigeminal"
+    ],
+    "Geniculate ganglion": [
+      "/dʒəˈnɪkjələt ˈɡæŋɡliən/",
+      "juh-NIK-yuh-luht GANG-glee-uhn",
+      "https://www.merriam-webster.com/medical/geniculate"
+    ],
+    "Ciliary ganglion": [
+      "/ˈsɪliˌɛri ˈɡæŋɡliən/",
+      "SIL-ee-er-ee GANG-glee-uhn",
+      "https://www.merriam-webster.com/medical/ganglion"
+    ],
+    "Corticospinal tract": [
+      "/ˌkɔrtɪkoʊˈspaɪnəl trækt/",
+      "kor-tih-koh-SPY-nuhl TRAKT",
+      "https://www.merriam-webster.com/medical/corticospinal"
+    ],
+    "Medial lemniscus": [
+      "/ˈmiːdiəl lɛmˈnɪskəs/",
+      "MEE-dee-uhl lem-NIS-kuhs",
+      "https://www.merriam-webster.com/medical/lemniscus"
+    ],
+    "Spinothalamic tract": [
+      "/ˌspaɪnoʊθəˈlæmɪk trækt/",
+      "spy-noh-thuh-LAM-ik TRAKT",
+      "https://www.merriam-webster.com/medical/spinothalamic"
+    ],
+    "Medial longitudinal fasciculus": [
+      "/ˈmiːdiəl ˌlɑndʒɪˈtuːdɪnəl fəˈsɪkjələs/",
+      "MEE-dee-uhl lahn-jih-TOO-dih-nuhl fuh-SIK-yuh-luhs",
+      "https://www.merriam-webster.com/medical/longitudinal"
+    ],
+    "Levator palpebrae superioris": [
+      "/lɪˈveɪtər ˈpælpəbriː sʊˌpɪriˈɔrɪs/",
+      "lih-VAY-tuhr PAL-puh-bree suu-peer-ee-OR-is",
+      "https://www.merriam-webster.com/medical/levator%20palpebrae%20superioris"
+    ],
+    "Superior oblique": [
+      "/sʊˈpɪriər oʊˈbliːk/",
+      "suu-PEER-ee-uhr oh-BLEEK",
+      "https://www.merriam-webster.com/medical/superior"
+    ],
+    "Lateral rectus": [
+      "/ˈlætərəl ˈrɛktəs/",
+      "LAT-uh-ruhl REK-tuhs",
+      "https://www.merriam-webster.com/medical/lateral"
+    ],
+    "Masseter": [
+      "/məˈsiːtər/",
+      "muh-SEE-tuhr",
+      "https://www.merriam-webster.com/medical/masseter"
+    ],
+    "Orbicularis oculi": [
+      "/ɔrˌbɪkjəˈlɛrɪs ˈɑkjəlaɪ/",
+      "or-bik-yuh-LAIR-is AHK-yuh-ly",
+      "https://www.merriam-webster.com/medical/orbicularis%20oculi"
+    ],
+    "Sternocleidomastoid": [
+      "/ˌstɜrnoʊˌklaɪdoʊˈmæstɔɪd/",
+      "stur-noh-kly-doh-MAS-toyd",
+      "https://www.merriam-webster.com/medical/sternocleidomastoid"
+    ],
+    "Stylopharyngeus": [
+      "/ˌstaɪloʊfəˈrɪndʒiəs/",
+      "sty-loh-fuh-RIN-jee-uhs",
+      "https://www.merriam-webster.com/medical/stylopharyngeus"
+    ],
+    "Genioglossus": [
+      "/ˌdʒiːnioʊˈɡlɑsəs/",
+      "jee-nee-oh-GLAH-suhs",
+      "https://www.merriam-webster.com/medical/genioglossus"
+    ]
+  },
+  "pinyin": {
+    "Cuanzhu": "Cuánzhú",
+    "Yangbai": "Yángbái",
+    "Sibai": "Sìbái",
+    "Yingxiang": "Yíngxiāng",
+    "Chengjiang": "Chéngjiāng",
+    "Lianquan": "Liánquán"
+  }
+}
