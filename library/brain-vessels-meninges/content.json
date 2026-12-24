@@ -1,0 +1,4472 @@
+{
+ "schemaVersion": 1,
+ "sections": [
+  {
+   "id": "anatomy",
+   "title": {
+    "en": "Anatomy: coverings, cavities and vessels of the brain",
+    "zh": "解剖：脑的被膜、腔隙与血管"
+   },
+   "overview": {
+    "en": "The brain sits inside three membranes, floats in fluid made in its own cavities, receives blood from four arteries and drains through channels in the dura. This part names each structure and says where it lies.",
+    "zh": "脑包在三层膜里，浮在自身腔隙产生的液体中，由四条动脉供血，经硬脑膜内的通道回流。这一部分逐一给出结构的名称和位置。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-02",
+    "fig-03",
+    "fig-04",
+    "fig-05",
+    "fig-06"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.1 Openings of the skull that carry vessels",
+      "zh": "1.1 颅骨上通行血管的孔道"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Every vessel of the brain enters or leaves through a named opening, so the openings come first. The internal carotid artery enters through the carotid canal of the temporal bone. The vertebral arteries enter through the foramen magnum of the occipital bone. Venous blood leaves through the jugular foramen, between the temporal bone and the occipital bone, where the sigmoid sinus becomes the internal jugular vein.",
+      "zh": "脑的每一条血管都经过有名称的孔道进出颅腔，所以先认孔道。颈内动脉经颞骨的颈动脉管入颅。椎动脉经枕骨的枕骨大孔入颅。静脉血经颞骨与枕骨之间的颈静脉孔出颅，乙状窦在这里延续为颈内静脉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The foramen spinosum of the sphenoid bone carries the middle meningeal artery, its vein and the meningeal branch of the mandibular nerve (CN V3) into the middle cranial fossa. This artery supplies the dura and the skull, not the brain.",
+      "zh": "蝶骨的棘孔通行脑膜中动脉、同名静脉和下颌神经（CN V3）的脑膜支，进入颅中窝。这条动脉供应硬脑膜和颅骨，不供应脑。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-01"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The pterion is the H-shaped junction of the frontal bone, the parietal bone, the temporal bone and the sphenoid bone on the side of the skull. It is a weak point, and the anterior branch of the middle meningeal artery runs on the inner surface of the skull directly beneath it. A fracture here can tear the artery.",
+      "zh": "翼点是颅骨侧面额骨、顶骨、颞骨和蝶骨相接形成的 H 形骨缝区。这里骨质薄弱，脑膜中动脉前支就贴着它深面的颅骨内面走行，此处骨折可以撕裂这条动脉。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Opening",
+       "zh": "孔道"
+      },
+      {
+       "en": "Bone",
+       "zh": "所在骨"
+      },
+      {
+       "en": "What passes through",
+       "zh": "通行结构"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Carotid canal",
+        "zh": "颈动脉管"
+       },
+       {
+        "en": "Temporal bone",
+        "zh": "颞骨"
+       },
+       {
+        "en": "Internal carotid artery",
+        "zh": "颈内动脉"
+       }
+      ],
+      [
+       {
+        "en": "Foramen magnum",
+        "zh": "枕骨大孔"
+       },
+       {
+        "en": "Occipital bone",
+        "zh": "枕骨"
+       },
+       {
+        "en": "Vertebral arteries, anterior and posterior spinal arteries, spinal part of the accessory nerve (CN XI)",
+        "zh": "椎动脉、脊髓前动脉和脊髓后动脉、副神经（CN XI）脊髓部"
+       }
+      ],
+      [
+       {
+        "en": "Jugular foramen",
+        "zh": "颈静脉孔"
+       },
+       {
+        "en": "Temporal bone and occipital bone",
+        "zh": "颞骨与枕骨"
+       },
+       {
+        "en": "Sigmoid sinus and inferior petrosal sinus; CN IX, CN X and CN XI",
+        "zh": "乙状窦和岩下窦；CN IX、CN X 和 CN XI"
+       }
+      ],
+      [
+       {
+        "en": "Foramen spinosum",
+        "zh": "棘孔"
+       },
+       {
+        "en": "Sphenoid bone",
+        "zh": "蝶骨"
+       },
+       {
+        "en": "Middle meningeal artery and vein; meningeal branch of CN V3",
+        "zh": "脑膜中动脉和静脉；CN V3 的脑膜支"
+       }
+      ],
+      [
+       {
+        "en": "Optic canal",
+        "zh": "视神经管"
+       },
+       {
+        "en": "Sphenoid bone",
+        "zh": "蝶骨"
+       },
+       {
+        "en": "Optic nerve (CN II) and ophthalmic artery",
+        "zh": "视神经（CN II）和眼动脉"
+       }
+      ],
+      [
+       {
+        "en": "Transverse foramen",
+        "zh": "横突孔"
+       },
+       {
+        "en": "Cervical vertebrae, usually C6 to C1",
+        "zh": "颈椎，通常为 C6 到 C1"
+       },
+       {
+        "en": "Vertebral artery",
+        "zh": "椎动脉"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "b-tma-foramina",
+      "b-tma-skull",
+      "v-tma-mma",
+      "v-tma-arterial",
+      "v-tma-vertebral",
+      "s-tma-sinuses"
+     ]
+    },
+    {
+     "type": "landmarks",
+     "ids": [
+      "pterion",
+      "foramen-spinosum",
+      "carotid-canal",
+      "jugular-foramen",
+      "foramen-magnum",
+      "transverse-foramen",
+      "groove-for-vertebral-artery",
+      "internal-occipital-protuberance",
+      "sella-turcica"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.2 Three meninges and three spaces",
+      "zh": "1.2 三层脑膜与三个间隙"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Three membranes cover the brain. From outside inward they are the dura mater, the arachnoid mater and the pia mater. The dura mater is thick, tough and does not stretch. The arachnoid mater is a thin layer with no blood vessels of its own. The pia mater is very thin, clings to the brain and is the only layer that follows every gyrus and sulcus.",
+      "zh": "脑表面有三层膜，由外向内依次是硬脑膜、蛛网膜和软脑膜。硬脑膜厚而坚韧，不能伸展。蛛网膜很薄，自身没有血管。软脑膜极薄，紧贴脑表面，是唯一随脑回和脑沟起伏的一层。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cranial dura mater has two layers. The periosteal layer lines the inner surface of the skull bones. The meningeal layer lies deep to it and continues into the dura of the spinal cord. The two layers are fused except where they part to enclose a dural venous sinus or where the meningeal layer folds inward as a partition.",
+      "zh": "颅内的硬脑膜分两层。骨膜层衬在颅骨内面；脑膜层在其深面，向下延续为脊髓的硬脊膜。两层大部分融合，只在两处分开：一是包绕硬脑膜静脉窦处，二是脑膜层向内折叠形成隔板处。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-02"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two of the three spaces are only potential spaces. The epidural space lies between the skull and the dura mater, and the subdural space lies between the dura mater and the arachnoid mater; both are normally closed and open only when blood or fluid forces them apart. The subarachnoid space, between the arachnoid mater and the pia mater, is a real space. It holds cerebrospinal fluid and the arteries and veins on the surface of the brain, and fine arachnoid trabeculae cross it.",
+      "zh": "三个间隙中有两个只是潜在间隙。硬膜外隙在颅骨与硬脑膜之间，硬膜下隙在硬脑膜与蛛网膜之间；两者平时闭合，只有血液或液体把它们撑开时才出现。蛛网膜下隙在蛛网膜与软脑膜之间，是真实存在的间隙，内有脑脊液和脑表面的动脉、静脉，并有细小的蛛网膜小梁横过。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Space",
+       "zh": "间隙"
+      },
+      {
+       "en": "Between",
+       "zh": "位置"
+      },
+      {
+       "en": "Normal content",
+       "zh": "正常内容"
+      },
+      {
+       "en": "Typical bleeding source",
+       "zh": "常见出血来源"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Epidural space",
+        "zh": "硬膜外隙"
+       },
+       {
+        "en": "Skull and dura mater",
+        "zh": "颅骨与硬脑膜之间"
+       },
+       {
+        "en": "None (potential space); the middle meningeal artery runs here",
+        "zh": "无（潜在间隙）；脑膜中动脉在此走行"
+       },
+       {
+        "en": "Middle meningeal artery",
+        "zh": "脑膜中动脉"
+       }
+      ],
+      [
+       {
+        "en": "Subdural space",
+        "zh": "硬膜下隙"
+       },
+       {
+        "en": "Dura mater and arachnoid mater",
+        "zh": "硬脑膜与蛛网膜之间"
+       },
+       {
+        "en": "None (potential space)",
+        "zh": "无（潜在间隙）"
+       },
+       {
+        "en": "Veins that cross to the dural sinuses",
+        "zh": "跨到硬脑膜窦的静脉"
+       }
+      ],
+      [
+       {
+        "en": "Subarachnoid space",
+        "zh": "蛛网膜下隙"
+       },
+       {
+        "en": "Arachnoid mater and pia mater",
+        "zh": "蛛网膜与软脑膜之间"
+       },
+       {
+        "en": "Cerebrospinal fluid, surface arteries and veins",
+        "zh": "脑脊液、脑表面的动脉和静脉"
+       },
+       {
+        "en": "Ruptured arterial aneurysm",
+        "zh": "破裂的动脉瘤"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-sp-meninges",
+      "m-tma-meninges",
+      "f-openstax"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.3 Dural partitions",
+      "zh": "1.3 硬脑膜隔"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The meningeal layer of the dura mater folds inward to form four partitions. The falx cerebri hangs in the midline between the two cerebral hemispheres. The tentorium cerebelli is a tent-like shelf between the occipital lobes and the cerebellum; the gap at its front, the tentorial notch, lets the midbrain pass. The falx cerebelli separates the two cerebellar hemispheres. The diaphragma sellae roofs the hypophysial fossa of the sphenoid bone and has a small opening for the pituitary stalk.",
+      "zh": "硬脑膜的脑膜层向内折叠，形成四片隔板。大脑镰悬在中线，隔开左右大脑半球。小脑幕像帐篷一样横在枕叶与小脑之间，前方的缺口叫小脑幕切迹，中脑从这里通过。小脑镰隔开左右小脑半球。鞍膈盖在蝶骨垂体窝上方，中央有一小孔让垂体柄通过。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "These partitions hold the brain in place, but they also have free edges. When pressure rises on one side, brain tissue is pushed past an edge: under the falx cerebri, through the tentorial notch or down through the foramen magnum. Part 4 returns to these three routes.",
+      "zh": "这些隔板固定脑的位置，但它们也有游离缘。一侧压力升高时，脑组织会被挤过游离缘：从大脑镰下方、经小脑幕切迹，或向下经枕骨大孔。第 4 部分会再讲这三条路径。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-03"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-tma-meninges",
+      "m-sp-meninges",
+      "f-openstax",
+      "c-sp-herniation"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.4 Dural venous sinuses",
+      "zh": "1.4 硬脑膜静脉窦"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The dural venous sinuses are channels between the two layers of the dura mater. They have no valves. They collect blood from the veins of the brain, from the skull and from the scalp, and all of it ends in the internal jugular veins.",
+      "zh": "硬脑膜静脉窦是硬脑膜两层之间的通道，没有瓣膜。它们收集脑的静脉、颅骨和头皮的血液，最后全部汇入颈内静脉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The superior sagittal sinus runs in the upper border of the falx cerebri from the front of the skull to the internal occipital protuberance. The inferior sagittal sinus runs in the free lower edge of the falx; it joins the great cerebral vein to form the straight sinus, which lies where the falx meets the tentorium. The superior sagittal sinus, the straight sinus and the small occipital sinus meet at the confluence of sinuses on the internal occipital protuberance.",
+      "zh": "上矢状窦沿大脑镰上缘走行，从颅前部一直到枕内隆凸。下矢状窦在大脑镰游离的下缘内，与大脑大静脉汇合成直窦，直窦位于大脑镰与小脑幕相接处。上矢状窦、直窦和细小的枕窦在枕内隆凸处汇合，称为窦汇。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "From the confluence a transverse sinus runs to each side along the attached border of the tentorium. At the petrous part of the temporal bone it turns downward as the S-shaped sigmoid sinus, which passes through the jugular foramen and becomes the internal jugular vein.",
+      "zh": "从窦汇向两侧各发出一条横窦，沿小脑幕的附着缘走行。到颞骨岩部处转向下，成为 S 形的乙状窦；乙状窦穿过颈静脉孔，延续为颈内静脉。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cavernous sinus lies on each side of the sella turcica of the sphenoid bone. It receives the ophthalmic veins and the superficial middle cerebral vein and drains backward through the superior petrosal sinus and the inferior petrosal sinus. The internal carotid artery and the abducens nerve (CN VI) pass through it. The oculomotor nerve (CN III), the trochlear nerve (CN IV), the ophthalmic nerve (CN V1) and the maxillary nerve (CN V2) run in its lateral wall.",
+      "zh": "海绵窦位于蝶骨蝶鞍的两侧，接受眼静脉和大脑中浅静脉，向后经岩上窦和岩下窦引流。颈内动脉和展神经（CN VI）从窦内穿过。动眼神经（CN III）、滑车神经（CN IV）、眼神经（CN V1）和上颌神经（CN V2）走在它的外侧壁内。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Veins of the brain reach the sinuses in two groups. Superficial veins drain the cortex: the superior cerebral veins enter the superior sagittal sinus, and to do so they must cross from the brain surface to the dura. Deep veins join to form the great cerebral vein, which enters the straight sinus.",
+      "zh": "脑的静脉分两组汇入静脉窦。浅静脉引流皮质：大脑上静脉汇入上矢状窦，途中必须从脑表面跨到硬脑膜。深静脉汇合成大脑大静脉，注入直窦。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "s-tma-sinuses",
+      "s-sp-sinuses",
+      "s-tma-venous",
+      "s-tma-cavernous"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.5 Ventricles and cerebrospinal fluid",
+      "zh": "1.5 脑室与脑脊液"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The brain contains four connected cavities. A lateral ventricle lies in each cerebral hemisphere, with horns that reach into the frontal, occipital and temporal lobes. Each opens through an interventricular foramen (foramen of Monro) into the third ventricle, a narrow midline slit between the right and left thalami. The cerebral aqueduct runs through the midbrain to the fourth ventricle, which lies between the cerebellum behind and the pons and upper medulla in front.",
+      "zh": "脑内有四个相通的腔。左右大脑半球各有一个侧脑室，其角伸入额叶、枕叶和颞叶。每个侧脑室经室间孔（Monro 孔）通向第三脑室；第三脑室是左右丘脑之间一条狭窄的正中裂隙。中脑水管穿过中脑，通到第四脑室；第四脑室后方是小脑，前方是脑桥和延髓上部。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The fourth ventricle opens into the subarachnoid space through one median aperture and two lateral apertures. Below, it narrows into the central canal of the spinal cord, which is a dead end and carries little flow.",
+      "zh": "第四脑室经一个正中孔和两个外侧孔通入蛛网膜下隙。向下则变细，延续为脊髓中央管；中央管是盲端，几乎没有液体流动。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-04"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Cerebrospinal fluid is made by the choroid plexus, a tuft of capillaries covered by ependymal cells that is present in all four ventricles. An adult holds about 150 mL: roughly 25 mL in the ventricles and 125 mL in the subarachnoid space. Production is 400 to 600 mL a day, so the whole volume is replaced four to five times every 24 hours.",
+      "zh": "脑脊液由脉络丛产生。脉络丛是一丛由室管膜细胞覆盖的毛细血管，四个脑室内都有。成人约有 150 mL 脑脊液：脑室内约 25 mL，蛛网膜下隙内约 125 mL。每天产生 400 到 600 mL，所以全部脑脊液每 24 小时更新四到五次。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The classic route of return is through the arachnoid granulations, small projections of arachnoid mater that push through the dura into the venous sinuses, chiefly the superior sagittal sinus. Newer work adds drainage through lymphatic vessels of the dura and along cranial and spinal nerves.",
+      "zh": "经典的回流途径是蛛网膜颗粒：蛛网膜的小突起穿过硬脑膜伸入静脉窦，主要是上矢状窦。较新的研究补充了经硬脑膜淋巴管以及沿脑神经、脊神经的引流途径。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The fluid cushions the brain, and its buoyancy cuts the effective weight of the brain from about 1,500 g to about 50 g. It also carries away metabolic waste.",
+      "zh": "脑脊液缓冲脑受到的冲击；浮力使脑的有效重量从约 1500 g 降到约 50 g。它还带走代谢废物。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "f-tma-ventricles",
+      "f-openstax",
+      "f-wisc",
+      "f-sp-csf"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.6 Four arteries to the brain",
+      "zh": "1.6 供应脑的四条动脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two internal carotid arteries and two vertebral arteries supply the whole brain. The carotid pair forms the anterior circulation and carries about 72% of the flow; the vertebral pair forms the posterior circulation and carries about 28%.",
+      "zh": "全脑由两条颈内动脉和两条椎动脉供血。两条颈内动脉构成前循环，约占血流量的 72%；两条椎动脉构成后循环，约占 28%。"
+     }
+    },
+    {
+     "type": "heading",
+     "level": 4,
+     "text": {
+      "en": "Internal carotid artery",
+      "zh": "颈内动脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The common carotid artery divides at about the level of the C4 vertebra, and the swelling at the division is the carotid sinus. The internal carotid artery gives no branches in the neck. It climbs in the carotid sheath with the internal jugular vein and the vagus nerve, enters the carotid canal of the temporal bone and runs forward through the cavernous sinus.",
+      "zh": "颈总动脉约在第 4 颈椎（C4 椎骨）平面分叉，分叉处的膨大是颈动脉窦。颈内动脉在颈部不发分支，与颈内静脉、迷走神经同在颈动脉鞘内上行，进入颞骨的颈动脉管，再向前穿过海绵窦。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Beyond the cavernous sinus it gives the ophthalmic artery to the orbit, then the posterior communicating artery and the anterior choroidal artery, and ends by dividing into the anterior cerebral artery and the middle cerebral artery.",
+      "zh": "出海绵窦后，它先发出到眼眶的眼动脉，再发出后交通动脉和脉络丛前动脉，最后分为大脑前动脉和大脑中动脉两条终支。"
+     }
+    },
+    {
+     "type": "heading",
+     "level": 4,
+     "text": {
+      "en": "Vertebral artery and basilar artery",
+      "zh": "椎动脉与基底动脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The vertebral artery arises from the first part of the subclavian artery, medial to the scalenus anterior. It is described in four parts. The first runs from its origin to the transverse foramen it enters, usually that of C6. The second climbs through the transverse foramina up to the axis (C2). The third leaves the transverse foramen of the atlas (C1), loops backward around the lateral mass of the atlas and crosses the suboccipital triangle. The fourth enters the skull through the foramen magnum and runs up the front of the medulla.",
+      "zh": "椎动脉起自锁骨下动脉第一段，位于前斜角肌内侧。通常分四段描述。第一段从起点到它进入的横突孔，一般是 C6 的横突孔。第二段在横突孔内上行到枢椎（C2）。第三段出寰椎（C1）横突孔后，绕寰椎侧块向后弯曲，横过枕下三角。第四段经枕骨大孔入颅，沿延髓前面上行。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-05"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Inside the skull each vertebral artery gives the posterior inferior cerebellar artery and branches to the spinal cord. At the junction of the pons and the medulla the two vertebral arteries unite as the basilar artery. The basilar artery gives the anterior inferior cerebellar artery and the superior cerebellar artery, supplies the pons and ends by dividing into the two posterior cerebral arteries.",
+      "zh": "在颅内，每条椎动脉发出小脑下后动脉和到脊髓的分支。左右椎动脉在脑桥与延髓交界处合成基底动脉。基底动脉发出小脑下前动脉和小脑上动脉，供应脑桥，最后分为左右大脑后动脉。"
+     }
+    },
+    {
+     "type": "heading",
+     "level": 4,
+     "text": {
+      "en": "Circle of Willis",
+      "zh": "Willis 环（大脑动脉环）"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The circle of Willis lies in the subarachnoid space at the base of the brain, close to the optic chiasm. One anterior communicating artery joins the two anterior cerebral arteries. On each side a posterior communicating artery joins the internal carotid artery to the posterior cerebral artery. The ring links all four supply arteries, so blood can reach a territory by another route when one vessel is narrowed.",
+      "zh": "Willis 环位于脑底的蛛网膜下隙内，靠近视交叉。一条前交通动脉连接左右大脑前动脉；每侧各有一条后交通动脉，把颈内动脉与大脑后动脉连起来。这个环把四条供血动脉连成一体，某条血管狭窄时，血液可以经其他途径到达该供血区。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-06"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-tma-arterial",
+      "v-sp-ica",
+      "v-tma-vertebral",
+      "c-sp-vad",
+      "v-tma-cow",
+      "v-tma-cerebellum",
+      "v-sp-cbf",
+      "v-pmc-suboccipital"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "1.7 Muscles that mark the arteries in the neck",
+      "zh": "1.7 颈部标示动脉位置的肌肉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "This chapter has no muscle cards of its own, because none of its structures is a muscle. Muscles described in the cervical chapter mark where the arteries lie. The sternocleidomastoid covers the carotid sheath, and the carotid pulse is felt at its anterior border. The scalenus anterior lies just lateral to the origin of the vertebral artery at the root of the neck.",
+      "zh": "本章的结构都不是肌肉，所以没有自己的肌肉卡片。颈椎一章讲过的几块肌肉可以标示动脉的位置。胸锁乳突肌盖在颈动脉鞘表面，在它的前缘可以摸到颈动脉搏动。在颈根部，前斜角肌紧邻椎动脉起点的外侧。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The suboccipital triangle holds the third part of the vertebral artery. Its borders are the rectus capitis posterior major above and medially, the obliquus capitis superior above and laterally, and the obliquus capitis inferior below. Its floor is the posterior atlanto-occipital membrane and the posterior arch of the atlas, and the suboccipital nerve (the posterior ramus of the C1 nerve) lies in it with the artery. The attachments of these muscles are in the cervical chapter.",
+      "zh": "枕下三角内有椎动脉第三段。三角的内上界是头后大直肌，外上界是头上斜肌，下界是头下斜肌；底是寰枕后膜和寰椎后弓。枕下神经（C1 神经后支）与椎动脉同在三角内。这些肌肉的起止点见颈椎一章。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-pmc-suboccipital",
+      "v-tma-vertebral",
+      "v-tma-arterial",
+      "v-sp-ica",
+      "a-gbt12346-2021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "innervation",
+   "title": {
+    "en": "Innervation: nerves of the meninges and of the vessels",
+    "zh": "神经支配：脑膜与血管的神经"
+   },
+   "overview": {
+    "en": "The brain itself is not the source of headache; the dura, the venous sinuses and the large arteries are. This part follows the nerves that supply them and the cranial nerves that run beside the vessels.",
+    "zh": "头痛并不来自脑本身，而是来自硬脑膜、静脉窦和大动脉。这一部分讲支配这些结构的神经，以及走在血管旁的脑神经。"
+   },
+   "diagramIds": [
+    "fig-07"
+   ],
+   "blocks": [
+    {
+     "type": "note",
+     "heading": {
+      "en": "CN = cranial nerve; V1, V2, V3 = divisions of the trigeminal nerve; C = cervical",
+      "zh": "CN = 脑神经；V1、V2、V3 = 三叉神经的三个分支；C = 颈部"
+     },
+     "paragraphs": [
+      {
+       "en": "CN followed by a Roman numeral names one of the twelve cranial nerves. V1, V2 and V3 are the ophthalmic, maxillary and mandibular divisions of the trigeminal nerve (CN V). C followed by a number can mean a vertebra or a spinal nerve: \"the C1 vertebra\" is the atlas, a bone, while \"the C1 nerve\" is the first cervical spinal nerve. Artery segments also use letters: V1 to V4 of the vertebral artery are written here as \"first part\" to \"fourth part\" to keep them apart from the trigeminal divisions.",
+       "zh": "CN 加罗马数字表示十二对脑神经中的一对。V1、V2、V3 是三叉神经（CN V）的眼支、上颌支和下颌支。C 加数字既可以指椎骨，也可以指脊神经：“C1 椎骨”是寰椎，是一块骨；“C1 神经”是第 1 颈神经。动脉分段也用字母：椎动脉的 V1 到 V4 在本章写作“第一段”到“第四段”，以免与三叉神经的分支混淆。"
+      }
+     ],
+     "className": "nerve-levels"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.1 Nerves of the dura mater",
+      "zh": "2.1 硬脑膜的神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The trigeminal nerve supplies the dura above the tentorium. Its fibres reach the dura by three routes, numbered on the figure. (1) Ethmoidal nerves from the ophthalmic nerve (V1) supply the floor of the anterior cranial fossa and the front of the falx cerebri. (2) Meningeal branches of the maxillary nerve (V2) and the mandibular nerve (V3) supply the middle cranial fossa; the branch of V3 enters through the foramen spinosum and follows the middle meningeal artery. (3) The tentorial nerve, a recurrent branch of V1, runs backward to the tentorium cerebelli, the back of the falx, the transverse sinus and the confluence of sinuses.",
+      "zh": "小脑幕以上的硬脑膜由三叉神经支配，纤维经三条途径到达，图中已编号。（1）眼神经（V1）发出的筛神经，支配颅前窝底和大脑镰前部。（2）上颌神经（V2）和下颌神经（V3）的脑膜支，支配颅中窝；V3 的脑膜支经棘孔入颅，伴脑膜中动脉走行。（3）小脑幕神经是 V1 的返支，向后到小脑幕、大脑镰后部、横窦和窦汇。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-07"
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Below the tentorium the supply changes. Sources agree that the upper cervical nerves and the vagus nerve take part: one account gives the first three cervical nerves (C1 to C3 nerves), another gives recurrent meningeal branches of the vagus nerve and the glossopharyngeal nerve.",
+      "zh": "小脑幕以下的支配来源不同。各家资料都认为上位颈神经和迷走神经参与：一种说法是前三对颈神经（C1 到 C3 神经），另一种说法是迷走神经和舌咽神经的脑膜返支。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The arachnoid mater has no nerve supply. Pain-sensitive structures inside the skull are the dura near the middle meningeal artery, the floor of the anterior cranial fossa, the falx cerebri, the tentorium cerebelli, the walls of the venous sinuses and the large arteries at the base of the brain. The dura over the vault is largely insensitive.",
+      "zh": "蛛网膜没有神经支配。颅内对疼痛敏感的结构有：脑膜中动脉附近的硬脑膜、颅前窝底、大脑镰、小脑幕、静脉窦壁，以及脑底的大动脉。颅顶部的硬脑膜大多不敏感。"
+     }
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.2 Where meningeal pain is felt",
+      "zh": "2.2 脑膜的疼痛投射到哪里"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Because the same trigeminal divisions supply the dura and the face, pain from the dura is felt in the face and forehead, not at its source. In studies during awake surgery, stimulating the dura of the middle cranial fossa near the middle meningeal artery gave pain in the temple, behind the eye and in the forehead of the same side. Stimulating the upper surface of the tentorium or the straight sinus gave pain in the forehead and around the eye, the skin territory of V1.",
+      "zh": "支配硬脑膜的和支配面部的是三叉神经的同一些分支，所以硬脑膜的疼痛被感觉在面部和前额，而不在病变处。清醒手术中的研究显示：刺激脑膜中动脉附近的颅中窝硬脑膜，疼痛出现在同侧颞部、眼后和前额；刺激小脑幕上面或直窦，疼痛出现在前额和眼周，也就是 V1 的皮肤分布区。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Stimulated structure",
+       "zh": "受刺激的结构"
+      },
+      {
+       "en": "Nerve",
+       "zh": "神经"
+      },
+      {
+       "en": "Where pain is felt (same side)",
+       "zh": "疼痛部位（同侧）"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Dura of the middle cranial fossa near the middle meningeal artery",
+        "zh": "脑膜中动脉附近的颅中窝硬脑膜"
+       },
+       {
+        "en": "Meningeal branches of V2 and V3",
+        "zh": "V2、V3 的脑膜支"
+       },
+       {
+        "en": "Temple, behind the eye, forehead",
+        "zh": "颞部、眼后、前额"
+       }
+      ],
+      [
+       {
+        "en": "Floor of the anterior cranial fossa",
+        "zh": "颅前窝底"
+       },
+       {
+        "en": "Ethmoidal nerves (V1)",
+        "zh": "筛神经（V1）"
+       },
+       {
+        "en": "Behind the eye",
+        "zh": "眼后"
+       }
+      ],
+      [
+       {
+        "en": "Falx cerebri",
+        "zh": "大脑镰"
+       },
+       {
+        "en": "V1",
+        "zh": "V1 分支"
+       },
+       {
+        "en": "Temple and parietal region, forehead",
+        "zh": "颞顶部、前额"
+       }
+      ],
+      [
+       {
+        "en": "Upper surface of the tentorium cerebelli, straight sinus, confluence of sinuses",
+        "zh": "小脑幕上面、直窦、窦汇"
+       },
+       {
+        "en": "Tentorial nerve (V1)",
+        "zh": "小脑幕神经（V1）"
+       },
+       {
+        "en": "Forehead and around the eye",
+        "zh": "前额和眼周"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-pmc-trigeminal",
+      "m-sp-meninges",
+      "m-tma-meninges",
+      "b-tma-foramina"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.3 Blood supply of the dura mater",
+      "zh": "2.3 硬脑膜的血供"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The middle meningeal artery is the main artery of the dura. It is a branch of the maxillary artery, which comes from the external carotid artery, so the dura is fed from outside the skull and not from the arteries of the brain. The artery enters through the foramen spinosum and runs between the dura and the bone. Its anterior branch crosses the greater wing of the sphenoid bone toward the pterion; its posterior branch runs back over the temporal bone toward the lower parietal bone.",
+      "zh": "脑膜中动脉是硬脑膜的主要动脉。它是上颌动脉的分支，而上颌动脉来自颈外动脉，所以硬脑膜的血液来自颅外，不来自脑的动脉。脑膜中动脉经棘孔入颅，走在硬脑膜与颅骨之间。前支越过蝶骨大翼走向翼点；后支向后越过颞骨，走向顶骨下部。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-tma-mma",
+      "m-sp-meninges"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.4 Nerves that sense and control the arteries",
+      "zh": "2.4 感受和调节动脉的神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The carotid sinus, at the division of the common carotid artery, contains stretch receptors that fire faster as blood pressure rises. The glossopharyngeal nerve (CN IX) carries their signals to the solitary nucleus in the medulla. The reflex slows the heart through parasympathetic outflow and relaxes blood vessels by reducing sympathetic outflow. Pressure on the neck over the sinus is read as high blood pressure and can cause a slow pulse, a fall in blood pressure and fainting.",
+      "zh": "颈动脉窦位于颈总动脉分叉处，内有牵张感受器，血压升高时放电加快。舌咽神经（CN IX）把信号传到延髓的孤束核。反射经副交感传出使心率减慢，并通过减少交感传出使血管舒张。在颈部压迫颈动脉窦会被当作血压升高，可以引起脉搏变慢、血压下降和晕厥。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Sympathetic fibres reach the head along the internal carotid artery as the carotid plexus, which passes with the artery through the cavernous sinus. A tear in the wall of the internal carotid artery can therefore injure these fibres and cause a drooping eyelid on the same side.",
+      "zh": "交感纤维沿颈内动脉上行到头部，形成颈内动脉丛，随动脉穿过海绵窦。因此颈内动脉壁撕裂时可以损伤这些纤维，引起同侧上睑下垂。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-sp-baroreceptors",
+      "s-tma-cavernous",
+      "c-ifompt"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "2.5 Cranial nerves beside the vessels",
+      "zh": "2.5 血管旁的脑神经"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Several cranial nerves lie so close to a vessel that disease of the vessel shows first as a nerve sign. The oculomotor nerve (CN III) runs in the lateral wall of the cavernous sinus and crosses the edge of the tentorium, where a displaced temporal lobe can press on it and enlarge the pupil of the same side. The abducens nerve (CN VI) passes through the cavernous sinus beside the internal carotid artery and is the nerve most often affected by a clot in the sinus; the eye then cannot turn outward.",
+      "zh": "有几对脑神经紧贴血管，血管病变往往最先表现为神经体征。动眼神经（CN III）走在海绵窦外侧壁内，并越过小脑幕缘；颞叶移位时可以在这里压迫它，使同侧瞳孔散大。展神经（CN VI）在海绵窦内贴着颈内动脉穿过，是海绵窦血栓时最常受累的神经，此时眼球不能外展。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The glossopharyngeal nerve, the vagus nerve and the accessory nerve leave the skull through the jugular foramen together with the sigmoid sinus. In the neck the vagus nerve continues in the carotid sheath between the artery and the internal jugular vein.",
+      "zh": "舌咽神经、迷走神经和副神经与乙状窦一起经颈静脉孔出颅。在颈部，迷走神经继续走在颈动脉鞘内，位于动脉与颈内静脉之间。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "Cavernous sinus: inside",
+        "zh": "海绵窦：窦内"
+       },
+       "items": [
+        {
+         "en": "Internal carotid artery with its sympathetic plexus",
+         "zh": "颈内动脉及其交感神经丛"
+        },
+        {
+         "en": "Abducens nerve (CN VI)",
+         "zh": "展神经（CN VI）"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Cavernous sinus: lateral wall, top to bottom",
+        "zh": "海绵窦：外侧壁，自上而下"
+       },
+       "items": [
+        {
+         "en": "Oculomotor nerve (CN III)",
+         "zh": "动眼神经（CN III）"
+        },
+        {
+         "en": "Trochlear nerve (CN IV)",
+         "zh": "滑车神经（CN IV）"
+        },
+        {
+         "en": "Ophthalmic nerve (V1)",
+         "zh": "眼神经（V1）"
+        },
+        {
+         "en": "Maxillary nerve (V2)",
+         "zh": "上颌神经（V2）"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Jugular foramen",
+        "zh": "颈静脉孔"
+       },
+       "items": [
+        {
+         "en": "Sigmoid sinus and inferior petrosal sinus",
+         "zh": "乙状窦和岩下窦"
+        },
+        {
+         "en": "CN IX, CN X, CN XI",
+         "zh": "第 IX、X、XI 对脑神经"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "s-tma-cavernous",
+      "s-sp-sinuses",
+      "c-sp-herniation",
+      "b-tma-foramina",
+      "v-sp-ica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "title": {
+    "en": "Flow: how blood and cerebrospinal fluid move",
+    "zh": "流动：血液与脑脊液怎样运行"
+   },
+   "overview": {
+    "en": "Nothing in this chapter contracts, so this part replaces muscle action with flow: which artery feeds which territory, what keeps flow steady, how cerebrospinal fluid circulates and how neck movement loads the arteries.",
+    "zh": "本章没有会收缩的结构，所以这一部分用“流动”代替肌肉动作：哪条动脉供应哪个区域，血流靠什么保持稳定，脑脊液怎样循环，颈部运动怎样牵拉动脉。"
+   },
+   "diagramIds": [
+    "fig-08",
+    "fig-09"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.1 From artery to territory to function",
+      "zh": "3.1 从动脉到供血区再到功能"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "For a muscle the chain is attachment, line of pull, action. For an artery the chain is origin, territory, function lost when flow stops. Three cerebral arteries divide the cerebral hemisphere between them.",
+      "zh": "肌肉的推理链是：附着点、拉力线、动作。动脉的推理链是：起源、供血区、血流中断时丧失的功能。三条大脑动脉分管一侧大脑半球。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The anterior cerebral artery turns onto the medial surface and supplies the medial parts of the frontal and parietal lobes and the corpus callosum. The middle cerebral artery continues the line of the internal carotid artery outward and supplies most of the lateral surface: the lateral frontal, parietal and temporal lobes. The posterior cerebral artery, from the basilar artery, supplies the occipital lobe, the medial temporal lobe with the hippocampus, and the thalamus.",
+      "zh": "大脑前动脉转到内侧面，供应额叶和顶叶的内侧部以及胼胝体。大脑中动脉沿颈内动脉的方向向外延续，供应外侧面的大部分：额叶、顶叶和颞叶的外侧部。大脑后动脉来自基底动脉，供应枕叶、包含海马的颞叶内侧部和丘脑。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-08"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Artery",
+       "zh": "动脉"
+      },
+      {
+       "en": "Parent vessel",
+       "zh": "来源"
+      },
+      {
+       "en": "Territory",
+       "zh": "供血区"
+      },
+      {
+       "en": "Function lost when blocked",
+       "zh": "阻塞后丧失的功能"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Anterior cerebral artery",
+        "zh": "大脑前动脉"
+       },
+       {
+        "en": "Internal carotid artery",
+        "zh": "颈内动脉"
+       },
+       {
+        "en": "Medial frontal and parietal lobes, corpus callosum",
+        "zh": "额叶、顶叶内侧部，胼胝体"
+       },
+       {
+        "en": "Movement of the opposite leg more than the arm; bladder control; drive and judgment",
+        "zh": "对侧下肢运动（重于上肢）；排尿控制；主动性和判断力"
+       }
+      ],
+      [
+       {
+        "en": "Middle cerebral artery",
+        "zh": "大脑中动脉"
+       },
+       {
+        "en": "Internal carotid artery",
+        "zh": "颈内动脉"
+       },
+       {
+        "en": "Lateral frontal, parietal and temporal lobes",
+        "zh": "额叶、顶叶、颞叶外侧部"
+       },
+       {
+        "en": "Movement and sensation of the opposite face and arm more than the leg; language in the dominant hemisphere; attention to the opposite side in the other",
+        "zh": "对侧面部和上肢的运动、感觉（重于下肢）；优势半球的语言；非优势半球对对侧空间的注意"
+       }
+      ],
+      [
+       {
+        "en": "Posterior cerebral artery",
+        "zh": "大脑后动脉"
+       },
+       {
+        "en": "Basilar artery",
+        "zh": "基底动脉"
+       },
+       {
+        "en": "Occipital lobe, medial temporal lobe, thalamus",
+        "zh": "枕叶、颞叶内侧部、丘脑"
+       },
+       {
+        "en": "Vision in the opposite half of the visual field; memory",
+        "zh": "对侧半视野的视觉；记忆"
+       }
+      ],
+      [
+       {
+        "en": "Vertebral and basilar arteries",
+        "zh": "椎动脉和基底动脉"
+       },
+       {
+        "en": "Subclavian artery",
+        "zh": "锁骨下动脉"
+       },
+       {
+        "en": "Brainstem and cerebellum",
+        "zh": "脑干和小脑"
+       },
+       {
+        "en": "Balance, eye movement, swallowing, speech, consciousness",
+        "zh": "平衡、眼球运动、吞咽、言语、意识"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The leg-versus-arm difference follows from position. The anterior cerebral artery feeds the medial surface and the middle cerebral artery the lateral surface, and the body map of the cortex, described in the cerebrum chapter, places the leg medially and the face and arm laterally.",
+      "zh": "下肢与上肢受累轻重不同，是位置决定的。大脑前动脉供应内侧面，大脑中动脉供应外侧面；而皮质的躯体定位图（见大脑一章）把下肢放在内侧，把面部和上肢放在外侧。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-msd-stroke",
+      "c-msd-syndromes",
+      "v-tma-cerebrum",
+      "v-tma-arterial",
+      "f-wisc"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.2 Small deep arteries",
+      "zh": "3.2 深部的小动脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The cortical branches run over the surface, but the deep grey matter and the internal capsule are fed by thin arteries that leave the large trunks and pass straight into the brain. The lenticulostriate arteries, from the anterior and middle cerebral arteries, supply the basal ganglia and the internal capsule.",
+      "zh": "皮质支走在脑表面，而深部灰质和内囊由细小的动脉供血；这些小动脉从主干发出后直接穿入脑内。豆纹动脉来自大脑前动脉和大脑中动脉，供应基底节和内囊。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Fibres for the whole opposite side of the body are packed together in the internal capsule. A blockage of one small artery there is tiny on a scan but can paralyse the face, arm and leg together, with no loss of language or vision because the cortex is spared.",
+      "zh": "支配对侧半身的纤维在内囊里挤在一起。这里一条小动脉阻塞，在影像上病灶很小，却可以让面部、上肢和下肢同时瘫痪；由于皮质没有受累，语言和视觉不受影响。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-09"
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-msd-stroke",
+      "c-msd-syndromes",
+      "c-radiopaedia-lacunar"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.3 Border zones",
+      "zh": "3.3 分水岭区"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The ends of two arterial territories meet without joining. These border zones are the last tissue to receive blood, so they suffer first when pressure falls. Cortical border zones lie between the territories of the anterior and middle cerebral arteries and between those of the middle and posterior cerebral arteries. Internal border zones lie in the white matter between the deep and the superficial branches of the middle cerebral artery.",
+      "zh": "相邻两条动脉的供血区在末端相接，但彼此不吻合。这些分水岭区最后才得到血液，血压下降时最先受损。皮质分水岭区位于大脑前、中动脉供血区之间，以及大脑中、后动脉供血区之间。内分水岭区位于大脑中动脉深支与浅支之间的白质内。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Low blood pressure, cardiac arrest or a tight narrowing of the internal carotid artery can cause infarcts here. When both border zones between the anterior and middle cerebral arteries are damaged, the shoulders and upper arms are weak while the legs and face still work, a picture called \"man in the barrel\".",
+      "zh": "低血压、心脏停搏或颈内动脉重度狭窄都可以引起这里的梗死。双侧大脑前、中动脉之间的分水岭区同时受损时，肩部和上臂无力，而下肢和面部仍能活动，称为“桶中人”表现。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-pmc-watershed"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.4 What keeps flow steady",
+      "zh": "3.4 血流靠什么保持稳定"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Total blood flow to the brain is about 700 mL a minute. The brain holds this flow nearly constant while mean arterial pressure moves between about 60 and 150 mmHg, by narrowing or widening its small arteries. Carbon dioxide is the strongest chemical signal: a rise widens the vessels, and a fall narrows them.",
+      "zh": "脑的总血流量约为每分钟 700 mL。平均动脉压在约 60 到 150 mmHg 之间变动时，脑通过收缩或舒张小动脉，使血流量大致不变。二氧化碳是最强的化学信号：升高使血管扩张，降低使血管收缩。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The pressure that drives blood through the brain is the cerebral perfusion pressure: mean arterial pressure minus intracranial pressure. Normal intracranial pressure in an adult is 5 to 15 mmHg. When it rises, perfusion pressure falls unless arterial pressure rises too.",
+      "zh": "推动血液流过脑的压力叫脑灌注压，等于平均动脉压减去颅内压。成人正常颅内压为 5 到 15 mmHg。颅内压升高时，除非动脉压同时升高，否则灌注压下降。"
+     }
+    },
+    {
+     "type": "note",
+     "heading": {
+      "en": "Monro-Kellie doctrine",
+      "zh": "Monro-Kellie 学说"
+     },
+     "paragraphs": [
+      {
+       "en": "The skull is a closed box holding brain, blood and cerebrospinal fluid: in one account about 1,300 mL of brain, 110 mL of blood and 65 mL of fluid. The total cannot change. If one part grows, or if a clot or tumour is added, another part must shrink or pressure rises. Fluid and venous blood are displaced first; once that reserve is used, a small extra volume causes a steep rise in pressure.",
+       "zh": "颅腔是一个封闭的盒子，里面是脑、血液和脑脊液；一种说法是脑约 1300 mL、血液约 110 mL、脑脊液约 65 mL。总量不能改变。其中一部分增大，或者多出血肿、肿瘤时，另一部分必须减少，否则压力升高。最先被挤走的是脑脊液和静脉血；这部分余地用完之后，再增加一点体积，压力就急剧升高。"
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-sp-cbf",
+      "f-pmc-icp"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.5 The circuit of cerebrospinal fluid",
+      "zh": "3.5 脑脊液的循环路线"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Cerebrospinal fluid moves in one direction, from where it is made to where it is absorbed. A block at any narrow point dams the fluid upstream and enlarges the ventricles behind it. The narrowest point is the cerebral aqueduct.",
+      "zh": "脑脊液单向流动，从产生处流向吸收处。任何狭窄处阻塞，液体都会在上游积聚，使其后方的脑室扩大。最窄的地方是中脑水管。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "stages",
+     "cards": [
+      {
+       "heading": {
+        "en": "Lateral ventricles",
+        "zh": "侧脑室"
+       },
+       "label": "1",
+       "paragraphs": [
+        {
+         "en": "The choroid plexus makes most of the fluid here. It leaves through the interventricular foramen on each side.",
+         "zh": "大部分脑脊液由这里的脉络丛产生，经两侧的室间孔流出。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Third ventricle",
+        "zh": "第三脑室"
+       },
+       "label": "2",
+       "paragraphs": [
+        {
+         "en": "Fluid from both sides meets in the midline between the thalami.",
+         "zh": "两侧的脑脊液在丘脑之间的中线汇合。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Cerebral aqueduct",
+        "zh": "中脑水管"
+       },
+       "label": "3",
+       "paragraphs": [
+        {
+         "en": "A narrow channel through the midbrain; the commonest site of blockage.",
+         "zh": "穿过中脑的狭窄管道，是最常见的阻塞部位。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Fourth ventricle",
+        "zh": "第四脑室"
+       },
+       "label": "4",
+       "paragraphs": [
+        {
+         "en": "Fluid leaves through the median aperture and the two lateral apertures.",
+         "zh": "脑脊液经正中孔和两个外侧孔流出。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Subarachnoid space",
+        "zh": "蛛网膜下隙"
+       },
+       "label": "5",
+       "paragraphs": [
+        {
+         "en": "Fluid spreads around the brain and down around the spinal cord.",
+         "zh": "脑脊液分布到脑的周围，并向下到脊髓周围。"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Arachnoid granulations",
+        "zh": "蛛网膜颗粒"
+       },
+       "label": "6",
+       "paragraphs": [
+        {
+         "en": "Fluid passes into the superior sagittal sinus and joins venous blood.",
+         "zh": "脑脊液进入上矢状窦，汇入静脉血。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "f-sp-csf",
+      "f-openstax",
+      "f-tma-ventricles",
+      "c-sp-hydrocephalus"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.6 The way out for venous blood",
+      "zh": "3.6 静脉血的出路"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "heading": {
+        "en": "Cortex to superior sagittal sinus",
+        "zh": "皮质到上矢状窦"
+       },
+       "text": {
+        "en": "Superior cerebral veins leave the brain surface, cross to the dura and enter the superior sagittal sinus.",
+        "zh": "大脑上静脉离开脑表面，跨到硬脑膜，注入上矢状窦。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Deep brain to straight sinus",
+        "zh": "脑深部到直窦"
+       },
+       "text": {
+        "en": "Deep veins form the great cerebral vein, which joins the inferior sagittal sinus to form the straight sinus.",
+        "zh": "深静脉汇成大脑大静脉，与下矢状窦合成直窦。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Confluence of sinuses",
+        "zh": "窦汇"
+       },
+       "text": {
+        "en": "The superior sagittal sinus and the straight sinus meet at the internal occipital protuberance.",
+        "zh": "上矢状窦和直窦在枕内隆凸处汇合。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Transverse sinus, then sigmoid sinus",
+        "zh": "横窦，再到乙状窦"
+       },
+       "text": {
+        "en": "Blood runs outward in the transverse sinus and then down the sigmoid sinus on each side.",
+        "zh": "血液沿横窦向外流，再沿两侧的乙状窦向下。"
+       }
+      },
+      {
+       "heading": {
+        "en": "Internal jugular vein",
+        "zh": "颈内静脉"
+       },
+       "text": {
+        "en": "The sigmoid sinus passes through the jugular foramen and becomes the internal jugular vein.",
+        "zh": "乙状窦穿过颈静脉孔，延续为颈内静脉。"
+       }
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Because the sinuses have no valves, a clot in one of them holds blood back in the brain. Pressure in the veins rises, the tissue swells and can die, and cerebrospinal fluid that drains into that sinus is also held back.",
+      "zh": "静脉窦没有瓣膜，其中一条有血栓时，血液会滞留在脑内：静脉压升高，脑组织肿胀甚至坏死，经这条静脉窦回流的脑脊液也被阻滞。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "s-tma-sinuses",
+      "s-tma-venous",
+      "s-sp-sinuses"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "3.7 Neck movement and the vertebral artery",
+      "zh": "3.7 颈部运动与椎动脉"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The second part of the vertebral artery is held in the transverse foramina and moves with the vertebrae. The third part is different: between the axis and the skull it must have slack, because more than half of all neck rotation happens at the joint between the atlas and the axis (see the cervical chapter). The loop around the lateral mass of the atlas provides that slack, and it is stretched during rotation and extension of the neck.",
+      "zh": "椎动脉第二段固定在横突孔内，随椎骨一起移动。第三段不同：在枢椎与颅骨之间它必须留有余量，因为颈部旋转有一半以上发生在寰椎与枢椎之间的关节（见颈椎一章）。绕寰椎侧块的弯曲提供了这段余量，颈部旋转和后伸时这一段被拉伸。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Most spontaneous tears of the vertebral artery wall occur in this third part. The triggers reported are often minor: a cough, vomiting, a blow to the neck, yoga, painting a ceiling, a manipulation of the neck.",
+      "zh": "椎动脉壁的自发性撕裂多数发生在第三段。报道的诱因往往很轻微：咳嗽、呕吐、颈部受击、瑜伽、仰头刷天花板、颈部手法操作。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "v-tma-vertebral",
+      "c-sp-vad",
+      "v-pmc-suboccipital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": {
+    "en": "Clinical anatomy: stroke, bleeding, pressure and the neck arteries",
+    "zh": "临床解剖：卒中、出血、颅内压与颈部动脉"
+   },
+   "overview": {
+    "en": "Each problem here is read from the anatomy: which artery, which space, which opening. The part ends with the screening a physical therapist does before treating the neck and with five acupoints that lie over these vessels.",
+    "zh": "这里的每个问题都从解剖读出来：哪条动脉、哪个间隙、哪个孔道。最后讲物理治疗师在治疗颈部之前要做的筛查，以及位于这些血管表面的五个穴位。"
+   },
+   "diagramIds": [
+    "fig-10",
+    "fig-11",
+    "fig-12"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.1 Stroke by artery",
+      "zh": "4.1 按动脉认卒中"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "About 80% of strokes are ischaemic, caused by a clot that forms in the artery or arrives from elsewhere; about 20% are bleeds. Strokes of the anterior circulation usually give signs on one side of the body. Strokes of the posterior circulation make up about a quarter of ischaemic strokes, can give signs on one or both sides and are more likely to affect consciousness.",
+      "zh": "约 80% 的卒中是缺血性的，由动脉内形成的或从别处漂来的血栓引起；约 20% 是出血性的。前循环卒中通常表现为一侧肢体的体征。后循环卒中约占缺血性卒中的四分之一，体征可以在一侧或两侧，也更容易影响意识。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Artery",
+       "zh": "动脉"
+      },
+      {
+       "en": "Typical signs",
+       "zh": "典型表现"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Anterior cerebral artery (uncommon)",
+        "zh": "大脑前动脉（少见）"
+       },
+       {
+        "en": "Weakness of the opposite side, worst in the leg; urinary incontinence; apathy, confusion, poor judgment; grasp reflex; gait apraxia",
+        "zh": "对侧无力，下肢最重；尿失禁；淡漠、意识模糊、判断力差；抓握反射；步态失用"
+       }
+      ],
+      [
+       {
+        "en": "Middle cerebral artery (common)",
+        "zh": "大脑中动脉（常见）"
+       },
+       {
+        "en": "Weakness of the opposite side, worse in the face and arm than in the leg; loss of sensation on that side; loss of the opposite half of the visual field; aphasia if the dominant hemisphere is affected; neglect of the opposite side if the other hemisphere is affected",
+        "zh": "对侧无力，面部和上肢重于下肢；该侧感觉丧失；对侧同向偏盲；优势半球受累时失语；非优势半球受累时忽略对侧"
+       }
+      ],
+      [
+       {
+        "en": "Posterior cerebral artery",
+        "zh": "大脑后动脉"
+       },
+       {
+        "en": "Loss of the opposite half of the visual field; memory loss; third nerve palsy on one side",
+        "zh": "对侧同向偏盲；记忆丧失；一侧动眼神经麻痹"
+       }
+      ],
+      [
+       {
+        "en": "Ophthalmic artery",
+        "zh": "眼动脉"
+       },
+       {
+        "en": "Loss of vision in one eye",
+        "zh": "单眼视力丧失"
+       }
+      ],
+      [
+       {
+        "en": "Vertebral and basilar arteries",
+        "zh": "椎动脉和基底动脉"
+       },
+       {
+        "en": "Vertigo, nystagmus, double vision, difficulty swallowing and speaking; ataxia of the trunk or limbs; face affected on one side and body on the other; reduced consciousness",
+        "zh": "眩晕、眼球震颤、复视、吞咽和言语困难；躯干或肢体共济失调；一侧面部与对侧躯体受累；意识下降"
+       }
+      ],
+      [
+       {
+        "en": "Small deep artery (lacunar infarct)",
+        "zh": "深部小动脉（腔隙性梗死）"
+       },
+       {
+        "en": "No cortical signs; one of pure motor hemiparesis, pure sensory loss, ataxic hemiparesis or dysarthria with a clumsy hand",
+        "zh": "没有皮质体征；表现为纯运动性轻偏瘫、纯感觉障碍、共济失调性轻偏瘫或构音障碍-手笨拙综合征之一"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Two patterns locate the lesion at once. Weakness of the face and arm with aphasia or neglect points to the cortex in the territory of the middle cerebral artery. Loss of feeling or strength in the face on one side and in the body on the other points to the pons or the medulla; the brainstem chapter explains why.",
+      "zh": "有两种模式可以立刻定位。面部和上肢无力伴失语或忽略，指向大脑中动脉供血区的皮质。一侧面部与对侧躯体的感觉或肌力丧失，指向脑桥或延髓，原因见脑干一章。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The posterior inferior cerebellar artery supplies the lateral medulla and the cerebellum. An infarct there, the lateral medullary syndrome, is the commonest stroke after a tear of the vertebral artery. The reported symptoms are dizziness, vertigo, ataxia, difficulty swallowing and speaking, and double vision. The brainstem chapter gives the tract-by-tract account.",
+      "zh": "小脑下后动脉供应延髓外侧部和小脑。这里的梗死称为延髓外侧综合征，是椎动脉撕裂后最常见的卒中。报道的症状有头晕、眩晕、共济失调、吞咽和言语困难以及复视。逐条传导束的分析见脑干一章。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A lacunar infarct in the posterior limb of the internal capsule gives the commonest pattern, pure motor hemiparesis, in a third to a half of cases. An infarct in the ventral posterolateral nucleus of the thalamus gives pure sensory loss.",
+      "zh": "内囊后肢的腔隙性梗死引起最常见的类型，即纯运动性轻偏瘫，占三分之一到一半。丘脑腹后外侧核的梗死引起纯感觉障碍。"
+     }
+    },
+    {
+     "type": "note",
+     "heading": {
+      "en": "BE-FAST: Balance, Eyes, Face, Arms, Speech, Time",
+      "zh": "BE-FAST：平衡、眼、面、臂、言语、时间"
+     },
+     "paragraphs": [
+      {
+       "en": "Face, arm and speech signs mostly detect strokes of the anterior circulation. Adding sudden loss of balance and sudden loss of vision or double vision picks up strokes of the posterior circulation. In one hospital series BE-FAST detected 97.8% of posterior circulation strokes and FAST 58.7%, at the cost of more false alarms. The five \"D\" symptoms of the posterior circulation are dizziness, diplopia, dysarthria, dysphagia and dystaxia.",
+       "zh": "面、臂、言语三项主要发现前循环卒中。加上突发的平衡障碍和突发的视力丧失或复视，可以发现后循环卒中。一组住院病例中，BE-FAST 发现了 97.8% 的后循环卒中，FAST 只发现 58.7%，代价是误报增多。后循环的五个“D”症状是头晕、复视、构音障碍、吞咽困难和共济失调。"
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-msd-stroke",
+      "c-msd-syndromes",
+      "c-radiopaedia-lacunar",
+      "c-pmc-pcci",
+      "c-pmc-befast",
+      "c-sp-vad",
+      "v-tma-vertebral"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.2 Bleeding by space",
+      "zh": "4.2 按间隙认出血"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The space tells the vessel, and the vessel tells the speed. Arterial blood under the bone strips the dura quickly; venous blood under the dura can collect for weeks; arterial blood in the subarachnoid space spreads at once through the cerebrospinal fluid.",
+      "zh": "间隙决定是哪条血管，血管决定出血的快慢。颅骨下的动脉血很快把硬脑膜剥开；硬脑膜下的静脉血可以积聚数周；蛛网膜下隙的动脉血立刻随脑脊液扩散。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-10"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "",
+       "zh": ""
+      },
+      {
+       "en": "Epidural hematoma",
+       "zh": "硬膜外血肿"
+      },
+      {
+       "en": "Subdural hematoma",
+       "zh": "硬膜下血肿"
+      },
+      {
+       "en": "Subarachnoid hemorrhage",
+       "zh": "蛛网膜下隙出血"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Space",
+        "zh": "间隙"
+       },
+       {
+        "en": "Between the skull and the dura mater",
+        "zh": "颅骨与硬脑膜之间"
+       },
+       {
+        "en": "Between the dura mater and the arachnoid mater",
+        "zh": "硬脑膜与蛛网膜之间"
+       },
+       {
+        "en": "Between the arachnoid mater and the pia mater",
+        "zh": "蛛网膜与软脑膜之间"
+       }
+      ],
+      [
+       {
+        "en": "Usual vessel",
+        "zh": "常见血管"
+       },
+       {
+        "en": "A branch of the middle meningeal artery, often under a fracture of the temporal bone; up to 10% are venous",
+        "zh": "脑膜中动脉的分支，常在颞骨骨折下方；最多约 10% 来自静脉"
+       },
+       {
+        "en": "Veins torn where they cross from the cortex to a dural sinus",
+        "zh": "从皮质跨到硬脑膜窦的静脉被撕裂"
+       },
+       {
+        "en": "A ruptured aneurysm in about 85% of cases without trauma",
+        "zh": "非外伤性病例中约 85% 是动脉瘤破裂"
+       }
+      ],
+      [
+       {
+        "en": "Shape on CT",
+        "zh": "CT 形态"
+       },
+       {
+        "en": "Lens-shaped; does not cross suture lines",
+        "zh": "双凸透镜形；不越过骨缝"
+       },
+       {
+        "en": "Crescent-shaped",
+        "zh": "新月形"
+       },
+       {
+        "en": "Blood in the fluid spaces around the brain",
+        "zh": "脑周围的脑脊液间隙内有血"
+       }
+      ],
+      [
+       {
+        "en": "Course",
+        "zh": "病程"
+       },
+       {
+        "en": "Minutes to hours. A lucid interval, with recovery and then rapid decline, occurs in 14% to 21%",
+        "zh": "数分钟到数小时。14% 到 21% 出现中间清醒期：先好转，再迅速恶化"
+       },
+       {
+        "en": "Acute after major trauma, or chronic over several weeks in older people, in alcohol use disorder and with blood-thinning drugs",
+        "zh": "重伤后急性起病；或在老年人、酒精使用障碍者和用抗凝、抗血小板药的人身上慢性起病，历时数周"
+       },
+       {
+        "en": "Sudden \"worst headache of my life\", vomiting, stiff neck, dislike of light",
+        "zh": "突发“一生中最剧烈的头痛”，呕吐、颈项强直、畏光"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "An epidural hematoma is confined by the sutures. In adults up to three quarters of them lie over the temporal region, the territory of the middle meningeal artery. A pupil that enlarges on the side of the injury means that the temporal lobe is already pressing on the oculomotor nerve.",
+      "zh": "硬膜外血肿被骨缝限制。成人的硬膜外血肿最多四分之三位于颞部，也就是脑膜中动脉的分布区。伤侧瞳孔散大，说明颞叶已经压迫动眼神经。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A chronic subdural hematoma is the one a physical therapist is most likely to meet first. An older person, often on a blood-thinning drug, becomes gradually drowsy, confused or unsteady and has a headache; the fall or knock that started it may have been forgotten.",
+      "zh": "慢性硬膜下血肿是物理治疗师最可能首先遇到的一种。老年人，往往在用抗凝或抗血小板药，逐渐出现嗜睡、意识模糊或步态不稳，并有头痛；引起出血的那次跌倒或磕碰可能已经记不起来。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Aneurysms form where arteries branch or bend sharply: the anterior communicating artery, the junction of the vertebral artery with the posterior inferior cerebellar artery and the division of the basilar artery. After a bleed, the risk of bleeding again is highest in the first six hours, and the blood can block the reabsorption of cerebrospinal fluid.",
+      "zh": "动脉瘤长在动脉分叉或急转弯处：前交通动脉、椎动脉与小脑下后动脉的交界处、基底动脉分叉处。出血后头六小时再出血的风险最高；血液还可以阻碍脑脊液的重吸收。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-sp-edh",
+      "c-msd-tbi",
+      "c-sp-sah",
+      "m-sp-meninges",
+      "m-tma-meninges"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.3 Raised pressure and herniation",
+      "zh": "4.3 颅内压升高与脑疝"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Raised intracranial pressure causes headache, nausea and vomiting. Pressure above 20 to 25 mmHg usually needs treatment. A late warning is the Cushing triad: high blood pressure, a slow pulse and irregular breathing.",
+      "zh": "颅内压升高引起头痛、恶心和呕吐。压力超过 20 到 25 mmHg 通常需要治疗。晚期的警示是库欣三联征：血压升高、脉搏变慢、呼吸不规则。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "When one compartment can take no more, brain is pushed past a dural edge. Each route has its own sign, and each sign is explained by the structure pressed.",
+      "zh": "一个分隔腔容纳不下时，脑组织被挤过硬脑膜的游离缘。每条路径有各自的体征，体征可以用受压的结构来解释。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-11"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Herniation",
+       "zh": "脑疝类型"
+      },
+      {
+       "en": "What moves where",
+       "zh": "什么结构移到哪里"
+      },
+      {
+       "en": "What is pressed",
+       "zh": "受压结构"
+      },
+      {
+       "en": "Sign",
+       "zh": "体征"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Subfalcine",
+        "zh": "大脑镰下疝"
+       },
+       {
+        "en": "The cingulate gyrus slides under the falx cerebri",
+        "zh": "扣带回滑到大脑镰下方"
+       },
+       {
+        "en": "Branches of the anterior cerebral artery",
+        "zh": "大脑前动脉的分支"
+       },
+       {
+        "en": "Weakness of the leg",
+        "zh": "下肢无力"
+       }
+      ],
+      [
+       {
+        "en": "Uncal (transtentorial)",
+        "zh": "钩回疝（小脑幕切迹疝）"
+       },
+       {
+        "en": "The medial temporal lobe slides over the edge of the tentorium cerebelli",
+        "zh": "颞叶内侧部越过小脑幕缘"
+       },
+       {
+        "en": "Oculomotor nerve; posterior cerebral artery; cerebral peduncle",
+        "zh": "动眼神经；大脑后动脉；大脑脚"
+       },
+       {
+        "en": "Pupil on the same side constricts, then enlarges; weakness, usually of the opposite side",
+        "zh": "同侧瞳孔先缩小后散大；肢体无力，通常在对侧"
+       }
+      ],
+      [
+       {
+        "en": "Tonsillar",
+        "zh": "小脑扁桃体疝"
+       },
+       {
+        "en": "The cerebellar tonsils are forced through the foramen magnum",
+        "zh": "小脑扁桃体被挤入枕骨大孔"
+       },
+       {
+        "en": "Lower brainstem with its respiratory and cardiac centres",
+        "zh": "脑干下部及其呼吸、心血管中枢"
+       },
+       {
+        "en": "Breathing stops",
+        "zh": "呼吸停止"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-sp-herniation",
+      "f-pmc-icp",
+      "c-sp-edh"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.4 Hydrocephalus",
+      "zh": "4.4 脑积水"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Hydrocephalus is a build-up of cerebrospinal fluid in the ventricles that causes symptoms. In the obstructive type the route is blocked inside the ventricular system, most often at the cerebral aqueduct, also at an interventricular foramen or at the outlets of the fourth ventricle; only the ventricles upstream enlarge. In the communicating type the route is open but absorption fails, typically after a subarachnoid hemorrhage or meningitis.",
+      "zh": "脑积水是脑脊液在脑室内积聚并引起症状。梗阻性脑积水是通路在脑室系统内被堵，最常见于中脑水管，也见于室间孔或第四脑室出口；只有上游的脑室扩大。交通性脑积水是通路通畅而吸收障碍，典型地发生在蛛网膜下隙出血或脑膜炎之后。"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Normal-pressure hydrocephalus is a communicating type of older adults that develops over months or years. Its triad is a wide-based gait disturbance, dementia and urinary incontinence. It matters to a physical therapist because the gait problem can be the reason for referral, and because a shunt that drains fluid to the abdomen can treat it.",
+      "zh": "正常压力脑积水是老年人的一种交通性脑积水，历时数月到数年。三联征是宽基底的步态障碍、痴呆和尿失禁。它对物理治疗师很重要：步态问题可能正是转诊的原因，而把脑脊液引流到腹腔的分流术可以治疗它。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-sp-hydrocephalus",
+      "f-tma-ventricles"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.5 Signs of meningeal irritation",
+      "zh": "4.5 脑膜刺激征"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Inflamed meninges hurt when the nerve roots that pass through them are stretched. Two bedside signs use this. Both are specific but not sensitive: in adult studies each was positive in only about 5% of patients with meningitis, so a negative test does not rule the disease out.",
+      "zh": "发炎的脑膜在穿过它的神经根被牵拉时会疼。两个床旁体征利用了这一点。两者特异度高而灵敏度低：成人研究中，脑膜炎患者里各只有约 5% 阳性，所以阴性不能排除本病。"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Test",
+       "zh": "检查"
+      },
+      {
+       "en": "How it is done",
+       "zh": "做法"
+      },
+      {
+       "en": "Positive when",
+       "zh": "阳性表现"
+      },
+      {
+       "en": "Meaning",
+       "zh": "意义"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Kernig's sign",
+        "zh": "Kernig 征"
+       },
+       {
+        "en": "Supine, hip and knee flexed to a right angle; the examiner slowly extends the knee",
+        "zh": "仰卧，髋、膝各屈成直角；检查者缓慢伸膝"
+       },
+       {
+        "en": "Resistance or pain before the knee reaches 135 degrees",
+        "zh": "膝关节伸到 135 度之前出现抵抗或疼痛"
+       },
+       {
+        "en": "Meningeal irritation; low sensitivity",
+        "zh": "脑膜刺激；灵敏度低"
+       }
+      ],
+      [
+       {
+        "en": "Brudzinski's neck sign",
+        "zh": "Brudzinski 颈征"
+       },
+       {
+        "en": "Supine; one hand behind the head, one on the chest; the examiner flexes the neck",
+        "zh": "仰卧；一手托头后，一手按胸；检查者屈曲颈部"
+       },
+       {
+        "en": "The hips and knees flex by reflex",
+        "zh": "髋和膝反射性屈曲"
+       },
+       {
+        "en": "Meningeal irritation; low sensitivity",
+        "zh": "脑膜刺激；灵敏度低"
+       }
+      ],
+      [
+       {
+        "en": "BE-FAST",
+        "zh": "BE-FAST 口诀"
+       },
+       {
+        "en": "Ask about sudden loss of balance and of vision; look at the face, the arms and speech",
+        "zh": "询问突发的平衡障碍和视力障碍；观察面部、双臂和言语"
+       },
+       {
+        "en": "Any one item is new and sudden",
+        "zh": "任何一项是新出现的、突发的"
+       },
+       {
+        "en": "Possible stroke: call emergency services and note the time",
+        "zh": "可能是卒中：呼叫急救并记下时间"
+       }
+      ],
+      [
+       {
+        "en": "Blood pressure",
+        "zh": "血压"
+       },
+       {
+        "en": "Measured at rest before treating the neck",
+        "zh": "治疗颈部前静息测量"
+       },
+       {
+        "en": "Higher readings carry more risk; there is no single cut-off",
+        "zh": "读数越高风险越大；没有单一界值"
+       },
+       {
+        "en": "Part of vascular risk screening",
+        "zh": "血管风险筛查的一部分"
+       }
+      ],
+      [
+       {
+        "en": "Carotid palpation and auscultation",
+        "zh": "颈动脉触诊和听诊"
+       },
+       {
+        "en": "Feel and listen over each carotid artery, one side at a time",
+        "zh": "逐侧触摸和听诊颈动脉，一次一侧"
+       },
+       {
+        "en": "Asymmetry, a pulsating mass that expands, a bruit",
+        "zh": "两侧不对称、可扩张的搏动性肿块、杂音"
+       },
+       {
+        "en": "Supports referral; a normal result does not exclude disease",
+        "zh": "支持转诊；结果正常不能排除病变"
+       }
+      ],
+      [
+       {
+        "en": "Positional tests of the vertebral artery",
+        "zh": "椎动脉体位试验"
+       },
+       {
+        "en": "The neck is held in a provocative position while symptoms are watched",
+        "zh": "把颈部保持在诱发体位，观察症状"
+       },
+       {
+        "en": "Not used",
+        "zh": "不采用"
+       },
+       {
+        "en": "Not recommended: they do not predict vascular disease",
+        "zh": "不推荐：不能预测血管病变"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-pmc-kernig",
+      "c-pmc-befast",
+      "c-ifompt"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.6 The neck arteries before manual therapy",
+      "zh": "4.6 手法治疗前的颈部动脉筛查"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "A tear in the wall of a neck artery first causes pain, and only later a stroke. The pain looks like a musculoskeletal problem: in reported cases 81% had headache and 57% to 80% had neck pain, so the patient may come to a physical therapist first. Pain in the neck or head that is acute and \"unlike any other\" calls for suspicion.",
+      "zh": "颈部动脉壁撕裂先引起疼痛，之后才出现卒中。这种疼痛像肌肉骨骼问题：报道的病例中 81% 有头痛，57% 到 80% 有颈痛，所以患者可能先来看物理治疗师。颈部或头部的急性疼痛“和以往任何一次都不一样”时，应当提高警惕。"
+     }
+    },
+    {
+     "type": "cards",
+     "layout": "columns",
+     "cards": [
+      {
+       "heading": {
+        "en": "Vertebral artery tear: later signs",
+        "zh": "椎动脉撕裂：后期体征"
+       },
+       "items": [
+        {
+         "en": "Unsteadiness or ataxia (67%)",
+         "zh": "不稳或共济失调（67%）"
+        },
+        {
+         "en": "Difficulty speaking (44%)",
+         "zh": "言语困难（44%）"
+        },
+        {
+         "en": "Weakness of a leg (41%)",
+         "zh": "下肢无力（41%）"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "Internal carotid artery tear: later signs",
+        "zh": "颈内动脉撕裂：后期体征"
+       },
+       "items": [
+        {
+         "en": "Drooping eyelid (60% to 80%)",
+         "zh": "上睑下垂（60% 到 80%）"
+        },
+        {
+         "en": "Weakness of an arm (65%)",
+         "zh": "上肢无力（65%）"
+        },
+        {
+         "en": "Facial palsy (60%)",
+         "zh": "面瘫（60%）"
+        }
+       ]
+      },
+      {
+       "heading": {
+        "en": "What raises suspicion in the history",
+        "zh": "病史中的可疑线索"
+       },
+       "items": [
+        {
+         "en": "Recent trauma, even minor (40% to 64%)",
+         "zh": "近期外伤，即使很轻（40% 到 64%）"
+        },
+        {
+         "en": "Smoking, migraine, high cholesterol, high blood pressure",
+         "zh": "吸烟、偏头痛、高胆固醇、高血压"
+        },
+        {
+         "en": "Absence of risk factors does not exclude a spontaneous tear",
+         "zh": "没有危险因素不能排除自发性撕裂"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "The international framework for physical therapists asks for clinical reasoning, not a single test. Take the history, measure blood pressure, examine the cranial nerves and look for upper motor neuron signs, and palpate the carotid arteries. The decision is not a diagnosis; it is whether to treat or to refer at once. Positional tests that hold the neck in rotation were removed from the framework because they do not predict disease.",
+      "zh": "面向物理治疗师的国际框架要求的是临床推理，而不是某一项试验。采集病史、测量血压、检查脑神经并寻找上运动神经元体征、触诊颈动脉。要做的决定不是诊断，而是继续治疗还是立即转诊。把颈部保持在旋转位的体位试验已从框架中删去，因为它们不能预测病变。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-ifompt",
+      "c-sp-vad"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.7 How fast each problem develops",
+      "zh": "4.7 各种问题发展的快慢"
+     }
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Problem",
+       "zh": "问题"
+      },
+      {
+       "en": "Time course",
+       "zh": "时间进程"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Arterial blockage",
+        "zh": "动脉阻塞"
+       },
+       {
+        "en": "Sudden, within seconds to minutes; a transient attack typically clears in under an hour",
+        "zh": "突然，数秒到数分钟内；短暂性发作通常不到一小时缓解"
+       }
+      ],
+      [
+       {
+        "en": "Subarachnoid hemorrhage",
+        "zh": "蛛网膜下隙出血"
+       },
+       {
+        "en": "Headache peaks at once; highest risk of bleeding again in the first 6 hours; hydrocephalus often within 3 days",
+        "zh": "头痛立刻达到高峰；头 6 小时再出血风险最高；脑积水常在 3 天内出现"
+       }
+      ],
+      [
+       {
+        "en": "Epidural hematoma",
+        "zh": "硬膜外血肿"
+       },
+       {
+        "en": "Minutes to several hours",
+        "zh": "数分钟到数小时"
+       }
+      ],
+      [
+       {
+        "en": "Tear of a neck artery",
+        "zh": "颈部动脉撕裂"
+       },
+       {
+        "en": "Pain first; neurological signs are often delayed",
+        "zh": "先有疼痛；神经体征常延迟出现"
+       }
+      ],
+      [
+       {
+        "en": "Chronic subdural hematoma",
+        "zh": "慢性硬膜下血肿"
+       },
+       {
+        "en": "Several weeks",
+        "zh": "数周"
+       }
+      ],
+      [
+       {
+        "en": "Normal-pressure hydrocephalus",
+        "zh": "正常压力脑积水"
+       },
+       {
+        "en": "Months to years",
+        "zh": "数月到数年"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "c-msd-stroke",
+      "c-sp-sah",
+      "c-msd-tbi",
+      "c-sp-vad",
+      "c-sp-hydrocephalus"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "4.8 Acupoints over the vessels",
+      "zh": "4.8 血管表面的穴位"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Five points of the neck lie directly over structures of this chapter. Renying (ST9) marks the pulse of the common carotid artery just below the carotid sinus. Fengchi (GB20) and Tianzhu (BL10) lie over the suboccipital region where the third part of the vertebral artery loops around the atlas. Fengfu (GV16) and Yamen (GV15) lie on the midline over the gap between the occipital bone, the atlas and the axis, with only a membrane and the dura between the surface tissues and the lower brainstem.",
+      "zh": "颈部有五个穴位正好位于本章结构的表面。人迎（ST9）标示颈总动脉搏动处，紧靠颈动脉窦下方。风池（GB20）和天柱（BL10）位于枕下区表面，椎动脉第三段在其深面绕过寰椎。风府（GV16）和哑门（GV15）在后正中线上，位于枕骨、寰椎、枢椎之间的间隙表面，浅层组织与脑干下部之间只隔一层膜和硬脑膜。"
+     }
+    },
+    {
+     "type": "figure",
+     "diagramId": "fig-12"
+    },
+    {
+     "type": "acupoints",
+     "ids": [
+      "st9",
+      "gb20",
+      "bl10",
+      "gv16",
+      "gv15"
+     ]
+    },
+    {
+     "type": "note",
+     "heading": {
+      "en": "Learning reference only",
+      "zh": "仅作学习参照"
+     },
+     "paragraphs": [
+      {
+       "en": "The layers listed and the figure are a learning reference without clinical calibration. They do not indicate needle depth, direction or path.",
+       "zh": "所列层次和图示是学习参照，没有经过临床校准，不表示进针深度、方向或路径。"
+      }
+     ]
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "a-gbt12346-2021",
+      "a-who2008",
+      "v-pmc-suboccipital",
+      "v-tma-vertebral",
+      "v-sp-baroreceptors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "review",
+   "title": {
+    "en": "Review: mnemonics and complete answers",
+    "zh": "复习：口诀与完整答案"
+   },
+   "overview": {
+    "en": "Four mnemonics, each with its full wording, then seven questions with complete answers.",
+    "zh": "四条口诀，每条配完整叙述；然后是七组问题和完整答案。"
+   },
+   "diagramIds": [],
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.1 Mnemonics",
+      "zh": "5.1 口诀"
+     }
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Outside to inside the coverings are the dura mater, the arachnoid mater and the pia mater. The space outside the dura and the space under it are potential spaces; only the subarachnoid space, under the arachnoid, is real and holds cerebrospinal fluid. Arterial bleeding outside the dura is lens-shaped, and venous bleeding under the dura is crescent-shaped.",
+      "zh": "由外向内的被膜是硬脑膜、蛛网膜和软脑膜。硬膜外和硬膜下是潜在间隙；只有蛛网膜下隙是真实间隙，内有脑脊液。硬膜外的动脉出血呈透镜形，硬膜下的静脉出血呈新月形。"
+     },
+     "original": "硬蛛软，三层膜；外下潜在蛛下真。外动透镜，下静新月。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Cerebrospinal fluid is made by the choroid plexus in the lateral ventricles, passes through the interventricular foramina to the third ventricle, through the cerebral aqueduct to the fourth ventricle, out through three apertures into the subarachnoid space, and returns to venous blood through the arachnoid granulations in the superior sagittal sinus.",
+      "zh": "脑脊液由侧脑室的脉络丛产生，经室间孔到第三脑室，经中脑水管到第四脑室，经三个孔流入蛛网膜下隙，最后经上矢状窦的蛛网膜颗粒回到静脉血。"
+     },
+     "original": "侧室间孔三，水管到四室；三孔出蛛下，颗粒回上矢。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "The anterior cerebral artery supplies the medial surface, so its stroke weakens the leg. The middle cerebral artery supplies the lateral surface, so its stroke weakens the face and arm and disturbs language. The posterior cerebral artery supplies the occipital lobe, so its stroke removes half of the visual field. The vertebral and basilar arteries supply the brainstem and cerebellum, so their stroke causes vertigo and crossed signs.",
+      "zh": "大脑前动脉供应内侧面，卒中时下肢无力。大脑中动脉供应外侧面，卒中时面部和上肢无力并有语言障碍。大脑后动脉供应枕叶，卒中时半侧视野丧失。椎动脉和基底动脉供应脑干和小脑，卒中时出现眩晕和交叉性体征。"
+     },
+     "original": "前内管腿，中外面手语；后枕半盲，椎基眩晕交叉。"
+    },
+    {
+     "type": "mnemonic",
+     "text": {
+      "en": "Venous blood runs from the superior sagittal sinus and the straight sinus to the confluence of sinuses, then through the transverse sinus and the sigmoid sinus, and leaves the skull through the jugular foramen as the internal jugular vein.",
+      "zh": "静脉血从上矢状窦和直窦流到窦汇，再经横窦和乙状窦，穿颈静脉孔出颅，成为颈内静脉。"
+     },
+     "original": "上矢直窦汇窦汇，横窦乙状出颈静。"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.2 Questions with complete answers",
+      "zh": "5.2 完整问答"
+     }
+    },
+    {
+     "type": "quiz",
+     "ids": [
+      "q-spaces",
+      "q-csf",
+      "q-circle",
+      "q-vertebral",
+      "q-territories",
+      "q-herniation",
+      "q-neck-screen"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": {
+      "en": "5.3 Key points",
+      "zh": "5.3 本章要点"
+     }
+    },
+    {
+     "type": "paragraph",
+     "text": {
+      "en": "Four arteries feed the brain and one ring links them. Three membranes cover it and only one space between them is real. Four ventricles make and pass on the fluid that fills that space. Venous sinuses inside the dura carry blood and fluid out through the jugular foramen. Every clinical picture in this chapter follows from which vessel, which space or which opening is involved.",
+      "zh": "四条动脉供应脑，一个环把它们连起来。三层膜包着脑，膜之间只有一个间隙是真实的。四个脑室产生并输送充满这个间隙的液体。硬脑膜内的静脉窦把血液和脑脊液经颈静脉孔送出。本章的每个临床表现，都取决于受累的是哪条血管、哪个间隙或哪个孔道。"
+     }
+    },
+    {
+     "type": "sources",
+     "ids": [
+      "m-tma-meninges",
+      "f-sp-csf",
+      "c-msd-syndromes",
+      "s-tma-sinuses"
+     ]
+    }
+   ]
+  }
+ ],
+ "muscles": [],
+ "landmarks": [
+  {
+   "id": "pterion",
+   "name": {
+    "en": "Pterion",
+    "zh": "翼点"
+   },
+   "description": {
+    "en": "The pterion is the H-shaped junction of the frontal bone, the parietal bone, the temporal bone and the sphenoid bone on the side of the skull. The anterior branch of the middle meningeal artery runs on the inner surface directly beneath it. The 3D link opens the sphenoid bone.",
+    "zh": "翼点是额骨、顶骨、颞骨和蝶骨在颅骨侧面相接形成的 H 形骨缝区。脑膜中动脉前支就走在它正下方的颅骨内面。3D 链接打开的是蝶骨。"
+   },
+   "sources": [
+    "b-tma-skull",
+    "v-tma-mma"
+   ],
+   "modelTermId": "sphenoid-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01"
+   ]
+  },
+  {
+   "id": "foramen-spinosum",
+   "name": {
+    "en": "Foramen spinosum",
+    "zh": "棘孔"
+   },
+   "description": {
+    "en": "The foramen spinosum is a small opening in the sphenoid bone. It carries the middle meningeal artery, its vein and the meningeal branch of the mandibular nerve into the middle cranial fossa. The 3D link opens the sphenoid bone.",
+    "zh": "棘孔是蝶骨上的一个小孔，脑膜中动脉、伴行静脉和下颌神经的脑膜支经它进入颅中窝。3D 链接打开的是蝶骨。"
+   },
+   "sources": [
+    "b-tma-foramina",
+    "v-tma-mma"
+   ],
+   "modelTermId": "sphenoid-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-07"
+   ]
+  },
+  {
+   "id": "carotid-canal",
+   "name": {
+    "en": "Carotid canal",
+    "zh": "颈动脉管"
+   },
+   "description": {
+    "en": "The carotid canal is the passage through the temporal bone that carries the internal carotid artery, with its sympathetic plexus, into the skull. The 3D link opens the temporal bone.",
+    "zh": "颈动脉管是穿过颞骨的管道，颈内动脉及其交感神经丛经它入颅。3D 链接打开的是颞骨。"
+   },
+   "sources": [
+    "b-tma-foramina",
+    "v-sp-ica"
+   ],
+   "modelTermId": "temporal-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-05"
+   ]
+  },
+  {
+   "id": "jugular-foramen",
+   "name": {
+    "en": "Jugular foramen",
+    "zh": "颈静脉孔"
+   },
+   "description": {
+    "en": "The jugular foramen lies between the temporal bone and the occipital bone. The sigmoid sinus passes through it and becomes the internal jugular vein; the glossopharyngeal nerve, the vagus nerve and the accessory nerve leave the skull through it. The 3D link opens the occipital bone.",
+    "zh": "颈静脉孔位于颞骨与枕骨之间。乙状窦穿过它后成为颈内静脉；舌咽神经、迷走神经和副神经也经它出颅。3D 链接打开的是枕骨。"
+   },
+   "sources": [
+    "b-tma-foramina",
+    "s-tma-sinuses"
+   ],
+   "modelTermId": "occipital-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "foramen-magnum",
+   "name": {
+    "en": "Foramen magnum",
+    "zh": "枕骨大孔"
+   },
+   "description": {
+    "en": "The foramen magnum is the large opening in the occipital bone. The vertebral arteries enter the skull through it, and the lower brainstem continues through it into the spinal cord. The 3D link opens the occipital bone.",
+    "zh": "枕骨大孔是枕骨上的大孔。椎动脉经它入颅，脑干下端经它延续为脊髓。3D 链接打开的是枕骨。"
+   },
+   "sources": [
+    "b-tma-foramina",
+    "v-tma-vertebral"
+   ],
+   "modelTermId": "occipital-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-05",
+    "fig-11"
+   ]
+  },
+  {
+   "id": "transverse-foramen",
+   "name": {
+    "en": "Transverse foramen",
+    "zh": "横突孔"
+   },
+   "description": {
+    "en": "The transverse foramen is the opening in the transverse process of a cervical vertebra. The second part of the vertebral artery climbs through the transverse foramina, usually entering at C6. The 3D link opens the C6 vertebra.",
+    "zh": "横突孔是颈椎横突上的孔。椎动脉第二段在各横突孔内上行，通常从 C6 进入。3D 链接打开的是 C6 椎骨。"
+   },
+   "sources": [
+    "v-tma-vertebral"
+   ],
+   "modelTermId": "vertebra-c6",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-05",
+    "fig-12"
+   ]
+  },
+  {
+   "id": "groove-for-vertebral-artery",
+   "name": {
+    "en": "Groove for the vertebral artery",
+    "zh": "椎动脉沟"
+   },
+   "description": {
+    "en": "The groove for the vertebral artery lies on the upper surface of the posterior arch of the atlas (C1). The third part of the vertebral artery crosses it in the suboccipital triangle before it enters the skull. The 3D link opens the atlas.",
+    "zh": "椎动脉沟位于寰椎（C1）后弓的上面。椎动脉第三段在枕下三角内越过它，然后入颅。3D 链接打开的是寰椎。"
+   },
+   "sources": [
+    "v-tma-vertebral",
+    "v-pmc-suboccipital"
+   ],
+   "modelTermId": "atlas-c1",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-05"
+   ]
+  },
+  {
+   "id": "internal-occipital-protuberance",
+   "name": {
+    "en": "Internal occipital protuberance",
+    "zh": "枕内隆凸"
+   },
+   "description": {
+    "en": "The internal occipital protuberance is the raised point on the inner surface of the occipital bone. The confluence of sinuses lies on it, where the superior sagittal sinus and the straight sinus meet. The 3D link opens the occipital bone.",
+    "zh": "枕内隆凸是枕骨内面的隆起。窦汇位于它上面，上矢状窦和直窦在这里汇合。3D 链接打开的是枕骨。"
+   },
+   "sources": [
+    "s-tma-sinuses",
+    "s-sp-sinuses"
+   ],
+   "modelTermId": "occipital-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03"
+   ]
+  },
+  {
+   "id": "sella-turcica",
+   "name": {
+    "en": "Sella turcica",
+    "zh": "蝶鞍"
+   },
+   "description": {
+    "en": "The sella turcica is the saddle-shaped part of the sphenoid bone in the midline. The cavernous sinus lies on each side of it. The 3D link opens the sphenoid bone.",
+    "zh": "蝶鞍是蝶骨中线上的马鞍形部分，两侧各有一个海绵窦。3D 链接打开的是蝶骨。"
+   },
+   "sources": [
+    "s-tma-cavernous"
+   ],
+   "modelTermId": "sphenoid-bone",
+   "viewerLandmarkId": null,
+   "modelUnavailableReason": {
+    "en": "The 3D link opens the whole bone; the landmark itself has no marker in the model.",
+    "zh": "3D 链接打开的是整块骨；这个标志本身在模型中没有标记点。"
+   },
+   "diagramIds": [
+    "fig-01",
+    "fig-03"
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "fig-01",
+   "file": "figures/01-颅骨侧面观翼点与血管孔道.svg",
+   "alt": {
+    "en": "Skull, right lateral view: the pterion and the openings that carry vessels",
+    "zh": "颅骨右侧面观：翼点与通行血管的孔道"
+   },
+   "caption": {
+    "en": "Skull, right lateral view: the pterion and the openings that carry vessels",
+    "zh": "颅骨右侧面观：翼点与通行血管的孔道"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parietal bone",
+      "zh": "顶骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Occipital bone",
+      "zh": "枕骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Temporal bone",
+      "zh": "颞骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle meningeal artery: posterior branch",
+      "zh": "脑膜中动脉后支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal occipital protuberance (inside)",
+      "zh": "枕内隆凸（颅内面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Jugular foramen",
+      "zh": "颈静脉孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Foramen magnum",
+      "zh": "枕骨大孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Atlas (C1)",
+      "zh": "寰椎（C1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Axis (C2)",
+      "zh": "枢椎（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Frontal bone",
+      "zh": "额骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle meningeal artery: anterior branch",
+      "zh": "脑膜中动脉前支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sella turcica (midline, inside)",
+      "zh": "蝶鞍（中线，颅内）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pterion",
+      "zh": "翼点"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sphenoid bone (greater wing)",
+      "zh": "蝶骨（大翼）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Foramen spinosum",
+      "zh": "棘孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Carotid canal",
+      "zh": "颈动脉管"
+     }
+    }
+   ],
+   "sources": [
+    "b-tma-skull",
+    "b-tma-foramina",
+    "v-tma-mma"
+   ]
+  },
+  {
+   "id": "fig-02",
+   "file": "figures/02-头皮到皮质三层脑膜与三个间隙.svg",
+   "alt": {
+    "en": "From scalp to cortex: three meninges and three spaces (coronal section at the midline)",
+    "zh": "从头皮到皮质：三层脑膜与三个间隙（中线处冠状切面）"
+   },
+   "caption": {
+    "en": "From scalp to cortex: three meninges and three spaces (coronal section at the midline)",
+    "zh": "从头皮到皮质：三层脑膜与三个间隙（中线处冠状切面）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Scalp",
+      "zh": "头皮"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skull",
+      "zh": "颅骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle meningeal artery",
+      "zh": "脑膜中动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dura mater: periosteal layer",
+      "zh": "硬脑膜：骨膜层"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dura mater: meningeal layer",
+      "zh": "硬脑膜：脑膜层"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Artery in the subarachnoid space",
+      "zh": "蛛网膜下隙内的动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Arachnoid mater",
+      "zh": "蛛网膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pia mater (on the brain surface)",
+      "zh": "软脑膜（贴在脑表面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebral cortex",
+      "zh": "大脑皮质"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Arachnoid granulation",
+      "zh": "蛛网膜颗粒"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior sagittal sinus",
+      "zh": "上矢状窦"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vein crossing to the sinus",
+      "zh": "跨到静脉窦的静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Arachnoid trabeculae",
+      "zh": "蛛网膜小梁"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subarachnoid space (cerebrospinal fluid)",
+      "zh": "蛛网膜下隙（脑脊液）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Falx cerebri",
+      "zh": "大脑镰"
+     }
+    }
+   ],
+   "sources": [
+    "m-tma-meninges",
+    "m-sp-meninges"
+   ]
+  },
+  {
+   "id": "fig-03",
+   "file": "figures/03-硬脑膜隔与静脉窦.svg",
+   "alt": {
+    "en": "Dural partitions and venous sinuses (midline cut, seen from the right side)",
+    "zh": "硬脑膜隔与静脉窦（正中切面，从右侧看）"
+   },
+   "caption": {
+    "en": "Dural partitions and venous sinuses (midline cut, seen from the right side)",
+    "zh": "硬脑膜隔与静脉窦（正中切面，从右侧看）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior sagittal sinus",
+      "zh": "上矢状窦"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Falx cerebri",
+      "zh": "大脑镰"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tentorium cerebelli",
+      "zh": "小脑幕"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Straight sinus",
+      "zh": "直窦"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse sinus",
+      "zh": "横窦"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Confluence of sinuses",
+      "zh": "窦汇"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sigmoid sinus",
+      "zh": "乙状窦"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Jugular foramen",
+      "zh": "颈静脉孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal jugular vein",
+      "zh": "颈内静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Great cerebral vein",
+      "zh": "大脑大静脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior sagittal sinus (edge of the falx)",
+      "zh": "下矢状窦（大脑镰游离缘）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior petrosal sinus",
+      "zh": "岩上窦"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tentorial notch (midbrain passes here)",
+      "zh": "小脑幕切迹（中脑由此通过）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cavernous sinus (beside the sella turcica)",
+      "zh": "海绵窦（蝶鞍旁）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Inferior petrosal sinus",
+      "zh": "岩下窦"
+     }
+    }
+   ],
+   "sources": [
+    "s-tma-sinuses",
+    "s-sp-sinuses",
+    "s-tma-cavernous"
+   ]
+  },
+  {
+   "id": "fig-04",
+   "file": "figures/04-脑室与脑脊液流动路径.svg",
+   "alt": {
+    "en": "Ventricles and the path of cerebrospinal fluid (right side view)",
+    "zh": "脑室与脑脊液的流动路径（右侧面观）"
+   },
+   "caption": {
+    "en": "Ventricles and the path of cerebrospinal fluid (right side view)",
+    "zh": "脑室与脑脊液的流动路径（右侧面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle: body",
+      "zh": "侧脑室：体部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle: posterior horn",
+      "zh": "侧脑室：后角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Fourth ventricle",
+      "zh": "第四脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Median aperture",
+      "zh": "正中孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Arachnoid granulations",
+      "zh": "蛛网膜颗粒"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Choroid plexus (red dots)",
+      "zh": "脉络丛（红点）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Interventricular foramen",
+      "zh": "室间孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle: anterior horn",
+      "zh": "侧脑室：前角"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subarachnoid space",
+      "zh": "蛛网膜下隙"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Third ventricle",
+      "zh": "第三脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebral aqueduct",
+      "zh": "中脑水管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle: inferior horn",
+      "zh": "侧脑室：下角"
+     }
+    }
+   ],
+   "sources": [
+    "f-tma-ventricles",
+    "f-sp-csf",
+    "f-openstax"
+   ]
+  },
+  {
+   "id": "fig-05",
+   "file": "figures/05-颈部的颈动脉与椎动脉.svg",
+   "alt": {
+    "en": "Carotid and vertebral arteries in the neck (right side view)",
+    "zh": "颈部的颈动脉与椎动脉（右侧面观）"
+   },
+   "caption": {
+    "en": "Carotid and vertebral arteries in the neck (right side view)",
+    "zh": "颈部的颈动脉与椎动脉（右侧面观）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Transverse foramen (vertebral artery inside)",
+      "zh": "横突孔（内有椎动脉）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Foramen magnum",
+      "zh": "枕骨大孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Obliquus capitis superior",
+      "zh": "头上斜肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Rectus capitis posterior major",
+      "zh": "头后大直肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Groove for the vertebral artery on the atlas (C1)",
+      "zh": "寰椎（C1）椎动脉沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Obliquus capitis inferior",
+      "zh": "头下斜肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Axis (C2)",
+      "zh": "枢椎（C2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "C6 vertebra",
+      "zh": "C6 椎骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Carotid canal",
+      "zh": "颈动脉管"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal carotid artery",
+      "zh": "颈内动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External carotid artery",
+      "zh": "颈外动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery",
+      "zh": "椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Carotid sinus at the division, about the C4 vertebra",
+      "zh": "分叉处的颈动脉窦，约平 C4 椎骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternocleidomastoid (pale)",
+      "zh": "胸锁乳突肌（浅色）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Common carotid artery",
+      "zh": "颈总动脉"
+     }
+    }
+   ],
+   "sources": [
+    "v-tma-vertebral",
+    "v-sp-ica",
+    "v-pmc-suboccipital"
+   ]
+  },
+  {
+   "id": "fig-06",
+   "file": "figures/06-Willis环与脑底动脉.svg",
+   "alt": {
+    "en": "Circle of Willis and the arteries at the base of the brain (seen from below, schematic)",
+    "zh": "Willis 环与脑底的动脉（下面观，示意）"
+   },
+   "caption": {
+    "en": "Circle of Willis and the arteries at the base of the brain (seen from below, schematic)",
+    "zh": "Willis 环与脑底的动脉（下面观，示意）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior cerebral artery",
+      "zh": "大脑前动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Optic chiasm (pale)",
+      "zh": "视交叉（浅色）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lenticulostriate arteries",
+      "zh": "豆纹动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle cerebral artery",
+      "zh": "大脑中动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior communicating artery",
+      "zh": "后交通动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior cerebral artery",
+      "zh": "大脑后动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Superior cerebellar artery",
+      "zh": "小脑上动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior inferior cerebellar artery",
+      "zh": "小脑下前动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior inferior cerebellar artery",
+      "zh": "小脑下后动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery",
+      "zh": "椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior communicating artery",
+      "zh": "前交通动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal carotid artery (cut)",
+      "zh": "颈内动脉（断面）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Basilar artery",
+      "zh": "基底动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pontine branches",
+      "zh": "脑桥支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Pons (pale)",
+      "zh": "脑桥（浅色）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medulla (pale)",
+      "zh": "延髓（浅色）"
+     }
+    }
+   ],
+   "sources": [
+    "v-tma-cow",
+    "v-tma-arterial"
+   ]
+  },
+  {
+   "id": "fig-07",
+   "file": "figures/07-硬脑膜的神经.svg",
+   "alt": {
+    "en": "Nerves of the dura mater (midline cut, seen from the right side)",
+    "zh": "硬脑膜的神经（正中切面，从右侧看）"
+   },
+   "caption": {
+    "en": "Nerves of the dura mater (midline cut, seen from the right side)",
+    "zh": "硬脑膜的神经（正中切面，从右侧看）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Falx cerebri: back part",
+      "zh": "大脑镰后部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tentorial nerve (recurrent branch of V1)",
+      "zh": "小脑幕神经（V1 的返支）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tentorium cerebelli",
+      "zh": "小脑幕"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior cranial fossa",
+      "zh": "颅后窝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Meningeal branch of the vagus nerve (CN X)",
+      "zh": "迷走神经（CN X）的脑膜支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "C1 to C3 nerves: meningeal branches",
+      "zh": "C1 到 C3 神经的脑膜支"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Falx cerebri: front part",
+      "zh": "大脑镰前部"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Trigeminal ganglion",
+      "zh": "三叉神经节"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ethmoidal nerves (from V1)",
+      "zh": "筛神经（来自 V1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior cranial fossa",
+      "zh": "颅前窝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle cranial fossa",
+      "zh": "颅中窝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Ophthalmic nerve (V1)",
+      "zh": "眼神经（V1）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Maxillary nerve (V2)",
+      "zh": "上颌神经（V2）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Meningeal branch of V3 (through the foramen spinosum)",
+      "zh": "V3 的脑膜支（经棘孔入颅）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Mandibular nerve (V3)",
+      "zh": "下颌神经（V3）"
+     }
+    }
+   ],
+   "sources": [
+    "m-pmc-trigeminal",
+    "m-sp-meninges",
+    "m-tma-meninges"
+   ]
+  },
+  {
+   "id": "fig-08",
+   "file": "figures/08-三条大脑动脉的供血区.svg",
+   "alt": {
+    "en": "Territories of the three cerebral arteries",
+    "zh": "三条大脑动脉的供血区"
+   },
+   "caption": {
+    "en": "Territories of the three cerebral arteries",
+    "zh": "三条大脑动脉的供血区"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior cerebral artery: strip along the top",
+      "zh": "大脑前动脉：顶部的一条带"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior cerebral artery: occipital pole and lower edge",
+      "zh": "大脑后动脉：枕极和下缘"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Central sulcus",
+      "zh": "中央沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral sulcus",
+      "zh": "外侧沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum",
+      "zh": "胼胝体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Parieto-occipital sulcus",
+      "zh": "顶枕沟"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior cerebral artery: occipital lobe and medial temporal lobe",
+      "zh": "大脑后动脉：枕叶和颞叶内侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle cerebral artery: temporal pole",
+      "zh": "大脑中动脉：颞极"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Brainstem and cerebellum (grey)",
+      "zh": "脑干和小脑（灰色）"
+     }
+    }
+   ],
+   "sources": [
+    "v-tma-cerebrum",
+    "v-tma-arterial",
+    "c-msd-syndromes"
+   ]
+  },
+  {
+   "id": "fig-09",
+   "file": "figures/09-深部动脉内囊与分水岭区.svg",
+   "alt": {
+    "en": "Coronal section: deep arteries, internal capsule and border zones (schematic)",
+    "zh": "冠状切面：深部动脉、内囊与分水岭区（示意）"
+   },
+   "caption": {
+    "en": "Coronal section: deep arteries, internal capsule and border zones (schematic)",
+    "zh": "冠状切面：深部动脉、内囊与分水岭区（示意）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cortical border zone (anterior and middle cerebral arteries)",
+      "zh": "皮质分水岭区（大脑前、中动脉之间）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior cerebral artery territory",
+      "zh": "大脑前动脉供血区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal border zone (deep and superficial branches)",
+      "zh": "内分水岭区（深支与浅支之间）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle cerebral artery territory",
+      "zh": "大脑中动脉供血区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lenticulostriate arteries",
+      "zh": "豆纹动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Middle cerebral artery",
+      "zh": "大脑中动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Posterior cerebral artery territory",
+      "zh": "大脑后动脉供血区"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal carotid artery",
+      "zh": "颈内动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Anterior cerebral artery",
+      "zh": "大脑前动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Corpus callosum",
+      "zh": "胼胝体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle",
+      "zh": "侧脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Caudate nucleus",
+      "zh": "尾状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Insula, deep in the lateral sulcus",
+      "zh": "岛叶，位于外侧沟深处"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Internal capsule",
+      "zh": "内囊"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lentiform nucleus",
+      "zh": "豆状核"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thalamus",
+      "zh": "丘脑"
+     }
+    }
+   ],
+   "sources": [
+    "c-radiopaedia-lacunar",
+    "c-pmc-watershed",
+    "v-tma-arterial"
+   ]
+  },
+  {
+   "id": "fig-10",
+   "file": "figures/10-三个间隙的出血.svg",
+   "alt": {
+    "en": "Bleeding in three spaces (head seen from above, schematic)",
+    "zh": "三个间隙的出血（从上方看头部，示意）"
+   },
+   "caption": {
+    "en": "Bleeding in three spaces (head seen from above, schematic)",
+    "zh": "三个间隙的出血（从上方看头部，示意）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Epidural hematoma",
+      "zh": "硬膜外血肿"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subdural hematoma",
+      "zh": "硬膜下血肿"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Subarachnoid hemorrhage",
+      "zh": "蛛网膜下隙出血"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Suture",
+      "zh": "骨缝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lens shape: stops at the sutures",
+      "zh": "透镜形：止于骨缝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Skull",
+      "zh": "颅骨"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Dura mater",
+      "zh": "硬脑膜"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Crescent: crosses the sutures",
+      "zh": "新月形：越过骨缝"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Midline pushed to the other side",
+      "zh": "中线被推向对侧"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Blood in the sulci and at the base",
+      "zh": "血液进入脑沟和脑底"
+     }
+    }
+   ],
+   "sources": [
+    "c-sp-edh",
+    "c-msd-tbi",
+    "c-sp-sah"
+   ]
+  },
+  {
+   "id": "fig-11",
+   "file": "figures/11-脑疝的三条途径.svg",
+   "alt": {
+    "en": "Three routes of brain herniation (coronal section, schematic)",
+    "zh": "脑疝的三条途径（冠状切面，示意）"
+   },
+   "caption": {
+    "en": "Three routes of brain herniation (coronal section, schematic)",
+    "zh": "脑疝的三条途径（冠状切面，示意）"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Falx cerebri",
+      "zh": "大脑镰"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Lateral ventricle",
+      "zh": "侧脑室"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cingulate gyrus pushed under the falx",
+      "zh": "扣带回被推到大脑镰下方"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Midbrain in the tentorial notch",
+      "zh": "小脑幕切迹内的中脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Tentorium cerebelli",
+      "zh": "小脑幕"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellum",
+      "zh": "小脑"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Cerebellar tonsil",
+      "zh": "小脑扁桃体"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Foramen magnum",
+      "zh": "枕骨大孔"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Oculomotor nerve (CN III)",
+      "zh": "动眼神经（CN III）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Hematoma",
+      "zh": "血肿"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Medial temporal lobe pushed over the edge of the tentorium",
+      "zh": "颞叶内侧被推过小脑幕缘"
+     }
+    }
+   ],
+   "sources": [
+    "c-sp-herniation"
+   ]
+  },
+  {
+   "id": "fig-12",
+   "file": "figures/12-颈部血管表面的五个穴位.svg",
+   "alt": {
+    "en": "Five acupoints over the vessels of the neck",
+    "zh": "颈部血管表面的五个穴位"
+   },
+   "caption": {
+    "en": "Five acupoints over the vessels of the neck",
+    "zh": "颈部血管表面的五个穴位"
+   },
+   "labels": [
+    {
+     "kind": "structure",
+     "text": {
+      "en": "External occipital protuberance",
+      "zh": "枕外隆凸"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery: third part",
+      "zh": "椎动脉第三段"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Spinous process of the axis (C2)",
+      "zh": "枢椎（C2）棘突"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Upper trapezius (lateral border)",
+      "zh": "斜方肌上部（外缘）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternocleidomastoid",
+      "zh": "胸锁乳突肌"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Vertebral artery in the transverse foramina",
+      "zh": "横突孔内的椎动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Carotid sinus at the division",
+      "zh": "分叉处的颈动脉窦"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Sternocleidomastoid (anterior border)",
+      "zh": "胸锁乳突肌（前缘）"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Common carotid artery",
+      "zh": "颈总动脉"
+     }
+    },
+    {
+     "kind": "structure",
+     "text": {
+      "en": "Thyroid cartilage (level of ST9)",
+      "zh": "甲状软骨（ST9 所在高度）"
+     }
+    }
+   ],
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "v-tma-vertebral"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "q-spaces",
+   "question": {
+    "en": "Name the three meninges and the three spaces related to them. Which vessel bleeds into each space, and what does the blood look like on CT?",
+    "zh": "说出三层脑膜和与之相关的三个间隙。每个间隙的出血来自哪种血管？在 CT 上是什么形态？"
+   },
+   "answer": {
+    "en": "The meninges are the dura mater, the arachnoid mater and the pia mater. The epidural space, between the skull and the dura mater, is a potential space; a branch of the middle meningeal artery bleeds into it, usually under a fracture of the temporal bone, and the clot is lens-shaped and confined by the sutures. The subdural space, between the dura mater and the arachnoid mater, is also a potential space; veins torn where they cross to a dural sinus bleed into it, and the clot is crescent-shaped. The subarachnoid space, between the arachnoid mater and the pia mater, is a real space that holds cerebrospinal fluid; a ruptured aneurysm bleeds into it and causes a sudden, severe headache.",
+    "zh": "三层脑膜是硬脑膜、蛛网膜和软脑膜。硬膜外隙在颅骨与硬脑膜之间，是潜在间隙；出血来自脑膜中动脉的分支，通常在颞骨骨折下方，血肿呈透镜形，被骨缝限制。硬膜下隙在硬脑膜与蛛网膜之间，也是潜在间隙；出血来自跨到硬脑膜窦时被撕裂的静脉，血肿呈新月形。蛛网膜下隙在蛛网膜与软脑膜之间，是真实间隙，内有脑脊液；出血来自破裂的动脉瘤，引起突发的剧烈头痛。"
+   },
+   "sources": [
+    "m-tma-meninges",
+    "m-sp-meninges",
+    "c-sp-edh",
+    "c-msd-tbi",
+    "c-sp-sah"
+   ]
+  },
+  {
+   "id": "q-csf",
+   "question": {
+    "en": "Trace cerebrospinal fluid from where it is made to where it is absorbed, and give its volume and daily production.",
+    "zh": "说出脑脊液从产生到吸收的路径，并给出总量和每天的产量。"
+   },
+   "answer": {
+    "en": "The choroid plexus in the ventricles makes cerebrospinal fluid. From each lateral ventricle it passes through the interventricular foramen into the third ventricle, then through the cerebral aqueduct in the midbrain into the fourth ventricle. It leaves through the median aperture and the two lateral apertures into the subarachnoid space, flows around the brain and spinal cord, and is absorbed through the arachnoid granulations into the superior sagittal sinus. An adult has about 150 mL, of which about 25 mL is in the ventricles, and makes 400 to 600 mL a day, so the fluid is renewed four to five times daily.",
+    "zh": "脑脊液由脑室内的脉络丛产生。它从两侧侧脑室经室间孔进入第三脑室，再经中脑的中脑水管进入第四脑室，经正中孔和两个外侧孔流入蛛网膜下隙，在脑和脊髓周围流动，最后经蛛网膜颗粒被吸收入上矢状窦。成人约有 150 mL 脑脊液，其中约 25 mL 在脑室内；每天产生 400 到 600 mL，所以每天更新四到五次。"
+   },
+   "sources": [
+    "f-sp-csf",
+    "f-openstax",
+    "f-tma-ventricles"
+   ]
+  },
+  {
+   "id": "q-circle",
+   "question": {
+    "en": "Which arteries form the circle of Willis, where does it lie, and what is it for?",
+    "zh": "哪些动脉组成 Willis 环？它位于哪里？有什么作用？"
+   },
+   "answer": {
+    "en": "The circle of Willis lies in the subarachnoid space at the base of the brain, close to the optic chiasm. It is formed by the two anterior cerebral arteries joined by the anterior communicating artery, the two internal carotid arteries, the two posterior cerebral arteries, and a posterior communicating artery on each side that joins the internal carotid artery to the posterior cerebral artery. It links the two internal carotid arteries and the two vertebral arteries, so that blood can reach a territory by another route when one vessel is narrowed or blocked.",
+    "zh": "Willis 环位于脑底的蛛网膜下隙内，靠近视交叉。它由前交通动脉连接的左右大脑前动脉、左右颈内动脉、左右大脑后动脉，以及每侧一条连接颈内动脉与大脑后动脉的后交通动脉组成。它把两条颈内动脉和两条椎动脉连在一起，一条血管狭窄或阻塞时，血液可以经其他途径到达该供血区。"
+   },
+   "sources": [
+    "v-tma-cow",
+    "v-tma-arterial"
+   ]
+  },
+  {
+   "id": "q-vertebral",
+   "question": {
+    "en": "Describe the course of the vertebral artery in four parts and explain why the third part is the usual site of a tear.",
+    "zh": "分四段说出椎动脉的走行，并解释为什么第三段是撕裂的好发部位。"
+   },
+   "answer": {
+    "en": "The vertebral artery arises from the first part of the subclavian artery, medial to the scalenus anterior. The first part runs to the transverse foramen it enters, usually that of C6. The second part climbs through the transverse foramina to the axis. The third part leaves the transverse foramen of the atlas, loops backward around the lateral mass of the atlas and crosses the suboccipital triangle. The fourth part enters through the foramen magnum and joins its partner at the junction of the pons and medulla to form the basilar artery. The third part is not held in bone and is stretched when the neck rotates and extends, so most spontaneous tears occur there.",
+    "zh": "椎动脉起自锁骨下动脉第一段，位于前斜角肌内侧。第一段走到它进入的横突孔，通常是 C6 的横突孔。第二段在横突孔内上行到枢椎。第三段出寰椎横突孔，绕寰椎侧块向后弯曲，横过枕下三角。第四段经枕骨大孔入颅，在脑桥与延髓交界处与对侧合成基底动脉。第三段不在骨内固定，颈部旋转和后伸时被拉伸，所以自发性撕裂多数发生在这里。"
+   },
+   "sources": [
+    "v-tma-vertebral",
+    "v-tma-arterial",
+    "c-sp-vad",
+    "v-pmc-suboccipital"
+   ]
+  },
+  {
+   "id": "q-territories",
+   "question": {
+    "en": "A patient has sudden weakness of the right face and arm, with little weakness of the leg, and cannot find words. Which artery is involved, on which side, and how would the picture differ if the anterior cerebral artery were blocked?",
+    "zh": "患者突然出现右侧面部和上肢无力，下肢无力不明显，并且找不到词。受累的是哪条动脉、哪一侧？如果阻塞的是大脑前动脉，表现会有什么不同？"
+   },
+   "answer": {
+    "en": "The left middle cerebral artery is involved. It supplies the lateral surface of the frontal, parietal and temporal lobes, so its blockage weakens the opposite face and arm more than the leg, and aphasia shows that the dominant hemisphere, usually the left, is affected. A blockage of the anterior cerebral artery, which supplies the medial surface of the frontal and parietal lobes, would weaken the opposite leg most and could add urinary incontinence, apathy and poor judgment, with language spared.",
+    "zh": "受累的是左侧大脑中动脉。它供应额叶、顶叶和颞叶的外侧面，阻塞后对侧面部和上肢的无力重于下肢；失语说明受累的是优势半球，通常是左侧。大脑前动脉供应额叶和顶叶的内侧面，阻塞时对侧下肢无力最重，还可以有尿失禁、淡漠和判断力差，语言不受影响。"
+   },
+   "sources": [
+    "c-msd-syndromes",
+    "c-msd-stroke"
+   ]
+  },
+  {
+   "id": "q-herniation",
+   "question": {
+    "en": "After a blow to the temple a patient recovers, then becomes drowsy, and the pupil on the injured side enlarges. Explain each step from the anatomy.",
+    "zh": "患者颞部受击后一度恢复，随后嗜睡，伤侧瞳孔散大。请用解剖解释每一步。"
+   },
+   "answer": {
+    "en": "The blow fractures the thin bone near the pterion and tears the anterior branch of the middle meningeal artery, which runs between the bone and the dura mater. Arterial blood strips the dura from the skull and forms an epidural hematoma; the short recovery before it grows is the lucid interval. As the clot enlarges, pressure rises above the tentorium cerebelli and pushes the medial temporal lobe over the edge of the tentorium. There it presses on the oculomotor nerve, so the pupil on the same side enlarges. This is an emergency.",
+    "zh": "打击使翼点附近的薄骨骨折，撕裂走在颅骨与硬脑膜之间的脑膜中动脉前支。动脉血把硬脑膜从颅骨上剥开，形成硬膜外血肿；血肿增大前的短暂恢复就是中间清醒期。血肿增大后，小脑幕以上的压力升高，把颞叶内侧部挤过小脑幕缘，在那里压迫动眼神经，所以同侧瞳孔散大。这是急症。"
+   },
+   "sources": [
+    "c-sp-edh",
+    "v-tma-mma",
+    "b-tma-skull",
+    "c-sp-herniation"
+   ]
+  },
+  {
+   "id": "q-neck-screen",
+   "question": {
+    "en": "A 38-year-old has new neck pain and an occipital headache \"unlike any before\" after a minor fall. What should a physical therapist consider and do before treating the neck?",
+    "zh": "一位 38 岁的患者轻微跌倒后出现新的颈痛和枕部头痛，“和以前都不一样”。物理治疗师在治疗颈部前应当想到什么、做什么？"
+   },
+   "answer": {
+    "en": "A tear of a neck artery should be considered, because headache and neck pain are its commonest early symptoms and recent minor trauma is a frequent finding. The therapist asks about dizziness, double vision, trouble speaking or swallowing, unsteadiness and visual change, measures blood pressure, examines the cranial nerves, looks for a drooping eyelid and for weakness, and palpates the carotid arteries. Positional tests that hold the neck in rotation are not recommended. If the findings suggest a vascular cause, the patient is referred at once and the neck is not manipulated.",
+    "zh": "应当想到颈部动脉撕裂，因为头痛和颈痛是它最常见的早期症状，近期的轻微外伤也很常见。治疗师要询问有无头晕、复视、言语或吞咽困难、不稳和视觉改变，测量血压，检查脑神经，观察有无上睑下垂和肢体无力，并触诊颈动脉。不推荐做把颈部保持在旋转位的体位试验。如果发现提示血管原因，立即转诊，不做颈部手法。"
+   },
+   "sources": [
+    "c-ifompt",
+    "c-sp-vad"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "v-sp-ica",
+   "title": "Anatomy, Head and Neck: Internal Carotid Arteries | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556061/"
+  },
+  {
+   "id": "v-tma-arterial",
+   "title": "Arterial Supply to the Brain | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/vessels/arterial-supply/"
+  },
+  {
+   "id": "v-tma-cow",
+   "title": "Circle of Willis | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/encyclopaedia/c/circle-of-willis/"
+  },
+  {
+   "id": "v-tma-vertebral",
+   "title": "Vertebral Artery Anatomy: Course, Branches and Supply | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/vessels/arterial/vertebral-artery/"
+  },
+  {
+   "id": "v-tma-mma",
+   "title": "Middle Meningeal Artery | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/encyclopaedia/m/middle-meningeal-artery/"
+  },
+  {
+   "id": "v-tma-cerebrum",
+   "title": "The Cerebrum: Lobes and Vasculature | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuro/structures/cerebrum"
+  },
+  {
+   "id": "v-tma-cerebellum",
+   "title": "The Cerebellum: Structure, Position and Vasculature | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/structures/cerebellum/"
+  },
+  {
+   "id": "v-tma-medulla",
+   "title": "The Medulla Oblongata: Internal Structure and Vasculature | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/brainstem/medulla-oblongata/"
+  },
+  {
+   "id": "v-sp-cbf",
+   "title": "Anatomy, Head and Neck: Cerebral Blood Flow | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538134/"
+  },
+  {
+   "id": "v-sp-baroreceptors",
+   "title": "Anatomy, Head and Neck: Carotid Baroreceptors | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537223/"
+  },
+  {
+   "id": "v-pmc-suboccipital",
+   "title": "An anatomical investigation of the suboccipital and inferior suboccipital triangles | PMC10520854",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10520854/"
+  },
+  {
+   "id": "s-sp-sinuses",
+   "title": "Neuroanatomy, Dural Venous Sinuses | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482257/"
+  },
+  {
+   "id": "s-tma-sinuses",
+   "title": "Dural Venous Sinuses | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/vessels/dural-venous-sinuses/"
+  },
+  {
+   "id": "s-tma-venous",
+   "title": "Venous Drainage of the CNS | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/vessels/venous-drainage/"
+  },
+  {
+   "id": "s-tma-cavernous",
+   "title": "The Cavernous Sinus: Contents and Borders | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/vessels/cavernous-sinus/"
+  },
+  {
+   "id": "m-sp-meninges",
+   "title": "Neuroanatomy, Cranial Meninges | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+  },
+  {
+   "id": "m-tma-meninges",
+   "title": "The Meninges: Dura, Arachnoid, Pia | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/structures/meninges/"
+  },
+  {
+   "id": "m-pmc-trigeminal",
+   "title": "The trigeminal system: the meningovascular complex, a review | PMC8197948",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8197948/"
+  },
+  {
+   "id": "f-sp-csf",
+   "title": "Physiology, Cerebral Spinal Fluid | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519007/"
+  },
+  {
+   "id": "f-tma-ventricles",
+   "title": "The Ventricles of the Brain | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neuroanatomy/vessels/ventricles/"
+  },
+  {
+   "id": "f-openstax",
+   "title": "Anatomy and Physiology 13.3: Circulation and the Central Nervous System | OpenStax",
+   "url": "https://openstax.org/books/anatomy-and-physiology/pages/13-3-circulation-and-the-central-nervous-system"
+  },
+  {
+   "id": "f-wisc",
+   "title": "Module 20: Brain II, Blood Supply, Meninges, Ventricles and CSF | University of Wisconsin Anatomy 337",
+   "url": "https://wisc.pb.unizin.org/anatomy337/chapter/module-20-brain-ii-meninges-ventricles-and-csf/"
+  },
+  {
+   "id": "f-pmc-icp",
+   "title": "Management of Intracranial Hypertension | PMC2452989",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2452989/"
+  },
+  {
+   "id": "b-tma-skull",
+   "title": "Overview of the Bones of the Skull | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/osteology/skull/"
+  },
+  {
+   "id": "b-tma-foramina",
+   "title": "Cranial Foramina | TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/head/osteology/cranial-foramina/"
+  },
+  {
+   "id": "c-sp-edh",
+   "title": "Epidural Hematoma | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK518982/"
+  },
+  {
+   "id": "c-msd-tbi",
+   "title": "Traumatic Brain Injury (TBI) | MSD Manual Professional Edition",
+   "url": "https://msdmanuals.com/en-jp/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi"
+  },
+  {
+   "id": "c-sp-sah",
+   "title": "Subarachnoid Hemorrhage | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441958/"
+  },
+  {
+   "id": "c-sp-herniation",
+   "title": "Brain Herniation | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542246/"
+  },
+  {
+   "id": "c-sp-hydrocephalus",
+   "title": "Hydrocephalus | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560875/"
+  },
+  {
+   "id": "c-sp-vad",
+   "title": "Vertebral Artery Dissection | StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441827/"
+  },
+  {
+   "id": "c-msd-syndromes",
+   "title": "Selected Stroke Syndromes (table) | MSD Manual Professional Edition",
+   "url": "https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"
+  },
+  {
+   "id": "c-msd-stroke",
+   "title": "Overview of Stroke | MSD Manual Professional Edition",
+   "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+  },
+  {
+   "id": "c-radiopaedia-lacunar",
+   "title": "Lacunar stroke syndrome | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/lacunar-stroke-syndrome"
+  },
+  {
+   "id": "c-pmc-watershed",
+   "title": "Diagnosis and treatment of watershed strokes: a narrative review | PMC10478671",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10478671/"
+  },
+  {
+   "id": "c-pmc-befast",
+   "title": "BE-FAST versus FAST in identifying posterior circulation strokes | PMC11477353",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11477353/"
+  },
+  {
+   "id": "c-pmc-pcci",
+   "title": "Posterior circulation cerebral infarction: a review | PMC10511775",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10511775/"
+  },
+  {
+   "id": "c-pmc-kernig",
+   "title": "Appraisal of Kernig's and Brudzinski's sign in meningitis | PMC3548367",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3548367/"
+  },
+  {
+   "id": "c-ifompt",
+   "title": "International Framework for Examination of the Cervical Region for Potential of Vascular Pathologies of the Neck Prior to Orthopaedic Manual Therapy Intervention (IFOMPT 2020)",
+   "url": "https://www.ifompt.org/site/ifompt/IFOMPT%20cervical%20framework%20final%202020.pdf"
+  },
+  {
+   "id": "a-gbt12346-2021",
+   "title": "GB/T 12346-2021 经穴名称与定位 Nomenclature and location of meridian points",
+   "url": "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/368ea8b0-187c-48a7-a402-ffdf1e11bb99.pdf"
+  },
+  {
+   "id": "a-who2008",
+   "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region (WHO 2008, reprinted 2009)",
+   "url": "https://medbox.org/dl/627a4de115110145a1723f64"
+  },
+  {
+   "id": "m-kenhub-scm",
+   "title": "Sternocleidomastoid muscle: Anatomy and functions | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/sternocleidomastoid-muscle"
+  },
+  {
+   "id": "m-tma-scm",
+   "title": "Sternocleidomastoid - Attachments - Actions - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/encyclopaedia/s/sternocleidomastoid/"
+  },
+  {
+   "id": "m-radiopaedia-scm",
+   "title": "Sternocleidomastoid muscle | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/sternocleidomastoid?lang=gb"
+  },
+  {
+   "id": "m-kenhub-splenius-capitis",
+   "title": "Splenius capitis: Origin, insertion, actions, innervation | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle"
+  },
+  {
+   "id": "m-tma-suboccipital",
+   "title": "Suboccipital Muscles - Attachments - Actions - Innervation - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+  },
+  {
+   "id": "n-radiopaedia-gon",
+   "title": "Greater occipital nerve | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/greater-occipital-nerve"
+  },
+  {
+   "id": "v-radiopaedia-vertebral-artery",
+   "title": "Vertebral artery | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/4858"
+  },
+  {
+   "id": "m-elsevier-semispinalis-capitis",
+   "title": "Semispinalis Capitis Muscle | Complete Anatomy",
+   "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-back/semispinalis-capitis-muscle/23896"
+  },
+  {
+   "id": "j-kenhub-craniovertebral",
+   "title": "Craniovertebral joints and ligaments | Kenhub",
+   "url": "https://www.kenhub.com/en/study/craniovertebral-ligaments-and-joints"
+  },
+  {
+   "id": "m-kenhub-rcp-minor",
+   "title": "Rectus capitis posterior minor: Origin, insertion, action | Kenhub",
+   "url": "https://www.kenhub.com/en/library/anatomy/rectus-capitis-posterior-minor-muscle"
+  },
+  {
+   "id": "b-tma-cervical-spine",
+   "title": "The Cervical Spine - Features - Joints - Ligaments - TeachMeAnatomy",
+   "url": "https://teachmeanatomy.info/neck/bones/cervical-spine/"
+  },
+  {
+   "id": "b-radiopaedia-atlas",
+   "title": "Atlas (C1) | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/atlas-c1?lang=us"
+  },
+  {
+   "id": "b-radiopaedia-axis",
+   "title": "Axis (C2) | Radiopaedia",
+   "url": "https://radiopaedia.org/articles/c2?lang=gb"
+  }
+ ],
+ "qa": {
+  "reviewedBy": "",
+  "reviewedOn": "",
+  "checks": {
+   "medicalSources": false,
+   "bilingual": false,
+   "originInsertionLabels": false,
+   "modelLinks": false,
+   "layoutDesktop": false,
+   "layoutMobile": false,
+   "fullAnswers": false
+  }
+ },
+ "acupoints": [
+  {
+   "id": "st9",
+   "code": "ST9",
+   "name": {
+    "en": "Renying",
+    "zh": "人迎"
+   },
+   "location": {
+    "en": "Stomach Meridian of Foot-Yangming. Translation of GB/T 12346-2021: on the front of the neck, level with the upper border of the thyroid cartilage (about the level of the laryngeal prominence), at the anterior border of the sternocleidomastoid, where the pulse of the common carotid artery is felt.",
+    "zh": "足阳明胃经。在颈前部，横平甲状软骨上缘（约相当于喉结处），胸锁乳突肌前缘，颈总动脉搏动处。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue with the platysma and the transverse cervical nerve; the anterior border of the sternocleidomastoid; and the carotid sheath with the common carotid artery, the internal jugular vein lateral to it and the vagus nerve.",
+    "zh": "皮肤和皮下组织，内有颈阔肌和颈横神经；胸锁乳突肌前缘；颈动脉鞘，内有颈总动脉、其外侧的颈内静脉和迷走神经。"
+   },
+   "target": {
+    "en": "The point marks the carotid pulse at the anterior border of the sternocleidomastoid; the target is a landmark, not a muscle.",
+    "zh": "本穴标示胸锁乳突肌前缘的颈动脉搏动处；它对应的是体表标志，不是某块肌。"
+   },
+   "howToFind": {
+    "en": "Find the upper border of the thyroid cartilage and move sideways to the anterior border of the sternocleidomastoid. The pulse of the common carotid artery is felt under the finger. Feel one side at a time.",
+    "zh": "先找到甲状软骨上缘，再向外移到胸锁乳突肌前缘，指下可以摸到颈总动脉的搏动。一次只摸一侧。"
+   },
+   "safety": {
+    "en": "The common carotid artery lies directly under the point, with the internal jugular vein and the vagus nerve beside it. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "颈总动脉就在本穴下方，旁边是颈内静脉和迷走神经。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-kenhub-scm",
+    "m-tma-scm",
+    "m-radiopaedia-scm"
+   ]
+  },
+  {
+   "id": "gb20",
+   "code": "GB20",
+   "name": {
+    "en": "Fengchi",
+    "zh": "风池"
+   },
+   "location": {
+    "en": "Gallbladder Meridian of Foot-Shaoyang. WHO 2008: In the anterior region of the neck, inferior to the occipital bone, in the depression between the origins of sternocleidomastoid and the trapezius muscles. Note (translation of GB/T 12346-2021): on both sides below the occipital bone, level with GV16, in the depression between the sternocleidomastoid and the trapezius.",
+    "zh": "足少阳胆经。在项部，枕骨之下，胸锁乳突肌上端与斜方肌上端之间的凹陷中。注：项部枕骨下两侧，横平风府（GV16），胸锁乳突肌与斜方肌两肌之间凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the gap between the upper ends of the sternocleidomastoid and the trapezius; the splenius capitis; the semispinalis capitis; and, deepest, the suboccipital muscles around the suboccipital triangle, which holds the vertebral artery and the suboccipital nerve. The greater occipital nerve and the occipital artery reach the scalp medial to the point, and the lesser occipital nerve passes lateral to it.",
+    "zh": "皮肤和皮下组织；胸锁乳突肌上端与斜方肌上端之间的间隙；头夹肌；头半棘肌；最深处是枕下三角周围的枕下肌，三角内有椎动脉和枕下神经。枕大神经和枕动脉在本穴内侧到达头皮，枕小神经在本穴外侧经过。"
+   },
+   "target": {
+    "en": "The point lies over the splenius capitis and semispinalis capitis and, deep to them, over the upper lateral corner of the suboccipital region. No source used here assigns a named trigger point to GB20 itself.",
+    "zh": "本穴位于头夹肌和头半棘肌表面，其深面对应枕下区的外上角。本章所用资料没有把某个具体触发点对应到风池本身。"
+   },
+   "howToFind": {
+    "en": "Find the mastoid process behind the ear and the midline hollow under the occiput (GV16). Slide a finger along the lower edge of the occipital bone between them. It drops into a hollow between two muscle edges: the sternocleidomastoid laterally and the trapezius medially. Turning the head against resistance makes the edge of the sternocleidomastoid stand out.",
+    "zh": "先找到耳后的乳突和枕骨下正中的凹陷（风府）。手指沿两者之间的枕骨下缘滑动，会落入两条肌缘之间的凹陷：外侧是胸锁乳突肌，内侧是斜方肌。抗阻转头时胸锁乳突肌的边缘会更明显。"
+   },
+   "safety": {
+    "en": "Deep to the point lie the vertebral artery on the posterior arch of the atlas and, further in, the vertebral canal at the foramen magnum. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "本穴深面有位于寰椎后弓上的椎动脉，更深处是枕骨大孔处的椎管。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "a-who2008",
+    "m-kenhub-splenius-capitis",
+    "m-tma-suboccipital",
+    "n-radiopaedia-gon",
+    "v-radiopaedia-vertebral-artery"
+   ]
+  },
+  {
+   "id": "bl10",
+   "code": "BL10",
+   "name": {
+    "en": "Tianzhu",
+    "zh": "天柱"
+   },
+   "location": {
+    "en": "Bladder Meridian of Foot-Taiyang. Translation of GB/T 12346-2021: on the back of the neck, level with the upper border of the spinous process of the second cervical vertebra, in the depression at the lateral border of the trapezius.",
+    "zh": "足太阳膀胱经。在颈后部，横平第2颈椎棘突上际，斜方肌外缘凹陷中。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the lateral edge of the upper trapezius; the splenius capitis; the semispinalis capitis, which the greater occipital nerve pierces a little higher; and, deep to it, the obliquus capitis inferior passing from the spinous process of the axis to the transverse process of the atlas.",
+    "zh": "皮肤和皮下组织；斜方肌上部的外缘；头夹肌；头半棘肌（枕大神经在稍高处穿过它）；其深面是从枢椎棘突走向寰椎横突的头下斜肌。"
+   },
+   "target": {
+    "en": "The point lies over the semispinalis capitis, the thick column beside the midline, at the level of the obliquus capitis inferior. No source used here assigns a named trigger point to BL10 itself.",
+    "zh": "本穴位于中线旁粗厚的头半棘肌表面，平对头下斜肌。本章所用资料没有把某个具体触发点对应到天柱本身。"
+   },
+   "howToFind": {
+    "en": "Find GV15 above the spinous process of the axis. Move sideways across the firm column of muscle beside the midline to its outer edge, where the finger sinks into a hollow.",
+    "zh": "先在枢椎棘突上方找到哑门，再向外越过中线旁那条结实的肌柱，到它的外缘，手指陷入凹陷处即是。"
+   },
+   "safety": {
+    "en": "The greater occipital nerve and the occipital artery cross this region, and the vertebral artery lies deep between the axis and the atlas. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "枕大神经和枕动脉经过这一区域，深面在枢椎与寰椎之间有椎动脉。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "m-elsevier-semispinalis-capitis",
+    "n-radiopaedia-gon",
+    "m-tma-suboccipital",
+    "v-radiopaedia-vertebral-artery"
+   ]
+  },
+  {
+   "id": "gv16",
+   "code": "GV16",
+   "name": {
+    "en": "Fengfu",
+    "zh": "风府"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the back of the neck, directly below the external occipital protuberance, in the depression between the trapezius muscles of the two sides. Note: with the person seated and the head tilted slightly back so that the trapezius relaxes, push a finger upward from the middle of the posterior hairline until it stops at the occipital bone.",
+    "zh": "督脉。在颈后部，枕外隆凸直下，两侧斜方肌之间凹陷中。注：正坐，头稍仰，使项部斜方肌松弛，从项后发际正中上推至枕骨而止即是本穴。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the nuchal ligament in the midline between the two trapezius and semispinalis capitis muscles; the rectus capitis posterior minor on each side; the posterior atlanto-occipital membrane; and, deep to the membrane, the dura and the junction of the brainstem and spinal cord.",
+    "zh": "皮肤和皮下组织；中线上的项韧带，两旁是斜方肌和头半棘肌；两侧的头后小直肌；寰枕后膜；膜的深面是硬脑膜以及脑干与脊髓的交界处。"
+   },
+   "target": {
+    "en": "The point lies in the midline gap between the occipital bone and the posterior arch of the atlas. No muscle belly lies in the midline; the rectus capitis posterior minor lies just beside it.",
+    "zh": "本穴位于枕骨与寰椎后弓之间的中线间隙。中线上没有肌腹，头后小直肌紧邻其两旁。"
+   },
+   "howToFind": {
+    "en": "Follow the note in the standard: slide a finger up the midline from the hairline until the occipital bone stops it. The external occipital protuberance is the bump directly above.",
+    "zh": "按标准的注来取：手指从发际沿中线向上推，被枕骨挡住处即是。枕外隆凸是其正上方的隆起。"
+   },
+   "safety": {
+    "en": "Only the posterior atlanto-occipital membrane and the dura separate this gap from the lower brainstem and upper spinal cord. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "这个间隙与延髓下部和脊髓上端之间只隔着寰枕后膜和硬脑膜。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "j-kenhub-craniovertebral",
+    "m-tma-suboccipital",
+    "m-kenhub-rcp-minor",
+    "b-tma-cervical-spine"
+   ]
+  },
+  {
+   "id": "gv15",
+   "code": "GV15",
+   "name": {
+    "en": "Yamen",
+    "zh": "哑门"
+   },
+   "location": {
+    "en": "Governor Vessel. Translation of GB/T 12346-2021: on the back of the neck, in the depression above the spinous process of the second cervical vertebra, on the posterior midline. Notes: locate GV16 first, then take this point 0.5 cun below it; it is 0.5 cun directly above the middle of the posterior hairline.",
+    "zh": "督脉。在颈后部，第2颈椎棘突上际凹陷中，后正中线上。注1：先定风府（GV16），再于风府（GV16）下0.5寸取本穴。注2：后发际正中直上0.5寸。"
+   },
+   "layers": {
+    "en": "Skin and subcutaneous tissue; the nuchal ligament; the interval between the posterior arch of the atlas and the spinous process and laminae of the axis; and, deep to it, the vertebral canal with the upper spinal cord. The rectus capitis posterior major and the obliquus capitis inferior arise from the spinous process just below.",
+    "zh": "皮肤和皮下组织；项韧带；寰椎后弓与枢椎棘突、椎弓板之间的间隙；其深面是椎管和脊髓上端。头后大直肌和头下斜肌起自正下方的枢椎棘突。"
+   },
+   "target": {
+    "en": "The point lies in the midline between the atlas and the axis, level with the median atlanto-axial joint. No muscle belly lies in the midline.",
+    "zh": "本穴位于寰椎与枢椎之间的中线上，平对寰枢正中关节。中线上没有肌腹。"
+   },
+   "howToFind": {
+    "en": "Feel downward in the midline from the occiput. The atlas has no spinous process, so the first bony point met is the large spinous process of the axis. The point is in the hollow just above it.",
+    "zh": "从枕骨沿中线向下摸。寰椎没有棘突，所以最先摸到的骨点是粗大的枢椎棘突，本穴就在它上方的凹陷中。"
+   },
+   "safety": {
+    "en": "The vertebral canal and the upper spinal cord lie directly deep to the interval between the atlas and the axis. This is a learning reference only and does not indicate needle depth, direction or path.",
+    "zh": "寰椎与枢椎之间的间隙深面就是椎管和脊髓上端。此处仅作学习参照，不表示进针深度、方向或路径。"
+   },
+   "modelPointId": null,
+   "sources": [
+    "a-gbt12346-2021",
+    "b-radiopaedia-atlas",
+    "b-radiopaedia-axis",
+    "m-tma-suboccipital",
+    "b-tma-cervical-spine"
+   ]
+  }
+ ],
+ "page": {
+  "eyebrow": {
+   "en": "DPT study library · Blood supply of the brain, meninges and ventricles chapter",
+   "zh": "DPT 学习知识库 · 脑的血供、脑膜与脑室章节"
+  },
+  "subtitle": {
+   "en": "Four arteries in, three coverings around, one fluid circuit and the sinuses out",
+   "zh": "四条动脉进入、三层膜包裹、一条脑脊液环路，再经静脉窦流出"
+  },
+  "lead": {
+   "en": "Location → nerves → flow → clinic → review",
+   "zh": "位置 → 神经 → 血流 → 临床 → 复习"
+  },
+  "sidebarNote": {
+   "en": "The openings of the skull, the meninges and their spaces, the dural sinuses, the ventricles and cerebrospinal fluid, the carotid and vertebral arteries, the circle of Willis, arterial territories, six clinical problems and five acupoints. This chapter has no muscle cards.",
+   "zh": "颅骨的孔道、脑膜及其间隙、硬脑膜窦、脑室与脑脊液、颈动脉和椎动脉、Willis 环、动脉供血区、六类临床问题和 5 个穴位。本章没有肌肉卡片。"
+  },
+  "footer": {
+   "en": "Skull, vertebrae, neck muscles and neck arteries in the figures are projected from the Z-Anatomy 3D model (CC BY-SA 4.0); the brain, meninges, sinuses and ventricles are drawn by hand.",
+   "zh": "图中的颅骨、椎骨、颈部肌肉和颈部动脉由 Z-Anatomy 3D 模型（CC BY-SA 4.0）投影得到；脑、脑膜、静脉窦和脑室为手工绘制。"
+  }
+ },
+ "modelLinks": []
+}
