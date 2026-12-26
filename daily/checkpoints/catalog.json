@@ -456,6 +456,166 @@
    "path": "daily/checkpoints/tmj/index.html",
    "md": "daily/checkpoints/tmj/checkpoint-tmj-头面部与颞下颌关节.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/tmj/index.html"
+  },
+  {
+   "chapter": "hip",
+   "chapter_name": "Hip joint 髋关节",
+   "out": "checkpoint-hip-髋关节",
+   "title": {
+    "zh": "髋关节：225 个 checkpoint",
+    "en": "Hip joint: 225 checkpoints"
+   },
+   "groups": [
+    [
+     "Hip bone landmarks",
+     "髋骨与标志"
+    ],
+    [
+     "Sciatic foramina, femur",
+     "坐骨孔与股骨"
+    ],
+    [
+     "Joint and ligaments",
+     "关节与韧带"
+    ],
+    [
+     "Groups and gluteals",
+     "五组与臀肌群"
+    ],
+    [
+     "Deep lateral rotators",
+     "深层外旋肌"
+    ],
+    [
+     "Anterior group",
+     "前群"
+    ],
+    [
+     "Adductor group",
+     "内收肌群"
+    ],
+    [
+     "Hamstrings, pes anserinus",
+     "腘绳肌与鹅足"
+    ],
+    [
+     "Levels and plexuses",
+     "节段与神经丛"
+    ],
+    [
+     "Gluteal nerves",
+     "臀上与臀下神经"
+    ],
+    [
+     "Sciatic nerve",
+     "坐骨神经"
+    ],
+    [
+     "Quadratus femoris, obturator internus",
+     "股方肌与闭孔内肌"
+    ],
+    [
+     "Femoral and obturator",
+     "股神经与闭孔神经"
+    ],
+    [
+     "Cutaneous nerve, nerve table",
+     "皮神经与神经表"
+    ],
+    [
+     "Six hip actions",
+     "六个动作"
+    ],
+    [
+     "Line of pull",
+     "拉力线"
+    ],
+    [
+     "Abductor lever",
+     "外展肌杠杆"
+    ],
+    [
+     "Pelvic force couples",
+     "骨盆力偶"
+    ],
+    [
+     "Lumbopelvic rhythm",
+     "腰椎-骨盆节律"
+    ],
+    [
+     "Muscles in gait",
+     "步行中的肌肉"
+    ],
+    [
+     "Two-joint muscles",
+     "双关节肌"
+    ],
+    [
+     "Trendelenburg, FABER, FADIR",
+     "特殊检查（一）"
+    ],
+    [
+     "Thomas, Ober, FAIR",
+     "特殊检查（二）"
+    ],
+    [
+     "Log roll, scour, Ely",
+     "特殊检查（三）"
+    ],
+    [
+     "Hamstring, leg raise, squeeze",
+     "特殊检查（四）"
+    ],
+    [
+     "Trochanteric pain, impingement",
+     "大转子痛与髋撞击"
+    ],
+    [
+     "Strain, groin, deep gluteal",
+     "拉伤、腹股沟痛、深臀"
+    ],
+    [
+     "Osteoarthritis, snapping hip",
+     "骨关节炎与弹响髋"
+    ],
+    [
+     "Gluteal nerve injuries",
+     "臀神经损伤表现"
+    ],
+    [
+     "Sciatic, femoral injuries",
+     "坐骨与股神经损伤"
+    ],
+    [
+     "Obturator, cutaneous injuries",
+     "闭孔与皮神经损伤"
+    ],
+    [
+     "Buttock, posterior thigh points",
+     "臀与股后穴位"
+    ],
+    [
+     "Anterior, lateral, medial points",
+     "股前外内侧穴位"
+    ],
+    [
+     "Palpation sequence",
+     "触诊顺序"
+    ]
+   ],
+   "checkpoints": 225,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/hip/index.html",
+   "md": "daily/checkpoints/hip/checkpoint-hip-髋关节.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/hip/index.html"
   }
  ]
 }

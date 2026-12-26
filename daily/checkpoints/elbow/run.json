@@ -1,0 +1,116 @@
+{
+ "chapter": "elbow",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-26T19:12:11+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/elbow/checkpoints.json",
+    "fingerprint": "33b3e8dfb35abc78"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-26T19:12:11+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/elbow/content.json",
+    "groups": 24,
+    "checkpoints": 137
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-26T19:12:11+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-26T19:12:11+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-26T19:12:11+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-elbow-肘与上臂",
+    "chapters": 24,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "biceps-brachii",
+     "brachialis",
+     "coracobrachialis",
+     "deltoid",
+     "humeral-head",
+     "humerus",
+     "intertubercular-groove",
+     "pectoralis-minor",
+     "scapula",
+     "teres-major",
+     "triceps-brachii",
+     "triceps-long-head"
+    ],
+    "html_bytes": 565788,
+    "chapter": "elbow"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-26T19:12:34+00:00",
+   "evidence": {
+    "say_buttons": 213,
+    "mobile_scroll_width": 390,
+    "views": 84
+   }
+  },
+  "visual_review": {
+   "status": "waiting",
+   "at": "2026-12-26T19:12:34+00:00",
+   "error": [
+    "no visual-review.json newer than qa.json"
+   ]
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:34+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:34+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  }
+ ],
+ "fingerprint": "33b3e8dfb35abc78",
+ "out": "checkpoint-elbow-肘与上臂"
+}

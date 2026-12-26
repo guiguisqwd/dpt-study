@@ -1,0 +1,23 @@
+{
+  "date": null,
+  "out": "checkpoint-elbow-肘与上臂",
+  "chapters": 24,
+  "figure_occurrences": 0,
+  "figures": [],
+  "model_links": [
+    "biceps-brachii",
+    "brachialis",
+    "coracobrachialis",
+    "deltoid",
+    "humeral-head",
+    "humerus",
+    "intertubercular-groove",
+    "pectoralis-minor",
+    "scapula",
+    "teres-major",
+    "triceps-brachii",
+    "triceps-long-head"
+  ],
+  "html_bytes": 565788,
+  "chapter": "elbow"
+}
