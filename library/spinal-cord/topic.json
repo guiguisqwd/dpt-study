@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 1,
+  "id": "spinal-cord",
+  "title": {
+    "en": "Spinal cord and tracts",
+    "zh": "脊髓与传导束"
+  },
+  "summary": {
+    "en": "The spinal cord and its tracts: position in the vertebral canal, meninges, grey and white matter, blood supply, the posterior column, spinothalamic and corticospinal pathways, spinal reflexes, cord injury syndromes and review.",
+    "zh": "脊髓与传导束：在椎管内的位置、脊膜、灰质和白质、血液供应，后索、脊髓丘脑束和皮质脊髓束通路，脊髓反射，脊髓损伤综合征与复习。"
+  },
+  "region": {
+    "en": "Central nervous system",
+    "zh": "中枢神经系统"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "vertebra-l1",
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "vertebra-c7",
+        "name": {
+          "en": "Vertebra C7",
+          "zh": "第 7 颈椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-c7",
+          "left": "skeleton-vertebra-c7"
+        }
+      },
+      {
+        "id": "vertebra-l1",
+        "name": {
+          "en": "Vertebra L1",
+          "zh": "第 1 腰椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-l1",
+          "left": "skeleton-vertebra-l1"
+        }
+      },
+      {
+        "id": "vertebra-l2",
+        "name": {
+          "en": "Vertebra L2",
+          "zh": "第 2 腰椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-l2",
+          "left": "skeleton-vertebra-l2"
+        }
+      },
+      {
+        "id": "vertebra-l4",
+        "name": {
+          "en": "Vertebra L4",
+          "zh": "第 4 腰椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-l4",
+          "left": "skeleton-vertebra-l4"
+        }
+      },
+      {
+        "id": "sacrum",
+        "name": {
+          "en": "Sacrum",
+          "zh": "骶骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-sacrum",
+          "left": "skeleton-sacrum"
+        }
+      },
+      {
+        "id": "coccyx",
+        "name": {
+          "en": "Coccyx",
+          "zh": "尾骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-coccyx",
+          "left": "skeleton-coccyx"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "vertebra-c7",
+      "kind": "bone",
+      "name": {
+        "en": "Vertebra C7",
+        "zh": "第 7 颈椎"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "vertebra-c7",
+      "aliases": [
+        "c7 vertebra",
+        "seventh cervical vertebra",
+        "c7 spinous process"
+      ]
+    },
+    {
+      "id": "vertebra-l1",
+      "kind": "bone",
+      "name": {
+        "en": "Vertebra L1",
+        "zh": "第 1 腰椎"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "vertebra-l1",
+      "aliases": [
+        "l1 vertebra",
+        "first lumbar vertebra"
+      ]
+    },
+    {
+      "id": "vertebra-l2",
+      "kind": "bone",
+      "name": {
+        "en": "Vertebra L2",
+        "zh": "第 2 腰椎"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "vertebra-l2",
+      "aliases": [
+        "l2 vertebra",
+        "second lumbar vertebra",
+        "l2 spinous process"
+      ]
+    },
+    {
+      "id": "vertebra-l4",
+      "kind": "bone",
+      "name": {
+        "en": "Vertebra L4",
+        "zh": "第 4 腰椎"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "vertebra-l4",
+      "aliases": [
+        "l4 vertebra",
+        "fourth lumbar vertebra",
+        "l4 spinous process"
+      ]
+    },
+    {
+      "id": "sacrum",
+      "kind": "bone",
+      "name": {
+        "en": "Sacrum",
+        "zh": "骶骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "coccyx",
+      "kind": "bone",
+      "name": {
+        "en": "Coccyx",
+        "zh": "尾骨"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "coccyx"
+    },
+    {
+      "id": "foramen-magnum",
+      "kind": "landmark",
+      "name": {
+        "en": "Foramen magnum",
+        "zh": "枕骨大孔"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vertebral-canal",
+      "kind": "landmark",
+      "name": {
+        "en": "Vertebral canal",
+        "zh": "椎管"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "intervertebral-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Intervertebral foramen",
+        "zh": "椎间孔"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "c7-spinous-process",
+      "kind": "landmark",
+      "name": {
+        "en": "C7 spinous process",
+        "zh": "第 7 颈椎棘突"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "vertebra-c7"
+    },
+    {
+      "id": "l2-spinous-process",
+      "kind": "landmark",
+      "name": {
+        "en": "L2 spinous process",
+        "zh": "第 2 腰椎棘突"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "vertebra-l2"
+    },
+    {
+      "id": "l4-spinous-process",
+      "kind": "landmark",
+      "name": {
+        "en": "L4 spinous process",
+        "zh": "第 4 腰椎棘突"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "vertebra-l4"
+    },
+    {
+      "id": "sacral-hiatus",
+      "kind": "landmark",
+      "name": {
+        "en": "Sacral hiatus",
+        "zh": "骶管裂孔"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": "sacrum"
+    },
+    {
+      "id": "conus-medullaris",
+      "kind": "landmark",
+      "name": {
+        "en": "Conus medullaris",
+        "zh": "脊髓圆锥"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "conus"
+      ]
+    },
+    {
+      "id": "cauda-equina",
+      "kind": "landmark",
+      "name": {
+        "en": "Cauda equina",
+        "zh": "马尾"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "filum-terminale",
+      "kind": "landmark",
+      "name": {
+        "en": "Filum terminale",
+        "zh": "终丝"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cervical-enlargement",
+      "kind": "landmark",
+      "name": {
+        "en": "Cervical enlargement",
+        "zh": "颈膨大"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lumbosacral-enlargement",
+      "kind": "landmark",
+      "name": {
+        "en": "Lumbosacral enlargement",
+        "zh": "腰骶膨大"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "dorsal-root-ganglion",
+      "kind": "landmark",
+      "name": {
+        "en": "Dorsal root ganglion",
+        "zh": "背根神经节"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-horn",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior horn",
+        "zh": "后角"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-horn",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior horn",
+        "zh": "前角"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-horn",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral horn",
+        "zh": "侧角"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "substantia-gelatinosa",
+      "kind": "landmark",
+      "name": {
+        "en": "Substantia gelatinosa",
+        "zh": "胶状质"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "nucleus-proprius",
+      "kind": "landmark",
+      "name": {
+        "en": "Nucleus proprius",
+        "zh": "固有核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "clarkes-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Clarke's nucleus",
+        "zh": "克拉克核（胸核）"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "intermediolateral-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Intermediolateral nucleus",
+        "zh": "中间外侧核"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "central-canal",
+      "kind": "landmark",
+      "name": {
+        "en": "Central canal",
+        "zh": "中央管"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-white-commissure",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior white commissure",
+        "zh": "白质前连合"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "dura-mater",
+      "kind": "landmark",
+      "name": {
+        "en": "Dura mater",
+        "zh": "硬脊膜"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "arachnoid-mater",
+      "kind": "landmark",
+      "name": {
+        "en": "Arachnoid mater",
+        "zh": "蛛网膜"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pia-mater",
+      "kind": "landmark",
+      "name": {
+        "en": "Pia mater",
+        "zh": "软脊膜"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "denticulate-ligament",
+      "kind": "landmark",
+      "name": {
+        "en": "Denticulate ligament",
+        "zh": "齿状韧带"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "epidural-space",
+      "kind": "landmark",
+      "name": {
+        "en": "Epidural space",
+        "zh": "硬膜外隙"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "subarachnoid-space",
+      "kind": "landmark",
+      "name": {
+        "en": "Subarachnoid space",
+        "zh": "蛛网膜下隙"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lumbar-cistern",
+      "kind": "landmark",
+      "name": {
+        "en": "Lumbar cistern",
+        "zh": "终池"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-spinal-artery",
+      "kind": "landmark",
+      "name": {
+        "en": "Anterior spinal artery",
+        "zh": "脊髓前动脉"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-spinal-artery",
+      "kind": "landmark",
+      "name": {
+        "en": "Posterior spinal artery",
+        "zh": "脊髓后动脉"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "posterior spinal arteries"
+      ]
+    },
+    {
+      "id": "artery-of-adamkiewicz",
+      "kind": "landmark",
+      "name": {
+        "en": "Artery of Adamkiewicz",
+        "zh": "Adamkiewicz 动脉（大前根动脉）"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "dorsal-root",
+      "kind": "nerve",
+      "name": {
+        "en": "Dorsal root",
+        "zh": "后根"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ventral-root",
+      "kind": "nerve",
+      "name": {
+        "en": "Ventral root",
+        "zh": "前根"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "spinal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Spinal nerve",
+        "zh": "脊神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "fasciculus-gracilis",
+      "kind": "nerve",
+      "name": {
+        "en": "Fasciculus gracilis",
+        "zh": "薄束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "fasciculus-cuneatus",
+      "kind": "nerve",
+      "name": {
+        "en": "Fasciculus cuneatus",
+        "zh": "楔束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-lemniscus",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial lemniscus",
+        "zh": "内侧丘系"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lissauers-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Lissauer's tract",
+        "zh": "Lissauer 束（背外侧束）"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "spinothalamic-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Spinothalamic tract",
+        "zh": "脊髓丘脑束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "posterior-spinocerebellar-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Posterior spinocerebellar tract",
+        "zh": "脊髓小脑后束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-spinocerebellar-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Anterior spinocerebellar tract",
+        "zh": "脊髓小脑前束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-corticospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Lateral corticospinal tract",
+        "zh": "皮质脊髓侧束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "anterior-corticospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Anterior corticospinal tract",
+        "zh": "皮质脊髓前束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "rubrospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Rubrospinal tract",
+        "zh": "红核脊髓束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "reticulospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Reticulospinal tract",
+        "zh": "网状脊髓束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "reticulospinal tracts"
+      ]
+    },
+    {
+      "id": "vestibulospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Vestibulospinal tract",
+        "zh": "前庭脊髓束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "vestibulospinal tracts"
+      ]
+    },
+    {
+      "id": "tectospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Tectospinal tract",
+        "zh": "顶盖脊髓束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv16",
+      "kind": "acupoint",
+      "name": {
+        "en": "Fengfu",
+        "zh": "风府"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv15",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yamen",
+        "zh": "哑门"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv14",
+      "kind": "acupoint",
+      "name": {
+        "en": "Dazhui",
+        "zh": "大椎"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv4",
+      "kind": "acupoint",
+      "name": {
+        "en": "Mingmen",
+        "zh": "命门"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv3",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yaoyangguan",
+        "zh": "腰阳关"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv2",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yaoshu",
+        "zh": "腰俞"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    }
+  ]
+}
