@@ -291,6 +291,24 @@ class TopicTests(unittest.TestCase):
         self.assertTrue(any('unknown source' in e for e in errors))
         self.assertIn('QA pending: layoutMobile', errors)
 
+    def test_chapter_without_muscles_must_declare_it(self):
+        """CH-04: an empty muscles list passes only with a noMuscleCards statement, and the two cannot be combined."""
+        m, c, path = self.completed_fixture()
+        muscles = c['muscles']
+        c['muscles'] = []
+        c['diagrams'][0]['labels'] = [{'kind': 'structure', 'text': pair('Origin: test site', '起点：测试部位')}]
+        m['structures'] = [{'id': 'test-landmark', 'kind': 'landmark', 'name': pair('Test landmark', '测试标志'), 'chapters': ['anatomy'], 'modelTermId': None}]
+        write_json(path / 'pronunciation.json', {'terms': {'Test landmark': ['/tɛst ˈlændmɑːrk/', 'TEST LAND-mark', 'https://www.merriam-webster.com/dictionary/landmark']}})
+        self.assertIn('Muscle attachment/course records are missing', validate(m, c, path, self.models)[0])
+        c['noMuscleCards'] = pair('This test chapter covers nuclei and tracts and has no muscles.', '这个测试章节讲核团和纤维束，没有肌肉。')
+        self.assertEqual(validate(m, c, path, self.models)[0], [])
+        c['noMuscleCards'] = pair('', '')
+        self.assertTrue(any('noMuscleCards' in e for e in validate(m, c, path, self.models)[0]))
+        c['noMuscleCards'] = pair('This test chapter has no muscles.', '这个测试章节没有肌肉。')
+        c['muscles'] = muscles
+        m['structures'].append({'id': 'supraspinatus', 'kind': 'muscle', 'name': pair('Supraspinatus', '冈上肌'), 'chapters': ['anatomy'], 'modelTermId': 'supraspinatus'})
+        self.assertIn('noMuscleCards is declared, but the chapter has muscle records', validate(m, c, path, self.models)[0])
+
     def test_invalid_source_url_and_impossible_review_date_fail(self):
         m, c, path = self.completed_fixture()
         c['sources'][0]['url'] = 'https://['

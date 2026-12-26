@@ -573,7 +573,12 @@ def validate(manifest, content, topic_dir, models=None, root=ROOT, published_ove
         for i, block in enumerate(section.get('blocks', [])):
             if not isinstance(block, dict): fail(label + ': blocks must be objects'); continue
             check_block(block, label + '.block' + str(i))
-    require(bool(content['muscles']), 'Muscle attachment/course records are missing')
+    # CH-04: a chapter with no muscles (neuroanatomy, for example) says so in noMuscleCards instead of leaving muscles empty.
+    if content.get('noMuscleCards') is not None:
+        bi(content['noMuscleCards'], 'noMuscleCards')
+        if content['muscles']: fail('noMuscleCards is declared, but the chapter has muscle records')
+    else:
+        require(bool(content['muscles']), 'Muscle attachment/course records are missing')
     seen_muscles = set()
     for muscle in content['muscles']:
         mid = muscle.get('id')
