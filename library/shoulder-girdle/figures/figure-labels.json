@@ -1,0 +1,601 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Acromial end of the clavicle",
+    "zh": "锁骨肩峰端"
+   },
+   {
+    "en": "Acromion",
+    "zh": "肩峰"
+   },
+   {
+    "en": "Trapezoid line",
+    "zh": "斜方线"
+   },
+   {
+    "en": "Conoid tubercle",
+    "zh": "锥状结节"
+   },
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Sternal end of the clavicle",
+    "zh": "锁骨胸骨端"
+   },
+   {
+    "en": "Jugular notch",
+    "zh": "颈静脉切迹"
+   },
+   {
+    "en": "Clavicular notch of the manubrium",
+    "zh": "胸骨柄锁切迹"
+   },
+   {
+    "en": "Impression for the costoclavicular ligament",
+    "zh": "肋锁韧带压迹"
+   },
+   {
+    "en": "Subclavian groove",
+    "zh": "锁骨下肌沟"
+   },
+   {
+    "en": "Superior angle of the scapula",
+    "zh": "肩胛骨上角"
+   },
+   {
+    "en": "Root of the spine of the scapula",
+    "zh": "肩胛冈根部"
+   },
+   {
+    "en": "Medial border of the scapula",
+    "zh": "肩胛骨内侧缘"
+   },
+   {
+    "en": "Inferior angle of the scapula",
+    "zh": "肩胛骨下角"
+   },
+   {
+    "en": "Spine of the scapula",
+    "zh": "肩胛冈"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Acromioclavicular ligament",
+    "zh": "肩锁韧带"
+   },
+   {
+    "en": "Acromioclavicular joint",
+    "zh": "肩锁关节"
+   },
+   {
+    "en": "Clavicle",
+    "zh": "锁骨"
+   },
+   {
+    "en": "Sternoclavicular joint",
+    "zh": "胸锁关节"
+   },
+   {
+    "en": "Interclavicular ligament",
+    "zh": "锁骨间韧带"
+   },
+   {
+    "en": "Coraco-acromial ligament",
+    "zh": "喙肩韧带"
+   },
+   {
+    "en": "Trapezoid ligament",
+    "zh": "斜方韧带"
+   },
+   {
+    "en": "Conoid ligament",
+    "zh": "锥状韧带"
+   },
+   {
+    "en": "Costoclavicular ligament",
+    "zh": "肋锁韧带"
+   },
+   {
+    "en": "Anterior sternoclavicular ligament",
+    "zh": "胸锁前韧带"
+   },
+   {
+    "en": "Articular disc (inside the joint)",
+    "zh": "关节盘（在关节内）"
+   }
+  ]
+ },
+ "03": {
+  "oi": [
+   {
+    "muscleId": "trapezius",
+    "originEn": "superior nuchal line, external occipital protuberance, nuchal ligament, spinous processes of T1–T12",
+    "originZh": "上项线、枕外隆凸、项韧带、T1–T12 棘突",
+    "insertionEn": "lateral third of the clavicle, acromion and spine of the scapula",
+    "insertionZh": "锁骨外侧三分之一、肩峰和肩胛冈"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Superior nuchal line",
+    "zh": "上项线"
+   },
+   {
+    "en": "External occipital protuberance",
+    "zh": "枕外隆凸"
+   },
+   {
+    "en": "Nuchal ligament, down to C7",
+    "zh": "项韧带，向下到 C7"
+   },
+   {
+    "en": "Spinous processes T1–T4",
+    "zh": "T1–T4 棘突"
+   },
+   {
+    "en": "Spinous processes T4–T12",
+    "zh": "T4–T12 棘突"
+   },
+   {
+    "en": "Descending part (upper fibres)",
+    "zh": "降部（上部纤维）"
+   },
+   {
+    "en": "Lateral third of the clavicle",
+    "zh": "锁骨外侧三分之一"
+   },
+   {
+    "en": "Acromion and spine of the scapula",
+    "zh": "肩峰和肩胛冈"
+   },
+   {
+    "en": "Transverse part (middle fibres)",
+    "zh": "横部（中部纤维）"
+   },
+   {
+    "en": "Medial end of the spine of the scapula",
+    "zh": "肩胛冈内侧端"
+   },
+   {
+    "en": "Ascending part (lower fibres)",
+    "zh": "升部（下部纤维）"
+   }
+  ]
+ },
+ "04": {
+  "oi": [
+   {
+    "muscleId": "levator-scapulae",
+    "originEn": "transverse processes of C1–C4",
+    "originZh": "C1–C4 横突",
+    "insertionEn": "medial border, superior angle to root of the spine",
+    "insertionZh": "内侧缘，上角至肩胛冈根部"
+   },
+   {
+    "muscleId": "rhomboid-minor",
+    "originEn": "nuchal ligament, spinous processes of C7–T1",
+    "originZh": "项韧带、C7–T1 棘突",
+    "insertionEn": "medial border at the root of the spine",
+    "insertionZh": "内侧缘，肩胛冈根部"
+   },
+   {
+    "muscleId": "rhomboid-major",
+    "originEn": "spinous processes of T2–T5",
+    "originZh": "T2–T5 棘突",
+    "insertionEn": "medial border, root of the spine to inferior angle",
+    "insertionZh": "内侧缘，肩胛冈根部至下角"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Transverse processes C1–C4",
+    "zh": "C1–C4 横突"
+   },
+   {
+    "en": "Nuchal ligament, spinous processes C7–T1",
+    "zh": "项韧带、C7–T1 棘突"
+   },
+   {
+    "en": "Spinous processes T2–T5",
+    "zh": "T2–T5 棘突"
+   },
+   {
+    "en": "Levator scapulae",
+    "zh": "肩胛提肌"
+   },
+   {
+    "en": "Superior angle to the root of the spine",
+    "zh": "上角至肩胛冈根部"
+   },
+   {
+    "en": "Rhomboid minor",
+    "zh": "小菱形肌"
+   },
+   {
+    "en": "Medial border at the root of the spine",
+    "zh": "内侧缘，肩胛冈根部"
+   },
+   {
+    "en": "Rhomboid major",
+    "zh": "大菱形肌"
+   },
+   {
+    "en": "Medial border, root of the spine to inferior angle",
+    "zh": "内侧缘，肩胛冈根部至下角"
+   }
+  ]
+ },
+ "05": {
+  "oi": [
+   {
+    "muscleId": "serratus-anterior",
+    "originEn": "outer surfaces of ribs 1 to 8 or 9",
+    "originZh": "第 1 至 8 或 9 肋的外面",
+    "insertionEn": "costal surface of the medial border of the scapula, superior angle to inferior angle",
+    "insertionZh": "肩胛骨内侧缘的肋面，自上角至下角"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Superior angle: upper slips",
+    "zh": "上角：上部肌齿"
+   },
+   {
+    "en": "Medial border, costal surface",
+    "zh": "内侧缘肋面"
+   },
+   {
+    "en": "Scapula (outline)",
+    "zh": "肩胛骨（轮廓）"
+   },
+   {
+    "en": "Inferior angle: lower slips, the strongest",
+    "zh": "下角：下部肌齿，最强"
+   },
+   {
+    "en": "Ribs 1 to 8 or 9, outer surfaces",
+    "zh": "第 1 至 8 或 9 肋外面"
+   },
+   {
+    "en": "Serratus anterior",
+    "zh": "前锯肌"
+   },
+   {
+    "en": "Long thoracic nerve (C5–C7)",
+    "zh": "胸长神经（C5–C7）"
+   }
+  ]
+ },
+ "06": {
+  "oi": [
+   {
+    "muscleId": "pectoralis-minor",
+    "originEn": "anterior surfaces of ribs 3 to 5",
+    "originZh": "第 3 至 5 肋前面",
+    "insertionEn": "coracoid process of the scapula",
+    "insertionZh": "肩胛骨喙突"
+   },
+   {
+    "muscleId": "subclavius",
+    "originEn": "junction of the first rib and its costal cartilage",
+    "originZh": "第 1 肋与肋软骨交界处",
+    "insertionEn": "groove on the inferior surface of the clavicle",
+    "insertionZh": "锁骨下面的锁骨下肌沟"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Humerus",
+    "zh": "肱骨"
+   },
+   {
+    "en": "Subclavian groove of the clavicle",
+    "zh": "锁骨的锁骨下肌沟"
+   },
+   {
+    "en": "Subclavius",
+    "zh": "锁骨下肌"
+   },
+   {
+    "en": "First rib and its costal cartilage",
+    "zh": "第 1 肋与肋软骨交界"
+   },
+   {
+    "en": "Ribs 3 to 5, near the costal cartilages",
+    "zh": "第 3 至 5 肋，近肋软骨处"
+   }
+  ]
+ },
+ "07": {
+  "oi": [
+   {
+    "muscleId": "pectoralis-major",
+    "originEn": "medial half of the clavicle, sternum and costal cartilages 1–6, rectus sheath",
+    "originZh": "锁骨内侧半、胸骨和第 1–6 肋软骨、腹直肌鞘",
+    "insertionEn": "lateral lip of the intertubercular sulcus of the humerus",
+    "insertionZh": "肱骨结节间沟外侧唇"
+   },
+   {
+    "muscleId": "latissimus-dorsi",
+    "originEn": "spinous processes T7–T12, thoracolumbar fascia, iliac crest, ribs 9–12, inferior angle of the scapula",
+    "originZh": "T7–T12 棘突、胸腰筋膜、髂嵴、第 9–12 肋、肩胛骨下角",
+    "insertionEn": "floor of the intertubercular sulcus of the humerus (on the front of the bone)",
+    "insertionZh": "肱骨结节间沟的沟底（在骨的前面）"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Lateral lip of the intertubercular sulcus",
+    "zh": "结节间沟外侧唇"
+   },
+   {
+    "en": "Clavicular head",
+    "zh": "锁骨头"
+   },
+   {
+    "en": "Sternocostal head",
+    "zh": "胸肋头"
+   },
+   {
+    "en": "Abdominal part",
+    "zh": "腹部"
+   },
+   {
+    "en": "Medial half of the clavicle",
+    "zh": "锁骨内侧半"
+   },
+   {
+    "en": "Sternum, costal cartilages 1–6",
+    "zh": "胸骨和第 1–6 肋软骨"
+   },
+   {
+    "en": "Rectus sheath",
+    "zh": "腹直肌鞘"
+   },
+   {
+    "en": "Intertubercular sulcus (front)",
+    "zh": "结节间沟沟底（在前面）"
+   },
+   {
+    "en": "Spinous processes T7–T12",
+    "zh": "T7–T12 棘突"
+   },
+   {
+    "en": "Inferior angle of scapula",
+    "zh": "肩胛骨下角"
+   },
+   {
+    "en": "Ribs 9–12",
+    "zh": "第 9–12 肋"
+   },
+   {
+    "en": "Thoracolumbar fascia",
+    "zh": "胸腰筋膜"
+   },
+   {
+    "en": "Iliac crest, posterior third",
+    "zh": "髂嵴后三分之一"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Accessory nerve (cranial nerve XI)",
+    "zh": "副神经（第 XI 对脑神经）"
+   },
+   {
+    "en": "C5 root of the brachial plexus",
+    "zh": "臂丛的 C5 根"
+   },
+   {
+    "en": "Dorsal scapular nerve (C5)",
+    "zh": "肩胛背神经（C5）"
+   },
+   {
+    "en": "Levator scapulae",
+    "zh": "肩胛提肌"
+   },
+   {
+    "en": "Trapezius (outline)",
+    "zh": "斜方肌（轮廓）"
+   },
+   {
+    "en": "Rhomboid minor",
+    "zh": "小菱形肌"
+   },
+   {
+    "en": "Rhomboid major",
+    "zh": "大菱形肌"
+   },
+   {
+    "en": "Leaves the skull through the jugular foramen.",
+    "zh": "经颈静脉孔出颅。"
+   },
+   {
+    "en": "Supplies sternocleidomastoid.",
+    "zh": "支配胸锁乳突肌。"
+   },
+   {
+    "en": "Crosses the posterior triangle of the neck close to the surface.",
+    "zh": "在颈后三角的浅层穿过。"
+   },
+   {
+    "en": "Enters the deep surface of trapezius.",
+    "zh": "进入斜方肌深面。"
+   },
+   {
+    "en": "Leaves the C5 root.",
+    "zh": "自 C5 根发出。"
+   },
+   {
+    "en": "Pierces the middle scalene muscle.",
+    "zh": "穿过中斜角肌。"
+   },
+   {
+    "en": "Runs down deep to levator scapulae.",
+    "zh": "在肩胛提肌深面下行。"
+   },
+   {
+    "en": "Runs along the deep surface of the rhomboids near the medial border.",
+    "zh": "沿菱形肌深面、靠近内侧缘下行。"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Long thoracic nerve (C5–C7)",
+    "zh": "胸长神经（C5–C7）"
+   },
+   {
+    "en": "Serratus anterior",
+    "zh": "前锯肌"
+   },
+   {
+    "en": "Thoracodorsal nerve (C6–C8)",
+    "zh": "胸背神经（C6–C8）"
+   },
+   {
+    "en": "Latissimus dorsi",
+    "zh": "背阔肌"
+   },
+   {
+    "en": "Axillary artery",
+    "zh": "腋动脉"
+   },
+   {
+    "en": "Lateral pectoral nerve (C5–C7)",
+    "zh": "胸外侧神经（C5–C7）"
+   },
+   {
+    "en": "Medial pectoral nerve (C8–T1)",
+    "zh": "胸内侧神经（C8–T1）"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Pectoralis major (outline)",
+    "zh": "胸大肌（轮廓）"
+   },
+   {
+    "en": "Leaves the C5, C6 and C7 roots.",
+    "zh": "自 C5、C6、C7 根发出。"
+   },
+   {
+    "en": "Descends behind the brachial plexus and crosses the first and second ribs.",
+    "zh": "在臂丛后方下行，越过第 1、2 肋。"
+   },
+   {
+    "en": "Runs down the outer surface of serratus anterior.",
+    "zh": "沿前锯肌外面下行。"
+   },
+   {
+    "en": "Near the eighth or ninth rib only skin and fascia cover it.",
+    "zh": "在第 8 或 9 肋附近只有皮肤和筋膜覆盖。"
+   },
+   {
+    "en": "Leaves the posterior cord in the axilla.",
+    "zh": "在腋窝自后束发出。"
+   },
+   {
+    "en": "Runs down the posterior wall of the axilla with the thoracodorsal artery.",
+    "zh": "与胸背动脉一起沿腋窝后壁下行。"
+   },
+   {
+    "en": "Enters the deep surface of latissimus dorsi.",
+    "zh": "进入背阔肌深面。"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Descending part of trapezius pulls the acromion and the lateral end of the clavicle up and in.",
+    "zh": "斜方肌降部把肩峰和锁骨外侧端向内上拉。"
+   },
+   {
+    "en": "Ascending part of trapezius pulls the root of the spine of the scapula down and in.",
+    "zh": "斜方肌升部把肩胛冈根部向内下拉。"
+   },
+   {
+    "en": "Lower part of serratus anterior pulls the inferior angle forward and out around the chest.",
+    "zh": "前锯肌下部把下角沿胸壁向前外拉。"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Spinous process of C7",
+    "zh": "C7 棘突"
+   },
+   {
+    "en": "SI14 Jianwaishu",
+    "zh": "肩外俞"
+   },
+   {
+    "en": "3 cun line (medial border)",
+    "zh": "3 寸线（内侧缘）"
+   },
+   {
+    "en": "BL43 Gaohuang",
+    "zh": "膏肓"
+   },
+   {
+    "en": "GB21 Jianjing",
+    "zh": "肩井"
+   },
+   {
+    "en": "Lateral point of the acromion",
+    "zh": "肩峰最外侧点"
+   },
+   {
+    "en": "LI16 Jugu",
+    "zh": "巨骨"
+   },
+   {
+    "en": "TE15 Tianliao",
+    "zh": "天髎"
+   },
+   {
+    "en": "SI13 Quyuan",
+    "zh": "曲垣"
+   },
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "LU2 Yunmen",
+    "zh": "云门"
+   },
+   {
+    "en": "LU1 Zhongfu",
+    "zh": "中府"
+   }
+  ]
+ }
+}
