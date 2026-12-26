@@ -616,6 +616,126 @@
    "path": "daily/checkpoints/hip/index.html",
    "md": "daily/checkpoints/hip/checkpoint-hip-髋关节.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/hip/index.html"
+  },
+  {
+   "chapter": "elbow",
+   "chapter_name": "Elbow and arm 肘与上臂",
+   "out": "checkpoint-elbow-肘与上臂",
+   "title": {
+    "zh": "肘与上臂：137 个 checkpoint",
+    "en": "Elbow and arm: 137 checkpoints"
+   },
+   "groups": [
+    [
+     "Bones and landmarks",
+     "骨与骨性标志"
+    ],
+    [
+     "Joint and capsule",
+     "关节与关节囊"
+    ],
+    [
+     "Elbow ligaments",
+     "肘部韧带"
+    ],
+    [
+     "Biceps, coracobrachialis",
+     "肱二头肌与喙肱肌"
+    ],
+    [
+     "Brachialis, brachioradialis",
+     "肱肌与肱桡肌"
+    ],
+    [
+     "Triceps and anconeus",
+     "肱三头肌与肘肌"
+    ],
+    [
+     "Forearm rotators",
+     "前臂旋转肌"
+    ],
+    [
+     "Four nerves overview",
+     "四条神经总览"
+    ],
+    [
+     "Musculocutaneous and median",
+     "肌皮与正中神经"
+    ],
+    [
+     "Radial and ulnar",
+     "桡神经与尺神经"
+    ],
+    [
+     "Cubital fossa",
+     "肘窝"
+    ],
+    [
+     "Reflexes and skin",
+     "反射与皮肤"
+    ],
+    [
+     "Axes and ranges",
+     "运动轴与范围"
+    ],
+    [
+     "Flexion and extension",
+     "屈伸与拉力线"
+    ],
+    [
+     "Pronation and supination",
+     "旋前与旋后"
+    ],
+    [
+     "Elbow stability",
+     "肘的稳定"
+    ],
+    [
+     "Tendons and ligaments",
+     "肌腱痛与韧带伤"
+    ],
+    [
+     "Ulnar and radial entrapments",
+     "尺、桡神经卡压"
+    ],
+    [
+     "Median nerve entrapments",
+     "正中神经卡压"
+    ],
+    [
+     "Common injuries",
+     "常见损伤"
+    ],
+    [
+     "Special tests",
+     "特殊检查"
+    ],
+    [
+     "Short examination",
+     "简要检查"
+    ],
+    [
+     "Elbow acupoints 1",
+     "肘部穴位（一）"
+    ],
+    [
+     "Elbow acupoints 2",
+     "肘部穴位（二）"
+    ]
+   ],
+   "checkpoints": 137,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/elbow/index.html",
+   "md": "daily/checkpoints/elbow/checkpoint-elbow-肘与上臂.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/elbow/index.html"
   }
  ]
 }

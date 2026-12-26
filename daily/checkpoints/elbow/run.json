@@ -3,15 +3,15 @@
  "steps": {
   "author": {
    "status": "done",
-   "at": "2026-12-26T19:12:11+00:00",
+   "at": "2026-12-26T19:23:29+00:00",
    "evidence": {
     "source": "daily/checkpoints/elbow/checkpoints.json",
-    "fingerprint": "33b3e8dfb35abc78"
+    "fingerprint": "c51f3fa83dcd98b2"
    }
   },
   "compile": {
    "status": "done",
-   "at": "2026-12-26T19:12:11+00:00",
+   "at": "2026-12-26T19:23:29+00:00",
    "evidence": {
     "content": "daily/checkpoints/elbow/content.json",
     "groups": 24,
@@ -20,19 +20,19 @@
   },
   "figures": {
    "status": "done",
-   "at": "2026-12-26T19:12:11+00:00",
+   "at": "2026-12-26T19:23:29+00:00",
    "evidence": {
     "svgs": []
    }
   },
   "validate": {
    "status": "done",
-   "at": "2026-12-26T19:12:11+00:00",
+   "at": "2026-12-26T19:23:29+00:00",
    "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
   },
   "build": {
    "status": "done",
-   "at": "2026-12-26T19:12:11+00:00",
+   "at": "2026-12-26T19:23:29+00:00",
    "evidence": {
     "date": null,
     "out": "checkpoint-elbow-肘与上臂",
@@ -53,13 +53,13 @@
      "triceps-brachii",
      "triceps-long-head"
     ],
-    "html_bytes": 565788,
+    "html_bytes": 565852,
     "chapter": "elbow"
    }
   },
   "qa": {
    "status": "done",
-   "at": "2026-12-26T19:12:34+00:00",
+   "at": "2026-12-26T19:23:47+00:00",
    "evidence": {
     "say_buttons": 213,
     "mobile_scroll_width": 390,
@@ -67,11 +67,24 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-26T19:12:34+00:00",
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   "status": "done",
+   "at": "2026-12-26T19:24:44+00:00",
+   "evidence": {
+    "viewed": 84,
+    "notes": "All 84 screenshots were opened one by one. Checked: header and title, the Passed counter, the three how-to tiles, 24 numbered groups each with heading, goal box, cards and a filled pronunciation table, every answer collapsed, English before Chinese, no raw markup, empty cells, overlap or clipping; id runs A01-A08 ... X01-X06 = 137 with no gap or repeat; the phone-width top has no sideways overflow. The first pass found one defect in two footers (below); after the stylesheet fix the pack was rebu",
+    "fixed": [
+     "Footer 'Next: ...' sentences of groups 03 and 04: a 3D-linked muscle name inside the sentence was printed bold (and would drop to its own line on a phone) because the footer link style also applied to it; added a rule to daily/engine/templates/reading.css so links inside the sentence keep the sentence style"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-26T19:24:44+00:00",
+   "evidence": {
+    "entries": 6,
+    "checkpoints": 945,
+    "page": "site/public/daily/checkpoints/elbow/index.html"
+   }
   }
  },
  "history": [
@@ -109,8 +122,58 @@
    "at": "2026-12-26T19:12:34+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:22:28+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:47+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:47+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:24:44+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:24:44+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
- "fingerprint": "33b3e8dfb35abc78",
+ "fingerprint": "c51f3fa83dcd98b2",
  "out": "checkpoint-elbow-肘与上臂"
 }
