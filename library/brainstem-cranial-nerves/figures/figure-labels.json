@@ -1,0 +1,868 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "CN III, oculomotor nerve",
+    "zh": "CN III 动眼神经"
+   },
+   {
+    "en": "CN IV, trochlear nerve (comes round from the back)",
+    "zh": "CN IV 滑车神经（从背侧绕到前面）"
+   },
+   {
+    "en": "CN V, trigeminal nerve",
+    "zh": "CN V 三叉神经"
+   },
+   {
+    "en": "CN VI, abducens nerve",
+    "zh": "CN VI 展神经"
+   },
+   {
+    "en": "CN VII, facial nerve",
+    "zh": "CN VII 面神经"
+   },
+   {
+    "en": "CN VIII, vestibulocochlear nerve",
+    "zh": "CN VIII 前庭蜗神经"
+   },
+   {
+    "en": "CN IX, glossopharyngeal nerve",
+    "zh": "CN IX 舌咽神经"
+   },
+   {
+    "en": "CN X, vagus nerve",
+    "zh": "CN X 迷走神经"
+   },
+   {
+    "en": "CN XI, accessory nerve (spinal root climbs from the cervical cord)",
+    "zh": "CN XI 副神经（脊髓根自颈髓上行）"
+   },
+   {
+    "en": "CN XII, hypoglossal nerve",
+    "zh": "CN XII 舌下神经"
+   },
+   {
+    "en": "Cerebral peduncle",
+    "zh": "大脑脚"
+   },
+   {
+    "en": "Interpeduncular fossa",
+    "zh": "脚间窝"
+   },
+   {
+    "en": "Pons",
+    "zh": "脑桥"
+   },
+   {
+    "en": "Middle cerebellar peduncle (cut)",
+    "zh": "小脑中脚（切断）"
+   },
+   {
+    "en": "Cerebellopontine angle",
+    "zh": "脑桥小脑角"
+   },
+   {
+    "en": "Olive",
+    "zh": "橄榄"
+   },
+   {
+    "en": "Pyramid",
+    "zh": "锥体"
+   },
+   {
+    "en": "Pyramidal decussation",
+    "zh": "锥体交叉"
+   },
+   {
+    "en": "Spinal cord",
+    "zh": "脊髓"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Edinger-Westphal nucleus (CN III)",
+    "zh": "动眼神经副核（CN III）"
+   },
+   {
+    "en": "Oculomotor nucleus (CN III)",
+    "zh": "动眼神经核（CN III）"
+   },
+   {
+    "en": "Trochlear nucleus (CN IV)",
+    "zh": "滑车神经核（CN IV）"
+   },
+   {
+    "en": "Trigeminal motor nucleus (CN V)",
+    "zh": "三叉神经运动核（CN V）"
+   },
+   {
+    "en": "Abducens nucleus (CN VI)",
+    "zh": "展神经核（CN VI）"
+   },
+   {
+    "en": "Facial nucleus (CN VII)",
+    "zh": "面神经核（CN VII）"
+   },
+   {
+    "en": "Superior and inferior salivatory nuclei (CN VII, IX)",
+    "zh": "上、下泌涎核（CN VII、IX）"
+   },
+   {
+    "en": "Dorsal motor nucleus of the vagus (CN X)",
+    "zh": "迷走神经背核（CN X）"
+   },
+   {
+    "en": "Hypoglossal nucleus (CN XII)",
+    "zh": "舌下神经核（CN XII）"
+   },
+   {
+    "en": "Nucleus ambiguus (CN IX, X)",
+    "zh": "疑核（CN IX、X）"
+   },
+   {
+    "en": "Superior colliculus",
+    "zh": "上丘"
+   },
+   {
+    "en": "Inferior colliculus",
+    "zh": "下丘"
+   },
+   {
+    "en": "Mesencephalic nucleus (CN V)",
+    "zh": "三叉神经中脑核（CN V）"
+   },
+   {
+    "en": "Principal sensory nucleus (CN V)",
+    "zh": "三叉神经脑桥核（CN V）"
+   },
+   {
+    "en": "Facial colliculus",
+    "zh": "面神经丘"
+   },
+   {
+    "en": "Cochlear nuclei (CN VIII)",
+    "zh": "蜗神经核（CN VIII）"
+   },
+   {
+    "en": "Vestibular nuclei (CN VIII)",
+    "zh": "前庭神经核（CN VIII）"
+   },
+   {
+    "en": "Sulcus limitans",
+    "zh": "界沟"
+   },
+   {
+    "en": "Solitary nucleus (CN VII, IX, X)",
+    "zh": "孤束核（CN VII、IX、X）"
+   },
+   {
+    "en": "Spinal trigeminal nucleus (CN V)",
+    "zh": "三叉神经脊束核（CN V）"
+   }
+  ]
+ },
+ "03": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Corticospinal tract",
+    "zh": "皮质脊髓束"
+   },
+   {
+    "en": "Medial lemniscus",
+    "zh": "内侧丘系"
+   },
+   {
+    "en": "Spinothalamic tract",
+    "zh": "脊髓丘脑束"
+   },
+   {
+    "en": "Medial longitudinal fasciculus",
+    "zh": "内侧纵束"
+   },
+   {
+    "en": "Superior colliculus (tectum)",
+    "zh": "上丘（顶盖）"
+   },
+   {
+    "en": "Cerebral aqueduct and the grey matter around it",
+    "zh": "中脑导水管及其周围灰质"
+   },
+   {
+    "en": "Oculomotor nucleus",
+    "zh": "动眼神经核"
+   },
+   {
+    "en": "Red nucleus",
+    "zh": "红核"
+   },
+   {
+    "en": "Substantia nigra",
+    "zh": "黑质"
+   },
+   {
+    "en": "Crus cerebri",
+    "zh": "大脑脚底"
+   },
+   {
+    "en": "Oculomotor nerve (CN III)",
+    "zh": "动眼神经（CN III）"
+   },
+   {
+    "en": "Fourth ventricle",
+    "zh": "第四脑室"
+   },
+   {
+    "en": "Abducens nucleus, with facial fibres looping over it",
+    "zh": "展神经核，面神经纤维绕过它"
+   },
+   {
+    "en": "Facial nucleus",
+    "zh": "面神经核"
+   },
+   {
+    "en": "Spinal trigeminal nucleus",
+    "zh": "三叉神经脊束核"
+   },
+   {
+    "en": "Basilar pons with pontine nuclei",
+    "zh": "脑桥基底部，内有脑桥核"
+   },
+   {
+    "en": "Facial nerve (CN VII)",
+    "zh": "面神经（CN VII）"
+   },
+   {
+    "en": "Abducens nerve (CN VI)",
+    "zh": "展神经（CN VI）"
+   },
+   {
+    "en": "Hypoglossal nucleus",
+    "zh": "舌下神经核"
+   },
+   {
+    "en": "Dorsal motor nucleus of the vagus",
+    "zh": "迷走神经背核"
+   },
+   {
+    "en": "Solitary nucleus",
+    "zh": "孤束核"
+   },
+   {
+    "en": "Vestibular nuclei",
+    "zh": "前庭神经核"
+   },
+   {
+    "en": "Spinal trigeminal nucleus and tract",
+    "zh": "三叉神经脊束核和脊束"
+   },
+   {
+    "en": "Nucleus ambiguus",
+    "zh": "疑核"
+   },
+   {
+    "en": "Inferior cerebellar peduncle",
+    "zh": "小脑下脚"
+   },
+   {
+    "en": "Inferior olivary nucleus",
+    "zh": "下橄榄核"
+   },
+   {
+    "en": "Hypoglossal nerve (CN XII)",
+    "zh": "舌下神经（CN XII）"
+   }
+  ]
+ },
+ "04": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Cribriform plate: CN I",
+    "zh": "筛板：CN I"
+   },
+   {
+    "en": "Optic canal: CN II",
+    "zh": "视神经管：CN II"
+   },
+   {
+    "en": "Superior orbital fissure: CN III, IV, V1, VI",
+    "zh": "眶上裂：CN III、IV、V1、VI"
+   },
+   {
+    "en": "Foramen rotundum: CN V2",
+    "zh": "圆孔：CN V2"
+   },
+   {
+    "en": "Foramen ovale: CN V3",
+    "zh": "卵圆孔：CN V3"
+   },
+   {
+    "en": "Internal acoustic meatus: CN VII, VIII",
+    "zh": "内耳道：CN VII、VIII"
+   },
+   {
+    "en": "Jugular foramen: CN IX, X, XI",
+    "zh": "颈静脉孔：CN IX、X、XI"
+   },
+   {
+    "en": "Hypoglossal canal: CN XII",
+    "zh": "舌下神经管：CN XII"
+   },
+   {
+    "en": "Foramen magnum: medulla; spinal root of CN XI enters",
+    "zh": "枕骨大孔：延髓；CN XI 脊髓根由此入颅"
+   },
+   {
+    "en": "Anterior cranial fossa (frontal and ethmoid bones)",
+    "zh": "颅前窝（额骨和筛骨）"
+   },
+   {
+    "en": "Lesser wing of the sphenoid bone",
+    "zh": "蝶骨小翼"
+   },
+   {
+    "en": "Middle cranial fossa (sphenoid and temporal bones)",
+    "zh": "颅中窝（蝶骨和颞骨）"
+   },
+   {
+    "en": "Sella turcica (pituitary fossa)",
+    "zh": "蝶鞍（垂体窝）"
+   },
+   {
+    "en": "Petrous part of the temporal bone",
+    "zh": "颞骨岩部"
+   },
+   {
+    "en": "Posterior cranial fossa (temporal and occipital bones)",
+    "zh": "颅后窝（颞骨和枕骨）"
+   }
+  ]
+ },
+ "05": {
+  "oi": [
+   {
+    "muscleId": "levator-palpebrae-superioris",
+    "originEn": "Lesser wing of the sphenoid bone, above and in front of the common tendinous ring",
+    "originZh": "蝶骨小翼，总腱环的前上方",
+    "insertionEn": "Superior tarsus and skin of the upper eyelid",
+    "insertionZh": "上睑板和上睑皮肤"
+   },
+   {
+    "muscleId": "superior-oblique",
+    "originEn": "Body of the sphenoid bone, above and medial to the optic canal, outside the common tendinous ring",
+    "originZh": "蝶骨体，视神经管的内上方，总腱环之外",
+    "insertionEn": "Sclera on the upper, outer and back part of the eyeball, behind the equator",
+    "insertionZh": "眼球后外上部的巩膜，赤道之后"
+   },
+   {
+    "muscleId": "lateral-rectus",
+    "originEn": "Lateral part of the common tendinous ring, with a small slip from the greater wing of the sphenoid bone",
+    "originZh": "总腱环外侧部，另有一小束起自蝶骨大翼",
+    "insertionEn": "Lateral side of the sclera in front of the equator, about 7 mm behind the edge of the cornea",
+    "insertionZh": "赤道前方的眼球外侧巩膜，角膜缘后约 7 mm"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Trochlea (pulley)",
+    "zh": "滑车"
+   },
+   {
+    "en": "Medial wall of the orbit",
+    "zh": "眶内侧壁"
+   },
+   {
+    "en": "Common tendinous ring",
+    "zh": "总腱环"
+   },
+   {
+    "en": "Optic nerve (CN II)",
+    "zh": "视神经（CN II）"
+   },
+   {
+    "en": "Lateral wall of the orbit",
+    "zh": "眶外侧壁"
+   },
+   {
+    "en": "Eyeball",
+    "zh": "眼球"
+   },
+   {
+    "en": "Upper eyelid with the superior tarsus",
+    "zh": "上睑和上睑板"
+   },
+   {
+    "en": "Roof of the orbit",
+    "zh": "眶上壁"
+   },
+   {
+    "en": "Apex of the orbit",
+    "zh": "眶尖"
+   },
+   {
+    "en": "Cornea",
+    "zh": "角膜"
+   }
+  ]
+ },
+ "06": {
+  "oi": [
+   {
+    "muscleId": "masseter",
+    "originEn": "Zygomatic bone and the lower border and deep surface of the zygomatic arch",
+    "originZh": "颧骨以及颧弓的下缘和深面",
+    "insertionEn": "Outer surface of the ramus and angle of the mandible",
+    "insertionZh": "下颌支和下颌角的外侧面"
+   },
+   {
+    "muscleId": "orbicularis-oculi",
+    "originEn": "Nasal part of the frontal bone, frontal process of the maxilla and the medial palpebral ligament",
+    "originZh": "额骨鼻部、上颌骨额突和睑内侧韧带",
+    "insertionEn": "Skin around the orbit and the lateral palpebral ligament",
+    "insertionZh": "眶周皮肤和睑外侧韧带"
+   },
+   {
+    "muscleId": "sternocleidomastoid",
+    "originEn": "Sternal head: upper front of the manubrium of the sternum. Clavicular head: upper surface of the medial third of the clavicle",
+    "originZh": "胸骨头：胸骨柄前面上部。锁骨头：锁骨内侧三分之一的上面",
+    "insertionEn": "Lateral surface of the mastoid process and lateral half of the superior nuchal line",
+    "insertionZh": "乳突外侧面和上项线外侧半"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Zygomatic arch",
+    "zh": "颧弓"
+   },
+   {
+    "en": "Medial palpebral ligament and the medial rim of the orbit",
+    "zh": "睑内侧韧带和眶内侧缘"
+   },
+   {
+    "en": "Mastoid process",
+    "zh": "乳突"
+   },
+   {
+    "en": "Ramus and angle of the mandible",
+    "zh": "下颌支和下颌角"
+   },
+   {
+    "en": "Lower end of sternocleidomastoid, toward the sternum and clavicle (not drawn)",
+    "zh": "胸锁乳突肌下端，走向胸骨和锁骨（未画出）"
+   }
+  ]
+ },
+ "07": {
+  "oi": [
+   {
+    "muscleId": "stylopharyngeus",
+    "originEn": "Medial side of the base of the styloid process of the temporal bone",
+    "originZh": "颞骨茎突根部内侧",
+    "insertionEn": "Wall of the pharynx, blending with the constrictors, and the posterior border of the thyroid cartilage",
+    "insertionZh": "咽壁（与咽缩肌相融合）和甲状软骨后缘"
+   },
+   {
+    "muscleId": "genioglossus",
+    "originEn": "Superior mental spine on the inner surface of the mandible, behind the chin",
+    "originZh": "下颌骨内面颏部后方的上颏棘",
+    "insertionEn": "Whole length of the tongue from tip to root, and the body of the hyoid bone",
+    "insertionZh": "自舌尖到舌根的整个舌体，以及舌骨体"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Styloid process of the temporal bone (skull base drawn by hand)",
+    "zh": "颞骨茎突（颅底为手绘）"
+   },
+   {
+    "en": "Wall of the pharynx (dashed outline)",
+    "zh": "咽壁（虚线轮廓）"
+   },
+   {
+    "en": "Tongue",
+    "zh": "舌"
+   },
+   {
+    "en": "Mandible, cut at the midline of the chin; the superior mental spine is on its inner surface",
+    "zh": "下颌骨（颏部正中切面）；上颏棘在其内面"
+   },
+   {
+    "en": "Body of the hyoid bone",
+    "zh": "舌骨体"
+   },
+   {
+    "en": "Posterior border of the thyroid cartilage",
+    "zh": "甲状软骨后缘"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "CN IV leaves the back of the midbrain, below the inferior colliculus, and curves round it",
+    "zh": "CN IV 从中脑背面、下丘下方出脑，再绕到前面"
+   },
+   {
+    "en": "CN III leaves the front of the midbrain",
+    "zh": "CN III 从中脑腹侧出脑"
+   },
+   {
+    "en": "Posterior cerebral artery (above) and superior cerebellar artery (below)",
+    "zh": "大脑后动脉（上）和小脑上动脉（下）"
+   },
+   {
+    "en": "CN VI leaves at the junction of pons and medulla",
+    "zh": "CN VI 从脑桥和延髓交界处出脑"
+   },
+   {
+    "en": "Tip of the petrous part of the temporal bone",
+    "zh": "颞骨岩部尖"
+   },
+   {
+    "en": "Cavernous sinus: all three nerves",
+    "zh": "海绵窦：三条神经都经过"
+   },
+   {
+    "en": "Superior orbital fissure",
+    "zh": "眶上裂"
+   },
+   {
+    "en": "CN IV to superior oblique",
+    "zh": "CN IV 至上斜肌"
+   },
+   {
+    "en": "CN III, superior division: superior rectus and levator palpebrae superioris",
+    "zh": "CN III 上支：上直肌和上睑提肌"
+   },
+   {
+    "en": "CN III, inferior division: medial rectus, inferior rectus and inferior oblique",
+    "zh": "CN III 下支：内直肌、下直肌和下斜肌"
+   },
+   {
+    "en": "Ciliary ganglion (parasympathetic fibres to the pupil)",
+    "zh": "睫状神经节（至瞳孔的副交感纤维）"
+   },
+   {
+    "en": "CN VI to lateral rectus",
+    "zh": "CN VI 至外直肌"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Facial nucleus",
+    "zh": "面神经核"
+   },
+   {
+    "en": "Abducens nucleus under the facial colliculus",
+    "zh": "展神经核，位于面神经丘深面"
+   },
+   {
+    "en": "CN VIII beside the facial nerve",
+    "zh": "CN VIII 与面神经伴行"
+   },
+   {
+    "en": "Internal acoustic meatus",
+    "zh": "内耳道"
+   },
+   {
+    "en": "Geniculate ganglion",
+    "zh": "膝神经节"
+   },
+   {
+    "en": "Greater petrosal nerve: tears",
+    "zh": "岩大神经：泪液"
+   },
+   {
+    "en": "Nerve to stapedius",
+    "zh": "镫骨肌神经"
+   },
+   {
+    "en": "Chorda tympani: taste and saliva",
+    "zh": "鼓索：味觉和唾液"
+   },
+   {
+    "en": "Stylomastoid foramen",
+    "zh": "茎乳孔"
+   },
+   {
+    "en": "Styloid process",
+    "zh": "茎突"
+   },
+   {
+    "en": "Parotid gland",
+    "zh": "腮腺"
+   },
+   {
+    "en": "Temporal branch",
+    "zh": "颞支"
+   },
+   {
+    "en": "Zygomatic branch",
+    "zh": "颧支"
+   },
+   {
+    "en": "Buccal branch",
+    "zh": "颊支"
+   },
+   {
+    "en": "Marginal mandibular branch",
+    "zh": "下颌缘支"
+   },
+   {
+    "en": "Cervical branch",
+    "zh": "颈支"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Jugular foramen: CN IX, X and XI leave here",
+    "zh": "颈静脉孔：CN IX、X、XI 由此出颅"
+   },
+   {
+    "en": "Hypoglossal canal: CN XII leaves here",
+    "zh": "舌下神经管：CN XII 由此出颅"
+   },
+   {
+    "en": "CN IX to the pharynx, the tonsil and the back third of the tongue",
+    "zh": "CN IX 至咽、腭扁桃体和舌后三分之一"
+   },
+   {
+    "en": "Pharyngeal branch of CN X: pharynx and soft palate",
+    "zh": "CN X 咽支：咽和软腭"
+   },
+   {
+    "en": "CN XII runs forward into the tongue",
+    "zh": "CN XII 向前进入舌"
+   },
+   {
+    "en": "Superior laryngeal nerve (CN X)",
+    "zh": "喉上神经（CN X）"
+   },
+   {
+    "en": "Recurrent laryngeal nerve (CN X) climbs back to the larynx",
+    "zh": "喉返神经（CN X）折返上行至喉"
+   },
+   {
+    "en": "CN X continues to the chest and abdomen",
+    "zh": "CN X 继续下行到胸腔和腹腔"
+   },
+   {
+    "en": "CN XI supplies sternocleidomastoid, then crosses to trapezius",
+    "zh": "CN XI 支配胸锁乳突肌，再行向斜方肌"
+   },
+   {
+    "en": "Sternocleidomastoid",
+    "zh": "胸锁乳突肌"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Left lateral rectus",
+    "zh": "左外直肌"
+   },
+   {
+    "en": "Left abducens nerve (CN VI)",
+    "zh": "左展神经（CN VI）"
+   },
+   {
+    "en": "Left abducens nucleus",
+    "zh": "左展神经核"
+   },
+   {
+    "en": "Gaze centre in the pons (paramedian pontine reticular formation)",
+    "zh": "脑桥凝视中枢（脑桥旁正中网状结构）"
+   },
+   {
+    "en": "Right medial rectus",
+    "zh": "右内直肌"
+   },
+   {
+    "en": "Right oculomotor nerve (CN III)",
+    "zh": "右动眼神经（CN III）"
+   },
+   {
+    "en": "Right oculomotor nucleus, medial rectus part",
+    "zh": "右动眼神经核的内直肌部分"
+   },
+   {
+    "en": "Right medial longitudinal fasciculus",
+    "zh": "右内侧纵束"
+   },
+   {
+    "en": "Interneuron crosses the midline",
+    "zh": "中间神经元越过中线"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "In: optic nerve (CN II)",
+    "zh": "传入：视神经（CN II）"
+   },
+   {
+    "en": "Optic chiasm",
+    "zh": "视交叉"
+   },
+   {
+    "en": "Pretectal area",
+    "zh": "顶盖前区"
+   },
+   {
+    "en": "Edinger-Westphal nucleus, both sides",
+    "zh": "双侧动眼神经副核"
+   },
+   {
+    "en": "Out: oculomotor nerve (CN III)",
+    "zh": "传出：动眼神经（CN III）"
+   },
+   {
+    "en": "Ciliary ganglion",
+    "zh": "睫状神经节"
+   },
+   {
+    "en": "In: ophthalmic nerve (CN V1)",
+    "zh": "传入：眼神经（CN V1）"
+   },
+   {
+    "en": "Trigeminal ganglion",
+    "zh": "三叉神经节"
+   },
+   {
+    "en": "Spinal trigeminal nucleus",
+    "zh": "三叉神经脊束核"
+   },
+   {
+    "en": "Facial nucleus, both sides",
+    "zh": "双侧面神经核"
+   },
+   {
+    "en": "Out: facial nerve (CN VII)",
+    "zh": "传出：面神经（CN VII）"
+   },
+   {
+    "en": "Orbicularis oculi",
+    "zh": "眼轮匝肌"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Uvula",
+    "zh": "腭垂"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Vestibular nuclei: vertigo, nausea, nystagmus",
+    "zh": "前庭神经核：眩晕、恶心、眼球震颤"
+   },
+   {
+    "en": "Inferior cerebellar peduncle: ataxia of the limbs, same side",
+    "zh": "小脑下脚：同侧肢体共济失调"
+   },
+   {
+    "en": "Solitary nucleus: loss of taste, same side",
+    "zh": "孤束核：同侧味觉丧失"
+   },
+   {
+    "en": "Spinal trigeminal nucleus and tract: pain and temperature lost on the face, same side",
+    "zh": "三叉神经脊束核和脊束：同侧面部痛温觉丧失"
+   },
+   {
+    "en": "Nucleus ambiguus: hoarseness and difficulty swallowing, same side",
+    "zh": "疑核：同侧声音嘶哑和吞咽困难"
+   },
+   {
+    "en": "Descending sympathetic fibres: Horner syndrome, same side",
+    "zh": "下行交感纤维：同侧 Horner 综合征"
+   },
+   {
+    "en": "Spinothalamic tract: pain and temperature lost on the body, opposite side",
+    "zh": "脊髓丘脑束：对侧躯体痛温觉丧失"
+   },
+   {
+    "en": "Hypoglossal nucleus and nerve: weak tongue, deviates to the same side",
+    "zh": "舌下神经核和舌下神经：舌无力，偏向同侧"
+   },
+   {
+    "en": "Medial lemniscus: vibration and position sense lost, opposite side",
+    "zh": "内侧丘系：对侧振动觉和位置觉丧失"
+   },
+   {
+    "en": "Pyramid (corticospinal tract): weak arm and leg, opposite side",
+    "zh": "锥体（皮质脊髓束）：对侧上下肢无力"
+   }
+  ]
+ },
+ "15": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "V1, ophthalmic nerve: supra-orbital nerve at the supra-orbital notch",
+    "zh": "V1 眼神经：眶上神经，经眶上切迹出眶"
+   },
+   {
+    "en": "V2, maxillary nerve: infra-orbital nerve at the infra-orbital foramen",
+    "zh": "V2 上颌神经：眶下神经，经眶下孔出面"
+   },
+   {
+    "en": "V3, mandibular nerve: mental nerve at the mental foramen",
+    "zh": "V3 下颌神经：颏神经，经颏孔出面"
+   },
+   {
+    "en": "GB14 Yangbai: 1 cun above the eyebrow, directly above the pupil",
+    "zh": "GB14 阳白：眉上 1 寸，瞳孔直上"
+   },
+   {
+    "en": "BL2 Cuanzhu: depression at the medial end of the eyebrow",
+    "zh": "BL2 攒竹：眉头凹陷中"
+   },
+   {
+    "en": "ST2 Sibai: in the infra-orbital foramen",
+    "zh": "ST2 四白：眶下孔处"
+   },
+   {
+    "en": "LI20 Yingxiang: in the nasolabial groove, level with the midpoint of the ala of the nose",
+    "zh": "LI20 迎香：鼻翼外缘中点旁，鼻唇沟中"
+   },
+   {
+    "en": "CV24 Chengjiang: centre of the groove between the lower lip and the chin",
+    "zh": "CV24 承浆：颏唇沟的正中凹陷处"
+   },
+   {
+    "en": "CV23 Lianquan: on the midline, above the hyoid bone",
+    "zh": "CV23 廉泉：前正中线上，舌骨上缘凹陷中"
+   },
+   {
+    "en": "Hyoid bone",
+    "zh": "舌骨"
+   },
+   {
+    "en": "Mandible",
+    "zh": "下颌骨"
+   }
+  ]
+ }
+}
