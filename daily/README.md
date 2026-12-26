@@ -15,6 +15,16 @@ its first Sunday on: Sunday packs (`chapter_day`) are generated, Monday–Saturd
 `dpt-daily-pack/2`, see `CONTENT_SCHEMA.md`) are authored from the brief; a date whose week has no day entries yet
 stops at the plan step (exit 2) until `weeks.json` is filled. Earlier dates keep `schedule.json` and the v1 form.
 
+**Checkpoint packs (2026-12-20).** gui: “不用纠结于日期 而是 把大知识点转换成小的知识点checkpoint”. From 2026-12-20 the
+unit is the library chapter, not the date: `checkpoint.py make --chapter <id>` turns one published chapter into a
+checkpoint pack (groups of small checkpoints, each with what to be able to do, one self-test question, the answer
+and a link back to the chapter; rules DL-16 to DL-19 in `standards/daily/README.md`). The authored file is
+`checkpoints/<chapter>/checkpoints.json`; the steps, checks and run record work like `pipeline.py`'s (author 10,
+visual review 11, checks 20–23, push 24). `checkpoint.py todo` lists published chapters without a pack; the order
+is `plan/checkpoints.json`. Pages go to `site/public/daily/checkpoints/`; push-hub delivers a pack as soon as it is
+handed in (`adapters/dpt-checkpoint/export.py`, feed `dpt-checkpoint`). No dated daily packs are planned after
+2026-12-19.
+
 This is block ② of the repository: daily learning is generated **from** the anatomy library in
 `library/` (block ①). The rules for how a pack draws on the library, and the short chapter form
 (CH-02), are in `standards/daily/README.md`. Published pages go to `site/public/daily/`.

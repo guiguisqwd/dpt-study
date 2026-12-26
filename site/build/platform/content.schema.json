@@ -432,6 +432,22 @@
         ]
       }
     },
+    "noMuscleCards": {
+      "type": "object",
+      "required": [
+        "en",
+        "zh"
+      ],
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "zh": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
     "landmarks": {
       "type": "array",
       "items": {

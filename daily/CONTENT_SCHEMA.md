@@ -120,3 +120,36 @@ N-1 chapters also need `acu_cards`. Content N-x / O-x chapters need key `terms`.
 | `oral` | `prompt: [en, zh]`, `answer: [en, zh]` | prompt + reference answer |
 | `due_cards` | — | review-center cards due that day (filled in at build) |
 | `chapter_link` | — | link to the week's library chapter page |
+
+# Checkpoint packs · schema `dpt-checkpoint-pack/1` (from 2026-12-20)
+
+Rules: `standards/daily/README.md` DL-16 to DL-19. One pack per published library chapter, no date and no week.
+The plan is `plan/checkpoints.json` (`order`: chapter ids in sending order). `python3 daily/checkpoint.py make --chapter <id>`
+runs the steps (author → compile → figures → validate → build → qa → visual review → site → publish);
+`python3 daily/checkpoint.py todo` lists published chapters that have no pack yet.
+
+## Authored file: `checkpoints/<chapter>/checkpoints.json` (schema `dpt-checkpoints/1`)
+
+```json
+{"schema": "dpt-checkpoints/1", "chapter": "shoulder",
+ "groups": [{"title": [en, zh], "toc": [en, zh], "goal": [en, zh],
+             "terms": [[English term, 中文], …],
+             "checkpoints": [{"title": [en, zh], "can": [en, zh], "q": [en, zh], "a": [en, zh],
+                              "anchor": "anatomy", "where": [en, zh]}, …]}, …]}
+```
+
+A group is one big knowledge point; its checkpoints are the small ones (DL-17). `anchor` is a part of the chapter page
+(the section's `anchor` or `id` in `library/<chapter>/content.json`) or `muscle-<id>`; `where` is the label of that place.
+`terms` are read aloud after the group (a `pron_table` block); each needs a pronunciation entry
+(`engine/data/pronunciation.json` or `library/<chapter>/pronunciation.json`). Optional top-level `tags`.
+
+## Generated `checkpoints/<chapter>/content.json`
+
+`engine/checkpoint_pack.py` writes it: `schema` `"dpt-checkpoint-pack/1"`, `kind` `"checkpoint"`, `chapter`, `chapter_name`,
+`slug_zh`, `title`, `description`, `today_line`, `tags`, `sources`, `chapters` (one per group, ids `part-a`, `part-b`, …).
+No `date`, `day` or `week`. Allowed blocks: `p`, `h3`, `fig`, `html`, `pitfall`, `pron_table`, `sources`, `chapter_link` and
+
+| `t` | Fields | Renders |
+| --- | --- | --- |
+| `cp` | `id` (group letter + two digits, e.g. `A03`), `title`, `can`, `q`, `a` (each `[en, zh]`), `ref: {"anchor", "label": [en, zh]}` | checkpoint card: id, title, “You can / 要会”, the question with a hidden answer, a link back to the chapter part, and a Passed · 过关 button (kept in the browser; the header counts passed checkpoints) |
+
