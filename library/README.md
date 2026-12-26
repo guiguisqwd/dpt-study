@@ -67,6 +67,8 @@ python3 site/build/new-topic.py --id knee --en 'Knee joint' --zh 膝关节
 
 `terms` 的键是英文名称，值依次是斜杠包住的 IPA、只大写重音音节的拼读、HTTPS 词典链接。`pinyin` 的键是穴位在结构清单里的英文名，值是带声调拼音。校验脚本（QC-06）检查：结构清单里每个 `muscle`、`nerve`、`bone`、`landmark`、`joint` 在 `terms` 里有一项（不分大小写），每个 `acupoint` 在 `pinyin` 里有一项；每一项格式正确。论文不需要读音。
 
+没有肌肉的章节（神经解剖等，CH-04）在 `content.json` 写 `"noMuscleCards": {"en": "…", "zh": "…"}` 说明原因，`muscles` 留空；结构卡片用 `landmarks` 记录写。
+
 同一脚本还检查英文在前（QC-05）：`content.json` 里每对 `{en, zh}` 英文格只放英文、中文格放中文。
 
 ### 正文块（`sections[].blocks`）
