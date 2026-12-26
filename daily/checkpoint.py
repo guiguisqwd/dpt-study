@@ -74,7 +74,7 @@ def fingerprint(chapter):
         if p.exists():
             h.update(p.read_bytes())
     eng = HERE / "engine"
-    for p in sorted([eng / "render.py", eng / "build.py", eng / "checkpoint_pack.py", *(eng / "templates").glob("reading-*"), *(eng / "data").glob("*.json"),
+    for p in sorted([eng / "render.py", eng / "build.py", eng / "checkpoint_pack.py", *(eng / "templates").glob("reading*"), *(eng / "data").glob("*.json"),
                      paths.LIBRARY / chapter / "pronunciation.json", paths.LIBRARY / chapter / "topic.json"]):
         if p.is_file():
             h.update(p.read_bytes())
