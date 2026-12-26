@@ -143,13 +143,16 @@ class WeeklyBlocks:
             url = chapter_url(self.c["chapter"]) + "#" + b["ref"]["anchor"]
             ref_h = f'<p class="cp-ref">{link(url, "Reread · 回到章节：" + E(re_) + " · " + E(rz))}</p>'
             ref_m = f"[Reread · 回到章节：{re_} · {rz}]({url})\n\n"
+        flat = lambda s: re.sub(r"\s+", "", s.replace("（", "(").replace("）", ")"))
+        same = flat(tz) == flat(te)  # e.g. an acupoint name that already carries its Chinese: one line, not two
+        tz_h = "" if same else f'<span class="translation" lang="zh-Hans">{E(tz)}</span>'
         h = (f'<article class="cp-card" id="cp-{EA(cid)}" data-cp="{EA(cid)}"><header class="cp-head"><span class="cp-id">{E(cid)}</span>'
-             f'<h4><span lang="en">{E(te)}</span><span class="translation" lang="zh-Hans">{E(tz)}</span></h4></header>'
+             f'<h4><span lang="en">{E(te)}</span>{tz_h}</h4></header>'
              f'<div class="bilingual-pair cp-can"><p lang="en"><b>You can:</b> {ce}</p><p class="translation" lang="zh-Hans"><b>要会：</b>{cz}</p></div>'
              f'<details class="quiz checkpoint-q"><summary><span class="question-pair"><span lang="en">{qe}</span><span lang="zh-Hans">{qz}</span></span>'
              f'<span class="quiz-toggle">Show answer · 展开答案</span></summary><div class="bilingual-pair"><p lang="en">{ae}</p><p class="translation" lang="zh-Hans">{az}</p></div>{ref_h}</details>'
              f'<button type="button" class="cp-pass" data-cp="{EA(cid)}"><span lang="en">Passed</span> · <span lang="zh-Hans">过关</span></button></article>')
-        m = (f"#### {cid} {te}｜{tz}\n\n**You can:** {strip(ce)}<br>**要会：** {strip(cz)}\n\n**Q.** {strip(qe)}<br>{strip(qz)}\n\n"
+        m = (f"#### {cid} {te}{'' if same else '｜' + tz}\n\n**You can:** {strip(ce)}<br>**要会：** {strip(cz)}\n\n**Q.** {strip(qe)}<br>{strip(qz)}\n\n"
              f"<details><summary>Answer 答案</summary>\n\n{strip(ae)}<br>{strip(az)}\n\n{ref_m}</details>\n")
         return h, m
 
@@ -220,7 +223,9 @@ class Renderer(WeeklyBlocks):
             te, tz = ch["take"]
             H.append(f'<div class="takeaway take-home"><b>Take-home · 本章要点</b><div><span lang="en">{te}</span><span class="translation" lang="zh-Hans">{tz}</span></div></div>')
             M.append(f"> **Take-home 本章要点：** {te}  \n> {tz}\n")
-        H.append(f'<div class="chapter-done"><button type="button" class="mark-done" data-chapter="{cid}"><span lang="en">Mark this chapter as done</span> · <span lang="zh-Hans">标记本章已完成</span></button></div>')
+        grp = self.c.get("kind") == "checkpoint"  # in a checkpoint pack the unit is a group of checkpoints, not a chapter
+        H.append(f'<div class="chapter-done"><button type="button" class="mark-done" data-chapter="{cid}"{' data-unit="group"' if grp else ''}><span lang="en">Mark this {'group' if grp else 'chapter'} as done</span> · '
+                 f'<span lang="zh-Hans">标记本{'组' if grp else '章'}已完成</span></button></div>')
         M.append("")
         if ch.get("bridge"):
             bid, btext, blabel = ch["bridge"]
@@ -356,8 +361,10 @@ class Renderer(WeeklyBlocks):
     def b_pron_table(self, b):
         rows = b["terms"]
         zh = b["zh_map"]
+        keep = self.c.get("kind") == "checkpoint"  # there a respelled word is never split at one of its hyphens
+        words = lambda s: " ".join(f'<span class="nb">{w}</span>' for w in s.split(" ")) if keep else s
         h = ('<div class="table-scroll"><table class="pron-table"><thead><tr><th>Term<span class="translation" lang="zh-Hans">术语</span></th><th>Stress<span class="translation" lang="zh-Hans">重音拼读</span></th><th>IPA<span class="translation" lang="zh-Hans">音标</span></th><th>Dictionary<span class="translation" lang="zh-Hans">词典</span></th></tr></thead><tbody>'
-             + "".join(f'<tr><th><span class="pron-term">{say_btn(t)}<span><span lang="en">{t}</span><span class="translation" lang="zh-Hans">{zh[t]}</span></span></span></th><td class="stress" lang="en">{self.stress_html(self.pron[t][1])}</td><td class="ipa">{self.pron[t][0]}</td><td>{link(self.pron[t][2], "Open · 打开")}</td></tr>' for t in rows)
+             + "".join(f'<tr><th><span class="pron-term">{say_btn(t)}<span><span lang="en">{t}</span><span class="translation" lang="zh-Hans">{zh[t]}</span></span></span></th><td class="stress" lang="en">{words(self.stress_html(self.pron[t][1]))}</td><td class="ipa">{self.pron[t][0]}</td><td>{link(self.pron[t][2], "Open · 打开")}</td></tr>' for t in rows)
              + '</tbody></table></div>')
         m = "| Term 术语 | Stress 重音 | IPA | Dictionary |\n|---|---|---|---|\n" + "".join(f"| {t} {zh[t]} | {self.pron[t][1]} | {self.pron[t][0]} | [link]({self.pron[t][2].replace(' ', '%20')}) |\n" for t in rows)
         return h, m
