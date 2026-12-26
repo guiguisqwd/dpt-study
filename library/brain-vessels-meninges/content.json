@@ -2287,6 +2287,10 @@
   }
  ],
  "muscles": [],
+ "noMuscleCards": {
+  "en": "This chapter covers the vessels, meninges and ventricles of the brain and has no muscles to describe by attachment and action. The sternocleidomastoid, the scalenus anterior and the suboccipital muscles appear only as landmarks for the arteries; their attachments are in the cervical chapter.",
+  "zh": "本章讲脑的血管、脑膜和脑室，没有需要按起止点和动作描述的肌肉。胸锁乳突肌、前斜角肌和枕下肌只作为找动脉的标志出现，它们的起止点见颈椎一章。"
+ },
  "landmarks": [
   {
    "id": "pterion",
