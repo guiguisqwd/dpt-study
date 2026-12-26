@@ -1937,6 +1937,10 @@
    "diagramIds": []
   }
  ],
+ "noMuscleCards": {
+  "en": "This chapter covers the cortex, the diencephalon and the internal capsule; it has no muscles of its own, so it has no muscle cards.",
+  "zh": "本章讲皮质、间脑和内囊，没有属于本章的肌肉，所以没有肌肉卡片。"
+ },
  "muscles": [],
  "landmarks": [
   {
