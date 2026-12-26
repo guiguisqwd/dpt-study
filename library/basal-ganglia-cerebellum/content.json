@@ -2473,6 +2473,10 @@
   }
  ],
  "muscles": [],
+ "noMuscleCards": {
+  "en": "This chapter covers brain nuclei, the cerebellum and their tracts; it has no muscles, so structure cards replace the muscle cards.",
+  "zh": "本章讲脑内核团、小脑和它们的纤维束，没有肌肉，所以用结构卡片代替肌肉卡片。"
+ },
  "landmarks": [
   {
    "id": "caudate-nucleus",
