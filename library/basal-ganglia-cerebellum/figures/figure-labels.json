@@ -1,0 +1,836 @@
+{
+ "01": [
+  {
+   "en": "Caudate nucleus: body",
+   "zh": "尾状核体"
+  },
+  {
+   "en": "Caudate nucleus: head",
+   "zh": "尾状核头"
+  },
+  {
+   "en": "Putamen (lateral, in front)",
+   "zh": "壳核（在外侧，位于最前面）"
+  },
+  {
+   "en": "Globus pallidus (medial to the putamen)",
+   "zh": "苍白球（在壳核内侧）"
+  },
+  {
+   "en": "Nucleus accumbens (below the caudate head)",
+   "zh": "伏隔核（在尾状核头下方）"
+  },
+  {
+   "en": "Amygdala (at the end of the tail)",
+   "zh": "杏仁体（在尾状核尾的末端）"
+  },
+  {
+   "en": "Lateral ventricle",
+   "zh": "侧脑室"
+  },
+  {
+   "en": "Thalamus",
+   "zh": "丘脑"
+  },
+  {
+   "en": "Caudate nucleus: tail",
+   "zh": "尾状核尾"
+  },
+  {
+   "en": "Cerebellum",
+   "zh": "小脑"
+  },
+  {
+   "en": "Pons",
+   "zh": "脑桥"
+  }
+ ],
+ "02": [
+  {
+   "en": "Corpus callosum",
+   "zh": "胼胝体"
+  },
+  {
+   "en": "Caudate nucleus (body)",
+   "zh": "尾状核（体）"
+  },
+  {
+   "en": "Lateral ventricle",
+   "zh": "侧脑室"
+  },
+  {
+   "en": "Insula",
+   "zh": "岛叶"
+  },
+  {
+   "en": "Putamen",
+   "zh": "壳核"
+  },
+  {
+   "en": "Globus pallidus, external segment (GPe)",
+   "zh": "苍白球外侧部（GPe）"
+  },
+  {
+   "en": "Globus pallidus, internal segment (GPi)",
+   "zh": "苍白球内侧部（GPi）"
+  },
+  {
+   "en": "Subthalamic nucleus (STN), schematic",
+   "zh": "底丘脑核（STN），示意"
+  },
+  {
+   "en": "Substantia nigra, schematic",
+   "zh": "黑质，示意"
+  },
+  {
+   "en": "Cerebral cortex",
+   "zh": "大脑皮质"
+  },
+  {
+   "en": "Internal capsule",
+   "zh": "内囊"
+  },
+  {
+   "en": "Thalamus",
+   "zh": "丘脑"
+  },
+  {
+   "en": "Third ventricle",
+   "zh": "第三脑室"
+  },
+  {
+   "en": "Red nucleus",
+   "zh": "红核"
+  },
+  {
+   "en": "Cerebral peduncle",
+   "zh": "大脑脚"
+  },
+  {
+   "en": "Pons",
+   "zh": "脑桥"
+  }
+ ],
+ "03": [
+  {
+   "en": "Caudate nucleus (head)",
+   "zh": "尾状核（头）"
+  },
+  {
+   "en": "Internal capsule, anterior limb",
+   "zh": "内囊前肢"
+  },
+  {
+   "en": "Putamen",
+   "zh": "壳核"
+  },
+  {
+   "en": "Globus pallidus",
+   "zh": "苍白球"
+  },
+  {
+   "en": "Internal capsule, posterior limb",
+   "zh": "内囊后肢"
+  },
+  {
+   "en": "Thalamus",
+   "zh": "丘脑"
+  },
+  {
+   "en": "Caudate nucleus (tail)",
+   "zh": "尾状核（尾）"
+  },
+  {
+   "en": "Frontal lobe",
+   "zh": "额叶"
+  },
+  {
+   "en": "Insula",
+   "zh": "岛叶"
+  },
+  {
+   "en": "Third ventricle",
+   "zh": "第三脑室"
+  },
+  {
+   "en": "Lateral ventricle (atrium)",
+   "zh": "侧脑室（三角区）"
+  }
+ ],
+ "04": [
+  {
+   "en": "Vermis",
+   "zh": "蚓部"
+  },
+  {
+   "en": "Intermediate zone",
+   "zh": "中间区"
+  },
+  {
+   "en": "Lateral hemisphere",
+   "zh": "外侧半球"
+  },
+  {
+   "en": "Anterior lobe",
+   "zh": "前叶"
+  },
+  {
+   "en": "Primary fissure",
+   "zh": "原裂"
+  },
+  {
+   "en": "Posterior lobe",
+   "zh": "后叶"
+  },
+  {
+   "en": "Superior semilunar lobule",
+   "zh": "上半月小叶"
+  },
+  {
+   "en": "Culmen (vermis)",
+   "zh": "山顶（蚓部）"
+  },
+  {
+   "en": "Quadrangular lobule",
+   "zh": "方形小叶"
+  },
+  {
+   "en": "Declive (vermis)",
+   "zh": "山坡（蚓部）"
+  },
+  {
+   "en": "Simple lobule",
+   "zh": "单小叶"
+  },
+  {
+   "en": "Folium (vermis)",
+   "zh": "蚓叶（蚓部）"
+  },
+  {
+   "en": "Flocculus",
+   "zh": "绒球"
+  },
+  {
+   "en": "Posterolateral fissure",
+   "zh": "后外侧裂"
+  },
+  {
+   "en": "Biventral lobule",
+   "zh": "二腹小叶"
+  },
+  {
+   "en": "Inferior semilunar lobule",
+   "zh": "下半月小叶"
+  },
+  {
+   "en": "Horizontal fissure (at the rim)",
+   "zh": "水平裂（在边缘）"
+  },
+  {
+   "en": "Brainstem (cut)",
+   "zh": "脑干（切面）"
+  },
+  {
+   "en": "Nodule (vermis)",
+   "zh": "小结（蚓部）"
+  },
+  {
+   "en": "Tonsil",
+   "zh": "小脑扁桃体"
+  },
+  {
+   "en": "Uvula (vermis)",
+   "zh": "蚓垂（蚓部）"
+  },
+  {
+   "en": "Pyramid (vermis)",
+   "zh": "蚓锥体（蚓部）"
+  },
+  {
+   "en": "Tuber (vermis)",
+   "zh": "蚓结节（蚓部）"
+  },
+  {
+   "en": "Flocculonodular lobe = nodule + both flocculi",
+   "zh": "绒球小结叶 = 小结 + 两侧绒球"
+  }
+ ],
+ "05": [
+  {
+   "en": "Declive",
+   "zh": "山坡"
+  },
+  {
+   "en": "Folium",
+   "zh": "蚓叶"
+  },
+  {
+   "en": "Tuber",
+   "zh": "蚓结节"
+  },
+  {
+   "en": "Pyramid",
+   "zh": "蚓锥体"
+  },
+  {
+   "en": "Uvula",
+   "zh": "蚓垂"
+  },
+  {
+   "en": "Tonsil (beside the midline, dashed)",
+   "zh": "小脑扁桃体（在正中线旁，虚线）"
+  },
+  {
+   "en": "Occipital bone",
+   "zh": "枕骨"
+  },
+  {
+   "en": "Foramen magnum",
+   "zh": "枕骨大孔"
+  },
+  {
+   "en": "Primary fissure",
+   "zh": "原裂"
+  },
+  {
+   "en": "Culmen",
+   "zh": "山顶"
+  },
+  {
+   "en": "Central lobule",
+   "zh": "中央小叶"
+  },
+  {
+   "en": "Lingula",
+   "zh": "小舌"
+  },
+  {
+   "en": "Midbrain",
+   "zh": "中脑"
+  },
+  {
+   "en": "Fourth ventricle",
+   "zh": "第四脑室"
+  },
+  {
+   "en": "Pons",
+   "zh": "脑桥"
+  },
+  {
+   "en": "Nodule",
+   "zh": "小结"
+  },
+  {
+   "en": "Posterolateral fissure",
+   "zh": "后外侧裂"
+  },
+  {
+   "en": "Medulla oblongata",
+   "zh": "延髓"
+  },
+  {
+   "en": "Anterior lobe",
+   "zh": "前叶"
+  },
+  {
+   "en": "Posterior lobe",
+   "zh": "后叶"
+  },
+  {
+   "en": "Flocculonodular lobe",
+   "zh": "绒球小结叶"
+  }
+ ],
+ "06": [
+  {
+   "en": "Vermis",
+   "zh": "蚓部"
+  },
+  {
+   "en": "Lateral hemisphere",
+   "zh": "外侧半球"
+  },
+  {
+   "en": "Dentate nucleus",
+   "zh": "齿状核"
+  },
+  {
+   "en": "Emboliform nucleus",
+   "zh": "栓状核"
+  },
+  {
+   "en": "Pons",
+   "zh": "脑桥"
+  },
+  {
+   "en": "Fourth ventricle",
+   "zh": "第四脑室"
+  },
+  {
+   "en": "Fastigial nucleus",
+   "zh": "顶核"
+  },
+  {
+   "en": "Globose nucleus",
+   "zh": "球状核"
+  },
+  {
+   "en": "Cerebellar hemisphere",
+   "zh": "小脑半球"
+  },
+  {
+   "en": "Superior peduncle: to the midbrain",
+   "zh": "小脑上脚：连中脑"
+  },
+  {
+   "en": "Midbrain",
+   "zh": "中脑"
+  },
+  {
+   "en": "Middle peduncle: to the pons",
+   "zh": "小脑中脚：连脑桥"
+  },
+  {
+   "en": "Inferior peduncle: to the medulla",
+   "zh": "小脑下脚：连延髓"
+  },
+  {
+   "en": "Medulla oblongata",
+   "zh": "延髓"
+  },
+  {
+   "en": "Cerebellum (outline)",
+   "zh": "小脑（轮廓）"
+  },
+  {
+   "en": "Deep nuclei",
+   "zh": "深部核团"
+  }
+ ],
+ "07": [
+  {
+   "en": "Deep cerebellar nucleus",
+   "zh": "小脑深部核"
+  },
+  {
+   "en": "Inferior olive",
+   "zh": "下橄榄核"
+  },
+  {
+   "en": "Pons, spinal cord, vestibular nuclei",
+   "zh": "脑桥、脊髓、前庭神经核"
+  },
+  {
+   "en": "Output of the cerebellum",
+   "zh": "小脑的输出"
+  },
+  {
+   "en": "Molecular layer",
+   "zh": "分子层"
+  },
+  {
+   "en": "Purkinje cell layer",
+   "zh": "浦肯野细胞层"
+  },
+  {
+   "en": "Granule cell layer",
+   "zh": "颗粒细胞层"
+  },
+  {
+   "en": "White matter",
+   "zh": "白质"
+  },
+  {
+   "en": "Climbing fiber: one per Purkinje cell",
+   "zh": "攀缘纤维：每个浦肯野细胞只有一条"
+  },
+  {
+   "en": "Parallel fibers",
+   "zh": "平行纤维"
+  },
+  {
+   "en": "Stellate cell",
+   "zh": "星状细胞"
+  },
+  {
+   "en": "Basket cell",
+   "zh": "篮状细胞"
+  },
+  {
+   "en": "Purkinje cell (inhibitory)",
+   "zh": "浦肯野细胞（抑制性）"
+  },
+  {
+   "en": "Golgi cell",
+   "zh": "高尔基细胞"
+  },
+  {
+   "en": "Granule cell",
+   "zh": "颗粒细胞"
+  },
+  {
+   "en": "Mossy fiber",
+   "zh": "苔藓纤维"
+  },
+  {
+   "en": "Excitatory",
+   "zh": "兴奋性"
+  },
+  {
+   "en": "Inhibitory",
+   "zh": "抑制性"
+  }
+ ],
+ "08": [
+  {
+   "en": "Striatum",
+   "zh": "纹状体"
+  },
+  {
+   "en": "Cerebral cortex",
+   "zh": "大脑皮质"
+  },
+  {
+   "en": "D2 neurons",
+   "zh": "D2 型神经元"
+  },
+  {
+   "en": "D1 neurons",
+   "zh": "D1 型神经元"
+  },
+  {
+   "en": "GPe",
+   "zh": "苍白球外侧部"
+  },
+  {
+   "en": "STN",
+   "zh": "底丘脑核"
+  },
+  {
+   "en": "GPi / SNr",
+   "zh": "苍白球内侧部 / 黑质网状部"
+  },
+  {
+   "en": "Thalamus (VA, VL)",
+   "zh": "丘脑（腹前核、腹外侧核）"
+  },
+  {
+   "en": "SNc",
+   "zh": "黑质致密部"
+  },
+  {
+   "en": "Direct",
+   "zh": "直接通路"
+  },
+  {
+   "en": "Indirect",
+   "zh": "间接通路"
+  },
+  {
+   "en": "Hyperdirect",
+   "zh": "超直接通路"
+  },
+  {
+   "en": "excites D1, inhibits D2",
+   "zh": "兴奋 D1，抑制 D2"
+  },
+  {
+   "en": "Excitatory (glutamate)",
+   "zh": "兴奋性（谷氨酸）"
+  },
+  {
+   "en": "Inhibitory (GABA)",
+   "zh": "抑制性（GABA）"
+  },
+  {
+   "en": "Dopamine",
+   "zh": "多巴胺"
+  }
+ ],
+ "09": [
+  {
+   "en": "Midline",
+   "zh": "正中线"
+  },
+  {
+   "en": "LEFT side of the brain",
+   "zh": "脑的左侧"
+  },
+  {
+   "en": "RIGHT side",
+   "zh": "右侧"
+  },
+  {
+   "en": "Left motor cortex",
+   "zh": "左侧运动皮质"
+  },
+  {
+   "en": "VL thalamus",
+   "zh": "丘脑腹外侧核"
+  },
+  {
+   "en": "Red nucleus",
+   "zh": "红核"
+  },
+  {
+   "en": "Pontine nuclei",
+   "zh": "脑桥核"
+  },
+  {
+   "en": "Dentate nucleus",
+   "zh": "齿状核"
+  },
+  {
+   "en": "Right cerebellar hemisphere",
+   "zh": "右侧小脑半球"
+  },
+  {
+   "en": "Right spinal cord: right arm and leg",
+   "zh": "右侧脊髓：右侧上下肢"
+  },
+  {
+   "en": "Corticospinal tract",
+   "zh": "皮质脊髓束"
+  },
+  {
+   "en": "Pyramidal decussation",
+   "zh": "锥体交叉"
+  },
+  {
+   "en": "Middle peduncle",
+   "zh": "小脑中脚"
+  },
+  {
+   "en": "Superior peduncle",
+   "zh": "小脑上脚"
+  },
+  {
+   "en": "Posterior spinocerebellar tract",
+   "zh": "脊髓小脑后束"
+  },
+  {
+   "en": "(does not cross)",
+   "zh": "（不交叉）"
+  }
+ ],
+ "10": [
+  {
+   "en": "Caudate nucleus",
+   "zh": "尾状核"
+  },
+  {
+   "en": "Putamen",
+   "zh": "壳核"
+  },
+  {
+   "en": "Lateral lenticulostriate arteries",
+   "zh": "外侧豆纹动脉"
+  },
+  {
+   "en": "Middle cerebral artery (MCA)",
+   "zh": "大脑中动脉（MCA）"
+  },
+  {
+   "en": "Internal carotid artery",
+   "zh": "颈内动脉"
+  },
+  {
+   "en": "Thalamus",
+   "zh": "丘脑"
+  },
+  {
+   "en": "Globus pallidus",
+   "zh": "苍白球"
+  },
+  {
+   "en": "Recurrent artery of Heubner",
+   "zh": "Heubner 返动脉"
+  },
+  {
+   "en": "Medial lenticulostriate arteries",
+   "zh": "内侧豆纹动脉"
+  },
+  {
+   "en": "Anterior cerebral artery (A1)",
+   "zh": "大脑前动脉（A1 段）"
+  },
+  {
+   "en": "Superior cerebellar artery (SCA)",
+   "zh": "小脑上动脉（SCA）"
+  },
+  {
+   "en": "Basilar artery",
+   "zh": "基底动脉"
+  },
+  {
+   "en": "Anterior inferior cerebellar artery (AICA)",
+   "zh": "小脑下前动脉（AICA）"
+  },
+  {
+   "en": "Flocculus",
+   "zh": "绒球"
+  },
+  {
+   "en": "Posterior inferior cerebellar artery (PICA)",
+   "zh": "小脑下后动脉（PICA）"
+  },
+  {
+   "en": "Vertebral artery",
+   "zh": "椎动脉"
+  },
+  {
+   "en": "SCA territory: superior surface",
+   "zh": "SCA 供血区：上面"
+  },
+  {
+   "en": "Horizontal fissure",
+   "zh": "水平裂"
+  },
+  {
+   "en": "PICA territory: posteroinferior surface",
+   "zh": "PICA 供血区：后下面"
+  }
+ ],
+ "11": [
+  {
+   "en": "Normal",
+   "zh": "正常"
+  },
+  {
+   "en": "Direct and indirect pathways",
+   "zh": "直接通路和间接通路"
+  },
+  {
+   "en": "are in balance.",
+   "zh": "保持平衡。"
+  },
+  {
+   "en": "Parkinson's disease",
+   "zh": "帕金森病"
+  },
+  {
+   "en": "Dopamine neurons of the SNc are lost.",
+   "zh": "黑质致密部的多巴胺神经元丢失。"
+  },
+  {
+   "en": "GPi/SNr overactive, thalamus held down:",
+   "zh": "GPi/SNr 过度活跃，丘脑被压住："
+  },
+  {
+   "en": "too little movement.",
+   "zh": "动作过少。"
+  },
+  {
+   "en": "Huntington's disease",
+   "zh": "亨廷顿病"
+  },
+  {
+   "en": "Indirect-pathway (D2) neurons are lost first.",
+   "zh": "间接通路（D2 型）神经元先丢失。"
+  },
+  {
+   "en": "GPi/SNr underactive, thalamus released:",
+   "zh": "GPi/SNr 活动不足，丘脑被放开："
+  },
+  {
+   "en": "too much movement (chorea).",
+   "zh": "动作过多（舞蹈样动作）。"
+  },
+  {
+   "en": "Excitatory",
+   "zh": "兴奋性"
+  },
+  {
+   "en": "Inhibitory",
+   "zh": "抑制性"
+  },
+  {
+   "en": "Dopamine",
+   "zh": "多巴胺"
+  },
+  {
+   "en": "Thick line: more active. Thin dashed line: less active.",
+   "zh": "粗线：活动增强。细虚线：活动减弱。"
+  },
+  {
+   "en": "Thal. = thalamus",
+   "zh": "Thal. = 丘脑"
+  }
+ ],
+ "12": [
+  {
+   "en": "Flocculonodular lobe (on the underside)",
+   "zh": "绒球小结叶（在下面）"
+  },
+  {
+   "en": "Vermis → fastigial nucleus",
+   "zh": "蚓部 → 顶核"
+  },
+  {
+   "en": "Intermediate zone → interposed nuclei",
+   "zh": "中间区 → 中间核（栓状核、球状核）"
+  },
+  {
+   "en": "Lateral hemisphere → dentate nucleus",
+   "zh": "外侧半球 → 齿状核"
+  },
+  {
+   "en": "Flocculonodular lobe → vestibular nuclei",
+   "zh": "绒球小结叶 → 前庭神经核"
+  }
+ ],
+ "13": [
+  {
+   "en": "GV17 Naohu",
+   "zh": "GV17 脑户"
+  },
+  {
+   "en": "BL9 Yuzhen",
+   "zh": "BL9 玉枕"
+  },
+  {
+   "en": "GB19 Naokong",
+   "zh": "GB19 脑空"
+  },
+  {
+   "en": "GB20 Fengchi",
+   "zh": "GB20 风池"
+  },
+  {
+   "en": "GV16 Fengfu",
+   "zh": "GV16 风府"
+  },
+  {
+   "en": "Atlas (C1)",
+   "zh": "寰椎（C1）"
+  },
+  {
+   "en": "Parietal bone",
+   "zh": "顶骨"
+  },
+  {
+   "en": "Occipital bone",
+   "zh": "枕骨"
+  },
+  {
+   "en": "Upper border of the protuberance",
+   "zh": "枕外隆凸上缘水平"
+  },
+  {
+   "en": "External occipital protuberance",
+   "zh": "枕外隆凸"
+  },
+  {
+   "en": "Cerebellum (inside the skull, dashed)",
+   "zh": "小脑（在颅内，虚线）"
+  },
+  {
+   "en": "Mastoid process",
+   "zh": "乳突"
+  },
+  {
+   "en": "Axis (C2)",
+   "zh": "枢椎（C2）"
+  }
+ ]
+}
