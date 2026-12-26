@@ -2336,6 +2336,10 @@
     }
   ],
   "muscles": [],
+  "noMuscleCards": {
+    "en": "This chapter has no muscle cards: the spinal cord has no muscles of its own. The key muscles that test each segment have their cards in the plexus and regional chapters.",
+    "zh": "本章没有肌肉卡片：脊髓没有属于自己的肌肉。检查各节段用的关键肌，卡片在臂丛与腰骶丛一章和各部位章节里。"
+  },
   "landmarks": [
     {
       "id": "foramen-magnum",
