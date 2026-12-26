@@ -326,8 +326,8 @@ def validate_checkpoint(c, check_figures=True):
         for b in cps:
             cid = str(b.get("id", ""))
             where = f"{w}.cp {cid or '?'}"
-            if not re.fullmatch(r"[A-Z]\d\d", cid):
-                errs.append(f"{where}: id is a group letter plus two digits, e.g. A03")
+            if not re.fullmatch(r"[A-Z]{1,2}\d\d", cid):
+                errs.append(f"{where}: id is the group letter(s) plus two digits, e.g. A03 or AB03")
             if cid in seen:
                 errs.append(f"{where}: id used twice")
             seen.add(cid)

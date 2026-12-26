@@ -1,0 +1,461 @@
+{
+ "schema": "dpt-checkpoint-catalog/1",
+ "entries": [
+  {
+   "chapter": "shoulder",
+   "chapter_name": "Rotator cuff 肩袖",
+   "out": "checkpoint-shoulder-肩袖",
+   "title": {
+    "zh": "肩袖：67 个 checkpoint",
+    "en": "Rotator cuff: 67 checkpoints"
+   },
+   "groups": [
+    [
+     "Four cuff muscles",
+     "肩袖四肌"
+    ],
+    [
+     "Teres major, trapezius",
+     "大圆肌与斜方肌"
+    ],
+    [
+     "Bony landmarks",
+     "骨性标志"
+    ],
+    [
+     "Levels and nerves",
+     "节段与三组神经"
+    ],
+    [
+     "Courses and plexus",
+     "神经走行与臂丛"
+    ],
+    [
+     "Pull and force couples",
+     "拉力线与力偶"
+    ],
+    [
+     "Movers and rhythm",
+     "动作肌与肩肱节律"
+    ],
+    [
+     "Tests and injuries",
+     "特殊检查与损伤"
+    ],
+    [
+     "Shoulder acupoints",
+     "肩部穴位"
+    ],
+    [
+     "More points, palpation",
+     "颈部穴位与触诊"
+    ]
+   ],
+   "checkpoints": 67,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/shoulder/index.html",
+   "md": "daily/checkpoints/shoulder/checkpoint-shoulder-肩袖.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/reading.html"
+  },
+  {
+   "chapter": "lumbar",
+   "chapter_name": "Back and lumbar spine 背部与腰椎",
+   "out": "checkpoint-lumbar-背部与腰椎",
+   "title": {
+    "zh": "背部与腰椎：227 个 checkpoint",
+    "en": "Back and lumbar spine: 227 checkpoints"
+   },
+   "groups": [
+    [
+     "Lumbar vertebra",
+     "腰椎"
+    ],
+    [
+     "Neighbours and landmarks",
+     "相邻骨与标志"
+    ],
+    [
+     "Intervertebral disc",
+     "椎间盘"
+    ],
+    [
+     "Lumbosacral region joints",
+     "腰骶部关节"
+    ],
+    [
+     "Lumbar ligaments",
+     "腰椎韧带"
+    ],
+    [
+     "Layers and erector spinae",
+     "分层与竖脊肌"
+    ],
+    [
+     "Deep muscles and serratus",
+     "深层肌与下后锯肌"
+    ],
+    [
+     "Posterior wall and fascia",
+     "腹后壁肌与筋膜"
+    ],
+    [
+     "Cord end, cauda equina",
+     "脊髓末端与马尾"
+    ],
+    [
+     "Roots and rami",
+     "神经根与终支"
+    ],
+    [
+     "Medial branch, facets",
+     "内侧支与关节突"
+    ],
+    [
+     "Cluneal, sinuvertebral nerves",
+     "臀上皮与窦椎神经"
+    ],
+    [
+     "Plexus, femoral nerve",
+     "腰丛与股神经"
+    ],
+    [
+     "Trunk, sciatic nerve",
+     "腰骶干与坐骨神经"
+    ],
+    [
+     "Muscle nerve map",
+     "肌肉神经对照"
+    ],
+    [
+     "Lumbar movements",
+     "腰椎运动"
+    ],
+    [
+     "Behind and beside axis",
+     "轴后与轴侧肌肉"
+    ],
+    [
+     "Psoas and multifidus",
+     "腰大肌与多裂肌"
+    ],
+    [
+     "Facets and coupling",
+     "关节突与耦合"
+    ],
+    [
+     "Disc and ligaments",
+     "椎间盘与韧带"
+    ],
+    [
+     "Pelvic tilt",
+     "骨盆倾斜"
+    ],
+    [
+     "Lumbopelvic rhythm",
+     "腰椎-骨盆节律"
+    ],
+    [
+     "Feedforward activation",
+     "前馈激活"
+    ],
+    [
+     "Leg raise and slump",
+     "直腿抬高与坍塌"
+    ],
+    [
+     "Other special tests",
+     "其余特殊检查"
+    ],
+    [
+     "Disc herniation",
+     "腰椎间盘突出"
+    ],
+    [
+     "Stenosis and spondylolysis",
+     "狭窄与峡部裂"
+    ],
+    [
+     "Facet pain, cauda equina",
+     "关节突痛与马尾"
+    ],
+    [
+     "Cluneal nerve entrapment",
+     "臀上皮神经卡压"
+    ],
+    [
+     "Root findings L2–S1",
+     "L2–S1 神经根"
+    ],
+    [
+     "Lines, levels, GV points",
+     "定位与督脉穴"
+    ],
+    [
+     "Bladder points and Jiaji",
+     "膀胱经穴与夹脊"
+    ],
+    [
+     "Dry needling safety",
+     "干针安全要点"
+    ],
+    [
+     "Palpation sequence",
+     "触诊顺序"
+    ]
+   ],
+   "checkpoints": 227,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/lumbar/index.html",
+   "md": "daily/checkpoints/lumbar/checkpoint-lumbar-背部与腰椎.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/lumbar/index.html"
+  },
+  {
+   "chapter": "thorax-abdomen",
+   "chapter_name": "Thorax, abdomen and pelvic floor 胸壁、腹壁与盆底",
+   "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
+   "title": {
+    "zh": "胸壁、腹壁与盆底：139 个 checkpoint",
+    "en": "Thorax, abdomen and pelvic floor: 139 checkpoints"
+   },
+   "groups": [
+    [
+     "Sternum and ribs",
+     "胸骨与肋骨"
+    ],
+    [
+     "Thoracic cage joints",
+     "胸廓的关节"
+    ],
+    [
+     "Intercostal spaces",
+     "肋间隙"
+    ],
+    [
+     "Diaphragm and openings",
+     "膈与裂孔"
+    ],
+    [
+     "Abdominal wall muscles",
+     "腹壁肌"
+    ],
+    [
+     "Rectus sheath and groin",
+     "腹直肌鞘与腹股沟"
+    ],
+    [
+     "Pelvic outlet",
+     "骨盆下口"
+    ],
+    [
+     "Pelvic floor muscles",
+     "盆底肌"
+    ],
+    [
+     "Intercostal nerves",
+     "肋间神经"
+    ],
+    [
+     "Abdominal wall nerves",
+     "腹壁神经与皮节"
+    ],
+    [
+     "Phrenic nerve",
+     "膈神经"
+    ],
+    [
+     "Pelvic floor nerves",
+     "盆底的神经"
+    ],
+    [
+     "Ribs and breathing",
+     "肋骨运动与呼吸"
+    ],
+    [
+     "Trunk movements",
+     "腹肌与躯干运动"
+    ],
+    [
+     "Core and pelvic floor",
+     "核心圆筒与盆底"
+    ],
+    [
+     "Trunk wall tests",
+     "躯干壁检查"
+    ],
+    [
+     "Rib fracture, diaphragm",
+     "肋骨骨折与膈"
+    ],
+    [
+     "Hernia, diastasis, ACNES",
+     "疝、分离与卡压"
+    ],
+    [
+     "Pelvic floor problems",
+     "盆底常见问题"
+    ],
+    [
+     "Chest wall acupoints",
+     "胸壁侧腹穴位"
+    ],
+    [
+     "Abdomen, perineum acupoints",
+     "腹壁会阴穴位"
+    ],
+    [
+     "Palpation sequence",
+     "触诊顺序"
+    ]
+   ],
+   "checkpoints": 139,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/thorax-abdomen/index.html",
+   "md": "daily/checkpoints/thorax-abdomen/checkpoint-thorax-abdomen-胸壁、腹壁与盆底.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/thorax-abdomen/index.html"
+  },
+  {
+   "chapter": "tmj",
+   "chapter_name": "Head, face and TMJ 头面部与颞下颌关节",
+   "out": "checkpoint-tmj-头面部与颞下颌关节",
+   "title": {
+    "zh": "头面部与颞下颌关节：150 个 checkpoint",
+    "en": "Head, face and TMJ: 150 checkpoints"
+   },
+   "groups": [
+    [
+     "The mandible",
+     "下颌骨"
+    ],
+    [
+     "Skull bones, hyoid",
+     "颞骨蝶骨与舌骨"
+    ],
+    [
+     "Joint and disc",
+     "关节与关节盘"
+    ],
+    [
+     "Capsule and ligaments",
+     "关节囊与韧带"
+    ],
+    [
+     "Masseter and temporalis",
+     "咬肌与颞肌"
+    ],
+    [
+     "Pterygoid muscles",
+     "翼内肌与翼外肌"
+    ],
+    [
+     "Suprahyoid muscles",
+     "舌骨上肌"
+    ],
+    [
+     "Facial expression muscles",
+     "表情肌"
+    ],
+    [
+     "Trigeminal nerve",
+     "三叉神经"
+    ],
+    [
+     "V3 trunk, anterior division",
+     "V3 主干与前干"
+    ],
+    [
+     "V3 posterior division",
+     "V3 后干"
+    ],
+    [
+     "Facial nerve",
+     "面神经"
+    ],
+    [
+     "Jaw movements",
+     "下颌骨的运动"
+    ],
+    [
+     "Opening in two stages",
+     "张口两个阶段"
+    ],
+    [
+     "Lines of pull",
+     "拉力方向"
+    ],
+    [
+     "Range and measurement",
+     "范围与测量"
+    ],
+    [
+     "TMD overview",
+     "颞下颌关节紊乱"
+    ],
+    [
+     "Disc and dislocation",
+     "盘移位与脱位"
+    ],
+    [
+     "Jaw examination",
+     "下颌检查"
+    ],
+    [
+     "Facial palsy types",
+     "面瘫的两型"
+    ],
+    [
+     "Bell palsy",
+     "贝尔麻痹"
+    ],
+    [
+     "Cranial nerve screen",
+     "脑神经筛查"
+    ],
+    [
+     "Cheek acupoints",
+     "面颊穴位"
+    ],
+    [
+     "Ear acupoints",
+     "耳周穴位"
+    ]
+   ],
+   "checkpoints": 150,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/tmj/index.html",
+   "md": "daily/checkpoints/tmj/checkpoint-tmj-头面部与颞下颌关节.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/tmj/index.html"
+  }
+ ]
+}

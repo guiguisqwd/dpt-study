@@ -1,0 +1,14 @@
+{
+  "date": null,
+  "out": "checkpoint-tmj-头面部与颞下颌关节",
+  "chapters": 24,
+  "figure_occurrences": 0,
+  "figures": [],
+  "model_links": [
+    "clavicle",
+    "deltoid",
+    "pectoralis-major"
+  ],
+  "html_bytes": 518626,
+  "chapter": "tmj"
+}
