@@ -1,0 +1,1137 @@
+{
+  "schemaVersion": 1,
+  "id": "brainstem-cranial-nerves",
+  "title": {
+    "en": "Brainstem and cranial nerves",
+    "zh": "脑干与脑神经"
+  },
+  "summary": {
+    "en": "The brainstem and the twelve cranial nerves: the midbrain, pons and medulla, the cranial nerve nuclei and skull openings, the course and function of each nerve, brainstem reflexes, the cranial nerve examination, brainstem syndromes and review.",
+    "zh": "脑干与十二对脑神经：中脑、脑桥和延髓，脑神经核与颅底的孔，每条神经的走行和功能，脑干反射，脑神经检查，脑干综合征与复习。"
+  },
+  "region": {
+    "en": "Central nervous system",
+    "zh": "中枢神经系统"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "sphenoid-bone",
+    "sharedAddons": [
+      "tmj"
+    ],
+    "landmarks": [],
+    "terms": [
+      {
+        "id": "sphenoid-bone",
+        "name": {
+          "en": "Sphenoid bone",
+          "zh": "蝶骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-sphenoid-bone",
+          "left": "tmj-sphenoid-bone"
+        }
+      },
+      {
+        "id": "temporal-bone",
+        "name": {
+          "en": "Temporal bone",
+          "zh": "颞骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-temporal-bones-temporal-bone-right",
+          "left": "tmj-temporal-bones-temporal-bone-left"
+        }
+      },
+      {
+        "id": "occipital-bone",
+        "name": {
+          "en": "Occipital bone",
+          "zh": "枕骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-occipital-bone",
+          "left": "tmj-occipital-bone"
+        }
+      },
+      {
+        "id": "frontal-bone",
+        "name": {
+          "en": "Frontal bone",
+          "zh": "额骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-frontal-bone",
+          "left": "tmj-frontal-bone"
+        }
+      },
+      {
+        "id": "maxilla",
+        "name": {
+          "en": "Maxilla",
+          "zh": "上颌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-maxillae-maxilla-right",
+          "left": "tmj-maxillae-maxilla-left"
+        }
+      },
+      {
+        "id": "mandible",
+        "name": {
+          "en": "Mandible",
+          "zh": "下颌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-mandible",
+          "left": "tmj-mandible"
+        }
+      },
+      {
+        "id": "hyoid-bone",
+        "name": {
+          "en": "Hyoid bone",
+          "zh": "舌骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-hyoid-bone",
+          "left": "tmj-hyoid-bone"
+        }
+      },
+      {
+        "id": "sternocleidomastoid",
+        "name": {
+          "en": "Sternocleidomastoid",
+          "zh": "胸锁乳突肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-sternocleidomastoid-muscle-right",
+          "left": "neck-muscles-sternocleidomastoid-muscle-left"
+        }
+      },
+      {
+        "id": "stylopharyngeus",
+        "name": {
+          "en": "Stylopharyngeus",
+          "zh": "茎突咽肌"
+        },
+        "kind": "muscle",
+        "structures": {
+          "right": "neck-muscles-stylopharyngeus-muscle-right",
+          "left": "neck-muscles-stylopharyngeus-muscle-left"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "midbrain",
+      "kind": "landmark",
+      "name": {
+        "en": "Midbrain",
+        "zh": "中脑"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pons",
+      "kind": "landmark",
+      "name": {
+        "en": "Pons",
+        "zh": "脑桥"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medulla-oblongata",
+      "kind": "landmark",
+      "name": {
+        "en": "Medulla oblongata",
+        "zh": "延髓"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cerebral-peduncle",
+      "kind": "landmark",
+      "name": {
+        "en": "Cerebral peduncle",
+        "zh": "大脑脚"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-colliculus",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior colliculus",
+        "zh": "上丘"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "inferior-colliculus",
+      "kind": "landmark",
+      "name": {
+        "en": "Inferior colliculus",
+        "zh": "下丘"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pyramid",
+      "kind": "landmark",
+      "name": {
+        "en": "Pyramid",
+        "zh": "锥体"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "olive",
+      "kind": "landmark",
+      "name": {
+        "en": "Olive",
+        "zh": "橄榄"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "facial-colliculus",
+      "kind": "landmark",
+      "name": {
+        "en": "Facial colliculus",
+        "zh": "面神经丘"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cerebellopontine-angle",
+      "kind": "landmark",
+      "name": {
+        "en": "Cerebellopontine angle",
+        "zh": "脑桥小脑角"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "reticular-formation",
+      "kind": "landmark",
+      "name": {
+        "en": "Reticular formation",
+        "zh": "网状结构"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "oculomotor-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Oculomotor nucleus",
+        "zh": "动眼神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "edinger-westphal-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Edinger-Westphal nucleus",
+        "zh": "动眼神经副核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "trochlear-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Trochlear nucleus",
+        "zh": "滑车神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "trigeminal-motor-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Trigeminal motor nucleus",
+        "zh": "三叉神经运动核"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "spinal-trigeminal-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Spinal trigeminal nucleus",
+        "zh": "三叉神经脊束核"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "abducens-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Abducens nucleus",
+        "zh": "展神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "facial-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Facial nucleus",
+        "zh": "面神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vestibular-nuclei",
+      "kind": "landmark",
+      "name": {
+        "en": "Vestibular nuclei",
+        "zh": "前庭神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cochlear-nuclei",
+      "kind": "landmark",
+      "name": {
+        "en": "Cochlear nuclei",
+        "zh": "蜗神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "nucleus-ambiguus",
+      "kind": "landmark",
+      "name": {
+        "en": "Nucleus ambiguus",
+        "zh": "疑核"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "solitary-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Solitary nucleus",
+        "zh": "孤束核"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "dorsal-motor-nucleus-of-the-vagus",
+      "kind": "landmark",
+      "name": {
+        "en": "Dorsal motor nucleus of the vagus",
+        "zh": "迷走神经背核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "hypoglossal-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Hypoglossal nucleus",
+        "zh": "舌下神经核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cribriform-plate",
+      "kind": "landmark",
+      "name": {
+        "en": "Cribriform plate",
+        "zh": "筛板"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "optic-canal",
+      "kind": "landmark",
+      "name": {
+        "en": "Optic canal",
+        "zh": "视神经管"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-orbital-fissure",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior orbital fissure",
+        "zh": "眶上裂"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "foramen-rotundum",
+      "kind": "landmark",
+      "name": {
+        "en": "Foramen rotundum",
+        "zh": "圆孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "foramen-ovale",
+      "kind": "landmark",
+      "name": {
+        "en": "Foramen ovale",
+        "zh": "卵圆孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "internal-acoustic-meatus",
+      "kind": "landmark",
+      "name": {
+        "en": "Internal acoustic meatus",
+        "zh": "内耳道"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "stylomastoid-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Stylomastoid foramen",
+        "zh": "茎乳孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "jugular-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Jugular foramen",
+        "zh": "颈静脉孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "hypoglossal-canal",
+      "kind": "landmark",
+      "name": {
+        "en": "Hypoglossal canal",
+        "zh": "舌下神经管"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "foramen-magnum",
+      "kind": "landmark",
+      "name": {
+        "en": "Foramen magnum",
+        "zh": "枕骨大孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sphenoid-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Sphenoid bone",
+        "zh": "蝶骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "sphenoid-bone"
+    },
+    {
+      "id": "temporal-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Temporal bone",
+        "zh": "颞骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": "temporal-bone"
+    },
+    {
+      "id": "occipital-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Occipital bone",
+        "zh": "枕骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": "occipital-bone"
+    },
+    {
+      "id": "olfactory-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Olfactory nerve",
+        "zh": "嗅神经"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "optic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Optic nerve",
+        "zh": "视神经"
+      },
+      "chapters": [
+        "anatomy",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "oculomotor-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Oculomotor nerve",
+        "zh": "动眼神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "trochlear-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Trochlear nerve",
+        "zh": "滑车神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "trigeminal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Trigeminal nerve",
+        "zh": "三叉神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "abducens-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Abducens nerve",
+        "zh": "展神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "facial-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Facial nerve",
+        "zh": "面神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vestibulocochlear-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Vestibulocochlear nerve",
+        "zh": "前庭蜗神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "glossopharyngeal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Glossopharyngeal nerve",
+        "zh": "舌咽神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "vagus-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Vagus nerve",
+        "zh": "迷走神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "accessory-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Accessory nerve",
+        "zh": "副神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "hypoglossal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Hypoglossal nerve",
+        "zh": "舌下神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "chorda-tympani",
+      "kind": "nerve",
+      "name": {
+        "en": "Chorda tympani",
+        "zh": "鼓索"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "recurrent-laryngeal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Recurrent laryngeal nerve",
+        "zh": "喉返神经"
+      },
+      "chapters": [
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "trigeminal-ganglion",
+      "kind": "nerve",
+      "name": {
+        "en": "Trigeminal ganglion",
+        "zh": "三叉神经节"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "geniculate-ganglion",
+      "kind": "nerve",
+      "name": {
+        "en": "Geniculate ganglion",
+        "zh": "膝神经节"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ciliary-ganglion",
+      "kind": "nerve",
+      "name": {
+        "en": "Ciliary ganglion",
+        "zh": "睫状神经节"
+      },
+      "chapters": [
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "corticospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Corticospinal tract",
+        "zh": "皮质脊髓束"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-lemniscus",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial lemniscus",
+        "zh": "内侧丘系"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "spinothalamic-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Spinothalamic tract",
+        "zh": "脊髓丘脑束"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-longitudinal-fasciculus",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial longitudinal fasciculus",
+        "zh": "内侧纵束"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "levator-palpebrae-superioris",
+      "kind": "muscle",
+      "name": {
+        "en": "Levator palpebrae superioris",
+        "zh": "上睑提肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-oblique",
+      "kind": "muscle",
+      "name": {
+        "en": "Superior oblique",
+        "zh": "上斜肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-rectus",
+      "kind": "muscle",
+      "name": {
+        "en": "Lateral rectus",
+        "zh": "外直肌"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "masseter",
+      "kind": "muscle",
+      "name": {
+        "en": "Masseter",
+        "zh": "咬肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "orbicularis-oculi",
+      "kind": "muscle",
+      "name": {
+        "en": "Orbicularis oculi",
+        "zh": "眼轮匝肌"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "sternocleidomastoid",
+      "kind": "muscle",
+      "name": {
+        "en": "Sternocleidomastoid",
+        "zh": "胸锁乳突肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": "sternocleidomastoid"
+    },
+    {
+      "id": "stylopharyngeus",
+      "kind": "muscle",
+      "name": {
+        "en": "Stylopharyngeus",
+        "zh": "茎突咽肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": "stylopharyngeus"
+    },
+    {
+      "id": "genioglossus",
+      "kind": "muscle",
+      "name": {
+        "en": "Genioglossus",
+        "zh": "颏舌肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "bl2",
+      "kind": "acupoint",
+      "name": {
+        "en": "Cuanzhu",
+        "zh": "攒竹"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "BL2"
+      ]
+    },
+    {
+      "id": "gb14",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yangbai",
+        "zh": "阳白"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "GB14"
+      ]
+    },
+    {
+      "id": "st2",
+      "kind": "acupoint",
+      "name": {
+        "en": "Sibai",
+        "zh": "四白"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "ST2"
+      ]
+    },
+    {
+      "id": "li20",
+      "kind": "acupoint",
+      "name": {
+        "en": "Yingxiang",
+        "zh": "迎香"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "LI20"
+      ]
+    },
+    {
+      "id": "cv24",
+      "kind": "acupoint",
+      "name": {
+        "en": "Chengjiang",
+        "zh": "承浆"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "CV24"
+      ]
+    },
+    {
+      "id": "cv23",
+      "kind": "acupoint",
+      "name": {
+        "en": "Lianquan",
+        "zh": "廉泉"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "CV23"
+      ]
+    }
+  ]
+}

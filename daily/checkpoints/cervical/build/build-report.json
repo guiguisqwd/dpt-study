@@ -1,0 +1,19 @@
+{
+  "date": null,
+  "out": "checkpoint-cervical-颈部与颈椎",
+  "chapters": 24,
+  "figure_occurrences": 0,
+  "figures": [],
+  "model_links": [
+    "clavicle",
+    "deltoid",
+    "levator-scapulae",
+    "pectoralis-minor",
+    "scapula",
+    "serratus-anterior",
+    "trapezius",
+    "upper-trapezius"
+  ],
+  "html_bytes": 571459,
+  "chapter": "cervical"
+}

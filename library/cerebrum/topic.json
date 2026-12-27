@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "id": "cerebrum",
+  "title": {
+    "en": "Cerebral cortex, diencephalon and internal capsule",
+    "zh": "大脑皮质、间脑与内囊"
+  },
+  "summary": {
+    "en": "The cerebral hemispheres and the deep structures between them: lobes, gyri and functional areas of the cortex, the thalamus and the rest of the diencephalon, the internal capsule, the corticospinal and corticonuclear tracts, the body map of the motor cortex, stroke localisation and review.",
+    "zh": "大脑半球及其间的深部结构：脑叶、脑回与皮质功能区，丘脑和间脑其余部分，内囊，皮质脊髓束与皮质核束，运动皮质的身体代表区，脑卒中定位与复习。"
+  },
+  "region": {
+    "en": "Brain",
+    "zh": "脑"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "parietal-bone",
+    "landmarks": [],
+    "sharedAddons": [
+      "tmj"
+    ],
+    "terms": [
+      {
+        "id": "frontal-bone",
+        "name": {
+          "en": "Frontal bone",
+          "zh": "额骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-frontal-bone",
+          "left": "tmj-frontal-bone"
+        }
+      },
+      {
+        "id": "parietal-bone",
+        "name": {
+          "en": "Parietal bone",
+          "zh": "顶骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-parietal-bones-parietal-bone-right",
+          "left": "tmj-parietal-bones-parietal-bone-left"
+        }
+      },
+      {
+        "id": "temporal-bone",
+        "name": {
+          "en": "Temporal bone",
+          "zh": "颞骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-temporal-bones-temporal-bone-right",
+          "left": "tmj-temporal-bones-temporal-bone-left"
+        }
+      },
+      {
+        "id": "occipital-bone",
+        "name": {
+          "en": "Occipital bone",
+          "zh": "枕骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "tmj-occipital-bone",
+          "left": "tmj-occipital-bone"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "central-sulcus",
+      "kind": "landmark",
+      "name": {
+        "en": "Central sulcus",
+        "zh": "中央沟"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-sulcus",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral sulcus",
+        "zh": "外侧沟"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "parieto-occipital-sulcus",
+      "kind": "landmark",
+      "name": {
+        "en": "Parieto-occipital sulcus",
+        "zh": "顶枕沟"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "calcarine-sulcus",
+      "kind": "landmark",
+      "name": {
+        "en": "Calcarine sulcus",
+        "zh": "距状沟"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "precentral-gyrus",
+      "kind": "landmark",
+      "name": {
+        "en": "Precentral gyrus",
+        "zh": "中央前回"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "postcentral-gyrus",
+      "kind": "landmark",
+      "name": {
+        "en": "Postcentral gyrus",
+        "zh": "中央后回"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "inferior-frontal-gyrus",
+      "kind": "landmark",
+      "name": {
+        "en": "Inferior frontal gyrus",
+        "zh": "额下回"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-temporal-gyrus",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior temporal gyrus",
+        "zh": "颞上回"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "supramarginal-gyrus",
+      "kind": "landmark",
+      "name": {
+        "en": "Supramarginal gyrus",
+        "zh": "缘上回"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "angular-gyrus",
+      "kind": "landmark",
+      "name": {
+        "en": "Angular gyrus",
+        "zh": "角回"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "cingulate-gyrus",
+      "kind": "landmark",
+      "name": {
+        "en": "Cingulate gyrus",
+        "zh": "扣带回"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "paracentral-lobule",
+      "kind": "landmark",
+      "name": {
+        "en": "Paracentral lobule",
+        "zh": "中央旁小叶"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "insula",
+      "kind": "landmark",
+      "name": {
+        "en": "Insula",
+        "zh": "岛叶"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "corpus-callosum",
+      "kind": "landmark",
+      "name": {
+        "en": "Corpus callosum",
+        "zh": "胼胝体"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "thalamus",
+      "kind": "landmark",
+      "name": {
+        "en": "Thalamus",
+        "zh": "丘脑"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "hypothalamus",
+      "kind": "landmark",
+      "name": {
+        "en": "Hypothalamus",
+        "zh": "下丘脑"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "pineal-gland",
+      "kind": "landmark",
+      "name": {
+        "en": "Pineal gland",
+        "zh": "松果体"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "mammillary-body",
+      "kind": "landmark",
+      "name": {
+        "en": "Mammillary body",
+        "zh": "乳头体"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "caudate-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Caudate nucleus",
+        "zh": "尾状核"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lentiform-nucleus",
+      "kind": "landmark",
+      "name": {
+        "en": "Lentiform nucleus",
+        "zh": "豆状核"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-geniculate-body",
+      "kind": "landmark",
+      "name": {
+        "en": "Lateral geniculate body",
+        "zh": "外侧膝状体"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "medial-geniculate-body",
+      "kind": "landmark",
+      "name": {
+        "en": "Medial geniculate body",
+        "zh": "内侧膝状体"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "internal-capsule",
+      "kind": "nerve",
+      "name": {
+        "en": "Internal capsule",
+        "zh": "内囊"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "corticospinal-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Corticospinal tract",
+        "zh": "皮质脊髓束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "corticonuclear-tract",
+      "kind": "nerve",
+      "name": {
+        "en": "Corticonuclear tract",
+        "zh": "皮质核束"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "corona-radiata",
+      "kind": "nerve",
+      "name": {
+        "en": "Corona radiata",
+        "zh": "放射冠"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "arcuate-fasciculus",
+      "kind": "nerve",
+      "name": {
+        "en": "Arcuate fasciculus",
+        "zh": "弓状束"
+      },
+      "chapters": [
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "optic-radiation",
+      "kind": "nerve",
+      "name": {
+        "en": "Optic radiation",
+        "zh": "视辐射"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "frontal-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Frontal bone",
+        "zh": "额骨"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": "frontal-bone"
+    },
+    {
+      "id": "parietal-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Parietal bone",
+        "zh": "顶骨"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": "parietal-bone"
+    },
+    {
+      "id": "temporal-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Temporal bone",
+        "zh": "颞骨"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": "temporal-bone"
+    },
+    {
+      "id": "occipital-bone",
+      "kind": "bone",
+      "name": {
+        "en": "Occipital bone",
+        "zh": "枕骨"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": "occipital-bone"
+    },
+    {
+      "id": "gv20",
+      "kind": "acupoint",
+      "name": {
+        "en": "Baihui",
+        "zh": "百会"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv21",
+      "kind": "acupoint",
+      "name": {
+        "en": "Qianding",
+        "zh": "前顶"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv24",
+      "kind": "acupoint",
+      "name": {
+        "en": "Shenting",
+        "zh": "神庭"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gv17",
+      "kind": "acupoint",
+      "name": {
+        "en": "Naohu",
+        "zh": "脑户"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gb6",
+      "kind": "acupoint",
+      "name": {
+        "en": "Xuanli",
+        "zh": "悬厘"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "gb7",
+      "kind": "acupoint",
+      "name": {
+        "en": "Qubin",
+        "zh": "曲鬓"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null
+    }
+  ]
+}

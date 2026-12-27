@@ -1,0 +1,38 @@
+{
+ "reviewer": "claude",
+ "verdict": "pass",
+ "viewed": [
+  "top.png",
+  "chapter-quiz-week9-1.png",
+  "chapter-quiz-week9-2.png",
+  "chapter-quiz-week9-3.png",
+  "chapter-quiz-week9-4.png",
+  "chapter-quiz-week9-5.png",
+  "chapter-quiz-week9-6.png",
+  "chapter-quiz-week9-7.png",
+  "chapter-quiz-week9-8.png",
+  "chapter-quiz-week9-9.png",
+  "chapter-quiz-week9-10.png",
+  "chapter-quiz-week9-11.png",
+  "chapter-quiz-week9-12.png",
+  "chapter-quiz-week9-13.png",
+  "chapter-quiz-week9-14.png",
+  "chapter-quiz-week9-15.png",
+  "chapter-review-spaced-1.png",
+  "chapter-review-spaced-2.png",
+  "chapter-review-spaced-3.png",
+  "mobile-top.png",
+  "figure-01-1.png",
+  "figure-01-2.png",
+  "figure-02.png",
+  "figure-03-1.png",
+  "figure-03-2.png",
+  "figure-04.png"
+ ],
+ "notes": "Opened all 26 screenshots with Read after the final content (fact-check rounds 1-12; round 12 found nothing). top and mobile-top: title, week 9 / Saturday, 35 questions and 'no cards due today' summary, three plan boxes; English first, Chinese after; nothing cut off at 390 px. chapter-quiz-week9-1..15: goals EN then ZH; key-term chips each show respelling and IPA (Sternal angle uses Tuesday's /ˈstɝnəl ˈæŋɡəl/); intro paragraph EN then ZH; Part 1 ten single-choice stems with four options in both languages; Part 2 ten fill-in stems with matching blanks in EN and ZH (P2-5 now names stress or mixed incontinence; P4-2 ZH stem says 两人); Part 3 figures 01-04 embedded with captions EN then ZH and their self-test questions; Part 4 case paragraph (now 'a low backache', 'She is breastfeeding') and six case questions; take-home box EN then ZH; chapter link present. chapter-review-spaced-1..3: no cards due today; next-due table 12-14 (16 cards), 12-21, 12-30, 2027-01-06 rendered with EN/ZH rows; 71 sources render as links (O'Rahilly ch. 19, Radiopaedia Kidney, WSU, Radiopaedia Retropubic space, Physiopedia overview, Statland and Tawil, Kijima now listed); sources note EN then ZH; take-home EN then ZH. figure-01-1/-2: anterior view 5-cun scale, umbilical line, numbered dots 1,2,4,5,7 on the right structures (red = Monday's points, grey = chapter points); posterior view 6 below the 12th rib tip and 3 below the 11th, ribs labelled; the four-line note fits without overlap and line 4 reads 'Learning reference only, not clinically calibrated; it does not show a needle depth, direction or path.' figure-02: intercostal section, numbers 1-9 point at the muscle layers, the vein/artery/nerve circles in the costal groove, collateral branch dots and the inner membranes; 4 is the dashed path along the upper border of the rib below; notes fit. figure-03-1/-2: panel A from above, B from the right side, C section of the head joint for ribs 2-9 and for ribs 1, 10-12; numbered leaders reach their ligaments and joint surfaces without crossing named labels; repeated 2 and 12 explained in the note. figure-04: right hip bone side view with sacrum, coccyx and obturator foramen named, numbers 1-12 and rings A-D on the nerve path, legend for solid and dashed nerve; leaders do not cross labels. No label covers a structure it does not name; no text is cut off.",
+ "fixed": [
+  "Fact-check rounds 8-11 (attribution and EN/ZH parity): Beevor, PERFECT/NICE 1.4.4, figure 01 item 3 sources, pyramidalis (Radiopaedia), kappa and Goom attributions, Carnett (Shian and Larson; Kijima), gender-neutral Mota wording in EN and ZH, 1988 acupuncture textbook vs anatomy sources, 'low backache', five Monday/Friday/Tuesday source entries added",
+  "Figure 01 note line 4 reworded (round 3) and re-rendered; checked it fits"
+ ],
+ "page_sha": "09856aa542b04d10"
+}

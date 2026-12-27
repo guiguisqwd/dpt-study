@@ -1,0 +1,366 @@
+{
+ "chapter": "knee",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T05:45:55+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/knee/checkpoints.json",
+    "fingerprint": "41f1b41f19854e9b"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T05:45:55+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/knee/content.json",
+    "groups": 23,
+    "checkpoints": 149
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T05:45:55+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T05:45:55+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T05:45:55+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-knee-膝与大腿",
+    "chapters": 23,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [],
+    "html_bytes": 524423,
+    "chapter": "knee"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T05:46:15+00:00",
+   "evidence": {
+    "say_buttons": 189,
+    "mobile_scroll_width": 390,
+    "views": 82
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T05:50:27+00:00",
+   "evidence": {
+    "viewed": 82,
+    "notes": "This pack was fully reviewed when it was published (all 82 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line brea",
+    "fixed": [
+     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T05:50:27+00:00",
+   "evidence": {
+    "entries": 8,
+    "checkpoints": 1312,
+    "page": "site/public/daily/checkpoints/knee/index.html"
+   }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T05:50:30+00:00",
+   "evidence": {
+    "commit": "14604765da14bfa82e520c49619e2ca6091173f8",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/knee/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-27T00:15:53+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:53+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:54+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:54+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:54+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:16:17+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:16:17+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:22:17+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:22:17+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:24:11+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:24:11+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:51+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:51+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:28:19+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:28:19+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:29:15+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:29:15+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:29:18+00:00",
+   "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:18+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:18+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:18+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:18+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:18+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:37+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:37+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:45:55+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:55+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:55+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:55+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:55+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:46:15+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:46:15+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:27+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:27+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:30+00:00",
+   "step": "publish",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "41f1b41f19854e9b",
+ "out": "checkpoint-knee-膝与大腿",
+ "finished": "2026-12-27T05:50:30+00:00"
+}

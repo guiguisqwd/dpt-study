@@ -1,0 +1,354 @@
+{
+  "terms": {
+    "Pectoralis major": [
+      "/ˌpɛktəˈreɪləs ˈmeɪdʒər/",
+      "pek-tuh-RAY-luhs MAY-jer",
+      "https://www.merriam-webster.com/medical/pectoralis"
+    ],
+    "Pectoralis minor": [
+      "/ˌpɛktəˈreɪləs ˈmaɪnər/",
+      "pek-tuh-RAY-luhs MY-ner",
+      "https://www.merriam-webster.com/medical/pectoralis"
+    ],
+    "Subclavius": [
+      "/ˌsʌbˈkleɪviəs/",
+      "sub-KLAY-vee-uhs",
+      "https://www.merriam-webster.com/medical/subclavius"
+    ],
+    "Latissimus dorsi": [
+      "/ləˈtɪsəməs ˈdɔrˌsaɪ/",
+      "luh-TISS-uh-muhs DOR-sye",
+      "https://www.merriam-webster.com/medical/latissimus%20dorsi"
+    ],
+    "Palmaris brevis": [
+      "/pælˈmɛrɪs ˈbrɛvɪs/",
+      "pal-MAIR-is BREV-is",
+      "https://www.merriam-webster.com/medical/palmaris"
+    ],
+    "Lateral cord": [
+      "/ˈlætərəl kɔːrd/",
+      "LAT-uh-ruhl KORD",
+      "https://www.merriam-webster.com/dictionary/lateral"
+    ],
+    "Medial cord": [
+      "/ˈmiːdiəl kɔːrd/",
+      "MEE-dee-uhl KORD",
+      "https://www.merriam-webster.com/dictionary/medial"
+    ],
+    "Posterior cord": [
+      "/poʊˈstɪriər kɔrd/",
+      "poh-STEER-ee-er KORD",
+      "https://www.merriam-webster.com/dictionary/posterior"
+    ],
+    "Median nerve": [
+      "/ˈmiːdiən nɜːrv/",
+      "MEE-dee-uhn NURV",
+      "https://www.merriam-webster.com/medical/median"
+    ],
+    "Ulnar nerve": [
+      "/ˈʌlnər nɜːrv/",
+      "UL-nuhr NURV",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Radial nerve": [
+      "/ˈreɪdiəl nɜːrv/",
+      "RAY-dee-uhl NURV",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Axillary nerve": [
+      "/ˈæksəˌlɛri nɝv/",
+      "AK-suh-lair-ee NURV",
+      "https://www.merriam-webster.com/medical/axillary"
+    ],
+    "Musculocutaneous nerve": [
+      "/ˌmʌskjəloʊkjuːˈteɪniəs nɜːrv/",
+      "mus-kyuh-loh-kyoo-TAY-nee-uhs NURV",
+      "https://www.merriam-webster.com/medical/musculocutaneous"
+    ],
+    "Anterior interosseous nerve": [
+      "/ænˈtɪriər ˌɪntərˈɑːsiəs nɜːrv/",
+      "an-TEER-ee-uhr in-tuhr-OS-ee-uhs NURV",
+      "https://www.merriam-webster.com/medical/interosseous"
+    ],
+    "Long thoracic nerve": [
+      "/lɔŋ θəˈræsɪk nɝv/",
+      "LAWNG thuh-RAS-ik NURV",
+      "https://www.merriam-webster.com/medical/thoracic"
+    ],
+    "Thoracodorsal nerve": [
+      "/ˌθɔːrəkoʊˈdɔːrsəl nɜːrv/",
+      "thor-uh-koh-DOR-suhl NURV",
+      "https://www.merriam-webster.com/medical/thoracodorsal"
+    ],
+    "Lateral pectoral nerve": [
+      "/ˈlætərəl ˈpɛktərəl nɜːrv/",
+      "LAT-uh-ruhl PEK-tuh-ruhl NURV",
+      "https://www.merriam-webster.com/medical/pectoral"
+    ],
+    "Medial pectoral nerve": [
+      "/ˈmiːdiəl ˈpɛktərəl nɜːrv/",
+      "MEE-dee-uhl PEK-tuh-ruhl NURV",
+      "https://www.merriam-webster.com/medical/pectoral"
+    ],
+    "Medial cutaneous nerve of the arm": [
+      "/ˈmiːdiəl kjuːˈteɪniəs nɜːrv əv ðə ɑːrm/",
+      "MEE-dee-uhl kyoo-TAY-nee-uhs NURV uhv thee ARM",
+      "https://www.merriam-webster.com/medical/cutaneous"
+    ],
+    "Medial cutaneous nerve of the forearm": [
+      "/ˈmiːdiəl kjuːˈteɪniəs nɜːrv əv ðə ˈfɔːrɑːrm/",
+      "MEE-dee-uhl kyoo-TAY-nee-uhs NURV uhv thuh FOR-arm",
+      "https://www.merriam-webster.com/medical/cutaneous"
+    ],
+    "Lateral cutaneous nerve of the forearm": [
+      "/ˈlætərəl kjuːˈteɪniəs nɜːrv əv ðə ˈfɔːrɑːrm/",
+      "LAT-uh-ruhl kyoo-TAY-nee-uhs NURV uhv thuh FOR-arm",
+      "https://www.merriam-webster.com/medical/cutaneous"
+    ],
+    "Intercostobrachial nerve": [
+      "/ˌɪntərˌkɑstoʊˈbreɪkiəl nɝv/",
+      "in-ter-kahs-toh-BRAY-kee-uhl nurv",
+      "https://www.merriam-webster.com/medical/intercostobrachial"
+    ],
+    "Superficial branch of the radial nerve": [
+      "/ˌsupərˈfɪʃəl bræntʃ əv ðə ˈreɪdiəl nɜrv/",
+      "soo-pur-FISH-ul BRANCH uv thuh RAY-dee-ul NURV",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Clavicle": [
+      "/ˈklævɪkəl/",
+      "KLAV-ih-kuhl",
+      "https://www.merriam-webster.com/dictionary/clavicle"
+    ],
+    "Humerus": [
+      "/ˈhjumərəs/",
+      "HYOO-muh-ruhs",
+      "https://www.merriam-webster.com/medical/humerus"
+    ],
+    "First rib": [
+      "/fɜːrst rɪb/",
+      "FURST RIB",
+      "https://www.merriam-webster.com/dictionary/rib"
+    ],
+    "Lateral border of the first rib": [
+      "/ˈlætərəl ˈbɔːrdər əv ðə fɜːrst rɪb/",
+      "LAT-uh-ruhl BOR-der uhv thuh FURST RIB",
+      "https://www.merriam-webster.com/dictionary/rib"
+    ],
+    "Coracoid process": [
+      "/ˈkɔrəˌkɔɪd ˈprɑsɛs/",
+      "KOR-uh-koyd PRAH-ses",
+      "https://www.merriam-webster.com/dictionary/coracoid"
+    ],
+    "Surgical neck of the humerus": [
+      "/ˈsɜːrdʒɪkəl nɛk əv ðə ˈhjuːmərəs/",
+      "SUR-jih-kuhl NEK uhv thuh HYOO-mer-uhs",
+      "https://www.merriam-webster.com/dictionary/humerus"
+    ],
+    "Intertubercular sulcus": [
+      "/ˌɪntərtuːˈbɜːrkjələr ˈsʌlkəs/",
+      "in-ter-too-BUR-kyuh-ler SUL-kuhs",
+      "https://www.merriam-webster.com/medical/sulcus"
+    ],
+    "Radial groove": [
+      "/ˈreɪdiəl ɡruːv/",
+      "RAY-dee-uhl GROOV",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Medial epicondyle": [
+      "/ˈmiːdiəl ˌɛpɪˈkɑːndaɪl/",
+      "MEE-dee-uhl ep-ih-KON-dyle",
+      "https://www.merriam-webster.com/medical/epicondyle"
+    ],
+    "Neck of the radius": [
+      "/nɛk əv ðə ˈreɪdiəs/",
+      "NEK uhv thuh RAY-dee-uhs",
+      "https://www.merriam-webster.com/medical/radius"
+    ],
+    "Pisiform": [
+      "/ˈpaɪsɪfɔrm/",
+      "PY-sih-form",
+      "https://www.merriam-webster.com/medical/pisiform"
+    ],
+    "Hook of the hamate": [
+      "/hʊk əv ðə ˈheɪmeɪt/",
+      "HUUK uv thuh HAY-mayt",
+      "https://www.merriam-webster.com/medical/hamate"
+    ],
+    "Axilla": [
+      "/æɡˈzɪlə/",
+      "ag-ZIL-uh",
+      "https://www.merriam-webster.com/medical/axilla"
+    ],
+    "Quadrangular space": [
+      "/kwɑˈdræŋɡjələr speɪs/",
+      "kwah-DRANG-gyuh-ler SPAYS",
+      "https://www.dictionary.com/browse/quadrangular"
+    ],
+    "Triangular space": [
+      "/traɪˈæŋɡjələr speɪs/",
+      "try-ANG-gyuh-ler SPAYS",
+      "https://www.merriam-webster.com/dictionary/triangular"
+    ],
+    "Triangular interval": [
+      "/traɪˈæŋɡjələr ˈɪntərvəl/",
+      "try-ANG-gyuh-ler IN-ter-vuhl",
+      "https://www.merriam-webster.com/dictionary/triangular"
+    ],
+    "Clavipectoral triangle": [
+      "/ˌklævɪˈpɛktərəl ˈtraɪˌæŋɡəl/",
+      "klav-ih-PEK-tuh-ruhl TRY-ang-guhl",
+      "https://www.merriam-webster.com/medical/pectoral"
+    ],
+    "Cubital fossa": [
+      "/ˈkjuːbɪtəl ˈfɑːsə/",
+      "KYOO-bih-tuhl FOS-uh",
+      "https://www.merriam-webster.com/medical/cubital"
+    ],
+    "Carpal tunnel": [
+      "/ˈkɑrpəl ˈtʌnəl/",
+      "KAR-pul TUN-ul",
+      "https://www.merriam-webster.com/medical/carpal"
+    ],
+    "Ulnar canal": [
+      "/ˈʌlnər kəˈnæl/",
+      "UL-nur kuh-NAL",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Anatomical snuffbox": [
+      "/ˌænəˈtɑmɪkəl ˈsnʌfˌbɑks/",
+      "an-uh-TAH-mih-kul SNUF-boks",
+      "https://www.merriam-webster.com/dictionary/snuffbox"
+    ],
+    "Bicipital aponeurosis": [
+      "/baɪˈsɪpɪtəl ˌæpoʊnʊˈroʊsɪs/",
+      "by-SIP-ih-tuhl ap-oh-nuu-ROH-sis",
+      "https://www.merriam-webster.com/medical/bicipital"
+    ],
+    "Flexor retinaculum": [
+      "/ˈflɛksər ˌrɛtɪˈnækjələm/",
+      "FLEK-suhr ret-ih-NAK-yuh-luhm",
+      "https://www.merriam-webster.com/medical/flexor"
+    ],
+    "Axillary sheath": [
+      "/ˈæksəˌlɛri ʃiːθ/",
+      "AK-suh-lair-ee SHEETH",
+      "https://www.merriam-webster.com/medical/axillary"
+    ],
+    "Subclavian artery": [
+      "/ˌsʌbˈkleɪviən ˈɑrtəri/",
+      "sub-KLAY-vee-uhn AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/subclavian"
+    ],
+    "Axillary artery": [
+      "/ˈæksəˌlɛri ˈɑrtəri/",
+      "AK-suh-lair-ee AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/axillary"
+    ],
+    "Brachial artery": [
+      "/ˈbreɪkiəl ˈɑːrtəri/",
+      "BRAY-kee-uhl AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/brachial"
+    ],
+    "Profunda brachii artery": [
+      "/proʊˈfʌndə ˈbreɪkiaɪ ˈɑːrtəri/",
+      "proh-FUN-duh BRAY-kee-eye AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/profunda%20artery"
+    ],
+    "Radial artery": [
+      "/ˈreɪdiəl ˈɑːrtəri/",
+      "RAY-dee-uhl AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/radial"
+    ],
+    "Ulnar artery": [
+      "/ˈʌlnər ˈɑːrtəri/",
+      "UL-nuhr AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/ulnar"
+    ],
+    "Common interosseous artery": [
+      "/ˈkɑːmən ˌɪntərˈɑːsiəs ˈɑːrtəri/",
+      "KOM-uhn in-tuhr-OS-ee-uhs AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/interosseous"
+    ],
+    "Superficial palmar arch": [
+      "/ˌsuːpərˈfɪʃəl ˈpælmər ɑːrtʃ/",
+      "soo-per-FISH-uhl PAL-mer ARCH",
+      "https://www.merriam-webster.com/medical/palmar"
+    ],
+    "Deep palmar arch": [
+      "/diːp ˈpælmər ɑːrtʃ/",
+      "DEEP PAL-mer ARCH",
+      "https://www.merriam-webster.com/medical/palmar"
+    ],
+    "Superior thoracic artery": [
+      "/suːˈpɪriər θəˈræsɪk ˈɑːrtəri/",
+      "soo-PEER-ee-er thuh-RAS-ik AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/thoracic"
+    ],
+    "Thoracoacromial artery": [
+      "/ˌθɔːrəkoʊəˈkroʊmiəl ˈɑːrtəri/",
+      "thor-uh-koh-uh-KROH-mee-uhl AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/thoracoacromial"
+    ],
+    "Lateral thoracic artery": [
+      "/ˈlætərəl θəˈræsɪk ˈɑːrtəri/",
+      "LAT-uh-ruhl thuh-RAS-ik AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/thoracic"
+    ],
+    "Subscapular artery": [
+      "/sʌbˈskæpjələr ˈɑːrtəri/",
+      "sub-SKAP-yuh-ler AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/subscapular"
+    ],
+    "Anterior circumflex humeral artery": [
+      "/ænˈtɪriər ˈsɜːrkəmˌflɛks ˈhjuːmərəl ˈɑːrtəri/",
+      "an-TEER-ee-er SUR-kuhm-fleks HYOO-muh-ruhl AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/circumflex"
+    ],
+    "Posterior circumflex humeral artery": [
+      "/poʊˈstɪriər ˈsɝkəmˌflɛks ˈhjumərəl ˈɑrtəri/",
+      "poh-STEER-ee-er SUR-kuhm-fleks HYOO-muh-ruhl AR-tuh-ree",
+      "https://www.merriam-webster.com/medical/circumflex"
+    ],
+    "Cephalic vein": [
+      "/səˈfælɪk veɪn/",
+      "suh-FAL-ik VAYN",
+      "https://www.merriam-webster.com/medical/cephalic%20vein"
+    ],
+    "Basilic vein": [
+      "/bəˈsɪlɪk veɪn/",
+      "buh-SIL-ik VAYN",
+      "https://www.merriam-webster.com/medical/basilic%20vein"
+    ],
+    "Median cubital vein": [
+      "/ˈmiːdiən ˈkjuːbɪtəl veɪn/",
+      "MEE-dee-uhn KYOO-bih-tuhl VAYN",
+      "https://www.merriam-webster.com/medical/cubital"
+    ],
+    "Axillary vein": [
+      "/ˈæksəˌlɛri veɪn/",
+      "AK-suh-lair-ee VAYN",
+      "https://www.merriam-webster.com/medical/axillary"
+    ],
+    "Axillary lymph nodes": [
+      "/ˈæksəˌlɛri lɪmf noʊdz/",
+      "AK-suh-lair-ee LIMF NOHDZ",
+      "https://www.merriam-webster.com/medical/lymph%20node"
+    ],
+    "Cubital nodes": [
+      "/ˈkjuːbɪtəl noʊdz/",
+      "KYOO-bih-tuhl NOHDZ",
+      "https://www.merriam-webster.com/medical/cubital"
+    ]
+  },
+  "pinyin": {
+    "Jiquan": "Jíquán",
+    "Qingling": "Qīnglíng",
+    "Quze": "Qūzé",
+    "Ximen": "Xìmén",
+    "Lieque": "Lièquē",
+    "Jingqu": "Jīngqú",
+    "Taiyuan": "Tàiyuān",
+    "Shenmen": "Shénmén"
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "reviewer": "claude",
+ "verdict": "pass",
+ "viewed": [
+  "top.png",
+  "chapter-chapter-1.png",
+  "chapter-chapter-2.png",
+  "mobile-top.png"
+ ],
+ "notes": "Read all 4 screenshots. Top (desktop and mobile): title 本周章节：头面部与颞下颌关节 with English after it, week 10 Sunday, the today line and the three plan blocks render; nothing cut off at 390 px. Chapter 1: goals render EN then ZH; the chapter link opens 头面部与颞下颌关节 Head, face and TMJ (library/tmj, status published); the week table lists Monday 12-14 to Saturday 12-19 with content, items and forms matching plan/weeks.json week 10 (N-1 four acupoints + O-1 four jaw muscles; N-2 TMD + O-2 landmarks; N-4 closed-lock case + O-4 mandibular and facial nerves; N-5 Schiffman 2014 + O-3 TMJ; N-7 six examinations + O-6 rotation/translation and lateral excursion; Saturday quiz and spaced review); done button renders. No figures in this auto-generated pack. The key-terms box is empty, as in the earlier chapter-day packs (12-06). Thursday's paper slot says the paper record is still to be made; that is the plan's state, not a rendering problem.",
+ "fixed": [],
+ "page_sha": "5726a46c2c424802"
+}

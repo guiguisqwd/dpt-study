@@ -1,0 +1,26 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-15/build/2026-12-15-第10周-颞下颌关节紊乱与下颌骨和颞骨标志.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-tmd-pathway",
+    "consolidate-jaw-landmarks"
+  ],
+  "figures": 3,
+  "say_buttons": 130,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-15/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-15/build/qa/chapter-new-tmd-pathway.png",
+    "/home/claude/dpt-study/daily/days/2026-12-15/build/qa/chapter-consolidate-jaw-landmarks.png",
+    "/home/claude/dpt-study/daily/days/2026-12-15/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-15/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-15/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-15/build/qa/figure-03.png"
+  ],
+  "flashcards": 0
+}

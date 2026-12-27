@@ -1,0 +1,230 @@
+{
+ "chapter": "tmj",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T05:44:16+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/tmj/checkpoints.json",
+    "fingerprint": "7e2bd6c156094cb5"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T05:44:16+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/tmj/content.json",
+    "groups": 24,
+    "checkpoints": 150
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T05:44:17+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T05:44:17+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T05:44:17+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-tmj-头面部与颞下颌关节",
+    "chapters": 24,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "clavicle",
+     "deltoid",
+     "pectoralis-major"
+    ],
+    "html_bytes": 527435,
+    "chapter": "tmj"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T05:44:37+00:00",
+   "evidence": {
+    "say_buttons": 185,
+    "mobile_scroll_width": 390,
+    "views": 84
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T05:50:14+00:00",
+   "evidence": {
+    "viewed": 84,
+    "notes": "This pack was fully reviewed when it was published (all 84 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line brea",
+    "fixed": [
+     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T05:50:14+00:00",
+   "evidence": {
+    "entries": 8,
+    "checkpoints": 1312,
+    "page": "site/public/daily/checkpoints/tmj/index.html"
+   }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T05:50:16+00:00",
+   "evidence": {
+    "commit": "e111353985cd8439bd91ad44c29dc1d09ba00cfb",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/tmj/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-23T12:36:50+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:36:51+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:37:09+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:37:09+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T12:40:50+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:40:50+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:40:53+00:00",
+   "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:55+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:55+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:44:16+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:16+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:17+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:17+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:17+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:37+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:37+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:14+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:14+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:16+00:00",
+   "step": "publish",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "7e2bd6c156094cb5",
+ "out": "checkpoint-tmj-头面部与颞下颌关节",
+ "finished": "2026-12-27T05:50:16+00:00"
+}

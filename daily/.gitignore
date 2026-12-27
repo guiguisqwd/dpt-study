@@ -2,5 +2,7 @@
 days/*/build/qa/*.png
 days/*/build/qa/view/
 days/*/build/_figcheck/
+checkpoints/*/build/qa/*.png
+checkpoints/*/build/qa/view/
 __pycache__/
 *.pyc

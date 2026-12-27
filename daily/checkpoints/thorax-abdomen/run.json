@@ -1,0 +1,385 @@
+{
+ "chapter": "thorax-abdomen",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T05:43:09+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/thorax-abdomen/checkpoints.json",
+    "fingerprint": "4982cd60a2f5f17e"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T05:43:09+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/thorax-abdomen/content.json",
+    "groups": 22,
+    "checkpoints": 139
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T05:43:09+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T05:43:09+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T05:43:09+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
+    "chapters": 22,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "latissimus-dorsi",
+     "pectoralis-major",
+     "serratus-anterior"
+    ],
+    "html_bytes": 492286,
+    "chapter": "thorax-abdomen"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T05:43:26+00:00",
+   "evidence": {
+    "say_buttons": 168,
+    "mobile_scroll_width": 390,
+    "views": 79
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T05:50:05+00:00",
+   "evidence": {
+    "viewed": 79,
+    "notes": "This pack was fully reviewed when it was published (all 79 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line brea",
+    "fixed": [
+     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T05:50:05+00:00",
+   "evidence": {
+    "entries": 8,
+    "checkpoints": 1312,
+    "page": "site/public/daily/checkpoints/thorax-abdomen/index.html"
+   }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T05:50:07+00:00",
+   "evidence": {
+    "commit": "60b9669e9bce2f6c196e58850f7cd1cc25d2ff00",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/thorax-abdomen/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-23T07:40:04+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:04+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:04+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:05+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:05+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:22+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:40:22+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:30+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:50+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:43:50+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:16+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:48:32+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T07:51:08+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:51:08+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T07:51:10+00:00",
+   "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:37+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:38+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:54+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:09:54+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:14+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:30+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:11:30+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-23T12:16:07+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:16:07+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-23T12:16:10+00:00",
+   "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:20+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:20+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:20+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:20+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:20+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:37+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:37+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:43:09+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:09+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:09+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:09+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:09+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:26+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:26+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:05+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:05+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:07+00:00",
+   "step": "publish",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "4982cd60a2f5f17e",
+ "out": "checkpoint-thorax-abdomen-胸壁、腹壁与盆底",
+ "finished": "2026-12-27T05:50:07+00:00"
+}

@@ -1,0 +1,1216 @@
+{
+ "schemaVersion": 1,
+ "id": "brain-vessels-meninges",
+ "title": {
+  "en": "Blood supply of the brain, meninges and ventricles",
+  "zh": "脑的血供、脑膜与脑室"
+ },
+ "summary": {
+  "en": "The blood supply of the brain, the meninges and the ventricles: the openings of the skull, the three meninges and their spaces, the dural venous sinuses, the ventricles and cerebrospinal fluid, the carotid and vertebral arteries, the circle of Willis, arterial territories, clinical anatomy and review.",
+  "zh": "脑的血供、脑膜与脑室：颅骨的孔道、三层脑膜及其间隙、硬脑膜静脉窦、脑室与脑脊液、颈动脉和椎动脉、Willis 环、动脉供血区，以及临床解剖与复习。"
+ },
+ "region": {
+  "en": "Head and central nervous system",
+  "zh": "头部与中枢神经系统"
+ },
+ "status": "draft",
+ "adapter": "standard",
+ "viewer": {
+  "enabled": true,
+  "defaultTerm": "occipital-bone",
+  "landmarks": [],
+  "sharedAddons": [
+   "tmj"
+  ],
+  "terms": [
+   {
+    "id": "occipital-bone",
+    "name": {
+     "en": "Occipital bone",
+     "zh": "枕骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "tmj-occipital-bone",
+     "left": "tmj-occipital-bone"
+    }
+   },
+   {
+    "id": "temporal-bone",
+    "name": {
+     "en": "Temporal bone",
+     "zh": "颞骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "tmj-temporal-bones-temporal-bone-right",
+     "left": "tmj-temporal-bones-temporal-bone-left"
+    }
+   },
+   {
+    "id": "sphenoid-bone",
+    "name": {
+     "en": "Sphenoid bone",
+     "zh": "蝶骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "tmj-sphenoid-bone",
+     "left": "tmj-sphenoid-bone"
+    }
+   },
+   {
+    "id": "parietal-bone",
+    "name": {
+     "en": "Parietal bone",
+     "zh": "顶骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "tmj-parietal-bones-parietal-bone-right",
+     "left": "tmj-parietal-bones-parietal-bone-left"
+    }
+   },
+   {
+    "id": "frontal-bone",
+    "name": {
+     "en": "Frontal bone",
+     "zh": "额骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "tmj-frontal-bone",
+     "left": "tmj-frontal-bone"
+    }
+   },
+   {
+    "id": "atlas-c1",
+    "name": {
+     "en": "Atlas (C1)",
+     "zh": "寰椎（C1）"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "skeleton-atlas-c1",
+     "left": "skeleton-atlas-c1"
+    }
+   },
+   {
+    "id": "axis-c2",
+    "name": {
+     "en": "Axis (C2)",
+     "zh": "枢椎（C2）"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "skeleton-axis-c2",
+     "left": "skeleton-axis-c2"
+    }
+   },
+   {
+    "id": "vertebra-c6",
+    "name": {
+     "en": "Vertebra C6",
+     "zh": "第 6 颈椎"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "skeleton-vertebra-c6",
+     "left": "skeleton-vertebra-c6"
+    }
+   },
+   {
+    "id": "sternocleidomastoid",
+    "name": {
+     "en": "Sternocleidomastoid",
+     "zh": "胸锁乳突肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "neck-muscles-sternocleidomastoid-muscle-right",
+     "left": "neck-muscles-sternocleidomastoid-muscle-left"
+    }
+   },
+   {
+    "id": "scalenus-anterior",
+    "name": {
+     "en": "Scalenus anterior",
+     "zh": "前斜角肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "neck-muscles-scalenus-anterior-muscle-right",
+     "left": "neck-muscles-scalenus-anterior-muscle-left"
+    }
+   }
+  ]
+ },
+ "structures": [
+  {
+   "id": "occipital-bone",
+   "kind": "bone",
+   "name": {
+    "en": "Occipital bone",
+    "zh": "枕骨"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical"
+   ],
+   "modelTermId": "occipital-bone"
+  },
+  {
+   "id": "temporal-bone",
+   "kind": "bone",
+   "name": {
+    "en": "Temporal bone",
+    "zh": "颞骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "temporal-bone"
+  },
+  {
+   "id": "sphenoid-bone",
+   "kind": "bone",
+   "name": {
+    "en": "Sphenoid bone",
+    "zh": "蝶骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": "sphenoid-bone"
+  },
+  {
+   "id": "parietal-bone",
+   "kind": "bone",
+   "name": {
+    "en": "Parietal bone",
+    "zh": "顶骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": "parietal-bone"
+  },
+  {
+   "id": "frontal-bone",
+   "kind": "bone",
+   "name": {
+    "en": "Frontal bone",
+    "zh": "额骨"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": "frontal-bone"
+  },
+  {
+   "id": "atlas-c1",
+   "kind": "bone",
+   "name": {
+    "en": "Atlas",
+    "zh": "寰椎"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "atlas-c1"
+  },
+  {
+   "id": "axis-c2",
+   "kind": "bone",
+   "name": {
+    "en": "Axis",
+    "zh": "枢椎"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "axis-c2"
+  },
+  {
+   "id": "sternocleidomastoid",
+   "kind": "landmark",
+   "name": {
+    "en": "Sternocleidomastoid",
+    "zh": "胸锁乳突肌"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical"
+   ],
+   "modelTermId": "sternocleidomastoid"
+  },
+  {
+   "id": "scalenus-anterior",
+   "kind": "landmark",
+   "name": {
+    "en": "Scalenus anterior",
+    "zh": "前斜角肌"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": "scalenus-anterior"
+  },
+  {
+   "id": "suboccipital-triangle",
+   "kind": "landmark",
+   "name": {
+    "en": "Suboccipital triangle",
+    "zh": "枕下三角"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "pterion",
+   "kind": "landmark",
+   "name": {
+    "en": "Pterion",
+    "zh": "翼点"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "review"
+   ],
+   "modelTermId": "sphenoid-bone"
+  },
+  {
+   "id": "foramen-spinosum",
+   "kind": "landmark",
+   "name": {
+    "en": "Foramen spinosum",
+    "zh": "棘孔"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": "sphenoid-bone"
+  },
+  {
+   "id": "carotid-canal",
+   "kind": "landmark",
+   "name": {
+    "en": "Carotid canal",
+    "zh": "颈动脉管"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": "temporal-bone"
+  },
+  {
+   "id": "jugular-foramen",
+   "kind": "landmark",
+   "name": {
+    "en": "Jugular foramen",
+    "zh": "颈静脉孔"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": "occipital-bone"
+  },
+  {
+   "id": "foramen-magnum",
+   "kind": "landmark",
+   "name": {
+    "en": "Foramen magnum",
+    "zh": "枕骨大孔"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "occipital-bone"
+  },
+  {
+   "id": "transverse-foramen",
+   "kind": "landmark",
+   "name": {
+    "en": "Transverse foramen",
+    "zh": "横突孔"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "review"
+   ],
+   "modelTermId": "vertebra-c6",
+   "aliases": [
+    "transverse foramina"
+   ]
+  },
+  {
+   "id": "groove-for-vertebral-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Groove for the vertebral artery",
+    "zh": "椎动脉沟"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": "atlas-c1"
+  },
+  {
+   "id": "internal-occipital-protuberance",
+   "kind": "landmark",
+   "name": {
+    "en": "Internal occipital protuberance",
+    "zh": "枕内隆凸"
+   },
+   "chapters": [
+    "anatomy",
+    "movement"
+   ],
+   "modelTermId": "occipital-bone"
+  },
+  {
+   "id": "sella-turcica",
+   "kind": "landmark",
+   "name": {
+    "en": "Sella turcica",
+    "zh": "蝶鞍"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": "sphenoid-bone"
+  },
+  {
+   "id": "dura-mater",
+   "kind": "landmark",
+   "name": {
+    "en": "Dura mater",
+    "zh": "硬脑膜"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "arachnoid-mater",
+   "kind": "landmark",
+   "name": {
+    "en": "Arachnoid mater",
+    "zh": "蛛网膜"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "pia-mater",
+   "kind": "landmark",
+   "name": {
+    "en": "Pia mater",
+    "zh": "软脑膜"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "epidural-space",
+   "kind": "landmark",
+   "name": {
+    "en": "Epidural space",
+    "zh": "硬膜外隙"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "subdural-space",
+   "kind": "landmark",
+   "name": {
+    "en": "Subdural space",
+    "zh": "硬膜下隙"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "subarachnoid-space",
+   "kind": "landmark",
+   "name": {
+    "en": "Subarachnoid space",
+    "zh": "蛛网膜下隙"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "falx-cerebri",
+   "kind": "landmark",
+   "name": {
+    "en": "Falx cerebri",
+    "zh": "大脑镰"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "tentorium-cerebelli",
+   "kind": "landmark",
+   "name": {
+    "en": "Tentorium cerebelli",
+    "zh": "小脑幕"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "tentorial-notch",
+   "kind": "landmark",
+   "name": {
+    "en": "Tentorial notch",
+    "zh": "小脑幕切迹"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "superior-sagittal-sinus",
+   "kind": "landmark",
+   "name": {
+    "en": "Superior sagittal sinus",
+    "zh": "上矢状窦"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "inferior-sagittal-sinus",
+   "kind": "landmark",
+   "name": {
+    "en": "Inferior sagittal sinus",
+    "zh": "下矢状窦"
+   },
+   "chapters": [
+    "anatomy",
+    "movement"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "straight-sinus",
+   "kind": "landmark",
+   "name": {
+    "en": "Straight sinus",
+    "zh": "直窦"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "confluence-of-sinuses",
+   "kind": "landmark",
+   "name": {
+    "en": "Confluence of sinuses",
+    "zh": "窦汇"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "transverse-sinus",
+   "kind": "landmark",
+   "name": {
+    "en": "Transverse sinus",
+    "zh": "横窦"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "sigmoid-sinus",
+   "kind": "landmark",
+   "name": {
+    "en": "Sigmoid sinus",
+    "zh": "乙状窦"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "cavernous-sinus",
+   "kind": "landmark",
+   "name": {
+    "en": "Cavernous sinus",
+    "zh": "海绵窦"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "internal-jugular-vein",
+   "kind": "landmark",
+   "name": {
+    "en": "Internal jugular vein",
+    "zh": "颈内静脉"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "great-cerebral-vein",
+   "kind": "landmark",
+   "name": {
+    "en": "Great cerebral vein",
+    "zh": "大脑大静脉"
+   },
+   "chapters": [
+    "anatomy",
+    "movement"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "lateral-ventricle",
+   "kind": "landmark",
+   "name": {
+    "en": "Lateral ventricle",
+    "zh": "侧脑室"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "third-ventricle",
+   "kind": "landmark",
+   "name": {
+    "en": "Third ventricle",
+    "zh": "第三脑室"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "fourth-ventricle",
+   "kind": "landmark",
+   "name": {
+    "en": "Fourth ventricle",
+    "zh": "第四脑室"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "interventricular-foramen",
+   "kind": "landmark",
+   "name": {
+    "en": "Interventricular foramen",
+    "zh": "室间孔"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "cerebral-aqueduct",
+   "kind": "landmark",
+   "name": {
+    "en": "Cerebral aqueduct",
+    "zh": "中脑水管"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "choroid-plexus",
+   "kind": "landmark",
+   "name": {
+    "en": "Choroid plexus",
+    "zh": "脉络丛"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "arachnoid-granulations",
+   "kind": "landmark",
+   "name": {
+    "en": "Arachnoid granulations",
+    "zh": "蛛网膜颗粒"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "arachnoid granulation"
+   ]
+  },
+  {
+   "id": "cerebrospinal-fluid",
+   "kind": "landmark",
+   "name": {
+    "en": "Cerebrospinal fluid",
+    "zh": "脑脊液"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "common-carotid-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Common carotid artery",
+    "zh": "颈总动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "carotid-sinus",
+   "kind": "landmark",
+   "name": {
+    "en": "Carotid sinus",
+    "zh": "颈动脉窦"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "internal-carotid-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Internal carotid artery",
+    "zh": "颈内动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "external-carotid-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "External carotid artery",
+    "zh": "颈外动脉"
+   },
+   "chapters": [
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "vertebral-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Vertebral artery",
+    "zh": "椎动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "vertebral arteries"
+   ]
+  },
+  {
+   "id": "basilar-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Basilar artery",
+    "zh": "基底动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "circle-of-willis",
+   "kind": "landmark",
+   "name": {
+    "en": "Circle of Willis",
+    "zh": "Willis 环"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "anterior-cerebral-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Anterior cerebral artery",
+    "zh": "大脑前动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "anterior cerebral arteries"
+   ]
+  },
+  {
+   "id": "middle-cerebral-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Middle cerebral artery",
+    "zh": "大脑中动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "middle cerebral arteries"
+   ]
+  },
+  {
+   "id": "posterior-cerebral-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Posterior cerebral artery",
+    "zh": "大脑后动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "posterior cerebral arteries"
+   ]
+  },
+  {
+   "id": "anterior-communicating-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Anterior communicating artery",
+    "zh": "前交通动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "posterior-communicating-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Posterior communicating artery",
+    "zh": "后交通动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "posterior communicating arteries"
+   ]
+  },
+  {
+   "id": "middle-meningeal-artery",
+   "kind": "landmark",
+   "name": {
+    "en": "Middle meningeal artery",
+    "zh": "脑膜中动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "lenticulostriate-arteries",
+   "kind": "landmark",
+   "name": {
+    "en": "Lenticulostriate arteries",
+    "zh": "豆纹动脉"
+   },
+   "chapters": [
+    "movement"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "pica",
+   "kind": "landmark",
+   "name": {
+    "en": "Posterior inferior cerebellar artery",
+    "zh": "小脑下后动脉"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "internal-capsule",
+   "kind": "landmark",
+   "name": {
+    "en": "Internal capsule",
+    "zh": "内囊"
+   },
+   "chapters": [
+    "movement",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "trigeminal-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Trigeminal nerve",
+    "zh": "三叉神经"
+   },
+   "chapters": [
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "ophthalmic-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Ophthalmic nerve",
+    "zh": "眼神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "maxillary-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Maxillary nerve",
+    "zh": "上颌神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "mandibular-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Mandibular nerve",
+    "zh": "下颌神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "tentorial-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Tentorial nerve",
+    "zh": "小脑幕神经"
+   },
+   "chapters": [
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "oculomotor-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Oculomotor nerve",
+    "zh": "动眼神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "abducens-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Abducens nerve",
+    "zh": "展神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "glossopharyngeal-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Glossopharyngeal nerve",
+    "zh": "舌咽神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "vagus-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Vagus nerve",
+    "zh": "迷走神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "st9",
+   "kind": "acupoint",
+   "name": {
+    "en": "Renying",
+    "zh": "人迎"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "st9"
+   ]
+  },
+  {
+   "id": "gb20",
+   "kind": "acupoint",
+   "name": {
+    "en": "Fengchi",
+    "zh": "风池"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "gb20"
+   ]
+  },
+  {
+   "id": "bl10",
+   "kind": "acupoint",
+   "name": {
+    "en": "Tianzhu",
+    "zh": "天柱"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "bl10"
+   ]
+  },
+  {
+   "id": "gv16",
+   "kind": "acupoint",
+   "name": {
+    "en": "Fengfu",
+    "zh": "风府"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "gv16"
+   ]
+  },
+  {
+   "id": "gv15",
+   "kind": "acupoint",
+   "name": {
+    "en": "Yamen",
+    "zh": "哑门"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "gv15"
+   ]
+  }
+ ]
+}

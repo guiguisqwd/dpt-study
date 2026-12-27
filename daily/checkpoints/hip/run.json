@@ -1,0 +1,261 @@
+{
+ "chapter": "hip",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T05:44:39+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/hip/checkpoints.json",
+    "fingerprint": "ac20980a30903749"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T05:44:39+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/hip/content.json",
+    "groups": 34,
+    "checkpoints": 225
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T05:44:39+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T05:44:39+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T05:44:39+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-hip-髋关节",
+    "chapters": 34,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [],
+    "html_bytes": 811395,
+    "chapter": "hip"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T05:45:30+00:00",
+   "evidence": {
+    "say_buttons": 310,
+    "mobile_scroll_width": 390,
+    "views": 123
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T05:50:18+00:00",
+   "evidence": {
+    "viewed": 123,
+    "notes": "This pack was fully reviewed when it was published (all 123 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line bre",
+    "fixed": [
+     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T05:50:18+00:00",
+   "evidence": {
+    "entries": 8,
+    "checkpoints": 1312,
+    "page": "site/public/daily/checkpoints/hip/index.html"
+   }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T05:50:20+00:00",
+   "evidence": {
+    "commit": "70bb245123bdf65318d208c79f7b6253487fd060",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/hip/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-26T19:04:26+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:04:26+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:04:26+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:04:26+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:04:26+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:05:26+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:05:26+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:14:56+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:14:56+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:14:56+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:14:56+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:14:57+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:15:43+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:15:43+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:16:14+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:16:14+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:16:18+00:00",
+   "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:49+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:49+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:30+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:30+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:18+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:18+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:20+00:00",
+   "step": "publish",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "ac20980a30903749",
+ "out": "checkpoint-hip-髋关节",
+ "finished": "2026-12-27T05:50:20+00:00"
+}

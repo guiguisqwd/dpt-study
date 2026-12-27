@@ -1,0 +1,42 @@
+{
+ "reviewer": "claude",
+ "verdict": "pass",
+ "viewed": [
+  "top.png",
+  "chapter-quiz-week10-1.png",
+  "chapter-quiz-week10-2.png",
+  "chapter-quiz-week10-3.png",
+  "chapter-quiz-week10-4.png",
+  "chapter-quiz-week10-5.png",
+  "chapter-quiz-week10-6.png",
+  "chapter-quiz-week10-7.png",
+  "chapter-quiz-week10-8.png",
+  "chapter-quiz-week10-9.png",
+  "chapter-quiz-week10-10.png",
+  "chapter-quiz-week10-11.png",
+  "chapter-quiz-week10-12.png",
+  "chapter-quiz-week10-13.png",
+  "chapter-quiz-week10-14.png",
+  "chapter-quiz-week10-15.png",
+  "chapter-quiz-week10-16.png",
+  "chapter-quiz-week10-17.png",
+  "chapter-review-spaced-1.png",
+  "chapter-review-spaced-2.png",
+  "chapter-review-spaced-3.png",
+  "mobile-top.png",
+  "figure-01-1.png",
+  "figure-01-2.png",
+  "figure-02-1.png",
+  "figure-02-2.png",
+  "figure-03.png",
+  "figure-04-1.png",
+  "figure-04-2.png"
+ ],
+ "notes": "Read all 29 screenshots after the round-6 build. Top and mobile headers show the title, the 38-item count and the three-step plan. The key-terms panel above the quiz now has 25 terms; the eight terms that would fill Part 2 blanks (Frontalis, Facial artery, Chorda tympani, Otic ganglion, Fibrocartilage, Retrodiscal tissue, Rotation, Translation) render in a pronunciation table after Part 4, with stress, IPA and dictionary links. Parts 1 to 4 render question first, English before Chinese, answers collapsed; the reworded items from rounds 4 to 6 read correctly. Figures 01 to 04: numbered markers readable, leaders end on the right structures (01: red points 1-4 and grey 5-7 on Monday's positions; 02: 2 at the coronoid tip, 11 at the mandibular foramen, 16 on the dashed groove; 03: 12 and 15 only in the close-up, note no longer names the foramen; 04: 7 on the upper green band to the front of the disc, 11/14 at the compartments, 12 on the retrodiscal tissue), nothing cut off, captions match. Chapter 02 shows 'no earlier cards are due today' and the due table 12-21 (12 cards), 12-28, 12-30, 2027-01-06, 2027-01-13 matching engine cards.due; the sources list has 41 entries including Klasser and Epstein 2014.",
+ "fixed": [
+  "Fact-check rounds 1-6 (30, 9, 5, 15, 3, 3 findings): wrong Kenhub page, missing source names and 'our reading' marks, figure questions that gave away labels, ST4 tones, and earlier options or answers that gave away later blanks, all fixed in content.json",
+  "Figure 03 note no longer says 'below the foramen ovale', which gave away label 4",
+  "Key terms that completed Part 2 blanks moved from the panel above the quiz to a pronunciation table after it"
+ ],
+ "page_sha": "85e50aa1eda9b050"
+}

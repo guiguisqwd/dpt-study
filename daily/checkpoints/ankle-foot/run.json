@@ -1,0 +1,211 @@
+{
+ "chapter": "ankle-foot",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T10:20:35+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/ankle-foot/checkpoints.json",
+    "fingerprint": "816e19c1d9801914"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T10:20:35+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/ankle-foot/content.json",
+    "groups": 27,
+    "checkpoints": 183
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T10:20:36+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T10:20:36+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T10:20:36+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-ankle-foot-小腿、踝与足",
+    "chapters": 27,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [],
+    "html_bytes": 655714,
+    "chapter": "ankle-foot"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T10:20:59+00:00",
+   "evidence": {
+    "say_buttons": 236,
+    "mobile_scroll_width": 390,
+    "views": 99
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T10:23:06+00:00",
+   "evidence": {
+    "viewed": 99,
+    "notes": "All 99 screenshots opened at full size: top.png, mobile-top.png and group AA by me, groups A to M (46 images) and N to Z (47 images) by two reviewers who wrote a note per group before opening the next. Checked: English first; every card shows its id badge, title, 'You can', question, collapsed answer and Passed button; ids run in order in all 27 groups; pronunciation tables stay inside the column with no split respelling or IPA word; nothing cut off or overlapping; phone-width top has no sideway",
+    "fixed": [
+     "3D link from the ankle's deltoid ligament to the shoulder's deltoid muscle removed (no_model_links)"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T10:23:07+00:00",
+   "evidence": {
+    "entries": 9,
+    "checkpoints": 1495,
+    "page": "site/public/daily/checkpoints/ankle-foot/index.html"
+   }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T10:23:09+00:00",
+   "evidence": {
+    "commit": "8984722d6ae54200b54f9eff16e9afcae4a96cee",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/ankle-foot/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-27T10:12:18+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:12:18+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:12:18+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:12:18+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:12:19+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:12:44+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:12:44+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:19:56+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:19:56+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:19:56+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:19:56+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:19:56+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:19+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:19+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:20:35+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:35+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:36+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:36+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:36+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:59+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:20:59+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:23:06+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:07+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:09+00:00",
+   "step": "publish",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "816e19c1d9801914",
+ "out": "checkpoint-ankle-foot-小腿、踝与足",
+ "finished": "2026-12-27T10:23:09+00:00"
+}

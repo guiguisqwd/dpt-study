@@ -1,0 +1,151 @@
+{
+ "schema": "dpt-daily-paper/1",
+ "id": "gluppe-2018-postpartum-dra",
+ "note": {
+  "en": "N-5 paper record for the thorax-abdomen chapter (week 9), based on the full text on PMC, with the citation, dates and trial registration statement checked against the journal page. The trial registry record (NCT01069484) and the main trial's report (Hilde et al 2013) were not checked.",
+  "zh": "胸壁、腹壁与盆底章节第 9 周的 N-5 论文记录；阅读层级为 PMC 上的全文，引文信息、日期和试验注册声明已在期刊页面核对。试验注册页（NCT01069484）和主试验的结果论文（Hilde 等 2013）没有核对。"
+ },
+ "chapter": "thorax-abdomen",
+ "paper": {
+  "id": "gluppe-2018-postpartum-dra",
+  "citation": "Gluppe SL, Hilde G, Tennfjord MK, Engh ME, Bø K. Effect of a Postpartum Training Program on the Prevalence of Diastasis Recti Abdominis in Postpartum Primiparous Women: A Randomized Controlled Trial. Phys Ther 2018;98(4):260-268.",
+  "doi": "10.1093/ptj/pzy008",
+  "title": {
+   "en": "Effect of a Postpartum Training Program on the Prevalence of Diastasis Recti Abdominis in Postpartum Primiparous Women: A Randomized Controlled Trial",
+   "zh": "产后训练计划对初产妇产后腹直肌分离患病率的影响：一项随机对照试验"
+  },
+  "byline": "Gluppe SL et al. · Phys Ther 2018;98(4):260-268",
+  "question": {
+   "en": "Does a supervised postpartum exercise programme focused on pelvic floor muscle (PFM) training, added to daily PFM training at home, lower the number of first-time mothers who have diastasis recti abdominis (DRA)? The authors' aim was 'to evaluate the effect of a 16-week supervised postpartum exercise program focusing on PFM training, in addition to daily home exercise of the PFM, on the prevalence of DRA in primiparous women.' In PICO terms: population, first-time mothers 6 weeks after a vaginal birth; intervention, the 16-week programme; comparison, no intervention beyond instruction in a correct PFM contraction and the written information given at discharge; outcome, the proportion of women with DRA at 6 and 12 months after the birth. The Introduction gives the reason for asking: there is 'scant evidence for the effect of any exercise programs in prevention and treatment of DRA'; an earlier systematic review found only one small randomised controlled trial (RCT), and a new PubMed search found only 3 more, which varied in methodological quality and content.",
+   "zh": "以 PFM（盆底肌）训练为重点的产后监督训练计划，加上每天在家做盆底肌训练，能否减少初产妇中患腹直肌分离（DRA）的人数？作者的研究目的是“评价一项为期 16 周、以盆底肌训练为重点的产后监督训练计划，加上每天在家做盆底肌练习，对初产妇腹直肌分离患病率的影响”。按 PICO 拆开：人群是阴道分娩后 6 周的初产妇；干预是这项 16 周的计划；对照是除了教会正确收缩盆底肌和出院时的书面资料之外，不做任何干预；结局是产后 6 个月和 12 个月时有腹直肌分离的女性所占比例。引言交代了提出这个问题的原因：任何训练计划对预防和治疗腹直肌分离的效果，证据都“很少”；此前的一篇系统综述只找到一项小样本随机对照试验（RCT），作者在 PubMed 重新检索也只多找到 3 项，而且方法学质量和干预内容各不相同。"
+  },
+  "design": {
+   "en": "A secondary analysis of a two-arm, assessor-masked randomised controlled trial (abstract: 'a secondary analysis of an assessor-masked randomized controlled trial'). The main trial's primary aim was the effect of PFM training on urinary incontinence; that result was published separately (Hilde et al, Obstet Gynecol 2013;122(6):1231–1238, the paper's reference 21, not opened for this record). The power calculation was done for urinary incontinence, and the Methods state: 'No specific power calculation was done for the present analysis.' Setting: Akershus University Hospital, Norway, February 2010 to May 2012. Registration: ClinicalTrials.gov NCT01069484, as stated in the article; the registry page did not open, so the registered outcomes and any changes to them were not checked. Ethics: Regional Medical Ethics Committee (REK South East 2009/289a); patient consent was obtained. Randomisation: a computer-generated sequence in blocks of 10 with opaque sealed envelopes; a project midwife administered the allocation outside the clinical room so that the assessors stayed masked. Masking: the physical therapists and the other assessors were masked to group allocation; the article does not say whether the participants or the class instructors were masked. Funding: the Norwegian Research Council, which had no role in the conduct of the study; the authors reported no conflicts of interest. Checked layers: this record is based on the full text on PMC (abstract, introduction, every Methods subsection, Results, Discussion, Conclusion, Tables 1–4 and the figure captions), with the citation, dates and registration statement checked against the journal page (Physical Therapy, Oxford Academic). Not checked: the flow diagram (Figure 2 is an image whose numbers could not be read), the trial registry and the main trial's report.",
+   "zh": "这是一项双臂、评估者设盲的随机对照试验的二次分析（摘要原文：“对一项评估者设盲的随机对照试验的二次分析”）。主试验的主要目的是评价盆底肌训练对尿失禁的效果，该结果另文发表（Hilde 等，Obstet Gynecol 2013;122(6):1231–1238，即本文参考文献 21，本记录未打开）。样本量计算是针对尿失禁做的，方法部分写明：“本分析没有做专门的样本量（检验效能）计算。”地点：挪威 Akershus 大学医院，2010 年 2 月至 2012 年 5 月。注册：文中写明为 ClinicalTrials.gov NCT01069484；注册页没有打开，所以注册的结局以及是否有改动都没有核对。伦理：地区医学伦理委员会批准（REK South East 2009/289a），并取得了患者知情同意。随机化：计算机生成序列，按每 10 人一个区组，使用不透明密封信封；由一名项目助产士在诊室外执行分组，以保证评估者不知道分组。设盲：做测量的物理治疗师和其他评估者不知道分组；文中没有说明受试者或带课老师是否设盲。资助：挪威研究理事会，未参与研究的实施；作者声明没有利益冲突。核对层级：本记录依据 PMC 上的全文（摘要、引言、方法部分的每一小节、结果、讨论、结论、表 1–4 和图注），引文信息、日期和注册声明已在期刊页面（Physical Therapy，Oxford Academic）核对。未核对：流程图（图 2 是图片，里面的数字读不出来）、试验注册页和主试验的结果论文。"
+  },
+  "population": {
+   "en": "175 primiparous women (mean age 29.8 ± 4.1 years), randomised 87 to exercise and 88 to control. Inclusion: first-time mothers who had given birth vaginally to a single baby after more than 32 weeks of gestation and who could understand Scandinavian languages; they were recruited from a cohort study at the hospital or at the routine visit 6 weeks after delivery. Exclusion: third- or fourth-degree perineal tears, serious illness of mother or child, and caesarean delivery. At baseline, 6 weeks after the birth, 48 of 87 women (55.2%) in the exercise group and 48 of 88 (54.5%) in the control group had DRA; of the whole sample, 52% had mild DRA, 3% moderate and none severe. The groups were not identical at baseline: the control group had a higher education level (college or university 79 of 88, 89.8%, against 64 of 87, 73.6%) and more women married or cohabiting (97.7% against 92.0%), and the exercise group's babies were heavier (mean 3543.7 g against 3382.3 g). The authors report no significant difference in any other background variable.",
+   "zh": "175 名初产妇（平均年龄 29.8 ± 4.1 岁），随机分到训练组 87 人、对照组 88 人。纳入：阴道分娩、单胎、孕周超过 32 周、能听懂斯堪的纳维亚语言的初产妇；从医院的一项队列研究中招募，或在产后 6 周的常规复诊时招募。排除：三度或四度会阴裂伤、母亲或婴儿患严重疾病、剖宫产。基线（产后 6 周）时，训练组 87 人中有 48 人（55.2%）、对照组 88 人中有 48 人（54.5%）有腹直肌分离；全部样本中 52% 为轻度，3% 为中度，没有重度。两组基线并不完全相同：对照组受教育程度更高（大专或大学 88 人中 79 人，89.8%；训练组 87 人中 64 人，73.6%），已婚或同居的比例也更高（97.7% 对 92.0%）；训练组的新生儿更重（平均 3543.7 g 对 3382.3 g）。作者报告其他背景变量没有显著差异。"
+  },
+  "methods": {
+   "en": "Intervention: from 6 weeks after the birth, one supervised 45-minute class a week for 16 weeks, led by 3 experienced physical therapists. The main focus was strengthening the PFM, but the classes also contained strengthening exercises for the abdominal, back, arm and thigh muscles, stretching and relaxation. PFM exercises in class: 5 positions, 8–12 attempts at a maximal contraction in each, each held 6–8 seconds, with 3–4 fast contractions added on top of the last 4–5. Abdominal exercises in class: 3 sets of 8–12 contractions of different exercises, varied over the period (Figure 1: draw-in on all fours, draw-in prone, half-plank, side-plank, oblique sit-up, straight sit-up). At home: daily PFM training, 3 sets of 8–12 maximal contractions, recorded in a training diary. Control: no intervention beyond the initial instruction on how to contract the PFM correctly and the written information received at discharge. Outcome: the prevalence of DRA at the end of the intervention (6 months after the birth) and at follow-up 12 months after the birth. Two physical therapists who did not teach the classes palpated the inter-rectus distance in finger widths, with the woman supine, arms crossed over the chest, during a crunch until the shoulder blades were off the bench, at 4.5 cm above, at, and 4.5 cm below the umbilicus. DRA was present if the separation at any of the 3 sites was ≥2 finger widths, or if a protrusion along the linea alba was seen even when the separation was <2 finger widths. Grades were normal (<2), mild (2–3), moderate (3–4) and severe (≥4) finger widths, merged into DRA yes or no for the main analysis. The article cites good reliability of this palpation within one rater (weighted kappa 0.70) and moderate reliability between raters (0.53) in postpartum women. Primary and secondary outcomes: within the main trial, DRA was not the primary outcome (urinary incontinence was); this report has one outcome, DRA prevalence, at two time points, and does not name either time point as primary. Analysis: intention to treat, with missing values and dropouts replaced by the last observation carried forward; between-group differences as relative risk (RR, Mantel–Haenszel) and chi-square tests, with P < .05 as significant; an additional per-protocol analysis of women who took part in more than 80% of the prescribed sessions (class and home), excluding dropouts and women pregnant again at 6 or 12 months.",
+   "zh": "干预：从产后 6 周开始，每周一次 45 分钟的监督训练课，共 16 周，由 3 名有经验的物理治疗师带课。重点是加强盆底肌，课上也有腹部、背部、手臂和大腿肌肉的力量练习，以及牵伸和放松。课上的盆底肌练习：5 种体位，每种体位做 8–12 次最大收缩，每次保持 6–8 秒，最后 4–5 次收缩时再加 3–4 次快速收缩。课上的腹肌练习：做 3 组、每组 8–12 次的不同腹肌动作，整个训练期内轮换（图 1：四点跪位收腹、俯卧位收腹、半平板支撑、侧平板支撑、斜向仰卧起坐、正向仰卧起坐）。在家：每天做盆底肌训练，3 组、每组 8–12 次最大收缩，记在训练日记里。对照组：除了一开始教她们如何正确收缩盆底肌和出院时拿到的书面资料之外，不做任何干预。结局：干预结束时（产后 6 个月）和随访时（产后 12 个月）腹直肌分离的患病率。两名不带课的物理治疗师用指宽触诊两侧腹直肌间距：受试者仰卧、双臂交叉放在胸前，做卷腹直到肩胛骨离开床面，在脐上 4.5 cm、脐部和脐下 4.5 cm 三处测量。三处中任何一处间距 ≥2 指宽，或者沿白线看到隆起（即使间距 <2 指宽），即判为有腹直肌分离。按指宽分级：正常（<2）、轻度（2–3）、中度（3–4）、重度（≥4）；主要分析把各级合并为“有／无腹直肌分离”。文中引用的信度：同一评估者内信度良好（加权 kappa 0.70），评估者间信度中等（0.53），对象为产后女性。主要结局与次要结局：在主试验中，腹直肌分离不是主要结局（主要结局是尿失禁）；本文只有一个结局，即腹直肌分离患病率，在两个时间点测量，文中没有指定哪个时间点为主要。分析：意向治疗分析，缺失值和失访者用末次观测值结转法填补；组间差异用相对危险度（RR，Mantel–Haenszel 法）和卡方检验，P < .05 为有统计学意义；另做符合方案分析，对象是参加了 80% 以上规定训练（课程和居家）的女性，并排除失访者和在 6 个月或 12 个月时再次怀孕的女性。"
+  },
+  "results": {
+   "en": "Adherence: 96% of the exercise group took part in at least 80% of both the classes and the home training. Missing data: at 6 months for 12 women in the exercise group and 3 in the control group; at 12 months for 13 and 7. In both groups the prevalence fell significantly by 6 and 12 months (within-group P < 0.01). Between groups, intention to treat (Table 3, n = 87 and 88): at baseline 48 (55.2%) against 48 (54.5%), P = 1.0, RR 1.01 [0.77–1.32]; at 6 months 38 (43.7%) against 39 (44.3%), P = 1.0, RR 0.99 [0.71–1.38]; at 12 months 36 (41.4%) against 35 (39.8%), P = 0.95, RR 1.04 [0.73–1.49]. The article does not say which group is the numerator of the RR; dividing the exercise group's percentage by the control group's reproduces all three printed RRs (55.2/54.5 = 1.01, 43.7/44.3 = 0.99, 41.4/39.8 = 1.04; our arithmetic). The RRs and ranges are printed in the Results text (Table 3 gives the counts with percentages and the P values, not the RRs); the article does not say what the bracketed ranges are, and the usual log method for a 95% confidence interval reproduces all three from the Table 3 counts (our arithmetic). The PMC version of Table 3 has a garbled header row, and the time points were matched to its columns through the RRs and P values in the Results text. The per-protocol analysis 'did not alter the results'; no per-protocol numbers are given. DRA was most common at the umbilicus in both groups at every time point; at 6 weeks, 51.7% and 51.1% had DRA at the umbilicus, 24.1% and 14.8% above it, and 4.6% and 3.4% below it (exercise and control). Self-reported training outside the programme: 16.5% of the control group reported doing PFM training three or more times a week during the intervention period, and the groups did not differ in self-reported abdominal training twice a week or more at any time point. The article does not mention adverse events or harms.",
+   "zh": "依从性：训练组 96% 的人课程和居家训练的参与率都达到 80% 以上。缺失数据：6 个月时训练组 12 人、对照组 3 人；12 个月时分别为 13 人和 7 人。两组的患病率到 6 个月和 12 个月时都显著下降（组内比较 P < 0.01）。组间比较，意向治疗分析（表 3，n = 87 和 88）：基线 48 人（55.2%）对 48 人（54.5%），P = 1.0，RR 1.01［0.77–1.32］；6 个月 38 人（43.7%）对 39 人（44.3%），P = 1.0，RR 0.99［0.71–1.38］；12 个月 36 人（41.4%）对 35 人（39.8%），P = 0.95，RR 1.04［0.73–1.49］。文中没有说明 RR 以哪一组作分子；用训练组的百分比除以对照组的百分比，可以得到全部三个印出来的 RR（55.2/54.5 = 1.01，43.7/44.3 = 0.99，41.4/39.8 = 1.04；这是我们的计算）。RR 和这些范围写在结果部分正文里（表 3 给出人数及百分比和 P 值，没有 RR）；文中没有说明方括号里的范围是什么，用表 3 的人数按常用的对数法计算 95% 置信区间，三个范围都能算出来（我们的计算）。PMC 版表 3 的表头错乱，各列对应的时间点是根据结果部分正文里的 RR 和 P 值对上的。符合方案分析“没有改变结果”，但没有给出符合方案分析的数字。两组在每个时间点都是脐部的腹直肌分离最常见；产后 6 周时，脐部有分离的占 51.7% 和 51.1%，脐上占 24.1% 和 14.8%，脐下占 4.6% 和 3.4%（训练组和对照组）。计划之外自行训练的情况：干预期间，对照组有 16.5% 的人报告每周做 3 次或以上盆底肌训练；两组在任何时间点自报每周做 2 次或以上腹肌训练的比例都没有差异。文中没有提到不良事件或伤害。"
+  },
+  "limitations": {
+   "en": "Named by the authors: no power calculation for DRA as an outcome; two different physical therapists did the assessments; palpation in finger widths has lower reliability between raters than within one rater, although both assessors were trained and the procedure was standardised; finger widths only allow 'diastasis or no diastasis', whereas ultrasound would have measured the distance; the sample included women with and without DRA, most of those with DRA had mild or moderate diastases, and 'an effect may have been found if women with more severe diastases had been included'; with several exercises in one programme, the effective part could not have been identified had it worked; and recruiting women who speak Scandinavian languages limits generalisation. The authors also report a post hoc power calculation: 'thousands of women would be needed' to show a significant difference, 'a small difference that most likely is not clinically relevant. Hence, one could argue that the study was not underpowered.' Our reading, not the authors': (1) the 95% CIs are wide; at 6 months RR 0.71–1.38 fits anything from 29% fewer women with DRA to 38% more, so the trial rules out a large effect such as halving the number but not a modest one; (2) more data were missing in the exercise group (12 against 3 at 6 months), and the last observation carried forward assumes no change after the last visit while prevalence fell in both groups; among the women actually measured (Table 2) the groups were still close: 31 of 75 (41.3%) against 38 of 85 (44.7%) at 6 months and 29 of 74 (39.2%) against 32 of 81 (39.5%) at 12 months (our arithmetic); (3) the RRs are unadjusted, although education, civil status and birth weight differed at baseline; (4) the programme's abdominal exercises were only in the weekly class, while its PFM training was daily, so the programme's abdominal dose was small; the authors themselves call for trials with 'higher training dosage'; (5) some control women trained their PFM on their own (16.5%), which would narrow any difference; (6) neither the women nor the instructors could be masked in an exercise trial, but the outcome assessors were; (7) the only outcome is the number of women with DRA by palpation: the report does not measure function, pain or appearance, and it says nothing about urinary leakage (the main trial's outcome, reported elsewhere), so it cannot say whether the programme helped women with DRA in those ways.",
+   "zh": "作者自己列出的局限：没有针对腹直肌分离这一结局做样本量计算；由两名不同的物理治疗师评估；指宽触诊的评估者间信度低于评估者内信度（不过两名评估者都受过训练，操作也标准化了）；指宽只能分出“有分离或没有分离”，超声则能测出具体距离；样本里既有有分离的也有没有分离的女性，有分离的大多是轻度或中度，“如果纳入分离更严重的女性，也许能发现效果”；计划里包含多种练习，即使有效也分不清是哪一项起作用；只招募会说斯堪的纳维亚语言的女性，限制了结果的推广。作者还报告了一项事后检验效能计算：要显示出统计学显著差异“需要数千名女性”，而那会是“一个很可能没有临床意义的小差异。因此可以认为本研究并非检验效能不足”。以下是我们的解读，不是作者的说法：① 95% 置信区间很宽；6 个月时 RR 0.71–1.38，从“有分离的人少 29%”到“多 38%”都与数据相符，所以试验排除了“人数减半”这样的大效应，但排除不了中等大小的效应；② 训练组缺失的数据更多（6 个月时 12 人对 3 人），而末次观测值结转法假设最后一次就诊之后没有变化，可两组的患病率都在下降；只看实际测到的女性（表 2），两组仍然很接近：6 个月 75 人中 31 人（41.3%）对 85 人中 38 人（44.7%），12 个月 74 人中 29 人（39.2%）对 81 人中 32 人（39.5%）（我们的计算）；③ RR 没有做校正，而受教育程度、婚姻状况和新生儿体重在基线时不同；④ 计划里的腹肌练习只安排在每周一次的课上，而盆底肌训练是每天做，所以计划里腹肌训练的剂量很小，作者自己也呼吁做“训练剂量更高”的试验；⑤ 对照组有人自己练盆底肌（16.5%），这会缩小两组的差别；⑥ 训练试验里受试者和带课老师都无法设盲，但结局评估者是设盲的；⑦ 唯一的结局是触诊判定的腹直肌分离人数：这篇报告没有测功能、疼痛或外观，也没有报告漏尿（主试验的结局，另文报告），所以它回答不了这个计划能不能在这些方面帮到有分离的女性。"
+  },
+  "applicability": {
+   "en": "The authors conclude: 'A weekly comprehensive exercise program with focus on strength training of the PFM and with additional daily home training of the PFM was not effective in reducing the prevalence of DRA. Further high-quality RCTs with interventions applying different abdominal exercises with higher training dosage and head-to-head comparisons of different abdominal exercise programs with or without PFM exercises are needed before evidence-based recommendations for clinical practice can be given.' In the Discussion they add that at 12 months about 40% of these first-time mothers still had DRA, and that 'there is not yet enough evidence to guide clinical practice.' Our reading, not the authors': for first-time mothers after a vaginal birth with mild DRA by finger widths, a PFM-focused class with daily home PFM training should not be offered as a way to close the gap, because about 40% still had DRA at 12 months in both the exercise and the control group. The trial does not show that PFM training is useless for its own purpose: the main trial's question, urinary incontinence, was reported elsewhere and was not checked here. This report says nothing about function, pain or appearance, which it did not measure, and the trial does not cover women after a caesarean birth, women with severe DRA, women who had given birth before, or DRA defined by ultrasound. It tested one programme, so it cannot say whether daily, more targeted abdominal training would work. A later systematic review by the same group (Gluppe 2021; 7 RCTs, 381 women) also found the evidence for any specific exercise programme to be of very low quality.",
+   "zh": "作者的结论：“以盆底肌力量训练为重点的每周综合训练计划，加上每天在家做盆底肌训练，未能有效降低腹直肌分离的患病率。在能给出循证的临床推荐之前，还需要更多高质量的随机对照试验：采用不同腹肌练习、训练剂量更高的干预，以及对不同腹肌训练计划（加或不加盆底肌练习）做直接比较。”作者在讨论中还写到，12 个月时这些初产妇中约 40% 仍有腹直肌分离，并认为“目前还没有足够的证据指导临床实践”。以下是我们的解读，不是作者的说法：对于阴道分娩后、按指宽判定为轻度腹直肌分离的初产妇，不应该把“以盆底肌为重点的训练课加每天居家盆底肌训练”当作让间隙合上的办法来推荐，因为 12 个月时训练组和对照组都有约 40% 仍有分离。这项试验并没有说明盆底肌训练对它本来的目的没用：主试验关心的尿失禁另文报告，这里没有核对。这篇报告没有测功能、疼痛或外观，所以对这些什么也说明不了；这项试验也不适用于剖宫产后的女性、重度分离的女性、经产妇，或用超声定义的腹直肌分离。它只检验了一个训练计划，所以回答不了每天做、针对性更强的腹肌训练是否有效。同一研究组后来的一篇系统综述（Gluppe 2021；7 项随机对照试验，381 名女性）也认为，支持任何一种特定训练计划的证据质量都很低。"
+  },
+  "terms": [
+   {
+    "term": {
+     "en": "Secondary analysis",
+     "zh": "二次分析"
+    },
+    "explanation": {
+     "en": "An analysis of data from a trial that was designed and powered for a different main question. Here the main trial asked about urinary incontinence; DRA prevalence was analysed afterwards, without a power calculation of its own.",
+     "zh": "用一项试验的数据回答另一个问题，而这项试验原本是为别的主要问题设计、按别的问题计算样本量的。本文的主试验研究尿失禁，腹直肌分离患病率是后来另做的分析，没有自己的样本量计算。"
+    }
+   },
+   {
+    "term": {
+     "en": "Assessor masking",
+     "zh": "评估者设盲"
+    },
+    "explanation": {
+     "en": "The people who measure the outcome do not know which group a participant is in. In this trial the two physical therapists who palpated the gap did not teach the classes and were masked to group.",
+     "zh": "测量结局的人不知道受试者在哪一组。本试验中，触诊间距的两名物理治疗师不带课，也不知道分组。"
+    }
+   },
+   {
+    "term": {
+     "en": "Relative risk (RR)",
+     "zh": "相对危险度（RR）"
+    },
+    "explanation": {
+     "en": "The proportion with the outcome in one group divided by the proportion in the other. RR 1 means no difference; here RR 0.99 at 6 months means almost the same share of women with DRA in both groups.",
+     "zh": "一组中出现该结局的比例除以另一组的比例。RR 为 1 表示没有差别；本文 6 个月时 RR 0.99，说明两组有腹直肌分离的人所占比例几乎相同。"
+    }
+   },
+   {
+    "term": {
+     "en": "95% confidence interval",
+     "zh": "95% 置信区间"
+    },
+    "explanation": {
+     "en": "The range of effects compatible with the data. For an RR, an interval that includes 1 means no difference was shown; its width shows how large an effect in either direction cannot be ruled out.",
+     "zh": "与数据相符的效应范围。对 RR 来说，区间包含 1 表示没有显示出差异；区间的宽度说明两个方向上各有多大的效应还不能排除。"
+    }
+   },
+   {
+    "term": {
+     "en": "Intention-to-treat analysis",
+     "zh": "意向治疗分析"
+    },
+    "explanation": {
+     "en": "Everyone is analysed in the group they were randomised to, whether or not they trained. Here missing values were filled with each woman's last observation carried forward, which assumes no change after her last visit.",
+     "zh": "所有人都按随机分到的组分析，不管她们实际有没有训练。本文用末次观测值结转法填补缺失值，即假设她最后一次就诊之后没有变化。"
+    }
+   },
+   {
+    "term": {
+     "en": "Per-protocol analysis",
+     "zh": "符合方案分析"
+    },
+    "explanation": {
+     "en": "An analysis restricted to participants who followed the protocol, here women who attended more than 80% of the sessions and were not lost or pregnant again. The authors say it did not alter the results but give no numbers.",
+     "zh": "只分析按方案完成的受试者，本文指参加了 80% 以上训练、没有失访也没有再次怀孕的女性。作者说它没有改变结果，但没有给出数字。"
+    }
+   },
+   {
+    "term": {
+     "en": "Statistical power",
+     "zh": "检验效能"
+    },
+    "explanation": {
+     "en": "The chance that a trial detects an effect of a stated size if it exists. This trial was powered for urinary incontinence, not for DRA; the authors argue after the fact that only a very large trial could show the small difference observed.",
+     "zh": "如果某个大小的效应真的存在，试验能把它检测出来的概率。本试验的检验效能是按尿失禁计算的，不是按腹直肌分离；作者事后论证说，只有规模非常大的试验才能显示出观察到的这种小差异。"
+    }
+   },
+   {
+    "term": {
+     "en": "Inter-rectus distance",
+     "zh": "腹直肌间距"
+    },
+    "explanation": {
+     "en": "The width of the gap between the two rectus abdominis muscles along the linea alba. This trial palpated it in finger widths at three sites and counted ≥2 finger widths at any site, or a visible protrusion, as DRA.",
+     "zh": "两侧腹直肌之间沿白线的间隙宽度。本试验在三个部位用指宽触诊，任一处 ≥2 指宽或可见隆起即判为腹直肌分离。"
+    }
+   }
+  ],
+  "sources": [
+   "gluppe-2018-pmc",
+   "gluppe-2018-journal",
+   "gluppe-2021-pmc"
+  ]
+ },
+ "sources": [
+  {
+   "id": "gluppe-2018-pmc",
+   "title": "Gluppe et al. 2018: Full text on PMC · PMC 全文",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5963302"
+  },
+  {
+   "id": "gluppe-2018-journal",
+   "title": "Gluppe et al. 2018: Article page, Physical Therapy (Oxford Academic) · 期刊文章页面",
+   "url": "https://academic.oup.com/ptj/article/98/4/260/4813620"
+  },
+  {
+   "id": "gluppe-2021-pmc",
+   "title": "Gluppe, Ellström Engh, Bø 2021: systematic review with meta-analysis, Braz J Phys Ther, full text on PMC · 系统综述 PMC 全文",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8721086"
+  }
+ ]
+}

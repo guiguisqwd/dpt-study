@@ -1,0 +1,32 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-18/build/2026-12-18-第10周-下颌与脑神经六项检查与张口两阶段.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-jaw-nerve-exam",
+    "consolidate-opening-excursion"
+  ],
+  "figures": 9,
+  "say_buttons": 154,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/chapter-new-jaw-nerve-exam.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/chapter-consolidate-opening-excursion.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-05.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-06.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-07.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-08.png",
+    "/home/claude/dpt-study/daily/days/2026-12-18/build/qa/figure-09.png"
+  ],
+  "flashcards": 0
+}

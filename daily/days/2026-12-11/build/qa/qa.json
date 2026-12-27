@@ -1,0 +1,31 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-11/build/2026-12-11-第9周-躯干壁五项检查与泵柄桶柄运动和核心圆筒.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "new-trunk-wall-tests",
+    "consolidate-rib-movement-core"
+  ],
+  "figures": 8,
+  "say_buttons": 82,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/chapter-new-trunk-wall-tests.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/chapter-consolidate-rib-movement-core.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-05.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-06.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-07.png",
+    "/home/claude/dpt-study/daily/days/2026-12-11/build/qa/figure-08.png"
+  ],
+  "flashcards": 0
+}

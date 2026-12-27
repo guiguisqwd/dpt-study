@@ -1,0 +1,221 @@
+{
+ "chapter": "cervical",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T10:51:00+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/cervical/checkpoints.json",
+    "fingerprint": "bdfda0c11d4201eb"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T10:51:00+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/cervical/content.json",
+    "groups": 24,
+    "checkpoints": 163
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T10:51:00+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T10:51:00+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T10:51:00+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-cervical-颈部与颈椎",
+    "chapters": 24,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "clavicle",
+     "deltoid",
+     "levator-scapulae",
+     "pectoralis-minor",
+     "scapula",
+     "serratus-anterior",
+     "trapezius",
+     "upper-trapezius"
+    ],
+    "html_bytes": 571459,
+    "chapter": "cervical"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T10:51:19+00:00",
+   "evidence": {
+    "say_buttons": 197,
+    "mobile_scroll_width": 390,
+    "views": 89
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T10:51:42+00:00",
+   "evidence": {
+    "viewed": 89,
+    "notes": "All 89 screenshots opened at full size: top.png, mobile-top.png and group X by me, groups A to L (43 images) and M to W (40 images) by two reviewers who wrote a note per group before opening the next. Checked: English first; every card shows its id badge, title, 'You can', question, collapsed answer and Passed button; ids run in order in all 24 groups; pronunciation tables stay inside the column with no split respelling or IPA word; nothing cut off or overlapping; phone-width top has no sideways",
+    "fixed": [
+     "K03 title made bilingual (it was identical in both languages and printed once)",
+     "'C-Spine' no longer breaks after its hyphen at phone width"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T10:51:42+00:00",
+   "evidence": {
+    "entries": 10,
+    "checkpoints": 1658,
+    "page": "site/public/daily/checkpoints/cervical/index.html"
+   }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T10:51:44+00:00",
+   "evidence": {
+    "commit": "3264d158053f523e8f2e842945edbd1e7caa6138",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/cervical/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-27T10:46:32+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:46:32+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:46:32+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:46:32+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:46:32+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:46:51+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:46:51+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:47:13+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:47:13+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:47:13+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:47:13+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:47:13+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:47:32+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:47:32+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:51:00+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:00+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:00+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:00+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:00+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:19+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:19+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:51:42+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:42+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:44+00:00",
+   "step": "publish",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "bdfda0c11d4201eb",
+ "out": "checkpoint-cervical-颈部与颈椎",
+ "finished": "2026-12-27T10:51:44+00:00"
+}

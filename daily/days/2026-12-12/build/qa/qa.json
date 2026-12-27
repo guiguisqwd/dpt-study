@@ -1,0 +1,27 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-12/build/2026-12-12-第9周-本周小测与间隔复习.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "quiz-week9",
+    "review-spaced"
+  ],
+  "figures": 4,
+  "say_buttons": 39,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/chapter-quiz-week9.png",
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/chapter-review-spaced.png",
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-12/build/qa/figure-04.png"
+  ],
+  "flashcards": 0
+}

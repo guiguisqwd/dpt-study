@@ -1,0 +1,1634 @@
+{
+ "schema": "dpt-daily-pack/2",
+ "date": "2026-12-18",
+ "kind": "supplement",
+ "week": 10,
+ "chapter": "tmj",
+ "chapter_name": "头面部与颞下颌关节 Head, face and TMJ",
+ "slug_zh": "下颌与脑神经六项检查与张口两阶段",
+ "title": {
+  "zh": "下颌与两条脑神经的六项检查：做法、阳性与数字 · 口述：张口两阶段与侧方运动",
+  "en": "Six examination procedures for the jaw and the trigeminal and facial nerves · aloud: opening in two stages and lateral excursion"
+ },
+ "description": "DPT 每日包 · 第 10 周周五（12-18）。新：六项检查操作（张口度测量、张口轨迹观察、经耳与耳前关节触诊、咬肌和颞肌触诊、三叉神经和面神经筛查）的做法、阳性表现、解剖意义和数字（准确性与信度，标明研究、人群和参考标准），配 6 张步骤图和一张数字图；口述：张口先转动后滑动、侧方运动。",
+ "brand_sub": "第 10 周周五 · 12/18",
+ "today_line": "新：下颌与两条脑神经的六项检查（做法、阳性、数字）· 口述：张口两阶段与侧方运动",
+ "study_plan": [
+  [
+   "新内容（55 分钟）",
+   "01 章：先读“两类数字”，再逐项读六项检查并对照图 01～06，最后看图 07 和一览表，答 4 道自查题"
+  ],
+  [
+   "动手（10 分钟）",
+   "对着镜子或同伴试做：量张口度、看张口轨迹、按 0.5 kg 和 1 kg（可用数字秤练手指力量）、做面神经五个动作（加绷紧颈部）"
+  ],
+  [
+   "口述（20 分钟）",
+   "02 章：遮住答案，凭记忆讲张口两阶段和侧方运动，再对照图 08、09"
+  ]
+ ],
+ "footer": "DPT 每日包 · 第 10 周周五（12-18）· 本周章节：头面部与颞下颌关节 Head, face and TMJ（知识库 library/tmj）· 检查的做法和数字取自页末列出、本包实际打开的检查手册、临床资料和原始研究（只读了摘要的已在正文注明），口述题取自本周章节；我们的解读已在正文标明；学习材料，不代替临床判断。",
+ "tags": {
+  "vertical": [
+   "检查评估/头面部/颞下颌关节",
+   "检查评估/头面部/张口度与张口轨迹",
+   "检查评估/头面部/咀嚼肌触诊",
+   "检查评估/神经/脑神经筛查",
+   "检查评估/鉴别诊断与红旗征",
+   "神经科学/周围神经/三叉神经",
+   "神经科学/周围神经/面神经",
+   "循证方法学/诊断准确性",
+   "循证方法学/测量信度",
+   "运动学/生物力学/头面部/颞下颌关节"
+  ],
+  "horizontal": [
+   "特殊检查",
+   "敏感度与特异度",
+   "结构→检查链",
+   "来源不一致",
+   "步骤示意图",
+   "口述练习"
+  ]
+ },
+ "figures": {
+  "01": "张口度测量步骤",
+  "02": "张口轨迹观察",
+  "03": "颞下颌关节触诊",
+  "04": "咬肌和颞肌触诊",
+  "05": "三叉神经筛查",
+  "06": "面神经筛查",
+  "07": "六项检查的准确性与信度",
+  "08": "张口两阶段-重画",
+  "09": "侧方运动-上面观"
+ },
+ "pronunciation": {
+  "Vertical incisal overlap": [
+   "/ˈvɜrtɪkəl ɪnˈsaɪzəl ˈoʊvərˌlæp/",
+   "VUR-tih-kul in-SY-zul OH-ver-lap",
+   "https://www.merriam-webster.com/medical/incisal"
+  ],
+  "Pain-free opening": [
+   "/ˈpeɪnˌfri ˈoʊp(ə)nɪŋ/",
+   "PAYN-free OH-p(uh)-ning",
+   "https://www.merriam-webster.com/medical/opening"
+  ],
+  "Maximum unassisted opening": [
+   "/ˈmæks(ə)məm ˌʌnəˈsɪstəd ˈoʊp(ə)nɪŋ/",
+   "MAK-s(uh)-mum un-uh-SIS-tid OH-p(uh)-ning",
+   "https://www.merriam-webster.com/medical/unassisted"
+  ],
+  "Maximum assisted opening": [
+   "/ˈmæks(ə)məm əˈsɪstəd ˈoʊp(ə)nɪŋ/",
+   "MAK-s(uh)-mum uh-SIS-tid OH-p(uh)-ning",
+   "https://www.merriam-webster.com/medical/assisted"
+  ],
+  "Familiar pain": [
+   "/fəˈmɪljər ˈpeɪn/",
+   "fuh-MIL-yer PAYN",
+   "https://www.merriam-webster.com/medical/familiar"
+  ],
+  "Corrected deviation": [
+   "/kəˈrɛktəd ˌdiviˈeɪʃən/",
+   "kuh-REK-tid dee-vee-AY-shun",
+   "https://www.merriam-webster.com/medical/deviation"
+  ],
+  "Uncorrected deviation": [
+   "/ˌʌnkəˈrɛktəd ˌdiviˈeɪʃən/",
+   "un-kuh-REK-tid dee-vee-AY-shun",
+   "https://www.merriam-webster.com/medical/deviation"
+  ],
+  "Deflection": [
+   "/dɪˈflɛkʃən/",
+   "dih-FLEK-shun",
+   "https://www.merriam-webster.com/medical/deflection"
+  ],
+  "Lateral pole": [
+   "/ˈlætərəl ˈpoʊl/",
+   "LAT-er-ul POHL",
+   "https://www.merriam-webster.com/medical/lateral"
+  ],
+  "Tragus": [
+   "/ˈtreɪɡəs/",
+   "TRAY-gus",
+   "https://www.merriam-webster.com/medical/tragus"
+  ],
+  "External acoustic meatus": [
+   "/ɪkˈstɝnəl əˈkustɪk miˈeɪtəs/",
+   "ik-STUR-nul uh-KOO-stik mee-AY-tus",
+   "https://www.merriam-webster.com/medical/meatus"
+  ],
+  "Click": [
+   "/ˈklɪk/",
+   "KLIK",
+   "https://www.merriam-webster.com/medical/click"
+  ],
+  "Crepitus": [
+   "/ˈkrɛpətəs/",
+   "KREP-uh-tus",
+   "https://www.merriam-webster.com/medical/crepitus"
+  ],
+  "Arthralgia": [
+   "/ɑrˈθrældʒ(i)ə/",
+   "ar-THRAL-jee-uh",
+   "https://www.merriam-webster.com/medical/arthralgia"
+  ],
+  "Disc displacement without reduction": [
+   "/ˈdɪsk dɪsˈpleɪsmənt wɪˈθaʊt rɪˈdʌkʃən/",
+   "DISK dis-PLACE-munt with-OWT rih-DUK-shun",
+   "https://www.merriam-webster.com/medical/displacement"
+  ],
+  "Disc displacement with reduction": [
+   "/ˈdɪsk dɪsˈpleɪsmənt wɪθ rɪˈdʌkʃən/",
+   "DISK dis-PLACE-munt with rih-DUK-shun",
+   "https://www.merriam-webster.com/medical/displacement"
+  ],
+  "Myalgia": [
+   "/maɪˈældʒ(i)ə/",
+   "my-AL-jee-uh",
+   "https://www.merriam-webster.com/medical/myalgia"
+  ],
+  "Myofascial pain": [
+   "/ˌmaɪoʊˈfæʃ(i)əl ˈpeɪn/",
+   "my-oh-FASH-(ee-)ul PAYN",
+   "https://www.merriam-webster.com/medical/myofascial"
+  ],
+  "Spreading pain": [
+   "/ˈsprɛdɪŋ ˈpeɪn/",
+   "SPRED-ing PAYN",
+   "https://www.merriam-webster.com/dictionary/spreading"
+  ],
+  "Referred pain": [
+   "/rɪˈfɝd ˈpeɪn/",
+   "ri-FURD PAYN",
+   "https://www.merriam-webster.com/medical/referred"
+  ],
+  "Algometer": [
+   "/ælˈɡɑmətɚ/",
+   "al-GAHM-uh-ter",
+   "https://www.merriam-webster.com/medical/algometer"
+  ],
+  "Corneal reflex": [
+   "/ˈkɔrniəl ˈriˌflɛks/",
+   "KOR-nee-ul REE-fleks",
+   "https://www.merriam-webster.com/medical/corneal"
+  ],
+  "Jaw jerk": [
+   "/ˈdʒɔ ˌdʒɝk/",
+   "JAW jurk",
+   "https://www.merriam-webster.com/medical/jerk"
+  ],
+  "Mesencephalic nucleus": [
+   "/ˌmɛzˌɛn(t)səˈfælɪk ˈnukliəs/",
+   "MEZ-en-suh-FAL-ik NOO-klee-us",
+   "https://www.merriam-webster.com/medical/mesencephalic"
+  ],
+  "Clonus": [
+   "/ˈkloʊnəs/",
+   "KLOH-nus",
+   "https://www.merriam-webster.com/medical/clonus"
+  ],
+  "Upper motor neuron": [
+   "/ˈʌpɚ ˈmoʊtɚ ˈnuˌrɑn/",
+   "UP-er MOH-ter NOO-rahn",
+   "https://www.merriam-webster.com/medical/neuron"
+  ],
+  "Lower motor neuron": [
+   "/ˈloʊɚ ˈmoʊtɚ ˈnuˌrɑn/",
+   "LOH-er MOH-ter NOO-rahn",
+   "https://www.merriam-webster.com/medical/neuron"
+  ],
+  "Bell palsy": [
+   "/ˈbɛl ˈpɔlzi/",
+   "BEL PAWL-zee",
+   "https://www.merriam-webster.com/medical/Bell's%20palsy"
+  ],
+  "Bell phenomenon": [
+   "/ˈbɛl fɪˈnɑməˌnɑn/",
+   "BEL fi-NAH-muh-nahn",
+   "https://www.merriam-webster.com/dictionary/phenomenon"
+  ],
+  "Nasolabial fold": [
+   "/ˌneɪzoʊˈleɪbiəl ˈfoʊld/",
+   "NAY-zoh-LAY-bee-ul FOHLD",
+   "https://www.merriam-webster.com/medical/nasolabial"
+  ],
+  "Hyperacusis": [
+   "/ˌhaɪpərəˈkjusəs/",
+   "HY-puh-ruh-KYOO-sus",
+   "https://www.merriam-webster.com/medical/hyperacusis"
+  ],
+  "Marginal mandibular branch": [
+   "/ˈmɑrdʒnəl mænˈdɪbjəlɚ bræntʃ/",
+   "MARJ-nul man-DIB-yuh-ler BRANCH",
+   "https://www.merriam-webster.com/dictionary/mandibular"
+  ],
+  "Condyle": [
+   "/ˈkɑnˌdaɪl/",
+   "KAHN-dyle",
+   "https://www.merriam-webster.com/medical/condyle"
+  ],
+  "Frontalis": [
+   "/ˌfrənˈteɪləs/",
+   "fruhn-TAY-luhs",
+   "https://www.merriam-webster.com/medical/frontalis"
+  ],
+  "Stapedius": [
+   "/stəˈpidiəs/",
+   "stuh-PEE-dee-us",
+   "https://www.merriam-webster.com/medical/stapedius"
+  ],
+  "Corticobulbar tract": [
+   "/ˌkɔrtɪkoʊˈbʌlbɚ ˈtrækt/",
+   "KOR-ti-koh-BUL-ber TRAKT",
+   "https://www.merriam-webster.com/medical/corticobulbar"
+  ],
+  "Sensitivity": [
+   "/ˌsɛnsəˈtɪvəti/",
+   "sen-suh-TIV-uh-tee",
+   "https://www.merriam-webster.com/dictionary/sensitivity"
+  ],
+  "Specificity": [
+   "/ˌspɛsəˈfɪsəti/",
+   "spes-uh-FIS-uh-tee",
+   "https://www.merriam-webster.com/dictionary/specificity"
+  ],
+  "Kappa": [
+   "/ˈkæpə/",
+   "KAP-uh",
+   "https://www.merriam-webster.com/dictionary/kappa"
+  ],
+  "Intraclass correlation coefficient": [
+   "/ˌɪntrəˈklæs ˌkɔrəˈleɪʃən ˌkoʊəˈfɪʃənt/",
+   "in-truh-KLAS kor-uh-LAY-shun koh-uh-FISH-unt",
+   "https://www.merriam-webster.com/medical/correlation"
+  ],
+  "Rotation": [
+   "/roʊˈteɪʃən/",
+   "roh-TAY-shun",
+   "https://www.merriam-webster.com/medical/rotation"
+  ],
+  "Translation": [
+   "/trænsˈleɪʃən/",
+   "trans-LAY-shun",
+   "https://www.merriam-webster.com/dictionary/translation"
+  ],
+  "Lower joint compartment": [
+   "/ˈloʊɚ ˈdʒɔɪnt kəmˈpɑrtmənt/",
+   "LOH-er JOINT kum-PART-ment",
+   "https://www.merriam-webster.com/medical/compartment"
+  ],
+  "Upper joint compartment": [
+   "/ˈʌpɚ ˈdʒɔɪnt kəmˈpɑrtmənt/",
+   "UP-er JOINT kum-PART-ment",
+   "https://www.merriam-webster.com/medical/compartment"
+  ],
+  "Lateral excursion": [
+   "/ˈlætərəl ɪkˈskɝʒən/",
+   "LAT-uh-rul ik-SKUR-zhun",
+   "https://www.merriam-webster.com/medical/excursion"
+  ],
+  "Protrusion": [
+   "/proʊˈtruʒən/",
+   "proh-TROO-zhun",
+   "https://www.merriam-webster.com/medical/protrusion"
+  ],
+  "Vertical axis": [
+   "/ˈvɝtɪkəl ˈæksəs/",
+   "VUR-tih-kul AK-sus",
+   "https://www.merriam-webster.com/medical/vertical"
+  ]
+ },
+ "sources": [
+  [
+   "https://inform-iadr.com/new/wp-content/uploads/2024/01/DC-TMD-Examiner-Protocol-2013_06_02.pdf",
+   "Ohrbach R, Gonzalez Y, List T, Michelotti A, Schiffman E. DC/TMD Clinical Examination Protocol, version 02 June 2013 (INfORM)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478082/",
+   "Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD). J Oral Facial Pain Headache 2014;28:6-27"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3115779/",
+   "Schiffman EL, et al. The revised RDC/TMD: methods used to establish and validate revised Axis I diagnostic algorithms. J Orofac Pain 2010;24:63-78"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6178177",
+   "Skeie MS, et al. DC/TMD examiner protocol: longitudinal evaluation on interexaminer reliability. Pain Res Manag 2018"
+  ],
+  [
+   "https://www.jstage.jst.go.jp/article/jpts/26/6/26_jpts-2013-555/_article/-char/en",
+   "Beltran-Alacreu H, et al. Intra-rater and inter-rater reliability of mandibular range of motion measures. J Phys Ther Sci 2014;26:915-920 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6348191",
+   "Ho KY, et al. Measurement of anterior translation of the mandibular condyle using sonography. J Phys Ther Sci 2019;31:116-121"
+  ],
+  [
+   "https://research.universityofgalway.ie/en/publications/smallest-detectable-difference-in-outcome-variables-related-to-pa-9/",
+   "Kropmans TJB, et al. Smallest detectable difference in outcome variables related to painful restriction of the TMJ. J Dent Res 1999 (abstract)"
+  ],
+  [
+   "https://research.ucc.ie/en/publications/the-normal-range-of-mouth-opening-in-an-irish-population/",
+   "The normal range of mouth opening in an Irish population. J Oral Rehabil 2004;31:110-116 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3428458",
+   "Khare N, et al. Normal mouth opening in an adult Indian population. J Maxillofac Oral Surg 2012;11:309-313"
+  ],
+  [
+   "https://cda-adc.ca/jcda/vol-69/issue-11/737.pdf",
+   "Zawawi KH, et al. An index for the measurement of normal maximum mouth opening. J Can Dent Assoc 2003;69:737-741"
+  ],
+  [
+   "https://msdmanuals.com/professional/dental-disorders/temporomandibular-disorders/internal-temporomandibular-joint-tmj-derangement",
+   "Klasser GD. Internal temporomandibular joint (TMJ) derangement. MSD Manual Professional Edition"
+  ],
+  [
+   "https://www.msdmanuals.com/professional/dental-disorders/temporomandibular-disorders/overview-of-temporomandibular-disorders-tmds",
+   "Klasser GD. Overview of temporomandibular disorders (TMDs). MSD Manual Professional Edition"
+  ],
+  [
+   "https://www.msdmanuals.com/professional/dental-disorders/approach-to-the-dental-patient/evaluation-of-the-dental-patient",
+   "Evaluation of the dental patient. MSD Manual Professional Edition"
+  ],
+  [
+   "https://periodicos.uff.br/ijosd/article/view/59145",
+   "Fernandes GVO, et al. Intra- and inter-examiner reliability for DC/TMD. Int J Sci Dent 2023 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288910",
+   "Shaffer SM, Naze GS. Evaluation and management of temporomandibular disorders. Part 1. J Man Manip Ther 2023;31:133-142"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3098131/",
+   "Look JO, et al. The RDC/TMD. II: reliability of Axis I diagnoses and selected clinical measures. J Orofac Pain 2010;24:25-34"
+  ],
+  [
+   "https://www.quintessence-publishing.com/gbr/de/article/850368/journal-of-oral-facial-pain-and-headache/1995/02/reliability-of-clinical-findings-in-temporomandibular-disorders",
+   "de Wijer A, et al. Reliability of clinical findings in temporomandibular disorders. J Orofac Pain 1995 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545518/",
+   "Eriksen ES, et al. Temporomandibular joint pain and associated magnetic resonance findings. Acta Radiol Open 2020"
+  ],
+  [
+   "https://bv.fapesp.br/en/publicacao/93792/determination-of-a-pressure-pain-threshold-cut-off-value-for",
+   "Cunha CO, et al. Determination of a pressure pain threshold cut-off value for the diagnosis of TMJ arthralgia. J Oral Rehabil 2014;41:323-329 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11358637/",
+   "Maracci LM, et al. Influence of examiner calibration on clinical and MRI diagnosis of TMD. Dentomaxillofac Radiol 2024;53:341-353"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4884471",
+   "Schiffman E, Ohrbach R. Executive summary of the Diagnostic Criteria for Temporomandibular Disorders for clinical and research applications. J Am Dent Assoc 2016;147:438-445"
+  ],
+  [
+   "https://ubwp.buffalo.edu/rdc-tmdinternational/wp-content/uploads/sites/58/2017/01/DC-TMD-English-Assessment-Instruments_2016_06_11_secured.pdf",
+   "INfORM / International RDC/TMD Consortium. DC/TMD English Assessment Instruments, version 11 June 2016 (diagnostic criteria table only)"
+  ],
+  [
+   "https://scielo.br/j/rgo/a/R6THjhnxfdjJp4bjwybbpZd/?lang=en",
+   "Lima CMF, Rodrigues LLFR, Teixeira ML, Guimarães AS. Variation of digital palpation pressure used in the clinical examination of TMJ disorders and orofacial pain. RGO Rev Gaúch Odontol 2014;62(1)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4521766",
+   "Schiffman E, Ohrbach R, List T, et al. Diagnostic criteria for headache attributed to temporomandibular disorders. Cephalalgia 2012;32:683-692"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4393828",
+   "Vilanova LSR, Garcia RCMR, List T, Alstergren P. Diagnostic criteria for temporomandibular disorders: self-instruction or formal training and calibration? J Headache Pain 2015;16:505"
+  ],
+  [
+   "https://experts.umn.edu/en/publications/reliability-and-validity-of-a-new-fingertip-shaped-pressure-algom/",
+   "Bernhardt O, Schiffman EL, Look JO. Reliability and validity of a new fingertip-shaped pressure algometer for assessing pressure pain thresholds in the temporomandibular joint and masticatory muscles. J Orofac Pain 2007;21:29-38 (abstract)"
+  ],
+  [
+   "https://www.statpearls.com/articlelibrary/viewarticle/143433",
+   "Reese V, Das JM. Cranial nerve testing. StatPearls (statpearls.com)"
+  ],
+  [
+   "https://www.statpearls.com/point-of-care/862",
+   "Neuroanatomy, trigeminal reflexes. StatPearls (statpearls.com)"
+  ],
+  [
+   "https://www.statpearls.com/point-of-care/30581",
+   "StatPearls point-of-care article 30581 on muscle stretch reflexes (title not shown on the copy opened)"
+  ],
+  [
+   "https://www.statpearls.com/point-of-care/18195",
+   "Bell palsy. StatPearls (statpearls.com)"
+  ],
+  [
+   "https://www.msdmanuals.com/en-gb/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+   "Newman G. How to assess the cranial nerves. MSD Manual Professional Edition"
+  ],
+  [
+   "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy",
+   "Rubin M. Facial nerve palsy. MSD Manual Professional Edition"
+  ],
+  [
+   "https://neurologicexam.med.utah.edu/adult/html/cranialnerve_normal.html",
+   "University of Utah. NeuroLogic Exam: cranial nerve, normal"
+  ],
+  [
+   "https://neurologicexam.med.utah.edu/adult/html/cranialnerve_abnormal.html",
+   "University of Utah. NeuroLogic Exam: cranial nerve, abnormal"
+  ],
+  [
+   "https://teachmeanatomy.info/head/cranial-nerves/trigeminal-nerve/",
+   "TeachMeAnatomy. The trigeminal nerve (CN V)"
+  ],
+  [
+   "https://teachmeanatomy.info/head/cranial-nerves/facial-nerve/",
+   "TeachMeAnatomy. The facial nerve (CN VII)"
+  ],
+  [
+   "https://www.aafp.org/pubs/afp/issues/2023/0400/bell-palsy.html",
+   "Dalrymple SN, Row JH, Gazewood J. Bell palsy: rapid evidence review. Am Fam Physician 2023;107:415-420"
+  ],
+  [
+   "https://cumming.ucalgary.ca/sites/default/files/teams/122/education/neurosurgery/guidelines-for-management-of-tgn-eurjneuro-2008.pdf",
+   "Cruccu G, Gronseth G, Alksne J, et al. AAN-EFNS guidelines on trigeminal neuralgia management. Eur J Neurol 2008;15:1013-1028"
+  ],
+  [
+   "https://www.aafp.org/pubs/afp/issues/2009/0601/p1001.html",
+   "Lambert M. AAN and EFNS guideline on diagnosing and treating trigeminal neuralgia. Am Fam Physician 2009;79:1001-1002"
+  ],
+  [
+   "https://lirias.kuleuven.be/bitstream/123456789/555183/1/Agreement%20between%20quantitative%20and%20qualitative%20sensory.pdf",
+   "Agbaje J, De Laat A, Politis C, Svensson P, Baad-Hansen L. Agreement between quantitative and qualitative sensory testing of changes in oro-facial somatosensory sensitivity. J Oral Rehabil (accepted manuscript)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11767383",
+   "Wongwandee M, Hongdusit K. Analysis of upper facial weakness in central facial palsy following acute ischemic stroke. Neurol Int 2025;17:12"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710861",
+   "Min YG, Jung KH. Patterns of pontine strokes mimicking Bell's palsy. BMC Neurol 2019;19:208"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7978253",
+   "Dunphy L, Kaur R, Flossmann E. Pontine stroke mimicking Bell's palsy: a cautionary tale! BMJ Case Rep 2021;14:e238141"
+  ],
+  [
+   "https://www.cambridge.org/core/journals/journal-of-laryngology-and-otology/article/reliability-of-the-house-and-brackmann-grading-system-for-facial-palsy/AB35967C6AA34C3D54E502CDA7AB20F4",
+   "Evans RA, Harries MLe, Baguley DM, Moffat DA. Reliability of the House and Brackmann grading system for facial palsy. J Laryngol Otol 1989;103:1045-1046 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9452235",
+   "Fonseca KM, Mourao AM, Motta AR, Vicente LC. Scales of degree of facial paralysis: analysis of agreement. Braz J Otorhinolaryngol 2015;81:288-293"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895858/",
+   "Mengi E, Kara CO, Ardic FN, et al. Comparison of the reliability of the House-Brackmann, Facial Nerve Grading System 2.0, and Sunnybrook facial grading systems. J Int Adv Otol 2024;20:14-18"
+  ],
+  [
+   "https://www.scilit.com/publications/b3a945e960f211952f7246c5b53492ec",
+   "Josephson SA, Hills NK, Johnston SC. NIH Stroke Scale reliability in ratings from a large sample of clinicians. Cerebrovasc Dis 2006;22:389-395 (abstract)"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2729912",
+   "Meyer BC, Lyden PD. The modified National Institutes of Health Stroke Scale: its time has come. Int J Stroke 2009;4:267-273"
+  ]
+ ],
+ "render": [
+  "figure-numbers",
+  "bilingual-cards"
+ ],
+ "chapters": [
+  {
+   "num": 1,
+   "id": "new-jaw-nerve-exam",
+   "content": "N-7",
+   "items": [
+    "Mouth opening measurement",
+    "Opening path observation",
+    "Joint palpation through the ear",
+    "Masseter and temporalis palpation",
+    "Trigeminal nerve screen",
+    "Facial nerve screen"
+   ],
+   "forms": [
+    "F-1"
+   ],
+   "title": [
+    "New: six examination procedures for the jaw and the two cranial nerves, how to do them and how far to trust them",
+    "新内容：下颌和两条脑神经的六项检查，怎么做、能信几分"
+   ],
+   "toc": [
+    "Six examination procedures",
+    "六项检查"
+   ],
+   "goals": [
+    [
+     "Do each of the six tests: the patient's position, what you do, what the patient does, and what you measure, feel or watch.",
+     "会做六项检查：患者的体位、你做什么、患者做什么、量什么、摸什么或看什么。"
+    ],
+    [
+     "Say what counts as positive or abnormal for each test and which structure, movement or nerve it reflects.",
+     "说出每项检查怎样算阳性或异常，以及它反映哪个结构、哪种运动或哪条神经。"
+    ],
+    [
+     "Quote sensitivity and specificity, or kappa and ICC, together with the study, its participants and its reference standard, and say when a number belongs to a whole diagnosis rather than to one test.",
+     "引用敏感度和特异度、kappa 或 ICC 时，连同研究、受试者和参考标准一起说，并说明这个数字是属于整条诊断标准还是属于单项检查。"
+    ],
+    [
+     "Say for which tests no accuracy figures were found.",
+     "说出哪些检查没有找到准确性数据。"
+    ]
+   ],
+   "terms": [
+    [
+     "Vertical incisal overlap",
+     "切牙垂直覆盖"
+    ],
+    [
+     "Pain-free opening",
+     "无痛张口度"
+    ],
+    [
+     "Maximum unassisted opening",
+     "最大主动张口度"
+    ],
+    [
+     "Maximum assisted opening",
+     "最大被动张口度"
+    ],
+    [
+     "Familiar pain",
+     "熟悉的疼痛"
+    ],
+    [
+     "Corrected deviation",
+     "偏移后回正"
+    ],
+    [
+     "Uncorrected deviation",
+     "偏移未回正"
+    ],
+    [
+     "Deflection",
+     "偏斜"
+    ],
+    [
+     "Lateral pole",
+     "外侧极"
+    ],
+    [
+     "Tragus",
+     "耳屏"
+    ],
+    [
+     "External acoustic meatus",
+     "外耳道"
+    ],
+    [
+     "Click",
+     "弹响"
+    ],
+    [
+     "Crepitus",
+     "摩擦音"
+    ],
+    [
+     "Arthralgia",
+     "关节痛"
+    ],
+    [
+     "Disc displacement without reduction",
+     "不可复性关节盘移位"
+    ],
+    [
+     "Disc displacement with reduction",
+     "可复性关节盘移位"
+    ],
+    [
+     "Myalgia",
+     "肌痛"
+    ],
+    [
+     "Myofascial pain",
+     "肌筋膜痛"
+    ],
+    [
+     "Spreading pain",
+     "扩散痛"
+    ],
+    [
+     "Referred pain",
+     "牵涉痛"
+    ],
+    [
+     "Algometer",
+     "压力痛觉计"
+    ],
+    [
+     "Corneal reflex",
+     "角膜反射"
+    ],
+    [
+     "Jaw jerk",
+     "下颌反射"
+    ],
+    [
+     "Mesencephalic nucleus",
+     "中脑核"
+    ],
+    [
+     "Clonus",
+     "阵挛"
+    ],
+    [
+     "Upper motor neuron",
+     "上运动神经元"
+    ],
+    [
+     "Lower motor neuron",
+     "下运动神经元"
+    ],
+    [
+     "Bell palsy",
+     "贝尔麻痹"
+    ],
+    [
+     "Bell phenomenon",
+     "贝尔现象"
+    ],
+    [
+     "Nasolabial fold",
+     "鼻唇沟"
+    ],
+    [
+     "Hyperacusis",
+     "听觉过敏"
+    ],
+    [
+     "Angle of the mandible",
+     "下颌角"
+    ],
+    [
+     "Mandibular fossa",
+     "下颌窝"
+    ],
+    [
+     "Postglenoid tubercle",
+     "关节后结节"
+    ],
+    [
+     "Coronoid process",
+     "冠突"
+    ],
+    [
+     "Temporal fossa",
+     "颞窝"
+    ],
+    [
+     "Marginal mandibular branch",
+     "下颌缘支"
+    ],
+    [
+     "Masseter",
+     "咬肌"
+    ],
+    [
+     "Temporalis",
+     "颞肌"
+    ],
+    [
+     "Zygomatic arch",
+     "颧弓"
+    ],
+    [
+     "Condyle",
+     "髁突"
+    ],
+    [
+     "Frontalis",
+     "额肌"
+    ],
+    [
+     "Orbicularis oculi",
+     "眼轮匝肌"
+    ],
+    [
+     "Platysma",
+     "颈阔肌"
+    ],
+    [
+     "Chorda tympani",
+     "鼓索"
+    ],
+    [
+     "Stapedius",
+     "镫骨肌"
+    ],
+    [
+     "Corticobulbar tract",
+     "皮质延髓束"
+    ],
+    [
+     "Trigeminal nerve",
+     "三叉神经"
+    ],
+    [
+     "Ophthalmic nerve",
+     "眼神经"
+    ],
+    [
+     "Maxillary nerve",
+     "上颌神经"
+    ],
+    [
+     "Mandibular nerve",
+     "下颌神经"
+    ],
+    [
+     "Facial nerve",
+     "面神经"
+    ],
+    [
+     "Buccinator",
+     "颊肌"
+    ],
+    [
+     "Zygomaticus major",
+     "颧大肌"
+    ],
+    [
+     "Orbicularis oris",
+     "口轮匝肌"
+    ],
+    [
+     "Sensitivity",
+     "敏感度"
+    ],
+    [
+     "Specificity",
+     "特异度"
+    ],
+    [
+     "Kappa",
+     "kappa 系数"
+    ],
+    [
+     "Intraclass correlation coefficient",
+     "组内相关系数"
+    ]
+   ],
+   "check": [
+    [
+     "A patient's ruler reading between the incisal edges is 38 mm on assisted opening, with a vertical overlap of 3 mm. Is that limited opening in DC/TMD terms?",
+     "患者被动张口时切缘间的尺子读数为 38 mm，垂直覆盖 3 mm。按 DC/TMD 这算张口受限吗？",
+     "No. DC/TMD adds the vertical overlap, so the assisted opening is 41 mm, above the 40 mm line. Whether it is abnormal by other standards depends on which measurement they use (chapter 3.4 gives about 40 to 50 mm as normal).",
+     "不算。DC/TMD 要加上垂直覆盖，被动张口是 41 mm，高于 40 mm 的界线。按其他标准是否异常，要看它们用的是哪种测量（章节 3.4 给出的正常值约 40～50 mm）。"
+    ],
+    [
+     "After a 5-second press on the masseter body, the patient feels pain in an upper back tooth. What is this called, and which diagnosis does it point to?",
+     "按咬肌肌腹 5 秒后，患者感到上面一颗后牙痛。这叫什么？提示哪个诊断？",
+     "Referred pain, because it is felt beyond the border of the muscle pressed, in another structure. With familiar pain and the history for myalgia, it points to myofascial pain with referral (DC/TMD).",
+     "牵涉痛，因为疼痛出现在被按肌肉边界之外的其他结构。加上熟悉的疼痛和肌痛的病史，提示伴牵涉的肌筋膜痛（DC/TMD）。"
+    ],
+    [
+     "Touching the right cornea gives no blink on either side, but the patient says they felt the cotton. Where is the problem more likely, and what do you check next?",
+     "触碰右侧角膜时两眼都不眨，但患者说感到了棉絮。问题更可能在哪里？接下来查什么？",
+     "Our reading: the touch was felt, so sensation from the right cornea reached the brain, yet neither eye blinked. StatPearls says the reflex is lost with damage to the ophthalmic (V1) or the facial nerve, and that peripheral damage causes deficits on the same side while central damage tends to cause deficits on both sides. So a failure in both eyes has two main explanations: weakness of both facial nerves (VII), or damage in the central nervous system where the reflex is relayed. Check eye closure on each side and touch the left cornea as well. Weak eye closure on both sides points to both facial nerves; normal eye closure points away from VII, to the reflex's input side or its central relay (our reading). Either finding needs prompt medical review. A patient with facial weakness feels the cotton although the blink is decreased (MSD Manual), and both eyes normally blink through VII (chapter 2.1). If only one facial nerve is weak, the blink is weak in the eye on that side, whichever cornea is touched (our reading).",
+     "我们的理解：患者感到了触碰，说明右侧角膜的感觉已传到脑，但两眼都不眨。StatPearls 指出，眼神经（V1）或面神经受损都会使反射消失；周围性损伤造成同侧缺损，中枢性损伤往往造成双侧缺损。所以两眼都不眨主要有两种解释：双侧面神经（VII）无力，或者传递这个反射的中枢神经系统受损。要分别检查两侧闭眼，并再触碰左侧角膜。双侧闭眼都无力，指向双侧面神经；闭眼正常则不像是 VII 的问题，而指向反射的传入侧或中枢传递（我们的理解）。两种情况都应尽快就医。面神经无力的患者能感到棉絮，但眨眼减弱（MSD 手册）；正常时双眼都经 VII 眨动（章节 2.1）。若只有一侧面神经无力，不论触碰哪一侧角膜，都是那一侧的眼眨眼无力（我们的理解）。"
+    ],
+    [
+     "A patient cannot wrinkle the right forehead or close the right eye, and the right corner of the mouth droops. Central or peripheral, and what do you ask next?",
+     "患者右侧不能皱额、不能闭眼，右口角下垂。中枢性还是周围性？接下来问什么？",
+     "Peripheral: the whole right half of the face is weak (chapter 4.4). Ask how fast it came on, about taste, loud sounds and a dry eye, look for blisters in or around the ear, and check the other cranial nerves; other neurological signs call for urgent assessment for stroke even with the forehead involved (our reading of StatPearls), and slow onset over weeks, blisters or both sides call for prompt medical review.",
+     "周围性：整个右半侧面部无力（章节 4.4）。问起病快慢，问味觉、听觉过敏和眼干，看耳内或耳周有没有疱疹，并检查其他脑神经；即使前额受累，伴其他神经系统体征时也应按脑卒中紧急评估（我们对 StatPearls 的理解）；数周内缓慢加重、疱疹或双侧无力，应尽快就医。"
+    ]
+   ],
+   "take": [
+    "Measure opening between the incisal edges three ways (pain-free, maximum unassisted, maximum assisted), add the vertical overlap, and ask about familiar pain; DC/TMD's 40 mm line is the assisted opening. Watch the path against a vertical reference and record more than 2 mm off the line as corrected or uncorrected deviation. Palpate the lateral pole at 0.5 kg and around it at 1 kg, and the temporalis and masseter, each in three zones, at 1 kg with the teeth apart; what counts is familiar pain. Screen the trigeminal nerve with touch and pin in V1 to V3 (the angle of the jaw, supplied by the second cervical nerve C2, as a control), the bite, the corneal reflex and the jaw jerk, and the facial nerve with five movements (six with tensing the neck) and the question whether the forehead is involved. The accuracy figures belong to whole DC/TMD diagnoses; within one study, pain on palpation mostly agrees a little less well than the matching pain diagnosis (familiar joint pain is the exception), while the opening measurement itself is reliable; for the ear method, the opening path (in adults with TMD), forehead sparing and the bedside nerve tests (against a clinical reference) no accuracy figure was found.",
+    "张口度在切缘间用三种方式测量（无痛、最大主动、最大被动），加上垂直覆盖，并问是否为熟悉的疼痛；DC/TMD 的 40 mm 界线指被动张口。对着竖直参照线看张口轨迹，偏离超过 2 mm 记为偏移后回正或偏移未回正。外侧极按 0.5 kg、绕外侧极按 1 kg 触诊；颞肌和咬肌各分三区，牙齿分开时按 1 kg；要找的是熟悉的疼痛。三叉神经用 V1～V3 的轻触和针刺（下颌角由第 2 颈神经 C2 支配，作对照）、咬牙、角膜反射和下颌反射筛查；面神经用五个动作（加绷紧颈部为六个）筛查，并看前额是否受累。准确性数字属于 DC/TMD 整条诊断；在同一研究内，触诊引出的疼痛，一致性大多比相应的疼痛诊断略低（触诊引出熟悉的关节痛除外），而张口度测量本身信度很高；经耳方法、张口轨迹（成人 TMD）、前额不受累以及床旁神经检查（相对临床参考标准）都没有找到准确性数据。"
+   ],
+   "bridge": [
+    "consolidate-opening-excursion",
+    "Next: opening was measured and watched in this chapter; say aloud how the jaw opens in two stages and how the chin moves to one side. 下一章：本章量过、看过张口；凭记忆讲出下颌怎样分两个阶段张开，以及颏部怎样移向一侧。",
+    "02 Opening and lateral excursion, aloud"
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "This week's chapter lists the examination of the jaw as seven steps (4.3): ask and observe, measure opening, watch the path, measure sideways and forward movement, palpate the joint, palpate the muscles and screen the neck; its table in 4.5 adds bedside screens for the trigeminal and facial nerves. This chapter takes six of them one at a time: how each is done, what counts as positive, what it reflects in the anatomy, and how far the numbers behind it go. For the jaw, the step-by-step method is the DC/TMD examiner protocol (2013), the manual written for the Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) that you read on 12-17. Its exact wording is quoted where it matters. Opening and sideways movement were measured in the 12-16 case; today is about how the measurement is made.",
+     "zh": "本周章节把下颌检查列为七步（4.3）：问诊与观察、测张口度、看张口轨迹、测侧方和前伸运动、触诊关节、触诊肌肉、筛查颈部；4.5 的表格另加了三叉神经和面神经的床旁筛查。本章逐项讲其中六项：怎么做、怎样算阳性、在解剖上反映什么、背后的数字能说明多少。下颌检查的具体步骤取自 DC/TMD 检查者手册（2013），即 12-17 读过的颞下颌关节紊乱诊断标准（DC/TMD）的配套手册，关键处引用原话。12-16 的病例里已经量过张口度和侧方运动；今天讲的是怎样量。"
+    },
+    {
+     "t": "h3",
+     "en": "Two kinds of numbers",
+     "zh": "两类数字"
+    },
+    {
+     "t": "p",
+     "en": "Accuracy compares a test with a reference standard: sensitivity is the share of people with the target condition who test positive, specificity the share of people without it who test negative. Reliability asks whether two examiners, or one examiner twice, get the same result: kappa for a yes-or-no finding, the intraclass correlation coefficient (ICC) for a measurement in millimetres. One more distinction matters today. The DC/TMD accuracy figures from 12-17 belong to whole diagnostic criteria, a history plus one or more examination findings, judged against expert consensus diagnoses. They are not the accuracy of a single test, and for most single tests below we found no accuracy figure.",
+     "zh": "准确性是把检查和参考标准比较：敏感度是有目标疾病的人中检查阳性的比例，特异度是没有这个病的人中检查阴性的比例。信度问的是两位检查者、或同一位检查者两次，结果是否一致：是或否的结果用 kappa，以毫米计的测量用组内相关系数（ICC）。今天还要分清一点：12-17 读到的 DC/TMD 准确性数字属于整条诊断标准，即病史加一项或几项检查发现，参照的是专家共识诊断。它们不是单项检查的准确性；下面大多数单项检查我们没有找到准确性数据。"
+    },
+    {
+     "t": "h3",
+     "en": "Mouth opening measurement",
+     "zh": "张口度测量"
+    },
+    {
+     "t": "p",
+     "en": "How to do it (DC/TMD protocol, steps E2 and E4; figure 01). The upper and lower central incisors are the fixed landmarks. The reference tooth is the upper right central incisor, or the upper left one if the right one's edge is not level or it is out of line. First measure the vertical incisal overlap. With the back teeth fully together, pencil a horizontal line on the lower reference incisor where the upper incisal edge overlaps it. Ask the patient to open a little, put the zero end of the ruler next to the line and read the distance to the lower incisal edge; an open bite is recorded as a negative overlap. Then measure three openings, each between the incisal edges of the upper and lower reference teeth. Pain-free opening: 'open your mouth as wide as you can without feeling any pain', or, if the patient already has pain, 'as wide as you can without increasing the pain you have now'. Maximum unassisted opening: 'open as wide as you can, even if it is painful'. Maximum assisted opening: ask permission to stretch the mouth further and tell the patient to raise a hand if they want you to stop; once the patient has opened fully, place your thumb on the upper central incisors, cross your index finger over to the lower central incisors and push the mouth further open with moderate pressure. The assisted value must be at least the unassisted one, and the form records whether the patient stopped you. After each maximum opening, ask about pain: where it was, and whether it is familiar, meaning like the pain the patient has had in the last 30 days. The overlap is added to every vertical opening, and every distance is rounded down to a whole millimetre. The protocol adds that in certain settings it may be appropriate to repeat the pain-free opening if it is under 30 mm, to check for a possible low outlying value. This week's chapter adds a quick screen (3.4): can the patient fit three of their own fingers, stacked vertically, between the incisors?",
+     "zh": "做法（DC/TMD 手册第 E2、E4 步；图 01）。上下中切牙是固定的标志点。参照牙是右上中切牙；如果它的切缘不平或排列不齐，改用左上中切牙。先量切牙垂直覆盖：后牙完全咬合，在下颌参照切牙上，沿上切牙切缘覆盖的位置画一条水平铅笔线；让患者稍张口，把尺子的零端对准铅笔线，读出到下切牙切缘的距离；开咬合记为负值。然后量三次张口，都在上下参照牙的切缘之间量。无痛张口：“在不感到任何疼痛的情况下尽量张大”；如果患者此时已经在痛，则说“在不加重现有疼痛的情况下尽量张大”。最大主动张口：“尽量张大，即使会痛”。最大被动张口：先征得同意再把嘴撑大一些，并告诉患者想停就举手；患者张到最大后，把拇指放在上中切牙上，食指交叉到下中切牙上，用中等力度把嘴再推开。被动张口的数值至少要等于主动张口，表格还要记录患者是否叫停。每次最大张口后都问疼痛：在哪里？是不是熟悉的疼痛，即与患者过去 30 天的疼痛相似？每个垂直张口值都加上垂直覆盖，所有距离向下取整到毫米。手册还说，在某些情况下，无痛张口小于 30 mm 时重测可能是合适的，以检查是否为偏低的离群值。本周章节还给了一个快速筛查（3.4）：患者能否把自己的三根手指竖着叠放进上下切牙之间？"
+    },
+    {
+     "t": "fig",
+     "n": "01",
+     "en": "Measuring mouth opening, following the DC/TMD examiner protocol. A: the vertical incisal overlap; 1, the pencil line with the teeth together; 2 and 3, the ruler's zero end at the line and the reading at the lower incisal edge. B: the three openings, each measured between the incisal edges, with the overlap added (example values). C: the scissor grip for maximum assisted opening, thumb (T) on the upper and index finger (I) on the lower central incisors. D: the three-finger screen from this week's chapter, in a midline section.",
+     "zh": "按 DC/TMD 检查者手册测量张口度。A：切牙垂直覆盖；1 为咬合时画的铅笔线；2、3 为尺子零端对准铅笔线、在下切牙切缘读数。B：三次张口，都在切缘之间测量，再加上垂直覆盖（数值为举例）。C：最大被动张口的剪刀式手法，拇指（T）在上中切牙、食指（I）在下中切牙。D：本周章节的三指法筛查，正中矢状切面。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as abnormal: this week's chapter gives about 40 to 50 mm as normal and about 35 to 40 mm as enough for daily function (3.4). In DC/TMD the line is 40 mm of maximum assisted opening, including the vertical overlap: under 40 mm gives disc displacement without reduction the subtype 'with limited opening', 40 mm or more the subtype 'without limited opening' (Schiffman 2014). The older RDC/TMD rule for this diagnosis used maximum unassisted opening of 35 mm or less, with assisted opening no more than 4 mm greater. Pain during opening counts as much as the number: in DC/TMD every pain diagnosis needs familiar pain provoked by jaw movement or palpation (Schiffman 2014). Normal values differ between studies and groups: in 1513 Irish adults aged 16 to 99 the average maximum opening was 43 mm in men and 41 mm in women, and it fell with age (J Oral Rehabil 2004, abstract only); in 894 Indian adults aged 21 to 70 (Khare 2012), measured edge to edge with a calibrated ruler and without adding the overlap, it was 51.3 mm (SD 8.3) in men and 44.3 mm (SD 6.7) in women.",
+     "zh": "怎样算异常：本周章节给出的正常值约 40～50 mm，日常功能约需 35～40 mm（3.4）。DC/TMD 的界线是含垂直覆盖的最大被动张口 40 mm：小于 40 mm 时，不可复性关节盘移位归为“伴张口受限”亚型，40 mm 及以上归为“不伴张口受限”亚型（Schiffman 2014）。旧版 RDC/TMD 对这条诊断用的是最大主动张口不超过 35 mm、且被动张口比主动张口多不超过 4 mm。张口时的疼痛和数字同样重要：DC/TMD 的每个疼痛诊断都要求下颌运动或触诊诱发熟悉的疼痛（Schiffman 2014）。正常值因研究和人群而异：在 1513 名 16～99 岁的爱尔兰成人中，平均最大张口度男性 43 mm、女性 41 mm，并随年龄下降（J Oral Rehabil 2004，只读了摘要）；在 894 名 21～70 岁的印度成人中（Khare 2012），用校准直尺在切缘间测量、不加垂直覆盖，男性为 51.3 mm（SD 8.3），女性为 44.3 mm（SD 6.7）。"
+    },
+    {
+     "t": "p",
+     "en": "What it reflects, and the anatomy: a full opening needs both stages from chapter 02, rotation in the lower compartment and then translation in the upper compartment. When the disc stays in front of the condyle and blocks its translation (closed lock), that joint is left mainly with rotation, and opening is typically 30 mm or less while the lock is recent (chapter 4.2). The chapter says 'only the rotation stage is left', which does not fit the roughly 20 mm it gives for rotation (3.2); we read it as 'mainly rotation' (our reading; see the pitfall in chapter 02). Pain and guarding also limit opening. The protocol says that its fixed sequence of commands for the assisted opening is designed to minimise the influence of guarding. Our reading: this is one reason for taking three readings, and the difference between the unassisted and the assisted value shows how far the jaw gives under a stretch.",
+     "zh": "反映什么，以及解剖：完全张口需要 02 章讲的两个阶段：先在下腔转动，再在上腔滑动。关节盘停在髁突前方、挡住这一侧髁突的滑动时（闭锁），这一侧关节以转动为主，闭锁初期张口度通常不超过 30 mm（章节 4.2）。章节说“只剩转动阶段”，与它给出的转动约 20 mm（3.2）对不上；我们把它理解为“以转动为主”（我们的理解，见 02 章易混点）。疼痛和保护性收缩也会限制张口。手册说，被动张口的固定口令顺序是为了尽量减少保护性收缩的影响。我们的理解：这是要量三次的一个原因；主动和被动两个数值之差，显示下颌在牵拉下还能再张开多少。"
+    },
+    {
+     "t": "p",
+     "en": "How far the numbers go. The measurement itself is reliable. In the DC/TMD protocol, two trainee examiners were each compared with a reference examiner (16 participants in each of two years, 2013 and 2014, each time 4 healthy and 12 with TMD; Skeie 2018): average-measures ICC 0.96 to 0.97 for pain-free, 0.96 to 0.99 for maximum unassisted and 0.97 to 0.99 for maximum assisted opening. In 50 adults without symptoms, two raters using a craniomandibular scale had ICCs of 0.95 to 0.96 and a minimal detectable change of 1.73 to 1.91 mm (Beltran-Alacreu 2014, abstract only). In 10 people without TMD measured with a ruler by one investigator 7 days apart, the ICC was 0.958 and the minimal detectable change 2.1 mm (Ho 2019). Kropmans 1999 (abstract only) calculated from published reliability figures that, in healthy people, a change in maximal opening smaller than 5 mm (3 mm with repeated measurements) cannot be told apart from measurement error. Accuracy belongs to the diagnosis that uses the 40 mm line. In the DC/TMD Validation Project (705 participants at three sites, 614 cases and 91 controls; reference standard: consensus of two TMD experts using history, examination and imaging), the criteria for disc displacement without reduction with limited opening, without imaging, had sensitivity 0.80 (95% CI 0.63 to 0.90) and specificity 0.97 (0.95 to 0.98) (Schiffman 2014). That is the whole criterion: the history (the jaw locked or caught so it would not open all the way, badly enough to interfere with eating) plus assisted opening under 40 mm. The paper gives no reliability for this diagnosis, because its reliability sample of 46 patients had no such case and every opening was over 40 mm. For the three-finger screen only a correlation was found: in 140 dental students, the width of three fingers and the measured maximum opening correlated with r = 0.75 for the right hand (0.81 in men, 0.54 in women; Zawawi 2003). No study giving its sensitivity or specificity for limited opening was found.",
+     "zh": "数字能说明多少。测量本身信度很高。按 DC/TMD 手册，两位受训检查者各自与一位参照检查者比较（2013 年和 2014 年各 16 人，每次健康者 4 人、TMD 患者 12 人；Skeie 2018）：平均测量 ICC，无痛张口 0.96～0.97，最大主动张口 0.96～0.99，最大被动张口 0.97～0.99。在 50 名无症状成人中，两位评估者用颅下颌量尺测量，ICC 0.95～0.96，最小可检测变化 1.73～1.91 mm（Beltran-Alacreu 2014，只读了摘要）。在 10 名无 TMD 者中，同一位研究者用直尺间隔 7 天测量，ICC 0.958，最小可检测变化 2.1 mm（Ho 2019）。Kropmans 1999（只读了摘要）用已发表的信度数据计算：在健康人中，最大张口度的变化若小于 5 mm（重复测量时 3 mm），就无法与测量误差区分。准确性属于使用 40 mm 界线的那条诊断。在 DC/TMD 验证项目中（三个中心共 705 人，病例 614 人、对照 91 人；参考标准：两位 TMD 专家依据病史、检查和影像得出的共识诊断），不做影像时，伴张口受限的不可复性关节盘移位标准敏感度 0.80（95% CI 0.63～0.90），特异度 0.97（0.95～0.98）（Schiffman 2014）。这是整条标准的数字：病史（下颌卡住或锁住、张不到最大，严重到影响进食）加上被动张口小于 40 mm。论文没有给出这条诊断的信度，因为信度样本 46 名患者中没有这样的病例，所有张口度都超过 40 mm。三指法只找到相关性：在 140 名牙科学生中，三指宽度与测得的最大张口度相关，右手 r = 0.75（男性 0.81，女性 0.54；Zawawi 2003）。没有找到给出它对张口受限的敏感度或特异度的研究。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "Say which opening a cut-off uses. The DC/TMD 40 mm is the maximum assisted opening with the vertical overlap added; the chapter's 40 to 50 mm normal range, the three-finger screen and the older RDC/TMD rule (unassisted opening of 35 mm or less) are not the same measurement. With a 3 mm overlap, a ruler reading of 38 mm between the incisal edges is 41 mm in DC/TMD terms. And 0.80 and 0.97 describe the whole diagnosis, history included, not the ruler on its own.",
+     "zh": "引用界值时要说清是哪一种张口。DC/TMD 的 40 mm 是加上垂直覆盖的最大被动张口；章节的 40～50 mm 正常范围、三指法和旧版 RDC/TMD 的规则（主动张口不超过 35 mm）都不是同一种测量。垂直覆盖 3 mm 时，切缘间尺子读数 38 mm，按 DC/TMD 算就是 41 mm。另外，0.80 和 0.97 描述的是包括病史在内的整条诊断，不是尺子本身。"
+    },
+    {
+     "t": "h3",
+     "en": "Opening path observation",
+     "zh": "张口轨迹观察"
+    },
+    {
+     "t": "p",
+     "en": "How to do it (DC/TMD protocol, step E3; figure 02). The patient starts with the back teeth together and opens slowly three times; 2 to 3 seconds from closed to fully open is enough. Watch from directly in front for sideways movement of the mandible away from a vertical reference line, which the protocol calls perhaps the best method. The line can be the midline between the upper central incisors or a vertical pencil mark on the incisors, or you can hold the straight edge of a millimetre ruler vertically, lined up with the midline. Extra openings are allowed if you need to check what you saw. This week's chapter says the same in short (4.3): stand in front, watch the chin, and note whether a click comes at the moment the path changes.",
+     "zh": "做法（DC/TMD 手册第 E3 步；图 02）。患者从后牙咬合开始，缓慢张口三次；从闭口到完全张开 2～3 秒即可。站在患者正前方，看下颌相对一条竖直参照线的左右移动；手册说用竖直参照线也许是最好的方法。参照线可以是上中切牙之间的中线或切牙上画的竖直铅笔线，也可以竖直拿着毫米尺，使其直边对准中线。需要确认时可以多做几次。本周章节的说法相同而简短（4.3）：站在正面看颏部，并留意轨迹改变的同时有没有弹响。"
+    },
+    {
+     "t": "fig",
+     "n": "02",
+     "en": "Watching the opening path, following the DC/TMD examiner protocol. A: from directly in front, with a ruler held vertically as the reference (1), watch the midline of the lower incisors (2). B: the three records, drawn as the lower midline's path from closed to full opening; the green band is the 2 mm either side of the reference. The paths are examples.",
+     "zh": "按 DC/TMD 检查者手册观察张口轨迹。A：在正前方，以竖直拿着的尺子为参照（1），观察下切牙中线（2）。B：三种记录，画的是下切牙中线从闭口到完全张开的轨迹；绿色带为参照线两侧各 2 mm。轨迹为示例。"
+    },
+    {
+     "t": "p",
+     "en": "What to record: straight (no deviation, or less than 2 mm to either side); corrected deviation (a visible deviation of more than 2 mm to the right, the left or both, back on the midline before or at maximum unassisted opening); uncorrected deviation (still more than 2 mm off the midline at maximum unassisted opening, recorded as right or left). If you are not sure, or a small deviation is not the same on every opening, record straight. This week's chapter describes the same patterns in words (3.4): the chin should go straight down; one that swings to one side and stays, or goes out like a C or an S and comes back, points to joints or muscles that are not moving alike on the two sides.",
+     "zh": "记录什么：直线（看不到偏移，或向任一侧不到 2 mm）；偏移后回正（向右、向左或两侧有超过 2 mm 的可见偏移，在最大主动张口之前或到达时回到中线）；偏移未回正（最大主动张口时仍偏离中线超过 2 mm，记下偏右还是偏左）。拿不准，或偏移很小且每次不一样时，记为直线。本周章节用文字描述了同样的轨迹（3.4）：颏部应当直线向下；偏向一侧不回来，或像字母 C 或 S 那样偏出去又回来，提示两侧关节或肌肉的运动不对称。"
+    },
+    {
+     "t": "p",
+     "en": "What it points to, and the anatomy: in disc displacement with reduction the chin swings toward the affected side until the click, then returns to the midline, which is a corrected deviation (chapter 4.2; MSD Manual). In a closed lock the disc blocks translation on the affected side, so the chin deflects toward that side and does not come back, an uncorrected deviation, usually with opening limited to about 30 mm or less while the lock is recent (chapter 4.2; MSD Manual). Our reading of why the chin goes toward the blocked joint: only the other condyle glides forward, so the mandible turns as it does in a lateral excursion toward the blocked side (chapter 02, figure 09).",
+     "zh": "提示什么，以及解剖：可复性关节盘移位时，弹响之前颏部偏向患侧，弹响后回到中线，即偏移后回正（章节 4.2；MSD 手册）。闭锁时关节盘挡住患侧的滑动，颏部偏向患侧且不回来，即偏移未回正，闭锁初期张口度通常约 30 mm 或更小（章节 4.2；MSD 手册）。颏部为什么偏向被挡住的一侧，我们的理解是：只有对侧髁突向前滑，下颌就像向患侧做侧方运动那样转动（02 章，图 09）。"
+    },
+    {
+     "t": "p",
+     "en": "How far the numbers go: no study giving the sensitivity and specificity of the opening path on its own in adults with TMD, against MRI or another reference, was found. When the RDC/TMD was revised, uncorrected deviation to the same side was taken out of the rule for disc displacement without reduction, because adding it did not improve sensitivity (Schiffman 2010; reference standard: expert consensus diagnosis). The DC/TMD protocol made the opening pattern a supplemental item, not a core one, because a reliable assessment is difficult and it rarely contributes to a formal diagnosis. No usable reliability figure was found either: Skeie 2018 recorded the pattern but published no agreement statistic for it, and the one abstract that reports agreement on it (Fernandes 2023, 30 volunteers and 3 examiners) gives kappa values that cannot be read.",
+     "zh": "数字能说明多少：没有找到在成人 TMD 中单独给出张口轨迹相对 MRI 或其他参考标准的敏感度和特异度的研究。修订 RDC/TMD 时，“向同侧偏移未回正”被从不可复性关节盘移位的规则里删去，因为加上它并不提高敏感度（Schiffman 2010；参考标准：专家共识诊断）。DC/TMD 手册把张口轨迹列为补充项目而不是核心项目，理由是难以可靠判断，而且很少对正式诊断有贡献。可用的信度数据也没有找到：Skeie 2018 记录了轨迹，但没有发表它的一致性统计；唯一报告了一致性的摘要（Fernandes 2023，30 名志愿者、3 位检查者）给出的 kappa 值无法解读。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "The side names the joint to suspect. In both disc patterns the chin goes toward the affected joint: away and back in a reducing disc, away and staying in a closed lock. 'Deviation' in DC/TMD means any departure of more than 2 mm, corrected or not; this week's chapter and the MSD Manual use 'deflection' for the closed-lock pattern that goes to one side and stays. The Chinese words differ between this week's packs: the 12-15 pack used 偏斜 for deviation and 偏移 for deflection, and the 12-16 pack wrote an uncorrected deviation as 偏斜不回正; from today, deviation is 偏移 and deflection is 偏斜.",
+     "zh": "偏向哪一侧，就怀疑哪一侧的关节。两种关节盘问题中颏部都偏向患侧：可复性时偏出去再回来，闭锁时偏出去不回来。DC/TMD 的“偏移”指任何超过 2 mm 的偏离，不论是否回正；本周章节和 MSD 手册用“偏斜”指闭锁那种偏向一侧不回来的轨迹。注意本周各包的中文用词不一：12-15 包把 deviation 译作“偏斜”、deflection 译作“偏移”，12-16 包把未回正的偏移写作“偏斜不回正”；从今天起统一为 deviation＝偏移、deflection＝偏斜。"
+    },
+    {
+     "t": "h3",
+     "en": "Joint palpation, in front of the ear and through it",
+     "zh": "关节触诊：耳前与经外耳道"
+    },
+    {
+     "t": "p",
+     "en": "How to do it in DC/TMD (step E9; figure 03 A and B). Lateral pole, 0.5 kg: place your index finger just in front of the tragus, on the skin over the joint. To find the pole, ask the patient to open a little or push the jaw forward until you feel the pole slide forward under your finger. Around the lateral pole, 1 kg: with the jaw at rest or slightly forward, start just in front of the tragus and behind the joint, and press while circling the pole, over the top from the 9 o'clock to the 3 o'clock position and then all the way round. The forces are minimums, and your other hand supports the head from the opposite side. Each press lasts at least 2 seconds, or 5 seconds when referred pain matters. Then ask whether it hurt, whether the pain is familiar, and where it was felt. The same finger over the lateral pole, with light pressure, feels joint sounds (steps E6 and E7). The patient first taps the teeth together lightly, so that tooth contact is not taken for a joint noise. The patient then opens and closes three times from the back teeth together, and moves to the right, to the left and forward.",
+     "zh": "DC/TMD 的做法（第 E9 步；图 03 A、B）。外侧极，0.5 kg：食指放在耳屏正前方、关节表面的皮肤上。为找到外侧极，让患者稍张口或把下颌稍向前伸，直到手指下感到外侧极向前滑动。绕外侧极，1 kg：下颌放松或稍前伸，从耳屏正前方、关节后方开始，一边按压一边绕外侧极转圈，越过顶部从 9 点钟到 3 点钟位置，再绕满一圈。标示的力量是最低值，另一只手从对侧扶住头部。每次按压至少 2 秒，需要了解牵涉痛时按 5 秒。然后问：痛不痛？是不是熟悉的疼痛？在哪里感到？同一根手指轻压在外侧极上，还用来感受关节音（第 E6、E7 步）。患者先轻轻叩齿，以免把牙齿碰撞当作关节音。然后从后牙咬合位开、闭口三次，并向右、向左、向前运动。"
+    },
+    {
+     "t": "p",
+     "en": "Through the ear canal (figure 03 C). The MSD Manual describes two ways to feel the condyles move (TMD overview): the middle fingers over both joints in front of the ears, pressing gently inward, or the little fingers in the ear canals with very gentle forward pressure as the patient moves the jaw. Its page on evaluating the dental patient gives the detail: the pads of the fingertips push lightly forward while the patient repeatedly opens widely and then closes. The DC/TMD protocol does not use the ear method: its table comparing the two systems lists palpation of the joint through the external acoustic meatus as an item of the older RDC/TMD only. The DC/TMD paper adds that it can still be used when indicated (Schiffman 2014).",
+     "zh": "经外耳道触诊（图 03 C）。MSD 手册（TMD 概述）描述了两种感受髁突运动的方法：一是把中指放在两侧耳前的关节上，轻轻向内按；二是把小指放进外耳道，非常轻地向前压，同时让患者活动下颌。它的“牙科患者的检查”一页补充了细节：指腹轻轻向前推，同时让患者反复大张口再闭口。DC/TMD 手册不用经耳的方法：它比较两套体系的表格把“经外耳道触诊关节”列为旧版 RDC/TMD 独有的项目。DC/TMD 论文补充说，需要时仍可使用这种方法（Schiffman 2014）。"
+    },
+    {
+     "t": "fig",
+     "n": "03",
+     "en": "Palpating the joint. A: the index finger just in front of the tragus over the lateral pole (1); the pole slides forward when the patient opens a little (2). B: around the lateral pole, from 9 o'clock behind the pole over the top to 3 o'clock, then all the way round. C: the ear-canal method from the MSD Manual, seen from above; the condyles (1) lie just in front of the canals and the little fingertips push lightly forward (2). D: joint sounds felt with the same finger.",
+     "zh": "触诊颞下颌关节。A：食指放在耳屏正前方的外侧极上（1）；患者稍张口时外侧极向前滑（2）。B：绕外侧极，从外侧极后方的 9 点钟越过顶部到 3 点钟，再绕满一圈。C：MSD 手册的经外耳道方法，从上方看；髁突（1）就在外耳道前方，小指尖轻轻向前推（2）。D：用同一根手指感受关节音。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as positive: pain on pressure that the patient recognises as familiar. DC/TMD requires familiar pain provoked by jaw movement or palpation for every pain diagnosis, arthralgia included (Schiffman 2014). The MSD Manual adds that joint pain which increases with finger pressure when the mouth is open implicates the joint. For sounds, a click is a brief, distinct noise with a clear beginning and end, and crepitus a continuous noise over a longer part of the movement; a click counts if it is felt on at least one of the three openings, or one of the three closings (protocol E6). DC/TMD needs a click on 1 of 3 cycles where RDC/TMD needed 2 of 3 (Schiffman 2014, Table 6).",
+     "zh": "怎样算阳性：按压引起患者认出的熟悉疼痛。DC/TMD 的每个疼痛诊断（包括关节痛）都要求下颌运动或触诊诱发熟悉的疼痛（Schiffman 2014）。MSD 手册还说，张口时手指按压使关节痛加重，提示问题在关节。关节音方面，弹响是短促、清楚、有明确起止的声音，摩擦音是持续较长一段运动的连续声音；三次开口或三次闭口中至少一次摸到弹响即记为有（手册 E6）。DC/TMD 只要求三次中有一次弹响，RDC/TMD 则要求三次中有两次（Schiffman 2014，表 6）。"
+    },
+    {
+     "t": "p",
+     "en": "What it reflects, and the anatomy: the condyle lies just in front of the external acoustic meatus (MSD Manual, Evaluation of the dental patient), and its lateral pole is the part you feel under the skin in front of the tragus; it glides forward under the finger as the mouth opens (chapter 4.3). Behind the condyle is the retrodiscal tissue, which is stretched and loaded by the condyle in a closed lock, and the chapter gives this as the reason the joint hurts (4.2). Shaffer and Naze (2023) list what palpation adds to the opening measurement: how far each condyle translates, the retrodiscal space it leaves behind, a medial or lateral bias compared with the other side, noises, and tenderness or small irregularities in the retrodiscal spaces. Schiffman 2014 calls the ear-canal method palpation of the posterior aspect of the joint; that the canal lies just behind the joint is also chapter anatomy (chapter 1.1: the postglenoid tubercle lies behind the mandibular fossa and in front of the external acoustic meatus).",
+     "zh": "反映什么，以及解剖：髁突就在外耳道前方（MSD 手册·牙科患者的检查），在耳屏前方皮下摸到的是它的外侧极；张口时它在手指下向前滑（章节 4.3）。髁突后方是盘后组织，闭锁时它被髁突拉长并挤压，章节把这作为关节疼痛的原因（4.2）。Shaffer 和 Naze（2023）列出触诊能为张口度测量补充的信息：每侧髁突滑动多远、它在后方让出的盘后间隙、与对侧相比偏内还是偏外、关节音，以及盘后间隙的压痛或细小不平。Schiffman 2014 把经外耳道的方法称为触诊颞下颌关节的后部；外耳道紧邻关节后方，也与章节的解剖一致（章节 1.1：关节后结节位于下颌窝后方、外耳道前方）。"
+    },
+    {
+     "t": "p",
+     "en": "How far the numbers go. For the ear method, none: no study of its accuracy or reliability on its own was found. For DC/TMD palpation, the numbers belong to whole diagnoses (Schiffman 2014; reference standard: expert consensus). Arthralgia, a history of pain in a masticatory structure that changes with jaw movement, function or parafunction (the same history as for myalgia), plus familiar pain in the joint on palpation or jaw movement, had sensitivity 0.89 (0.84 to 0.92) and specificity 0.98 (0.95 to 0.99), with inter-examiner kappa 0.86 (46 patients, 6 examiners). The DC/TMD assessment instruments (2016) print slightly different figures in their criteria table (arthralgia 0.91 and 0.96, myalgia 0.84 and 0.95, myofascial pain with referral 0.85 and 0.98, disc displacement with reduction 0.33 and 0.94) without saying why; this pack quotes the 2014 paper throughout. Disc displacement with reduction, a history of joint noise plus a click found by the examiner, had sensitivity 0.34 and specificity 0.92, kappa 0.58, and the authors say imaging is needed for a definitive diagnosis. Single findings vary. In the original RDC/TMD reliability study, joint pain on palpation of the lateral pole or posterior attachment had kappa 0.42 (intersite data: 180 participants, 3 examinations each, in annual exercises with 6 examiners; Look 2010), and a joint palpation score had kappa 0.33 between a dentist and a physiotherapist in 79 patients (de Wijer 1995, abstract only). In the revised RDC/TMD study, by contrast, familiar joint pain on palpation had kappa 0.86 at 1 lb and 0.89 at 2 lb of pressure (calibration sample of 27 participants; the item's count is not given; Schiffman 2010). Among 79 patients (55 with TMD, 24 with arthritis; 26 healthy controls were also scanned), pain on index-finger palpation of the lateral condyle was not associated with any MRI finding in either patient group, including effusion and disc displacement (Eriksen 2020). With a pressure algometer instead of a finger, at the lateral pole, the authors judged 1.36 kgf/cm² the best cut-off for detecting moderate to severe joint pain (TMJ arthralgia): sensitivity 70% and specificity 89.7% in 49 people in three groups (arthralgia, asymptomatic disc displacement, controls), all with MRI (Cunha 2014; abstract only).",
+     "zh": "数字能说明多少。经耳方法：没有，找不到单独研究它的准确性或信度的研究。DC/TMD 的触诊数字属于整条诊断（Schiffman 2014；参考标准：专家共识）。关节痛（咀嚼结构的疼痛随下颌运动、功能或副功能而变化的病史，与肌痛相同；加上触诊关节或下颌运动时关节处出现熟悉的疼痛）敏感度 0.89（0.84～0.92），特异度 0.98（0.95～0.99），检查者间 kappa 0.86（46 名患者、6 位检查者）。DC/TMD 的评估工具（2016）在诊断标准表里印的数字略有不同（关节痛 0.91 和 0.96，肌痛 0.84 和 0.95，伴牵涉的肌筋膜痛 0.85 和 0.98，可复性关节盘移位 0.33 和 0.94），没有说明原因；本包一律引用 2014 年的论文。可复性关节盘移位（关节音病史加检查者摸到的弹响）敏感度 0.34，特异度 0.92，kappa 0.58，作者说明确诊断需要影像。单项发现的一致性差别较大。旧版 RDC/TMD 信度研究中，外侧极或后附着触诊的关节痛 kappa 0.42（跨中心数据：180 名受试者，每人检查 3 次，每年一次的校准各有 6 位检查者；Look 2010）；79 名患者中，牙医与物理治疗师之间关节触诊评分的 kappa 为 0.33（de Wijer 1995，只读了摘要）。而在修订版 RDC/TMD 研究中，触诊引出熟悉的关节痛，1 磅压力下 kappa 0.86，2 磅压力下 0.89（校准样本 27 人；这一项的例数未给出；Schiffman 2010）。在 79 名患者（55 名 TMD、24 名关节炎；另有 26 名健康对照也做了 MRI）中，食指按压髁突外侧引起的疼痛在两个患者组里都与任何 MRI 发现没有关联，包括关节积液和关节盘移位（Eriksen 2020）。改用压力痛觉计而不用手指、在外侧极测量时，作者认为 1.36 kgf/cm² 是检出中重度关节痛（颞下颌关节痛）的最佳界值：敏感度 70%、特异度 89.7%（49 人，分关节痛、无症状关节盘移位和对照三组，全部做了 MRI；Cunha 2014，只读了摘要）。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "A click is not a diagnosis. DC/TMD's own figure for disc displacement with reduction is a sensitivity of 0.34, and a 2024 meta-analysis notes that clicking is not specific to it and that not every disc displacement with reduction clicks (Maracci 2024). And the ear method described in the MSD Manual is not part of the DC/TMD examination: the protocol palpates only at and around the lateral pole, and Schiffman 2014 says palpation through the ear canal was eliminated from the examination 'but can be used when indicated'.",
+     "zh": "弹响不等于诊断。DC/TMD 自己给出的可复性关节盘移位敏感度只有 0.34；2024 年的一项荟萃分析指出，弹响并非它特有，也不是每例可复性关节盘移位都会弹响（Maracci 2024）。另外，MSD 手册描述的经耳方法不属于 DC/TMD 的规定检查：DC/TMD 手册只在外侧极处和外侧极周围触诊；Schiffman 2014 说经外耳道触诊已从检查中删去，“但需要时仍可使用”。"
+    },
+    {
+     "t": "h3",
+     "en": "Masseter and temporalis palpation",
+     "zh": "咬肌和颞肌触诊"
+    },
+    {
+     "t": "p",
+     "en": "How to do it (DC/TMD protocol, step E9; figure 04). Tell the patient that you will press on areas of the head and jaw and ask whether it hurts. The jaw rests comfortably with the teeth apart. Each muscle has three zones: the temporalis three vertical bands and the masseter three horizontal bands. Start the posterior temporalis just above the top of the ear, the middle temporalis just in front of the ear above the zygomatic arch, and the anterior temporalis just behind the bony ridge at the side of the eyebrow. Move upward in the posterior and middle zones; in the anterior zone, follow a curve parallel to the front edge of the muscle. Start the masseter origin at the back edge of the muscle, just below the zygomatic arch, the body at the back border midway between origin and insertion, and the insertion at the back border just above the lower border of the mandible, and move forward in each. Within each zone press 3 to 5 spots, depending on the size of the muscle, so that the whole muscle is covered, its tendon attachments included. Use the flat, spade-like pad of one finger, the index or middle finger, and hold a steady 1 kg without sliding or rubbing ('press, hold, release'). The 1 kg is a minimum: train on a digital postage scale or an algometer and calibrate the finger just before each set of presses. Pressing on a digital scale without seeing its display, 56 clinicians in TMD and orofacial-pain training pressed a mean of 1.4 kg when aiming for 1 kg and 0.7 kg when aiming for 0.5 kg; only 43% and 30% were calibrated, that is, kept at least 4 of 5 presses within 0.8 to 1.2 kg or 0.4 to 0.6 kg (Lima 2014). If you cannot find the border of the muscle, ask the patient to clench, then relax again. Each press lasts at least 2 seconds; to sort the types of myalgia, and to look for referred pain, it lasts 5 seconds. This week's chapter gives a short version (4.3): masseter between the zygomatic arch and the angle of the mandible, temporalis over the temple above the arch, with the jaw relaxed and then clenched, asking each time whether the pain is familiar.",
+     "zh": "做法（DC/TMD 手册第 E9 步；图 04）。先告诉患者要按压头部和下颌的一些部位，并会问痛不痛。下颌放松，牙齿分开。每块肌肉分三区：颞肌分三条竖带，咬肌分三条横带。颞肌后部从耳廓顶端正上方开始，颞肌中部从耳前、颧弓上方开始，颞肌前部从眉外侧骨嵴的正后方开始。后部和中部向上移动；前部则沿与肌肉前缘平行的弧线移动。咬肌起点区从肌肉后缘、颧弓正下方开始，肌腹区从后缘、起止点之间的中点开始，止点区从后缘、下颌骨下缘稍上方开始，都向前移动。每区按 3～5 个点，视肌肉大小而定，使整块肌肉（包括肌腱附着处）都被覆盖。用一根手指（食指或中指）平而宽的指腹，稳定地按 1 kg，不滑动、不揉（“按住、保持、松开”）。1 kg 是最低值：在数字邮政秤或压力痛觉计上练习，每组按压前校准手指。在数字秤上按压但看不到读数时，56 名正在接受 TMD 和口面痛培训的临床人员瞄准 1 kg 平均按了 1.4 kg，瞄准 0.5 kg 平均按了 0.7 kg；达到校准标准（5 次中至少 4 次落在 0.8～1.2 kg 或 0.4～0.6 kg 内）的只有 43% 和 30%（Lima 2014）。摸不清肌肉边界时，让患者咬紧再放松。每次按压至少 2 秒；要区分肌痛的类型、查牵涉痛，则按 5 秒。本周章节给了简短的做法（4.3）：在颧弓与下颌角之间触诊咬肌，在颧弓上方的颞部触诊颞肌，分别在放松和咬紧时触诊，每次都问是不是熟悉的疼痛。"
+    },
+    {
+     "t": "fig",
+     "n": "04",
+     "en": "Palpating the masseter and temporalis, following the DC/TMD examiner protocol. A: three zones in each muscle, with the starting spot of each zone (filled) and the direction of travel; the band borders are drawn approximately. B: one finger pad, trained on a postage scale to at least 1 kg. C: after a 5-second press, spreading pain stays inside the muscle and referred pain is felt beyond it, for example in a tooth. D: the questions after each press.",
+     "zh": "按 DC/TMD 检查者手册触诊咬肌和颞肌。A：每块肌肉分三区，标出每区的起点（实心点）和移动方向；分区界线为大致位置。B：用一根手指的指腹，在邮政秤上练到至少 1 kg。C：按 5 秒后，扩散痛停留在肌肉内，牵涉痛出现在肌肉外，例如一颗牙。D：每次按压后问的问题。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as positive: familiar pain, meaning pain similar to or like the patient's own pain, whatever its intensity. After each press ask whether it hurt and, if so, whether the pain was familiar. The first time a temporalis press gives familiar pain, also ask whether it was like the patient's headache in that part of the head. After a 5-second press, ask whether the pain was felt anywhere else: pain that goes beyond the spot but stays within the muscle is spreading pain; pain felt beyond the border of the muscle, in another structure, is referred pain. These answers build the DC/TMD diagnoses (Schiffman and Ohrbach 2016). Myalgia needs a history of pain in a masticatory structure that changes with jaw movement, function or parafunction, plus familiar pain in the temporalis or masseter on palpation or on maximum opening. Myofascial pain with referral needs pain beyond the border of the muscle pressed. Headache attributed to TMD needs a temple headache that changes with jaw use, plus familiar headache in the temple on temporalis palpation or on jaw movement, and a pain-related TMD diagnosis, such as myalgia or arthralgia, must also be present.",
+     "zh": "怎样算阳性：熟悉的疼痛，即与患者自己的疼痛相似，不论强弱。每次按压后问痛不痛；痛的话，再问是不是熟悉的疼痛。颞肌第一次按出熟悉的疼痛时，还要问这是否像患者这个部位的头痛。按 5 秒后，问别处有没有痛：超出按压点但仍在肌肉内的是扩散痛；出现在肌肉边界之外其他结构的是牵涉痛。DC/TMD 的诊断就由这些回答组成（Schiffman 和 Ohrbach 2016）。肌痛要求：咀嚼结构的疼痛随下颌运动、功能或副功能而变化的病史，加上触诊颞肌或咬肌、或最大张口时出现熟悉的疼痛。伴牵涉的肌筋膜痛要求疼痛出现在被按肌肉的边界之外。TMD 相关头痛要求颞部头痛随下颌使用而变化，并且触诊颞肌或下颌运动时出现熟悉的颞部头痛；同时还必须有疼痛性 TMD 诊断（例如肌痛或关节痛）。"
+    },
+    {
+     "t": "p",
+     "en": "What it reflects, and the anatomy (chapter 1.3): the masseter runs from the zygomatic arch down to the lateral surface of the ramus and the angle, so its three bands go from the arch to the lower border of the mandible. The temporalis arises from the floor of the temporal fossa and passes deep to the arch to the coronoid process, so its three bands lie over the temple, above the ear and the arch. Clenching makes both muscles harden under the finger, which is why it helps to find their borders; the press itself is made with the teeth apart. The temporalis is the muscle tested for familiar headache because headache attributed to TMD is a headache in the temple, where the temporalis lies (our reading); DC/TMD requires temporalis palpation or jaw movement to reproduce it, alongside a pain-related TMD diagnosis (Schiffman and Ohrbach 2016; the chapter's table in 4.1 names only pressing on the temporalis).",
+     "zh": "反映什么，以及解剖（章节 1.3）：咬肌从颧弓向下到下颌支外侧面和下颌角，所以它的三条横带从颧弓排到下颌骨下缘。颞肌起于颞窝底，从颧弓深面经过，止于冠突，所以它的三条竖带位于颞部、耳和颧弓的上方。咬紧时两块肌肉在手指下变硬，所以有助于找边界；按压本身则在牙齿分开时进行。查熟悉的头痛只用颞肌，因为 TMD 相关头痛是颞部的头痛，而颞肌就在颞部（我们的理解）；DC/TMD 要求触诊颞肌或下颌运动能引出这种头痛，并且同时有疼痛性 TMD 诊断（Schiffman 和 Ohrbach 2016；章节 4.1 的表只写了按压颞肌）。"
+    },
+    {
+     "t": "p",
+     "en": "How far the numbers go. Once more the accuracy figures belong to whole diagnoses (Schiffman 2014; reference standard: expert consensus). Myalgia had sensitivity 0.90 (0.87 to 0.94), specificity 0.99 (0.97 to 1.00) and inter-examiner kappa 0.94 (0.83 to 1.00); myofascial pain with referral 0.86 (0.79 to 0.94), 0.98 (0.97 to 0.99) and kappa 0.85 (0.55 to 1.00). Local myalgia and myofascial pain have content validity only. These are not figures for palpation alone, because the experts' reference examination itself used palpation, and no study giving the accuracy of finger palpation of these muscles on its own was found. One study comes close: in 373 people with temple headache and painful TMD, familiar headache on 1 kg temporalis palpation identified headache attributed to TMD with sensitivity 97% (94 to 100) and specificity 83% (76 to 90) in the validation half (Schiffman 2012), but reproducing the headache with provocation tests, temporalis palpation included, was part of how that headache was defined. Single zones were studied in a different study, with trainee examiners and a different design, so their kappas should not be set against the whole-diagnosis figures above. With each of two trainee examiners compared with a reference examiner (16 participants in each of two years, 2013 and 2014; 1 kg for 2 seconds), kappa for pain on palpation was 0.27 to 0.69 at the masseter origin, 0.31 to 0.74 at its body and 0.50 to 0.87 at its insertion, and 0.30 to 0.81, 0.33 to 0.57 and 0.35 to 0.70 at the posterior, middle and anterior temporalis (Skeie 2018). Training matters: with 16 volunteers examined per group (48 in all, 36 of them with TMD), the median kappa for myalgia against a reference examiner was 0.91 for three specialists after a DC/TMD course, 0.65 for three self-taught general practitioners and 1.00 for the same practitioners after the course (Vilanova 2015). In the revised RDC/TMD, familiar pain on temporalis or masseter palpation had kappa 0.75 against 0.83 for any myofascial pain diagnosis in the same calibration sample of 27 participants (Schiffman 2010). The DC/TMD paper calls the reliability of the supplemental sites, such as the lateral pterygoid area inside the mouth, poor. A pressure algometer gives repeatable pain thresholds (intra-examiner ICC 0.73 to 0.96 and 0.78 to 0.99 for two devices), but the two devices' thresholds correlated only moderately (r 0.38 to 0.66) and the fingertip-shaped device gave consistently higher values (Bernhardt 2007, abstract only); our reading is that a threshold should be compared only with thresholds from the same device.",
+     "zh": "数字能说明多少。准确性数字同样属于整条诊断（Schiffman 2014；参考标准：专家共识）。肌痛敏感度 0.90（0.87～0.94），特异度 0.99（0.97～1.00），检查者间 kappa 0.94（0.83～1.00）；伴牵涉的肌筋膜痛分别为 0.86（0.79～0.94）、0.98（0.97～0.99）和 kappa 0.85（0.55～1.00）。局部肌痛和肌筋膜痛只有内容效度。这些数字不是单纯触诊的数字，因为专家的参考检查本身就用了触诊；没有找到单独给出手指触诊这两块肌肉准确性的研究。有一项研究最接近：在 373 名有颞部头痛和疼痛性 TMD 的人中，1 kg 触诊颞肌引出熟悉的头痛，在验证组中识别 TMD 相关头痛的敏感度 97%（94～100），特异度 83%（76～90）（Schiffman 2012）；但用激发试验（包括触诊颞肌）复现头痛，本身就是这种头痛定义的一部分。单个分区的数据来自另一项由受训检查者完成、设计也不同的研究，因此这些 kappa 不宜与上面整条诊断的数字直接对比。两位受训检查者各自与参照检查者比较（2013 年和 2014 年各 16 人，按 1 kg、2 秒），触诊疼痛的 kappa：咬肌起点区 0.27～0.69，肌腹区 0.31～0.74，止点区 0.50～0.87；颞肌后部、中部、前部分别为 0.30～0.81、0.33～0.57 和 0.35～0.70（Skeie 2018）。训练有影响：每组检查 16 名志愿者（共 48 名，其中 36 名有 TMD），与参照检查者比较的肌痛 kappa 中位数，参加过 DC/TMD 课程的 3 位专科医生为 0.91，3 位自学的全科医生为 0.65，同一批全科医生上课后为 1.00（Vilanova 2015）。修订版 RDC/TMD 中，触诊颞肌或咬肌引出熟悉疼痛的 kappa 为 0.75，同一校准样本（27 人）中任一肌筋膜痛诊断为 0.83（Schiffman 2010）。DC/TMD 论文说补充部位（例如口内的翼外肌区）的触诊信度差。压力痛觉计测得的痛阈可重复（两种仪器的检查者内 ICC 分别为 0.73～0.96 和 0.78～0.99），但两种仪器的痛阈只呈中等相关（r 0.38～0.66），指尖形仪器测得的数值始终更高（Bernhardt 2007，只读了摘要）；我们的理解是：痛阈只能和同一种仪器测得的痛阈比较。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "Tender is not the finding; familiar is. DC/TMD asks whether the press reproduces the patient's own pain, not only whether it hurts. And clenching is for finding the border, not for the press: DC/TMD presses with the teeth apart, while the chapter's short version also palpates with the teeth clenched.",
+     "zh": "压痛不是要找的结果，熟悉的疼痛才是。DC/TMD 问的不只是痛不痛，而是按压是否复现患者自己的疼痛。另外，咬紧是为了找边界，不是为了按压：DC/TMD 在牙齿分开时按压，而章节的简短做法还会在咬紧时触诊。"
+    },
+    {
+     "t": "h3",
+     "en": "Trigeminal nerve screen",
+     "zh": "三叉神经筛查"
+    },
+    {
+     "t": "p",
+     "en": "How to do it (figure 05). This week's chapter lists the tests (4.5; the jaw jerk in 2.1); the details come from the neurological examination guides. Sensation: with the patient's eyes closed, touch the forehead (V1), the cheek (V2) and the jaw or chin (V3) lightly with a cotton wisp, then with a sharp pin or neurotip, and ask whether each touch feels soft or sharp (StatPearls; University of Utah). Test the same spot on both sides, which separates a one-sided loss from a two-sided one, and touch skin outside CN V first as a reference (StatPearls). Motor: feel the temporalis just above the zygomatic arch and then the masseter while the patient bites down hard (TeachMeAnatomy; University of Utah), then ask the patient to open against resistance (StatPearls). Corneal reflex: with the patient looking away, touch the edge of the cornea lightly with a wisp of cotton; the guides name slightly different spots (the junction with the white of the eye in Utah's guide; the middle or outer part of the cornea in StatPearls, which says to come in from the side and keep away from the area over the pupil; the lower or outer cornea in the MSD Manual). Jaw jerk: the patient opens the mouth slightly and relaxes; place a finger between the lower lip and the chin and tap it with a reflex hammer, aiming downward.",
+     "zh": "做法（图 05）。本周章节列出了这些检查（4.5；下颌反射见 2.1）；具体做法取自神经系统检查指南。感觉：患者闭眼，用棉絮轻触前额（V1）、面颊（V2）和下颌或颏部（V3），再用尖针或神经检查针，问每次是软的还是尖的（StatPearls；犹他大学）。同一个点两侧都测，以区分单侧和双侧感觉减退；先在 CN V 以外的皮肤上测一下作为参照（StatPearls）。运动：患者用力咬牙时，先在颧弓正上方摸颞肌，再摸咬肌（TeachMeAnatomy；犹他大学）；然后让患者抗阻张口（StatPearls）。角膜反射：让患者看向另一侧，用一缕棉絮轻触角膜边缘；各指南写的部位略有不同（犹他大学指南是角膜与巩膜交界处；StatPearls 是角膜中部或外侧，并要求从侧面接近、避开瞳孔区；MSD 手册是角膜下部或外侧）。下颌反射：患者稍张口并放松；手指放在下唇与颏部之间，用叩诊锤向下斜叩这根手指。"
+    },
+    {
+     "t": "fig",
+     "n": "05",
+     "en": "Screening the trigeminal nerve. A: test spots for the three divisions and for the second cervical nerve (C2) at the angle of the mandible, on the skin zones used in the 12-16 pack. B: feeling the temporalis (1) and masseter (2) during a hard bite, then opening against resistance; with a weak right side the chin deviates to the right. C: the corneal reflex, in through V1 and out through VII on both sides. D: the jaw jerk, in and out through V3. The boxes in C and D only summarise the reflex arcs; the nerves themselves are drawn on the anatomy in the chapter's figures 08 (trigeminal) and 10 (facial). The 12-16 pack redraws figure 10 as its figure 05, the skin zones of figure 08 as its figure 06, and the mandibular nerve's branches (chapter figure 09) as its figure 04.",
+     "zh": "三叉神经筛查。A：三个分支和下颌角第 2 颈神经（C2）的测试点，画在 12-16 学习包用过的皮肤分区上。B：用力咬牙时摸颞肌（1）和咬肌（2），然后抗阻张口；右侧无力时颏部偏向右侧。C：角膜反射，经 V1 传入、经双侧 VII 传出。D：下颌反射，传入和传出都经 V3。C、D 的方框只概括反射弧；神经在解剖结构上的走行见章节图 08（三叉神经）和图 10（面神经）；12-16 学习包把图 10 重画为其图 05，把图 08 的皮肤分区重画为其图 06，并把下颌神经分支（章节图 09）重画为其图 04。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as abnormal: less feeling on one side. If the face is numb, also test the angle of the mandible: it is supplied by the second cervical spinal nerve root (C2, C for cervical), not CN V, so it stays normal in a trigeminal lesion (StatPearls; MSD Manual; the chapter and the 12-16 skin figure label this area C2–C3). Weaker or smaller contraction on one side when the patient clenches. On opening, a weak pterygoid lets the jaw deviate toward the weak side (MSD Manual; University of Utah). No blink when the cornea is touched. A jaw jerk that is clearly present or brisk, sometimes with clonus: normally the response is slight or absent (StatPearls; this week's chapter 2.1), and Utah's guide calls no movement the normal finding.",
+     "zh": "怎样算异常：一侧感觉减退。面部麻木时，加测下颌角：它由第 2 颈神经根（C2，C 指颈部）支配，不属于 CN V，所以三叉神经病变时它仍正常（StatPearls；MSD 手册；章节和 12-16 的皮肤分区图把这里标作 C2–C3）。咬牙时一侧收缩较弱或肌腹较小。张口时，翼肌无力会使下颌偏向无力侧（MSD 手册；犹他大学）。触碰角膜时不眨眼。下颌反射明显或活跃，有时伴阵挛：正常反应轻微或引不出（StatPearls；本周章节 2.1），犹他大学的指南则把完全不动作为正常。"
+    },
+    {
+     "t": "p",
+     "en": "What it reflects, and the anatomy (chapter 2.1): V1 and V2 are purely sensory and V3 is mixed, because the motor root joins only V3. So the forehead and cheek test sensation alone, and the bite tests the motor root in V3, which supplies the muscles of mastication. The corneal reflex carries the touch in along V1 and closes both eyes through the facial nerve, so it checks CN V and CN VII together. To tell which half failed, ask whether the cotton was felt: with facial weakness the touch is felt normally but the blink is weak (MSD Manual). The jaw jerk uses V3 both ways: the tap stretches the masseters, proprioception in V3 carries the signal in to the mesencephalic nucleus, and the motor root drives both masseters, which pull the mandible up. Its upper motor neuron control comes down the corticobulbar tract; an exaggerated jaw jerk is seen with upper motor neuron lesions, and a hyperactive one, sometimes with clonus, with lesions on both sides (StatPearls).",
+     "zh": "反映什么，以及解剖（章节 2.1）：V1 和 V2 是纯感觉神经，V3 是混合神经，因为运动根只加入 V3。所以前额和面颊只测感觉，咬牙测的是 V3 中支配咀嚼肌的运动根。角膜反射经 V1 传入触觉，经面神经闭合双眼，所以同时检查 CN V 和 CN VII。要分清哪一半出了问题，就问患者是否感到棉絮：面神经无力时触觉正常，但眨眼无力（MSD 手册）。下颌反射的传入和传出都经 V3：叩击牵拉咬肌，V3 中的本体感觉把信号传到中脑核，运动根驱动双侧咬肌，使下颌上抬。它的上运动神经元控制经皮质延髓束下行；上运动神经元病变时下颌反射增强，双侧病变时下颌反射可亢进，有时伴阵挛（StatPearls）。"
+    },
+    {
+     "t": "p",
+     "en": "How far the numbers go: very little. No study was found that gives the accuracy or the inter-examiner reliability of any of these bedside tests against a clinical reference: not for touch and pinprick in the three divisions, the corneal reflex, the jaw jerk, feeling the muscles during a bite, or the deviation on opening. The nearest figures answer narrower questions. In people who already have trigeminal neuralgia, a sensory deficit pointed to symptomatic (secondary) trigeminal neuralgia, which the guideline defines as one secondary to a tumour, multiple sclerosis, structural abnormalities of the skull base and the like (it does not say how the cause was confirmed in the pooled studies), with a pooled sensitivity of 37% (27 to 49) and specificity of 98% (96 to 99) (AAN-EFNS guideline, Cruccu 2008): a deficit raises the likelihood of a secondary cause, but a normal sensory test does not rule one out. Trigeminal reflexes recorded electrically in a laboratory, not the bedside corneal reflex, were far more sensitive: sensitivity 87% (77 to 93) and specificity 94% (91 to 97) in the guideline's Table 3 (abnormal in 54 of 62 secondary and 14 of 244 classic cases) and in its conclusions, as in the AAFP summary (Lambert 2009); one sentence of the guideline's results swaps the two numbers. And chairside touch, cold and pinprick testing was compared with standardized quantitative sensory testing in 18 healthy adults with capsaicin or a placebo on the skin of the cheek (V2): the two methods agreed 89 to 94% of the time after placebo but only 50 to 72% after capsaicin (Agbaje, J Oral Rehabil).",
+     "zh": "数字能说明多少：很少。没有找到任何一项研究给出这些床旁检查相对临床参考标准的准确性或检查者间信度：三个分支的轻触觉和针刺觉、角膜反射、下颌反射、咬牙时触摸肌肉、张口偏向一侧，都没有。最接近的数字回答的是更窄的问题。在已经诊断为三叉神经痛的人中，感觉缺失提示症状性（继发性）三叉神经痛，指南把它定义为继发于肿瘤、多发性硬化、颅底结构异常等的三叉神经痛（指南没有说明合并的研究怎样确认病因），合并敏感度 37%（27～49），特异度 98%（96～99）（AAN-EFNS 指南，Cruccu 2008）：有感觉缺失时，继发性原因的可能性增大，但感觉检查正常并不能排除。实验室用电生理记录的三叉神经反射（不是床旁角膜反射）敏感度高得多：指南表 3 和结论给出敏感度 87%（77～93）、特异度 94%（91～97）（继发性 62 例中 54 例异常，经典型 244 例中 14 例异常），与 AAFP 的摘要相同（Lambert 2009）；指南结果部分有一句把这两个数字写反了。另有一项研究在 18 名健康成人的面颊（V2）皮肤上涂辣椒素或安慰剂，比较床旁的触觉、冷觉、针刺觉检查与标准化定量感觉检查：涂安慰剂后两种方法 89%～94% 一致，涂辣椒素后只有 50%～72% 一致（Agbaje，J Oral Rehabil）。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "No blink is not automatically a trigeminal sign: the reflex fails when V1 does not carry the touch or when VII cannot close the eye, so ask whether the cotton was felt. When neither eye blinks, damage in the central nervous system is also possible: central damage tends to cause deficits on both sides (StatPearls). And a numb angle of the jaw is not CN V at all: that skin belongs to the second cervical nerve (C2).",
+     "zh": "不眨眼不一定是三叉神经的问题：V1 没把触觉传入，或 VII 不能闭眼，反射都会消失，所以要问患者是否感到棉絮。两眼都不眨时，也可能是中枢神经系统受损：中枢性损伤往往造成双侧缺损（StatPearls）。下颌角麻木则根本不属于 CN V：那里的皮肤属于第 2 颈神经（C2）。"
+    },
+    {
+     "t": "h3",
+     "en": "Facial nerve screen",
+     "zh": "面神经筛查"
+    },
+    {
+     "t": "p",
+     "en": "How to do it (figure 06; chapter 4.5). Ask the patient to raise the eyebrows, close the eyes tightly, smile, puff out the cheeks and show the lower teeth, and compare the two sides; the chapter's branch table (2.3) and its review question (5.2) add tensing the skin of the neck. Try to open the eyes while the patient holds them shut (StatPearls). Watch the face during ordinary talk and smiling as well: asymmetry often shows best then, with a flatter nasolabial fold and a wider eye opening on the weak side (MSD Manual). If one side is weak, ask whether sounds seem too loud on that side, and test taste on the front two-thirds of the tongue, one side at a time, with the tongue kept out (MSD Manual).",
+     "zh": "做法（图 06；章节 4.5）。让患者抬眉、用力闭眼、微笑、鼓腮、露出下牙，两侧对比；章节的分支表（2.3）和复习题（5.2）另加了绷紧颈部皮肤。患者用力闭眼时，试着把眼睛扒开（StatPearls）。还要在患者平常说话和微笑时观察：不对称常在这时最明显，无力一侧鼻唇沟变浅、睑裂变宽（MSD 手册）。如果一侧无力，问这一侧听声音是否太响，并测舌前三分之二的味觉，一次测一侧，测时舌头保持伸出（MSD 手册）。"
+    },
+    {
+     "t": "fig",
+     "n": "06",
+     "en": "Screening the facial nerve, faces seen from the front. A: the six movements and the branch each one tests, from this week's chapter. B: a weak right side; in a peripheral palsy the forehead and eye are weak as well as the mouth, in a central palsy the forehead still wrinkles and the eye closes. C: what else to ask, the signs that call for urgent assessment for stroke and those that call for prompt medical review. The course of the nerve and its branches is drawn on the anatomy in the chapter's figure 10, redrawn in the 12-16 pack as figure 05.",
+     "zh": "面神经筛查，面部为正面观。A：六个动作及各自检查的分支，取自本周章节。B：右侧无力；周围性面瘫时前额和眼睛也无力，中枢性面瘫时仍能皱额、闭眼。C：还要问什么，哪些表现要按脑卒中紧急评估，哪些应尽快就医。面神经及其分支在解剖结构上的走行见章节图 10，12-16 学习包的图 05 有重画。"
+    },
+    {
+     "t": "p",
+     "en": "What counts as abnormal: any movement that is weaker on one side. The first question is whether the forehead is involved (chapter 4.4). In a peripheral (lower motor neuron) palsy, such as Bell palsy, the forehead wrinkles weakly or not at all, eye closure is weak or incomplete and the corner of the mouth droops on that side (chapter 4.4); when the patient tries to close the eye, the eyeball usually rolls up and out (Bell phenomenon). This is a normal protective reflex that 70 to 80% of people have, and when it is absent the exposed cornea is at greater risk (StatPearls). In a central (upper motor neuron) palsy, such as a stroke, the forehead still wrinkles and the eye closes, but the mouth droops on the side opposite the lesion. Bell palsy should be suspected when one-sided facial weakness or paralysis that includes the forehead comes on acutely and there are no other neurological abnormalities; the symptoms typically develop over one to three days (AAFP 2023). A spared forehead points to a lesion in the brain and needs urgent assessment for stroke (chapter figure 14; chapter 4.4: think of a stroke). The chapter's note in 4.4, and the 12-16 pack that follows it, put a spared forehead under prompt medical review; this pack follows the chapter's figure 14, which asks for urgent assessment. Our reading is that new facial weakness with weakness of other cranial nerves or other neurological signs needs the same, whatever the forehead does, because a stroke typically also brings other neurological signs or cranial nerve palsies, and a brainstem stroke can weaken the forehead too (StatPearls). Prompt medical review is needed when the weakness grows slowly over weeks, there are blisters in or around the ear, or both sides are weak (chapter 4.4; AAFP 2023). Severity is graded with the House-Brackmann scale, from I (normal) to VI (no movement).",
+     "zh": "怎样算异常：任何一个动作一侧较弱。第一个问题是前额是否受累（章节 4.4）。周围性（下运动神经元）面瘫，如贝尔麻痹：这一侧皱额无力或不能皱额、闭眼无力或闭不全、口角下垂（章节 4.4）；患者用力闭眼时，眼球通常向上外方转动（贝尔现象）。这是一种正常的保护性反射，70%～80% 的人有；没有这一反射时，露出的角膜风险更高（StatPearls）。中枢性（上运动神经元）面瘫，如脑卒中：仍能皱额、闭眼，但病变对侧的口角下垂。急性出现包括前额在内的单侧面部无力或瘫痪、且没有其他神经系统异常时，应怀疑贝尔麻痹；症状通常在 1～3 天内出现（AAFP 2023）。前额不受累提示病变在脑内，需要按脑卒中紧急评估（章节图 14；章节 4.4：要考虑脑卒中）。章节 4.4 的提示框以及照它写的 12-16 学习包，把前额不受累列在“应尽快就医”之下；本包按章节图 14 的说法，要求按脑卒中紧急评估。我们的理解是：新出现的面部无力如伴其他脑神经受累或其他神经系统体征，不论前额如何，也要按脑卒中紧急评估，因为脑卒中通常还伴其他神经系统体征或脑神经病变，脑干卒中也可累及前额（StatPearls）。无力在数周内缓慢加重、耳内或耳周疱疹、双侧无力时，应尽快就医（章节 4.4；AAFP 2023）。严重程度用 House-Brackmann 分级，从 I 级（正常）到 VI 级（完全不动）。"
+    },
+    {
+     "t": "p",
+     "en": "What it reflects, and the anatomy: each movement tests one or two of the five branches that leave the front of the parotid gland (chapter 2.3, 2.4 and review question): raising the eyebrows the temporal branches (frontalis), closing the eyes the zygomatic branches (orbicularis oculi, which the temporal branches also reach), smiling or puffing out the cheeks the buccal branches (buccinator, orbicularis oris and zygomaticus major, chapter 2.3; the zygomatic branches also reach zygomaticus major, chapter 2.4), showing the lower teeth the marginal mandibular branch, and tensing the neck the cervical branch (platysma). Taste and loudness test branches that leave the nerve before it reaches the face: the chorda tympani carries taste from the front two-thirds of the tongue, and the nerve to stapedius supplies the muscle whose weakness makes sounds seem too loud (TeachMeAnatomy; MSD Manual). The forehead rule comes from the nucleus: the part of the facial nucleus for the upper face receives input from both sides of the brain, so a lesion above the nucleus spares the forehead, while a lesion of the nerve cuts every fibre to that half of the face (chapter 4.4).",
+     "zh": "反映什么，以及解剖：每个动作检查从腮腺前缘发出的五个分支中的一两个（章节 2.3、2.4 和复习题）：抬眉查颞支（额肌），闭眼查颧支（眼轮匝肌，颞支也支配它），微笑或鼓腮查颊支（颊肌、口轮匝肌和颧大肌，章节 2.3；颧支也到颧大肌，章节 2.4），露出下牙查下颌缘支，绷紧颈部查颈支（颈阔肌）。味觉和声音过响检查的是面神经到达面部之前发出的分支：鼓索传导舌前三分之二的味觉，镫骨肌神经支配镫骨肌，镫骨肌无力时会觉得声音太响（TeachMeAnatomy；MSD 手册）。前额规律来自神经核：支配面上部的面神经核团接受双侧大脑的纤维，所以核以上的病变不累及前额，而面神经本身的病变阻断到这半侧面部的全部纤维（章节 4.4）。"
+    },
+    {
+     "t": "p",
+     "en": "How far the numbers go: no study was found that gives the sensitivity and specificity of forehead sparing for a central lesion, and what exists shows that the rule is relative. Among 92 people with central facial palsy after an acute ischaemic stroke, 70 (76%) had some upper-face weakness, usually milder than the lower face; its most sensitive signs were two of the three items scored on tight eye closure, the force of the closure and the symmetry of the wrinkles it makes, each abnormal in 42% (39 of 92; the third item, buried eyelashes, 37%, 34 of 92), while forehead wrinkles were abnormal in 35% (32 of 92) (Wongwandee 2025). Rarely, a stroke in the pons, where the facial nucleus lies, gives a peripheral-type palsy that mimics Bell palsy, forehead included (Min 2019; Dunphy 2021). For grading, the House-Brackmann figures vary between studies that differ in how the face was seen, who graded it and which statistic was used, so they cannot be compared directly. Three observers examining 40 patients on the same day disagreed on 8 of 120 grades, each by one grade at most, which is 93% raw agreement, not corrected for chance (Evans 1989, abstract only). Five speech therapists grading photographs of 30 adults had weighted kappa above 0.80 (Fonseca 2015). Six raters grading videos of 35 adults had Fleiss kappa of only 0.495 and 0.403, against an ICC of 0.960 and 0.967 for the Sunnybrook scale (Mengi 2024). In their introduction the authors note that House-Brackmann does not allow regional scoring, but they give no reason for its lower agreement in their own study. In stroke scoring, the facial palsy item of the NIH Stroke Scale had a modified kappa of 0.65 across 7,405 raters scoring videotaped patients (Josephson 2006, abstract only); a review reports lower values from two other certification datasets, 0.38 and 0.25 (Meyer and Lyden 2009).",
+     "zh": "数字能说明多少：没有找到给出“前额不受累”提示中枢性病变的敏感度和特异度的研究；现有资料说明这条规律是相对的。在 92 名急性缺血性脑卒中后出现中枢性面瘫的患者中，70 人（76%）面上部也有一定无力，通常比面下部轻；最敏感的表现是用力闭眼三项评估中的两项：闭眼的力量和闭眼时皱纹的对称性，各有 42%（92 人中 39 人）异常（第三项睫毛埋入为 37%，92 人中 34 人）；额纹异常为 35%（92 人中 32 人）（Wongwandee 2025）。少数情况下，脑桥（面神经核所在）的卒中会造成像贝尔麻痹那样的周围型面瘫，连前额也受累（Min 2019；Dunphy 2021）。分级方面，House-Brackmann 的一致性数字因研究而异；这些研究在评估方式（现场、照片、视频）、评估者和统计量上都不同，不能直接比较。三位观察者在同一天检查 40 名患者，120 次分级中有 8 次不一致，每次最多差一级，即原始一致率 93%，未校正机会一致（Evans 1989，只读了摘要）。五位言语治疗师对 30 名成人的照片分级，加权 kappa 高于 0.80（Fonseca 2015）。六位评估者对 35 名成人的视频分级，Fleiss kappa 只有 0.495 和 0.403，而 Sunnybrook 量表的 ICC 为 0.960 和 0.967（Mengi 2024）。作者在引言中提到 House-Brackmann 不能分区评分，但没有说明本研究中它一致性较低的原因。在脑卒中评分中，美国国立卫生研究院卒中量表（NIHSS）的面瘫项目在 7405 名评分者对录像患者的评分中，修正 kappa 为 0.65（Josephson 2006，只读了摘要）；一篇综述报告另外两个认证数据集的数值更低，为 0.38 和 0.25（Meyer 和 Lyden 2009）。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "Forehead sparing points to a central lesion, but it is a rule of thumb, not a test with known accuracy: three in four central palsies after a stroke had some upper-face weakness, and a stroke in the pons can look peripheral. A spared forehead needs urgent assessment for stroke (chapter figure 14). Our reading is that new facial weakness with any other neurological sign needs the same, whatever the forehead does, because a stroke typically also brings other neurological signs or cranial nerve palsies and a brainstem stroke can weaken the forehead (StatPearls).",
+     "zh": "前额不受累提示中枢性病变，但这是经验规律，不是准确性已知的检查：脑卒中后的中枢性面瘫四个里有三个面上部也有一定无力，脑桥卒中还可能看起来像周围性面瘫。前额不受累需要按脑卒中紧急评估（章节图 14）。我们的理解是：新出现的面部无力只要伴有任何其他神经系统体征，不论前额如何，也应按脑卒中紧急评估，因为脑卒中通常还伴其他神经系统体征或脑神经病变，脑干卒中也可累及前额（StatPearls）。"
+    },
+    {
+     "t": "h3",
+     "en": "The six tests side by side",
+     "zh": "六项检查一览"
+    },
+    {
+     "t": "fig",
+     "n": "07",
+     "en": "How far the numbers go. A: sensitivity and specificity; above the dashed line, whole DC/TMD diagnoses (history plus examination) against expert consensus; below it, single findings, each answering a narrower question. B: agreement between examiners; whole diagnoses next to single findings and grades.",
+     "zh": "数字能说明多少。A：敏感度和特异度；虚线以上为 DC/TMD 整条诊断（病史加检查），参照专家共识；虚线以下为单项发现，各自回答较窄的问题。B：检查者之间的一致性；整条诊断与单项发现、分级并列。"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Test<span class=\"translation\" lang=\"zh-Hans\">检查</span></th><th>What you do<span class=\"translation\" lang=\"zh-Hans\">做法</span></th><th>Positive or abnormal<span class=\"translation\" lang=\"zh-Hans\">阳性或异常</span></th><th>Numbers<span class=\"translation\" lang=\"zh-Hans\">数字</span></th></tr></thead><tbody><tr><th><span lang=\"en\">Mouth opening</span><span class=\"translation\" lang=\"zh-Hans\">张口度</span></th><td><span lang=\"en\">Ruler between the incisal edges: pain-free, maximum unassisted, maximum assisted; add the vertical overlap</span><span class=\"translation\" lang=\"zh-Hans\">在切缘间用尺子量：无痛、最大主动、最大被动；加上垂直覆盖</span></td><td><span lang=\"en\">Assisted opening under 40 mm (DC/TMD); familiar pain on opening</span><span class=\"translation\" lang=\"zh-Hans\">被动张口小于 40 mm（DC/TMD）；张口引出熟悉的疼痛</span></td><td><span lang=\"en\">ICC 0.96 to 0.99; closed-lock criteria 0.80 / 0.97</span><span class=\"translation\" lang=\"zh-Hans\">ICC 0.96～0.99；闭锁标准 0.80 / 0.97</span></td></tr><tr><th><span lang=\"en\">Opening path</span><span class=\"translation\" lang=\"zh-Hans\">张口轨迹</span></th><td><span lang=\"en\">Watch the lower midline against a vertical reference, three slow openings</span><span class=\"translation\" lang=\"zh-Hans\">缓慢张口三次，看下切牙中线相对竖直参照线的移动</span></td><td><span lang=\"en\">More than 2 mm off the line, corrected or uncorrected</span><span class=\"translation\" lang=\"zh-Hans\">偏离超过 2 mm，回正或不回正</span></td><td><span lang=\"en\">No accuracy figure found in adults with TMD; no usable reliability figure</span><span class=\"translation\" lang=\"zh-Hans\">成人 TMD 中没有找到准确性数据；没有可用的信度数据</span></td></tr><tr><th><span lang=\"en\">Joint palpation</span><span class=\"translation\" lang=\"zh-Hans\">关节触诊</span></th><td><span lang=\"en\">Finger over the lateral pole, 0.5 kg; around it, 1 kg; or in the ear canals (MSD; not in the DC/TMD protocol)</span><span class=\"translation\" lang=\"zh-Hans\">手指在外侧极上 0.5 kg；绕外侧极 1 kg；或放进外耳道（MSD；不在 DC/TMD 手册中）</span></td><td><span lang=\"en\">Familiar pain; a click or crepitus felt</span><span class=\"translation\" lang=\"zh-Hans\">熟悉的疼痛；摸到弹响或摩擦音</span></td><td><span lang=\"en\">Arthralgia 0.89 / 0.98, kappa 0.86; ear method none</span><span class=\"translation\" lang=\"zh-Hans\">关节痛 0.89 / 0.98，kappa 0.86；经耳方法没有</span></td></tr><tr><th><span lang=\"en\">Muscle palpation</span><span class=\"translation\" lang=\"zh-Hans\">肌肉触诊</span></th><td><span lang=\"en\">Three zones per muscle, 3 to 5 spots each, 1 kg for 2 or 5 seconds, teeth apart</span><span class=\"translation\" lang=\"zh-Hans\">每块肌肉三区，每区 3～5 个点，1 kg，按 2 或 5 秒，牙齿分开</span></td><td><span lang=\"en\">Familiar pain; familiar headache (temporalis); referred pain</span><span class=\"translation\" lang=\"zh-Hans\">熟悉的疼痛；熟悉的头痛（颞肌）；牵涉痛</span></td><td><span lang=\"en\">Myalgia 0.90 / 0.99, kappa 0.94; one zone kappa 0.27 to 0.87</span><span class=\"translation\" lang=\"zh-Hans\">肌痛 0.90 / 0.99，kappa 0.94；单个分区 kappa 0.27～0.87</span></td></tr><tr><th><span lang=\"en\">Trigeminal screen</span><span class=\"translation\" lang=\"zh-Hans\">三叉神经筛查</span></th><td><span lang=\"en\">Touch and pin in V1 to V3; clench; open against resistance; corneal reflex; jaw jerk</span><span class=\"translation\" lang=\"zh-Hans\">V1～V3 的轻触和针刺；咬牙；抗阻张口；角膜反射；下颌反射</span></td><td><span lang=\"en\">One-sided loss (angle of jaw spared); weak bite; deviation toward the weak side; no blink; brisk jaw jerk</span><span class=\"translation\" lang=\"zh-Hans\">单侧感觉减退（下颌角不受累）；咬合无力；张口偏向无力侧；不眨眼；下颌反射活跃</span></td><td><span lang=\"en\">None against a clinical reference; sensory deficit for a secondary cause of trigeminal neuralgia 0.37 / 0.98 (Cruccu 2008)</span><span class=\"translation\" lang=\"zh-Hans\">没有相对临床参考标准的数据；三叉神经痛中感觉缺失提示继发性原因 0.37 / 0.98（Cruccu 2008）</span></td></tr><tr><th><span lang=\"en\">Facial screen</span><span class=\"translation\" lang=\"zh-Hans\">面神经筛查</span></th><td><span lang=\"en\">Raise brows, close eyes tightly, smile, puff cheeks, show lower teeth; ask about taste and loudness</span><span class=\"translation\" lang=\"zh-Hans\">抬眉、用力闭眼、微笑、鼓腮、露下牙；问味觉和声音是否过响</span></td><td><span lang=\"en\">Asymmetry; is the forehead involved?</span><span class=\"translation\" lang=\"zh-Hans\">不对称；前额是否受累？</span></td><td><span lang=\"en\">Forehead sparing none; House-Brackmann Fleiss kappa 0.40 to 0.50 on videos, weighted kappa above 0.80 on photographs (different raters and statistics)</span><span class=\"translation\" lang=\"zh-Hans\">前额不受累没有；House-Brackmann 看视频 Fleiss kappa 0.40～0.50，看照片加权 kappa 高于 0.80（评估者和统计量不同）</span></td></tr></tbody></table></div>",
+     "md": "| Test 检查 | What you do 做法 | Positive or abnormal 阳性或异常 | Numbers 数字 |\n| --- | --- | --- | --- |\n| Mouth opening<br>张口度 | Ruler between the incisal edges: pain-free, maximum unassisted, maximum assisted; add the vertical overlap<br>在切缘间用尺子量：无痛、最大主动、最大被动；加上垂直覆盖 | Assisted opening under 40 mm (DC/TMD); familiar pain on opening<br>被动张口小于 40 mm（DC/TMD）；张口引出熟悉的疼痛 | ICC 0.96 to 0.99; closed-lock criteria 0.80 / 0.97<br>ICC 0.96～0.99；闭锁标准 0.80 / 0.97 |\n| Opening path<br>张口轨迹 | Watch the lower midline against a vertical reference, three slow openings<br>缓慢张口三次，看下切牙中线相对竖直参照线的移动 | More than 2 mm off the line, corrected or uncorrected<br>偏离超过 2 mm，回正或不回正 | No accuracy figure found in adults with TMD; no usable reliability figure<br>成人 TMD 中没有找到准确性数据；没有可用的信度数据 |\n| Joint palpation<br>关节触诊 | Finger over the lateral pole, 0.5 kg; around it, 1 kg; or in the ear canals (MSD; not in the DC/TMD protocol)<br>手指在外侧极上 0.5 kg；绕外侧极 1 kg；或放进外耳道（MSD；不在 DC/TMD 手册中） | Familiar pain; a click or crepitus felt<br>熟悉的疼痛；摸到弹响或摩擦音 | Arthralgia 0.89 / 0.98, kappa 0.86; ear method none<br>关节痛 0.89 / 0.98，kappa 0.86；经耳方法没有 |\n| Muscle palpation<br>肌肉触诊 | Three zones per muscle, 3 to 5 spots each, 1 kg for 2 or 5 seconds, teeth apart<br>每块肌肉三区，每区 3～5 个点，1 kg，按 2 或 5 秒，牙齿分开 | Familiar pain; familiar headache (temporalis); referred pain<br>熟悉的疼痛；熟悉的头痛（颞肌）；牵涉痛 | Myalgia 0.90 / 0.99, kappa 0.94; one zone kappa 0.27 to 0.87<br>肌痛 0.90 / 0.99，kappa 0.94；单个分区 kappa 0.27～0.87 |\n| Trigeminal screen<br>三叉神经筛查 | Touch and pin in V1 to V3; clench; open against resistance; corneal reflex; jaw jerk<br>V1～V3 的轻触和针刺；咬牙；抗阻张口；角膜反射；下颌反射 | One-sided loss (angle of jaw spared); weak bite; deviation toward the weak side; no blink; brisk jaw jerk<br>单侧感觉减退（下颌角不受累）；咬合无力；张口偏向无力侧；不眨眼；下颌反射活跃 | None against a clinical reference; sensory deficit for a secondary cause of trigeminal neuralgia 0.37 / 0.98 (Cruccu 2008)<br>没有相对临床参考标准的数据；三叉神经痛中感觉缺失提示继发性原因 0.37 / 0.98（Cruccu 2008） |\n| Facial screen<br>面神经筛查 | Raise brows, close eyes tightly, smile, puff cheeks, show lower teeth; ask about taste and loudness<br>抬眉、用力闭眼、微笑、鼓腮、露下牙；问味觉和声音是否过响 | Asymmetry; is the forehead involved?<br>不对称；前额是否受累？ | Forehead sparing none; House-Brackmann Fleiss kappa 0.40 to 0.50 on videos, weighted kappa above 0.80 on photographs (different raters and statistics)<br>前额不受累没有；House-Brackmann 看视频 Fleiss kappa 0.40～0.50，看照片加权 kappa 高于 0.80（评估者和统计量不同） |\n"
+    },
+    {
+     "t": "p",
+     "en": "Two threads run through the table. First, the jaw tests rest on one protocol with fixed commands, forces and times, and usable reliability figures were found for the opening measurement and for palpation, though not for the opening path; the two nerve screens are described more loosely and differ between guides in small details. Second, the good accuracy figures belong to whole DC/TMD diagnoses that combine a history with an examination finding. Compared within the same study, pain on palpation mostly agreed a little less well than the matching pain diagnosis: joint pain on palpation 0.42 against 0.55 for arthralgia in the original RDC/TMD (Look 2010), and familiar pain on temporalis or masseter palpation 0.75 against 0.83 for any myofascial pain diagnosis in the revised RDC/TMD (Schiffman 2010). Familiar joint pain in the revised RDC/TMD (0.86 and 0.89, against 0.81 for arthralgia) is the exception. The higher DC/TMD figures (arthralgia 0.86, myalgia 0.94; Schiffman 2014) come from another study and should not be set against single findings from other studies. The opening measurement in millimetres is highly reliable. For most single tests we found no accuracy figure.",
+     "zh": "表中有两条主线。第一，下颌检查依据同一份手册，口令、力量和时间都有规定；张口度测量和触诊找到了可用的信度数据，张口轨迹没有；两种神经筛查的描述较宽松，各指南在细节上略有不同。第二，好的准确性数字属于把病史和检查发现结合起来的 DC/TMD 整条诊断。在同一研究内比较，触诊引出的疼痛，一致性大多比相应的疼痛诊断略低：旧版 RDC/TMD 中触诊关节痛 0.42，关节痛诊断 0.55（Look 2010）；修订版 RDC/TMD 中触诊颞肌或咬肌引出熟悉的疼痛 0.75，任一肌筋膜痛诊断 0.83（Schiffman 2010）。修订版 RDC/TMD 中触诊引出熟悉的关节痛（0.86 和 0.89，关节痛诊断 0.81）是例外。DC/TMD 较高的数字（关节痛 0.86、肌痛 0.94；Schiffman 2014）来自另一项研究，不宜拿来和其他研究的单项发现直接对比。以毫米计的张口度测量信度很高。大多数单项检查我们没有找到准确性数据。"
+    },
+    {
+     "t": "h3",
+     "en": "Pronunciation",
+     "zh": "读音"
+    },
+    {
+     "t": "pron_table",
+     "terms": [
+      "Vertical incisal overlap",
+      "Pain-free opening",
+      "Maximum unassisted opening",
+      "Maximum assisted opening",
+      "Familiar pain",
+      "Corrected deviation",
+      "Uncorrected deviation",
+      "Deflection",
+      "Lateral pole",
+      "Tragus",
+      "External acoustic meatus",
+      "Click",
+      "Crepitus",
+      "Arthralgia",
+      "Disc displacement without reduction",
+      "Disc displacement with reduction",
+      "Myalgia",
+      "Myofascial pain",
+      "Spreading pain",
+      "Referred pain",
+      "Algometer",
+      "Corneal reflex",
+      "Jaw jerk",
+      "Mesencephalic nucleus",
+      "Clonus",
+      "Upper motor neuron",
+      "Lower motor neuron",
+      "Bell palsy",
+      "Bell phenomenon",
+      "Nasolabial fold",
+      "Hyperacusis",
+      "Angle of the mandible",
+      "Mandibular fossa",
+      "Postglenoid tubercle",
+      "Coronoid process",
+      "Temporal fossa",
+      "Marginal mandibular branch",
+      "Masseter",
+      "Temporalis",
+      "Zygomatic arch",
+      "Condyle",
+      "Frontalis",
+      "Orbicularis oculi",
+      "Platysma",
+      "Chorda tympani",
+      "Stapedius",
+      "Corticobulbar tract",
+      "Trigeminal nerve",
+      "Ophthalmic nerve",
+      "Maxillary nerve",
+      "Mandibular nerve",
+      "Facial nerve",
+      "Buccinator",
+      "Zygomaticus major",
+      "Orbicularis oris",
+      "Sensitivity",
+      "Specificity",
+      "Kappa",
+      "Intraclass correlation coefficient"
+     ],
+     "zh_map": {
+      "Vertical incisal overlap": "切牙垂直覆盖",
+      "Pain-free opening": "无痛张口度",
+      "Maximum unassisted opening": "最大主动张口度",
+      "Maximum assisted opening": "最大被动张口度",
+      "Familiar pain": "熟悉的疼痛",
+      "Corrected deviation": "偏移后回正",
+      "Uncorrected deviation": "偏移未回正",
+      "Deflection": "偏斜",
+      "Lateral pole": "外侧极",
+      "Tragus": "耳屏",
+      "External acoustic meatus": "外耳道",
+      "Click": "弹响",
+      "Crepitus": "摩擦音",
+      "Arthralgia": "关节痛",
+      "Disc displacement without reduction": "不可复性关节盘移位",
+      "Disc displacement with reduction": "可复性关节盘移位",
+      "Myalgia": "肌痛",
+      "Myofascial pain": "肌筋膜痛",
+      "Spreading pain": "扩散痛",
+      "Referred pain": "牵涉痛",
+      "Algometer": "压力痛觉计",
+      "Corneal reflex": "角膜反射",
+      "Jaw jerk": "下颌反射",
+      "Mesencephalic nucleus": "中脑核",
+      "Clonus": "阵挛",
+      "Upper motor neuron": "上运动神经元",
+      "Lower motor neuron": "下运动神经元",
+      "Bell palsy": "贝尔麻痹",
+      "Bell phenomenon": "贝尔现象",
+      "Nasolabial fold": "鼻唇沟",
+      "Hyperacusis": "听觉过敏",
+      "Angle of the mandible": "下颌角",
+      "Mandibular fossa": "下颌窝",
+      "Postglenoid tubercle": "关节后结节",
+      "Coronoid process": "冠突",
+      "Temporal fossa": "颞窝",
+      "Marginal mandibular branch": "下颌缘支",
+      "Masseter": "咬肌",
+      "Temporalis": "颞肌",
+      "Zygomatic arch": "颧弓",
+      "Condyle": "髁突",
+      "Frontalis": "额肌",
+      "Orbicularis oculi": "眼轮匝肌",
+      "Platysma": "颈阔肌",
+      "Chorda tympani": "鼓索",
+      "Stapedius": "镫骨肌",
+      "Corticobulbar tract": "皮质延髓束",
+      "Trigeminal nerve": "三叉神经",
+      "Ophthalmic nerve": "眼神经",
+      "Maxillary nerve": "上颌神经",
+      "Mandibular nerve": "下颌神经",
+      "Facial nerve": "面神经",
+      "Buccinator": "颊肌",
+      "Zygomaticus major": "颧大肌",
+      "Orbicularis oris": "口轮匝肌",
+      "Sensitivity": "敏感度",
+      "Specificity": "特异度",
+      "Kappa": "kappa 系数",
+      "Intraclass correlation coefficient": "组内相关系数"
+     }
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "id": "consolidate-opening-excursion",
+   "content": "O-6",
+   "items": [
+    "Rotation then translation 张口先转动后滑动",
+    "Lateral excursion 侧方运动"
+   ],
+   "forms": [
+    "F-12"
+   ],
+   "title": [
+    "Consolidate aloud: opening in two stages and lateral excursion",
+    "夯实（口述）：张口的两个阶段与侧方运动"
+   ],
+   "toc": [
+    "Say it aloud",
+    "口述"
+   ],
+   "goals": [
+    [
+     "Say, without looking, the two stages of opening: which compartment, what moves, how or along what it moves, and roughly how much opening each gives.",
+     "不看资料，说出张口的两个阶段：在哪个腔、什么在动、怎样动或沿什么动，以及大约各提供多少张口度。"
+    ],
+    [
+     "Say what each condyle does when the chin moves to one side, which muscles move it and which steady the pivot.",
+     "说出颏部移向一侧时两侧髁突各做什么、哪些肌带动、哪些肌稳住转动轴。"
+    ],
+    [
+     "Link both movements to the examination: opening range and path in chapter 01, and sideways movement measured between the midlines (chapter 4.3).",
+     "把这两种运动与检查联系起来：01 章的张口度和张口轨迹，以及在中线之间测量的侧方运动（章节 4.3）。"
+    ]
+   ],
+   "terms": [
+    [
+     "Rotation",
+     "转动"
+    ],
+    [
+     "Translation",
+     "滑动（平移）"
+    ],
+    [
+     "Lower joint compartment",
+     "关节下腔"
+    ],
+    [
+     "Upper joint compartment",
+     "关节上腔"
+    ],
+    [
+     "Articular disc",
+     "关节盘"
+    ],
+    [
+     "Articular tubercle",
+     "关节结节"
+    ],
+    [
+     "Retrodiscal tissue",
+     "盘后组织"
+    ],
+    [
+     "Lateral pterygoid",
+     "翼外肌"
+    ],
+    [
+     "Medial pterygoid",
+     "翼内肌"
+    ],
+    [
+     "Digastric",
+     "二腹肌"
+    ],
+    [
+     "Geniohyoid",
+     "颏舌骨肌"
+    ],
+    [
+     "Mylohyoid",
+     "下颌舌骨肌"
+    ],
+    [
+     "Hyoid bone",
+     "舌骨"
+    ],
+    [
+     "Mandibular fossa",
+     "下颌窝"
+    ],
+    [
+     "Coronoid process",
+     "冠突"
+    ],
+    [
+     "Lateral excursion",
+     "侧方运动"
+    ],
+    [
+     "Protrusion",
+     "前伸"
+    ],
+    [
+     "Vertical axis",
+     "垂直轴"
+    ]
+   ],
+   "check": [
+    [
+     "Which compartment does the hinge movement happen in, and roughly how much opening does it give?",
+     "铰链运动发生在哪个腔？大约提供多少张口度？",
+     "The lower compartment, between the disc and the condyle; roughly the first 20 mm between the incisors (chapter 3.2).",
+     "下腔，即关节盘与髁突之间；大约切牙间最初的 20 mm（章节 3.2）。"
+    ],
+    [
+     "At full opening, where does the condyle lie, and what has stretched behind it?",
+     "完全张口时髁突位于哪里？它后方什么被拉长？",
+     "Under the articular tubercle; the retrodiscal tissue (chapter 3.2).",
+     "关节结节下方；盘后组织（章节 3.2）。"
+    ],
+    [
+     "The chin moves to the right. Which condyle spins, and which muscles pull?",
+     "颏部移向右侧。哪一侧髁突旋转？哪些肌牵拉？",
+     "The right condyle spins in place; the left lateral and medial pterygoids pull the left condyle forward and medially, and the right temporalis and masseter steady the pivot (chapter 3.1; question 5.2, with the sides swapped).",
+     "右侧髁突原地旋转；左侧翼外肌和翼内肌把左侧髁突拉向前内方，右侧颞肌和咬肌稳住转动轴（章节 3.1；5.2 问答，左右对调）。"
+    ]
+   ],
+   "take": [
+    "Opening is rotation first, in the lower compartment between disc and condyle (a hinge, roughly the first 20 mm), then translation in the upper compartment, where condyle and disc glide forward together along the tubercle, pulled by the lateral pterygoid, until the condyle lies under the tubercle and the retrodiscal tissue is stretched. In lateral excursion the condyle on the side the chin moves toward spins about a vertical axis, held by its temporalis and masseter, while the opposite pterygoids pull the other condyle forward and medially; sideways movement is measured between the dental midlines.",
+    "张口先是下腔（关节盘与髁突之间）的转动（铰链，大约最初的 20 mm），再是上腔的滑动：髁突和关节盘在翼外肌牵拉下一起沿关节结节向前滑，直到髁突位于关节结节下方，盘后组织被拉长。侧方运动时，颏部移向的那一侧髁突绕垂直轴旋转，由同侧颞肌和咬肌稳住，对侧翼肌把另一侧髁突拉向前内方；侧方运动在上下牙中线之间测量。"
+   ],
+   "bridge": [
+    "new-jaw-nerve-exam",
+    "Back to chapter 01: in a closed lock the disc blocks translation, so opening is limited, typically to 30 mm or less while the lock is recent, and the chin deflects toward the locked side (chapter 4.2); what is left is mainly rotation (our reading; see the pitfall). 回到 01 章：闭锁时关节盘挡住滑动，所以闭锁初期张口受限，通常不超过 30 mm，颏部偏向被锁住的一侧（章节 4.2）；剩下的以转动为主（我们的理解，见易混点）。",
+    "01 Six examination procedures"
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "Two movements to say aloud from memory: how the mouth opens, and how the chin moves to one side. Every fact here is from this week's chapter (sections 1.2, 3.1 to 3.4, 4.2, 4.3, 5.1 and 5.2, named in each answer). Figure 08 redraws the chapter's figure 11; figure 09 is new. Cover each answer, say yours aloud, then compare.",
+     "zh": "凭记忆大声说出两种运动：嘴怎样张开，颏部怎样移向一侧。这里的事实都取自本周章节（1.2、3.1 至 3.4、4.2、4.3、5.1 和 5.2 节，每个答案里注明）。图 08 按章节图 11 重画，图 09 是新画的。先遮住答案，大声说出你的回答，再对照。"
+    },
+    {
+     "t": "h3",
+     "en": "Opening: rotation, then translation",
+     "zh": "张口：先转动，后滑动"
+    },
+    {
+     "t": "fig",
+     "n": "08",
+     "en": "Opening in two stages, redrawn from the chapter's figure 11 (sagittal section of the right joint, front to the right). A: mouth closed; numbers 1 to 7 name the parts. B: stage 1, the head of the mandible turns under the disc in the lower compartment (8) and the ramus swings back. C: stage 2, head and disc glide forward together in the upper compartment (9) to lie under the articular tubercle, the lateral pterygoid pulls them forward and the retrodiscal tissue stretches (10). Grey dashed outline: the closed position; fine brown dashes in front of the disc: the front of the capsule. Changes from the chapter's figure: the disc's thick posterior band sits over the crest of the condyle at closed mouth and is thicker than the anterior band (chapter 1.2 and 3.2); the front of the capsule and the superior head of the lateral pterygoid pass under the tubercle instead of through it; the retrodiscal tissue reaches the temporal bone; and a thin lower compartment shows between the disc and the condyle.",
+     "zh": "张口的两个阶段，按章节图 11 重画（右侧关节矢状切面，右侧为前方）。A：闭口位，编号 1 至 7 标出各部分。B：第一阶段，下颌头在下腔、关节盘下方转动（8），下颌支向后摆。C：第二阶段，下颌头和关节盘在上腔一起向前滑到关节结节下方（9），翼外肌把它们拉向前方，盘后组织被拉长（10）。灰色虚线轮廓：闭口位；关节盘前方的棕色细虚线：关节囊前部。与章节原图的不同：闭口时关节盘较厚的后带位于髁突顶上，且比前带厚（章节 1.2 和 3.2）；关节囊前部和翼外肌上头从关节结节下方经过，而不是穿过它；盘后组织连到颞骨；关节盘与髁突之间显出一个薄薄的下腔。"
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Name the two compartments of the joint and say what happens in each when the mouth opens.",
+      "说出关节的两个腔，以及张口时各发生什么。"
+     ],
+     "answer": [
+      "The articular disc divides the joint into a lower compartment, between the disc and the condyle, and an upper compartment, between the disc and the temporal bone; each has its own synovial membrane (chapter 1.2). Opening starts with rotation of the condyle under the disc in the lower compartment and continues with translation in the upper compartment, where the condyle and disc glide forward together (chapter 3.2; question 5.2). The chapter's cue: rotation in the lower compartment first, then translation in the upper compartment (chapter 5.1).",
+      "关节盘把关节分成下腔（关节盘与髁突之间）和上腔（关节盘与颞骨之间），各有自己的滑膜（章节 1.2）。张口先是髁突在下腔、关节盘下方转动，接着是上腔的滑动：髁突和关节盘一起向前滑（章节 3.2；5.2 问答）。章节的口诀：下腔先转，上腔后滑（章节 5.1）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Stage 1: what moves, how, in which compartment, and how much opening does it give?",
+      "第一阶段：什么在动、怎样动、在哪个腔、提供多少张口度？"
+     ],
+     "answer": [
+      "The condyle rotates like a hinge under the disc, in the lower compartment. This gives roughly the first 20 mm of opening between the incisors (chapter 3.2).",
+      "髁突在关节盘下方像铰链一样转动，发生在下腔。这一阶段大约提供切牙间最初的 20 mm 张口度（章节 3.2）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Stage 2: what moves, along what, in which compartment, and where does the condyle end?",
+      "第二阶段：什么在动、沿什么动、在哪个腔、髁突最后停在哪里？"
+     ],
+     "answer": [
+      "The condyle and disc glide forward together along the slope of the articular tubercle, in the upper compartment, while rotation continues. At full opening the condyle lies under the tubercle (chapter 3.2). Normal full opening is about 40 to 50 mm between the incisors (chapter 3.4; question 5.2).",
+      "髁突和关节盘一起沿关节结节的斜面向前滑动，发生在上腔，同时转动仍在继续。完全张口时髁突位于关节结节下方（章节 3.2）。正常最大张口度在切牙间约 40～50 mm（章节 3.4；5.2 问答）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Why does the disc go forward with the condyle instead of staying behind?",
+      "为什么关节盘会随髁突一起向前，而不是留在后面？"
+     ],
+     "answer": [
+      "The disc is anchored on all sides. Collateral ligaments tie its medial and lateral edges to the poles of the condyle, so the disc travels with the condyle. In front it blends with the capsule and receives some fibres of the superior head of the lateral pterygoid; behind, the posterior band continues into the retrodiscal tissue (chapter 1.2).",
+      "关节盘四周都有固定。侧副韧带把它的内外缘系在髁突的内外极上，所以关节盘跟随髁突移动。前方它与关节囊融合，并接受翼外肌上头的部分纤维；后方，后带延续为盘后组织（章节 1.2）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Which muscles open the mouth, in a relaxed opening and in a wide or resisted one?",
+      "哪些肌使嘴张开？放松张口时和大张口或抗阻张口时各是哪些？"
+     ],
+     "answer": [
+      "A relaxed opening uses gravity. Against resistance or for a wide opening: the lateral pterygoid (inferior head), digastric, geniohyoid and mylohyoid (chapter 3.1). Of the four muscles of mastication only the lateral pterygoid opens the jaw; the other three close it (chapter 5.1). The suprahyoid muscles pull the chin down and back when the infrahyoid muscles hold the hyoid bone steady (chapter 3.3).",
+      "放松张口靠重力；抗阻或大张口时为翼外肌（下头）、二腹肌、颏舌骨肌和下颌舌骨肌（章节 3.1）。四块咀嚼肌中只有翼外肌张口，其余三块闭口（章节 5.1）。舌骨被舌骨下肌固定时，舌骨上肌把颏部向后下方拉（章节 3.3）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "During translation, what pulls the condyle and disc forward, what stretches behind them, and what is still disputed?",
+      "滑动阶段，什么把髁突和关节盘拉向前方？它们后面什么被拉长？还有什么存在争议？"
+     ],
+     "answer": [
+      "The lateral pterygoid pulls the condyle and disc forward, and the retrodiscal tissue behind them stretches. What the superior head does at this moment is disputed: one view has it guiding the disc forward; another has it relaxing during opening and working during closing to steady the disc as it returns (chapter 3.2).",
+      "翼外肌把髁突和关节盘拉向前方，它们后方的盘后组织被拉长。翼外肌上头此时的作用有争议：一种看法是它引导关节盘向前；另一种看法是它在张口时放松、在闭口时收缩，稳住回位的关节盘（章节 3.2）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Closing: what do the condyles do, and which muscles do it?",
+      "闭口：髁突怎样动？由哪些肌完成？"
+     ],
+     "answer": [
+      "Both condyles glide back and rotate closed. Masseter, temporalis and medial pterygoid close the jaw (chapter 3.1); masseter and medial pterygoid pull upward on the two sides of the ramus, and the anterior fibres of temporalis pull the coronoid process straight up (chapter 3.3). The movement ends at a hard stop no other joint has: the teeth meeting (chapter 3.1).",
+      "两侧髁突向后滑回并转回。咬肌、颞肌和翼内肌闭口（章节 3.1）；咬肌和翼内肌分别在下颌支外侧和内侧向上拉，颞肌前部纤维把冠突垂直向上提（章节 3.3）。运动终点是其他关节没有的硬性止点：上下牙相碰（章节 3.1）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Draw it, then say it: sketch the joint from the side three times (closed, after stage 1, after stage 2), with the fossa, tubercle, disc and condyle, and add an arrow for each stage.",
+      "先画再说：从侧面画三次关节（闭口位、第一阶段后、第二阶段后），画出下颌窝、关节结节、关节盘和髁突，并给每个阶段加一个箭头。"
+     ],
+     "answer": [
+      "Figure 08. Closed (A): the condyle sits centred in the mandibular fossa with the disc on top of it, the thick posterior band over the crest of the condyle (chapter 3.2). Stage 1 (B): the condyle turns under the disc; draw a curved arrow and say 'lower compartment, hinge'. Stage 2 (C): condyle and disc glide forward together along the slope of the tubercle until the condyle lies under it; draw a straight arrow forward and say 'upper compartment, glide', with the lateral pterygoid pulling in front and the retrodiscal tissue stretched behind (chapter 3.2).",
+      "见图 08。闭口位（A）：髁突位于下颌窝中央，关节盘盖在上面，较厚的后带位于髁突顶上（章节 3.2）。第一阶段（B）：髁突在关节盘下方转动；画一个弧形箭头，说“下腔，铰链”。第二阶段（C）：髁突和关节盘一起沿关节结节的斜面向前滑，直到髁突位于关节结节下方；画一个向前的直箭头，说“上腔，滑动”，前方有翼外肌牵拉，后方盘后组织被拉长（章节 3.2）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "A disc that sits in front of the condyle and does not move back onto it (closed lock): which stage is lost, and what does the patient show?",
+      "关节盘位于髁突前方且回不到髁突上（闭锁）：哪个阶段丢失了？患者有什么表现？"
+     ],
+     "answer": [
+      "The disc stays in front of the condyle and blocks translation, so opening is left with mainly the rotation stage (the chapter says 'only the rotation stage'; see the pitfall below); the click the patient used to have disappears. Opening is limited, typically to 30 mm or less when the lock is recent, and the chin deflects toward the affected side and does not return. The retrodiscal tissue is stretched and loaded by the condyle, which is why the joint hurts (chapter 4.2).",
+      "关节盘一直留在髁突前方，挡住滑动，张口以转动阶段为主（章节原话是“只剩转动阶段”，见下面的易混点）；患者原有的弹响消失。闭锁初期张口受限，通常不超过 30 mm，颏部偏向患侧且不回到中线。盘后组织被拉长并受髁突挤压，所以关节疼痛（章节 4.2）。"
+     ]
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "Two pairs are easy to swap. Lower compartment goes with rotation (a hinge), upper compartment with translation (a glide); the chapter's cue is 'rotation in the lower compartment first, then translation in the upper compartment' (5.1). And the numbers: the chapter gives roughly 20 mm for the rotation stage (3.2) but up to about 30 mm for a recent closed lock, which it says leaves 'only the rotation stage' (4.2). The chapter does not explain the gap; read 'only the rotation stage' as 'mainly rotation' (our reading, as in Thursday's pack).",
+     "zh": "有两组容易记反。下腔对应转动（铰链），上腔对应滑动；章节的口诀是“下腔先转，上腔后滑”（5.1）。还有数字：章节说转动阶段大约提供 20 mm（3.2），而新近的闭锁张口度可到约 30 mm，并说闭锁时“只剩转动阶段”（4.2）。章节没有解释这个差距；把“只剩转动阶段”理解为“以转动为主”（我们的理解，与周四学习包相同）。"
+    },
+    {
+     "t": "h3",
+     "en": "Lateral excursion",
+     "zh": "侧方运动"
+    },
+    {
+     "t": "fig",
+     "n": "09",
+     "en": "Lateral excursion, the chin moving to the patient's left, with the mandible seen from above (front at the top; the patient's left on your left). 1: the left condyle spins in place about a vertical axis, steadied by the left temporalis (Te) and masseter (Ma). 2: the right condyle glides forward and medially. 3 and 4: the midlines between the upper and between the lower central incisors; sideways movement is measured between them. 5 and 6: the right lateral and medial pterygoids pull. Dashed: start position; the turn is drawn larger than in life. Turning about the centre of the left condyle moves the right condyle almost straight forward, so the medial part of its glide is small in this drawing; the chapter describes the path as forward and medially (3.1). Outlines are projected from the 3D model; the muscles are drawn as arrows of pull, not as shapes.",
+     "zh": "侧方运动：颏部移向患者左侧，从上方看下颌骨（前方在上，患者的左侧在你的左侧）。1：左侧髁突绕垂直轴原地旋转，由左侧颞肌（Te）和咬肌（Ma）稳住。2：右侧髁突向前内侧滑动。3 和 4：上中切牙之间和下中切牙之间的中线；侧方运动在两者之间测量。5 和 6：右侧翼外肌和翼内肌的牵拉。虚线：起始位置；转动画得比实际大。绕左侧髁突中心转动时，右侧髁突几乎是直向前移，所以图中它向内侧的分量很小；章节把它的路径描述为向前内侧（3.1）。轮廓由 3D 模型投影；肌肉画成拉力箭头，不是肌肉形状。"
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "The chin moves to the left. What does each condyle do?",
+      "颏部移向左侧。两侧髁突各做什么？"
+     ],
+     "answer": [
+      "The left condyle, on the side the chin moves toward, stays in its fossa and spins in place about a vertical axis. The right condyle glides forward and medially (chapter 3.1 table; question 5.2).",
+      "左侧髁突（颏部移向的那一侧）留在下颌窝内，绕垂直轴原地旋转。右侧髁突向前内侧滑动（章节 3.1 表格；5.2 问答）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Which muscles move the chin to the left, and which hold the pivot?",
+      "哪些肌使颏部移向左侧？哪些肌稳住转动轴？"
+     ],
+     "answer": [
+      "The right lateral pterygoid and right medial pterygoid, which pull the right condyle forward and medially. The left temporalis and masseter steady the left condyle as it spins (chapter 3.1 table; question 5.2).",
+      "右侧翼外肌和右侧翼内肌，它们把右侧髁突拉向前内方。左侧颞肌和咬肌稳住正在旋转的左侧髁突（章节 3.1 表格；5.2 问答）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Compare lateral excursion with protrusion: what do the two condyles do, and which muscles work?",
+      "比较侧方运动和前伸：两侧髁突各做什么？哪些肌工作？"
+     ],
+     "answer": [
+      "Protrusion: both condyles glide forward together, by the lateral pterygoids of both sides, helped by the medial pterygoids and the superficial fibres of masseter. Lateral excursion: only the opposite condyle glides, forward and medially, while the condyle on the side the chin moves toward spins in place; the pterygoids of the opposite side do it (chapter 3.1 table).",
+      "前伸：两侧髁突一起向前滑动，由两侧翼外肌完成，翼内肌和咬肌浅部纤维协助。侧方运动：只有对侧髁突向前内侧滑动，颏部移向的那一侧髁突原地旋转；由对侧的翼肌完成（章节 3.1 表格）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Where and how do you measure sideways movement?",
+      "侧方运动在哪里、怎样测量？"
+     ],
+     "answer": [
+      "Between the midlines of the upper and lower teeth (chapter 3.4), to each side, then protrusion; compare the two sides (chapter 4.3).",
+      "在上下牙中线之间测量（章节 3.4），分别测向两侧的侧方运动，再测前伸；两侧对比（章节 4.3）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "A patient cannot move the chin to the left. Where is the problem likely to be?",
+      "患者颏部不能移向左侧。问题可能在哪里？"
+     ],
+     "answer": [
+      "In translation of the right joint or in the right pterygoid muscles, because those make the movement (question 5.2).",
+      "在右侧关节的滑动或右侧翼肌，因为是它们完成这个动作（5.2 问答）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Chewing on one side uses these pulls in turn. Say the sequence for food on the left.",
+      "单侧咀嚼依次用到这些拉力。说出食物在左侧时的顺序。"
+     ],
+     "answer": [
+      "The jaw opens, swings toward the left as the right pterygoids contract, and then closes with masseter, temporalis and medial pterygoid crushing the food between the molars. Buccinator and the tongue keep the food on the teeth (chapter 3.3; the side names are ours, from the chapter's 'opposite pterygoids').",
+      "下颌先张开，右侧两块翼肌收缩使它摆向左侧，然后咬肌、颞肌和翼内肌闭口，把食物在磨牙间压碎。颊肌和舌把食物保持在牙面上（章节 3.3；左右是我们按章节“对侧两块翼肌”代入的）。"
+     ]
+    },
+    {
+     "t": "oral",
+     "prompt": [
+      "Draw it, then say it: sketch the mandible from above with both condyles, then the same jaw after the chin has moved to the left. Mark the pivot, the condyle that moves, the two muscles that pull and the two midlines.",
+      "先画再说：从上方画出带两侧髁突的下颌骨，再画颏部移向左侧之后的同一下颌骨。标出转动轴、移动的髁突、两块牵拉的肌和两条中线。"
+     ],
+     "answer": [
+      "Figure 09. The left condyle is the pivot: a dot for the vertical axis, with the left temporalis and masseter beside it. The right condyle moves forward and medially. Draw arrows toward the front and the midline: one from the neck of the right condyle, where the right lateral pterygoid inserts, and one from the right angle of the mandible, where the right medial pterygoid inserts. In front, the lower midline has moved to the left of the upper midline: that gap is what is measured (chapter 3.1, 3.4; question 5.2).",
+      "见图 09。左侧髁突是转动轴：画一个点表示垂直轴，旁边是左侧颞肌和咬肌。右侧髁突向前内侧移动。画向前、向中线的箭头：一个从右侧髁突颈部（右侧翼外肌的止点）画起，一个从右侧下颌角（右侧翼内肌的止点）画起。前方，下中线移到了上中线的左边：测量的就是这段距离（章节 3.1、3.4；5.2 问答）。"
+     ]
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "The muscles that move the chin to one side are on the other side: chin to the left, right pterygoids. The condyle on the side the chin moves toward is the one that only spins (chapter 3.1; question 5.2).",
+     "zh": "使颏部移向一侧的肌在另一侧：颏部向左，是右侧的翼肌。颏部移向的那一侧髁突只是原地旋转（章节 3.1；5.2 问答）。"
+    },
+    {
+     "t": "p",
+     "en": "How this links to chapter 01: measuring the opening and watching its path test the two stages; the chapter's examination also measures sideways movement between the midlines (4.3), which tests lateral excursion. A closed lock shows it: the chin deflects toward the affected side, the side whose condyle cannot translate (chapter 4.2), just as the chin moves toward the condyle that only spins in lateral excursion; the comparison is our reading.",
+     "zh": "与 01 章的联系：测张口度和看张口轨迹检查的是张口的两个阶段；章节的检查还在中线之间测侧方运动（4.3），检查的是侧方运动。闭锁就是一个例子：颏部偏向患侧，也就是髁突不能滑动的那一侧（章节 4.2），正如侧方运动中颏部移向只做旋转的那一侧髁突；这个类比是我们的理解。"
+    },
+    {
+     "t": "h3",
+     "en": "Pronunciation",
+     "zh": "读音"
+    },
+    {
+     "t": "pron_table",
+     "terms": [
+      "Rotation",
+      "Translation",
+      "Lower joint compartment",
+      "Upper joint compartment",
+      "Articular disc",
+      "Articular tubercle",
+      "Retrodiscal tissue",
+      "Lateral pterygoid",
+      "Medial pterygoid",
+      "Digastric",
+      "Geniohyoid",
+      "Mylohyoid",
+      "Hyoid bone",
+      "Mandibular fossa",
+      "Coronoid process",
+      "Lateral excursion",
+      "Protrusion",
+      "Vertical axis"
+     ],
+     "zh_map": {
+      "Rotation": "转动",
+      "Translation": "滑动（平移）",
+      "Lower joint compartment": "关节下腔",
+      "Upper joint compartment": "关节上腔",
+      "Articular disc": "关节盘",
+      "Articular tubercle": "关节结节",
+      "Retrodiscal tissue": "盘后组织",
+      "Lateral pterygoid": "翼外肌",
+      "Medial pterygoid": "翼内肌",
+      "Digastric": "二腹肌",
+      "Geniohyoid": "颏舌骨肌",
+      "Mylohyoid": "下颌舌骨肌",
+      "Hyoid bone": "舌骨",
+      "Mandibular fossa": "下颌窝",
+      "Coronoid process": "冠突",
+      "Lateral excursion": "侧方运动",
+      "Protrusion": "前伸",
+      "Vertical axis": "垂直轴"
+     }
+    },
+    {
+     "t": "chapter_link"
+    },
+    {
+     "t": "sources",
+     "end": true,
+     "note": "Chapter 01 takes the jaw procedures (opening, path, joint and muscle palpation) from the DC/TMD examiner protocol of 2013, read as the PDF on the INfORM site, except the ear-canal method, which is from the MSD Manual, and the three-finger screen, which is from this week's chapter; the two nerve screens from StatPearls, the MSD Manual, the University of Utah's NeuroLogic Exam, TeachMeAnatomy and AAFP 2023; the anatomy and the outline of the examination come from this week's chapter (library/tmj, sections 1.1 (bony landmarks), 1.3, 2.1, 2.3, 2.4, 3.2, 3.4, 4.1 to 4.5, figure 14 and the review question on the facial nerve branches). All sources listed here were opened for this pack on 2026-12-18; NCBI Bookshelf and PubMed pages would not open, so StatPearls was read on statpearls.com. Studies read only as abstracts are marked where they are cited. Where the text says 'our reading', the point is ours. Figures 01 to 06 are new schematics drawn from the written descriptions; the side views in figures 03 to 05 are projected from the 3D model of the chapter, and the faces in figure 06 are simplified drawings. Figure 07 plots the numbers cited in the text. Chapter 02 keeps the facts of this week's chapter (sections 1.2, 3.1 to 3.4, 4.2, 4.3, 5.1 and 5.2); figure 08 redraws the chapter's figure 11 and figure 09 is new. 01 章下颌检查（张口度、张口轨迹、关节和肌肉触诊）的做法取自 2013 年的 DC/TMD 检查者手册（INfORM 网站上的 PDF），但经外耳道触诊取自 MSD 手册，三指筛查取自本周章节；两种神经筛查取自 StatPearls、MSD 手册、犹他大学的神经系统检查指南、TeachMeAnatomy 和 AAFP 2023；解剖和检查的大框架取自本周章节（library/tmj，1.1（骨性标志）、1.3、2.1、2.3、2.4、3.2、3.4、4.1～4.5 节、图 14 和关于面神经分支的复习题）。这里列出的来源都在 2026-12-18 为本包实际打开；NCBI Bookshelf 和 PubMed 页面打不开，所以 StatPearls 是在 statpearls.com 上读的。只读了摘要的研究在引用处注明。正文写“我们的理解”之处是我们的看法。图 01～06 是按文字描述新画的示意图；图 03～05 的侧面轮廓由本章 3D 模型投影，图 06 的面部是简化画法。图 07 画的是正文引用的数字。02 章保留本周章节的事实（1.2、3.1～3.4、4.2、4.3、5.1 和 5.2 节）；图 08 按章节图 11 重画，图 09 是新画的。"
+    }
+   ]
+  }
+ ]
+}

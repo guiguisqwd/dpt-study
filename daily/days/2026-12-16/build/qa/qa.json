@@ -1,0 +1,29 @@
+{
+  "file": "/home/claude/dpt-study/daily/days/2026-12-16/build/2026-12-16-第10周-闭锁案例与下颌神经和面神经.html",
+  "errors": [],
+  "overlaps": [],
+  "outside": [],
+  "chapters": [
+    "case-closed-lock",
+    "consolidate-v3-facial-nerves"
+  ],
+  "figures": 6,
+  "say_buttons": 141,
+  "terms_without_pron": [],
+  "mobile_scroll_width": 390,
+  "screenshots": [
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/top.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/chapter-case-closed-lock.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/chapter-consolidate-v3-facial-nerves.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/mobile-top.png"
+  ],
+  "figure_shots": [
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/figure-01.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/figure-02.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/figure-03.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/figure-04.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/figure-05.png",
+    "/home/claude/dpt-study/daily/days/2026-12-16/build/qa/figure-06.png"
+  ],
+  "flashcards": 0
+}

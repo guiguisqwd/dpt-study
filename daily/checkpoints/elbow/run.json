@@ -1,0 +1,328 @@
+{
+ "chapter": "elbow",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T10:18:58+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/elbow/checkpoints.json",
+    "fingerprint": "613eb18560d2ea86"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T10:18:58+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/elbow/content.json",
+    "groups": 24,
+    "checkpoints": 137
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T10:18:58+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T10:18:58+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T10:18:58+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-elbow-肘与上臂",
+    "chapters": 24,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "biceps-brachii",
+     "brachialis",
+     "coracobrachialis",
+     "deltoid",
+     "humerus",
+     "intertubercular-groove",
+     "pectoralis-minor",
+     "scapula",
+     "teres-major",
+     "triceps-brachii",
+     "triceps-long-head"
+    ],
+    "html_bytes": 577897,
+    "chapter": "elbow"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T10:19:14+00:00",
+   "evidence": {
+    "say_buttons": 213,
+    "mobile_scroll_width": 390,
+    "views": 84
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T10:23:12+00:00",
+   "evidence": {
+    "viewed": 84,
+    "notes": "Rebuild after 'humeral head' (of pronator teres) was listed as a name that gets no 3D link in this pack. Every screenshot was opened at the full review of the first publication and the changed ones again after the no-split rule. For this rebuild an element-by-element layout comparison with the reviewed build shows 0 changed text containers; the three places that lost the link are inside collapsed answers (groups G and O), so no screenshot shows a difference.",
+    "fixed": [
+     "3D link from the humeral head of pronator teres to the head of the humerus removed (no_model_links)"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T10:23:12+00:00",
+   "evidence": {
+    "entries": 9,
+    "checkpoints": 1495,
+    "page": "site/public/daily/checkpoints/elbow/index.html"
+   }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T10:23:14+00:00",
+   "evidence": {
+    "commit": "982b9af0e1204441dd0433b5db11e7db4009d9d9",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/elbow/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:11+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:34+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:12:34+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:22:28+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:29+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:47+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:23:47+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-26T19:24:44+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:24:44+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-26T19:24:46+00:00",
+   "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:53+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:53+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:53+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:53+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:53+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:14+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:38:14+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:45:32+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:32+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:32+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:32+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:32+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:53+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:53+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:23+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:23+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:25+00:00",
+   "step": "publish",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:18:58+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:18:58+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:18:58+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:18:58+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:18:58+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:19:14+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:19:14+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:23:12+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:12+00:00",
+   "step": "site",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:14+00:00",
+   "step": "publish",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "613eb18560d2ea86",
+ "out": "checkpoint-elbow-肘与上臂",
+ "finished": "2026-12-27T10:23:14+00:00"
+}

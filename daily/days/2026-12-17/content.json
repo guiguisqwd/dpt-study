@@ -1,0 +1,1046 @@
+{
+ "schema": "dpt-daily-pack/2",
+ "date": "2026-12-17",
+ "kind": "supplement",
+ "week": 10,
+ "chapter": "tmj",
+ "chapter_name": "头面部与颞下颌关节 Head, face and TMJ",
+ "slug_zh": "DC-TMD论文精读与颞下颌关节",
+ "title": {
+  "zh": "论文精读：颞下颌关节紊乱诊断标准（DC/TMD）· 颞下颌关节的关节盘、韧带与运动",
+  "en": "Reading the DC/TMD paper (diagnostic criteria for temporomandibular disorders) · the temporomandibular joint, its disc, ligaments and movements"
+ },
+ "description": "DPT 每日包 · 第 10 周周四（12-17）。新：精读 Schiffman 2014 DC/TMD 诊断标准论文（八步读法、各诊断效度与目标值对照图、容易读错的数字、对印出数字的核对）；夯实：颞下颌关节的类型、关节盘、关节囊和韧带、各运动的关节腔和平面、休息位和紧张位，16 道自测题。",
+ "brand_sub": "第 10 周周四 · 12/17",
+ "today_line": "新：DC/TMD 论文精读（Schiffman 2014）· 夯实：颞下颌关节（关节盘、韧带与运动）· 自测 16 题（含看图标注 A–U）",
+ "study_plan": [
+  [
+   "新内容（40 分钟）",
+   "01 章：先读论文卡片，再按八步表核对，看图 01，读容易读错的数字和数字核对，最后答 3 道自查题"
+  ],
+  [
+   "夯实（20 分钟）",
+   "02 章：读四张表（关节概览、关节囊与韧带、运动、体位）和图 02，看来源不一致的地方"
+  ],
+  [
+   "自测（15 分钟）",
+   "02 章：把表和图滑走，答 16 题，最后一题对着图 03 标注 A 到 U"
+  ]
+ ],
+ "footer": "DPT 每日包 · 第 10 周周四（12-17）· 本周章节：头面部与颞下颌关节 Head, face and TMJ（知识库 library/tmj）· 论文内容取自本周论文记录（daily/papers/schiffman-2014-dc-tmd，PMC 作者稿全文，表 2 和表 3 为图片未能读取），关节事实取自本周章节，并与列在页末的 Physiopedia、Kenhub、TeachMeAnatomy 和 StatPearls 核对；我们的计算和解读已在正文标明；学习材料，不代替临床判断。",
+ "tags": {
+  "vertical": [
+   "循证方法学/诊断准确性研究",
+   "循证方法学/信度与效度",
+   "检查评估/头面部/颞下颌关节",
+   "病理学/头面部/颞下颌关节/关节盘移位",
+   "解剖学/头面部/颞下颌关节",
+   "运动学/生物力学/头面部/颞下颌关节"
+  ],
+  "horizontal": [
+   "论文精读",
+   "敏感度与特异度",
+   "来源不一致",
+   "看图标注",
+   "结构→病理→干预链"
+  ]
+ },
+ "figures": {
+  "01": "DC-TMD第一轴诊断效度与目标值",
+  "02": "颞下颌关节矢状切面与韧带-编号",
+  "03": "颞下颌关节自测-字母"
+ },
+ "pronunciation": {
+  "Temporomandibular disorder": [
+   "/ˈtɛmpəroʊmænˈdɪbjəlɚ dɪsˈɔrdɚ/",
+   "TEM-puh-roh-man-DIB-yuh-ler dis-OR-der",
+   "https://www.merriam-webster.com/medical/temporomandibular"
+  ],
+  "Diagnostic criteria": [
+   "/ˌdaɪɪɡˈnɑstɪk kraɪˈtɪriə/",
+   "dy-ig-NAH-stik kry-TEER-ee-uh",
+   "https://www.merriam-webster.com/medical/criterion"
+  ],
+  "Validity": [
+   "/vəˈlɪdəti/",
+   "vuh-LID-uh-tee",
+   "https://www.merriam-webster.com/medical/validity"
+  ],
+  "Reliability": [
+   "/rɪˌlaɪəˈbɪləti/",
+   "ri-ly-uh-BIL-uh-tee",
+   "https://www.merriam-webster.com/medical/reliability"
+  ],
+  "Sensitivity": [
+   "/ˌsɛnsəˈtɪvəti/",
+   "sen-suh-TIV-uh-tee",
+   "https://www.merriam-webster.com/dictionary/sensitivity"
+  ],
+  "Specificity": [
+   "/ˌspɛsəˈfɪsəti/",
+   "spes-uh-FIS-uh-tee",
+   "https://www.merriam-webster.com/dictionary/specificity"
+  ],
+  "Reference standard": [
+   "/ˈrɛfərəns ˈstændərd/",
+   "REF-er-uhns STAN-derd",
+   "https://www.merriam-webster.com/dictionary/reference"
+  ],
+  "Confidence interval": [
+   "/ˈkɑnfədəns ˈɪntərvəl/",
+   "KAHN-fuh-duhns IN-ter-vuhl",
+   "https://www.merriam-webster.com/dictionary/interval"
+  ],
+  "Kappa": [
+   "/ˈkæpə/",
+   "KAP-uh",
+   "https://www.merriam-webster.com/dictionary/kappa"
+  ],
+  "Consensus": [
+   "/kənˈsɛnsəs/",
+   "kun-SEN-sus",
+   "https://www.merriam-webster.com/medical/consensus"
+  ],
+  "Myalgia": [
+   "/maɪˈældʒ(i)ə/",
+   "my-AL-jee-uh",
+   "https://www.merriam-webster.com/medical/myalgia"
+  ],
+  "Arthralgia": [
+   "/ɑrˈθrældʒ(i)ə/",
+   "ar-THRAL-jee-uh",
+   "https://www.merriam-webster.com/medical/arthralgia"
+  ],
+  "Disc displacement with reduction": [
+   "/ˈdɪsk dɪsˈpleɪsmənt wɪθ rɪˈdʌkʃən/",
+   "DISK dis-PLACE-munt with rih-DUK-shun",
+   "https://www.merriam-webster.com/medical/displacement"
+  ],
+  "Disc displacement without reduction": [
+   "/ˈdɪsk dɪsˈpleɪsmənt wɪˈθaʊt rɪˈdʌkʃən/",
+   "DISK dis-PLACE-munt with-OWT rih-DUK-shun",
+   "https://www.merriam-webster.com/medical/displacement"
+  ],
+  "Degenerative joint disease": [
+   "/dɪˈdʒɛnərətɪv ˈdʒɔɪnt dɪˈziz/",
+   "dih-JEN-uh-ruh-tiv JOINT dih-ZEEZ",
+   "https://www.merriam-webster.com/medical/degenerative"
+  ],
+  "Subluxation": [
+   "/ˌsʌˌblʌkˈseɪʃən/",
+   "sub-luk-SAY-shun",
+   "https://www.merriam-webster.com/medical/subluxation"
+  ],
+  "Crepitus": [
+   "/ˈkrɛpətəs/",
+   "KREP-uh-tus",
+   "https://www.merriam-webster.com/medical/crepitus"
+  ],
+  "Magnetic resonance imaging": [
+   "/mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ/",
+   "mag-NET-ik REZ-uh-nunss IM-ij-ing",
+   "https://www.merriam-webster.com/dictionary/resonance"
+  ],
+  "Computed tomography": [
+   "/kəmˈpjutɪd toʊˈmɑɡrəfi/",
+   "kum-PYOO-tid toh-MAH-gruh-fee",
+   "https://www.merriam-webster.com/medical/tomography"
+  ],
+  "Provisional diagnosis": [
+   "/prəˈvɪʒnəl ˌdaɪɪɡˈnoʊsəs/",
+   "pruh-VIZH-nul dy-ig-NOH-sus",
+   "https://www.merriam-webster.com/medical/diagnosis"
+  ],
+  "Psychosocial": [
+   "/ˌsaɪkoʊˈsoʊʃəl/",
+   "sy-koh-SOH-shul",
+   "https://www.merriam-webster.com/medical/psychosocial"
+  ],
+  "Synovial joint": [
+   "/səˈnoʊviəl ˈdʒɔɪnt/",
+   "suh-NOH-vee-uhl JOYNT",
+   "https://www.merriam-webster.com/medical/synovial%20joint"
+  ],
+  "Ginglymoarthrodial joint": [
+   "/ˌdʒɪŋɡləmoʊɑrˈθroʊdiəl ˈdʒɔɪnt/",
+   "jing-gluh-moh-ar-THROH-dee-ul JOINT",
+   "https://www.merriam-webster.com/medical/ginglymoarthrodial"
+  ],
+  "Fibrocartilage": [
+   "/ˌfaɪbroʊˈkɑrtl̩ɪdʒ/",
+   "fy-broh-KAR-tuh-lij",
+   "https://www.merriam-webster.com/medical/fibrocartilage"
+  ],
+  "Collateral ligament": [
+   "/kəˈlætərəl ˈlɪɡəmənt/",
+   "kuh-LAT-uh-rul LIG-uh-ment",
+   "https://www.merriam-webster.com/medical/collateral%20ligament"
+  ],
+  "Joint capsule": [
+   "/dʒɔɪnt ˈkæpsəl/",
+   "JOYNT KAP-suhl",
+   "https://www.merriam-webster.com/medical/capsule"
+  ],
+  "Head of the mandible": [
+   "/ˈhɛd əv ðə ˈmændəbəl/",
+   "HED uv thuh MAN-duh-bul",
+   "https://www.merriam-webster.com/medical/mandible"
+  ],
+  "Condyle": [
+   "/ˈkɑnˌdaɪl/",
+   "KAHN-dyle",
+   "https://www.merriam-webster.com/medical/condyle"
+  ],
+  "Elevation": [
+   "/ˌɛləˈveɪʃən/",
+   "el-uh-VAY-shuhn",
+   "https://www.merriam-webster.com/dictionary/elevation"
+  ],
+  "Protrusion": [
+   "/proʊˈtruʒən/",
+   "proh-TROO-zhun",
+   "https://www.merriam-webster.com/medical/protrusion"
+  ],
+  "Retrusion": [
+   "/rɪˈtruʒən/",
+   "rih-TROO-zhun",
+   "https://www.merriam-webster.com/medical/retrusion"
+  ],
+  "Lateral excursion": [
+   "/ˈlætərəl ɪkˈskɝʒən/",
+   "LAT-uh-rul ik-SKUR-zhun",
+   "https://www.merriam-webster.com/medical/excursion"
+  ],
+  "Rotation": [
+   "/roʊˈteɪʃən/",
+   "roh-TAY-shun",
+   "https://www.merriam-webster.com/medical/rotation"
+  ],
+  "Translation": [
+   "/trænsˈleɪʃən/",
+   "trans-LAY-shun",
+   "https://www.merriam-webster.com/dictionary/translation"
+  ],
+  "Sagittal plane": [
+   "/ˈsædʒədl pleɪn/",
+   "SAJ-uh-tuhl PLAYN",
+   "https://www.merriam-webster.com/medical/sagittal"
+  ],
+  "Horizontal plane": [
+   "/ˌhɔrəˈzɑntl̩ ˈpleɪn/",
+   "hor-uh-ZAHN-tul PLAYN",
+   "https://www.merriam-webster.com/medical/horizontal"
+  ],
+  "Vertical axis": [
+   "/ˈvɝtɪkəl ˈæksəs/",
+   "VUR-tih-kul AK-sus",
+   "https://www.merriam-webster.com/medical/vertical"
+  ],
+  "Close-packed position": [
+   "/ˈkloʊs ˌpækt pəˈzɪʃən/",
+   "KLOHS-pakt puh-ZISH-uhn",
+   "https://www.merriam-webster.com/dictionary/close"
+  ],
+  "Loose-packed position": [
+   "/ˈlus ˌpækt pəˈzɪʃən/",
+   "LOOS-pakt puh-ZISH-uhn",
+   "https://www.merriam-webster.com/dictionary/loose"
+  ]
+ },
+ "sources": [
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478082/",
+   "Schiffman E, Ohrbach R, Truelove E, et al. 2014. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications. J Oral Facial Pain Headache 28(1):6–27. PubMed Central author manuscript PMC4478082 (full text read in short quotes; Tables 2 and 3 are images and were not read)"
+  ],
+  [
+   "https://www.physio-pedia.com/Anatomy_of_the_Temporomandibular_Joint",
+   "Anatomy of the Temporomandibular Joint - Physiopedia"
+  ],
+  [
+   "https://www.physio-pedia.com/Physiology_and_Biomechanics_of_the_Temporomandibular_Joint",
+   "Physiology and Biomechanics of the Temporomandibular Joint - Physiopedia"
+  ],
+  [
+   "https://www.physio-pedia.com/Temporomandibular_joint",
+   "TMJ Anatomy - Physiopedia (opened at /Temporomandibular_joint)"
+  ],
+  [
+   "https://www.physio-pedia.com/TMJ_Movement_Assessment_and_Treatment_Considerations",
+   "Movements of the TMJ and Treatment Considerations - Physiopedia"
+  ],
+  [
+   "https://www.kenhub.com/en/library/anatomy/the-temporomandibular-joint",
+   "Temporomandibular joint (TMJ): Anatomy and function | Kenhub"
+  ],
+  [
+   "https://teachmeanatomy.info/head/joints/temporomandibular/",
+   "The Temporomandibular Joint - TeachMeAnatomy"
+  ],
+  [
+   "https://statpearls.com/point-of-care/36258",
+   "Anatomy, Head and Neck, Temporomandibular Joint | StatPearls"
+  ]
+ ],
+ "render": [
+  "figure-numbers",
+  "bilingual-cards"
+ ],
+ "chapters": [
+  {
+   "num": 1,
+   "id": "new-paper-dc-tmd",
+   "content": "N-5",
+   "items": [
+    "Schiffman 2014 DC/TMD 诊断标准（论文记录待建：原文只读到一部分）"
+   ],
+   "forms": [
+    "F-5"
+   ],
+   "title": [
+    "New: reading the DC/TMD paper, diagnostic criteria for temporomandibular disorders",
+    "新内容：精读 DC/TMD 论文——颞下颌关节紊乱诊断标准"
+   ],
+   "toc": [
+    "Paper reading",
+    "论文精读"
+   ],
+   "goals": [
+    [
+     "Say what the DC/TMD paper set out to do, why it is not a trial, and how the validity and reliability of its criteria were measured.",
+     "说出 DC/TMD 论文要做什么、为什么它不是试验，以及它的标准的效度和信度是怎样测量的。"
+    ],
+    [
+     "Read each sensitivity and specificity with its 95% confidence limits against the targets, and say which Axis I diagnoses meet them.",
+     "结合 95% 置信限读每个敏感度和特异度，与目标值对照，说出哪些第一轴诊断达到了目标。"
+    ],
+    [
+     "Keep the authors' conclusions apart from our reading, and say what a clinical diagnosis of each joint disorder can and cannot tell you.",
+     "把作者的结论和我们的解读分开，说出每种关节疾病的临床诊断能说明什么、不能说明什么。"
+    ]
+   ],
+   "terms": [
+    [
+     "Temporomandibular disorder",
+     "颞下颌关节紊乱"
+    ],
+    [
+     "Diagnostic criteria",
+     "诊断标准"
+    ],
+    [
+     "Validity",
+     "效度"
+    ],
+    [
+     "Reliability",
+     "信度"
+    ],
+    [
+     "Sensitivity",
+     "敏感度"
+    ],
+    [
+     "Specificity",
+     "特异度"
+    ],
+    [
+     "Reference standard",
+     "参考标准"
+    ],
+    [
+     "Confidence interval",
+     "置信区间"
+    ],
+    [
+     "Kappa",
+     "kappa 系数"
+    ],
+    [
+     "Consensus",
+     "共识"
+    ],
+    [
+     "Myalgia",
+     "肌痛"
+    ],
+    [
+     "Arthralgia",
+     "关节痛"
+    ],
+    [
+     "Disc displacement with reduction",
+     "可复性关节盘移位"
+    ],
+    [
+     "Disc displacement without reduction",
+     "不可复性关节盘移位"
+    ],
+    [
+     "Degenerative joint disease",
+     "退行性关节病"
+    ],
+    [
+     "Subluxation",
+     "半脱位"
+    ],
+    [
+     "Crepitus",
+     "摩擦音"
+    ],
+    [
+     "Magnetic resonance imaging",
+     "磁共振成像（MRI）"
+    ],
+    [
+     "Computed tomography",
+     "计算机断层扫描（CT）"
+    ],
+    [
+     "Provisional diagnosis",
+     "初步诊断"
+    ],
+    [
+     "Psychosocial",
+     "心理社会的"
+    ]
+   ],
+   "check": [
+    [
+     "Why is the DC/TMD paper not a trial, and what are its 91 'controls' for?",
+     "为什么 DC/TMD 论文不是试验？它的 91 名“对照”是做什么用的？",
+     "No treatment is compared: the paper tests diagnostic criteria against a reference standard. The controls are people without any TMD by the reference standard; the readable text does not say how they were used in the analysis. Our reading: a diagnostic accuracy study needs people without the disorder to measure specificity (the share of people without a disorder whom the criteria call negative), and the controls supply people with no TMD at all; for any one diagnosis, TMD cases who lack that diagnosis may count among the people without it too.",
+     "它没有比较任何治疗：论文检验的是诊断标准与参考标准是否一致。对照是按参考标准没有任何 TMD 的人；可读的正文没有说明他们在分析中怎样使用。我们的解读：诊断准确性研究需要没有该疾病的人来测量特异度（没有这种疾病的人中被标准判为阴性的比例），对照提供了完全没有 TMD 的人；对某一个诊断来说，没有该诊断的 TMD 病例也可能算在“没有这种疾病的人”里。"
+    ],
+    [
+     "The closed-lock criteria have sensitivity 0.80 (0.63, 0.90) and specificity 0.97 (0.95, 0.98). Does that make the diagnosis safe without imaging in every patient whose opening is limited?",
+     "闭锁标准的敏感度为 0.80（0.63, 0.90），特异度为 0.97（0.95, 0.98）。这是否说明对每个张口受限的患者都可以不做影像就作出诊断？",
+     "No. The authors note that the criteria were not assessed in people with other causes of limited opening, and the sensitivity interval reaches below the 0.70 target (our reading). Use it as a working diagnosis when the history fits, and image when the result would change the plan.",
+     "不是。作者指出这些标准没有在其他原因造成张口受限的人身上评估过，而且敏感度区间的下限低于 0.70 的目标（我们的解读）。病史相符时把它当作工作诊断；影像结果会改变处理时再做影像。"
+    ],
+    [
+     "A patient's examination finds no click. Can you say they have no disc displacement with reduction?",
+     "检查时没有发现弹响。能否据此说患者没有可复性关节盘移位？",
+     "No. The sensitivity of the clinical criteria is 0.34 (0.28, 0.41), so they miss about two in three. The authors limit these clinical criteria to provisional diagnoses and require MRI for a definitive one.",
+     "不能。临床标准的敏感度为 0.34（0.28, 0.41），大约每三例漏掉两例。作者认为这些临床标准只能给出初步诊断，确定诊断需要 MRI。"
+    ]
+   ],
+   "take": [
+    "The DC/TMD (Schiffman 2014) is a consensus protocol; most of its common physical diagnoses were tested in 705 people against an expert reference standard (criterion validity has not been established for local myalgia and myofascial pain, or assessed for the less common TMD). On history and examination alone, myalgia, myofascial pain with referral, arthralgia and a closed lock with limited opening meet the targets set beforehand (sensitivity ≥ 0.70, specificity ≥ 0.95); the other disc displacements and degenerative joint disease do not, so their clinical diagnoses are provisional, and MRI or CT confirms them when imaging is important for the patient. The paper reports that the revised criteria were assessed for validity in the Validation Project's data set, which was used to re-estimate validity at each refinement of the algorithms; our reading: the paper describes no separate test sample, so the estimates may be optimistic in a new sample. The authors add that the closed-lock criteria have not been assessed in people whose opening is limited for other reasons, such as adhesions, coronoid hyperplasia or muscle contracture.",
+    "DC/TMD（Schiffman 2014）是一个共识流程，它的常见躯体诊断大多在 705 人中与专家参考标准对照检验过（局部肌痛和肌筋膜痛的效标效度尚未确立，较少见的 TMD 的效标效度尚未评估）。仅凭病史和检查，肌痛、伴牵涉痛的肌筋膜痛、关节痛和伴张口受限的闭锁达到了事先设定的目标（敏感度 ≥ 0.70，特异度 ≥ 0.95）；其他关节盘移位和退行性关节病没有达到，所以它们的临床诊断只是初步诊断，在影像对患者重要时用 MRI 或 CT 确认。论文报告，修订后的标准是用验证项目的数据集评估效度的，算法每修订一次都用这个数据集重新估计效度；我们的解读：论文没有描述另外的检验样本，所以换一个样本时这些估计可能偏高。作者另外指出，闭锁的标准尚未在因其他原因（如粘连、冠突增生或肌挛缩）张口受限的人中评估过。"
+   ],
+   "bridge": [
+    "consolidate-tmj-joint",
+    "Next: the joint whose disorders these criteria name, its disc, capsule, ligaments and movements, consolidated with a self-test. 下一章：这些标准所命名的疾病发生在哪个关节——它的关节盘、关节囊、韧带和运动，用自测来夯实。",
+    "02 The temporomandibular joint"
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "Tuesday's pathway and Wednesday's closed-lock case both leaned on one paper: the Diagnostic Criteria for Temporomandibular Disorders (DC/TMD), published in 2014 by Schiffman and 33 co-authors. Wednesday's diagnosis, disc displacement without reduction with limited opening, was the one disc displacement the paper found valid without imaging. Today we read the paper itself: what it set out to do, how the criteria were tested, what the numbers mean and what they cannot tell you. It is not a trial but a consensus report built on a diagnostic accuracy dataset, so the questions to ask are different from last week's trial.",
+     "zh": "周二的诊疗路径和周三的闭锁案例都用到了同一篇论文：颞下颌关节紊乱诊断标准（DC/TMD），由 Schiffman 和另外 33 位作者于 2014 年发表。周三的诊断，不可复性关节盘移位伴张口受限，是这篇论文认为不做影像也有效的唯一一种关节盘移位。今天读论文本身：它要做什么，标准是怎样检验的，数字是什么意思，又说明不了什么。它不是试验，而是建立在一个诊断准确性数据集上的共识报告，所以要问的问题和上周读的试验不同。"
+    },
+    {
+     "t": "paper",
+     "id": "schiffman-2014-dc-tmd"
+    },
+    {
+     "t": "h3",
+     "en": "Read it in order: eight steps",
+     "zh": "按顺序读：八步"
+    },
+    {
+     "t": "p",
+     "en": "Go through the card above in this order. The middle column is what the paper reports; the right column is what to watch for or what stays open. Where the right column says 'our reading', the point is ours, not the authors'.",
+     "zh": "按这个顺序把上面的卡片过一遍。中间一列是论文报告的内容；右边一列是要留意的地方或仍未解决的问题。右边写着“我们的解读”的，是我们的看法，不是作者的。"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Step<span class=\"translation\" lang=\"zh-Hans\">步骤</span></th><th>What the paper reports<span class=\"translation\" lang=\"zh-Hans\">论文报告的内容</span></th><th>Watch for, or still open<span class=\"translation\" lang=\"zh-Hans\">要留意的地方，或仍未解决的问题</span></th></tr></thead><tbody><tr><th><span lang=\"en\">1 Question and design</span><span class=\"translation\" lang=\"zh-Hans\">1 问题与设计</span></th><td><span lang=\"en\">Which criteria should replace the 1992 RDC/TMD, and how valid and reliable are the new physical diagnoses? A consensus report from two international groups, built on the Validation Project dataset and a series of workshops from 2008 to 2012.</span><span class=\"translation\" lang=\"zh-Hans\">应当用什么标准取代 1992 年的 RDC/TMD，新的躯体诊断效度和信度如何？这是两个国际组织的共识报告，依据验证项目数据集和 2008 至 2012 年的一系列工作坊。</span></td><td><span lang=\"en\">No treatment is tested. No named consensus method (such as Delphi or voting) is given: the Abstract says &#x27;review and consensus via a formal structured process&#x27;, and Materials and Methods says an ad-hoc Taxonomy Committee finalised the recommendations, which were then &#x27;reviewed by the workshop participants for feedback and approval&#x27;; Table 1 lists the steps by year.</span><span class=\"translation\" lang=\"zh-Hans\">没有检验任何治疗。论文没有写明具体的共识方法（如德尔菲法或投票）：摘要说“经正式的结构化流程审阅并达成共识”，方法部分说由一个临时分类委员会最后确定建议，再“由工作坊参与者审阅，以征求反馈并批准”；表 1 按年份列出各个步骤。</span></td></tr><tr><th><span lang=\"en\">2 Population</span><span class=\"translation\" lang=\"zh-Hans\">2 人群</span></th><td><span lang=\"en\">Validity: 705 participants, 614 TMD cases and 91 controls, at three study sites. Reliability: 46 patients examined by 6 examiners.</span><span class=\"translation\" lang=\"zh-Hans\">效度：705 人，614 名 TMD 病例和 91 名对照，来自三个研究点。信度：6 名检查者检查的 46 名患者。</span></td><td><span lang=\"en\">Recruitment and setting are not described in this paper; they are in the Validation Project reports, which were not opened. Far more cases than controls.</span><span class=\"translation\" lang=\"zh-Hans\">本文没有描述受试者从哪里、怎样招募；这些在验证项目的报告里，没有打开。病例远多于对照。</span></td></tr><tr><th><span lang=\"en\">3 What is compared</span><span class=\"translation\" lang=\"zh-Hans\">3 比较什么</span></th><td><span lang=\"en\">The DC/TMD history and examination (the index test) against a reference standard: two experts at each site agreeing on the diagnosis from a full history, examination, panoramic radiograph, MRI of both joints and CT.</span><span class=\"translation\" lang=\"zh-Hans\">DC/TMD 的病史和检查（被评价的检查）与参考标准比较：每个研究点两名专家依据完整病史、检查、全景片、双侧关节 MRI 和 CT 协商一致的诊断。</span></td><td><span lang=\"en\">Our reading: for the pain diagnoses the reference standard is itself a clinical judgement, based on a history and examination, because imaging does not show pain. Table 1 mentions &#x27;reference standard examiners&#x27;, but the paper does not say who they were, how their examination related to the index test, or whether the experts knew the index result. For the disc and degenerative diagnoses the imaging carries the weight.</span><span class=\"translation\" lang=\"zh-Hans\">我们的解读：对疼痛诊断来说，参考标准本身也是依据病史和检查作出的临床判断，因为影像显示不出疼痛。表 1 提到“参考标准检查者”，但论文没有说明他们是谁、他们的检查与被评价的检查是什么关系，也没有说明专家是否知道被评价检查的结果。对关节盘和退行性诊断，起决定作用的是影像。</span></td></tr><tr><th><span lang=\"en\">4 Outcomes</span><span class=\"translation\" lang=\"zh-Hans\">4 结局</span></th><td><span lang=\"en\">Sensitivity and specificity of each Axis I algorithm with 95% confidence limits, against targets set beforehand (sensitivity ≥ 0.70, specificity ≥ 0.95); inter-examiner reliability as kappa.</span><span class=\"translation\" lang=\"zh-Hans\">每个第一轴算法的敏感度和特异度及其 95% 置信限，与事先设定的目标值比较（敏感度 ≥ 0.70，特异度 ≥ 0.95）；以 kappa 表示的检查者间信度。</span></td><td><span lang=\"en\">No outcome is labelled primary or secondary. There is no target for kappa.</span><span class=\"translation\" lang=\"zh-Hans\">没有结局被标为主要或次要结局。kappa 没有目标值。</span></td></tr><tr><th><span lang=\"en\">5 Effect sizes and 95% limits</span><span class=\"translation\" lang=\"zh-Hans\">5 效应量与 95% 置信限</span></th><td><span lang=\"en\">Figure 01. Myalgia, myofascial pain with referral and arthralgia: sensitivity 0.86 to 0.90, specificity 0.98 to 0.99. Of the disc displacements and degenerative joint disease, only DD without reduction with limited opening meets both targets (0.80 and 0.97); the others have sensitivity 0.34 to 0.55.</span><span class=\"translation\" lang=\"zh-Hans\">图 01。肌痛、伴牵涉痛的肌筋膜痛和关节痛：敏感度 0.86～0.90，特异度 0.98～0.99。关节盘移位和退行性关节病中，只有不可复性关节盘移位伴张口受限两个目标都达到（0.80 和 0.97）；其他的敏感度为 0.34～0.55。</span></td><td><span lang=\"en\">Our reading: the closed-lock sensitivity runs from 0.63 to 0.90, so its lower limit is below the 0.70 target although the estimate meets it.</span><span class=\"translation\" lang=\"zh-Hans\">我们的解读：闭锁的敏感度区间为 0.63～0.90，估计值达到了 0.70 的目标，但下限低于目标。</span></td></tr><tr><th><span lang=\"en\">6 Bias</span><span class=\"translation\" lang=\"zh-Hans\">6 偏倚</span></th><td><span lang=\"en\">The authors: the closed-lock criteria &#x27;have not been assessed in subjects with other causes of limited opening such as adhesions, coronoid hyperplasia, or muscle contracture&#x27;; the criteria for the less common TMD have content validity only; in the reliability sample, detection of intracapsular diagnoses &#x27;was too low for most reliability estimates to be credible&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">作者：闭锁的标准“尚未在因其他原因（如粘连、冠突增生或肌挛缩）张口受限的受试者中评估”；较少见的 TMD 的标准只有内容效度；信度样本中关节囊内诊断检出太少，“大多数信度估计不可信”。</span></td><td><span lang=\"en\">The paper re-estimated validity in the Validation Project dataset at each refinement of the algorithms. Our reading: with no separate test sample described, the estimates may be optimistic. The paper reports that the reliability sample had no closed lock with limited opening.</span><span class=\"translation\" lang=\"zh-Hans\">论文每修订一次算法，都在验证项目数据集里重新估计效度。我们的解读：论文没有描述另外的检验样本，所以估计可能偏高。论文报告信度样本里没有伴张口受限的闭锁病例。</span></td></tr><tr><th><span lang=\"en\">7 Applicability</span><span class=\"translation\" lang=\"zh-Hans\">7 适用性</span></th><td><span lang=\"en\">A protocol &#x27;intended for use within any clinical setting&#x27;: pain screener for every patient; pain diagnoses and closed lock with limited opening from history and examination; other joint diagnoses provisional; imaging not routine but considered when it is important to the patient (for disc displacement, when it would change treatment or prognosis); Axis II screening, mandatory for pain lasting 6 months or longer or after unsuccessful treatment.</span><span class=\"translation\" lang=\"zh-Hans\">一个“可用于任何临床场景”的流程：所有患者先做疼痛筛查问卷；疼痛诊断和伴张口受限的闭锁凭病史和检查作出；其他关节诊断是初步诊断；影像不常规做，在对具体患者重要时才考虑（对关节盘移位，是在会改变治疗或预后时）；第二轴筛查，疼痛持续 6 个月或以上、或以往治疗无效时必须做。</span></td><td><span lang=\"en\">Our reading: the validity numbers come from three research sites with an expert reference standard, and the reliability numbers from 46 patients in the TMJ Impact Project, the Validation Project&#x27;s follow-up study; the paper reports no testing in primary care. In Future Directions the authors encourage the wider TMD community to develop assessment tools &#x27;for use in children and adolescents&#x27; and to validate the DC/TMD &#x27;in diverse settings&#x27;; they also note that other causes of limited opening were not assessed.</span><span class=\"translation\" lang=\"zh-Hans\">我们的解读：效度数字来自三个有专家参考标准的研究点，信度数字来自验证项目的后续研究 TMJ Impact Project 中的 46 名患者；论文没有报告在基层医疗中的检验。作者在“未来方向”中鼓励更广泛的 TMD 学界开发“用于儿童和青少年”的评估工具，并在“多种场景”中验证 DC/TMD；作者还指出，其他原因造成的张口受限没有评估过。</span></td></tr><tr><th><span lang=\"en\">8 What the conclusion can carry</span><span class=\"translation\" lang=\"zh-Hans\">8 结论能说明到哪一步</span></th><td><span lang=\"en\">The authors (Abstract, Conclusions): &#x27;The recommended evidence-based new DC/TMD protocol is appropriate for use in both clinical and research settings.&#x27;</span><span class=\"translation\" lang=\"zh-Hans\">作者（摘要的结论）：“推荐的、有证据支持的新 DC/TMD 流程适用于临床和研究。”</span></td><td><span lang=\"en\">Our reading: the data show that the criteria name myalgia, myofascial pain with referral, arthralgia and a closed lock with limited opening accurately in this dataset. They do not show that using the criteria improves outcomes, or how often a positive result is right in your own clinic.</span><span class=\"translation\" lang=\"zh-Hans\">我们的解读：数据表明，在这个数据集中，这些标准能准确地判定肌痛、伴牵涉痛的肌筋膜痛、关节痛和伴张口受限的闭锁。它们不能说明使用这些标准会改善结局，也不能说明在你自己的诊所里阳性结果有多大比例是对的。</span></td></tr></tbody></table></div>",
+     "md": "| Step 步骤 | What the paper reports 论文报告的内容 | Watch for, or still open 要留意的地方，或仍未解决的问题 |\n| --- | --- | --- |\n| 1 Question and design<br>1 问题与设计 | Which criteria should replace the 1992 RDC/TMD, and how valid and reliable are the new physical diagnoses? A consensus report from two international groups, built on the Validation Project dataset and a series of workshops from 2008 to 2012.<br>应当用什么标准取代 1992 年的 RDC/TMD，新的躯体诊断效度和信度如何？这是两个国际组织的共识报告，依据验证项目数据集和 2008 至 2012 年的一系列工作坊。 | No treatment is tested. No named consensus method (such as Delphi or voting) is given: the Abstract says 'review and consensus via a formal structured process', and Materials and Methods says an ad-hoc Taxonomy Committee finalised the recommendations, which were then 'reviewed by the workshop participants for feedback and approval'; Table 1 lists the steps by year.<br>没有检验任何治疗。论文没有写明具体的共识方法（如德尔菲法或投票）：摘要说“经正式的结构化流程审阅并达成共识”，方法部分说由一个临时分类委员会最后确定建议，再“由工作坊参与者审阅，以征求反馈并批准”；表 1 按年份列出各个步骤。 |\n| 2 Population<br>2 人群 | Validity: 705 participants, 614 TMD cases and 91 controls, at three study sites. Reliability: 46 patients examined by 6 examiners.<br>效度：705 人，614 名 TMD 病例和 91 名对照，来自三个研究点。信度：6 名检查者检查的 46 名患者。 | Recruitment and setting are not described in this paper; they are in the Validation Project reports, which were not opened. Far more cases than controls.<br>本文没有描述受试者从哪里、怎样招募；这些在验证项目的报告里，没有打开。病例远多于对照。 |\n| 3 What is compared<br>3 比较什么 | The DC/TMD history and examination (the index test) against a reference standard: two experts at each site agreeing on the diagnosis from a full history, examination, panoramic radiograph, MRI of both joints and CT.<br>DC/TMD 的病史和检查（被评价的检查）与参考标准比较：每个研究点两名专家依据完整病史、检查、全景片、双侧关节 MRI 和 CT 协商一致的诊断。 | Our reading: for the pain diagnoses the reference standard is itself a clinical judgement, based on a history and examination, because imaging does not show pain. Table 1 mentions 'reference standard examiners', but the paper does not say who they were, how their examination related to the index test, or whether the experts knew the index result. For the disc and degenerative diagnoses the imaging carries the weight.<br>我们的解读：对疼痛诊断来说，参考标准本身也是依据病史和检查作出的临床判断，因为影像显示不出疼痛。表 1 提到“参考标准检查者”，但论文没有说明他们是谁、他们的检查与被评价的检查是什么关系，也没有说明专家是否知道被评价检查的结果。对关节盘和退行性诊断，起决定作用的是影像。 |\n| 4 Outcomes<br>4 结局 | Sensitivity and specificity of each Axis I algorithm with 95% confidence limits, against targets set beforehand (sensitivity ≥ 0.70, specificity ≥ 0.95); inter-examiner reliability as kappa.<br>每个第一轴算法的敏感度和特异度及其 95% 置信限，与事先设定的目标值比较（敏感度 ≥ 0.70，特异度 ≥ 0.95）；以 kappa 表示的检查者间信度。 | No outcome is labelled primary or secondary. There is no target for kappa.<br>没有结局被标为主要或次要结局。kappa 没有目标值。 |\n| 5 Effect sizes and 95% limits<br>5 效应量与 95% 置信限 | Figure 01. Myalgia, myofascial pain with referral and arthralgia: sensitivity 0.86 to 0.90, specificity 0.98 to 0.99. Of the disc displacements and degenerative joint disease, only DD without reduction with limited opening meets both targets (0.80 and 0.97); the others have sensitivity 0.34 to 0.55.<br>图 01。肌痛、伴牵涉痛的肌筋膜痛和关节痛：敏感度 0.86～0.90，特异度 0.98～0.99。关节盘移位和退行性关节病中，只有不可复性关节盘移位伴张口受限两个目标都达到（0.80 和 0.97）；其他的敏感度为 0.34～0.55。 | Our reading: the closed-lock sensitivity runs from 0.63 to 0.90, so its lower limit is below the 0.70 target although the estimate meets it.<br>我们的解读：闭锁的敏感度区间为 0.63～0.90，估计值达到了 0.70 的目标，但下限低于目标。 |\n| 6 Bias<br>6 偏倚 | The authors: the closed-lock criteria 'have not been assessed in subjects with other causes of limited opening such as adhesions, coronoid hyperplasia, or muscle contracture'; the criteria for the less common TMD have content validity only; in the reliability sample, detection of intracapsular diagnoses 'was too low for most reliability estimates to be credible'.<br>作者：闭锁的标准“尚未在因其他原因（如粘连、冠突增生或肌挛缩）张口受限的受试者中评估”；较少见的 TMD 的标准只有内容效度；信度样本中关节囊内诊断检出太少，“大多数信度估计不可信”。 | The paper re-estimated validity in the Validation Project dataset at each refinement of the algorithms. Our reading: with no separate test sample described, the estimates may be optimistic. The paper reports that the reliability sample had no closed lock with limited opening.<br>论文每修订一次算法，都在验证项目数据集里重新估计效度。我们的解读：论文没有描述另外的检验样本，所以估计可能偏高。论文报告信度样本里没有伴张口受限的闭锁病例。 |\n| 7 Applicability<br>7 适用性 | A protocol 'intended for use within any clinical setting': pain screener for every patient; pain diagnoses and closed lock with limited opening from history and examination; other joint diagnoses provisional; imaging not routine but considered when it is important to the patient (for disc displacement, when it would change treatment or prognosis); Axis II screening, mandatory for pain lasting 6 months or longer or after unsuccessful treatment.<br>一个“可用于任何临床场景”的流程：所有患者先做疼痛筛查问卷；疼痛诊断和伴张口受限的闭锁凭病史和检查作出；其他关节诊断是初步诊断；影像不常规做，在对具体患者重要时才考虑（对关节盘移位，是在会改变治疗或预后时）；第二轴筛查，疼痛持续 6 个月或以上、或以往治疗无效时必须做。 | Our reading: the validity numbers come from three research sites with an expert reference standard, and the reliability numbers from 46 patients in the TMJ Impact Project, the Validation Project's follow-up study; the paper reports no testing in primary care. In Future Directions the authors encourage the wider TMD community to develop assessment tools 'for use in children and adolescents' and to validate the DC/TMD 'in diverse settings'; they also note that other causes of limited opening were not assessed.<br>我们的解读：效度数字来自三个有专家参考标准的研究点，信度数字来自验证项目的后续研究 TMJ Impact Project 中的 46 名患者；论文没有报告在基层医疗中的检验。作者在“未来方向”中鼓励更广泛的 TMD 学界开发“用于儿童和青少年”的评估工具，并在“多种场景”中验证 DC/TMD；作者还指出，其他原因造成的张口受限没有评估过。 |\n| 8 What the conclusion can carry<br>8 结论能说明到哪一步 | The authors (Abstract, Conclusions): 'The recommended evidence-based new DC/TMD protocol is appropriate for use in both clinical and research settings.'<br>作者（摘要的结论）：“推荐的、有证据支持的新 DC/TMD 流程适用于临床和研究。” | Our reading: the data show that the criteria name myalgia, myofascial pain with referral, arthralgia and a closed lock with limited opening accurately in this dataset. They do not show that using the criteria improves outcomes, or how often a positive result is right in your own clinic.<br>我们的解读：数据表明，在这个数据集中，这些标准能准确地判定肌痛、伴牵涉痛的肌筋膜痛、关节痛和伴张口受限的闭锁。它们不能说明使用这些标准会改善结局，也不能说明在你自己的诊所里阳性结果有多大比例是对的。 |"
+    },
+    {
+     "t": "fig",
+     "n": "01",
+     "en": "Drawn for today from the Results of Schiffman 2014: the sensitivity (A) and specificity (B) of each Axis I diagnosis that has values in the text, with 95% confidence limits, against the targets set before the study (dashed lines). Green points meet the target and red points fall below it. The two panels use different scales. Headache attributed to TMD and subluxation are left out because their values are not in the readable text. Local myalgia and myofascial pain, the other two types of myalgia, are not drawn either: the paper says their criterion validity has not been established.",
+     "zh": "据 Schiffman 2014 的结果部分为今天绘制：正文给出数值的每个第一轴诊断的敏感度（A）和特异度（B）及 95% 置信限，与研究前设定的目标值（虚线）比较。绿点达到目标值，红点低于目标值。两部分刻度不同。TMD 所致头痛和半脱位没有画，因为可读的正文里没有它们的数值。肌痛的另外两个类型，局部肌痛和肌筋膜痛，也没有画：论文说它们的效标效度尚未确立。"
+    },
+    {
+     "t": "h3",
+     "en": "Numbers that are easy to misread",
+     "zh": "容易读错的数字"
+    },
+    {
+     "t": "p",
+     "en": "<b>'Sensitivity ≥ 0.86, specificity ≥ 0.98' (Abstract).</b> This is the Abstract's floor for 'the most common pain-related TMD', not each diagnosis's own value. The Abstract does not name the diagnoses; by our reading the floor matches the three pain diagnoses with values in the Results: in the Results, myalgia has 0.90 and 0.99, arthralgia 0.89 and 0.98, and myofascial pain with referral 0.86 and 0.98.",
+     "zh": "<b>“敏感度 ≥ 0.86，特异度 ≥ 0.98”（摘要）。</b>这是摘要对“最常见的疼痛相关 TMD”的下限概括，不是每个诊断各自的数值。摘要没有写明是哪些诊断；按我们的解读，它与结果部分给出数值的三个疼痛诊断相符：结果部分中，肌痛为 0.90 和 0.99，关节痛为 0.89 和 0.98，伴牵涉痛的肌筋膜痛为 0.86 和 0.98。"
+    },
+    {
+     "t": "p",
+     "en": "<b>0.80 and 0.97 for a closed lock with limited opening.</b> The estimates meet the targets, but the sensitivity interval reaches down to 0.63, below the 0.70 target (the comparison is our reading), and the authors note that the criteria were not tested in people whose opening is limited for other reasons. So for a jaw that has locked or caught so that it would not open all the way, in a way that interfered with eating, and whose assisted opening, including the vertical incisal overlap, is under 40 mm, the label can serve as a working diagnosis (the paper: 'the clinical evaluation may be sufficient for the initial working diagnosis'); it does not by itself prove that the disc is the cause.",
+     "zh": "<b>伴张口受限的闭锁：0.80 和 0.97。</b>估计值达到了目标，但敏感度区间下限低到 0.63，低于 0.70 的目标（这一比较是我们的解读），而且作者指出这些标准没有在其他原因造成张口受限的人身上检验过。所以对一个曾经卡住或绊住、张不到最大、而且影响了进食，辅助张口（包括垂直覆咬合）又不到 40 mm 的下颌，这个诊断可以作为工作诊断（论文：“临床评估可能足以作出初始工作诊断”）；但它本身不能证明原因就是关节盘。"
+    },
+    {
+     "t": "p",
+     "en": "<b>Kappa 0.84 for disc displacement without reduction without limited opening.</b> The authors call it 'an excellent kappa of 0.84' but add in the same sentence 'although the confidence limits were wide (0.38, 1.00)', and in the same section the authors write that detection of intracapsular diagnoses 'was too low for most reliability estimates to be credible'. And the closed lock with limited opening has no kappa at all: the reliability sample held no such case.",
+     "zh": "<b>不可复性关节盘移位不伴张口受限的 kappa 为 0.84。</b>作者称之为“优秀的 kappa 0.84”，但同一句接着说“尽管置信限很宽（0.38, 1.00）”，而且作者在同一节写道，关节囊内诊断检出太少，“大多数信度估计不可信”。而伴张口受限的闭锁根本没有 kappa：信度样本里没有这样的病例。"
+    },
+    {
+     "t": "p",
+     "en": "<b>'Sensitivity and specificity ≥ 0.95' for the TMD Pain Screener.</b> The paper cites this figure to its reference 46 and gives no confidence limits for it, so it is not one of this study's estimates. It screens for any pain-related TMD. A positive screen leads on to the examination; it is not a diagnosis.",
+     "zh": "<b>TMD 疼痛筛查问卷“敏感度和特异度 ≥ 0.95”。</b>论文标注这一数值出自它的文献 46，没有给置信限，所以它不是本研究的估计值。它筛查的是任何疼痛相关的 TMD。筛查阳性之后要接着做检查，它本身不是诊断。"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "① 'Valid' has a set meaning here: sensitivity ≥ 0.70 and specificity ≥ 0.95 against the reference standard. Disc displacement with reduction has a specificity of 0.92, which sounds high but misses the target, and a sensitivity of 0.34, so the clinical criteria miss about two in three. ② Apart from a closed lock with limited opening, a disc displacement or degenerative joint disease named by examination alone is provisional, and a negative examination does not rule it out. ③ 'Imaging is required for a definitive diagnosis' is not 'scan everyone': the Conclusion says imaging should not be used routinely but considered when it is important to a specific patient, and for disc displacement the authors base the need for imaging on whether the result will change the treatment plan or prognosis.",
+     "zh": "① 这里的“有效”有固定含义：相对参考标准，敏感度 ≥ 0.70 且特异度 ≥ 0.95。可复性关节盘移位的特异度 0.92 听起来很高，但没有达到目标；它的敏感度 0.34，意味着临床标准大约每三例漏掉两例。② 除伴张口受限的闭锁外，仅凭检查得出的关节盘移位或退行性关节病是初步诊断，检查阴性也不能排除。③ “确定诊断需要影像”不等于“人人都要做影像”：结论部分说影像不应常规使用，而应在对具体患者重要时才考虑；对关节盘移位，作者说是否做影像取决于结果会不会改变治疗计划或预后。"
+    },
+    {
+     "t": "h3",
+     "en": "A check on the printed numbers (our reading)",
+     "zh": "核对一下印出来的数字（我们的解读）"
+    },
+    {
+     "t": "p",
+     "en": "This section is ours, not the paper's. Confidence-interval widths. The Results say 'The total width of all confidence intervals was < 0.20, except for disc displacement with reduction with intermittent locking for which the total interval was 0.30' (its sensitivity interval runs from 0.24 to 0.54). By our arithmetic the sensitivity interval for a closed lock with limited opening, 0.63 to 0.90, is 0.27 wide, so the statement does not hold for it either, and the paper does not name it as an exception. Read the closed-lock sensitivity as the least precise of the estimates that meet the targets.",
+     "zh": "这一节是我们的核对，不是论文的内容。置信区间的宽度。结果部分说：“所有置信区间的总宽度都 < 0.20，只有可复性关节盘移位伴间歇性绞锁例外，其总区间为 0.30”（它的敏感度区间为 0.24～0.54）。按我们的计算，伴张口受限的闭锁的敏感度区间 0.63～0.90 宽 0.27，所以这句话对它也不成立，而论文没有把它列为例外。在达到目标的各项估计中，闭锁的敏感度是最不精确的一个。"
+    },
+    {
+     "t": "p",
+     "en": "Same numbers, two forms. The paper prints the targets as '≥ 0.70' and '≥ 0.95' in the Abstract and Materials and Methods and as '≥ 70%' and '≥ 95%' in the Results, and the closed-lock values as 0.80 and 0.97 in the Results and as 80% and 97% in the Discussion.",
+     "zh": "同样的数字，两种写法。论文在摘要和方法部分把目标值写成“≥ 0.70”和“≥ 0.95”，在结果部分写成“≥ 70%”和“≥ 95%”；闭锁的数值在结果部分是 0.80 和 0.97，在讨论部分是 80% 和 97%。"
+    },
+    {
+     "t": "p",
+     "en": "What a positive result means in your clinic. The paper's readable text gives no predictive values (Tables 2 and 3, which are images, were not read), and they would not carry over anyway, because they depend on how common the disorder is among the people you examine. An example with a made-up share (our arithmetic): if 200 of 1,000 people you examine for jaw pain had a closed lock with limited opening, the criteria would pick up 160 of the 200 (sensitivity 0.80) and wrongly call 24 of the other 800 positive (800 × 0.03, since specificity is 0.97), so 160 of every 184 positives, about 87%, would be right. With fewer true cases among the people you examine, that share falls.",
+     "zh": "阳性结果在你的诊所里意味着什么。论文可读的正文没有给出预测值（表 2 和表 3 是图片，没有读到），即使给了也不能直接搬用，因为预测值取决于这种疾病在你检查的人群中有多常见。用一个编造的比例举例（我们的计算）：如果你因下颌痛检查的 1000 人中有 200 人是伴张口受限的闭锁，标准会查出其中 160 人（敏感度 0.80），并把其余 800 人中 24 人误判为阳性（800 × 0.03，因为特异度为 0.97），所以每 184 个阳性中有 160 个是对的，约 87%。你检查的人群中真正的病例越少，这个比例就越低。"
+    },
+    {
+     "t": "p",
+     "en": "Two sets of PHQ-4 cut-offs. This paper prints '> 6' (observe) and '> 9' (further assessment or referral). Tuesday's pack noted that the 2021 scoring manual and the UK guideline use 3, 6 and 9, so check which version a form follows before you apply a cut-off. Two words in Table 4 are misspelt on the PMC page, 'Sublaxation' and 'Ostronecrosis' (subluxation and osteonecrosis).",
+     "zh": "PHQ-4 有两套界值。本文印的是“> 6”（观察）和“> 9”（进一步评估或转诊）。周二的学习包提到，2021 年的计分手册和英国指南用的是 3、6 和 9，所以用界值之前先确认表格依据的是哪个版本。表 4 在 PMC 页面上有两个词拼错了：“Sublaxation”和“Ostronecrosis”（即 subluxation 和 osteonecrosis）。"
+    },
+    {
+     "t": "p",
+     "en": "If a patient with a closed lock asks whether they need a scan, one way to put it (our wording, not the authors'): “Your history and the way your jaw opens fit a disc that has slipped forward and is blocking the joint. That is enough for a working diagnosis, so we can start treatment without a scan. A scan is worth doing when its result would change what we do.”",
+     "zh": "如果闭锁的患者问要不要做影像，可以这样说（我们的说法，不是作者的）：“你的病史和张口的方式，符合关节盘向前滑出、挡住了关节。这足以作为工作诊断，所以可以不做影像先开始治疗。只有当影像结果会改变我们的处理时，才值得做。”"
+    },
+    {
+     "t": "h3",
+     "en": "Pronunciation",
+     "zh": "读音"
+    },
+    {
+     "t": "pron_table",
+     "terms": [
+      "Temporomandibular disorder",
+      "Diagnostic criteria",
+      "Validity",
+      "Reliability",
+      "Sensitivity",
+      "Specificity",
+      "Reference standard",
+      "Confidence interval",
+      "Kappa",
+      "Consensus",
+      "Myalgia",
+      "Arthralgia",
+      "Disc displacement with reduction",
+      "Disc displacement without reduction",
+      "Degenerative joint disease",
+      "Subluxation",
+      "Crepitus",
+      "Magnetic resonance imaging",
+      "Computed tomography",
+      "Provisional diagnosis",
+      "Psychosocial"
+     ],
+     "zh_map": {
+      "Temporomandibular disorder": "颞下颌关节紊乱",
+      "Diagnostic criteria": "诊断标准",
+      "Validity": "效度",
+      "Reliability": "信度",
+      "Sensitivity": "敏感度",
+      "Specificity": "特异度",
+      "Reference standard": "参考标准",
+      "Confidence interval": "置信区间",
+      "Kappa": "kappa 系数",
+      "Consensus": "共识",
+      "Myalgia": "肌痛",
+      "Arthralgia": "关节痛",
+      "Disc displacement with reduction": "可复性关节盘移位",
+      "Disc displacement without reduction": "不可复性关节盘移位",
+      "Degenerative joint disease": "退行性关节病",
+      "Subluxation": "半脱位",
+      "Crepitus": "摩擦音",
+      "Magnetic resonance imaging": "磁共振成像（MRI）",
+      "Computed tomography": "计算机断层扫描（CT）",
+      "Provisional diagnosis": "初步诊断",
+      "Psychosocial": "心理社会的"
+     }
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "id": "consolidate-tmj-joint",
+   "content": "O-3",
+   "items": [
+    "Temporomandibular joint 颞下颌关节：关节盘、韧带与运动"
+   ],
+   "forms": [
+    "F-6"
+   ],
+   "title": [
+    "Consolidate: the temporomandibular joint, its disc, ligaments and movements",
+    "夯实：颞下颌关节的关节盘、韧带与运动"
+   ],
+   "toc": [
+    "The temporomandibular joint",
+    "颞下颌关节"
+   ],
+   "goals": [
+    [
+     "Name the joint's bones, its type, what covers its surfaces and the parts of its disc, and say what happens in each compartment.",
+     "说出这个关节的骨、类型、关节面的覆盖物和关节盘的各部分，并说出每个关节腔里发生什么运动。"
+    ],
+    [
+     "Give the attachments of the capsule and of the lateral, sphenomandibular and stylomandibular ligaments and what each limits, and find each on figure 02.",
+     "说出关节囊以及外侧韧带、蝶下颌韧带和茎突下颌韧带的附着和各自限制什么，并能在图 02 上找到。"
+    ],
+    [
+     "Say in which compartment and plane each jaw movement happens, the two stages of opening, the rest and close-packed positions, and which of these points the sources leave open.",
+     "说出每种下颌运动发生在哪个关节腔和哪个平面、张口的两个阶段、休息位和紧张位，以及其中哪些地方来源没有说清。"
+    ]
+   ],
+   "terms": [
+    [
+     "Temporomandibular joint",
+     "颞下颌关节"
+    ],
+    [
+     "Synovial joint",
+     "滑膜关节"
+    ],
+    [
+     "Ginglymoarthrodial joint",
+     "屈戌滑动关节"
+    ],
+    [
+     "Fibrocartilage",
+     "纤维软骨"
+    ],
+    [
+     "Articular disc",
+     "关节盘"
+    ],
+    [
+     "Retrodiscal tissue",
+     "盘后组织（双板区）"
+    ],
+    [
+     "Collateral ligament",
+     "侧副韧带"
+    ],
+    [
+     "Joint capsule",
+     "关节囊"
+    ],
+    [
+     "Lateral ligament",
+     "外侧韧带（颞下颌韧带）"
+    ],
+    [
+     "Sphenomandibular ligament",
+     "蝶下颌韧带"
+    ],
+    [
+     "Stylomandibular ligament",
+     "茎突下颌韧带"
+    ],
+    [
+     "Mandibular fossa",
+     "下颌窝"
+    ],
+    [
+     "Articular tubercle",
+     "关节结节"
+    ],
+    [
+     "Postglenoid tubercle",
+     "关节后结节"
+    ],
+    [
+     "Head of the mandible",
+     "下颌头"
+    ],
+    [
+     "Condyle",
+     "髁突"
+    ],
+    [
+     "Lateral pterygoid",
+     "翼外肌"
+    ],
+    [
+     "Depression",
+     "下降（张口）"
+    ],
+    [
+     "Elevation",
+     "上提（闭口）"
+    ],
+    [
+     "Protrusion",
+     "前伸"
+    ],
+    [
+     "Retrusion",
+     "后缩"
+    ],
+    [
+     "Lateral excursion",
+     "侧方运动"
+    ],
+    [
+     "Rotation",
+     "转动"
+    ],
+    [
+     "Translation",
+     "滑动（平移）"
+    ],
+    [
+     "Sagittal plane",
+     "矢状面"
+    ],
+    [
+     "Horizontal plane",
+     "水平面"
+    ],
+    [
+     "Vertical axis",
+     "垂直轴"
+    ],
+    [
+     "Close-packed position",
+     "紧张位"
+    ],
+    [
+     "Loose-packed position",
+     "松弛位"
+    ]
+   ],
+   "check": [
+    [
+     "Why can one temporomandibular joint not move on its own?",
+     "为什么一侧颞下颌关节不能单独运动？",
+     "Because the two joints share one bone, the mandible: any movement at one moves the other too (chapter 1.2; Physiopedia). Our reading: this is one reason to examine both joints even when only one side hurts; the chapter's short examination palpates in front of each tragus and compares the two sides (chapter 4.3).",
+     "因为两个关节共用一块骨，即下颌骨：一侧的任何运动都会带动另一侧（章节 1.2；Physiopedia）。我们的解读：这是即使只有一侧痛也要检查两侧关节的一个原因；章节的简要检查是把指尖放在两侧耳屏前方触诊，并比较两侧（章节 4.3）。"
+    ],
+    [
+     "A disc that stays in front of the condyle and blocks its glide leaves the patient with only part of their opening. Which part, and why?",
+     "关节盘停在髁突前方、挡住滑动时，患者只剩下一部分张口度。剩下的是哪一部分？为什么？",
+     "The rotation stage. The chapter says that a disc that stays in front 'blocks translation, so only the rotation stage of opening is left' (chapter 4.2; also 3.2). The condyle can still rotate, now loading the stretched retrodiscal tissue instead of sitting under the disc, but the disc in front of it blocks the forward glide (translation), which in a healthy joint is the condyle and disc gliding together in the upper compartment (chapter 3.2; chapter 4.2). In a healthy jaw the rotation stage gives roughly the first 20 mm (chapter 3.2), while the chapter gives opening in a recent closed lock as typically 30 mm or less (chapter 4.2); Wednesday's teaching patient opened 30 mm unassisted and 31 mm assisted (32 mm and 33 mm with the 2 mm overlap added). Our reading: a recent lock can leave more than the roughly 20 mm of a healthy rotation stage, so 'only the rotation stage' is better read as 'mainly the rotation stage'; the chapter does not say what gives the opening beyond about 20 mm in a recent lock.",
+     "转动阶段。章节说，停在前方的关节盘“挡住滑动，张口只剩转动阶段”（章节 4.2；另见 3.2）。髁突仍能转动，但此时压在被拉长的盘后组织上，而不是位于关节盘下方；停在它前方的关节盘挡住了向前的滑动（平移），在正常关节，这一阶段是髁突和关节盘一起在上腔滑动（章节 3.2；章节 4.2）。正常下颌的转动阶段大约提供最初的 20 mm（章节 3.2），而章节说闭锁初期张口度通常不超过 30 mm（章节 4.2）；周三的教学病例患者主动张口 30 mm、被动辅助张口 31 mm（加上 2 mm 覆咬合后分别为 32 mm 和 33 mm）。我们的解读：闭锁初期剩下的张口度可以超过正常转动阶段的大约 20 mm，所以“只剩转动阶段”更宜理解为“主要是转动阶段”；章节没有说闭锁初期超过约 20 mm 的那部分张口度从哪里来。"
+    ],
+    [
+     "Which of the joint's ligaments lies inside the joint, and which is part of the capsule? What does each do?",
+     "关节的哪些韧带在关节内？哪条是关节囊的一部分？各起什么作用？",
+     "The collateral ligaments lie inside the joint and tie the disc to the poles of the condyle so the two move together. The lateral (temporomandibular) ligament is the thickened lateral part of the capsule and limits backward movement of the condyle (chapter 1.2; Physiopedia's anatomy page calls the collateral ligaments 'intra-capsular').",
+     "侧副韧带在关节内，把关节盘系在髁突的两极上，使两者一起移动。外侧韧带（颞下颌韧带）是关节囊外侧的增厚部，限制髁突向后移动（章节 1.2；Physiopedia 解剖页称侧副韧带位于“关节囊内”）。"
+    ]
+   ],
+   "take": [
+    "The temporomandibular joint is a synovial joint that both hinges and glides: fibrocartilage on its surfaces, a biconcave disc that splits it into a lower compartment for rotation and an upper one for gliding, a capsule thickened on the outside into the lateral ligament, and two ligaments at a distance. Opening is mainly rotation for about the first 20 mm, then translation down the tubercle while rotation continues. The rest position has the teeth apart and the close-packed position has them clenched. The sources agree on most of these points, but not all: TeachMeAnatomy and Kenhub pair the upper part of the joint with protrusion and retraction (Kenhub adds side-to-side movement) and the lower part with opening and closing, and Physiopedia's movement page puts the teeth in contact at rest. They also differ on the joint type, the disc tissue, several of the ligaments, the opening range and the nerves of the capsule (see the list of differences), they word the axes differently, and none of them names a loose-packed position.",
+    "颞下颌关节是既做铰链运动又滑动的滑膜关节：关节面是纤维软骨，双凹的关节盘把它分成负责转动的下腔和负责滑动的上腔，关节囊外侧增厚形成外侧韧带，另有两条离关节稍远的韧带。张口的前约 20 mm 以转动为主，然后沿关节结节滑动，同时转动仍在继续。休息位牙齿分开，紧张位牙齿紧咬。各来源在这些要点上大多一致，但并非全部：TeachMeAnatomy 和 Kenhub 说关节上部负责前伸和后缩（Kenhub 还加上侧方偏移）、下部负责张口和闭口，Physiopedia 的运动页说休息位牙齿接触。它们对关节类型、关节盘的组织、几条韧带、张口度和关节囊的神经说法也不同（见分歧列表），对运动轴的说法也不一样，而且没有一个写明松弛位。"
+   ],
+   "bridge": [
+    "new-paper-dc-tmd",
+    "Back to chapter 01: the criteria that sort the disorders of this joint, and how well each one works. 回到 01 章：给这个关节的疾病分类的诊断标准，以及每条标准有多准。",
+    "01 Paper reading"
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "en": "Wednesday's closed-lock case turned on how the disc and the condyle move inside this joint. This chapter consolidates the joint itself, from this week's chapter (sections 1.2, 3.1, 3.2 and 3.4): what it is made of, its capsule and ligaments, how it moves, and its rest and close-packed positions. The chapter names no plane for these movements, so the planes come from the anatomy pages or are our reading, and each one is marked. Seven anatomy pages were opened to check these points; where they disagree with the chapter or with each other, some differences are noted where the point comes up (in the glance and movement tables, in the paragraphs on axes and planes and on opening in two stages, and in the first 'Easily confused' item), and the list near the end collects the main differences; some, such as what the lateral ligament limits, the role of the two ligaments at a distance and Physiopedia's split of the capsule's nerve supply, are flagged only in that list. Read the tables and figure 02, then hide them and do the self-test.",
+     "zh": "周三的闭锁案例取决于关节盘和髁突在这个关节里怎样运动。本章从本周章节（1.2、3.1、3.2 和 3.4 节）夯实这个关节本身：它由什么构成、关节囊和韧带、它怎样运动，以及休息位和紧张位。章节没有写明这些运动发生在哪个平面，所以平面取自解剖网页或是我们的解读，每处都已注明。为核对这些内容打开了七个解剖网页；它们与章节或彼此之间说法不同的地方，有些在概览表、运动表、关于轴与平面和张口两个阶段的两段，以及第一条“易混点”中随文注明；本章后面的列表汇总主要分歧，其中有些（如外侧韧带限制什么、离关节稍远的两条韧带起什么作用，以及 Physiopedia 对关节囊神经分布的不同划分）只在这个列表中指出。先读表格和图 02，再把它们滑走，做自测。"
+    },
+    {
+     "t": "h3",
+     "en": "The joint at a glance",
+     "zh": "关节概览"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Feature<span class=\"translation\" lang=\"zh-Hans\">项目</span></th><th>This week&#x27;s chapter<span class=\"translation\" lang=\"zh-Hans\">本周章节</span></th><th>Other pages opened<span class=\"translation\" lang=\"zh-Hans\">打开的其他网页</span></th></tr></thead><tbody><tr><th><span lang=\"en\">Bones</span><span class=\"translation\" lang=\"zh-Hans\">骨</span></th><td><span lang=\"en\">The head of the mandible below; the mandibular fossa and the articular tubercle of the temporal bone above. The right and left joints are tied together by the one mandible: neither can move without the other.</span><span class=\"translation\" lang=\"zh-Hans\">下方是下颌头；上方是颞骨的下颌窝和关节结节。左右两个关节由同一块下颌骨相连，一侧动另一侧必然跟着动。</span></td><td><span lang=\"en\">Kenhub and TeachMeAnatomy name the same three surfaces. Physiopedia: &#x27;any movement on one side will always affect the other side&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">Kenhub 和 TeachMeAnatomy 列出的是同样三个面。Physiopedia：“一侧的任何运动都必然影响另一侧”。</span></td></tr><tr><th><span lang=\"en\">Type</span><span class=\"translation\" lang=\"zh-Hans\">类型</span></th><td><span lang=\"en\">A synovial joint that both hinges and glides, so it is called ginglymoarthrodial.</span><span class=\"translation\" lang=\"zh-Hans\">滑膜关节，既做铰链运动又滑动，因此称屈戌滑动关节（ginglymoarthrodial joint）。</span></td><td><span lang=\"en\">Physiopedia and StatPearls: ginglymoarthrodial. Kenhub: &#x27;hinge type synovial joint&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">Physiopedia 和 StatPearls：屈戌滑动关节。Kenhub：“铰链型滑膜关节”。</span></td></tr><tr><th><span lang=\"en\">Joint surfaces</span><span class=\"translation\" lang=\"zh-Hans\">关节面</span></th><td><span lang=\"en\">Covered by fibrocartilage, not hyaline cartilage; the fibrocartilage can change its water content as the load changes during chewing.</span><span class=\"translation\" lang=\"zh-Hans\">覆盖纤维软骨而不是透明软骨；咀嚼时负荷变化，纤维软骨能随之调节含水量。</span></td><td><span lang=\"en\">Physiopedia, Kenhub and TeachMeAnatomy agree: fibrocartilage, not hyaline cartilage.</span><span class=\"translation\" lang=\"zh-Hans\">Physiopedia、Kenhub 和 TeachMeAnatomy 都说是纤维软骨，不是透明软骨。</span></td></tr><tr><th><span lang=\"en\">Articular disc</span><span class=\"translation\" lang=\"zh-Hans\">关节盘</span></th><td><span lang=\"en\">An oval, biconcave plate of dense fibrous tissue (most descriptions call it fibrocartilage): a thick anterior band of about 2 mm, a thick posterior band of about 3 mm and a thinner intermediate zone. No blood vessels and very little nerve supply.</span><span class=\"translation\" lang=\"zh-Hans\">椭圆形、双凹的致密纤维组织板（多数资料称为纤维软骨）：约 2 mm 厚的前带、约 3 mm 厚的后带和较薄的中间带。没有血管，神经也很少。</span></td><td><span lang=\"en\">Kenhub: a thin intermediate zone &#x27;bounded by thickened anterior and posterior bands&#x27;. Physiopedia: &#x27;not vascularised and has little innervation&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">Kenhub：较薄的中间带“前后两侧是增厚的前带和后带”。Physiopedia：“没有血管，神经很少”。</span></td></tr><tr><th><span lang=\"en\">Two compartments</span><span class=\"translation\" lang=\"zh-Hans\">两个关节腔</span></th><td><span lang=\"en\">The disc splits the joint into two compartments, each with its own synovial membrane. Lower (disc and condyle): the condyle rotates like a hinge. Upper (disc and temporal bone): disc and condyle glide forward and backward together.</span><span class=\"translation\" lang=\"zh-Hans\">关节盘把关节分成两个腔，各有自己的滑膜。下腔（关节盘与髁突之间）：髁突像铰链一样转动。上腔（关节盘与颞骨之间）：关节盘与髁突一起前后滑动。</span></td><td><span lang=\"en\">Kenhub and Physiopedia: the same split (upper for translation, lower for rotation).</span><span class=\"translation\" lang=\"zh-Hans\">Kenhub 和 Physiopedia：同样的分工（上腔滑动，下腔转动）。</span></td></tr><tr><th><span lang=\"en\">How the disc is held</span><span class=\"translation\" lang=\"zh-Hans\">关节盘怎样固定</span></th><td><span lang=\"en\">Collateral ligaments tie its medial and lateral edges to the poles of the condyle, so it travels with the condyle. In front it blends with the capsule and takes some fibres of the superior head of the lateral pterygoid. Behind, the posterior band continues into the retrodiscal tissue (bilaminar zone), rich in vessels and nerves and a common source of joint pain.</span><span class=\"translation\" lang=\"zh-Hans\">侧副韧带把它的内外缘系在髁突的内外极上，所以关节盘跟随髁突移动。前方与关节囊融合，并接受翼外肌上头的部分纤维。后方，后带延续为盘后组织（双板区），富含血管和神经，是关节疼痛的常见来源。</span></td><td><span lang=\"en\">Physiopedia&#x27;s TMJ page and StatPearls: the same attachments to the condyle. Physiopedia&#x27;s anatomy page says otherwise (see the list of differences).</span><span class=\"translation\" lang=\"zh-Hans\">Physiopedia 的 TMJ 页和 StatPearls：同样系在髁突上。Physiopedia 的解剖页说法不同（见后面的分歧列表）。</span></td></tr><tr><th><span lang=\"en\">Nerves and vessels</span><span class=\"translation\" lang=\"zh-Hans\">神经与血管</span></th><td><span lang=\"en\">Auriculotemporal nerve to the posterior and lateral capsule; masseteric nerve to the anterior capsule (both from the mandibular nerve). Main artery the superficial temporal, helped by branches of the maxillary; veins drain to the pterygoid venous plexus behind the disc.</span><span class=\"translation\" lang=\"zh-Hans\">耳颞神经管关节囊的后部和外侧部；咬肌神经管前部（都来自下颌神经）。主要动脉是颞浅动脉，上颌动脉的分支也参与；静脉血汇入关节盘后方的翼静脉丛。</span></td><td><span lang=\"en\">TeachMeAnatomy names the same two nerves. Kenhub adds branches of the deep temporal nerves.</span><span class=\"translation\" lang=\"zh-Hans\">TeachMeAnatomy 列出的也是这两条神经。Kenhub 另外加上颞深神经的分支。</span></td></tr></tbody></table></div>",
+     "md": "| Feature 项目 | This week's chapter 本周章节 | Other pages opened 打开的其他网页 |\n| --- | --- | --- |\n| Bones<br>骨 | The head of the mandible below; the mandibular fossa and the articular tubercle of the temporal bone above. The right and left joints are tied together by the one mandible: neither can move without the other.<br>下方是下颌头；上方是颞骨的下颌窝和关节结节。左右两个关节由同一块下颌骨相连，一侧动另一侧必然跟着动。 | Kenhub and TeachMeAnatomy name the same three surfaces. Physiopedia: 'any movement on one side will always affect the other side'.<br>Kenhub 和 TeachMeAnatomy 列出的是同样三个面。Physiopedia：“一侧的任何运动都必然影响另一侧”。 |\n| Type<br>类型 | A synovial joint that both hinges and glides, so it is called ginglymoarthrodial.<br>滑膜关节，既做铰链运动又滑动，因此称屈戌滑动关节（ginglymoarthrodial joint）。 | Physiopedia and StatPearls: ginglymoarthrodial. Kenhub: 'hinge type synovial joint'.<br>Physiopedia 和 StatPearls：屈戌滑动关节。Kenhub：“铰链型滑膜关节”。 |\n| Joint surfaces<br>关节面 | Covered by fibrocartilage, not hyaline cartilage; the fibrocartilage can change its water content as the load changes during chewing.<br>覆盖纤维软骨而不是透明软骨；咀嚼时负荷变化，纤维软骨能随之调节含水量。 | Physiopedia, Kenhub and TeachMeAnatomy agree: fibrocartilage, not hyaline cartilage.<br>Physiopedia、Kenhub 和 TeachMeAnatomy 都说是纤维软骨，不是透明软骨。 |\n| Articular disc<br>关节盘 | An oval, biconcave plate of dense fibrous tissue (most descriptions call it fibrocartilage): a thick anterior band of about 2 mm, a thick posterior band of about 3 mm and a thinner intermediate zone. No blood vessels and very little nerve supply.<br>椭圆形、双凹的致密纤维组织板（多数资料称为纤维软骨）：约 2 mm 厚的前带、约 3 mm 厚的后带和较薄的中间带。没有血管，神经也很少。 | Kenhub: a thin intermediate zone 'bounded by thickened anterior and posterior bands'. Physiopedia: 'not vascularised and has little innervation'.<br>Kenhub：较薄的中间带“前后两侧是增厚的前带和后带”。Physiopedia：“没有血管，神经很少”。 |\n| Two compartments<br>两个关节腔 | The disc splits the joint into two compartments, each with its own synovial membrane. Lower (disc and condyle): the condyle rotates like a hinge. Upper (disc and temporal bone): disc and condyle glide forward and backward together.<br>关节盘把关节分成两个腔，各有自己的滑膜。下腔（关节盘与髁突之间）：髁突像铰链一样转动。上腔（关节盘与颞骨之间）：关节盘与髁突一起前后滑动。 | Kenhub and Physiopedia: the same split (upper for translation, lower for rotation).<br>Kenhub 和 Physiopedia：同样的分工（上腔滑动，下腔转动）。 |\n| How the disc is held<br>关节盘怎样固定 | Collateral ligaments tie its medial and lateral edges to the poles of the condyle, so it travels with the condyle. In front it blends with the capsule and takes some fibres of the superior head of the lateral pterygoid. Behind, the posterior band continues into the retrodiscal tissue (bilaminar zone), rich in vessels and nerves and a common source of joint pain.<br>侧副韧带把它的内外缘系在髁突的内外极上，所以关节盘跟随髁突移动。前方与关节囊融合，并接受翼外肌上头的部分纤维。后方，后带延续为盘后组织（双板区），富含血管和神经，是关节疼痛的常见来源。 | Physiopedia's TMJ page and StatPearls: the same attachments to the condyle. Physiopedia's anatomy page says otherwise (see the list of differences).<br>Physiopedia 的 TMJ 页和 StatPearls：同样系在髁突上。Physiopedia 的解剖页说法不同（见后面的分歧列表）。 |\n| Nerves and vessels<br>神经与血管 | Auriculotemporal nerve to the posterior and lateral capsule; masseteric nerve to the anterior capsule (both from the mandibular nerve). Main artery the superficial temporal, helped by branches of the maxillary; veins drain to the pterygoid venous plexus behind the disc.<br>耳颞神经管关节囊的后部和外侧部；咬肌神经管前部（都来自下颌神经）。主要动脉是颞浅动脉，上颌动脉的分支也参与；静脉血汇入关节盘后方的翼静脉丛。 | TeachMeAnatomy names the same two nerves. Kenhub adds branches of the deep temporal nerves.<br>TeachMeAnatomy 列出的也是这两条神经。Kenhub 另外加上颞深神经的分支。 |"
+    },
+    {
+     "t": "h3",
+     "en": "Capsule and ligaments",
+     "zh": "关节囊与韧带"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Structure<span class=\"translation\" lang=\"zh-Hans\">结构</span></th><th>From → to<span class=\"translation\" lang=\"zh-Hans\">起 → 止</span></th><th>What it limits or does<span class=\"translation\" lang=\"zh-Hans\">限制什么或起什么作用</span></th></tr></thead><tbody><tr><th><span lang=\"en\">Capsule</span><span class=\"translation\" lang=\"zh-Hans\">关节囊</span></th><td><span lang=\"en\">From the margins of the mandibular fossa and articular tubercle down to the neck of the mandible</span><span class=\"translation\" lang=\"zh-Hans\">上起下颌窝和关节结节的边缘，下止于下颌颈</span></td><td><span lang=\"en\">A fibrous sleeve; thin and loose in front and behind, thick on the lateral side, where it forms the lateral ligament</span><span class=\"translation\" lang=\"zh-Hans\">纤维套；前后部薄而松，外侧部增厚形成外侧韧带</span></td></tr><tr><th><span lang=\"en\">Lateral ligament (temporomandibular ligament)</span><span class=\"translation\" lang=\"zh-Hans\">外侧韧带（颞下颌韧带）</span></th><td><span lang=\"en\">From the articular tubercle at the root of the zygomatic arch to the lateral and posterior border of the neck of the mandible; a thickening of the capsule</span><span class=\"translation\" lang=\"zh-Hans\">自颧弓根部的关节结节至下颌颈的外侧缘和后缘；是关节囊的增厚部</span></td><td><span lang=\"en\">Backward movement of the condyle; it strengthens the joint laterally and helps prevent posterior dislocation</span><span class=\"translation\" lang=\"zh-Hans\">髁突向后移动；从外侧加强关节，帮助防止后脱位</span></td></tr><tr><th><span lang=\"en\">Sphenomandibular ligament</span><span class=\"translation\" lang=\"zh-Hans\">蝶下颌韧带</span></th><td><span lang=\"en\">From the spine of the sphenoid to the lingula beside the mandibular foramen; a remnant of Meckel&#x27;s cartilage</span><span class=\"translation\" lang=\"zh-Hans\">自蝶骨棘至下颌孔旁的下颌小舌；是 Meckel 软骨的残余</span></td><td><span lang=\"en\">Excessive forward translation of the condyle once the mouth has opened more than about 10 degrees</span><span class=\"translation\" lang=\"zh-Hans\">张口超过约 10 度后髁突过度向前滑动</span></td></tr><tr><th><span lang=\"en\">Stylomandibular ligament</span><span class=\"translation\" lang=\"zh-Hans\">茎突下颌韧带</span></th><td><span lang=\"en\">From the styloid process to the posterior margin and angle of the mandible; a thickening of the parotid fascia</span><span class=\"translation\" lang=\"zh-Hans\">自茎突至下颌骨后缘和下颌角；是腮腺筋膜的增厚部</span></td><td><span lang=\"en\">Excessive protrusion of the mandible</span><span class=\"translation\" lang=\"zh-Hans\">下颌骨过度前伸</span></td></tr><tr><th><span lang=\"en\">Collateral ligaments (inside the joint)</span><span class=\"translation\" lang=\"zh-Hans\">侧副韧带（关节内）</span></th><td><span lang=\"en\">From the medial and lateral edges of the disc to the medial and lateral poles of the condyle</span><span class=\"translation\" lang=\"zh-Hans\">自关节盘内外缘至髁突内外极</span></td><td><span lang=\"en\">Keep the disc travelling with the condyle</span><span class=\"translation\" lang=\"zh-Hans\">使关节盘跟随髁突移动</span></td></tr></tbody></table></div>",
+     "md": "| Structure 结构 | From → to 起 → 止 | What it limits or does 限制什么或起什么作用 |\n| --- | --- | --- |\n| Capsule<br>关节囊 | From the margins of the mandibular fossa and articular tubercle down to the neck of the mandible<br>上起下颌窝和关节结节的边缘，下止于下颌颈 | A fibrous sleeve; thin and loose in front and behind, thick on the lateral side, where it forms the lateral ligament<br>纤维套；前后部薄而松，外侧部增厚形成外侧韧带 |\n| Lateral ligament (temporomandibular ligament)<br>外侧韧带（颞下颌韧带） | From the articular tubercle at the root of the zygomatic arch to the lateral and posterior border of the neck of the mandible; a thickening of the capsule<br>自颧弓根部的关节结节至下颌颈的外侧缘和后缘；是关节囊的增厚部 | Backward movement of the condyle; it strengthens the joint laterally and helps prevent posterior dislocation<br>髁突向后移动；从外侧加强关节，帮助防止后脱位 |\n| Sphenomandibular ligament<br>蝶下颌韧带 | From the spine of the sphenoid to the lingula beside the mandibular foramen; a remnant of Meckel's cartilage<br>自蝶骨棘至下颌孔旁的下颌小舌；是 Meckel 软骨的残余 | Excessive forward translation of the condyle once the mouth has opened more than about 10 degrees<br>张口超过约 10 度后髁突过度向前滑动 |\n| Stylomandibular ligament<br>茎突下颌韧带 | From the styloid process to the posterior margin and angle of the mandible; a thickening of the parotid fascia<br>自茎突至下颌骨后缘和下颌角；是腮腺筋膜的增厚部 | Excessive protrusion of the mandible<br>下颌骨过度前伸 |\n| Collateral ligaments (inside the joint)<br>侧副韧带（关节内） | From the medial and lateral edges of the disc to the medial and lateral poles of the condyle<br>自关节盘内外缘至髁突内外极 | Keep the disc travelling with the condyle<br>使关节盘跟随髁突移动 |"
+    },
+    {
+     "t": "p",
+     "en": "The first four rows are the chapter's (section 1.2: its text for the capsule and its ligament table for the three ligaments). The collateral ligaments come from the chapter's text about the disc; Physiopedia's anatomy page adds that they are 'intra-capsular', so they are not the same thing as the lateral ligament, which is part of the capsule. The chapter calls the sphenomandibular and stylomandibular ligaments check ligaments that lie at a distance from the joint.",
+     "zh": "前四行取自章节（1.2 节：关节囊取自正文，三条韧带取自它的韧带表）。侧副韧带取自章节关于关节盘的正文；Physiopedia 解剖页补充说它们位于“关节囊内”，因此和属于关节囊的外侧韧带不是一回事。章节把蝶下颌韧带和茎突下颌韧带称为离关节稍远、起限制作用的韧带。"
+    },
+    {
+     "t": "fig",
+     "n": "02",
+     "en": "The right temporomandibular joint, redrawn from the chapter's figure 03 at the width of the other figures. A: sagittal section with the mouth closed, front to the right; the thick posterior band of the disc sits over the crest of the condyle, the upper compartment lies between the disc and the temporal bone and the lower compartment between the disc and the condyle. B: the capsule and the three ligaments seen from the right, projected from the 3D model; the sphenomandibular ligament (dashed) lies on the inner side of the ramus and is seen through it. Five changes from the chapter's figure, where the posterior band lies behind the top of the condyle with both bands equally thick, the dashed front of the capsule runs through the articular tubercle, the upper edge of the superior head of the lateral pterygoid crosses the lower edge of the tubercle, the retrodiscal tissue does not reach the temporal bone and the disc lies directly on the condyle's cartilage with no lower compartment to be seen: here the posterior band lies over the crest of the condyle (chapter 3.2) and is drawn thicker than the anterior band (about 3 mm against 2 mm, chapter 1.2), and the capsule and the superior head pass under the tubercle, as they do in the body; the retrodiscal tissue is drawn from the back of the fossa to the back of the neck; and the condyle's cartilage is drawn thinner and the disc a little higher, so that the lower compartment shows as a thin space between the disc and the condyle.",
+     "zh": "右侧颞下颌关节，按其他图的宽度由章节图 03 重画。A：闭口位矢状切面，右侧为前方；关节盘较厚的后带位于髁突顶上，上腔在关节盘与颞骨之间，下腔在关节盘与髁突之间。B：从右侧看关节囊和三条韧带，由 3D 模型投影；蝶下颌韧带（虚线）位于下颌支内侧，是透过下颌支显示的。与章节图有五处不同。章节图里，后带位于髁突顶部稍后方、两条带一样厚，关节囊前部的虚线穿过关节结节，翼外肌上头的上缘穿过关节结节的下缘，盘后组织没有连到颞骨，关节盘直接贴在髁突的软骨上、看不到下腔；这里后带位于髁突顶上（章节 3.2），画得比前带厚（约 3 mm 对 2 mm，章节 1.2），关节囊和翼外肌上头都从关节结节下方经过，与人体一致；盘后组织画成从下颌窝后壁连到下颌颈后缘；髁突的软骨画得薄一些、关节盘略高一些，让下腔显示为关节盘与髁突之间的一道窄缝。"
+    },
+    {
+     "t": "h3",
+     "en": "Movements, compartments and planes",
+     "zh": "运动、关节腔和平面"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Movement<span class=\"translation\" lang=\"zh-Hans\">运动</span></th><th>What the condyles do (chapter 3.1)<span class=\"translation\" lang=\"zh-Hans\">髁突怎样动（章节 3.1）</span></th><th>Compartment<span class=\"translation\" lang=\"zh-Hans\">关节腔</span></th><th>Plane, and axis where one is named<span class=\"translation\" lang=\"zh-Hans\">平面，以及有来源写明的轴</span></th><th>Main muscles (chapter 3.1)<span class=\"translation\" lang=\"zh-Hans\">主要的肌（章节 3.1）</span></th></tr></thead><tbody><tr><th><span lang=\"en\">Depression (opening)</span><span class=\"translation\" lang=\"zh-Hans\">下降（张口）</span></th><td><span lang=\"en\">Both rotate, then both glide forward with the discs</span><span class=\"translation\" lang=\"zh-Hans\">两侧先转动，再带着关节盘向前滑动</span></td><td><span lang=\"en\">Lower, then upper (chapter 3.2)</span><span class=\"translation\" lang=\"zh-Hans\">先下腔，后上腔（章节 3.2）</span></td><td><span lang=\"en\">Sagittal: &#x27;anterior rotation in the sagittal plane&#x27; (Physiopedia). No page names the axis; our reading: a side-to-side line through the two condyles</span><span class=\"translation\" lang=\"zh-Hans\">矢状面：“在矢状面上向前转动”（Physiopedia）。没有网页写明轴；我们的解读：穿过两侧髁突的左右方向连线</span></td><td><span lang=\"en\">Gravity for a relaxed opening; lateral pterygoid (inferior head), digastric, geniohyoid and mylohyoid against resistance or for a wide opening</span><span class=\"translation\" lang=\"zh-Hans\">放松张口靠重力；抗阻或大张口时为翼外肌（下头）、二腹肌、颏舌骨肌和下颌舌骨肌</span></td></tr><tr><th><span lang=\"en\">Elevation (closing)</span><span class=\"translation\" lang=\"zh-Hans\">上提（闭口）</span></th><td><span lang=\"en\">Both glide back and rotate closed</span><span class=\"translation\" lang=\"zh-Hans\">两侧向后滑回并转回</span></td><td><span lang=\"en\">Upper, then lower: &#x27;posterior translation followed by posterior rotation&#x27; (Physiopedia&#x27;s movement page). Physiopedia&#x27;s biomechanics page instead starts closing with a rotation: rotation, then translation, then rotation again</span><span class=\"translation\" lang=\"zh-Hans\">先上腔，后下腔：“先向后滑动，再向后转动”（Physiopedia 运动页）。Physiopedia 生物力学页则说闭口先转动：先转动，再滑动，最后再转动</span></td><td><span lang=\"en\">Sagittal; the same axis as opening (our reading)</span><span class=\"translation\" lang=\"zh-Hans\">矢状面；与张口相同的轴（我们的解读）</span></td><td><span lang=\"en\">Masseter, temporalis, medial pterygoid</span><span class=\"translation\" lang=\"zh-Hans\">咬肌、颞肌、翼内肌</span></td></tr><tr><th><span lang=\"en\">Protrusion</span><span class=\"translation\" lang=\"zh-Hans\">前伸</span></th><td><span lang=\"en\">Both glide forward together</span><span class=\"translation\" lang=\"zh-Hans\">两侧一起向前滑动</span></td><td><span lang=\"en\">Upper (chapter 1.2); Physiopedia adds that it starts with a slight opening in the lower compartment to free the teeth</span><span class=\"translation\" lang=\"zh-Hans\">上腔（章节 1.2）；Physiopedia 补充说，它先在下腔稍微张口，让上下牙脱开</span></td><td><span lang=\"en\">&#x27;Anterior posterior movements in a horizontal plane&#x27; (Physiopedia&#x27;s anatomy page); the same page and the biomechanics page put the glide (translation) in the sagittal plane. Mainly a glide, but Physiopedia&#x27;s movement page says &#x27;anterior translation and rotation occur together&#x27;; no page names an axis for it</span><span class=\"translation\" lang=\"zh-Hans\">“在水平面上的前后运动”（Physiopedia 解剖页）；同一页和生物力学页又把滑动（平移）放在矢状面。以滑动为主，但 Physiopedia 运动页说“向前滑动和转动同时发生”；没有网页写明它的轴</span></td><td><span lang=\"en\">Lateral pterygoid of both sides, helped by medial pterygoid and the superficial fibres of masseter</span><span class=\"translation\" lang=\"zh-Hans\">两侧翼外肌，翼内肌和咬肌浅部纤维协助</span></td></tr><tr><th><span lang=\"en\">Retrusion</span><span class=\"translation\" lang=\"zh-Hans\">后缩</span></th><td><span lang=\"en\">Both glide backward together</span><span class=\"translation\" lang=\"zh-Hans\">两侧一起向后滑动</span></td><td><span lang=\"en\">Upper (chapter 1.2); Physiopedia&#x27;s movement page adds that retraction reverses protraction and that &#x27;posterior rotation and translation occur simultaneously&#x27; (on that page rotation is the lower compartment&#x27;s movement)</span><span class=\"translation\" lang=\"zh-Hans\">上腔（章节 1.2）；Physiopedia 运动页补充说，后缩与前伸顺序相反，“向后转动和滑动同时发生”（该页把转动归于下腔）</span></td><td><span lang=\"en\">Horizontal, as for protrusion (Physiopedia&#x27;s anatomy page; for the sagittal-plane wording see the protrusion row); no page names an axis</span><span class=\"translation\" lang=\"zh-Hans\">水平面，与前伸相同（Physiopedia 解剖页；矢状面的说法见前伸一行）；没有网页写明轴</span></td><td><span lang=\"en\">Posterior fibres of temporalis, helped by the deep fibres of masseter and by digastric</span><span class=\"translation\" lang=\"zh-Hans\">颞肌后部纤维，咬肌深部纤维和二腹肌协助</span></td></tr><tr><th><span lang=\"en\">Lateral excursion</span><span class=\"translation\" lang=\"zh-Hans\">侧方运动</span></th><td><span lang=\"en\">The condyle on the side the chin moves toward spins in place; the opposite condyle glides forward and medially</span><span class=\"translation\" lang=\"zh-Hans\">颏部移向的那一侧髁突原地旋转；对侧髁突向前内侧滑动</span></td><td><span lang=\"en\">The chapter names none. Kenhub lists &#x27;left and right lateral deviation of the mandible&#x27; among the movements of the upper (translational) compartment, without separating the two condyles; TeachMeAnatomy, under its heading &#x27;Protrusion and Retraction&#x27; (whose first paragraph gives these two movements to the upper part), says a lateral movement &#x27;is achieved by alternately protruding and retracting the mandible on each side&#x27;. No source opened says in which compartment the spinning condyle turns.</span><span class=\"translation\" lang=\"zh-Hans\">章节没有写明。Kenhub 把“下颌向左、向右的侧方偏移”列为上腔（滑动腔）的运动，没有区分两侧髁突；TeachMeAnatomy 在“前伸和后缩”标题下（该标题下第一段把这两种运动归于关节上部）说，侧方运动“靠两侧交替前伸和后缩下颌来完成”。打开的来源都没有说原地旋转的髁突在哪个腔转动。</span></td><td><span lang=\"en\">The spinning condyle turns about a vertical axis (chapter 5.2; Physiopedia&#x27;s biomechanics page: &#x27;a rotation of the condyle over its vertical axis&#x27;, which it pairs with &#x27;a transversal displacement of about 0.9 mm&#x27;, so on that page this condyle does not stay exactly in place); our reading: the chin therefore swings in a horizontal plane</span><span class=\"translation\" lang=\"zh-Hans\">原地旋转的髁突绕垂直轴转动（章节 5.2；Physiopedia 生物力学页：“髁突绕它的垂直轴转动”，并同时有“约 0.9 mm 的横向移位”，所以按该页这一侧髁突并非完全停在原地）；我们的解读：所以颏部在水平面上摆动</span></td><td><span lang=\"en\">Lateral and medial pterygoid of the opposite side; temporalis and masseter of the same side hold the pivot</span><span class=\"translation\" lang=\"zh-Hans\">对侧的翼外肌和翼内肌；同侧颞肌和咬肌稳住转动轴</span></td></tr></tbody></table></div>",
+     "md": "| Movement 运动 | What the condyles do (chapter 3.1) 髁突怎样动（章节 3.1） | Compartment 关节腔 | Plane, and axis where one is named 平面，以及有来源写明的轴 | Main muscles (chapter 3.1) 主要的肌（章节 3.1） |\n| --- | --- | --- | --- | --- |\n| Depression (opening)<br>下降（张口） | Both rotate, then both glide forward with the discs<br>两侧先转动，再带着关节盘向前滑动 | Lower, then upper (chapter 3.2)<br>先下腔，后上腔（章节 3.2） | Sagittal: 'anterior rotation in the sagittal plane' (Physiopedia). No page names the axis; our reading: a side-to-side line through the two condyles<br>矢状面：“在矢状面上向前转动”（Physiopedia）。没有网页写明轴；我们的解读：穿过两侧髁突的左右方向连线 | Gravity for a relaxed opening; lateral pterygoid (inferior head), digastric, geniohyoid and mylohyoid against resistance or for a wide opening<br>放松张口靠重力；抗阻或大张口时为翼外肌（下头）、二腹肌、颏舌骨肌和下颌舌骨肌 |\n| Elevation (closing)<br>上提（闭口） | Both glide back and rotate closed<br>两侧向后滑回并转回 | Upper, then lower: 'posterior translation followed by posterior rotation' (Physiopedia's movement page). Physiopedia's biomechanics page instead starts closing with a rotation: rotation, then translation, then rotation again<br>先上腔，后下腔：“先向后滑动，再向后转动”（Physiopedia 运动页）。Physiopedia 生物力学页则说闭口先转动：先转动，再滑动，最后再转动 | Sagittal; the same axis as opening (our reading)<br>矢状面；与张口相同的轴（我们的解读） | Masseter, temporalis, medial pterygoid<br>咬肌、颞肌、翼内肌 |\n| Protrusion<br>前伸 | Both glide forward together<br>两侧一起向前滑动 | Upper (chapter 1.2); Physiopedia adds that it starts with a slight opening in the lower compartment to free the teeth<br>上腔（章节 1.2）；Physiopedia 补充说，它先在下腔稍微张口，让上下牙脱开 | 'Anterior posterior movements in a horizontal plane' (Physiopedia's anatomy page); the same page and the biomechanics page put the glide (translation) in the sagittal plane. Mainly a glide, but Physiopedia's movement page says 'anterior translation and rotation occur together'; no page names an axis for it<br>“在水平面上的前后运动”（Physiopedia 解剖页）；同一页和生物力学页又把滑动（平移）放在矢状面。以滑动为主，但 Physiopedia 运动页说“向前滑动和转动同时发生”；没有网页写明它的轴 | Lateral pterygoid of both sides, helped by medial pterygoid and the superficial fibres of masseter<br>两侧翼外肌，翼内肌和咬肌浅部纤维协助 |\n| Retrusion<br>后缩 | Both glide backward together<br>两侧一起向后滑动 | Upper (chapter 1.2); Physiopedia's movement page adds that retraction reverses protraction and that 'posterior rotation and translation occur simultaneously' (on that page rotation is the lower compartment's movement)<br>上腔（章节 1.2）；Physiopedia 运动页补充说，后缩与前伸顺序相反，“向后转动和滑动同时发生”（该页把转动归于下腔） | Horizontal, as for protrusion (Physiopedia's anatomy page; for the sagittal-plane wording see the protrusion row); no page names an axis<br>水平面，与前伸相同（Physiopedia 解剖页；矢状面的说法见前伸一行）；没有网页写明轴 | Posterior fibres of temporalis, helped by the deep fibres of masseter and by digastric<br>颞肌后部纤维，咬肌深部纤维和二腹肌协助 |\n| Lateral excursion<br>侧方运动 | The condyle on the side the chin moves toward spins in place; the opposite condyle glides forward and medially<br>颏部移向的那一侧髁突原地旋转；对侧髁突向前内侧滑动 | The chapter names none. Kenhub lists 'left and right lateral deviation of the mandible' among the movements of the upper (translational) compartment, without separating the two condyles; TeachMeAnatomy, under its heading 'Protrusion and Retraction' (whose first paragraph gives these two movements to the upper part), says a lateral movement 'is achieved by alternately protruding and retracting the mandible on each side'. No source opened says in which compartment the spinning condyle turns.<br>章节没有写明。Kenhub 把“下颌向左、向右的侧方偏移”列为上腔（滑动腔）的运动，没有区分两侧髁突；TeachMeAnatomy 在“前伸和后缩”标题下（该标题下第一段把这两种运动归于关节上部）说，侧方运动“靠两侧交替前伸和后缩下颌来完成”。打开的来源都没有说原地旋转的髁突在哪个腔转动。 | The spinning condyle turns about a vertical axis (chapter 5.2; Physiopedia's biomechanics page: 'a rotation of the condyle over its vertical axis', which it pairs with 'a transversal displacement of about 0.9 mm', so on that page this condyle does not stay exactly in place); our reading: the chin therefore swings in a horizontal plane<br>原地旋转的髁突绕垂直轴转动（章节 5.2；Physiopedia 生物力学页：“髁突绕它的垂直轴转动”，并同时有“约 0.9 mm 的横向移位”，所以按该页这一侧髁突并非完全停在原地）；我们的解读：所以颏部在水平面上摆动 | Lateral and medial pterygoid of the opposite side; temporalis and masseter of the same side hold the pivot<br>对侧的翼外肌和翼内肌；同侧颞肌和咬肌稳住转动轴 |"
+    },
+    {
+     "t": "p",
+     "en": "About axes and planes. The chapter names no plane for this joint and only one axis (section 5.2: in lateral excursion the condyle on the side the chin moves toward 'spins about a vertical axis'). None of the seven pages opened names a side-to-side (transverse) axis through the two condyles, so that entry in the table is our reading. Physiopedia's anatomy and TMJ pages put the joint's rotation in the sagittal plane. For protraction and retraction the anatomy page gives 'a horizontal plane', yet the same page puts 'the glide of the condyle disc complex in the sagittal plane', and the biomechanics page says the joint 'allows for rotation and translation in the sagittal plane', with the condyle in protraction translating 'forwards and downwards'. The biomechanics page also has the condyle that spins in lateral excursion rotate over 'its vertical axis', together with 'a transversal displacement of about 0.9 mm' (the chapter says it spins in place). Kenhub says rotation 'can occur in all three planes: horizontal, frontal (vertical), and sagittal', and StatPearls speaks of 'multiple rotation axes'. So the joint does not fit the single fixed axis of a simple hinge: its two compartments let rotation and translation happen one after the other or together (Physiopedia).",
+     "zh": "关于轴和平面。章节没有给这个关节写明任何平面，只写了一条轴（5.2 节：侧方运动时，颏部移向那一侧的髁突“绕垂直轴旋转”）。打开的七个网页也没有一个写明穿过两侧髁突的左右（横）轴，所以表中那一项是我们的解读。Physiopedia 的解剖页和 TMJ 页把关节的转动放在矢状面。对于前伸和后缩，解剖页给的是“水平面”，但同一页又把“髁突-关节盘复合体的滑动”放在矢状面；生物力学页也说这个关节“在矢状面上转动和滑动”，前伸时髁突“向前下方”滑动。生物力学页还说侧方运动时原地旋转的髁突绕“它的垂直轴”转动，同时有“约 0.9 mm 的横向移位”（章节说它原地旋转）。Kenhub 说转动“可以发生在全部三个平面：水平面、额状面（垂直面）和矢状面”，StatPearls 说的是“多个转动轴”。所以这个关节不符合简单铰链只有一条固定轴的模式：它的两个关节腔让转动和滑动可以先后发生，也可以同时发生（Physiopedia）。"
+    },
+    {
+     "t": "p",
+     "en": "Opening in two stages (chapter 3.2). Stage 1, rotation: the condyle turns like a hinge under the disc, in the lower compartment, giving roughly the first 20 mm between the incisors. Stage 2, translation: the condyle and disc glide forward together along the slope of the articular tubercle, in the upper compartment, while rotation continues; at full opening the condyle lies under the tubercle. Physiopedia's movement page gives the same two phases (0–20 mm, then 'from 20mm to around 60mm', an end point beyond the chapter's 40 to 50 mm; see the list of differences) and adds that they overlap. How far (chapter 3.4): normal opening is about 40 to 50 mm, and about 35 to 40 mm is enough for daily function; a quick screen is whether the patient can fit three of their own fingers, stacked vertically, between the incisors.",
+     "zh": "张口分两个阶段（章节 3.2）。第一阶段，转动：髁突在关节盘下方像铰链一样转动，发生在下腔，大约提供切牙间最初的 20 mm。第二阶段，滑动：髁突和关节盘一起沿关节结节的斜面向前滑动，发生在上腔，同时转动仍在继续；完全张口时髁突位于关节结节下方。Physiopedia 的运动页给出同样的两个阶段（0～20 mm，然后“从 20 mm 到约 60 mm”，终点超出章节的 40～50 mm，见分歧列表），并补充说两者有重叠。张多大（章节 3.4）：正常张口度约 40～50 mm，日常功能约需 35～40 mm；快速筛查是看患者能否把自己的三根手指竖着叠放进上下切牙之间。"
+    },
+    {
+     "t": "h3",
+     "en": "Rest, close-packed and loose-packed positions",
+     "zh": "休息位、紧张位和松弛位"
+    },
+    {
+     "t": "html",
+     "html": "<div class=\"table-scroll\"><table class=\"summary-table\"><thead><tr><th>Position<span class=\"translation\" lang=\"zh-Hans\">位置</span></th><th>What it is<span class=\"translation\" lang=\"zh-Hans\">是什么</span></th><th>Where it comes from<span class=\"translation\" lang=\"zh-Hans\">出处</span></th></tr></thead><tbody><tr><th><span lang=\"en\">Rest position</span><span class=\"translation\" lang=\"zh-Hans\">休息位</span></th><td><span lang=\"en\">Lips together, teeth slightly apart (about 2 mm)</span><span class=\"translation\" lang=\"zh-Hans\">双唇闭合，上下牙略分开（约 2 mm）</span></td><td><span lang=\"en\">Chapter 3.4. Physiopedia&#x27;s TMJ page: &#x27;the mouth slightly open, the lips together, and the teeth not in contact&#x27;; its biomechanics page calls this &#x27;physiological non-occlusion&#x27;, &#x27;around 2 mm&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">章节 3.4。Physiopedia 的 TMJ 页：“口微张，双唇闭合，牙齿不接触”；它的生物力学页把这叫作“生理性非咬合”，“约 2 mm”。</span></td></tr><tr><th><span lang=\"en\">Close-packed position</span><span class=\"translation\" lang=\"zh-Hans\">紧张位</span></th><td><span lang=\"en\">Teeth tightly clenched</span><span class=\"translation\" lang=\"zh-Hans\">牙齿紧咬</span></td><td><span lang=\"en\">Chapter 3.4. Physiopedia&#x27;s TMJ page: &#x27;the closed-pack position in which the teeth are tightly clenched&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">章节 3.4。Physiopedia 的 TMJ 页：“紧张位，即牙齿紧咬的位置”。</span></td></tr><tr><th><span lang=\"en\">Loose-packed position</span><span class=\"translation\" lang=\"zh-Hans\">松弛位</span></th><td><span lang=\"en\">Not named by the chapter or by any of the seven pages opened</span><span class=\"translation\" lang=\"zh-Hans\">章节和打开的七个网页都没有提到</span></td><td><span lang=\"en\">Our reading: the rest position is the nearest position they describe, but no source here calls it the loose-packed position. Check a textbook before using the term for this joint.</span><span class=\"translation\" lang=\"zh-Hans\">我们的解读：它们描述的位置中最接近的是休息位，但这里没有一个来源把休息位称为松弛位。用这个词描述颞下颌关节之前，先查教科书核实。</span></td></tr></tbody></table></div>",
+     "md": "| Position 位置 | What it is 是什么 | Where it comes from 出处 |\n| --- | --- | --- |\n| Rest position<br>休息位 | Lips together, teeth slightly apart (about 2 mm)<br>双唇闭合，上下牙略分开（约 2 mm） | Chapter 3.4. Physiopedia's TMJ page: 'the mouth slightly open, the lips together, and the teeth not in contact'; its biomechanics page calls this 'physiological non-occlusion', 'around 2 mm'.<br>章节 3.4。Physiopedia 的 TMJ 页：“口微张，双唇闭合，牙齿不接触”；它的生物力学页把这叫作“生理性非咬合”，“约 2 mm”。 |\n| Close-packed position<br>紧张位 | Teeth tightly clenched<br>牙齿紧咬 | Chapter 3.4. Physiopedia's TMJ page: 'the closed-pack position in which the teeth are tightly clenched'.<br>章节 3.4。Physiopedia 的 TMJ 页：“紧张位，即牙齿紧咬的位置”。 |\n| Loose-packed position<br>松弛位 | Not named by the chapter or by any of the seven pages opened<br>章节和打开的七个网页都没有提到 | Our reading: the rest position is the nearest position they describe, but no source here calls it the loose-packed position. Check a textbook before using the term for this joint.<br>我们的解读：它们描述的位置中最接近的是休息位，但这里没有一个来源把休息位称为松弛位。用这个词描述颞下颌关节之前，先查教科书核实。 |"
+    },
+    {
+     "t": "pitfall",
+     "label": "易混点",
+     "label_en": "Easily confused",
+     "en": "① 'Ginglymoarthrodial' means hinge plus glide: opening is not a pure hinge. Its first part is mainly rotation; after that the condyle and disc glide forward while rotation continues (Physiopedia's movement page adds that some translation already occurs in the first 20 mm; its biomechanics page calls the first step 'Pure rotation of the condyles on their axis'). ② The lateral (temporomandibular) ligament is a thickening of the capsule on the outside of the joint; the collateral ligaments are inside it and tie the disc to the condyle. ③ Rest position is teeth apart; close-packed is teeth clenched. Do not swap them.",
+     "zh": "① “屈戌滑动”是铰链加滑动：张口不是单纯的铰链运动。前一段以转动为主；之后髁突和关节盘向前滑动，同时转动仍在继续（Physiopedia 运动页补充说，最初 20 mm 内已有一些滑动；它的生物力学页则把第一步称为“髁突绕其轴的单纯转动”）。② 外侧韧带（颞下颌韧带）是关节外侧关节囊的增厚部；侧副韧带在关节内，把关节盘系在髁突上。③ 休息位是牙齿分开；紧张位是牙齿紧咬。不要弄反。"
+    },
+    {
+     "t": "h3",
+     "en": "Where the sources differ",
+     "zh": "来源不一致的地方"
+    },
+    {
+     "t": "html",
+     "html": "<ul class=\"source-diffs\"><li><span lang=\"en\">Joint type: the chapter, all four Physiopedia pages and StatPearls call it ginglymoarthrodial (StatPearls also &#x27;a diarthrosis&#x27;). Kenhub calls it a &#x27;hinge type synovial joint&#x27;, a label that leaves out the glide, though its text gives the upper compartment translational movements. TeachMeAnatomy gives no type.</span><span class=\"translation\" lang=\"zh-Hans\">关节类型：章节、Physiopedia 的全部四页和 StatPearls 都称它为屈戌滑动关节（StatPearls 另称“动关节”）。Kenhub 称“铰链型滑膜关节”，这个名称没有体现滑动，不过它的正文把滑动类运动归于上腔。TeachMeAnatomy 没有给出类型。</span></li><li><span lang=\"en\">Disc tissue: the chapter says dense fibrous tissue and adds that most descriptions call it fibrocartilage. Physiopedia&#x27;s anatomy page (&#x27;made of fibrocartilage&#x27;) and Kenhub (&#x27;composed entirely of fibrocartilage&#x27;) say fibrocartilage; Physiopedia&#x27;s TMJ page calls the disc &#x27;a fibrous extension of the capsule&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">关节盘的组织：章节说是致密纤维组织，并补充说多数资料称为纤维软骨。Physiopedia 解剖页（“由纤维软骨构成”）和 Kenhub（“完全由纤维软骨构成”）都说是纤维软骨；Physiopedia 的 TMJ 页说关节盘是“关节囊的纤维延伸”。</span></li><li><span lang=\"en\">Collateral ligaments: the chapter, StatPearls and Physiopedia&#x27;s TMJ page tie the disc to the medial and lateral poles of the condyle (StatPearls: &#x27;It serves to anchor the disk to the condyle&#x27;). Physiopedia&#x27;s anatomy page says they &#x27;connect the articular disc to the joint capsule&#x27;. Kenhub says the disc attaches to the inside of the capsule and does not describe these ligaments.</span><span class=\"translation\" lang=\"zh-Hans\">侧副韧带：章节、StatPearls 和 Physiopedia 的 TMJ 页都说它们把关节盘系在髁突的内外极上（StatPearls：“它把关节盘固定在髁突上”）。Physiopedia 解剖页说它们“把关节盘连到关节囊”。Kenhub 说关节盘附着在关节囊内面，没有描述这些韧带。</span></li><li><span lang=\"en\">What the lateral ligament limits: the chapter, Kenhub (together with the postglenoid tubercle) and TeachMeAnatomy say it prevents posterior dislocation. Physiopedia&#x27;s anatomy page says it &#x27;restricts jaw closure and mandible retraction, thus protecting the retro-discal tissues&#x27;. Physiopedia&#x27;s biomechanics page says it helps &#x27;to prevent the jaw from dislocating forwards&#x27;, the opposite direction. Physiopedia&#x27;s TMJ page splits it into an outer oblique and an inner horizontal part.</span><span class=\"translation\" lang=\"zh-Hans\">外侧韧带限制什么：章节、Kenhub（与关节后结节一起）和 TeachMeAnatomy 都说它防止后脱位。Physiopedia 解剖页说它“限制闭口和下颌后缩，从而保护盘后组织”。Physiopedia 生物力学页说它帮助“防止下颌向前脱位”，方向正好相反。Physiopedia 的 TMJ 页把它分成外层（浅层）斜行部和内层（深层）水平部。</span></li><li><span lang=\"en\">The two ligaments at a distance: the chapter, StatPearls and Physiopedia give them check jobs (about 10 degrees of opening; protrusion). Kenhub says they &#x27;do not provide significant support for the joint&#x27;, though the sphenomandibular ligament serves as a &#x27;swinging hinge&#x27;. TeachMeAnatomy says the stylomandibular ligament, with the facial muscles, &#x27;supports the weight of the jaw&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">离关节稍远的两条韧带：章节、StatPearls 和 Physiopedia 都说它们起限制作用（张口约 10 度；前伸）。Kenhub 说它们“对关节没有明显的支持作用”，但蝶下颌韧带起“摆动铰链”的作用。TeachMeAnatomy 说茎突下颌韧带与面部肌一起“承托下颌的重量”。</span></li><li><span lang=\"en\">More ligaments: the chapter lists three. StatPearls and Physiopedia&#x27;s anatomy page add the pterygomandibular ligament (&#x27;limits excessive jaw movements&#x27;); StatPearls also adds the Pinto ligament, which it also calls the malleolomandibular or discomalleolar ligament. Physiopedia&#x27;s TMJ page adds two &#x27;otomandibular ligaments&#x27; from the malleus: the discomalleolar ligament, to the medial retrodiscal tissue (by name, the same ligament as StatPearls&#x27; Pinto ligament), and the anterior malleolar ligament, which &#x27;connects with the lingula of the mandible via the sphenomandibular ligament&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">更多的韧带：章节列了三条。StatPearls 和 Physiopedia 解剖页另加翼下颌韧带（“限制下颌过度运动”）；StatPearls 还加了 Pinto 韧带（StatPearls 又称它为锤下颌韧带或盘锤韧带）。Physiopedia 的 TMJ 页加了两条起自锤骨的“耳下颌韧带”：盘锤韧带，连到盘后组织内侧（按名称，与 StatPearls 的 Pinto 韧带是同一条）；以及锤骨前韧带，“经蝶下颌韧带与下颌小舌相连”。</span></li><li><span lang=\"en\">Compartments and movements: the chapter, Kenhub and Physiopedia give the lower compartment rotation and the upper compartment translation. TeachMeAnatomy, and Kenhub in its movement lists, also pair whole movements with the compartments: the upper part with protrusion and retraction (Kenhub adds left and right lateral deviation) and the lower part with elevation and depression, though Kenhub adds that &#x27;In most cases, both rotation and translation occur simultaneously&#x27;. By the chapter&#x27;s account a full opening uses both compartments.</span><span class=\"translation\" lang=\"zh-Hans\">关节腔与运动：章节、Kenhub 和 Physiopedia 都说下腔转动、上腔滑动。TeachMeAnatomy 以及 Kenhub 的运动列表还把整个运动分给两个腔：上部负责前伸和后缩（Kenhub 还加上向左、向右的侧方偏移），下部负责上提和下降，不过 Kenhub 也说“多数情况下转动和滑动同时发生”。按章节的说法，完全张口要用到两个腔。</span></li><li><span lang=\"en\">Order of closing: Physiopedia&#x27;s movement page gives &#x27;posterior translation followed by posterior rotation&#x27;; its biomechanics page starts closing with a rotation (rotation, then translation, then rotation again). The chapter says only that both condyles glide back and rotate closed.</span><span class=\"translation\" lang=\"zh-Hans\">闭口的顺序：Physiopedia 运动页说“先向后滑动，再向后转动”；它的生物力学页则说闭口先转动（先转动，再滑动，最后再转动）。章节只说两侧髁突向后滑回并转回。</span></li><li><span lang=\"en\">Rest position: the chapter and two Physiopedia pages say the teeth are apart. Physiopedia&#x27;s movement page says retraction ends &#x27;when the jaw returns to its resting position, with the teeth in contact&#x27;. The same page says closing &#x27;ends with teeth contact, which provides the most stable position for the TMJ&#x27;, without calling it close-packed.</span><span class=\"translation\" lang=\"zh-Hans\">休息位：章节和 Physiopedia 的两页都说牙齿分开。Physiopedia 的运动页却说后缩“在下颌回到休息位、牙齿接触时”结束。同一页说闭口“以牙齿接触结束，这是颞下颌关节最稳定的位置”，但没有称之为紧张位。</span></li><li><span lang=\"en\">Opening range: the chapter and Physiopedia&#x27;s biomechanics page give about 40 to 50 mm. Physiopedia&#x27;s movement page says &#x27;approximately 50mm on average&#x27; and puts the end of the second phase at &#x27;around 60mm&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">张口度：章节和 Physiopedia 生物力学页给出约 40～50 mm。Physiopedia 运动页说“平均约 50 mm”，并把第二阶段的终点放在“约 60 mm”。</span></li><li><span lang=\"en\">Nerve supply of the capsule: the chapter gives the auriculotemporal nerve to the posterior and lateral capsule and the masseteric nerve to the anterior capsule. Physiopedia&#x27;s anatomy page gives the masseteric nerve the &#x27;anterolateral portion&#x27; and the auriculotemporal nerve the &#x27;lateral area&#x27;.</span><span class=\"translation\" lang=\"zh-Hans\">关节囊的神经：章节说耳颞神经管后部和外侧部，咬肌神经管前部。Physiopedia 解剖页说咬肌神经管“前外侧部”，耳颞神经管“外侧区”。</span></li><li><span lang=\"en\">A caution, not a difference to learn: StatPearls contradicts itself. Under its Anatomy heading it lists the lateral pterygoid among the muscles that close the jaw and the medial pterygoid among those that open it. Its Muscles section says instead that &#x27;The internal pterygoid muscle elevates and protrudes the mandible&#x27; and that the external pterygoid &#x27;pulls the condyle forward in the opening phase of the mouth&#x27; (it adds that the muscle pulls the disc forward and medially in the closing phase). The chapter and Physiopedia give the actions of the Muscles section (lateral pterygoid opens and protrudes; medial pterygoid closes); TeachMeAnatomy&#x27;s joint page gives the lateral pterygoid protrusion and the medial pterygoid closing.</span><span class=\"translation\" lang=\"zh-Hans\">这一条是提醒，不是要记的分歧：StatPearls 自相矛盾。它在“解剖”标题下把翼外肌列为闭口肌、把翼内肌列为张口肌；它的“肌肉”一节却说翼内肌“上提并前伸下颌”，翼外肌“在张口阶段把髁突拉向前”（并说该肌在闭口阶段把关节盘拉向前内侧）。章节和 Physiopedia 给出的是“肌肉”一节的作用（翼外肌张口和前伸；翼内肌闭口）；TeachMeAnatomy 的关节页说翼外肌负责前伸、翼内肌参与闭口。</span></li></ul>",
+     "md": "- Joint type: the chapter, all four Physiopedia pages and StatPearls call it ginglymoarthrodial (StatPearls also 'a diarthrosis'). Kenhub calls it a 'hinge type synovial joint', a label that leaves out the glide, though its text gives the upper compartment translational movements. TeachMeAnatomy gives no type.<br>关节类型：章节、Physiopedia 的全部四页和 StatPearls 都称它为屈戌滑动关节（StatPearls 另称“动关节”）。Kenhub 称“铰链型滑膜关节”，这个名称没有体现滑动，不过它的正文把滑动类运动归于上腔。TeachMeAnatomy 没有给出类型。\n- Disc tissue: the chapter says dense fibrous tissue and adds that most descriptions call it fibrocartilage. Physiopedia's anatomy page ('made of fibrocartilage') and Kenhub ('composed entirely of fibrocartilage') say fibrocartilage; Physiopedia's TMJ page calls the disc 'a fibrous extension of the capsule'.<br>关节盘的组织：章节说是致密纤维组织，并补充说多数资料称为纤维软骨。Physiopedia 解剖页（“由纤维软骨构成”）和 Kenhub（“完全由纤维软骨构成”）都说是纤维软骨；Physiopedia 的 TMJ 页说关节盘是“关节囊的纤维延伸”。\n- Collateral ligaments: the chapter, StatPearls and Physiopedia's TMJ page tie the disc to the medial and lateral poles of the condyle (StatPearls: 'It serves to anchor the disk to the condyle'). Physiopedia's anatomy page says they 'connect the articular disc to the joint capsule'. Kenhub says the disc attaches to the inside of the capsule and does not describe these ligaments.<br>侧副韧带：章节、StatPearls 和 Physiopedia 的 TMJ 页都说它们把关节盘系在髁突的内外极上（StatPearls：“它把关节盘固定在髁突上”）。Physiopedia 解剖页说它们“把关节盘连到关节囊”。Kenhub 说关节盘附着在关节囊内面，没有描述这些韧带。\n- What the lateral ligament limits: the chapter, Kenhub (together with the postglenoid tubercle) and TeachMeAnatomy say it prevents posterior dislocation. Physiopedia's anatomy page says it 'restricts jaw closure and mandible retraction, thus protecting the retro-discal tissues'. Physiopedia's biomechanics page says it helps 'to prevent the jaw from dislocating forwards', the opposite direction. Physiopedia's TMJ page splits it into an outer oblique and an inner horizontal part.<br>外侧韧带限制什么：章节、Kenhub（与关节后结节一起）和 TeachMeAnatomy 都说它防止后脱位。Physiopedia 解剖页说它“限制闭口和下颌后缩，从而保护盘后组织”。Physiopedia 生物力学页说它帮助“防止下颌向前脱位”，方向正好相反。Physiopedia 的 TMJ 页把它分成外层（浅层）斜行部和内层（深层）水平部。\n- The two ligaments at a distance: the chapter, StatPearls and Physiopedia give them check jobs (about 10 degrees of opening; protrusion). Kenhub says they 'do not provide significant support for the joint', though the sphenomandibular ligament serves as a 'swinging hinge'. TeachMeAnatomy says the stylomandibular ligament, with the facial muscles, 'supports the weight of the jaw'.<br>离关节稍远的两条韧带：章节、StatPearls 和 Physiopedia 都说它们起限制作用（张口约 10 度；前伸）。Kenhub 说它们“对关节没有明显的支持作用”，但蝶下颌韧带起“摆动铰链”的作用。TeachMeAnatomy 说茎突下颌韧带与面部肌一起“承托下颌的重量”。\n- More ligaments: the chapter lists three. StatPearls and Physiopedia's anatomy page add the pterygomandibular ligament ('limits excessive jaw movements'); StatPearls also adds the Pinto ligament, which it also calls the malleolomandibular or discomalleolar ligament. Physiopedia's TMJ page adds two 'otomandibular ligaments' from the malleus: the discomalleolar ligament, to the medial retrodiscal tissue (by name, the same ligament as StatPearls' Pinto ligament), and the anterior malleolar ligament, which 'connects with the lingula of the mandible via the sphenomandibular ligament'.<br>更多的韧带：章节列了三条。StatPearls 和 Physiopedia 解剖页另加翼下颌韧带（“限制下颌过度运动”）；StatPearls 还加了 Pinto 韧带（StatPearls 又称它为锤下颌韧带或盘锤韧带）。Physiopedia 的 TMJ 页加了两条起自锤骨的“耳下颌韧带”：盘锤韧带，连到盘后组织内侧（按名称，与 StatPearls 的 Pinto 韧带是同一条）；以及锤骨前韧带，“经蝶下颌韧带与下颌小舌相连”。\n- Compartments and movements: the chapter, Kenhub and Physiopedia give the lower compartment rotation and the upper compartment translation. TeachMeAnatomy, and Kenhub in its movement lists, also pair whole movements with the compartments: the upper part with protrusion and retraction (Kenhub adds left and right lateral deviation) and the lower part with elevation and depression, though Kenhub adds that 'In most cases, both rotation and translation occur simultaneously'. By the chapter's account a full opening uses both compartments.<br>关节腔与运动：章节、Kenhub 和 Physiopedia 都说下腔转动、上腔滑动。TeachMeAnatomy 以及 Kenhub 的运动列表还把整个运动分给两个腔：上部负责前伸和后缩（Kenhub 还加上向左、向右的侧方偏移），下部负责上提和下降，不过 Kenhub 也说“多数情况下转动和滑动同时发生”。按章节的说法，完全张口要用到两个腔。\n- Order of closing: Physiopedia's movement page gives 'posterior translation followed by posterior rotation'; its biomechanics page starts closing with a rotation (rotation, then translation, then rotation again). The chapter says only that both condyles glide back and rotate closed.<br>闭口的顺序：Physiopedia 运动页说“先向后滑动，再向后转动”；它的生物力学页则说闭口先转动（先转动，再滑动，最后再转动）。章节只说两侧髁突向后滑回并转回。\n- Rest position: the chapter and two Physiopedia pages say the teeth are apart. Physiopedia's movement page says retraction ends 'when the jaw returns to its resting position, with the teeth in contact'. The same page says closing 'ends with teeth contact, which provides the most stable position for the TMJ', without calling it close-packed.<br>休息位：章节和 Physiopedia 的两页都说牙齿分开。Physiopedia 的运动页却说后缩“在下颌回到休息位、牙齿接触时”结束。同一页说闭口“以牙齿接触结束，这是颞下颌关节最稳定的位置”，但没有称之为紧张位。\n- Opening range: the chapter and Physiopedia's biomechanics page give about 40 to 50 mm. Physiopedia's movement page says 'approximately 50mm on average' and puts the end of the second phase at 'around 60mm'.<br>张口度：章节和 Physiopedia 生物力学页给出约 40～50 mm。Physiopedia 运动页说“平均约 50 mm”，并把第二阶段的终点放在“约 60 mm”。\n- Nerve supply of the capsule: the chapter gives the auriculotemporal nerve to the posterior and lateral capsule and the masseteric nerve to the anterior capsule. Physiopedia's anatomy page gives the masseteric nerve the 'anterolateral portion' and the auriculotemporal nerve the 'lateral area'.<br>关节囊的神经：章节说耳颞神经管后部和外侧部，咬肌神经管前部。Physiopedia 解剖页说咬肌神经管“前外侧部”，耳颞神经管“外侧区”。\n- A caution, not a difference to learn: StatPearls contradicts itself. Under its Anatomy heading it lists the lateral pterygoid among the muscles that close the jaw and the medial pterygoid among those that open it. Its Muscles section says instead that 'The internal pterygoid muscle elevates and protrudes the mandible' and that the external pterygoid 'pulls the condyle forward in the opening phase of the mouth' (it adds that the muscle pulls the disc forward and medially in the closing phase). The chapter and Physiopedia give the actions of the Muscles section (lateral pterygoid opens and protrudes; medial pterygoid closes); TeachMeAnatomy's joint page gives the lateral pterygoid protrusion and the medial pterygoid closing.<br>这一条是提醒，不是要记的分歧：StatPearls 自相矛盾。它在“解剖”标题下把翼外肌列为闭口肌、把翼内肌列为张口肌；它的“肌肉”一节却说翼内肌“上提并前伸下颌”，翼外肌“在张口阶段把髁突拉向前”（并说该肌在闭口阶段把关节盘拉向前内侧）。章节和 Physiopedia 给出的是“肌肉”一节的作用（翼外肌张口和前伸；翼内肌闭口）；TeachMeAnatomy 的关节页说翼外肌负责前伸、翼内肌参与闭口。"
+    },
+    {
+     "t": "h3",
+     "en": "Self-test",
+     "zh": "自测"
+    },
+    {
+     "t": "p",
+     "en": "Scroll the tables and figure 02 out of sight. Answer each question before you open it; for the last one, use figure 03.",
+     "zh": "把表格和图 02 滑出屏幕。每题先自己答，再展开看答案；最后一题看图 03。"
+    },
+    {
+     "t": "fig",
+     "n": "03",
+     "en": "Self-test: the drawing of figure 02 with letters A to U in place of the numbers, without the list of structure names, and with the legend no longer naming the tissue on the joint surfaces (question 2 asks for it). The answers are in the last question below.",
+     "zh": "自测：图 02 的同一张图，数字换成字母 A 到 U，去掉结构名称列表，图例也不再写出关节面覆盖组织的名称（第 2 题要问）。答案在下面最后一题。"
+    },
+    {
+     "t": "quiz",
+     "items": [
+      [
+       "Choice: the temporomandibular joint is (a) a fibrous joint, (b) a synovial plane joint, (c) a synovial joint that both hinges and glides, (d) a cartilaginous joint.",
+       "选择：颞下颌关节是（a）纤维连结（b）滑膜平面关节（c）既做铰链运动又滑动的滑膜关节（d）软骨连结。",
+       "(c) A ginglymoarthrodial joint (chapter; Physiopedia; StatPearls). Kenhub calls it a 'hinge type synovial joint'.",
+       "（c）屈戌滑动关节（章节；Physiopedia；StatPearls）。Kenhub 称“铰链型滑膜关节”。"
+      ],
+      [
+       "Fill in: the joint surfaces are covered by ______, not by ______ cartilage as in most synovial joints.",
+       "填空：关节面覆盖的是 ______，而不是多数滑膜关节那样的 ______ 软骨。",
+       "Fibrocartilage; hyaline (chapter; TeachMeAnatomy; Kenhub).",
+       "纤维软骨；透明（章节；TeachMeAnatomy；Kenhub）。"
+      ],
+      [
+       "Fill in: the disc has a thick ______ band of about ___ mm, a thick ______ band of about ___ mm, and a thinner ______ zone between them.",
+       "填空：关节盘有约 ___ mm 厚的 ______ 带、约 ___ mm 厚的 ______ 带，以及两者之间较薄的 ______ 带。",
+       "Anterior, about 2 mm; posterior, about 3 mm; intermediate (chapter 1.2).",
+       "前带约 2 mm；后带约 3 mm；中间带（章节 1.2）。"
+      ],
+      [
+       "Choice: the condyle rotates like a hinge in (a) the upper compartment, between the disc and the temporal bone, (b) the lower compartment, between the disc and the condyle.",
+       "选择：髁突像铰链一样转动发生在（a）上腔，即关节盘与颞骨之间（b）下腔，即关节盘与髁突之间。",
+       "(b) The lower compartment; the disc and condyle glide together in the upper one (chapter; Kenhub; Physiopedia).",
+       "（b）下腔；关节盘和髁突一起滑动发生在上腔（章节；Kenhub；Physiopedia）。"
+      ],
+      [
+       "Fill in: behind the disc, the posterior band continues into the ______ (also called the ______ zone), which is rich in blood vessels and nerves.",
+       "填空：在关节盘后方，后带延续为 ______（也叫 ______ 区），富含血管和神经。",
+       "Retrodiscal tissue; bilaminar. It is a common source of joint pain (chapter 1.2).",
+       "盘后组织；双板。它是关节疼痛的常见来源（章节 1.2）。"
+      ],
+      [
+       "Fill in: the collateral ligaments tie the medial and lateral edges of the disc to the ______ of the condyle, so the disc ______.",
+       "填空：侧副韧带把关节盘的内外缘系在髁突的 ______ 上，所以关节盘 ______。",
+       "Medial and lateral poles; travels with the condyle (chapter; StatPearls). Physiopedia's anatomy page ties them to the capsule instead.",
+       "内外极；跟随髁突移动（章节；StatPearls）。Physiopedia 解剖页则说它们连到关节囊。"
+      ],
+      [
+       "Fill in: the capsule runs from the margins of the ______ and the ______ down to the ______. It is thin and loose ______, and thick on the ______ side.",
+       "填空：关节囊上起 ______ 和 ______ 的边缘，下止于 ______。它 ______ 薄而松，______ 侧增厚。",
+       "Mandibular fossa and articular tubercle; neck of the mandible; in front and behind; lateral, where it forms the lateral ligament (chapter 1.2).",
+       "下颌窝和关节结节；下颌颈；前后部；外，在那里形成外侧韧带（章节 1.2）。"
+      ],
+      [
+       "Fill in: the lateral ligament runs from the ______ at the root of the zygomatic arch to the ______ of the neck of the mandible, and limits ______ movement of the condyle.",
+       "填空：外侧韧带从颧弓根部的 ______ 连到下颌颈的 ______，限制髁突向 ______ 移动。",
+       "Articular tubercle; lateral and posterior border; backward. It helps prevent posterior dislocation (chapter; Kenhub; TeachMeAnatomy).",
+       "关节结节；外侧缘和后缘；后。它帮助防止后脱位（章节；Kenhub；TeachMeAnatomy）。"
+      ],
+      [
+       "Choice: the sphenomandibular ligament runs (a) from the styloid process to the angle of the mandible, (b) from the spine of the sphenoid to the lingula, (c) from the articular tubercle to the neck of the mandible, (d) from the malleus to the retrodiscal tissue.",
+       "选择：蝶下颌韧带（a）从茎突到下颌角（b）从蝶骨棘到下颌小舌（c）从关节结节到下颌颈（d）从锤骨到盘后组织。",
+       "(b) Spine of the sphenoid to the lingula; a remnant of Meckel's cartilage that limits excessive forward translation once the mouth has opened more than about 10 degrees (chapter). (a) is the stylomandibular ligament, (c) the lateral ligament.",
+       "（b）蝶骨棘至下颌小舌；它是 Meckel 软骨的残余，张口超过约 10 度后限制髁突过度向前滑动（章节）。（a）是茎突下颌韧带，（c）是外侧韧带。"
+      ],
+      [
+       "Fill in: the stylomandibular ligament is a thickening of the ______ fascia, and it limits excessive ______ of the mandible.",
+       "填空：茎突下颌韧带是 ______ 筋膜的增厚部，限制下颌骨过度 ______。",
+       "Parotid; protrusion (chapter; StatPearls). Physiopedia's anatomy page gives only the protrusion.",
+       "腮腺；前伸（章节；StatPearls）。Physiopedia 解剖页只提到前伸。"
+      ],
+      [
+       "Fill in: in stage 1 of opening the condyle ______ in the ______ compartment, giving about the first ___ mm; in stage 2 the condyle and disc ______ forward along the slope of the ______.",
+       "填空：张口第一阶段，髁突在 ______ 腔 ______，大约提供最初 ___ mm；第二阶段，髁突和关节盘沿 ______ 的斜面向前 ______。",
+       "Rotates; lower; 20 mm; glide (translate); articular tubercle. Rotation continues during stage 2 (chapter 3.2).",
+       "下；转动；20 mm；关节结节；滑动。第二阶段转动仍在继续（章节 3.2）。"
+      ],
+      [
+       "Choice: as the chin moves to the left, the left condyle (a) glides forward and medially, (b) spins in place, (c) glides backward, (d) stays still while only the right one moves.",
+       "选择：颏部向左移动时，左侧髁突（a）向前内侧滑动（b）原地旋转（c）向后滑动（d）不动，只有右侧动。",
+       "(b) It spins in place; the right condyle glides forward and medially (chapter 3.1). Physiopedia's biomechanics page has this condyle rotate over its vertical axis, with a transversal displacement of about 0.9 mm, so not exactly in place.",
+       "（b）原地旋转；右侧髁突向前内侧滑动（章节 3.1）。Physiopedia 生物力学页说这一侧髁突绕它的垂直轴转动，同时有约 0.9 mm 的横向移位，所以并非完全停在原地。"
+      ],
+      [
+       "Fill in: Physiopedia's anatomy page places the rotation of opening in the ______ plane, and protraction and retraction in a ______ plane.",
+       "填空：Physiopedia 解剖页把张口时的转动放在 ______ 面，把前伸和后缩放在 ______ 面。",
+       "Sagittal; horizontal. The same page and the biomechanics page put the glide (translation) in the sagittal plane. No page opened names a side-to-side axis through the two condyles; that axis is our reading.",
+       "矢状；水平。同一页和生物力学页又把滑动（平移）放在矢状面。打开的网页都没有写明穿过两侧髁突的左右轴；那条轴是我们的解读。"
+      ],
+      [
+       "Fill in: in the rest position the lips are ______ and the teeth ______ (about ___ mm); in the close-packed position the teeth are ______.",
+       "填空：休息位时双唇 ______，牙齿 ______（约 ___ mm）；紧张位时牙齿 ______。",
+       "Together; slightly apart; 2 mm; tightly clenched (chapter 3.4; Physiopedia). No source opened names a loose-packed position for this joint.",
+       "闭合；略分开；2 mm；紧咬（章节 3.4；Physiopedia）。打开的来源都没有给这个关节写明松弛位。"
+      ],
+      [
+       "Choice: the posterior and lateral parts of the capsule are supplied by (a) the masseteric nerve, (b) the auriculotemporal nerve, (c) the facial nerve, (d) the lingual nerve.",
+       "选择：关节囊的后部和外侧部由（a）咬肌神经（b）耳颞神经（c）面神经（d）舌神经 支配。",
+       "(b) The auriculotemporal nerve; the masseteric nerve supplies the anterior capsule. Both are branches of the mandibular nerve (chapter 1.2).",
+       "（b）耳颞神经；咬肌神经管前部。两者都是下颌神经的分支（章节 1.2）。"
+      ],
+      [
+       "Label: name structures A to U in figure 03. A–N are in panel A, O–U in panel B.",
+       "看图标注：说出图 03 中 A 到 U 各是什么结构。A–N 在 A 图，O–U 在 B 图。",
+       "A Mandibular fossa · B Upper joint compartment (gliding) · C Disc, posterior band · D Disc, intermediate zone · E Disc, anterior band · F Articular tubercle · G Lower joint compartment (hinge) · H Head of the mandible (condyle) · I Neck of the mandible · J Retrodiscal tissue (bilaminar zone) · K Postglenoid tubercle · L External acoustic meatus · M Lateral pterygoid, superior head · N Lateral pterygoid, inferior head · O Capsule · P Lateral (temporomandibular) ligament · Q Stylomandibular ligament · R Sphenomandibular ligament · S Styloid process · T Articular tubercle (the same structure as F, seen from the side) · U Angle of the mandible.",
+       "A 下颌窝 · B 关节上腔（滑动）· C 关节盘后带 · D 关节盘中间带 · E 关节盘前带 · F 关节结节 · G 关节下腔（铰链）· H 下颌头（髁突）· I 下颌颈 · J 盘后组织（双板区）· K 关节后结节 · L 外耳道 · M 翼外肌上头 · N 翼外肌下头 · O 关节囊 · P 外侧韧带（颞下颌韧带）· Q 茎突下颌韧带 · R 蝶下颌韧带 · S 茎突 · T 关节结节（与 F 是同一结构，从侧面看）· U 下颌角。"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "en": "Pronunciation",
+     "zh": "读音"
+    },
+    {
+     "t": "pron_table",
+     "terms": [
+      "Temporomandibular joint",
+      "Synovial joint",
+      "Ginglymoarthrodial joint",
+      "Fibrocartilage",
+      "Articular disc",
+      "Retrodiscal tissue",
+      "Collateral ligament",
+      "Joint capsule",
+      "Lateral ligament",
+      "Sphenomandibular ligament",
+      "Stylomandibular ligament",
+      "Mandibular fossa",
+      "Articular tubercle",
+      "Postglenoid tubercle",
+      "Head of the mandible",
+      "Condyle",
+      "Lateral pterygoid",
+      "Depression",
+      "Elevation",
+      "Protrusion",
+      "Retrusion",
+      "Lateral excursion",
+      "Rotation",
+      "Translation",
+      "Sagittal plane",
+      "Horizontal plane",
+      "Vertical axis",
+      "Close-packed position",
+      "Loose-packed position"
+     ],
+     "zh_map": {
+      "Temporomandibular joint": "颞下颌关节",
+      "Synovial joint": "滑膜关节",
+      "Ginglymoarthrodial joint": "屈戌滑动关节",
+      "Fibrocartilage": "纤维软骨",
+      "Articular disc": "关节盘",
+      "Retrodiscal tissue": "盘后组织（双板区）",
+      "Collateral ligament": "侧副韧带",
+      "Joint capsule": "关节囊",
+      "Lateral ligament": "外侧韧带（颞下颌韧带）",
+      "Sphenomandibular ligament": "蝶下颌韧带",
+      "Stylomandibular ligament": "茎突下颌韧带",
+      "Mandibular fossa": "下颌窝",
+      "Articular tubercle": "关节结节",
+      "Postglenoid tubercle": "关节后结节",
+      "Head of the mandible": "下颌头",
+      "Condyle": "髁突",
+      "Lateral pterygoid": "翼外肌",
+      "Depression": "下降（张口）",
+      "Elevation": "上提（闭口）",
+      "Protrusion": "前伸",
+      "Retrusion": "后缩",
+      "Lateral excursion": "侧方运动",
+      "Rotation": "转动",
+      "Translation": "滑动（平移）",
+      "Sagittal plane": "矢状面",
+      "Horizontal plane": "水平面",
+      "Vertical axis": "垂直轴",
+      "Close-packed position": "紧张位",
+      "Loose-packed position": "松弛位"
+     }
+    },
+    {
+     "t": "chapter_link"
+    },
+    {
+     "t": "sources",
+     "end": true,
+     "note": "Chapter 01 takes every fact about the paper from this week's paper record (daily/papers/schiffman-2014-dc-tmd), based on the PubMed Central author manuscript, read through a tool that quotes only short passages, so long sentences were read in pieces; Tables 2 and 3 (images) were not read. The interval widths, the lower-limit comparison, the predictive-value example and the patient wording are ours, and the text says so each time; the PHQ-4 point refers back to Tuesday's pack. Chapter 02 keeps the joint facts of this week's chapter (library/tmj, sections 1.2, 3.1, 3.2, 3.4, 4.2, 4.3 and 5.2) and checks them against the seven anatomy pages listed here, each opened for this pack and named where it is used; the side-to-side axis for opening, the horizontal plane of lateral excursion and the note on the loose-packed position are our reading. 01 章关于论文的内容全部取自本周论文记录（daily/papers/schiffman-2014-dc-tmd），依据 PubMed Central 上的作者稿，用一个只能引用短段落的工具阅读，长句是分段读完的；表 2 和表 3（图片）没有读到。区间宽度、下限与目标的比较、预测值的例子和对患者的说法是我们的，正文每处都已注明；PHQ-4 一条引自周二的学习包。02 章保留本周章节（library/tmj，1.2、3.1、3.2、3.4、4.2、4.3 和 5.2 节）的关节事实，并与这里列出的七个解剖网页核对，每个网页都为本包实际打开，用到时都注明了来源；张口的左右轴、侧方运动的水平面和关于松弛位的说明是我们的解读。"
+    }
+   ]
+  }
+ ]
+}
