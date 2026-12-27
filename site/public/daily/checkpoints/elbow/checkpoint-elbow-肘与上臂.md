@@ -634,7 +634,7 @@ The two pronators lie on the front of the forearm: pronator teres crosses obliqu
 
 <details><summary>Answer 答案</summary>
 
-The [humeral head](http://127.0.0.1:5178/?term=humeral-head) originates from the medial epicondyle through the common flexor tendon and from the medial supracondylar ridge just above it; the ulnar head originates from the medial side of the coronoid process of the ulna. The muscle inserts onto the middle of the lateral surface of the radius (pronator tuberosity), distal to the insertion of supinator. It is supplied by the median nerve (C6–C7). It pronates the forearm and assists flexion of the elbow.<br>肱头经屈肌总腱起自内上髁，并起自其上方的内侧髁上嵴；尺头起自尺骨冠突内侧。它止于桡骨外侧面中部（旋前肌粗隆），在旋后肌止点的远侧。它由正中神经（C6–C7）支配。它使前臂旋前，并协助屈肘。
+The humeral head originates from the medial epicondyle through the common flexor tendon and from the medial supracondylar ridge just above it; the ulnar head originates from the medial side of the coronoid process of the ulna. The muscle inserts onto the middle of the lateral surface of the radius (pronator tuberosity), distal to the insertion of supinator. It is supplied by the median nerve (C6–C7). It pronates the forearm and assists flexion of the elbow.<br>肱头经屈肌总腱起自内上髁，并起自其上方的内侧髁上嵴；尺头起自尺骨冠突内侧。它止于桡骨外侧面中部（旋前肌粗隆），在旋后肌止点的远侧。它由正中神经（C6–C7）支配。它使前臂旋前，并协助屈肘。
 
 [Reread · 回到章节：Part 01 Anatomy: 1.5 Muscles that rotate the forearm: muscle record, Pronator teres · 01 解剖基础：1.5 旋转前臂的肌：肌肉记录，旋前圆肌](https://guiguisqwd.github.io/dpt-study/topics/elbow/index.html#muscle-pronator-teres)
 
@@ -676,7 +676,7 @@ Pronator quadratus originates from the anterior surface of the distal part of th
 
 <details><summary>Answer 答案</summary>
 
-They are pronator teres and supinator. The median nerve leaves the cubital fossa between the [humeral head](http://127.0.0.1:5178/?term=humeral-head) and the ulnar head of pronator teres. Supinator wraps around the proximal radius in a superficial and a deep layer; the deep branch of the radial nerve passes between the two layers and comes out as the posterior interosseous nerve. Both passages are sites of nerve entrapment.<br>是旋前圆肌和旋后肌。正中神经从旋前圆肌的肱头和尺头之间离开肘窝。旋后肌分浅、深两层包绕桡骨近端；桡神经深支从两层之间穿过，出来后称骨间后神经。这两处都是神经卡压的部位。
+They are pronator teres and supinator. The median nerve leaves the cubital fossa between the humeral head and the ulnar head of pronator teres. Supinator wraps around the proximal radius in a superficial and a deep layer; the deep branch of the radial nerve passes between the two layers and comes out as the posterior interosseous nerve. Both passages are sites of nerve entrapment.<br>是旋前圆肌和旋后肌。正中神经从旋前圆肌的肱头和尺头之间离开肘窝。旋后肌分浅、深两层包绕桡骨近端；桡神经深支从两层之间穿过，出来后称骨间后神经。这两处都是神经卡压的部位。
 
 [Reread · 回到章节：Part 01 Anatomy: 1.5 Muscles that rotate the forearm · 01 解剖基础：1.5 旋转前臂的肌](https://guiguisqwd.github.io/dpt-study/topics/elbow/index.html#anatomy)
 
@@ -1473,7 +1473,7 @@ Supinator works alone in slow, unresisted turning and when the elbow is straight
 
 <details><summary>Answer 答案</summary>
 
-Pronator quadratus is described as the primary pronator; pronator teres adds force and also assists elbow flexion. To test pronator quadratus by itself, resist pronation with the elbow fully flexed, which slackens the [humeral head](http://127.0.0.1:5178/?term=humeral-head) of pronator teres.<br>旋前方肌被描述为主要旋前肌；旋前圆肌加力，并协助屈肘。要单独检查旋前方肌，就在肘完全屈曲位做抗阻旋前，此时旋前圆肌肱头松弛。
+Pronator quadratus is described as the primary pronator; pronator teres adds force and also assists elbow flexion. To test pronator quadratus by itself, resist pronation with the elbow fully flexed, which slackens the humeral head of pronator teres.<br>旋前方肌被描述为主要旋前肌；旋前圆肌加力，并协助屈肘。要单独检查旋前方肌，就在肘完全屈曲位做抗阻旋前，此时旋前圆肌肱头松弛。
 
 [Reread · 回到章节：Part 03 Movement: 3.3 Pronation and supination, table of muscles · 03 运动：3.3 旋前与旋后，肌肉表格](https://guiguisqwd.github.io/dpt-study/topics/elbow/index.html#movement)
 

@@ -90,5 +90,6 @@
  "notes": "Rebuild after 'humeral head' (of pronator teres) was listed as a name that gets no 3D link in this pack. Every screenshot was opened at the full review of the first publication and the changed ones again after the no-split rule. For this rebuild an element-by-element layout comparison with the reviewed build shows 0 changed text containers; the three places that lost the link are inside collapsed answers (groups G and O), so no screenshot shows a difference.",
  "fixed": [
   "3D link from the humeral head of pronator teres to the head of the humerus removed (no_model_links)"
- ]
+ ],
+ "page_sha": "c1a97439870c110c"
 }

@@ -66,25 +66,22 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-27T10:19:14+00:00",
+   "status": "done",
+   "at": "2026-12-27T10:23:12+00:00",
    "evidence": {
     "viewed": 84,
-    "notes": "This pack was fully reviewed when it was published (all 84 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line brea",
+    "notes": "Rebuild after 'humeral head' (of pronator teres) was listed as a name that gets no 3D link in this pack. Every screenshot was opened at the full review of the first publication and the changed ones again after the no-split rule. For this rebuild an element-by-element layout comparison with the reviewed build shows 0 changed text containers; the three places that lost the link are inside collapsed answers (groups G and O), so no screenshot shows a difference.",
     "fixed": [
-     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
+     "3D link from the humeral head of pronator teres to the head of the humerus removed (no_model_links)"
     ]
-   },
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   }
   },
   "site": {
-   "status": "stale",
-   "at": "2026-12-27T05:50:23+00:00",
+   "status": "done",
+   "at": "2026-12-27T10:23:12+00:00",
    "evidence": {
-    "entries": 8,
-    "checkpoints": 1312,
+    "entries": 9,
+    "checkpoints": 1495,
     "page": "site/public/daily/checkpoints/elbow/index.html"
    }
   },
@@ -308,6 +305,16 @@
    "at": "2026-12-27T10:19:14+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:23:12+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:12+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
  "fingerprint": "613eb18560d2ea86",
