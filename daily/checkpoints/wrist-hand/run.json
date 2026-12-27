@@ -77,10 +77,10 @@
    }
   },
   "publish": {
-   "status": "stale",
-   "at": "2026-12-27T05:49:44+00:00",
+   "status": "done",
+   "at": "2026-12-27T10:23:18+00:00",
    "evidence": {
-    "commit": "6f96a482290fb2f026ea6c738717b29bdecfe725",
+    "commit": "a66159a84815096ae7a1bd2942947788128dfb4c",
     "pushed_to": "origin/main",
     "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/wrist-hand/index.html"
    }
@@ -251,9 +251,14 @@
    "at": "2026-12-27T10:23:16+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:18+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "0c9e1ab951250a51",
  "out": "checkpoint-wrist-hand-腕与手",
- "finished": "2026-12-27T05:49:44+00:00"
+ "finished": "2026-12-27T10:23:18+00:00"
 }
