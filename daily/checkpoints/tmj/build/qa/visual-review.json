@@ -90,5 +90,6 @@
  "notes": "This pack was fully reviewed when it was published (all 84 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line breaks, box position and width): 0 of 84 images contain an element that changed; in 0 of them a line break moved. No line break moved in visible text or in a table. A second rebuild extended the range rule to Chinese lines; the comparison with the reopened build shows no change at all. All remaining images have the same text, line breaks and boxes as the set reviewed before. A word-level check of the built page finds no IPA word and no range laid out on two lines at 1440 px or 390 px.",
  "fixed": [
   "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
- ]
+ ],
+ "page_sha": "c4deb4f3fa09500a"
 }
