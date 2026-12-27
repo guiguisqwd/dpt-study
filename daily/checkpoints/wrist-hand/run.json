@@ -1,0 +1,200 @@
+{
+ "chapter": "wrist-hand",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T05:42:09+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/wrist-hand/checkpoints.json",
+    "fingerprint": "76ccf38bb159fff0"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T05:42:09+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/wrist-hand/content.json",
+    "groups": 35,
+    "checkpoints": 218
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T05:42:09+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T05:42:09+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T05:42:09+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-wrist-hand-腕与手",
+    "chapters": 35,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [
+     "biceps-brachii",
+     "humeral-head",
+     "humerus"
+    ],
+    "html_bytes": 773600,
+    "chapter": "wrist-hand"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T05:42:59+00:00",
+   "evidence": {
+    "say_buttons": 284,
+    "mobile_scroll_width": 390,
+    "views": 124
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T05:49:40+00:00",
+   "evidence": {
+    "viewed": 124,
+    "notes": "First review: all 124 images opened in list order (PASS). Because that reviewer could no longer see groups A–L and AC–AI when writing notes, those 68 images were opened again at full size by two more reviewers with a note per group: one defect found, an IPA word split before a stress mark in a pronunciation table (chapter-part-h-3.png; the same split in groups P, Q, W and AI). Judged and left: the last group ends with Sources and the done button and has no Next line (same as every published pack",
+    "fixed": [
+     "IPA words split before a stress mark in pronunciation tables (groups H, P, Q, W, AI): fixed by the render rule, changed images reopened"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T05:49:40+00:00",
+   "evidence": {
+    "entries": 8,
+    "checkpoints": 1312,
+    "page": "site/public/daily/checkpoints/wrist-hand/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-27T05:07:22+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:07:22+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:07:22+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:07:22+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:07:23+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:08:21+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:08:21+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:30:51+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:30:51+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:30:51+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:30:51+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:30:51+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:31:41+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:31:41+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:42:09+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:42:09+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:42:09+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:42:09+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:42:09+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:42:59+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:42:59+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:49:40+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:49:40+00:00",
+   "step": "site",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "76ccf38bb159fff0",
+ "out": "checkpoint-wrist-hand-腕与手"
+}

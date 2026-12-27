@@ -852,6 +852,170 @@
    "path": "daily/checkpoints/knee/index.html",
    "md": "daily/checkpoints/knee/checkpoint-knee-膝与大腿.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/knee/index.html"
+  },
+  {
+   "chapter": "wrist-hand",
+   "chapter_name": "Wrist and hand 腕与手",
+   "out": "checkpoint-wrist-hand-腕与手",
+   "title": {
+    "zh": "腕与手：218 个 checkpoint",
+    "en": "Wrist and hand: 218 checkpoints"
+   },
+   "groups": [
+    [
+     "Radius, ulna, metacarpals",
+     "桡尺骨远端与掌骨"
+    ],
+    [
+     "Carpal bones",
+     "腕骨"
+    ],
+    [
+     "Wrist and hand joints",
+     "腕和手的关节"
+    ],
+    [
+     "Ligaments and TFCC",
+     "韧带与 TFCC"
+    ],
+    [
+     "Carpal tunnel, ulnar canal",
+     "腕管与腕尺管"
+    ],
+    [
+     "Extensor compartments, snuffbox",
+     "骨纤维管与鼻烟窝"
+    ],
+    [
+     "Wrist flexors",
+     "屈腕肌"
+    ],
+    [
+     "Digit flexors",
+     "屈指屈拇长肌"
+    ],
+    [
+     "Superficial extensors",
+     "浅层伸肌"
+    ],
+    [
+     "Deep extensors",
+     "深层伸肌"
+    ],
+    [
+     "Thenar, adductor pollicis",
+     "鱼际肌与拇收肌"
+    ],
+    [
+     "Hypothenar muscles",
+     "小鱼际肌"
+    ],
+    [
+     "Lumbricals and interossei",
+     "蚓状肌与骨间肌"
+    ],
+    [
+     "Expansion and pulleys",
+     "腱膜与滑车"
+    ],
+    [
+     "Levels and plan",
+     "节段与神经布局"
+    ],
+    [
+     "Median nerve",
+     "正中神经"
+    ],
+    [
+     "Ulnar nerve",
+     "尺神经"
+    ],
+    [
+     "Radial nerve",
+     "桡神经"
+    ],
+    [
+     "Skin maps",
+     "手部皮肤两张图"
+    ],
+    [
+     "Muscle nerve table",
+     "肌肉神经一览"
+    ],
+    [
+     "Wrist movement",
+     "腕的运动"
+    ],
+    [
+     "Thumb movements",
+     "拇指的运动"
+    ],
+    [
+     "Fingers and grips",
+     "手指与抓握类型"
+    ],
+    [
+     "Grip and wrist",
+     "抓握与腕位"
+    ],
+    [
+     "Carpal tunnel syndrome",
+     "腕管综合征"
+    ],
+    [
+     "Carpal tunnel tests, treatment",
+     "腕管试验与处理"
+    ],
+    [
+     "Ulnar nerve lesions",
+     "尺神经损伤"
+    ],
+    [
+     "Median, radial lesions",
+     "正中、桡神经损伤"
+    ],
+    [
+     "De Quervain tenosynovitis",
+     "腱鞘炎"
+    ],
+    [
+     "Falls on the hand",
+     "伸手撑地跌倒"
+    ],
+    [
+     "TFCC injury",
+     "TFCC 损伤"
+    ],
+    [
+     "Finger tendons, fascia",
+     "手指肌腱与筋膜"
+    ],
+    [
+     "Short examination",
+     "简要检查"
+    ],
+    [
+     "Acupoints 1",
+     "腕手穴位（一）"
+    ],
+    [
+     "Acupoints 2",
+     "腕手穴位（二）"
+    ]
+   ],
+   "checkpoints": 218,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/wrist-hand/index.html",
+   "md": "daily/checkpoints/wrist-hand/checkpoint-wrist-hand-腕与手.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/wrist-hand/index.html"
   }
  ]
 }

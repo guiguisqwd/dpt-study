@@ -3,15 +3,15 @@
  "steps": {
   "author": {
    "status": "done",
-   "at": "2026-12-23T12:36:50+00:00",
+   "at": "2026-12-27T05:44:16+00:00",
    "evidence": {
     "source": "daily/checkpoints/tmj/checkpoints.json",
-    "fingerprint": "c0a4b89c5a4c13ad"
+    "fingerprint": "7e2bd6c156094cb5"
    }
   },
   "compile": {
    "status": "done",
-   "at": "2026-12-23T12:36:51+00:00",
+   "at": "2026-12-27T05:44:16+00:00",
    "evidence": {
     "content": "daily/checkpoints/tmj/content.json",
     "groups": 24,
@@ -20,19 +20,19 @@
   },
   "figures": {
    "status": "done",
-   "at": "2026-12-23T12:36:51+00:00",
+   "at": "2026-12-27T05:44:17+00:00",
    "evidence": {
     "svgs": []
    }
   },
   "validate": {
    "status": "done",
-   "at": "2026-12-23T12:36:51+00:00",
+   "at": "2026-12-27T05:44:17+00:00",
    "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
   },
   "build": {
    "status": "done",
-   "at": "2026-12-23T12:36:51+00:00",
+   "at": "2026-12-27T05:44:17+00:00",
    "evidence": {
     "date": null,
     "out": "checkpoint-tmj-头面部与颞下颌关节",
@@ -44,13 +44,13 @@
      "deltoid",
      "pectoralis-major"
     ],
-    "html_bytes": 518626,
+    "html_bytes": 527435,
     "chapter": "tmj"
    }
   },
   "qa": {
    "status": "done",
-   "at": "2026-12-23T12:37:09+00:00",
+   "at": "2026-12-27T05:44:37+00:00",
    "evidence": {
     "say_buttons": 185,
     "mobile_scroll_width": 390,
@@ -58,16 +58,19 @@
    }
   },
   "visual_review": {
-   "status": "done",
-   "at": "2026-12-23T12:40:50+00:00",
+   "status": "waiting",
+   "at": "2026-12-27T05:44:37+00:00",
    "evidence": {
     "viewed": 84,
     "notes": "Opened all 84 images in view-list order (top.png, the 82 slices of groups A to X, mobile-top.png). top.png shows the English-then-Chinese header, the pack title, the pill 'Passed · 已过关 0 / 150', the three how-to tiles and the start of group 01; only the first 10 sidebar entries fit in that 950 px view, so the count of 24 was confirmed from the page markup, not from the image. All 24 groups have a numbered heading 01 to 24 (English, Chinese beneath), a green goal box, their cards and a 'Say these",
     "fixed": []
-   }
+   },
+   "error": [
+    "no visual-review.json newer than qa.json"
+   ]
   },
   "site": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-23T12:40:50+00:00",
    "evidence": {
     "entries": 4,
@@ -76,7 +79,7 @@
    }
   },
   "publish": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-23T12:40:53+00:00",
    "evidence": {
     "commit": "6c1cf2ab52e6a27d816d012938f3baaf867199ff",
@@ -135,9 +138,79 @@
    "at": "2026-12-23T12:40:53+00:00",
    "step": "publish",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:34+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:55+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:55+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:44:16+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:16+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:17+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:17+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:17+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:37+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:37+00:00",
+   "step": "visual_review",
+   "status": "waiting"
   }
  ],
- "fingerprint": "c0a4b89c5a4c13ad",
+ "fingerprint": "7e2bd6c156094cb5",
  "out": "checkpoint-tmj-头面部与颞下颌关节",
  "finished": "2026-12-23T12:40:53+00:00"
 }

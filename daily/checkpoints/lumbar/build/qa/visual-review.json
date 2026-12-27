@@ -122,12 +122,8 @@
   "chapter-part-ah-3.png",
   "mobile-top.png"
  ],
- "notes": "All 119 screenshots of the first build were opened one by one: 34 groups, ids in order without gaps (227 checkpoints), answers collapsed, every card with its Passed button, every pronunciation row filled, no overlap or clipping. That pass found three defects, listed under fixed. After the fixes the page was rebuilt and pixel-compared with the reviewed set: 70 of 119 images identical; the 49 that differ (top.png, mobile-top.png, chapter-part-a-1.png, the pronunciation-table images, and ae-2 to ah-3, which moved up when the repeated title lines went away) were all opened again and showed no defect. Left as is: group O ids (O01…) look close to 001 in the badge font; the character 肾 is drawn from a fallback font on the screenshot machine; chapter-part-r-3.png is a 13 px sliver at a slice edge.",
+ "notes": "This pack was fully reviewed when it was published (all 119 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line breaks, box position and width): 17 of 119 images contain an element that changed; in 1 of them a line break moved (chapter-part-ag-2.png). Those 1 images were reopened at full size by a reviewer after the rebuild: every changed IPA cell breaks only between whole words, no respelled word is split, tables fit the column, cards are complete; changed ranges sit inside collapsed answers and are not visible in a screenshot. The other touched images only have table columns moved by at most 5 px with the same line breaks. A second rebuild extended the range rule to Chinese lines; the comparison with the reopened build shows changes only inside collapsed answers (chapter-part-aa-3.png, chapter-part-ad-3.png, chapter-part-ad-4.png, chapter-part-f-2.png), nothing visible. All remaining images have the same text, line breaks and boxes as the set reviewed before. A word-level check of the built page finds no IPA word and no range laid out on two lines at 1440 px or 390 px.",
  "fixed": [
-  "Seven acupoint cards (AE04, AE05, AF01–AF05) printed their title twice with different bracket width; each prints once now.",
-  "Chapter name read Chinese first in the header link and the 'Open the chapter' link; English first now.",
-  "A respelled word (LIG-uh-muhnt) was split at a hyphen across two lines in three pronunciation tables; words stay whole now.",
-  "Chinese glosses unified across pronunciation tables: Lamina 椎板, Flexion 前屈（屈曲）, Lordosis 前凸."
- ],
- "page_sha": "dfadfbbc9b7cdb69"
+  "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
+ ]
 }

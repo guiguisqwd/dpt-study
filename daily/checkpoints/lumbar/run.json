@@ -3,15 +3,15 @@
  "steps": {
   "author": {
    "status": "done",
-   "at": "2026-12-23T12:11:30+00:00",
+   "at": "2026-12-27T05:43:27+00:00",
    "evidence": {
     "source": "daily/checkpoints/lumbar/checkpoints.json",
-    "fingerprint": "46413a695f36d549"
+    "fingerprint": "11e2915cd37b1d73"
    }
   },
   "compile": {
    "status": "done",
-   "at": "2026-12-23T12:11:30+00:00",
+   "at": "2026-12-27T05:43:27+00:00",
    "evidence": {
     "content": "daily/checkpoints/lumbar/content.json",
     "groups": 34,
@@ -20,19 +20,19 @@
   },
   "figures": {
    "status": "done",
-   "at": "2026-12-23T12:11:30+00:00",
+   "at": "2026-12-27T05:43:27+00:00",
    "evidence": {
     "svgs": []
    }
   },
   "validate": {
    "status": "done",
-   "at": "2026-12-23T12:11:30+00:00",
+   "at": "2026-12-27T05:43:27+00:00",
    "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
   },
   "build": {
    "status": "done",
-   "at": "2026-12-23T12:11:30+00:00",
+   "at": "2026-12-27T05:43:28+00:00",
    "evidence": {
     "date": null,
     "out": "checkpoint-lumbar-背部与腰椎",
@@ -44,13 +44,13 @@
      "latissimus-dorsi",
      "scapula"
     ],
-    "html_bytes": 789919,
+    "html_bytes": 807944,
     "chapter": "lumbar"
    }
   },
   "qa": {
    "status": "done",
-   "at": "2026-12-23T12:12:12+00:00",
+   "at": "2026-12-27T05:44:14+00:00",
    "evidence": {
     "say_buttons": 254,
     "mobile_scroll_width": 390,
@@ -58,8 +58,8 @@
    }
   },
   "visual_review": {
-   "status": "done",
-   "at": "2026-12-23T12:16:12+00:00",
+   "status": "waiting",
+   "at": "2026-12-27T05:44:14+00:00",
    "evidence": {
     "viewed": 119,
     "notes": "All 119 screenshots of the first build were opened one by one: 34 groups, ids in order without gaps (227 checkpoints), answers collapsed, every card with its Passed button, every pronunciation row filled, no overlap or clipping. That pass found three defects, listed under fixed. After the fixes the page was rebuilt and pixel-compared with the reviewed set: 70 of 119 images identical; the 49 that differ (top.png, mobile-top.png, chapter-part-a-1.png, the pronunciation-table images, and ae-2 to ah",
@@ -69,10 +69,13 @@
      "A respelled word (LIG-uh-muhnt) was split at a hyphen across two lines in three pronunciation tables; words stay whole now.",
      "Chinese glosses unified across pronunciation tables: Lamina 椎板, Flexion 前屈（屈曲）, Lordosis 前凸."
     ]
-   }
+   },
+   "error": [
+    "no visual-review.json newer than qa.json"
+   ]
   },
   "site": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-23T12:16:12+00:00",
    "evidence": {
     "entries": 3,
@@ -81,7 +84,7 @@
    }
   },
   "publish": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-23T12:16:14+00:00",
    "evidence": {
     "commit": "8b455b36aff1947170e84e72b240bdb624847a52",
@@ -260,9 +263,79 @@
    "at": "2026-12-23T12:16:14+00:00",
    "step": "publish",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:41+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:41+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:41+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:41+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:35:41+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:30+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:30+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:43:27+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:27+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:27+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:27+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:43:28+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:14+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:14+00:00",
+   "step": "visual_review",
+   "status": "waiting"
   }
  ],
- "fingerprint": "46413a695f36d549",
+ "fingerprint": "11e2915cd37b1d73",
  "out": "checkpoint-lumbar-背部与腰椎",
  "finished": "2026-12-23T12:16:14+00:00"
 }

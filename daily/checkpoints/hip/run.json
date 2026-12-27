@@ -3,15 +3,15 @@
  "steps": {
   "author": {
    "status": "done",
-   "at": "2026-12-26T19:14:56+00:00",
+   "at": "2026-12-27T05:44:39+00:00",
    "evidence": {
     "source": "daily/checkpoints/hip/checkpoints.json",
-    "fingerprint": "82e9e3b6326e3d46"
+    "fingerprint": "ac20980a30903749"
    }
   },
   "compile": {
    "status": "done",
-   "at": "2026-12-26T19:14:56+00:00",
+   "at": "2026-12-27T05:44:39+00:00",
    "evidence": {
     "content": "daily/checkpoints/hip/content.json",
     "groups": 34,
@@ -20,19 +20,19 @@
   },
   "figures": {
    "status": "done",
-   "at": "2026-12-26T19:14:56+00:00",
+   "at": "2026-12-27T05:44:39+00:00",
    "evidence": {
     "svgs": []
    }
   },
   "validate": {
    "status": "done",
-   "at": "2026-12-26T19:14:56+00:00",
+   "at": "2026-12-27T05:44:39+00:00",
    "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
   },
   "build": {
    "status": "done",
-   "at": "2026-12-26T19:14:57+00:00",
+   "at": "2026-12-27T05:44:39+00:00",
    "evidence": {
     "date": null,
     "out": "checkpoint-hip-髋关节",
@@ -40,13 +40,13 @@
     "figure_occurrences": 0,
     "figures": [],
     "model_links": [],
-    "html_bytes": 793490,
+    "html_bytes": 811395,
     "chapter": "hip"
    }
   },
   "qa": {
    "status": "done",
-   "at": "2026-12-26T19:15:43+00:00",
+   "at": "2026-12-27T05:45:30+00:00",
    "evidence": {
     "say_buttons": 310,
     "mobile_scroll_width": 390,
@@ -54,18 +54,21 @@
    }
   },
   "visual_review": {
-   "status": "done",
-   "at": "2026-12-26T19:16:14+00:00",
+   "status": "waiting",
+   "at": "2026-12-27T05:45:30+00:00",
    "evidence": {
     "viewed": 123,
     "notes": "Opened all 123 images in view-list order (top.png, every slice of groups 01-34, mobile-top.png) and read each card and table row. top.png shows the header English first then Chinese, the title 'Hip joint: 225 checkpoints', the pill 'Passed · 已过关 0 / 225', the three how-to tiles and group 01; only the first 10 sidebar entries fit in that 950 px screenshot, so the count of 34 entries was confirmed from the built HTML nav (34 links), not by eye. Id badges run without gap or repeat in every group: A",
     "fixed": [
      "AD01 'You can' line in Chinese reworded (经它分成 -> 通过它分成) so it no longer reads like a doubled character"
     ]
-   }
+   },
+   "error": [
+    "no visual-review.json newer than qa.json"
+   ]
   },
   "site": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-26T19:16:14+00:00",
    "evidence": {
     "entries": 5,
@@ -74,7 +77,7 @@
    }
   },
   "publish": {
-   "status": "done",
+   "status": "stale",
    "at": "2026-12-26T19:16:18+00:00",
    "evidence": {
     "commit": "8624160f0a7cc2bdff9a635cbecba08bf7a652f9",
@@ -168,9 +171,79 @@
    "at": "2026-12-26T19:16:18+00:00",
    "step": "publish",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:36:58+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:49+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:37:49+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:44:39+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:30+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:45:30+00:00",
+   "step": "visual_review",
+   "status": "waiting"
   }
  ],
- "fingerprint": "82e9e3b6326e3d46",
+ "fingerprint": "ac20980a30903749",
  "out": "checkpoint-hip-髋关节",
  "finished": "2026-12-26T19:16:18+00:00"
 }

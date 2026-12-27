@@ -1,0 +1,14 @@
+{
+  "date": null,
+  "out": "checkpoint-wrist-hand-腕与手",
+  "chapters": 35,
+  "figure_occurrences": 0,
+  "figures": [],
+  "model_links": [
+    "biceps-brachii",
+    "humeral-head",
+    "humerus"
+  ],
+  "html_bytes": 773600,
+  "chapter": "wrist-hand"
+}
