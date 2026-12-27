@@ -1,0 +1,1188 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Subclavian artery",
+    "zh": "锁骨下动脉"
+   },
+   {
+    "en": "Axillary artery",
+    "zh": "腋动脉"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "Deep palmar arch",
+    "zh": "掌深弓"
+   },
+   {
+    "en": "Superficial palmar arch",
+    "zh": "掌浅弓"
+   },
+   {
+    "en": "Lateral border of the first rib",
+    "zh": "第 1 肋外侧缘"
+   },
+   {
+    "en": "Pectoralis minor (outline)",
+    "zh": "胸小肌（轮廓）"
+   },
+   {
+    "en": "Teres major",
+    "zh": "大圆肌"
+   },
+   {
+    "en": "Neck of the radius",
+    "zh": "桡骨颈"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "Lateral border of the first rib: subclavian artery becomes axillary artery.",
+    "zh": "第 1 肋外侧缘：锁骨下动脉改称腋动脉。"
+   },
+   {
+    "en": "Lower border of teres major: axillary artery becomes brachial artery.",
+    "zh": "大圆肌下缘：腋动脉改称肱动脉。"
+   },
+   {
+    "en": "Neck of the radius: brachial artery divides into the radial and ulnar arteries.",
+    "zh": "桡骨颈：肱动脉分为桡动脉和尺动脉。"
+   },
+   {
+    "en": "Axilla: artery, vein, cords of the brachial plexus and lymph nodes.",
+    "zh": "腋窝：动脉、静脉、臂丛各束和淋巴结。"
+   },
+   {
+    "en": "Medial side of the arm: brachial artery with the median nerve.",
+    "zh": "上臂内侧：肱动脉和正中神经。"
+   },
+   {
+    "en": "Cubital fossa: radial nerve, biceps tendon, brachial artery, median nerve.",
+    "zh": "肘窝：桡神经、肱二头肌腱、肱动脉、正中神经。"
+   },
+   {
+    "en": "Forearm planes: four strands, each between two muscle layers.",
+    "zh": "前臂肌间平面：四股，各走在两层肌肉之间。"
+   },
+   {
+    "en": "Wrist: carpal tunnel (median nerve) and ulnar canal (ulnar nerve and artery).",
+    "zh": "腕部：腕管（正中神经）和腕尺管（尺神经和尺动脉）。"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Subclavius",
+    "zh": "锁骨下肌"
+   },
+   {
+    "en": "Pectoralis major (outline)",
+    "zh": "胸大肌（轮廓）"
+   },
+   {
+    "en": "Axillary vein",
+    "zh": "腋静脉"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Serratus anterior",
+    "zh": "前锯肌"
+   },
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Axillary artery",
+    "zh": "腋动脉"
+   },
+   {
+    "en": "Nerves of the brachial plexus",
+    "zh": "臂丛的神经"
+   },
+   {
+    "en": "Coracobrachialis",
+    "zh": "喙肱肌"
+   },
+   {
+    "en": "Teres major",
+    "zh": "大圆肌"
+   },
+   {
+    "en": "Latissimus dorsi",
+    "zh": "背阔肌"
+   },
+   {
+    "en": "Anterior wall: pectoralis major",
+    "zh": "前壁：胸大肌"
+   },
+   {
+    "en": "pectoralis minor, clavipectoral fascia",
+    "zh": "胸小肌、锁胸筋膜"
+   },
+   {
+    "en": "Posterior wall: subscapularis",
+    "zh": "后壁：肩胛下肌"
+   },
+   {
+    "en": "teres major, latissimus dorsi",
+    "zh": "大圆肌、背阔肌"
+   },
+   {
+    "en": "Medial wall",
+    "zh": "内侧壁"
+   },
+   {
+    "en": "Humerus",
+    "zh": "肱骨"
+   },
+   {
+    "en": "Lateral wall",
+    "zh": "外侧壁"
+   },
+   {
+    "en": "Coracobrachialis, short head of biceps brachii",
+    "zh": "喙肱肌、肱二头肌短头"
+   },
+   {
+    "en": "Axillary vein, medial to the artery",
+    "zh": "腋静脉，在动脉内侧"
+   },
+   {
+    "en": "Lateral, medial and posterior cords",
+    "zh": "臂丛外侧束、内侧束和后束"
+   },
+   {
+    "en": "Axillary lymph nodes in the fat",
+    "zh": "脂肪中的腋淋巴结"
+   }
+  ]
+ },
+ "03": {
+  "oi": [
+   {
+    "muscleId": "pectoralis-major",
+    "originEn": "medial half of the clavicle; sternum and costal cartilages 1–6; sheath of rectus abdominis",
+    "originZh": "锁骨内侧半；胸骨和第 1–6 肋软骨；腹直肌鞘",
+    "insertionEn": "lateral lip of the intertubercular sulcus of the humerus",
+    "insertionZh": "肱骨结节间沟外侧唇"
+   },
+   {
+    "muscleId": "pectoralis-minor",
+    "originEn": "third to fifth ribs, near their costal cartilages",
+    "originZh": "第 3–5 肋，靠近肋软骨处",
+    "insertionEn": "medial border and superior surface of the coracoid process",
+    "insertionZh": "喙突内侧缘和上面"
+   },
+   {
+    "muscleId": "subclavius",
+    "originEn": "first rib at its junction with the costal cartilage",
+    "originZh": "第 1 肋的肋骨与肋软骨交界处",
+    "insertionEn": "groove on the inferior surface of the middle third of the clavicle",
+    "insertionZh": "锁骨中 1/3 下面的沟"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Clavicle",
+    "zh": "锁骨"
+   },
+   {
+    "en": "Clavicular head of pectoralis major",
+    "zh": "胸大肌锁骨头"
+   },
+   {
+    "en": "Sternocostal head of pectoralis major",
+    "zh": "胸大肌胸肋头"
+   },
+   {
+    "en": "Sternum",
+    "zh": "胸骨"
+   },
+   {
+    "en": "Abdominal part of pectoralis major",
+    "zh": "胸大肌腹部"
+   },
+   {
+    "en": "Subclavius",
+    "zh": "锁骨下肌"
+   },
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Intertubercular sulcus",
+    "zh": "结节间沟"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Third to fifth ribs",
+    "zh": "第 3–5 肋"
+   }
+  ]
+ },
+ "04": {
+  "oi": [
+   {
+    "muscleId": "latissimus-dorsi",
+    "originEn": "spinous processes of T7–T12, thoracolumbar fascia, posterior third of the iliac crest, ribs 9–12, inferior angle of the scapula",
+    "originZh": "T7–T12 棘突、胸腰筋膜、髂嵴后 1/3、第 9–12 肋、肩胛骨下角",
+    "insertionEn": "floor of the intertubercular sulcus of the humerus",
+    "insertionZh": "肱骨结节间沟底"
+   },
+   {
+    "muscleId": "palmaris-brevis",
+    "originEn": "flexor retinaculum and medial margin of the palmar aponeurosis",
+    "originZh": "屈肌支持带和掌腱膜内侧缘",
+    "insertionEn": "dermis of the skin on the medial border of the palm",
+    "insertionZh": "手掌内侧缘皮肤的真皮"
+   }
+  ],
+  "labels": [
+   {
+    "en": "Spinous processes of T7 to T12",
+    "zh": "T7–T12 棘突"
+   },
+   {
+    "en": "Thoracolumbar fascia",
+    "zh": "胸腰筋膜"
+   },
+   {
+    "en": "Iliac crest",
+    "zh": "髂嵴"
+   },
+   {
+    "en": "Humerus",
+    "zh": "肱骨"
+   },
+   {
+    "en": "Inferior angle of the scapula",
+    "zh": "肩胛骨下角"
+   },
+   {
+    "en": "Latissimus dorsi",
+    "zh": "背阔肌"
+   },
+   {
+    "en": "Ninth to twelfth ribs",
+    "zh": "第 9–12 肋"
+   },
+   {
+    "en": "Flexor retinaculum",
+    "zh": "屈肌支持带"
+   },
+   {
+    "en": "Palmar aponeurosis",
+    "zh": "掌腱膜"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Palmaris brevis",
+    "zh": "掌短肌"
+   },
+   {
+    "en": "Skin of the medial border of the palm",
+    "zh": "手掌内侧缘皮肤"
+   }
+  ]
+ },
+ "05": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Anterior circumflex humeral artery",
+    "zh": "旋肱前动脉"
+   },
+   {
+    "en": "Posterior circumflex humeral artery",
+    "zh": "旋肱后动脉"
+   },
+   {
+    "en": "Surgical neck of the humerus",
+    "zh": "肱骨外科颈"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Lateral border of the first rib",
+    "zh": "第 1 肋外侧缘"
+   },
+   {
+    "en": "Superior thoracic artery",
+    "zh": "胸上动脉"
+   },
+   {
+    "en": "Thoracoacromial artery",
+    "zh": "胸肩峰动脉"
+   },
+   {
+    "en": "Subscapular artery",
+    "zh": "肩胛下动脉"
+   },
+   {
+    "en": "Circumflex scapular artery",
+    "zh": "旋肩胛动脉"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Thoracodorsal artery",
+    "zh": "胸背动脉"
+   },
+   {
+    "en": "Lateral thoracic artery",
+    "zh": "胸外侧动脉"
+   },
+   {
+    "en": "First part, medial to pectoralis minor: superior thoracic artery.",
+    "zh": "第 1 段，在胸小肌内侧：胸上动脉。"
+   },
+   {
+    "en": "Second part, behind pectoralis minor: thoracoacromial artery and lateral thoracic artery.",
+    "zh": "第 2 段，在胸小肌后方：胸肩峰动脉和胸外侧动脉。"
+   },
+   {
+    "en": "Third part, lateral to pectoralis minor: subscapular artery, anterior and posterior circumflex humeral arteries.",
+    "zh": "第 3 段，在胸小肌外侧：肩胛下动脉、旋肱前动脉和旋肱后动脉。"
+   }
+  ]
+ },
+ "06": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Profunda brachii artery",
+    "zh": "肱深动脉"
+   },
+   {
+    "en": "Middle collateral artery",
+    "zh": "中副动脉"
+   },
+   {
+    "en": "Radial collateral artery",
+    "zh": "桡侧副动脉"
+   },
+   {
+    "en": "Neck of the radius",
+    "zh": "桡骨颈"
+   },
+   {
+    "en": "Radial recurrent artery",
+    "zh": "桡侧返动脉"
+   },
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Superior ulnar collateral artery",
+    "zh": "尺侧上副动脉"
+   },
+   {
+    "en": "Inferior ulnar collateral artery",
+    "zh": "尺侧下副动脉"
+   },
+   {
+    "en": "Medial epicondyle",
+    "zh": "内上髁"
+   },
+   {
+    "en": "Ulnar recurrent arteries",
+    "zh": "尺侧返动脉"
+   },
+   {
+    "en": "Common interosseous artery",
+    "zh": "骨间总动脉"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "Lateral: radial collateral artery joins the radial recurrent artery.",
+    "zh": "外侧：桡侧副动脉与桡侧返动脉吻合。"
+   },
+   {
+    "en": "Behind the elbow: middle collateral artery joins the recurrent interosseous artery.",
+    "zh": "肘后：中副动脉与骨间返动脉吻合。"
+   },
+   {
+    "en": "Medial, in front: inferior ulnar collateral artery joins the anterior ulnar recurrent artery.",
+    "zh": "内侧前方：尺侧下副动脉与尺侧返动脉前支吻合。"
+   },
+   {
+    "en": "Medial, behind: superior ulnar collateral artery joins the posterior ulnar recurrent artery.",
+    "zh": "内侧后方：尺侧上副动脉与尺侧返动脉后支吻合。"
+   }
+  ]
+ },
+ "07": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Groove between the deltoid and pectoralis major",
+    "zh": "三角肌与胸大肌之间的沟"
+   },
+   {
+    "en": "Cephalic vein",
+    "zh": "头静脉"
+   },
+   {
+    "en": "Median cubital vein",
+    "zh": "肘正中静脉"
+   },
+   {
+    "en": "Median vein of the forearm",
+    "zh": "前臂正中静脉"
+   },
+   {
+    "en": "Anatomical snuffbox",
+    "zh": "鼻烟窝"
+   },
+   {
+    "en": "Dorsal venous network",
+    "zh": "手背静脉网"
+   },
+   {
+    "en": "Subclavian vein",
+    "zh": "锁骨下静脉"
+   },
+   {
+    "en": "Axillary vein",
+    "zh": "腋静脉"
+   },
+   {
+    "en": "Brachial veins (deep, paired)",
+    "zh": "肱静脉（深，成对）"
+   },
+   {
+    "en": "Basilic vein",
+    "zh": "贵要静脉"
+   },
+   {
+    "en": "Ulnar veins (deep, paired)",
+    "zh": "尺静脉（深，成对）"
+   },
+   {
+    "en": "Cephalic vein: lateral side; pierces the clavipectoral fascia and joins the axillary vein.",
+    "zh": "头静脉：走外侧；穿锁胸筋膜，注入腋静脉。"
+   },
+   {
+    "en": "Basilic vein: medial side; joins the brachial veins at the lower border of teres major to form the axillary vein.",
+    "zh": "贵要静脉：走内侧；在大圆肌下缘与肱静脉汇合成腋静脉。"
+   },
+   {
+    "en": "Median cubital vein: links the cephalic to the basilic vein in front of the elbow.",
+    "zh": "肘正中静脉：在肘前把头静脉连到贵要静脉。"
+   },
+   {
+    "en": "Axillary vein: becomes the subclavian vein at the lateral border of the first rib.",
+    "zh": "腋静脉：在第 1 肋外侧缘改称锁骨下静脉。"
+   }
+  ]
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Lymph vessels along the cephalic vein",
+    "zh": "沿头静脉的淋巴管"
+   },
+   {
+    "en": "Lymph vessels along the basilic vein",
+    "zh": "沿贵要静脉的淋巴管"
+   },
+   {
+    "en": "Axilla (enlarged on the right)",
+    "zh": "腋窝（右侧放大）"
+   },
+   {
+    "en": "Cubital nodes",
+    "zh": "肘淋巴结"
+   },
+   {
+    "en": "Medial epicondyle",
+    "zh": "内上髁"
+   },
+   {
+    "en": "Humeral (lateral) nodes",
+    "zh": "外侧（肱）淋巴结"
+   },
+   {
+    "en": "Subscapular (posterior) nodes",
+    "zh": "肩胛下（后）淋巴结"
+   },
+   {
+    "en": "Apical nodes",
+    "zh": "尖淋巴结"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Central nodes",
+    "zh": "中央淋巴结"
+   },
+   {
+    "en": "Pectoral (anterior) nodes",
+    "zh": "胸肌（前）淋巴结"
+   },
+   {
+    "en": "Hand and forearm: vessels along the basilic vein pass the cubital nodes and reach the humeral nodes.",
+    "zh": "手和前臂：沿贵要静脉的淋巴管经肘淋巴结到外侧淋巴结。"
+   },
+   {
+    "en": "Vessels along the cephalic vein reach the apical nodes.",
+    "zh": "沿头静脉的淋巴管到尖淋巴结。"
+   },
+   {
+    "en": "Pectoral, subscapular and humeral nodes drain to the central nodes.",
+    "zh": "胸肌、肩胛下和外侧淋巴结注入中央淋巴结。"
+   },
+   {
+    "en": "Central nodes drain to the apical nodes, then the subclavian lymph trunk carries lymph to the veins.",
+    "zh": "中央淋巴结注入尖淋巴结，再经锁骨下干回到静脉。"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Axillary nerve (behind)",
+    "zh": "腋神经（在后方）"
+   },
+   {
+    "en": "Coracobrachialis",
+    "zh": "喙肱肌"
+   },
+   {
+    "en": "Musculocutaneous nerve",
+    "zh": "肌皮神经"
+   },
+   {
+    "en": "Radial nerve (behind the humerus)",
+    "zh": "桡神经（在肱骨后方）"
+   },
+   {
+    "en": "Roots and trunks of the brachial plexus",
+    "zh": "臂丛的根和干"
+   },
+   {
+    "en": "Axillary artery",
+    "zh": "腋动脉"
+   },
+   {
+    "en": "Pectoralis minor (outline)",
+    "zh": "胸小肌（轮廓）"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   {
+    "en": "Lateral cord",
+    "zh": "外侧束"
+   },
+   {
+    "en": "Medial cord",
+    "zh": "内侧束"
+   },
+   {
+    "en": "Posterior cord (behind the artery)",
+    "zh": "后束（在动脉后方）"
+   },
+   {
+    "en": "Median nerve (two roots meet in front)",
+    "zh": "正中神经（两根在动脉前会合）"
+   },
+   {
+    "en": "Radial nerve",
+    "zh": "桡神经"
+   },
+   {
+    "en": "Axillary nerve",
+    "zh": "腋神经"
+   },
+   {
+    "en": "Median nerve: starts lateral to the brachial artery, crosses in front of it half-way down, ends on its medial side.",
+    "zh": "正中神经：起初在肱动脉外侧，在上臂中段从前方跨过，到肘部位于其内侧。"
+   },
+   {
+    "en": "Ulnar nerve: starts medial to the artery and leaves it at mid-arm through the medial intermuscular septum.",
+    "zh": "尺神经：起初在动脉内侧，在上臂中段穿内侧肌间隔离开动脉。"
+   },
+   {
+    "en": "Radial nerve: goes behind the humerus with the profunda brachii artery.",
+    "zh": "桡神经：伴肱深动脉转到肱骨后方。"
+   },
+   {
+    "en": "Musculocutaneous nerve: pierces coracobrachialis and leaves the bundle.",
+    "zh": "肌皮神经：穿喙肱肌，离开血管神经束。"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Circumflex scapular artery",
+    "zh": "旋肩胛动脉"
+   },
+   {
+    "en": "Teres minor",
+    "zh": "小圆肌"
+   },
+   {
+    "en": "Teres major",
+    "zh": "大圆肌"
+   },
+   {
+    "en": "Long head of triceps brachii",
+    "zh": "肱三头肌长头"
+   },
+   {
+    "en": "Posterior circumflex humeral artery",
+    "zh": "旋肱后动脉"
+   },
+   {
+    "en": "Axillary nerve",
+    "zh": "腋神经"
+   },
+   {
+    "en": "Surgical neck of the humerus",
+    "zh": "肱骨外科颈"
+   },
+   {
+    "en": "Lateral head of triceps brachii",
+    "zh": "肱三头肌外侧头"
+   },
+   {
+    "en": "Radial nerve",
+    "zh": "桡神经"
+   },
+   {
+    "en": "Profunda brachii artery",
+    "zh": "肱深动脉"
+   },
+   {
+    "en": "Quadrangular space: teres minor above, teres major below, long head of triceps brachii medially, surgical neck of the humerus laterally. Axillary nerve; posterior circumflex humeral artery and vein.",
+    "zh": "四边孔：上为小圆肌，下为大圆肌，内侧为肱三头肌长头，外侧为肱骨外科颈。通过腋神经和旋肱后动、静脉。"
+   },
+   {
+    "en": "Triangular space: teres minor above, teres major below, long head of triceps brachii laterally. Circumflex scapular artery and vein; no nerve.",
+    "zh": "三边孔：上为小圆肌，下为大圆肌，外侧为肱三头肌长头。通过旋肩胛动、静脉，没有神经。"
+   },
+   {
+    "en": "Triangular interval: teres major above, long head of triceps brachii medially, humerus and lateral head of triceps brachii laterally. Radial nerve; profunda brachii artery.",
+    "zh": "肱三头肌间隙：上为大圆肌，内侧为肱三头肌长头，外侧为肱骨和肱三头肌外侧头。通过桡神经和肱深动脉。"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Radial nerve",
+    "zh": "桡神经"
+   },
+   {
+    "en": "Biceps tendon",
+    "zh": "肱二头肌腱"
+   },
+   {
+    "en": "Brachioradialis",
+    "zh": "肱桡肌"
+   },
+   {
+    "en": "Superficial branch of the radial nerve",
+    "zh": "桡神经浅支"
+   },
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "Anatomical snuffbox",
+    "zh": "鼻烟窝"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Pronator teres",
+    "zh": "旋前圆肌"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "Anterior interosseous nerve",
+    "zh": "骨间前神经"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Radial nerve, under the edge of brachioradialis.",
+    "zh": "桡神经，在肱桡肌边缘深面。"
+   },
+   {
+    "en": "Biceps tendon.",
+    "zh": "肱二头肌腱。"
+   },
+   {
+    "en": "Brachial artery, which divides at the neck of the radius.",
+    "zh": "肱动脉，在桡骨颈平面分叉。"
+   },
+   {
+    "en": "Median nerve.",
+    "zh": "正中神经。"
+   },
+   {
+    "en": "Radial artery: under brachioradialis, then lateral to the flexor carpi radialis tendon.",
+    "zh": "桡动脉：在肱桡肌深面，到腕部位于桡侧腕屈肌腱外侧。"
+   },
+   {
+    "en": "Median nerve: between flexor digitorum superficialis and flexor digitorum profundus, into the carpal tunnel.",
+    "zh": "正中神经：在指浅屈肌和指深屈肌之间，进入腕管。"
+   },
+   {
+    "en": "Ulnar nerve and ulnar artery: under flexor carpi ulnaris, into the ulnar canal.",
+    "zh": "尺神经和尺动脉：在尺侧腕屈肌深面，进入腕尺管。"
+   },
+   {
+    "en": "Anterior interosseous nerve and artery: between flexor pollicis longus and flexor digitorum profundus.",
+    "zh": "骨间前神经和动脉：在拇长屈肌和指深屈肌之间。"
+   }
+  ]
+ },
+ "12": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Carpal bones",
+    "zh": "腕骨"
+   },
+   {
+    "en": "Flexor digitorum superficialis (4)",
+    "zh": "指浅屈肌腱（4 条）"
+   },
+   {
+    "en": "Flexor digitorum profundus (4)",
+    "zh": "指深屈肌腱（4 条）"
+   },
+   {
+    "en": "Palmar cutaneous branch of the median nerve",
+    "zh": "正中神经掌皮支"
+   },
+   {
+    "en": "Flexor carpi radialis tendon",
+    "zh": "桡侧腕屈肌腱"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Tubercles of the scaphoid and trapezium",
+    "zh": "舟骨结节和大多角骨结节"
+   },
+   {
+    "en": "Flexor pollicis longus tendon",
+    "zh": "拇长屈肌腱"
+   },
+   {
+    "en": "Palmaris brevis",
+    "zh": "掌短肌"
+   },
+   {
+    "en": "Palmar carpal ligament",
+    "zh": "腕掌侧韧带"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Hook of the hamate",
+    "zh": "钩骨钩"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "Flexor retinaculum",
+    "zh": "屈肌支持带"
+   },
+   {
+    "en": "Roof: flexor retinaculum, from the pisiform and hook of the hamate to the tubercles of the scaphoid and trapezium.",
+    "zh": "顶：屈肌支持带，从豌豆骨和钩骨钩到舟骨结节和大多角骨结节。"
+   },
+   {
+    "en": "Contents: four tendons of flexor digitorum superficialis, four of flexor digitorum profundus, flexor pollicis longus, and the median nerve.",
+    "zh": "内容：指浅屈肌腱 4 条、指深屈肌腱 4 条、拇长屈肌腱和正中神经。"
+   },
+   {
+    "en": "Outside it: the palmar cutaneous branch of the median nerve, and the flexor carpi radialis tendon in its own compartment.",
+    "zh": "管外：正中神经掌皮支；桡侧腕屈肌腱走在自己的小管内。"
+   },
+   {
+    "en": "Walls: pisiform medially, hook of the hamate laterally; floor: flexor retinaculum; roof: palmar carpal ligament, with palmaris brevis over it.",
+    "zh": "壁：内侧为豌豆骨，外侧为钩骨钩；底：屈肌支持带；顶：腕掌侧韧带，表面有掌短 肌。"
+   },
+   {
+    "en": "Contents: ulnar artery laterally and ulnar nerve medially.",
+    "zh": "内容：尺动脉在外侧，尺神经在内侧。"
+   },
+   {
+    "en": "The ulnar nerve divides in the canal into a superficial and a deep branch.",
+    "zh": "尺神经在管内分为浅支和深支。"
+   }
+  ]
+ },
+ "13": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Deep palmar arch",
+    "zh": "掌深弓"
+   },
+   {
+    "en": "Proper palmar digital arteries",
+    "zh": "指掌侧固有动脉"
+   },
+   {
+    "en": "Palmar digital nerves of the median nerve",
+    "zh": "正中神经的指掌侧神经"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   {
+    "en": "Deep branch of the ulnar nerve",
+    "zh": "尺神经深支"
+   },
+   {
+    "en": "Superficial palmar arch",
+    "zh": "掌浅弓"
+   },
+   {
+    "en": "Common palmar digital arteries",
+    "zh": "指掌侧总动脉"
+   },
+   {
+    "en": "Superficial palmar arch (solid): continuation of the ulnar artery, completed by the superficial palmar branch of the radial artery; in front of the long flexor tendons.",
+    "zh": "掌浅弓（实线）：尺动脉的延续，由桡动脉掌浅支补全；在长屈肌腱前方。"
+   },
+   {
+    "en": "Deep palmar arch (dashed): continuation of the radial artery, completed by the deep palmar branch of the ulnar artery; on the bases of the metacarpals, proximal to the superficial arch.",
+    "zh": "掌深弓（虚线）：桡动脉的延续，由尺动脉掌深支补全；在掌骨底前面，位于掌浅弓近侧。"
+   },
+   {
+    "en": "Three common palmar digital arteries leave the superficial arch; each divides into two proper palmar digital arteries.",
+    "zh": "掌浅弓发出 3 条指掌侧总动脉，各分为 2 条指掌侧固有动脉。"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Supraclavicular nerves (C3–C4)",
+    "zh": "锁骨上神经（C3–C4）"
+   },
+   {
+    "en": "Upper lateral cutaneous nerve of the arm",
+    "zh": "臂外侧上皮神经（腋神经）"
+   },
+   {
+    "en": "Lower lateral cutaneous nerve of the arm",
+    "zh": "臂外侧下皮神经（桡神经）"
+   },
+   {
+    "en": "Lateral cutaneous nerve of the forearm",
+    "zh": "前臂外侧皮神经（肌皮神经）"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经：外侧三个半指"
+   },
+   {
+    "en": "Intercostobrachial nerve (T2)",
+    "zh": "肋间臂神经（T2）"
+   },
+   {
+    "en": "Medial cutaneous nerve of the arm",
+    "zh": "臂内侧皮神经"
+   },
+   {
+    "en": "Medial cutaneous nerve of the forearm",
+    "zh": "前臂内侧皮神经"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经：内侧一个半指"
+   }
+  ]
+ },
+ "15": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Axillary artery",
+    "zh": "腋动脉"
+   },
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "Anatomical snuffbox",
+    "zh": "鼻烟窝"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Biceps tendon (medial edge)",
+    "zh": "肱二头肌腱（内侧缘）"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "Axillary artery: centre of the armpit, with the arm by the side.",
+    "zh": "腋动脉：腋窝中央，上臂垂于体侧时摸。"
+   },
+   {
+    "en": "Brachial artery in the arm: in the groove medial to biceps brachii, pressed against the humerus.",
+    "zh": "上臂的肱动脉：肱二头肌内侧沟内，压向肱骨。"
+   },
+   {
+    "en": "Brachial artery at the elbow: just medial to the biceps tendon; the stethoscope goes here for blood pressure.",
+    "zh": "肘部的肱动脉：紧靠肱二头肌腱内侧；量血压时听诊器放在这里。"
+   },
+   {
+    "en": "Radial artery at the wrist: just lateral to the flexor carpi radialis tendon.",
+    "zh": "腕部的桡动脉：紧靠桡侧腕屈肌腱外侧。"
+   },
+   {
+    "en": "Radial artery in the anatomical snuffbox: on the floor of the hollow between the thumb tendons.",
+    "zh": "鼻烟窝内的桡动脉：在拇指肌腱之间凹陷的底部。"
+   },
+   {
+    "en": "Ulnar artery at the wrist: at the proximal wrist crease, lateral to the ulnar nerve.",
+    "zh": "腕部的尺动脉：腕近侧横纹处，尺神经的外侧。"
+   }
+  ]
+ },
+ "16": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Clavicle",
+    "zh": "锁骨"
+   },
+   {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   {
+    "en": "Axillary vein",
+    "zh": "腋静脉"
+   },
+   {
+    "en": "Pectoralis minor",
+    "zh": "胸小肌"
+   },
+   {
+    "en": "Middle scalene",
+    "zh": "中斜角肌"
+   },
+   {
+    "en": "Brachial plexus",
+    "zh": "臂丛"
+   },
+   {
+    "en": "Anterior scalene",
+    "zh": "前斜角肌"
+   },
+   {
+    "en": "Subclavian artery",
+    "zh": "锁骨下动脉"
+   },
+   {
+    "en": "First rib",
+    "zh": "第 1 肋"
+   },
+   {
+    "en": "Subclavian vein",
+    "zh": "锁骨下静脉"
+   },
+   {
+    "en": "Subclavius",
+    "zh": "锁骨下肌"
+   },
+   {
+    "en": "Interscalene triangle: anterior scalene in front, middle scalene behind, first rib below. Brachial plexus and subclavian artery.",
+    "zh": "斜角肌间隙：前为前斜角肌，后为中斜角肌，下为第 1 肋。通过臂丛和锁骨下动脉。"
+   },
+   {
+    "en": "Costoclavicular space: clavicle and subclavius above, first rib below. Subclavian vein, subclavian artery and brachial plexus.",
+    "zh": "肋锁间隙：上为锁骨和锁骨下肌，下为第 1 肋。通过锁骨下静脉、锁骨下动脉和臂丛。"
+   },
+   {
+    "en": "Space under pectoralis minor: below the coracoid process, behind the pectoralis minor tendon. Axillary artery, axillary vein and the cords of the brachial plexus.",
+    "zh": "胸小肌下间隙：喙突下方、胸小肌腱后方。通过腋动脉、腋静脉和臂丛各束。"
+   }
+  ]
+ },
+ "17": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Axillary artery",
+    "zh": "腋动脉"
+   },
+   {
+    "en": "Superficial branch of the radial nerve",
+    "zh": "桡神经浅支"
+   },
+   {
+    "en": "Cephalic vein",
+    "zh": "头静脉"
+   },
+   {
+    "en": "Radial artery",
+    "zh": "桡动脉"
+   },
+   {
+    "en": "Brachial artery",
+    "zh": "肱动脉"
+   },
+   {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   {
+    "en": "Ulnar artery",
+    "zh": "尺动脉"
+   },
+   {
+    "en": "centre of the armpit, over the axillary artery",
+    "zh": "腋窝中央，腋动脉搏动处"
+   },
+   {
+    "en": "3 cun above the cubital crease, groove medial to biceps brachii: brachial artery",
+    "zh": "肘横纹上 3 寸，肱二头肌内侧沟：肱动脉"
+   },
+   {
+    "en": "cubital crease, medial to the biceps tendon: brachial artery and median nerve",
+    "zh": "肘横纹上，肱二头肌腱尺侧：肱动脉和正中神经"
+   },
+   {
+    "en": "5 cun above the wrist crease, between palmaris longus and flexor carpi radialis: median nerve",
+    "zh": "腕横纹上 5 寸，掌长肌腱与桡侧腕屈肌腱之间：正中神经"
+   },
+   {
+    "en": "1.5 cun above the wrist crease, radial edge of the radius: cephalic vein, superficial radial nerve",
+    "zh": "腕横纹上 1.5 寸，桡骨桡侧缘：头静脉、桡神经浅支"
+   },
+   {
+    "en": "1 cun above the wrist crease, between the radial styloid process and the radial artery",
+    "zh": "腕横纹上 1 寸，桡骨茎突与桡动脉之间"
+   },
+   {
+    "en": "radial end of the wrist crease, over the radial artery",
+    "zh": "腕横纹桡侧端，桡动脉搏动处"
+   },
+   {
+    "en": "ulnar end of the wrist crease, radial to flexor carpi ulnaris: ulnar nerve and artery",
+    "zh": "腕横纹尺侧端，尺侧腕屈肌腱桡侧：尺神经和尺动脉"
+   }
+  ]
+ }
+}
