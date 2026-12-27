@@ -78,10 +78,10 @@
    }
   },
   "publish": {
-   "status": "stale",
-   "at": "2026-12-23T12:40:53+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:16+00:00",
    "evidence": {
-    "commit": "6c1cf2ab52e6a27d816d012938f3baaf867199ff",
+    "commit": "e111353985cd8439bd91ad44c29dc1d09ba00cfb",
     "pushed_to": "origin/main",
     "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/tmj/index.html"
    }
@@ -217,9 +217,14 @@
    "at": "2026-12-27T05:50:14+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:16+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "7e2bd6c156094cb5",
  "out": "checkpoint-tmj-头面部与颞下颌关节",
- "finished": "2026-12-23T12:40:53+00:00"
+ "finished": "2026-12-27T05:50:16+00:00"
 }
