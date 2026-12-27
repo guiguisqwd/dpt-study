@@ -45,7 +45,7 @@ def chapter_url(cid):
     return SITE_BASE + ("reading.html" if cid == "shoulder" else f"topics/{cid}/index.html")
 
 
-KEEP_TOGETHER = ("X-ray", "X-rays")  # words that must not break at their hyphen; add a word here when a pack shows it split
+KEEP_TOGETHER = ("X-ray", "X-rays", "C-Spine")  # words that must not break at their hyphen; add a word here when a pack shows it split
 
 
 RANGE = r"[CTLS]?\d+(?:\.\d+)?(?:st|nd|rd|th|%)?–[CTLS]?\d+(?:\.\d+)?(?:st|nd|rd|th|%)?"  # L2–L4, 87–100%, 6th–11th: a range never breaks after its dash
