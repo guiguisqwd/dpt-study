@@ -45,6 +45,17 @@ def chapter_url(cid):
     return SITE_BASE + ("reading.html" if cid == "shoulder" else f"topics/{cid}/index.html")
 
 
+KEEP_TOGETHER = ("X-ray", "X-rays")  # words that must not break at their hyphen; add a word here when a pack shows it split
+
+
+def keep_together(s):
+    """A word of KEEP_TOGETHER stays on one line: a no-break span goes around it. Only text between tags is
+    touched, never a tag or one of its attributes."""
+    pat = r"(?<![\w-])(?:" + "|".join(re.escape(w) for w in KEEP_TOGETHER) + r")(?![\w-])"
+    wrap = lambda t: re.sub(pat, lambda m: f'<span class="nb">{m.group(0)}</span>', t)
+    return "".join(x if x.startswith("<") else wrap(x) for x in re.split(r"(<[^>]+>)", s))
+
+
 def _bi(en, zh, tag="p"):
     return f'<div class="bilingual-pair"><{tag} lang="en">{en}</{tag}><{tag} class="translation" lang="zh-Hans">{zh}</{tag}></div>'
 
@@ -137,6 +148,7 @@ class WeeklyBlocks:
         its answer, where to reread it in the chapter, and a "passed" button the page remembers."""
         cid = b["id"]
         te, tz = b["title"]; ce, cz = b["can"]; qe, qz = b["q"]; ae, az = b["a"]
+        ce_h, qe_h, ae_h = keep_together(ce), keep_together(qe), keep_together(ae)
         ref_h = ref_m = ""
         if b.get("ref"):
             re_, rz = b["ref"]["label"]
@@ -148,9 +160,9 @@ class WeeklyBlocks:
         tz_h = "" if same else f'<span class="translation" lang="zh-Hans">{E(tz)}</span>'
         h = (f'<article class="cp-card" id="cp-{EA(cid)}" data-cp="{EA(cid)}"><header class="cp-head"><span class="cp-id">{E(cid)}</span>'
              f'<h4><span lang="en">{E(te)}</span>{tz_h}</h4></header>'
-             f'<div class="bilingual-pair cp-can"><p lang="en"><b>You can:</b> {ce}</p><p class="translation" lang="zh-Hans"><b>要会：</b>{cz}</p></div>'
-             f'<details class="quiz checkpoint-q"><summary><span class="question-pair"><span lang="en">{qe}</span><span lang="zh-Hans">{qz}</span></span>'
-             f'<span class="quiz-toggle">Show answer · 展开答案</span></summary><div class="bilingual-pair"><p lang="en">{ae}</p><p class="translation" lang="zh-Hans">{az}</p></div>{ref_h}</details>'
+             f'<div class="bilingual-pair cp-can"><p lang="en"><b>You can:</b> {ce_h}</p><p class="translation" lang="zh-Hans"><b>要会：</b>{cz}</p></div>'
+             f'<details class="quiz checkpoint-q"><summary><span class="question-pair"><span lang="en">{qe_h}</span><span lang="zh-Hans">{qz}</span></span>'
+             f'<span class="quiz-toggle">Show answer · 展开答案</span></summary><div class="bilingual-pair"><p lang="en">{ae_h}</p><p class="translation" lang="zh-Hans">{az}</p></div>{ref_h}</details>'
              f'<button type="button" class="cp-pass" data-cp="{EA(cid)}"><span lang="en">Passed</span> · <span lang="zh-Hans">过关</span></button></article>')
         m = (f"#### {cid} {te}{'' if same else '｜' + tz}\n\n**You can:** {strip(ce)}<br>**要会：** {strip(cz)}\n\n**Q.** {strip(qe)}<br>{strip(qz)}\n\n"
              f"<details><summary>Answer 答案</summary>\n\n{strip(ae)}<br>{strip(az)}\n\n{ref_m}</details>\n")
@@ -238,6 +250,7 @@ class Renderer(WeeklyBlocks):
         g = "".join(f'<li><span lang="en">{a}</span><span class="translation" lang="zh-Hans">{b}</span></li>' for a, b in goals)
         t = "".join(self.term_html(*tm) for tm in terms)
         if self.c.get("kind") == "checkpoint" and not terms:  # key terms would give answers away: they sit in a pron_table after the checkpoints
+            g = "".join(f'<li><span lang="en">{keep_together(a)}</span><span class="translation" lang="zh-Hans">{b}</span></li>' for a, b in goals)
             H.append(f'<div class="before-read"><div class="before-goals"><p class="kicker"><span lang="en">After these checkpoints you can</span> <span lang="zh-Hans">过完这组 checkpoint，你能够</span> · <span class="read-time" data-chapter="{cid}"></span></p><ol>{g}</ol></div></div>')
             M.append("> **After these checkpoints you can｜过完这组 checkpoint，你能够**\n" + "".join(f"> {i+1}. {a}<br>{b}\n" for i, (a, b) in enumerate(goals)))
             return
