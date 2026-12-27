@@ -48,10 +48,13 @@ def chapter_url(cid):
 KEEP_TOGETHER = ("X-ray", "X-rays")  # words that must not break at their hyphen; add a word here when a pack shows it split
 
 
+RANGE = r"[CTLS]?\d+(?:\.\d+)?(?:st|nd|rd|th|%)?–[CTLS]?\d+(?:\.\d+)?(?:st|nd|rd|th|%)?"  # L2–L4, 87–100%, 6th–11th: a range never breaks after its dash
+
+
 def keep_together(s):
-    """A word of KEEP_TOGETHER stays on one line: a no-break span goes around it. Only text between tags is
-    touched, never a tag or one of its attributes."""
-    pat = r"(?<![\w-])(?:" + "|".join(re.escape(w) for w in KEEP_TOGETHER) + r")(?![\w-])"
+    """A word of KEEP_TOGETHER and a range such as L2–L4 stay on one line: a no-break span goes around them.
+    Only text between tags is touched, never a tag or one of its attributes."""
+    pat = r"(?<![A-Za-z0-9–-])(?:" + "|".join(re.escape(w) for w in KEEP_TOGETHER) + "|" + RANGE + r")(?![A-Za-z0-9–-])"  # Chinese may touch it on either side
     wrap = lambda t: re.sub(pat, lambda m: f'<span class="nb">{m.group(0)}</span>', t)
     return "".join(x if x.startswith("<") else wrap(x) for x in re.split(r"(<[^>]+>)", s))
 
@@ -149,6 +152,7 @@ class WeeklyBlocks:
         cid = b["id"]
         te, tz = b["title"]; ce, cz = b["can"]; qe, qz = b["q"]; ae, az = b["a"]
         ce_h, qe_h, ae_h = keep_together(ce), keep_together(qe), keep_together(ae)
+        cz_h, qz_h, az_h = keep_together(cz), keep_together(qz), keep_together(az)
         ref_h = ref_m = ""
         if b.get("ref"):
             re_, rz = b["ref"]["label"]
@@ -160,9 +164,9 @@ class WeeklyBlocks:
         tz_h = "" if same else f'<span class="translation" lang="zh-Hans">{E(tz)}</span>'
         h = (f'<article class="cp-card" id="cp-{EA(cid)}" data-cp="{EA(cid)}"><header class="cp-head"><span class="cp-id">{E(cid)}</span>'
              f'<h4><span lang="en">{E(te)}</span>{tz_h}</h4></header>'
-             f'<div class="bilingual-pair cp-can"><p lang="en"><b>You can:</b> {ce_h}</p><p class="translation" lang="zh-Hans"><b>要会：</b>{cz}</p></div>'
-             f'<details class="quiz checkpoint-q"><summary><span class="question-pair"><span lang="en">{qe_h}</span><span lang="zh-Hans">{qz}</span></span>'
-             f'<span class="quiz-toggle">Show answer · 展开答案</span></summary><div class="bilingual-pair"><p lang="en">{ae_h}</p><p class="translation" lang="zh-Hans">{az}</p></div>{ref_h}</details>'
+             f'<div class="bilingual-pair cp-can"><p lang="en"><b>You can:</b> {ce_h}</p><p class="translation" lang="zh-Hans"><b>要会：</b>{cz_h}</p></div>'
+             f'<details class="quiz checkpoint-q"><summary><span class="question-pair"><span lang="en">{qe_h}</span><span lang="zh-Hans">{qz_h}</span></span>'
+             f'<span class="quiz-toggle">Show answer · 展开答案</span></summary><div class="bilingual-pair"><p lang="en">{ae_h}</p><p class="translation" lang="zh-Hans">{az_h}</p></div>{ref_h}</details>'
              f'<button type="button" class="cp-pass" data-cp="{EA(cid)}"><span lang="en">Passed</span> · <span lang="zh-Hans">过关</span></button></article>')
         m = (f"#### {cid} {te}{'' if same else '｜' + tz}\n\n**You can:** {strip(ce)}<br>**要会：** {strip(cz)}\n\n**Q.** {strip(qe)}<br>{strip(qz)}\n\n"
              f"<details><summary>Answer 答案</summary>\n\n{strip(ae)}<br>{strip(az)}\n\n{ref_m}</details>\n")
@@ -250,7 +254,7 @@ class Renderer(WeeklyBlocks):
         g = "".join(f'<li><span lang="en">{a}</span><span class="translation" lang="zh-Hans">{b}</span></li>' for a, b in goals)
         t = "".join(self.term_html(*tm) for tm in terms)
         if self.c.get("kind") == "checkpoint" and not terms:  # key terms would give answers away: they sit in a pron_table after the checkpoints
-            g = "".join(f'<li><span lang="en">{keep_together(a)}</span><span class="translation" lang="zh-Hans">{b}</span></li>' for a, b in goals)
+            g = "".join(f'<li><span lang="en">{keep_together(a)}</span><span class="translation" lang="zh-Hans">{keep_together(b)}</span></li>' for a, b in goals)
             H.append(f'<div class="before-read"><div class="before-goals"><p class="kicker"><span lang="en">After these checkpoints you can</span> <span lang="zh-Hans">过完这组 checkpoint，你能够</span> · <span class="read-time" data-chapter="{cid}"></span></p><ol>{g}</ol></div></div>')
             M.append("> **After these checkpoints you can｜过完这组 checkpoint，你能够**\n" + "".join(f"> {i+1}. {a}<br>{b}\n" for i, (a, b) in enumerate(goals)))
             return
@@ -374,10 +378,10 @@ class Renderer(WeeklyBlocks):
     def b_pron_table(self, b):
         rows = b["terms"]
         zh = b["zh_map"]
-        keep = self.c.get("kind") == "checkpoint"  # there a respelled word is never split at one of its hyphens
+        keep = self.c.get("kind") == "checkpoint"  # there a respelled word is never split at a hyphen, nor an IPA word at a stress mark
         words = lambda s: " ".join(f'<span class="nb">{w}</span>' for w in s.split(" ")) if keep else s
         h = ('<div class="table-scroll"><table class="pron-table"><thead><tr><th>Term<span class="translation" lang="zh-Hans">术语</span></th><th>Stress<span class="translation" lang="zh-Hans">重音拼读</span></th><th>IPA<span class="translation" lang="zh-Hans">音标</span></th><th>Dictionary<span class="translation" lang="zh-Hans">词典</span></th></tr></thead><tbody>'
-             + "".join(f'<tr><th><span class="pron-term">{say_btn(t)}<span><span lang="en">{t}</span><span class="translation" lang="zh-Hans">{zh[t]}</span></span></span></th><td class="stress" lang="en">{words(self.stress_html(self.pron[t][1]))}</td><td class="ipa">{self.pron[t][0]}</td><td>{link(self.pron[t][2], "Open · 打开")}</td></tr>' for t in rows)
+             + "".join(f'<tr><th><span class="pron-term">{say_btn(t)}<span><span lang="en">{t}</span><span class="translation" lang="zh-Hans">{zh[t]}</span></span></span></th><td class="stress" lang="en">{words(self.stress_html(self.pron[t][1]))}</td><td class="ipa">{words(self.pron[t][0])}</td><td>{link(self.pron[t][2], "Open · 打开")}</td></tr>' for t in rows)
              + '</tbody></table></div>')
         m = "| Term 术语 | Stress 重音 | IPA | Dictionary |\n|---|---|---|---|\n" + "".join(f"| {t} {zh[t]} | {self.pron[t][1]} | {self.pron[t][0]} | [link]({self.pron[t][2].replace(' ', '%20')}) |\n" for t in rows)
         return h, m

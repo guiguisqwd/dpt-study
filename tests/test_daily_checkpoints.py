@@ -77,6 +77,25 @@ class CheckpointPacks(unittest.TestCase):
                         for p in Path(tmp).iterdir():
                             self.assertEqual(p.read_text(encoding="utf-8"), (B / "sections" / p.name).read_text(encoding="utf-8"), p.name)
 
+    def test_ranges_and_listed_words_stay_on_one_line(self):
+        k = render.keep_together
+        nb = lambda w: f'<span class="nb">{w}</span>'
+        self.assertEqual(k("roots L2–L4). An X-ray, 87–100%, 6th–11th."),
+                         f"roots {nb('L2–L4')}). An {nb('X-ray')}, {nb('87–100%')}, {nb('6th–11th')}.")
+        self.assertEqual(k("第6–11肋，由尺神经（C7–T1）支配"), f"第{nb('6–11')}肋，由尺神经（{nb('C7–T1')}）支配")  # Chinese may touch a range
+        self.assertEqual(k('<a href="x L2–L4">see L2–L4</a>'), f'<a href="x L2–L4">see {nb("L2–L4")}</a>')  # a tag is never touched
+        self.assertEqual(k("GB/T 12346-2021 and the 90-90 test"), "GB/T 12346-2021 and the 90-90 test")  # a hyphen is not a range dash
+
+    def test_an_ipa_word_is_never_split_in_the_pronunciation_table(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            render.render_sections(checkpoint_pack.content(SRC), {}, tmp)
+            html = "".join(p.read_text(encoding="utf-8") for p in sorted(Path(tmp).iterdir()))
+        cells = [c for c in html.split('<td class="ipa">')[1:]]
+        self.assertTrue(cells)
+        for c in cells:
+            cell = c.split("</td>")[0]
+            self.assertRegex(cell, r'^<span class="nb">[^ <]+</span>( <span class="nb">[^ <]+</span>)*$')
+
     def test_the_plan_lists_only_library_chapters(self):
         plan = json.loads(paths.CP_PLAN.read_text(encoding="utf-8"))
         for ch in plan["order"]:
