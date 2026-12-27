@@ -776,7 +776,7 @@ Palmaris longus originates from the medial epicondyle of the [humerus](http://12
 
 <details><summary>Answer 答案</summary>
 
-The [humeral head](http://127.0.0.1:5178/?term=humeral-head) originates from the medial epicondyle of the [humerus](http://127.0.0.1:5178/?term=humerus); the ulnar head from the olecranon and the proximal two-thirds of the posterior border of the ulna. The muscle inserts onto the pisiform, and through it the hook of the hamate and the base of the fifth metacarpal. It is supplied by the ulnar nerve (C7–T1) and is the only superficial forearm flexor not supplied by the median nerve. It flexes the wrist and deviates it to the ulnar side.<br>肱头起自肱骨内上髁；尺头起自鹰嘴和尺骨后缘近侧三分之二。它止于豌豆骨，并经豌豆骨延续到钩骨钩和第 5 掌骨底。它由尺神经（C7–T1）支配，是前臂浅层屈肌里唯一不归正中神经支配的肌。它屈腕并使腕尺偏。
+The humeral head originates from the medial epicondyle of the [humerus](http://127.0.0.1:5178/?term=humerus); the ulnar head from the olecranon and the proximal two-thirds of the posterior border of the ulna. The muscle inserts onto the pisiform, and through it the hook of the hamate and the base of the fifth metacarpal. It is supplied by the ulnar nerve (C7–T1) and is the only superficial forearm flexor not supplied by the median nerve. It flexes the wrist and deviates it to the ulnar side.<br>肱头起自肱骨内上髁；尺头起自鹰嘴和尺骨后缘近侧三分之二。它止于豌豆骨，并经豌豆骨延续到钩骨钩和第 5 掌骨底。它由尺神经（C7–T1）支配，是前臂浅层屈肌里唯一不归正中神经支配的肌。它屈腕并使腕尺偏。
 
 [Reread · 回到章节：Part 01 Anatomy: 1.4 Forearm flexors that cross the wrist: muscle record, Flexor carpi ulnaris · 01 解剖基础：1.4 跨过腕的前臂屈肌：肌肉记录，尺侧腕屈肌](https://guiguisqwd.github.io/dpt-study/topics/wrist-hand/index.html#muscle-flexor-carpi-ulnaris)
 

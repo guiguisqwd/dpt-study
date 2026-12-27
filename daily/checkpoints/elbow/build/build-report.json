@@ -9,7 +9,6 @@
     "brachialis",
     "coracobrachialis",
     "deltoid",
-    "humeral-head",
     "humerus",
     "intertubercular-groove",
     "pectoralis-minor",
@@ -18,6 +17,6 @@
     "triceps-brachii",
     "triceps-long-head"
   ],
-  "html_bytes": 578413,
+  "html_bytes": 577897,
   "chapter": "elbow"
 }

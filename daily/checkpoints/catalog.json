@@ -1016,6 +1016,138 @@
    "path": "daily/checkpoints/wrist-hand/index.html",
    "md": "daily/checkpoints/wrist-hand/checkpoint-wrist-hand-腕与手.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/wrist-hand/index.html"
+  },
+  {
+   "chapter": "ankle-foot",
+   "chapter_name": "Leg, ankle and foot 小腿、踝与足",
+   "out": "checkpoint-ankle-foot-小腿、踝与足",
+   "title": {
+    "zh": "小腿、踝与足：183 个 checkpoint",
+    "en": "Leg, ankle and foot: 183 checkpoints"
+   },
+   "groups": [
+    [
+     "Leg bones",
+     "小腿骨与标志"
+    ],
+    [
+     "Foot bones",
+     "足骨与标志"
+    ],
+    [
+     "Ankle joint, ligaments",
+     "踝关节与韧带"
+    ],
+    [
+     "Foot joints",
+     "足部关节"
+    ],
+    [
+     "Leg compartments",
+     "小腿骨筋膜鞘"
+    ],
+    [
+     "Anterior, lateral muscles",
+     "前鞘与外侧鞘肌"
+    ],
+    [
+     "Superficial posterior group",
+     "后鞘浅群"
+    ],
+    [
+     "Deep posterior group",
+     "后鞘深群"
+    ],
+    [
+     "Sole: four layers",
+     "足底四层肌"
+    ],
+    [
+     "Foot muscles",
+     "逐块足肌"
+    ],
+    [
+     "Tibial and sural",
+     "胫神经与腓肠神经"
+    ],
+    [
+     "Common fibular nerve",
+     "腓总神经"
+    ],
+    [
+     "Tarsal tunnel, plantar nerves",
+     "踝管与足底神经"
+    ],
+    [
+     "Skin and muscle nerves",
+     "皮肤与肌肉的神经"
+    ],
+    [
+     "Joints, axes, muscles",
+     "关节、轴与肌肉"
+    ],
+    [
+     "Pronation and supination",
+     "旋前与旋后"
+    ],
+    [
+     "Arches and windlass",
+     "足弓与卷扬机"
+    ],
+    [
+     "Ankle in walking",
+     "步行中的踝和足"
+    ],
+    [
+     "Ligament tests",
+     "韧带类检查"
+    ],
+    [
+     "More special tests",
+     "其他特殊检查"
+    ],
+    [
+     "Sprains, Ottawa rules",
+     "扭伤与渥太华规则"
+    ],
+    [
+     "Tendon, fascia problems",
+     "肌腱筋膜问题"
+    ],
+    [
+     "Stress, tunnel, fractures",
+     "应力、踝管、骨折"
+    ],
+    [
+     "Foot drop",
+     "足下垂鉴别"
+    ],
+    [
+     "Palpation sequence",
+     "触诊顺序"
+    ],
+    [
+     "Leg acupoints",
+     "小腿穴位"
+    ],
+    [
+     "Ankle, foot acupoints",
+     "踝足穴位"
+    ]
+   ],
+   "checkpoints": 183,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/ankle-foot/index.html",
+   "md": "daily/checkpoints/ankle-foot/checkpoint-ankle-foot-小腿、踝与足.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/ankle-foot/index.html"
   }
  ]
 }
