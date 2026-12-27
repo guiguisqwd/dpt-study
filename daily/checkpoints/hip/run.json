@@ -74,10 +74,10 @@
    }
   },
   "publish": {
-   "status": "stale",
-   "at": "2026-12-26T19:16:18+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:20+00:00",
    "evidence": {
-    "commit": "8624160f0a7cc2bdff9a635cbecba08bf7a652f9",
+    "commit": "70bb245123bdf65318d208c79f7b6253487fd060",
     "pushed_to": "origin/main",
     "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/hip/index.html"
    }
@@ -248,9 +248,14 @@
    "at": "2026-12-27T05:50:18+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:20+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "ac20980a30903749",
  "out": "checkpoint-hip-髋关节",
- "finished": "2026-12-26T19:16:18+00:00"
+ "finished": "2026-12-27T05:50:20+00:00"
 }
