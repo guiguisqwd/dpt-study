@@ -1148,6 +1148,126 @@
    "path": "daily/checkpoints/ankle-foot/index.html",
    "md": "daily/checkpoints/ankle-foot/checkpoint-ankle-foot-小腿、踝与足.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/ankle-foot/index.html"
+  },
+  {
+   "chapter": "cervical",
+   "chapter_name": "Neck and cervical spine 颈部与颈椎",
+   "out": "checkpoint-cervical-颈部与颈椎",
+   "title": {
+    "zh": "颈部与颈椎：163 个 checkpoint",
+    "en": "Neck and cervical spine: 163 checkpoints"
+   },
+   "groups": [
+    [
+     "Typical vertebra, C7",
+     "典型颈椎与 C7"
+    ],
+    [
+     "Atlas and axis",
+     "寰椎与枢椎"
+    ],
+    [
+     "Skull, first rib",
+     "颅骨与第 1 肋"
+    ],
+    [
+     "Cervical joints",
+     "颈椎的关节"
+    ],
+    [
+     "Cervical ligaments",
+     "颈椎的韧带"
+    ],
+    [
+     "Sternocleidomastoid, scalenes",
+     "胸锁乳突肌、斜角肌"
+    ],
+    [
+     "Prevertebral muscles",
+     "椎前肌"
+    ],
+    [
+     "Splenius, semispinalis",
+     "夹肌与半棘肌"
+    ],
+    [
+     "Suboccipital muscles",
+     "枕下肌与枕下三角"
+    ],
+    [
+     "Occiput acupoints",
+     "枕下的穴位"
+    ],
+    [
+     "Other neck acupoints",
+     "颈部其他穴位"
+    ],
+    [
+     "Nerve numbering, rami",
+     "神经编号与前后支"
+    ],
+    [
+     "Cervical plexus",
+     "颈丛"
+    ],
+    [
+     "Accessory, occipital nerves",
+     "副神经与枕神经"
+    ],
+    [
+     "Interscalene triangle, vertebral artery",
+     "肌间隙与椎动脉"
+    ],
+    [
+     "Root tests, muscle nerves",
+     "神经根与肌支配"
+    ],
+    [
+     "Upper cervical movement",
+     "上颈段的运动"
+    ],
+    [
+     "Lower cervical movement",
+     "下颈段的运动"
+    ],
+    [
+     "Lines of pull",
+     "肌肉拉力方向"
+    ],
+    [
+     "Radiculopathy basics",
+     "神经根型颈椎病"
+    ],
+    [
+     "Root patterns, tests",
+     "神经根表现与检查"
+    ],
+    [
+     "Cervicogenic headache",
+     "颈源性头痛"
+    ],
+    [
+     "Myelopathy, thoracic outlet",
+     "脊髓型与胸廓出口"
+    ],
+    [
+     "Trauma, red flags",
+     "外伤与危险信号"
+    ]
+   ],
+   "checkpoints": 163,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/cervical/index.html",
+   "md": "daily/checkpoints/cervical/checkpoint-cervical-颈部与颈椎.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/cervical/index.html"
   }
  ]
 }
