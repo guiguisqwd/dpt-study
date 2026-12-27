@@ -1,0 +1,617 @@
+{
+ "01": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Iliac crest",
+    "zh": "髂嵴"
+   },
+   {
+    "en": "Iliac fossa",
+    "zh": "髂窝"
+   },
+   {
+    "en": "Anterior superior iliac spine (ASIS)",
+    "zh": "髂前上棘"
+   },
+   {
+    "en": "Sacroiliac joint",
+    "zh": "骶髂关节"
+   },
+   {
+    "en": "Anterior inferior iliac spine (AIIS)",
+    "zh": "髂前下棘"
+   },
+   {
+    "en": "Head of femur in the acetabulum",
+    "zh": "股骨头位于髋臼内"
+   },
+   {
+    "en": "Obturator foramen",
+    "zh": "闭孔"
+   },
+   {
+    "en": "Ischial tuberosity",
+    "zh": "坐骨结节"
+   },
+   {
+    "en": "L5 vertebra",
+    "zh": "第 5 腰椎"
+   },
+   {
+    "en": "Ala of the sacrum",
+    "zh": "骶骨翼"
+   },
+   {
+    "en": "Sacral promontory",
+    "zh": "骶骨岬"
+   },
+   {
+    "en": "Arcuate line (pelvic brim)",
+    "zh": "弓状线（骨盆缘）"
+   },
+   {
+    "en": "Superior pubic ramus",
+    "zh": "耻骨上支"
+   },
+   {
+    "en": "Pubic tubercle",
+    "zh": "耻骨结节"
+   },
+   {
+    "en": "Pubic symphysis",
+    "zh": "耻骨联合"
+   },
+   {
+    "en": "Ischiopubic ramus",
+    "zh": "坐骨耻骨支"
+   },
+   {
+    "en": "Posterior superior iliac spine (PSIS)",
+    "zh": "髂后上棘"
+   },
+   {
+    "en": "Posterior inferior iliac spine (PIIS)",
+    "zh": "髂后下棘"
+   },
+   {
+    "en": "Greater sciatic notch",
+    "zh": "坐骨大切迹"
+   },
+   {
+    "en": "Ischial spine",
+    "zh": "坐骨棘"
+   },
+   {
+    "en": "Lesser sciatic notch",
+    "zh": "坐骨小切迹"
+   },
+   {
+    "en": "Spinous process of L5",
+    "zh": "第 5 腰椎棘突"
+   },
+   {
+    "en": "Posterior sacral foramina (S1–S4)",
+    "zh": "骶后孔（S1–S4）"
+   },
+   {
+    "en": "Median sacral crest",
+    "zh": "骶正中嵴"
+   },
+   {
+    "en": "Lateral sacral crest",
+    "zh": "骶外侧嵴"
+   },
+   {
+    "en": "Sacral hiatus",
+    "zh": "骶管裂孔"
+   },
+   {
+    "en": "Greater trochanter of the femur",
+    "zh": "股骨大转子"
+   },
+   {
+    "en": "Coccyx",
+    "zh": "尾骨"
+   }
+  ]
+ },
+ "02": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Base and sacral promontory",
+    "zh": "骶骨底与骶骨岬"
+   },
+   {
+    "en": "Ala of the sacrum",
+    "zh": "骶骨翼"
+   },
+   {
+    "en": "Surface for the ilium (lateral part)",
+    "zh": "与髂骨相接的外侧部"
+   },
+   {
+    "en": "Transverse ridges",
+    "zh": "横线"
+   },
+   {
+    "en": "Anterior sacral foramina",
+    "zh": "骶前孔"
+   },
+   {
+    "en": "Apex of the sacrum",
+    "zh": "骶骨尖"
+   },
+   {
+    "en": "Sacrococcygeal joint",
+    "zh": "骶尾关节"
+   },
+   {
+    "en": "Coccyx (four fused segments)",
+    "zh": "尾骨（4 节融合）"
+   },
+   {
+    "en": "Superior articular process (for L5)",
+    "zh": "上关节突（接第 5 腰椎）"
+   },
+   {
+    "en": "Sacral tuberosity (ligaments)",
+    "zh": "骶粗隆（韧带附着）"
+   },
+   {
+    "en": "Median sacral crest",
+    "zh": "骶正中嵴"
+   },
+   {
+    "en": "Intermediate sacral crest",
+    "zh": "骶中间嵴"
+   },
+   {
+    "en": "Lateral sacral crest",
+    "zh": "骶外侧嵴"
+   },
+   {
+    "en": "Posterior sacral foramina",
+    "zh": "骶后孔"
+   },
+   {
+    "en": "Sacral hiatus",
+    "zh": "骶管裂孔"
+   },
+   {
+    "en": "Sacral cornu",
+    "zh": "骶角"
+   },
+   {
+    "en": "Coccygeal cornu",
+    "zh": "尾骨角"
+   }
+  ]
+ },
+ "03": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Pubic crest and symphysis",
+    "zh": "耻骨嵴与耻骨联合"
+   },
+   {
+    "en": "Pectineal line",
+    "zh": "耻骨梳"
+   },
+   {
+    "en": "Iliac fossa (greater pelvis)",
+    "zh": "髂窝（大骨盆）"
+   },
+   {
+    "en": "Ala of the sacrum",
+    "zh": "骶骨翼"
+   },
+   {
+    "en": "Sacral promontory",
+    "zh": "骶骨岬"
+   },
+   {
+    "en": "Arcuate line of the ilium",
+    "zh": "髂骨弓状线"
+   },
+   {
+    "en": "Pelvic inlet (plane of the brim)",
+    "zh": "骨盆上口平面"
+   },
+   {
+    "en": "Pubic symphysis (cut)",
+    "zh": "耻骨联合（断面）"
+   },
+   {
+    "en": "Pelvic outlet",
+    "zh": "骨盆下口"
+   },
+   {
+    "en": "L5 vertebra (cut)",
+    "zh": "第 5 腰椎（断面）"
+   },
+   {
+    "en": "Sacrum (cut)",
+    "zh": "骶骨（断面）"
+   },
+   {
+    "en": "Ischial spine",
+    "zh": "坐骨棘"
+   },
+   {
+    "en": "Tip of the coccyx",
+    "zh": "尾骨尖"
+   },
+   {
+    "en": "Ischial tuberosity",
+    "zh": "坐骨结节"
+   }
+  ]
+ },
+ "04": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Auricular surface of the ilium",
+    "zh": "髂骨耳状面"
+   },
+   {
+    "en": "Iliac tuberosity (interosseous ligament)",
+    "zh": "髂粗隆（骨间韧带附着）"
+   },
+   {
+    "en": "Greater sciatic notch",
+    "zh": "坐骨大切迹"
+   },
+   {
+    "en": "Auricular surface of the sacrum (S1–S3)",
+    "zh": "骶骨耳状面（S1–S3）"
+   },
+   {
+    "en": "Sacral tuberosity",
+    "zh": "骶粗隆"
+   },
+   {
+    "en": "Sacral promontory",
+    "zh": "骶骨岬"
+   },
+   {
+    "en": "L5 vertebra",
+    "zh": "第 5 腰椎"
+   },
+   {
+    "en": "Coccyx",
+    "zh": "尾骨"
+   }
+  ]
+ },
+ "05": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Iliolumbar ligament",
+    "zh": "髂腰韧带"
+   },
+   {
+    "en": "Posterior superior iliac spine",
+    "zh": "髂后上棘"
+   },
+   {
+    "en": "Long posterior sacroiliac ligament",
+    "zh": "骶髂后长韧带"
+   },
+   {
+    "en": "Sacrotuberous ligament",
+    "zh": "骶结节韧带"
+   },
+   {
+    "en": "Ischial tuberosity",
+    "zh": "坐骨结节"
+   },
+   {
+    "en": "Short posterior sacroiliac ligament",
+    "zh": "骶髂后短韧带"
+   },
+   {
+    "en": "Interosseous ligament lies deeper",
+    "zh": "骶髂骨间韧带在更深处"
+   },
+   {
+    "en": "Greater sciatic foramen (GSF)",
+    "zh": "坐骨大孔"
+   },
+   {
+    "en": "Sacrospinous ligament",
+    "zh": "骶棘韧带"
+   },
+   {
+    "en": "Ischial spine",
+    "zh": "坐骨棘"
+   },
+   {
+    "en": "Lesser sciatic foramen (LSF)",
+    "zh": "坐骨小孔"
+   },
+   {
+    "en": "Sacrotuberous ligament (outline)",
+    "zh": "骶结节韧带（轮廓）"
+   }
+  ]
+ },
+ "06": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Iliac fossa",
+    "zh": "髂窝"
+   },
+   {
+    "en": "Anterior sacroiliac ligament",
+    "zh": "骶髂前韧带"
+   },
+   {
+    "en": "Arcuate line",
+    "zh": "弓状线"
+   },
+   {
+    "en": "Pubic symphysis (cut surface)",
+    "zh": "耻骨联合（断面）"
+   },
+   {
+    "en": "Obturator foramen",
+    "zh": "闭孔"
+   },
+   {
+    "en": "Ischial tuberosity",
+    "zh": "坐骨结节"
+   },
+   {
+    "en": "L5 vertebra (cut)",
+    "zh": "第 5 腰椎（断面）"
+   },
+   {
+    "en": "Sacrum (cut)",
+    "zh": "骶骨（断面）"
+   },
+   {
+    "en": "Piriformis in the greater sciatic foramen",
+    "zh": "梨状肌穿过坐骨大孔"
+   },
+   {
+    "en": "Greater sciatic foramen (GSF)",
+    "zh": "坐骨大孔"
+   },
+   {
+    "en": "Sacrospinous ligament to the ischial spine",
+    "zh": "骶棘韧带，止于坐骨棘"
+   },
+   {
+    "en": "Lesser sciatic foramen (LSF)",
+    "zh": "坐骨小孔"
+   },
+   {
+    "en": "Coccyx",
+    "zh": "尾骨"
+   },
+   {
+    "en": "Sacrotuberous ligament",
+    "zh": "骶结节韧带"
+   }
+  ]
+ },
+ "07": {
+  "oi": [
+   {
+    "muscleId": "gluteus-maximus",
+    "originEn": "posterior ilium, sacrum, coccyx, sacrotuberous ligament",
+    "originZh": "髂骨后部、骶骨、尾骨、骶结节韧带",
+    "insertionEn": "iliotibial tract and gluteal tuberosity",
+    "insertionZh": "髂胫束与臀肌粗隆"
+   },
+   {
+    "muscleId": "piriformis",
+    "originEn": "pelvic surface of the sacrum, S2–S4",
+    "originZh": "骶骨盆面，S2–S4",
+    "insertionEn": "apex of the greater trochanter",
+    "insertionZh": "股骨大转子尖"
+   },
+   {
+    "muscleId": "coccygeus",
+    "originEn": "ischial spine",
+    "originZh": "坐骨棘",
+    "insertionEn": "side of the coccyx and the S5 segment",
+    "insertionZh": "尾骨侧缘与第 5 骶椎"
+   },
+   {
+    "muscleId": "multifidus",
+    "originEn": "back of the sacrum, PSIS, posterior sacroiliac ligament",
+    "originZh": "骶骨背面、髂后上棘、骶髂后韧带",
+    "insertionEn": "spinous processes 2–5 levels above",
+    "insertionZh": "上方 2–5 个节段的棘突"
+   },
+   {
+    "muscleId": "biceps-femoris-long-head",
+    "originEn": "ischial tuberosity, with the sacrotuberous ligament",
+    "originZh": "坐骨结节，与骶结节韧带相续",
+    "insertionEn": "head of the fibula (below this figure)",
+    "insertionZh": "腓骨头（本图下方未画出）"
+   }
+  ],
+  "labels": []
+ },
+ "08": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Piriformis",
+    "zh": "梨状肌"
+   },
+   {
+    "en": "Ala of the sacrum",
+    "zh": "骶骨翼"
+   },
+   {
+    "en": "Anterior sacral foramina",
+    "zh": "骶前孔"
+   },
+   {
+    "en": "Ischial spine",
+    "zh": "坐骨棘"
+   },
+   {
+    "en": "Pubic symphysis",
+    "zh": "耻骨联合"
+   },
+   {
+    "en": "Posterior femoral cutaneous nerve (dashed)",
+    "zh": "股后皮神经（虚线）"
+   }
+  ]
+ },
+ "09": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Long posterior sacroiliac ligament",
+    "zh": "骶髂后长韧带"
+   },
+   {
+    "en": "Posterior superior iliac spine",
+    "zh": "髂后上棘"
+   },
+   {
+    "en": "Usual area of sacroiliac joint pain",
+    "zh": "骶髂关节痛的常见部位"
+   }
+  ]
+ },
+ "10": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Long posterior sacroiliac ligament:",
+    "zh": "骶髂后长韧带："
+   },
+   {
+    "en": "Sacrospinous ligament:",
+    "zh": "骶棘韧带："
+   },
+   {
+    "en": "Sacrotuberous ligament:",
+    "zh": "骶结节韧带："
+   },
+   {
+    "en": "Sacral promontory",
+    "zh": "骶骨岬"
+   },
+   {
+    "en": "Ischial tuberosity",
+    "zh": "坐骨结节"
+   },
+   {
+    "en": "Axis (schematic)",
+    "zh": "运动轴（示意）"
+   }
+  ]
+ },
+ "11": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Body weight on the base of the sacrum",
+    "zh": "体重压在骶骨底"
+   },
+   {
+    "en": "Wedge-shaped sacrum; ridged joint surfaces",
+    "zh": "楔形骶骨；关节面有嵴和沟"
+   },
+   {
+    "en": "Compression across the joint (force closure)",
+    "zh": "横向压紧关节（力闭合）"
+   },
+   {
+    "en": "Ground reaction through the femoral heads",
+    "zh": "经股骨头传来的地面反力"
+   },
+   {
+    "en": "Erector spinae and multifidus",
+    "zh": "竖脊肌与多裂肌"
+   },
+   {
+    "en": "Thoracolumbar fascia",
+    "zh": "胸腰筋膜"
+   },
+   {
+    "en": "Latissimus dorsi (left)",
+    "zh": "背阔肌（左）"
+   },
+   {
+    "en": "Sacrotuberous ligament",
+    "zh": "骶结节韧带"
+   },
+   {
+    "en": "Biceps femoris, long head",
+    "zh": "股二头肌长头"
+   },
+   {
+    "en": "Gluteus maximus (right)",
+    "zh": "臀大肌（右）"
+   }
+  ]
+ },
+ "14": {
+  "oi": [],
+  "labels": [
+   {
+    "en": "Posterior superior iliac spine",
+    "zh": "髂后上棘"
+   },
+   {
+    "en": "Median sacral crest",
+    "zh": "骶正中嵴"
+   },
+   {
+    "en": "Sacral hiatus",
+    "zh": "骶管裂孔"
+   },
+   {
+    "en": "Coccyx",
+    "zh": "尾骨"
+   },
+   {
+    "en": "BL27 Xiaochangshu",
+    "zh": "BL27 小肠俞"
+   },
+   {
+    "en": "BL28 Pangguangshu",
+    "zh": "BL28 膀胱俞"
+   },
+   {
+    "en": "BL31 Shangliao",
+    "zh": "BL31 上髎"
+   },
+   {
+    "en": "BL32 Ciliao",
+    "zh": "BL32 次髎"
+   },
+   {
+    "en": "BL33 Zhongliao",
+    "zh": "BL33 中髎"
+   },
+   {
+    "en": "BL34 Xialiao",
+    "zh": "BL34 下髎"
+   },
+   {
+    "en": "BL53 Baohuang",
+    "zh": "BL53 胞肓"
+   },
+   {
+    "en": "GV2 Yaoshu",
+    "zh": "GV2 腰俞"
+   }
+  ]
+ }
+}
