@@ -82,6 +82,15 @@
     "checkpoints": 1658,
     "page": "site/public/daily/checkpoints/cervical/index.html"
    }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T10:51:44+00:00",
+   "evidence": {
+    "commit": "3264d158053f523e8f2e842945edbd1e7caa6138",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/cervical/index.html"
+   }
   }
  },
  "history": [
@@ -199,8 +208,14 @@
    "at": "2026-12-27T10:51:42+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:51:44+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "bdfda0c11d4201eb",
- "out": "checkpoint-cervical-颈部与颈椎"
+ "out": "checkpoint-cervical-颈部与颈椎",
+ "finished": "2026-12-27T10:51:44+00:00"
 }
