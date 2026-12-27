@@ -736,6 +736,122 @@
    "path": "daily/checkpoints/elbow/index.html",
    "md": "daily/checkpoints/elbow/checkpoint-elbow-肘与上臂.md",
    "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/elbow/index.html"
+  },
+  {
+   "chapter": "knee",
+   "chapter_name": "Knee and thigh 膝与大腿",
+   "out": "checkpoint-knee-膝与大腿",
+   "title": {
+    "zh": "膝与大腿：149 个 checkpoint",
+    "en": "Knee and thigh: 149 checkpoints"
+   },
+   "groups": [
+    [
+     "Knee bones, femur",
+     "膝的骨与股骨标志"
+    ],
+    [
+     "Tibia, patella, fibula",
+     "胫骨髌骨腓骨"
+    ],
+    [
+     "Joint, capsule, bursae",
+     "关节囊与滑囊"
+    ],
+    [
+     "Menisci and ligaments",
+     "半月板与韧带"
+    ],
+    [
+     "Quadriceps femoris",
+     "股四头肌"
+    ],
+    [
+     "The hamstrings",
+     "腘绳肌"
+    ],
+    [
+     "Pes anserinus, posterior knee",
+     "鹅足与膝后肌"
+    ],
+    [
+     "Femoral and saphenous",
+     "股神经与隐神经"
+    ],
+    [
+     "Sciatic nerve, popliteal fossa",
+     "坐骨神经与腘窝"
+    ],
+    [
+     "Common fibular nerve",
+     "腓总神经"
+    ],
+    [
+     "Muscle and joint nerves",
+     "肌肉与关节神经"
+    ],
+    [
+     "Movements and muscles",
+     "动作与肌肉"
+    ],
+    [
+     "Roll, glide, lock",
+     "滚动滑动与锁扣"
+    ],
+    [
+     "Ligament restraints",
+     "韧带的限制"
+    ],
+    [
+     "Patellofemoral joint",
+     "髌股关节"
+    ],
+    [
+     "Loads and walking",
+     "负荷与行走"
+    ],
+    [
+     "History clues",
+     "病史线索"
+    ],
+    [
+     "Ligament tests",
+     "韧带检查"
+    ],
+    [
+     "Meniscus and tract tests",
+     "半月板髂胫束检查"
+    ],
+    [
+     "Knee pain and tears",
+     "膝痛与撕裂"
+    ],
+    [
+     "Tendon, arthritis, swellings",
+     "腱病关节炎肿胀"
+    ],
+    [
+     "Acupoints: front, medial",
+     "膝前内侧穴位"
+    ],
+    [
+     "Acupoints: other five",
+     "膝周另外五穴"
+    ]
+   ],
+   "checkpoints": 149,
+   "tags": {
+    "vertical": [
+     "解剖学"
+    ],
+    "horizontal": [
+     "checkpoint",
+     "自测"
+    ]
+   },
+   "path": "daily/checkpoints/knee/index.html",
+   "md": "daily/checkpoints/knee/checkpoint-knee-膝与大腿.md",
+   "chapter_page": "https://guiguisqwd.github.io/dpt-study/topics/knee/index.html"
   }
  ]
 }

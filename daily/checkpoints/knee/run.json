@@ -1,0 +1,266 @@
+{
+ "chapter": "knee",
+ "steps": {
+  "author": {
+   "status": "done",
+   "at": "2026-12-27T00:27:56+00:00",
+   "evidence": {
+    "source": "daily/checkpoints/knee/checkpoints.json",
+    "fingerprint": "9f01fa0200f47c9a"
+   }
+  },
+  "compile": {
+   "status": "done",
+   "at": "2026-12-27T00:27:56+00:00",
+   "evidence": {
+    "content": "daily/checkpoints/knee/content.json",
+    "groups": 23,
+    "checkpoints": 149
+   }
+  },
+  "figures": {
+   "status": "done",
+   "at": "2026-12-27T00:27:56+00:00",
+   "evidence": {
+    "svgs": []
+   }
+  },
+  "validate": {
+   "status": "done",
+   "at": "2026-12-27T00:27:56+00:00",
+   "evidence": "schema dpt-checkpoint-pack/1: 0 problems"
+  },
+  "build": {
+   "status": "done",
+   "at": "2026-12-27T00:27:56+00:00",
+   "evidence": {
+    "date": null,
+    "out": "checkpoint-knee-膝与大腿",
+    "chapters": 23,
+    "figure_occurrences": 0,
+    "figures": [],
+    "model_links": [],
+    "html_bytes": 512111,
+    "chapter": "knee"
+   }
+  },
+  "qa": {
+   "status": "done",
+   "at": "2026-12-27T00:28:19+00:00",
+   "evidence": {
+    "say_buttons": 189,
+    "mobile_scroll_width": 390,
+    "views": 82
+   }
+  },
+  "visual_review": {
+   "status": "done",
+   "at": "2026-12-27T00:29:15+00:00",
+   "evidence": {
+    "viewed": 82,
+    "notes": "All 82 screenshots were opened one by one in a full review of the first build (top.png, the slices of groups A to W, mobile-top.png): English first; every card shows its id, title, 'You can', question, collapsed answer and Passed button; ids run A01-W09 without gaps (149); pronunciation rows are filled; nothing cut off or overlapping; the phone-width top has no sideways scroll. That review found one defect (see fixed). After the fix the pack was rebuilt and compared pixel by pixel with the revie",
+    "fixed": [
+     "chapter-part-s-1.png: the goal sentence of group 19 split 'X-ray' at its hyphen across two lines; the renderer now keeps the word on one line (daily/engine/render.py keep_together, reading.css span.nb)"
+    ]
+   }
+  },
+  "site": {
+   "status": "done",
+   "at": "2026-12-27T00:29:15+00:00",
+   "evidence": {
+    "entries": 7,
+    "checkpoints": 1094,
+    "page": "site/public/daily/checkpoints/knee/index.html"
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-27T00:15:53+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:53+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:54+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:54+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:15:54+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:16:17+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:16:17+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:21:55+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:22:17+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:22:17+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:23:47+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:24:11+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:24:11+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:29+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:51+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:25:51+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "author",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "compile",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "figures",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "validate",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:27:56+00:00",
+   "step": "build",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:28:19+00:00",
+   "step": "qa",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:28:19+00:00",
+   "step": "visual_review",
+   "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T00:29:15+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:29:15+00:00",
+   "step": "site",
+   "status": "done"
+  }
+ ],
+ "fingerprint": "9f01fa0200f47c9a",
+ "out": "checkpoint-knee-膝与大腿"
+}
