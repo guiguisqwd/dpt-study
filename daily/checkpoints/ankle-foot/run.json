@@ -72,6 +72,15 @@
     "checkpoints": 1495,
     "page": "site/public/daily/checkpoints/ankle-foot/index.html"
    }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T10:23:09+00:00",
+   "evidence": {
+    "commit": "8984722d6ae54200b54f9eff16e9afcae4a96cee",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/ankle-foot/index.html"
+   }
   }
  },
  "history": [
@@ -189,8 +198,14 @@
    "at": "2026-12-27T10:23:07+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:09+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "816e19c1d9801914",
- "out": "checkpoint-ankle-foot-小腿、踝与足"
+ "out": "checkpoint-ankle-foot-小腿、踝与足",
+ "finished": "2026-12-27T10:23:09+00:00"
 }
