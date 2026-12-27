@@ -72,6 +72,15 @@
     "checkpoints": 1094,
     "page": "site/public/daily/checkpoints/knee/index.html"
    }
+  },
+  "publish": {
+   "status": "done",
+   "at": "2026-12-27T00:29:18+00:00",
+   "evidence": {
+    "commit": "8921cf439aa335740b805cb34e9e1b5bc7041872",
+    "pushed_to": "origin/main",
+    "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/knee/index.html"
+   }
   }
  },
  "history": [
@@ -259,8 +268,14 @@
    "at": "2026-12-27T00:29:15+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T00:29:18+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "9f01fa0200f47c9a",
- "out": "checkpoint-knee-膝与大腿"
+ "out": "checkpoint-knee-膝与大腿",
+ "finished": "2026-12-27T00:29:18+00:00"
 }
