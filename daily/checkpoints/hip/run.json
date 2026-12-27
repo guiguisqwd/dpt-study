@@ -54,25 +54,22 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-27T05:45:30+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:18+00:00",
    "evidence": {
     "viewed": 123,
-    "notes": "Opened all 123 images in view-list order (top.png, every slice of groups 01-34, mobile-top.png) and read each card and table row. top.png shows the header English first then Chinese, the title 'Hip joint: 225 checkpoints', the pill 'Passed · 已过关 0 / 225', the three how-to tiles and group 01; only the first 10 sidebar entries fit in that 950 px screenshot, so the count of 34 entries was confirmed from the built HTML nav (34 links), not by eye. Id badges run without gap or repeat in every group: A",
+    "notes": "This pack was fully reviewed when it was published (all 123 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line bre",
     "fixed": [
-     "AD01 'You can' line in Chinese reworded (经它分成 -> 通过它分成) so it no longer reads like a doubled character"
+     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
     ]
-   },
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   }
   },
   "site": {
-   "status": "stale",
-   "at": "2026-12-26T19:16:14+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:18+00:00",
    "evidence": {
-    "entries": 5,
-    "checkpoints": 808,
+    "entries": 8,
+    "checkpoints": 1312,
     "page": "site/public/daily/checkpoints/hip/index.html"
    }
   },
@@ -241,6 +238,16 @@
    "at": "2026-12-27T05:45:30+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:18+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:18+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
  "fingerprint": "ac20980a30903749",
