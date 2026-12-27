@@ -54,25 +54,22 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-27T05:46:15+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:27+00:00",
    "evidence": {
     "viewed": 82,
-    "notes": "All 82 screenshots were opened one by one in a full review of the first build (top.png, the slices of groups A to W, mobile-top.png): English first; every card shows its id, title, 'You can', question, collapsed answer and Passed button; ids run A01-W09 without gaps (149); pronunciation rows are filled; nothing cut off or overlapping; the phone-width top has no sideways scroll. That review found one defect (see fixed). After the fix the pack was rebuilt and compared pixel by pixel with the revie",
+    "notes": "This pack was fully reviewed when it was published (all 82 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line brea",
     "fixed": [
-     "chapter-part-s-1.png: the goal sentence of group 19 split 'X-ray' at its hyphen across two lines; the renderer now keeps the word on one line (daily/engine/render.py keep_together, reading.css span.nb)"
+     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
     ]
-   },
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   }
   },
   "site": {
-   "status": "stale",
-   "at": "2026-12-27T00:29:15+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:27+00:00",
    "evidence": {
-    "entries": 7,
-    "checkpoints": 1094,
+    "entries": 8,
+    "checkpoints": 1312,
     "page": "site/public/daily/checkpoints/knee/index.html"
    }
   },
@@ -346,6 +343,16 @@
    "at": "2026-12-27T05:46:15+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:27+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:27+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
  "fingerprint": "41f1b41f19854e9b",
