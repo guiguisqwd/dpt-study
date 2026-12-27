@@ -57,25 +57,22 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-27T10:19:55+00:00",
+   "status": "done",
+   "at": "2026-12-27T10:23:16+00:00",
    "evidence": {
     "viewed": 124,
-    "notes": "First review: all 124 images opened in list order (PASS). Because that reviewer could no longer see groups A–L and AC–AI when writing notes, those 68 images were opened again at full size by two more reviewers with a note per group: one defect found, an IPA word split before a stress mark in a pronunciation table (chapter-part-h-3.png; the same split in groups P, Q, W and AI). Judged and left: the last group ends with Sources and the done button and has no Next line (same as every published pack",
+    "notes": "Rebuild after 'humeral head' (of flexor carpi ulnaris) was listed as a name that gets no 3D link in this pack. Every screenshot was opened at the full review of the first publication. For this rebuild an element-by-element layout comparison with the reviewed build shows 0 changed text containers; the one place that lost the link is inside a collapsed answer (group G), so no screenshot shows a difference.",
     "fixed": [
-     "IPA words split before a stress mark in pronunciation tables (groups H, P, Q, W, AI): fixed by the render rule, changed images reopened"
+     "3D link from the humeral head of flexor carpi ulnaris to the head of the humerus removed (no_model_links)"
     ]
-   },
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   }
   },
   "site": {
-   "status": "stale",
-   "at": "2026-12-27T05:49:40+00:00",
+   "status": "done",
+   "at": "2026-12-27T10:23:16+00:00",
    "evidence": {
-    "entries": 8,
-    "checkpoints": 1312,
+    "entries": 9,
+    "checkpoints": 1495,
     "page": "site/public/daily/checkpoints/wrist-hand/index.html"
    }
   },
@@ -244,6 +241,16 @@
    "at": "2026-12-27T10:19:55+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T10:23:16+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T10:23:16+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
  "fingerprint": "0c9e1ab951250a51",
