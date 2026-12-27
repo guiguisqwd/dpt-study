@@ -18,6 +18,14 @@ def _terms():
     return terms
 
 
+def pack_terms(c):
+    """Names that get a 3D link in this pack. A pack's `no_model_links` are names that mean another structure there
+    (the humeral head of pronator teres, the deltoid ligament of the ankle): the longest name wins, and these map to no link."""
+    terms = _terms()
+    terms.update({n.lower(): None for n in c.get("no_model_links", [])})
+    return terms
+
+
 def _valid_3d_terms():
     """IDs that really exist in the 3D app (vocabulary + bone landmarks)."""
     valid = set()
@@ -111,7 +119,7 @@ def build_content(c, B, date):
         from . import cards
         due = cards.due(date)  # daily packs only: a checkpoint pack has no due_cards block
     secs = render_sections(c, figs, B / "sections", due)
-    terms = _terms()
+    terms = pack_terms(c)
     pattern = re.compile(r"(?<![A-Za-z])(?:" + "|".join(re.escape(k) for k in sorted(terms, key=len, reverse=True)) + r")(?![A-Za-z])", re.I)
 
     def term_link(m, markdown=False):

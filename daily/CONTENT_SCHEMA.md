@@ -142,6 +142,9 @@ A group is one big knowledge point; its checkpoints are the small ones (DL-17). 
 (the section's `anchor` or `id` in `library/<chapter>/content.json`) or `muscle-<id>`; `where` is the label of that place.
 `terms` are read aloud after the group (a `pron_table` block); each needs a pronunciation entry
 (`engine/data/pronunciation.json` or `library/<chapter>/pronunciation.json`). Optional top-level `tags`.
+Optional top-level `no_model_links`: names that mean another structure in this chapter than the 3D model's
+(`"humeral head"` of pronator teres in the elbow pack, `"deltoid"`, the ligament, in the ankle pack); the page gives them no 3D link.
+After a build, read `model_links` in `build/build-report.json` and check that each linked name means the model's structure.
 
 ## Generated `checkpoints/<chapter>/content.json`
 

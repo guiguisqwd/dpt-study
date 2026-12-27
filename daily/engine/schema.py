@@ -305,6 +305,9 @@ def validate_checkpoint(c, check_figures=True):
     tags = c.get("tags", {})
     if not tags.get("vertical") or not tags.get("horizontal"):
         errs.append("tags.vertical and tags.horizontal (archive tags for later agents) are required")
+    nl = c.get("no_model_links", [])
+    if not isinstance(nl, list) or any(not isinstance(n, str) or not n.strip() for n in nl):
+        errs.append("no_model_links must be a list of names (text that gets no 3D link in this pack)")
     text = json.dumps(c, ensure_ascii=False)
     for w in BANNED:
         if w in text:

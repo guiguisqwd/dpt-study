@@ -96,6 +96,20 @@ class CheckpointPacks(unittest.TestCase):
             cell = c.split("</td>")[0]
             self.assertRegex(cell, r'^<span class="nb">[^ <]+</span>( <span class="nb">[^ <]+</span>)*$')
 
+    def test_a_name_listed_as_no_model_link_gets_no_3d_link(self):
+        from engine import build
+        src = copy.deepcopy(SRC)
+        self.assertNotIn("no_model_links", checkpoint_pack.content(src))   # packs without the list keep their content.json
+        src["no_model_links"] = ["Deltoid ligament"]
+        c = checkpoint_pack.content(src)
+        self.assertEqual(c["no_model_links"], ["Deltoid ligament"])
+        terms = build.pack_terms(c)
+        self.assertIsNone(terms["deltoid ligament"])                       # the longer name is matched first and maps to no link
+        self.assertEqual(terms["deltoid"], "deltoid")
+        self.assertEqual(schema.validate(c, check_figures=False), [])
+        c["no_model_links"] = "deltoid"
+        self.assertTrue(any("no_model_links" in e for e in schema.validate(c, check_figures=False)))
+
     def test_the_plan_lists_only_library_chapters(self):
         plan = json.loads(paths.CP_PLAN.read_text(encoding="utf-8"))
         for ch in plan["order"]:

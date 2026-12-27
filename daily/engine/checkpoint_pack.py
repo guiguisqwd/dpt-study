@@ -8,7 +8,9 @@ The authored file is checkpoints/<chapter>/checkpoints.json (schema dpt-checkpoi
      "groups": [{"title": [en, zh], "toc": [en, zh], "goal": [en, zh],
                  "terms": [[English term, 中文], ...],            # said aloud after the group; each needs pronunciation
                  "checkpoints": [{"title": [en, zh], "can": [en, zh], "q": [en, zh], "a": [en, zh],
-                                  "anchor": "<part or muscle-<id> on the chapter page>", "where": [en, zh]}]}]}
+                                  "anchor": "<part or muscle-<id> on the chapter page>", "where": [en, zh]}]}],
+     "no_model_links": ["humeral head", ...]}    # optional: names that mean another structure in this chapter than the 3D model's
+                                                 # (the humeral head of pronator teres, the deltoid ligament of the ankle): no 3D link
 
 write() turns it into content.json (schema dpt-checkpoint-pack/1, see CONTENT_SCHEMA.md) and an empty figures.py.
 Checkpoint ids are the group letter plus a two-digit number (A01, A02, … B01 …; after Z the groups are AA, AB …)."""
@@ -71,7 +73,7 @@ def content(src):
             nxt = groups[k + 1]
             ch["bridge"] = [f"part-{group_letter(k + 1).lower()}", f"Next: {nxt['toc'][0]}. 下一组：{nxt['toc'][1]}。", f"{k + 2:02d} {nxt['toc'][0]}"]
         chapters.append(ch)
-    return {
+    out = {
         "schema": "dpt-checkpoint-pack/1", "kind": "checkpoint", "chapter": chapter, "chapter_name": f"{en} {zh}", "slug_zh": zh,
         "title": {"zh": f"{zh}：{n} 个 checkpoint", "en": f"{en}: {n} checkpoints"},
         "description": f"DPT 基础 · Checkpoint 包：把知识库章节「{zh}」拆成 {len(groups)} 个大知识点、{n} 个小 checkpoint，每个写明要会什么并配一道自测题；事实只取自这一章。",
@@ -85,6 +87,9 @@ def content(src):
         "figures": {}, "sources": [[url, f"Library chapter: {en} · 知识库章节：{zh}"]],
         "chapters": chapters,
     }
+    if src.get("no_model_links"):
+        out["no_model_links"] = list(src["no_model_links"])
+    return out
 
 
 def write(chapter):
