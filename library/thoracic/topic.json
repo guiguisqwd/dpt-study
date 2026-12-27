@@ -1,0 +1,1243 @@
+{
+  "schemaVersion": 1,
+  "id": "thoracic",
+  "title": {
+    "en": "Thoracic spine and ribs",
+    "zh": "胸椎与肋骨"
+  },
+  "summary": {
+    "en": "The back of the thoracic cage: the twelve thoracic vertebrae, the costovertebral and costotransverse joints, five deep muscles, the posterior rami and sympathetic trunk, thoracic movement, kyphosis, fracture and scoliosis, and eight acupoints of the back.",
+    "zh": "胸廓的后部：12 块胸椎、肋头关节和肋横突关节、5 块深层肌、胸神经后支和交感干、胸椎的运动、后凸、骨折与侧凸，以及背部 8 个穴位。"
+  },
+  "region": {
+    "en": "Thoracic spine and posterior thoracic cage",
+    "zh": "胸椎与胸廓后部"
+  },
+  "status": "draft",
+  "adapter": "standard",
+  "viewer": {
+    "enabled": true,
+    "defaultTerm": "vertebra-t6",
+    "terms": [
+      {
+        "id": "vertebra-c7",
+        "name": {
+          "en": "Vertebra C7",
+          "zh": "第 7 颈椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-c7",
+          "left": "skeleton-vertebra-c7"
+        }
+      },
+      {
+        "id": "vertebra-t1",
+        "name": {
+          "en": "Vertebra T1",
+          "zh": "第 1 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t1",
+          "left": "skeleton-vertebra-t1"
+        }
+      },
+      {
+        "id": "vertebra-t2",
+        "name": {
+          "en": "Vertebra T2",
+          "zh": "第 2 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t2",
+          "left": "skeleton-vertebra-t2"
+        }
+      },
+      {
+        "id": "vertebra-t3",
+        "name": {
+          "en": "Vertebra T3",
+          "zh": "第 3 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t3",
+          "left": "skeleton-vertebra-t3"
+        }
+      },
+      {
+        "id": "vertebra-t4",
+        "name": {
+          "en": "Vertebra T4",
+          "zh": "第 4 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t4",
+          "left": "skeleton-vertebra-t4"
+        }
+      },
+      {
+        "id": "vertebra-t5",
+        "name": {
+          "en": "Vertebra T5",
+          "zh": "第 5 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t5",
+          "left": "skeleton-vertebra-t5"
+        }
+      },
+      {
+        "id": "vertebra-t6",
+        "name": {
+          "en": "Vertebra T6",
+          "zh": "第 6 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t6",
+          "left": "skeleton-vertebra-t6"
+        }
+      },
+      {
+        "id": "vertebra-t7",
+        "name": {
+          "en": "Vertebra T7",
+          "zh": "第 7 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t7",
+          "left": "skeleton-vertebra-t7"
+        }
+      },
+      {
+        "id": "vertebra-t8",
+        "name": {
+          "en": "Vertebra T8",
+          "zh": "第 8 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t8",
+          "left": "skeleton-vertebra-t8"
+        }
+      },
+      {
+        "id": "vertebra-t9",
+        "name": {
+          "en": "Vertebra T9",
+          "zh": "第 9 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t9",
+          "left": "skeleton-vertebra-t9"
+        }
+      },
+      {
+        "id": "vertebra-t10",
+        "name": {
+          "en": "Vertebra T10",
+          "zh": "第 10 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t10",
+          "left": "skeleton-vertebra-t10"
+        }
+      },
+      {
+        "id": "vertebra-t11",
+        "name": {
+          "en": "Vertebra T11",
+          "zh": "第 11 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t11",
+          "left": "skeleton-vertebra-t11"
+        }
+      },
+      {
+        "id": "vertebra-t12",
+        "name": {
+          "en": "Vertebra T12",
+          "zh": "第 12 胸椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-t12",
+          "left": "skeleton-vertebra-t12"
+        }
+      },
+      {
+        "id": "vertebra-l1",
+        "name": {
+          "en": "Vertebra L1",
+          "zh": "第 1 腰椎"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-vertebra-l1",
+          "left": "skeleton-vertebra-l1"
+        }
+      },
+      {
+        "id": "first-rib",
+        "name": {
+          "en": "First rib",
+          "zh": "第 1 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-first-rib-right",
+          "left": "skeleton-first-rib-left"
+        }
+      },
+      {
+        "id": "second-rib",
+        "name": {
+          "en": "Second rib",
+          "zh": "第 2 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-second-rib-right",
+          "left": "skeleton-second-rib-left"
+        }
+      },
+      {
+        "id": "third-rib",
+        "name": {
+          "en": "Third rib",
+          "zh": "第 3 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-third-rib-right",
+          "left": "skeleton-third-rib-left"
+        }
+      },
+      {
+        "id": "fourth-rib",
+        "name": {
+          "en": "Fourth rib",
+          "zh": "第 4 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-fourth-rib-right",
+          "left": "skeleton-fourth-rib-left"
+        }
+      },
+      {
+        "id": "fifth-rib",
+        "name": {
+          "en": "Fifth rib",
+          "zh": "第 5 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-fifth-rib-right",
+          "left": "skeleton-fifth-rib-left"
+        }
+      },
+      {
+        "id": "sixth-rib",
+        "name": {
+          "en": "Sixth rib",
+          "zh": "第 6 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-sixth-rib-right",
+          "left": "skeleton-sixth-rib-left"
+        }
+      },
+      {
+        "id": "seventh-rib",
+        "name": {
+          "en": "Seventh rib",
+          "zh": "第 7 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-seventh-rib-right",
+          "left": "skeleton-seventh-rib-left"
+        }
+      },
+      {
+        "id": "eighth-rib",
+        "name": {
+          "en": "Eighth rib",
+          "zh": "第 8 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-eighth-rib-right",
+          "left": "skeleton-eighth-rib-left"
+        }
+      },
+      {
+        "id": "ninth-rib",
+        "name": {
+          "en": "Ninth rib",
+          "zh": "第 9 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-ninth-rib-right",
+          "left": "skeleton-ninth-rib-left"
+        }
+      },
+      {
+        "id": "tenth-rib",
+        "name": {
+          "en": "Tenth rib",
+          "zh": "第 10 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-tenth-rib-right",
+          "left": "skeleton-tenth-rib-left"
+        }
+      },
+      {
+        "id": "eleventh-rib",
+        "name": {
+          "en": "Eleventh rib",
+          "zh": "第 11 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-eleventh-rib-right",
+          "left": "skeleton-eleventh-rib-left"
+        }
+      },
+      {
+        "id": "twelfth-rib",
+        "name": {
+          "en": "Twelfth rib",
+          "zh": "第 12 肋"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "skeleton-twelfth-rib-right",
+          "left": "skeleton-twelfth-rib-left"
+        }
+      },
+      {
+        "id": "scapula",
+        "name": {
+          "en": "Scapula",
+          "zh": "肩胛骨"
+        },
+        "kind": "bone",
+        "structures": {
+          "right": "appendicular-skeleton-scapula-right",
+          "left": "appendicular-skeleton-scapula-left"
+        }
+      }
+    ]
+  },
+  "structures": [
+    {
+      "id": "thoracic-vertebra",
+      "kind": "bone",
+      "name": {
+        "en": "Thoracic vertebra",
+        "zh": "胸椎"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "thoracic vertebrae",
+        "thoracic spine"
+      ]
+    },
+    {
+      "id": "rib",
+      "kind": "bone",
+      "name": {
+        "en": "Rib",
+        "zh": "肋骨"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "seventh-rib",
+      "aliases": [
+        "ribs"
+      ]
+    },
+    {
+      "id": "vertebra-c7",
+      "kind": "bone",
+      "name": {
+        "en": "Vertebra C7",
+        "zh": "第 7 颈椎"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "vertebra-c7",
+      "aliases": [
+        "c7"
+      ]
+    },
+    {
+      "id": "scapula",
+      "kind": "bone",
+      "name": {
+        "en": "Scapula",
+        "zh": "肩胛骨"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula",
+      "aliases": [
+        "scapulae",
+        "scapular"
+      ]
+    },
+    {
+      "id": "vertebral-body",
+      "kind": "landmark",
+      "name": {
+        "en": "Vertebral body",
+        "zh": "椎体"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "body of a thoracic vertebra",
+        "vertebral bodies"
+      ]
+    },
+    {
+      "id": "superior-costal-facet",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior costal facet",
+        "zh": "上肋凹"
+      },
+      "chapters": [
+        "anatomy"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "superior costal facets"
+      ]
+    },
+    {
+      "id": "inferior-costal-facet",
+      "kind": "landmark",
+      "name": {
+        "en": "Inferior costal facet",
+        "zh": "下肋凹"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "inferior costal facets"
+      ]
+    },
+    {
+      "id": "transverse-costal-facet",
+      "kind": "landmark",
+      "name": {
+        "en": "Transverse costal facet",
+        "zh": "横突肋凹"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "transverse costal facets"
+      ]
+    },
+    {
+      "id": "transverse-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Transverse process",
+        "zh": "横突"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "transverse processes"
+      ]
+    },
+    {
+      "id": "spinous-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Spinous process",
+        "zh": "棘突"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "spinous processes"
+      ]
+    },
+    {
+      "id": "superior-articular-process",
+      "kind": "landmark",
+      "name": {
+        "en": "Superior articular process",
+        "zh": "上关节突"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "superior articular processes",
+        "superior articular facets",
+        "superior facets"
+      ]
+    },
+    {
+      "id": "lamina",
+      "kind": "landmark",
+      "name": {
+        "en": "Lamina",
+        "zh": "椎弓板"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "laminae"
+      ]
+    },
+    {
+      "id": "vertebral-foramen",
+      "kind": "landmark",
+      "name": {
+        "en": "Vertebral foramen",
+        "zh": "椎孔"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "vertebra-t6",
+      "aliases": [
+        "vertebral foramina",
+        "vertebral canal"
+      ]
+    },
+    {
+      "id": "neck-of-rib",
+      "kind": "landmark",
+      "name": {
+        "en": "Neck of the rib",
+        "zh": "肋颈"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "review"
+      ],
+      "modelTermId": "seventh-rib",
+      "aliases": [
+        "neck of rib",
+        "its neck"
+      ]
+    },
+    {
+      "id": "tubercle-of-rib",
+      "kind": "landmark",
+      "name": {
+        "en": "Tubercle of the rib",
+        "zh": "肋结节"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": "seventh-rib",
+      "aliases": [
+        "tubercle"
+      ]
+    },
+    {
+      "id": "angle-of-rib",
+      "kind": "landmark",
+      "name": {
+        "en": "Angle of the rib",
+        "zh": "肋角"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "seventh-rib",
+      "aliases": [
+        "angles of ribs",
+        "rib angles",
+        "its angle",
+        "their angles"
+      ]
+    },
+    {
+      "id": "inferior-angle-of-scapula",
+      "kind": "landmark",
+      "name": {
+        "en": "Inferior angle of the scapula",
+        "zh": "肩胛骨下角"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula",
+      "aliases": [
+        "inferior angles",
+        "inferior angle"
+      ]
+    },
+    {
+      "id": "spine-of-scapula",
+      "kind": "landmark",
+      "name": {
+        "en": "Spine of the scapula",
+        "zh": "肩胛冈"
+      },
+      "chapters": [
+        "anatomy",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": "scapula",
+      "aliases": [
+        "scapular spine",
+        "scapular spines"
+      ]
+    },
+    {
+      "id": "costovertebral-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Costovertebral joint",
+        "zh": "肋头关节（肋椎关节）"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "costovertebral"
+      ]
+    },
+    {
+      "id": "costotransverse-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Costotransverse joint",
+        "zh": "肋横突关节"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "costotransverse"
+      ]
+    },
+    {
+      "id": "zygapophyseal-joint",
+      "kind": "joint",
+      "name": {
+        "en": "Zygapophyseal joint",
+        "zh": "关节突关节"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "zygapophyseal"
+      ]
+    },
+    {
+      "id": "intervertebral-disc",
+      "kind": "joint",
+      "name": {
+        "en": "Intervertebral disc",
+        "zh": "椎间盘"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "disc"
+      ]
+    },
+    {
+      "id": "radiate-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Radiate ligament",
+        "zh": "肋头辐状韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "radiate"
+      ]
+    },
+    {
+      "id": "intra-articular-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Intra-articular ligament",
+        "zh": "肋头关节内韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "intra-articular"
+      ]
+    },
+    {
+      "id": "costotransverse-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Costotransverse ligament",
+        "zh": "肋横突韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "superior-costotransverse-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Superior costotransverse ligament",
+        "zh": "肋横突上韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-costotransverse-ligament",
+      "kind": "joint",
+      "name": {
+        "en": "Lateral costotransverse ligament",
+        "zh": "肋横突外侧韧带"
+      },
+      "chapters": [
+        "anatomy",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "iliocostalis-thoracis",
+      "kind": "muscle",
+      "name": {
+        "en": "Iliocostalis thoracis",
+        "zh": "胸髂肋肌"
+      },
+      "chapters": [
+        "anatomy",
+        "movement",
+        "clinical"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "semispinalis-thoracis",
+      "kind": "muscle",
+      "name": {
+        "en": "Semispinalis thoracis",
+        "zh": "胸半棘肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "levatores-costarum",
+      "kind": "muscle",
+      "name": {
+        "en": "Levatores costarum",
+        "zh": "肋提肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "serratus-posterior-superior",
+      "kind": "muscle",
+      "name": {
+        "en": "Serratus posterior superior",
+        "zh": "上后锯肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "subcostales",
+      "kind": "muscle",
+      "name": {
+        "en": "Subcostales",
+        "zh": "肋下肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "rotatores",
+      "kind": "muscle",
+      "name": {
+        "en": "Rotatores",
+        "zh": "回旋肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "multifidus",
+      "kind": "muscle",
+      "name": {
+        "en": "Multifidus",
+        "zh": "多裂肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "erector-spinae",
+      "kind": "muscle",
+      "name": {
+        "en": "Erector spinae",
+        "zh": "竖脊肌"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "movement",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "thoracic-spinal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Thoracic spinal nerve",
+        "zh": "胸神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "thoracic spinal nerves",
+        "thoracic nerves",
+        "thoracic nerve"
+      ]
+    },
+    {
+      "id": "posterior-ramus",
+      "kind": "nerve",
+      "name": {
+        "en": "Posterior ramus",
+        "zh": "后支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "posterior rami"
+      ]
+    },
+    {
+      "id": "medial-branch",
+      "kind": "nerve",
+      "name": {
+        "en": "Medial branch",
+        "zh": "内侧支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "medial branches"
+      ]
+    },
+    {
+      "id": "lateral-branch",
+      "kind": "nerve",
+      "name": {
+        "en": "Lateral branch",
+        "zh": "外侧支"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "lateral branches"
+      ]
+    },
+    {
+      "id": "intercostal-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Intercostal nerve",
+        "zh": "肋间神经"
+      },
+      "chapters": [
+        "anatomy",
+        "innervation"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "intercostal nerves"
+      ]
+    },
+    {
+      "id": "sympathetic-trunk",
+      "kind": "nerve",
+      "name": {
+        "en": "Sympathetic trunk",
+        "zh": "交感干"
+      },
+      "chapters": [
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "ramus-communicans",
+      "kind": "nerve",
+      "name": {
+        "en": "Ramus communicans",
+        "zh": "交通支"
+      },
+      "chapters": [
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "rami communicantes"
+      ]
+    },
+    {
+      "id": "greater-splanchnic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Greater splanchnic nerve",
+        "zh": "内脏大神经"
+      },
+      "chapters": [
+        "innervation",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lesser-splanchnic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Lesser splanchnic nerve",
+        "zh": "内脏小神经"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "least-splanchnic-nerve",
+      "kind": "nerve",
+      "name": {
+        "en": "Least splanchnic nerve",
+        "zh": "内脏最下神经"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "lateral-horn",
+      "kind": "nerve",
+      "name": {
+        "en": "Lateral horn",
+        "zh": "侧角"
+      },
+      "chapters": [
+        "innervation",
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "stellate-ganglion",
+      "kind": "nerve",
+      "name": {
+        "en": "Stellate ganglion",
+        "zh": "星状神经节"
+      },
+      "chapters": [
+        "innervation"
+      ],
+      "modelTermId": null
+    },
+    {
+      "id": "bl11",
+      "kind": "acupoint",
+      "name": {
+        "en": "Dazhu",
+        "zh": "大杼"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl11"
+      ]
+    },
+    {
+      "id": "bl13",
+      "kind": "acupoint",
+      "name": {
+        "en": "Feishu",
+        "zh": "肺俞"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl13"
+      ]
+    },
+    {
+      "id": "bl15",
+      "kind": "acupoint",
+      "name": {
+        "en": "Xinshu",
+        "zh": "心俞"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl15"
+      ]
+    },
+    {
+      "id": "bl17",
+      "kind": "acupoint",
+      "name": {
+        "en": "Geshu",
+        "zh": "膈俞"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl17"
+      ]
+    },
+    {
+      "id": "bl18",
+      "kind": "acupoint",
+      "name": {
+        "en": "Ganshu",
+        "zh": "肝俞"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl18"
+      ]
+    },
+    {
+      "id": "bl20",
+      "kind": "acupoint",
+      "name": {
+        "en": "Pishu",
+        "zh": "脾俞"
+      },
+      "chapters": [
+        "clinical",
+        "review"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl20"
+      ]
+    },
+    {
+      "id": "bl43",
+      "kind": "acupoint",
+      "name": {
+        "en": "Gaohuang",
+        "zh": "膏肓"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "bl43"
+      ]
+    },
+    {
+      "id": "gv9",
+      "kind": "acupoint",
+      "name": {
+        "en": "Zhiyang",
+        "zh": "至阳"
+      },
+      "chapters": [
+        "clinical"
+      ],
+      "modelTermId": null,
+      "aliases": [
+        "gv9"
+      ]
+    }
+  ]
+}
