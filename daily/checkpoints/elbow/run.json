@@ -87,10 +87,10 @@
    }
   },
   "publish": {
-   "status": "stale",
-   "at": "2026-12-26T19:24:46+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:25+00:00",
    "evidence": {
-    "commit": "92a4b951b5255e0770366451ae4d724a47325a00",
+    "commit": "f56b381e0014912fe3a6ddbc4a79064fc648d6d7",
     "pushed_to": "origin/main",
     "site": "https://guiguisqwd.github.io/dpt-study/daily/checkpoints/elbow/index.html"
    }
@@ -266,9 +266,14 @@
    "at": "2026-12-27T05:50:23+00:00",
    "step": "site",
    "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:25+00:00",
+   "step": "publish",
+   "status": "done"
   }
  ],
  "fingerprint": "6cfdfd425a56e956",
  "out": "checkpoint-elbow-肘与上臂",
- "finished": "2026-12-26T19:24:46+00:00"
+ "finished": "2026-12-27T05:50:25+00:00"
 }
