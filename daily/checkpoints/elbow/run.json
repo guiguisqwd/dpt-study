@@ -67,25 +67,22 @@
    }
   },
   "visual_review": {
-   "status": "waiting",
-   "at": "2026-12-27T05:45:53+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:23+00:00",
    "evidence": {
     "viewed": 84,
-    "notes": "All 84 screenshots were opened one by one. Checked: header and title, the Passed counter, the three how-to tiles, 24 numbered groups each with heading, goal box, cards and a filled pronunciation table, every answer collapsed, English before Chinese, no raw markup, empty cells, overlap or clipping; id runs A01-A08 ... X01-X06 = 137 with no gap or repeat; the phone-width top has no sideways overflow. The first pass found one defect in two footers (below); after the stylesheet fix the pack was rebu",
+    "notes": "This pack was fully reviewed when it was published (all 84 images opened). Rebuilt after one render rule was added (daily/engine/render.py): in a pronunciation table an IPA word is never split in the middle (before, a line could break just before a stress mark inside a word), and a range such as L2–L4 or 87–100% never breaks after its dash, in English and Chinese lines. The old and the new page were compared element by element in the browser at the screenshot width (text of every line, line brea",
     "fixed": [
-     "Footer 'Next: ...' sentences of groups 03 and 04: a 3D-linked muscle name inside the sentence was printed bold (and would drop to its own line on a phone) because the footer link style also applied to it; added a rule to daily/engine/templates/reading.css so links inside the sentence keep the sentence style"
+     "IPA words split before a stress mark in pronunciation tables and ranges split after their dash: fixed by the render rule"
     ]
-   },
-   "error": [
-    "no visual-review.json newer than qa.json"
-   ]
+   }
   },
   "site": {
-   "status": "stale",
-   "at": "2026-12-26T19:24:44+00:00",
+   "status": "done",
+   "at": "2026-12-27T05:50:23+00:00",
    "evidence": {
-    "entries": 6,
-    "checkpoints": 945,
+    "entries": 8,
+    "checkpoints": 1312,
     "page": "site/public/daily/checkpoints/elbow/index.html"
    }
   },
@@ -259,6 +256,16 @@
    "at": "2026-12-27T05:45:53+00:00",
    "step": "visual_review",
    "status": "waiting"
+  },
+  {
+   "at": "2026-12-27T05:50:23+00:00",
+   "step": "visual_review",
+   "status": "done"
+  },
+  {
+   "at": "2026-12-27T05:50:23+00:00",
+   "step": "site",
+   "status": "done"
   }
  ],
  "fingerprint": "6cfdfd425a56e956",
