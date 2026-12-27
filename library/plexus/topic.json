@@ -1,0 +1,1547 @@
+{
+ "schemaVersion": 1,
+ "id": "plexus",
+ "title": {
+  "en": "Brachial and lumbosacral plexuses",
+  "zh": "臂丛与腰骶丛"
+ },
+ "summary": {
+  "en": "The brachial, lumbar and sacral plexuses in one chapter: how roots become named nerves, the course of each nerve to the hand and the foot, key muscles, reflexes and sensory points for each level, and how to tell a root lesion from a plexus or nerve lesion.",
+  "zh": "把臂丛、腰丛和骶丛放在一章里：神经根怎样组成有名字的神经，每条神经到手、到足的走行，每个节段的关键肌、反射和感觉点，以及怎样区分神经根、神经丛和周围神经的病变。"
+ },
+ "region": {
+  "en": "Peripheral nerves",
+  "zh": "周围神经"
+ },
+ "status": "draft",
+ "adapter": "standard",
+ "viewer": {
+  "enabled": true,
+  "defaultTerm": "humerus",
+  "landmarks": [],
+  "sharedAddons": [
+   "shoulder",
+   "wrist-hand",
+   "hip",
+   "knee",
+   "ankle-foot"
+  ],
+  "terms": [
+   {
+    "id": "clavicle",
+    "name": {
+     "en": "Clavicle",
+     "zh": "锁骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-clavicle-right",
+     "left": "appendicular-skeleton-clavicle-left"
+    }
+   },
+   {
+    "id": "scapula",
+    "name": {
+     "en": "Scapula",
+     "zh": "肩胛骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-scapula-right",
+     "left": "appendicular-skeleton-scapula-left"
+    }
+   },
+   {
+    "id": "humerus",
+    "name": {
+     "en": "Humerus",
+     "zh": "肱骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-humerus-right",
+     "left": "appendicular-skeleton-humerus-left"
+    }
+   },
+   {
+    "id": "ulna",
+    "name": {
+     "en": "Ulna",
+     "zh": "尺骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-ulna-right",
+     "left": "appendicular-skeleton-ulna-left"
+    }
+   },
+   {
+    "id": "radius",
+    "name": {
+     "en": "Radius",
+     "zh": "桡骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-radius-right",
+     "left": "appendicular-skeleton-radius-left"
+    }
+   },
+   {
+    "id": "hip-bone",
+    "name": {
+     "en": "Hip bone",
+     "zh": "髋骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "skeleton-hip-bone-right",
+     "left": "skeleton-hip-bone-left"
+    }
+   },
+   {
+    "id": "sacrum",
+    "name": {
+     "en": "Sacrum",
+     "zh": "骶骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "skeleton-sacrum",
+     "left": "skeleton-sacrum"
+    }
+   },
+   {
+    "id": "femur",
+    "name": {
+     "en": "Femur",
+     "zh": "股骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-femur-right",
+     "left": "appendicular-skeleton-femur-left"
+    }
+   },
+   {
+    "id": "tibia",
+    "name": {
+     "en": "Tibia",
+     "zh": "胫骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-tibia-right",
+     "left": "appendicular-skeleton-tibia-left"
+    }
+   },
+   {
+    "id": "fibula",
+    "name": {
+     "en": "Fibula",
+     "zh": "腓骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-fibula-right",
+     "left": "appendicular-skeleton-fibula-left"
+    }
+   },
+   {
+    "id": "first-rib",
+    "name": {
+     "en": "First rib",
+     "zh": "第 1 肋"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "skeleton-first-rib-right",
+     "left": "skeleton-first-rib-left"
+    }
+   },
+   {
+    "id": "pisiform",
+    "name": {
+     "en": "Pisiform bone",
+     "zh": "豌豆骨"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "appendicular-skeleton-pisiform-bone-right",
+     "left": "appendicular-skeleton-pisiform-bone-left"
+    }
+   },
+   {
+    "id": "vertebra-l3",
+    "name": {
+     "en": "Vertebra L3",
+     "zh": "第 3 腰椎"
+    },
+    "kind": "bone",
+    "structures": {
+     "right": "skeleton-vertebra-l3",
+     "left": "skeleton-vertebra-l3"
+    }
+   },
+   {
+    "id": "psoas-major",
+    "name": {
+     "en": "Psoas major",
+     "zh": "腰大肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "psoas-major-muscles-psoas-major-right",
+     "left": "psoas-major-muscles-psoas-major-left"
+    }
+   },
+   {
+    "id": "iliacus",
+    "name": {
+     "en": "Iliacus",
+     "zh": "髂肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "iliacus-muscles-iliacus-muscle-right",
+     "left": "iliacus-muscles-iliacus-muscle-left"
+    }
+   },
+   {
+    "id": "piriformis",
+    "name": {
+     "en": "Piriformis",
+     "zh": "梨状肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "deep-gluteal-muscles-piriformis-muscle-right",
+     "left": "deep-gluteal-muscles-piriformis-muscle-left"
+    }
+   },
+   {
+    "id": "scalenus-anterior",
+    "name": {
+     "en": "Scalenus anterior",
+     "zh": "前斜角肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "neck-muscles-scalenus-anterior-muscle-right",
+     "left": "neck-muscles-scalenus-anterior-muscle-left"
+    }
+   },
+   {
+    "id": "scalenus-medius",
+    "name": {
+     "en": "Scalenus medius",
+     "zh": "中斜角肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "neck-muscles-scalenus-medius-muscle-right",
+     "left": "neck-muscles-scalenus-medius-muscle-left"
+    }
+   },
+   {
+    "id": "soleus",
+    "name": {
+     "en": "Soleus",
+     "zh": "比目鱼肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "leg-soleus-muscles-soleus-muscle-right",
+     "left": "leg-soleus-muscles-soleus-muscle-left"
+    }
+   },
+   {
+    "id": "gluteus-medius",
+    "name": {
+     "en": "Gluteus medius",
+     "zh": "臀中肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "superficial-gluteal-muscles-gluteus-medius-muscle-right",
+     "left": "superficial-gluteal-muscles-gluteus-medius-muscle-left"
+    }
+   },
+   {
+    "id": "tibialis-posterior",
+    "name": {
+     "en": "Tibialis posterior",
+     "zh": "胫骨后肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-right",
+     "left": "leg-tibialis-posterior-muscles-tibialis-posterior-muscle-left"
+    }
+   },
+   {
+    "id": "gluteus-maximus",
+    "name": {
+     "en": "Gluteus maximus",
+     "zh": "臀大肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "superficial-gluteal-muscles-gluteus-maximus-muscle-right",
+     "left": "superficial-gluteal-muscles-gluteus-maximus-muscle-left"
+    }
+   },
+   {
+    "id": "coracobrachialis",
+    "name": {
+     "en": "Coracobrachialis",
+     "zh": "喙肱肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "coracobrachialis-muscles-coracobrachialis-muscle-right",
+     "left": "coracobrachialis-muscles-coracobrachialis-muscle-left"
+    }
+   },
+   {
+    "id": "biceps-brachii-long-head",
+    "name": {
+     "en": "Long head of biceps brachii",
+     "zh": "肱二头肌长头"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "biceps-brachii-muscles-long-head-of-biceps-brachii-right",
+     "left": "biceps-brachii-muscles-long-head-of-biceps-brachii-left"
+    }
+   },
+   {
+    "id": "biceps-brachii-short-head",
+    "name": {
+     "en": "Short head of biceps brachii",
+     "zh": "肱二头肌短头"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "biceps-brachii-muscles-short-head-of-biceps-brachii-right",
+     "left": "biceps-brachii-muscles-short-head-of-biceps-brachii-left"
+    }
+   },
+   {
+    "id": "triceps-brachii-long-head",
+    "name": {
+     "en": "Long head of triceps brachii",
+     "zh": "肱三头肌长头"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "triceps-brachii-muscles-long-head-of-triceps-brachii-right",
+     "left": "triceps-brachii-muscles-long-head-of-triceps-brachii-left"
+    }
+   },
+   {
+    "id": "triceps-brachii-lateral-head",
+    "name": {
+     "en": "Lateral head of triceps brachii",
+     "zh": "肱三头肌外侧头"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "triceps-brachii-muscles-lateral-head-of-triceps-brachii-right",
+     "left": "triceps-brachii-muscles-lateral-head-of-triceps-brachii-left"
+    }
+   },
+   {
+    "id": "triceps-brachii-medial-head",
+    "name": {
+     "en": "Medial head of triceps brachii",
+     "zh": "肱三头肌内侧头"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "triceps-brachii-muscles-medial-head-of-triceps-brachii-right",
+     "left": "triceps-brachii-muscles-medial-head-of-triceps-brachii-left"
+    }
+   },
+   {
+    "id": "rectus-femoris",
+    "name": {
+     "en": "Rectus femoris",
+     "zh": "股直肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "rectus-femoris-muscles-rectus-femoris-muscle-right",
+     "left": "rectus-femoris-muscles-rectus-femoris-muscle-left"
+    }
+   },
+   {
+    "id": "vastus-lateralis",
+    "name": {
+     "en": "Vastus lateralis",
+     "zh": "股外侧肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-right",
+     "left": "knee-vastus-lateralis-muscles-vastus-lateralis-muscle-left"
+    }
+   },
+   {
+    "id": "vastus-medialis",
+    "name": {
+     "en": "Vastus medialis",
+     "zh": "股内侧肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "knee-vastus-medialis-muscles-vastus-medialis-muscle-right",
+     "left": "knee-vastus-medialis-muscles-vastus-medialis-muscle-left"
+    }
+   },
+   {
+    "id": "vastus-intermedius",
+    "name": {
+     "en": "Vastus intermedius",
+     "zh": "股中间肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-right",
+     "left": "knee-vastus-intermedius-muscles-vastus-intermedius-muscle-left"
+    }
+   },
+   {
+    "id": "gastrocnemius-lateral-head",
+    "name": {
+     "en": "Lateral head of gastrocnemius",
+     "zh": "腓肠肌外侧头"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-right",
+     "left": "leg-gastrocnemius-muscles-lateral-head-of-gastrocnemius-left"
+    }
+   },
+   {
+    "id": "gastrocnemius-medial-head",
+    "name": {
+     "en": "Medial head of gastrocnemius",
+     "zh": "腓肠肌内侧头"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-right",
+     "left": "leg-gastrocnemius-muscles-medial-head-of-gastrocnemius-left"
+    }
+   },
+   {
+    "id": "extensor-carpi-radialis-longus",
+    "name": {
+     "en": "Extensor carpi radialis longus",
+     "zh": "桡侧腕长伸肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-right",
+     "left": "extensor-carpi-radialis-longus-muscles-extensor-carpi-radialis-longus-left"
+    }
+   },
+   {
+    "id": "flexor-digitorum-profundus",
+    "name": {
+     "en": "Flexor digitorum profundus",
+     "zh": "指深屈肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-right",
+     "left": "flexor-digitorum-profundus-muscles-flexor-digitorum-profundus-left"
+    }
+   },
+   {
+    "id": "abductor-digiti-minimi-of-hand",
+    "name": {
+     "en": "Abductor digiti minimi of hand",
+     "zh": "小指展肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "hand-muscles-abductor-digiti-minimi-of-hand-right",
+     "left": "hand-muscles-abductor-digiti-minimi-of-hand-left"
+    }
+   },
+   {
+    "id": "tibialis-anterior",
+    "name": {
+     "en": "Tibialis anterior",
+     "zh": "胫骨前肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-right",
+     "left": "leg-tibialis-anterior-muscles-tibialis-anterior-muscle-left"
+    }
+   },
+   {
+    "id": "extensor-hallucis-longus",
+    "name": {
+     "en": "Extensor hallucis longus",
+     "zh": "踇长伸肌"
+    },
+    "kind": "muscle",
+    "structures": {
+     "right": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-right",
+     "left": "leg-extensor-hallucis-longus-muscles-extensor-hallucis-longus-left"
+    }
+   }
+  ]
+ },
+ "structures": [
+  {
+   "id": "biceps-brachii",
+   "kind": "muscle",
+   "name": {
+    "en": "Biceps brachii",
+    "zh": "肱二头肌"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "extensor-carpi-radialis-longus",
+   "kind": "muscle",
+   "name": {
+    "en": "Extensor carpi radialis longus",
+    "zh": "桡侧腕长伸肌"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "review"
+   ],
+   "modelTermId": "extensor-carpi-radialis-longus"
+  },
+  {
+   "id": "triceps-brachii",
+   "kind": "muscle",
+   "name": {
+    "en": "Triceps brachii",
+    "zh": "肱三头肌"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "flexor-digitorum-profundus",
+   "kind": "muscle",
+   "name": {
+    "en": "Flexor digitorum profundus",
+    "zh": "指深屈肌"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical"
+   ],
+   "modelTermId": "flexor-digitorum-profundus"
+  },
+  {
+   "id": "abductor-digiti-minimi",
+   "kind": "muscle",
+   "name": {
+    "en": "Abductor digiti minimi of hand",
+    "zh": "小指展肌"
+   },
+   "chapters": [
+    "anatomy",
+    "movement"
+   ],
+   "modelTermId": "abductor-digiti-minimi-of-hand"
+  },
+  {
+   "id": "iliopsoas",
+   "kind": "muscle",
+   "name": {
+    "en": "Iliopsoas",
+    "zh": "髂腰肌"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "quadriceps-femoris",
+   "kind": "muscle",
+   "name": {
+    "en": "Quadriceps femoris",
+    "zh": "股四头肌"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "tibialis-anterior",
+   "kind": "muscle",
+   "name": {
+    "en": "Tibialis anterior",
+    "zh": "胫骨前肌"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement"
+   ],
+   "modelTermId": "tibialis-anterior"
+  },
+  {
+   "id": "extensor-hallucis-longus",
+   "kind": "muscle",
+   "name": {
+    "en": "Extensor hallucis longus",
+    "zh": "踇长伸肌"
+   },
+   "chapters": [
+    "anatomy",
+    "movement"
+   ],
+   "modelTermId": "extensor-hallucis-longus"
+  },
+  {
+   "id": "gastrocnemius",
+   "kind": "muscle",
+   "name": {
+    "en": "Gastrocnemius",
+    "zh": "腓肠肌"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "brachial-plexus",
+   "kind": "nerve",
+   "name": {
+    "en": "Brachial plexus",
+    "zh": "臂丛"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "lumbar-plexus",
+   "kind": "nerve",
+   "name": {
+    "en": "Lumbar plexus",
+    "zh": "腰丛"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "sacral-plexus",
+   "kind": "nerve",
+   "name": {
+    "en": "Sacral plexus",
+    "zh": "骶丛"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "dorsal-scapular-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Dorsal scapular nerve",
+    "zh": "肩胛背神经"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "long-thoracic-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Long thoracic nerve",
+    "zh": "胸长神经"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "suprascapular-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Suprascapular nerve",
+    "zh": "肩胛上神经"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "musculocutaneous-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Musculocutaneous nerve",
+    "zh": "肌皮神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "axillary-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Axillary nerve",
+    "zh": "腋神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "radial-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Radial nerve",
+    "zh": "桡神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "median-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Median nerve",
+    "zh": "正中神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "ulnar-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Ulnar nerve",
+    "zh": "尺神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "anterior-interosseous-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Anterior interosseous nerve",
+    "zh": "骨间前神经"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "posterior-interosseous-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Posterior interosseous nerve",
+    "zh": "骨间后神经"
+   },
+   "chapters": [
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "iliohypogastric-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Iliohypogastric nerve",
+    "zh": "髂腹下神经"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "ilioinguinal-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Ilioinguinal nerve",
+    "zh": "髂腹股沟神经"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "Ilio-inguinal nerve"
+   ]
+  },
+  {
+   "id": "genitofemoral-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Genitofemoral nerve",
+    "zh": "生殖股神经"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "lateral-cutaneous-nerve-of-the-thigh",
+   "kind": "nerve",
+   "name": {
+    "en": "Lateral cutaneous nerve of the thigh",
+    "zh": "股外侧皮神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "femoral-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Femoral nerve",
+    "zh": "股神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "saphenous-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Saphenous nerve",
+    "zh": "隐神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "obturator-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Obturator nerve",
+    "zh": "闭孔神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "lumbosacral-trunk",
+   "kind": "nerve",
+   "name": {
+    "en": "Lumbosacral trunk",
+    "zh": "腰骶干"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "superior-gluteal-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Superior gluteal nerve",
+    "zh": "臀上神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "inferior-gluteal-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Inferior gluteal nerve",
+    "zh": "臀下神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "sciatic-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Sciatic nerve",
+    "zh": "坐骨神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "posterior-cutaneous-nerve-of-the-thigh",
+   "kind": "nerve",
+   "name": {
+    "en": "Posterior cutaneous nerve of the thigh",
+    "zh": "股后皮神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "pudendal-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Pudendal nerve",
+    "zh": "阴部神经"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "tibial-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Tibial nerve",
+    "zh": "胫神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "common-fibular-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Common fibular nerve",
+    "zh": "腓总神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "superficial-fibular-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Superficial fibular nerve",
+    "zh": "腓浅神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "deep-fibular-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Deep fibular nerve",
+    "zh": "腓深神经"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "sural-nerve",
+   "kind": "nerve",
+   "name": {
+    "en": "Sural nerve",
+    "zh": "腓肠神经"
+   },
+   "chapters": [
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "clavicle",
+   "kind": "bone",
+   "name": {
+    "en": "Clavicle",
+    "zh": "锁骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "clavicle"
+  },
+  {
+   "id": "scapula",
+   "kind": "bone",
+   "name": {
+    "en": "Scapula",
+    "zh": "肩胛骨"
+   },
+   "chapters": [
+    "anatomy",
+    "movement",
+    "clinical"
+   ],
+   "modelTermId": "scapula"
+  },
+  {
+   "id": "humerus",
+   "kind": "bone",
+   "name": {
+    "en": "Humerus",
+    "zh": "肱骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical"
+   ],
+   "modelTermId": "humerus"
+  },
+  {
+   "id": "ulna",
+   "kind": "bone",
+   "name": {
+    "en": "Ulna",
+    "zh": "尺骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "ulna"
+  },
+  {
+   "id": "radius",
+   "kind": "bone",
+   "name": {
+    "en": "Radius",
+    "zh": "桡骨"
+   },
+   "chapters": [
+    "innervation",
+    "movement",
+    "review"
+   ],
+   "modelTermId": "radius"
+  },
+  {
+   "id": "hip-bone",
+   "kind": "bone",
+   "name": {
+    "en": "Hip bone",
+    "zh": "髋骨"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": "hip-bone"
+  },
+  {
+   "id": "sacrum",
+   "kind": "bone",
+   "name": {
+    "en": "Sacrum",
+    "zh": "骶骨"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": "sacrum"
+  },
+  {
+   "id": "femur",
+   "kind": "bone",
+   "name": {
+    "en": "Femur",
+    "zh": "股骨"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": "femur"
+  },
+  {
+   "id": "tibia",
+   "kind": "bone",
+   "name": {
+    "en": "Tibia",
+    "zh": "胫骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "tibia"
+  },
+  {
+   "id": "fibula",
+   "kind": "bone",
+   "name": {
+    "en": "Fibula",
+    "zh": "腓骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": "fibula"
+  },
+  {
+   "id": "intervertebral-foramen",
+   "kind": "landmark",
+   "name": {
+    "en": "Intervertebral foramen",
+    "zh": "椎间孔"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "first-rib",
+   "kind": "landmark",
+   "name": {
+    "en": "First rib",
+    "zh": "第一肋"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "middle-third-of-the-clavicle",
+   "kind": "landmark",
+   "name": {
+    "en": "Middle third of the clavicle",
+    "zh": "锁骨中 1/3"
+   },
+   "chapters": [
+    "anatomy",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "coracoid-process",
+   "kind": "landmark",
+   "name": {
+    "en": "Coracoid process",
+    "zh": "喙突"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "surgical-neck-of-the-humerus",
+   "kind": "landmark",
+   "name": {
+    "en": "Surgical neck of the humerus",
+    "zh": "肱骨外科颈"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "radial-groove",
+   "kind": "landmark",
+   "name": {
+    "en": "Radial groove",
+    "zh": "桡神经沟"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical",
+    "review"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "medial-epicondyle-of-the-humerus",
+   "kind": "landmark",
+   "name": {
+    "en": "Medial epicondyle of the humerus",
+    "zh": "肱骨内上髁"
+   },
+   "chapters": [
+    "anatomy",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "pisiform",
+   "kind": "landmark",
+   "name": {
+    "en": "Pisiform",
+    "zh": "豌豆骨"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "transverse-process-of-a-lumbar-vertebra",
+   "kind": "landmark",
+   "name": {
+    "en": "Transverse process of a lumbar vertebra",
+    "zh": "腰椎横突"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "anterior-superior-iliac-spine",
+   "kind": "landmark",
+   "name": {
+    "en": "Anterior superior iliac spine",
+    "zh": "髂前上棘"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "greater-sciatic-notch",
+   "kind": "landmark",
+   "name": {
+    "en": "Greater sciatic notch",
+    "zh": "坐骨大切迹"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "ischial-spine",
+   "kind": "landmark",
+   "name": {
+    "en": "Ischial spine",
+    "zh": "坐骨棘"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "obturator-foramen",
+   "kind": "landmark",
+   "name": {
+    "en": "Obturator foramen",
+    "zh": "闭孔"
+   },
+   "chapters": [
+    "anatomy"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "neck-of-the-fibula",
+   "kind": "landmark",
+   "name": {
+    "en": "Neck of the fibula",
+    "zh": "腓骨颈"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "movement",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "medial-malleolus",
+   "kind": "landmark",
+   "name": {
+    "en": "Medial malleolus",
+    "zh": "内踝"
+   },
+   "chapters": [
+    "anatomy",
+    "innervation",
+    "clinical"
+   ],
+   "modelTermId": null
+  },
+  {
+   "id": "st12",
+   "kind": "acupoint",
+   "name": {
+    "en": "Quepen",
+    "zh": "缺盆"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "ST12"
+   ]
+  },
+  {
+   "id": "ht1",
+   "kind": "acupoint",
+   "name": {
+    "en": "Jiquan",
+    "zh": "极泉"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "HT1"
+   ]
+  },
+  {
+   "id": "pc6",
+   "kind": "acupoint",
+   "name": {
+    "en": "Neiguan",
+    "zh": "内关"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "PC6"
+   ]
+  },
+  {
+   "id": "si8",
+   "kind": "acupoint",
+   "name": {
+    "en": "Xiaohai",
+    "zh": "小海"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "SI8"
+   ]
+  },
+  {
+   "id": "sp12",
+   "kind": "acupoint",
+   "name": {
+    "en": "Chongmen",
+    "zh": "冲门"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "SP12"
+   ]
+  },
+  {
+   "id": "gb30",
+   "kind": "acupoint",
+   "name": {
+    "en": "Huantiao",
+    "zh": "环跳"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "GB30"
+   ]
+  },
+  {
+   "id": "bl40",
+   "kind": "acupoint",
+   "name": {
+    "en": "Weizhong",
+    "zh": "委中"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "BL40"
+   ]
+  },
+  {
+   "id": "gb34",
+   "kind": "acupoint",
+   "name": {
+    "en": "Yanglingquan",
+    "zh": "阳陵泉"
+   },
+   "chapters": [
+    "clinical"
+   ],
+   "modelTermId": null,
+   "aliases": [
+    "GB34"
+   ]
+  }
+ ]
+}
